@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2009-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2009
+**Version as at:** 6 October 2009
 
 **Assent:** 6 September 2006
 
@@ -86,7 +86,7 @@ This Act is the KiwiSaver Act 2006.
 **Crown contribution** means—
 
 - (a) the contribution made by the Crown under [section 226](#DLM379476):
-- (b) the amount of tax credit under [section KJ 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 that is treated as a Crown contribution for a member under [section KJ 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act
+- (b) the amount of tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 that is treated as a Crown contribution for a member under [section MK 5](../2007/97-income-tax-act-2007.md#DLM1518613) of that Act
 
 **deduction rate** means the rate at which deductions must be made under [section 66](#DLM379040) or [66A](#DLM1233453), as the case may be
 
@@ -230,7 +230,7 @@ This Act is the KiwiSaver Act 2006.
 
 **pay period** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**PAYE period** has the same meaning as in paragraph (a) of the definition of payment period in section MK 10 of the Income Tax Act 2007
+**PAYE period** means, as applicable, a first payment period as defined in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), a second payment period as defined in that Act, or a month in which PAYE is withheld in relation to an employee
 
 **PAYE rules** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -299,9 +299,11 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **complying superannuation fund**: inserted, on 1 July 2007, by [section 221](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401663) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 4(1) **complying superannuation fund**: amended, on 1 April 2008, pursuant to [section ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **Crown contribution**: substituted, on 1 July 2007, by [section 58](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408512) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 4(1) **Crown contribution** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 715(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 4(1) **Crown contribution** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 715(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **deduction rate**: substituted, on 1 April 2008, by [section 27(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **defined benefit scheme member**: inserted, on 1 April 2008, by [section 27(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **employer**: substituted (with effect from 1 July 2007), on 19 December 2007, by [section 27(4)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) **employer**: substituted (with effect on 1 July 2007), on 19 December 2007, by [section 27(4)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employer** paragraph (b): amended, on 1 April 2008, by [section 27(5)(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employer** paragraph (c): amended, on 1 April 2008, by [section 27(5)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employer contribution**: inserted, on 1 April 2008, by [section 27(6)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -313,16 +315,16 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **independent trustee** paragraph (a)(ii): substituted, on 19 December 2007, by [section 27(8)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **independent trustee** paragraph (a)(iii): repealed, on 19 December 2007, by [section 27(8)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **independent trustee** paragraph (a)(viii): amended, on 19 December 2007, by [section 27(8)(c)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **independent trustee** paragraph (b): amended (with effect from 1 July 2007), on 19 December 2007, by [section 27(8)(d)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) **independent trustee** paragraph (b): amended (with effect on 1 July 2007), on 19 December 2007, by [section 27(8)(d)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **KiwiSaver scheme**: amended, on 1 April 2008, by [section 27(9)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **pay period**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) **PAYE period**: substituted, on 1 April 2008, by [section 27(10)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) **PAYE period**: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 715(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **PAYE rules**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **private domestic worker**: substituted, on 1 April 2008, by [section 27(12)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **remittance certificate**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **salary or wages**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **salary or wages** paragraph (a): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **salary or wages** paragraph (a)(ib): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 58(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328113) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 4(1) **salary or wages** paragraph (a)(ib): inserted (with effect on 1 April 2008), on 29 May 2008, by [section 58(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328113) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 4(1) **salary or wages** paragraph (b): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **SSCWT rules**: repealed, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **tax file number**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
@@ -343,7 +345,7 @@ This Act is the KiwiSaver Act 2006.
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1): amended (with effect from 1 July 2007), on 19 December 2007, by [section 28](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107213) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 5(1): amended (with effect on 1 July 2007), on 19 December 2007, by [section 28](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107213) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -503,17 +505,13 @@ The automatic enrolment rules apply to every employee who is not a secondee and�
 
 #### 13 Employment in schools
 
-(1) If a person is employed by a board of trustees to work in a State school or integrated school, the relevant board of trustees must be treated as the employer for the purposes of this Act.
+<details><summary>Amendment history</summary>
 
-(2) If a person is employed to work in a State school or integrated school after being employed to work in another State school or integrated school, the person is treated as starting new employment for the purposes of this Act, despite the fact that the person stays on the same payroll.
+- Section 13: repealed, on 6 October 2009, by [section 716](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401725) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-(3) In this section,—
+</details>
 
-**board of trustees** means a board of trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
-
-**integrated school** has the same meaning as in [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
-
-**State school** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+*\[Repealed\]*
 
 <a id="DLM378843"></a>
 
@@ -527,7 +525,7 @@ The automatic enrolment rules apply to every employee who is not a secondee and�
   - (iii) [section RD 5(7)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relates to parental leave payments paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987):
 - (b) if the new employment is as an election day worker or a private domestic worker as those terms are defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
 - (c) if the employee is not required to have tax deductions made from his or her salary or wages under the PAYE rules:
-- (d) if amounts are withheld for an employee under the PAYE rules solely because [section OE 1(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 applies to them.
+- (d) if amounts are withheld for an employee under the PAYE rules solely because [section YD 1(7)](../2007/97-income-tax-act-2007.md#DLM1523134) of the Income Tax Act 2007 applies to them.
 
 (2) Despite [sections 10 to 13](#DLM378830), the automatic enrolment rules do not apply if the employee is already a member of a KiwiSaver scheme.
 
@@ -537,6 +535,7 @@ The automatic enrolment rules apply to every employee who is not a secondee and�
 - Section 14(1)(b): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 14(1)(c): amended, on 21 May 2007, by [section 60](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408516) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 14(1)(d): added, on 21 May 2007, by [section 60](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408516) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 14(1)(d): amended (with effect on 1 April 2008), on 6 October 2009, by [section 717](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178972) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -623,9 +622,9 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
 
 <details><summary>Amendment history</summary>
 
-- Section 18(1)(b)(iv): amended (with effect from 1 July 2007), on 19 December 2007, by [section 35(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 18(1)(b)(v): added (with effect from 1 July 2007), on 19 December 2007, by [section 35(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 18(2): amended (with effect from 1 July 2007), on 19 December 2007, by [section 35(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 18(1)(b)(iv): amended (with effect on 1 July 2007), on 19 December 2007, by [section 35(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 18(1)(b)(v): added (with effect on 1 July 2007), on 19 December 2007, by [section 35(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 18(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 35(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -721,7 +720,8 @@ For the purposes of [sections 22](#DLM378854) and [23](#DLM378855), a PAYE inter
 - (a) every person who becomes, on or after the date of commencement of the automatic enrolment rules, a permanent employee (including a part-time employee) of that employer, and who is aged 18 or over but less than the New Zealand superannuation qualification age, must be eligible, in practice, at the time when the person so becomes an employee,—
   - (i) to become a member of the scheme; and
   - (ii) to transfer to the scheme the member’s accumulation in relation to other superannuation schemes (to the extent that transfers are available from those other superannuation schemes); and
-- (b) the scheme must be a registered superannuation scheme; and
+- (b) the scheme must be a registered superannuation scheme that is registered on or before the day after the [Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400100) receives the Royal assent; and
+- (bb) the relevant participation agreement must be entered into by the employer before the day after the [Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400100) receives the Royal assent; and
 - (c) the trust deed of the scheme must have the effect that each member who satisfies the scheme’s requirements for a withdrawal benefit, and who elects to withdraw from membership of the scheme, may transfer the member’s accumulation to another registered superannuation scheme or KiwiSaver scheme (to the extent that transfers are available to those other schemes); and
 - (d) the trust deed of the scheme must provide for an amount equal to at least 4% of annual gross base salary or wages to be contributed to, or otherwise credited within, the scheme in respect of each person who becomes, on or after the date of commencement of the automatic enrolment rules, a permanent employee of that employer and a member of the scheme.
 
@@ -741,6 +741,8 @@ For the purposes of [sections 22](#DLM378854) and [23](#DLM378855), a PAYE inter
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1)(b): substituted, on 6 October 2009, by [section 718](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401726) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 25(1)(bb): inserted, on 6 October 2009, by [section 718](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401726) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 25(3) **permanent employees**: substituted, on 21 May 2007, by [section 61](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408517) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
 </details>
@@ -803,8 +805,8 @@ An employer who provides access to a superannuation scheme for its employees tha
 
 <details><summary>Amendment history</summary>
 
-- Section 28(b): amended (with effect from 1 July 2007), on 19 December 2007, by [section 37](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107225) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 28(c): added (with effect from 1 July 2007), on 19 December 2007, by [section 37](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107225) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 28(b): amended (with effect on 1 July 2007), on 19 December 2007, by [section 37](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107225) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 28(c): added (with effect on 1 July 2007), on 19 December 2007, by [section 37](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107225) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -987,8 +989,8 @@ The Commissioner must, as soon as practicable after receiving a notice under [se
 
 <details><summary>Amendment history</summary>
 
-- Section 40(1): amended (with effect from 1 July 2007), on 19 December 2007, by [section 40(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107228) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 40(2): amended (with effect from 1 July 2007), on 19 December 2007, by [section 40(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107228) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 40(1): amended (with effect on 1 July 2007), on 19 December 2007, by [section 40(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107228) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 40(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 40(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107228) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1130,8 +1132,8 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 <details><summary>Amendment history</summary>
 
-- Section 48(1): substituted (with effect from 1 July 2007), on 19 December 2007, by [section 42](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107230) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 48(2): substituted (with effect from 1 July 2007), on 19 December 2007, by [section 42](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107230) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 48(1): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 42](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107230) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 48(2): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 42](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107230) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1176,8 +1178,8 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 <details><summary>Amendment history</summary>
 
-- Section 50(1): substituted (with effect from 1 July 2007), on 19 December 2007, by [section 43(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107231) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 50(3): amended (with effect from 1 July 2007), on 19 December 2007, by [section 43(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107231) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 50(1): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 43(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107231) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 50(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 43(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107231) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1200,8 +1202,8 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 <details><summary>Amendment history</summary>
 
-- Section 51(4)(a): amended (with effect from 1 July 2007), on 19 December 2007, by [section 44(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107232) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 51(5): amended (with effect from 1 July 2007), on 19 December 2007, by [section 44(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107232) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 51(4)(a): amended (with effect on 1 July 2007), on 19 December 2007, by [section 44(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107232) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 51(5): amended (with effect on 1 July 2007), on 19 December 2007, by [section 44(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107232) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1324,7 +1326,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 - (a) the Commissioner has received a notice under [section 58](#DLM379027) that an employee has ceased to be eligible to be a member of an employer’s chosen scheme; or
 - (b) the Commissioner has received a notice under [section 173(1)(b)](#DLM379403) that a person is a member of a KiwiSaver scheme that is being wound up; or
 - (c) the Commissioner has received a notice in respect of a member of a KiwiSaver scheme under [section 210(2)](#DLM379453); or
-- (d) the Commissioner has received notice in accordance with paragraph (h) of the definition of complying fund rules in section OB 1 of the Income Tax Act 2004.
+- (d) the Commissioner has received notice in accordance with clauses 4(a) and 5(a) in [schedule 28](../2007/97-income-tax-act-2007.md#DLM1695106) of the Income Tax Act 2007.
 
 (2) However, this section does not apply if [section 9BAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 applies.
 
@@ -1343,7 +1345,8 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 - Section 57(1): amended, on 1 July 2007, by [section 226(a)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401673) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 57(1)(c): amended, on 1 July 2007, by [section 226(b)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401673) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 57(1)(d): added, on 1 July 2007, by [section 226(c)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401673) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 57(3): amended (with effect from 1 July 2007), on 19 December 2007, by [section 46](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107234) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 57(1)(d): amended (with effect on 1 April 2008), on 6 October 2009, by [section 719](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178973) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 57(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 46](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107234) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1368,7 +1371,7 @@ The Commissioner must send to every person who is subject to an involuntary tran
 
 <details><summary>Amendment history</summary>
 
-- Subpart 4: added (with effect from 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Subpart 4: added (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1384,7 +1387,7 @@ This subpart applies when, because of a mistake,—
 
 <details><summary>Amendment history</summary>
 
-- Section 59A: inserted (with effect from 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59A: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1404,7 +1407,7 @@ This subpart applies when, because of a mistake,—
 
 <details><summary>Amendment history</summary>
 
-- Section 59B: inserted (with effect from 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59B: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1428,7 +1431,7 @@ This subpart applies when, because of a mistake,—
 
 <details><summary>Amendment history</summary>
 
-- Section 59C: inserted (with effect from 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59C: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1457,7 +1460,7 @@ This subpart applies when, because of a mistake,—
   - (i) beginning on the day the Commissioner received the contribution or the provider received the contribution (if the contribution was not via the Commissioner):
   - (ii) ending with the day that the Commissioner pays the refund amount under this section.
 
-(4) The refund amount must be paid to the person, their employer, the Crown, and any other person making a contribution in respect of the person, in proportion to the Commissioner’s best estimate of what they contributed, taking into account amounts described in paragraph (a)(i) and (ii).
+(4) The refund amount must be paid to the person, their employer, the Crown, and any other person making a contribution in respect of the person, in proportion to the Commissioner’s best estimate of what they contributed, taking into account amounts described in subsection (3)(a)(i) and (ii).
 
 (5) When the Commissioner has paid the refund amount, the amount of member’s accumulation for the person previously paid to the Commissioner (the **accumulation money**), and the contributions held by the Commissioner in respect of the person in the holding account described in [section 72](#DLM379049) including interest under [section 84](#DLM379063) (the **holding account money**) are treated in the following ways:
 
@@ -1466,7 +1469,8 @@ This subpart applies when, because of a mistake,—
 
 <details><summary>Amendment history</summary>
 
-- Section 59D: inserted (with effect from 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59D: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59D(4): amended (with effect on 1 July 2007), on 6 October 2009, by [section 720](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401727) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1513,7 +1517,7 @@ This subpart does not apply to an employer in respect of an employee, or to a pa
 
 <details><summary>Amendment history</summary>
 
-- Section 62(c): amended (with effect from 1 July 2007), on 19 December 2007, by [section 48](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107243) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 62(c): amended (with effect on 1 July 2007), on 19 December 2007, by [section 48](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107243) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1537,7 +1541,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 <details><summary>Amendment history</summary>
 
-- Section 63A: inserted (with effect from 1 July 2007), on 19 December 2007, by [section 49](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107244) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 63A: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 49](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107244) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1555,7 +1559,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 - (ab) 4% of the employee's gross salary or wages, if [section 60(1)(a)](#DLM379032), (b) or (c) first applied in respect of the employee before 1 April 2009 and the employee has not given his or her employer a notice under paragraph (b); or
 - (b) 8% of the employee’s gross salary or wages if the employee gives his or her employer a notice requiring contributions to be deducted at that rate.
 
-(2) Despite subsection (1), the employee may change their contribution rate from their current contribution rate described in subsection (1) to another rate in that subsection (**new rate**) by giving notice to their employer of the new rate.
+(2) Despite subsection (1), the employee may choose a contribution rate of 2%, 4%, or 8% of their gross salary or wages by giving notice to their employer of the rate they choose.
 
 (3) The new rate applies to the next payment of salary or wages that is calculated after the employer receives that notice.
 
@@ -1565,7 +1569,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 - Section 64(1)(a): substituted, on 1 April 2009, by [section 43(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 64(1)(ab): inserted, on 1 April 2009, by [section 43(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 64(2): substituted, on 1 April 2009, by [section 43(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 64(2): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 721](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178975) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1746,7 +1750,7 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 <details><summary>Amendment history</summary>
 
 - Section 73(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
-- Section 73(3): amended (with effect from 1 July 2007), on 19 December 2007, by [section 51](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107249) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 73(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 51](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107249) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1783,8 +1787,8 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 
 <details><summary>Amendment history</summary>
 
-- Section 75(1): substituted (with effect from 1 July 2007), on 19 December 2007, by [section 52(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107250) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 75(3): amended (with effect from 1 July 2007), on 19 December 2007, by [section 52(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107250) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 75(1): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 52(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107250) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 75(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 52(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107250) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1808,7 +1812,7 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 
 <details><summary>Amendment history</summary>
 
-- Section 77(3): amended (with effect from 1 July 2007), on 19 December 2007, by [section 53](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107251) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 77(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 53](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107251) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1847,7 +1851,7 @@ The Commissioner must supply, to the provider of a KiwiSaver scheme to which the
 
 <details><summary>Amendment history</summary>
 
-- Section 80(1): amended (with effect from 1 July 2007), on 19 December 2007, by [section 54](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107252) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 80(1): amended (with effect on 1 July 2007), on 19 December 2007, by [section 54](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107252) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1941,13 +1945,14 @@ where—
 
 **Commissioner’s paying rate** is the rate of interest established and notified as the Commissioner’s paying rate by an Order in Council made under [section 120H](../1994/166-tax-administration-act-1994.md#DLM355158) of the Tax Administration Act 1994 as the Commissioner’s paying rate applying on the day on which the contribution is received or treated as received
 
-**lowest tax rate** is the tax rate in [Schedule 1, Part A](../2007/97-income-tax-act-2007.md#DLM1523192), table 1, row 1, column 2 of the Income Tax Act 2007.
+**lowest tax rate** is the tax rate in [schedule 1, part A](../2007/97-income-tax-act-2007.md#DLM1523192), table 1, row 1, column 3 of the Income Tax Act 2007.
 
 (2) The interest rate calculated using the formula is expressed as a percentage, rounded to 2 decimal places, with numbers at the midpoint or greater being rounded up and other numbers being rounded down.
 
 <details><summary>Amendment history</summary>
 
 - Section 86(1) **lowest tax rate**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 86(1) **lowest tax rate**: amended, on 6 October 2009, by [section 722](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266404) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 86(2): added, on 19 December 2007, by [section 58](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107256) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -1985,9 +1990,16 @@ Interest that is payable under [section 84](#DLM379063) on an amount of contribu
 
 (2) Interest must be paid with the refund.
 
-(3) However, no interest is payable if the amount of the interest in respect of that refund is less than $5.
+(3) *\[Repealed\]*
 
-(4) The Governor-General may, by Order in Council, increase the amount in subsection (3).
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 89(3): repealed, on 6 October 2009, by [section 723](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401728) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 89(4): repealed, on 6 October 2009, by [section 723](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401728) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM379082"></a>
 
@@ -2027,7 +2039,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 <details><summary>Amendment history</summary>
 
-- Section 92A: inserted (with effect from 1 July 2007), on 19 December 2007, by [section 59](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107257) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 92A: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 59](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107257) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -2183,7 +2195,13 @@ where—
 
 #### 100 Refunds of employer contribution by Commissioner if employee opts out
 
-If an employee opts out after an employer contribution is paid to the Commissioner, the Commissioner may, if it is still in his or her possession, refund the employer contribution to the employer.
+If an employee opts out after an employer contribution is paid to the Commissioner, the Commissioner must, if it is still in his or her possession, refund the employer contribution to the employer.
+
+<details><summary>Amendment history</summary>
+
+- Section 100: amended (with effect on 1 April 2008), on 6 October 2009, by [section 724](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401729) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM379101"></a>
 
@@ -2219,6 +2237,8 @@ If an employee opts out after an employer contribution is paid to the Commission
 
 (2) [Section 101B](#DLM1233471) provides rules relevant to parties to an employment relationship, and how they bargain in respect of compulsory employer contributions and associated matters.
 
+(2B) Despite subsection (1), an employer does not have to pay a compulsory employer contribution as provided in [sections 101FB](#DLM2490309) and [101FC](#DLM2490310).
+
 (3) [Section 101G](#DLM1233489) provides rules relevant to providers who receive compulsory employer contributions directly or from the Commissioner.
 
 (4) The rest of this subpart provides rules relating to compulsory employer contributions to complying superannuation funds. Also, [subpart 3](#DLM379084) provides some rules for employer contributions to KiwiSaver schemes.
@@ -2228,6 +2248,7 @@ If an employee opts out after an employer contribution is paid to the Commission
 <details><summary>Amendment history</summary>
 
 - Section 101A: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101A(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 725](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401730) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -2312,7 +2333,8 @@ For the purposes of [section 101A(1)](#DLM1233469), the requirements are that th
   - (ii) the employer provided access to eligible employees to the contributions scheme or a prior scheme for the contributions scheme before 17 May 2007; and
   - (iii) the employee is—
     - (A) employed by the employer before 1 April 2008, and the employer makes or has agreed with the employee before 1 April 2008 to make or credit the contributions to the contributions scheme or a prior scheme for the contributions scheme; or
-    - (B) covered by a collective agreement that is in force before 17 May 2007 and expires after 1 April 2008 under which the employer is required to make or credit the contributions to the contributions scheme or a prior scheme for the contributions scheme; and
+    - (B) covered by a collective agreement that is in force before 17 May 2007 and expires after 1 April 2008 under which the employer is required to make or credit the contributions to the contributions scheme or a prior scheme for the contributions scheme; or
+    - (C) one that has had contributions paid or credited to the contributions scheme or a prior scheme for the contributions scheme by a previous employer, and those contributions met the requirements described in paragraph (b)(i) to (iii); and
   - (iv) the contributions scheme provides that the contributions vest completely in the employee in a period starting on or after the employee first becomes a member of the contributions scheme and ending no more than 5 years later:
 - (c) employer’s superannuation contributions or superannuation subsidies in relation to an employee—
   - (i) whose employment is as a member of Parliament, a judicial officer, or a constable:
@@ -2330,7 +2352,7 @@ member’s contribution × vesting percentage.
 (8) In the formula,—
 
 - (a) **member’s contribution** is the amount of the employee’s contribution for the period to which the payment of gross salary or wages relates:
-- (b) **vesting percentage** is the percentage of the employee’s total contributions to be added to those contributions 5 years after the employee first becomes a member of the registered superannuation scheme.
+- (b) **vesting percentage** is the percentage (inclusive of amounts payable under the ESCT rules) of the employee's total contributions to be added to those contributions 5 years after the employee first becomes a member of the registered superannuation scheme.
 
 <details><summary>Amendment history</summary>
 
@@ -2338,7 +2360,10 @@ member’s contribution × vesting percentage.
 - Section 101D(4)(b): substituted, on 1 April 2009, by [section 48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 101D(4)(c): repealed, on 1 April 2009, by [section 48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 101D(4)(d): repealed, on 1 April 2009, by [section 48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(5)(b)(iii)(B): amended (with effect on 1 April 2008), on 6 October 2009, by [section 726(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401731) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101D(5)(b)(iii)(C): added (with effect on 1 April 2008), on 6 October 2009, by [section 726(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401731) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 101D(5)(c)(i): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 101D(8)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 726(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401731) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -2373,6 +2398,49 @@ member’s contribution × vesting percentage.
 
 </details>
 
+<a id="DLM2490309"></a>
+
+#### 101FB Grace periods: employers
+
+(1) An employer does not have to pay a compulsory employer contribution for a payment of gross salary or wages to an employee in a grace period described in subsection (2), if, for the whole of the relevant grace period,—
+
+- (a) 1 or more of the following apply:
+  - (i) the automatic enrolment rules apply to the employee:
+  - (ii) the employer does not receive a notice under [section 34(1)](#DLM378873) or [39](#DLM378880) that the employee has opted in; and
+- (b) the employer does not deduct any amount of contributions required to be deducted from an employee's salary or wages; and
+- (c) the employer does not receive a notice under [section 61](#DLM379033) that requires the deduction of contributions for the employee.
+
+(2) The grace periods for the purposes of subsection (1) are—
+
+- (a) the period starting on the day that the employee starts new employment and finishing on the earlier of the day—
+  - (i) that is 1 year after the day that the employee starts new employment:
+  - (ii) that the employee ceases employment:
+- (b) the period starting on the day that is 1 year after the day that the employee starts new employment and finishing on the earliest of—
+  - (i) the day that is before the day on which the employer receives a notice under [section 34(1)](#DLM378873) or [39](#DLM378880) that the employee has opted in:
+  - (ii) the day that is before the day on which the employer receives a notice under [section 61](#DLM379033) that requires the deduction of contributions for the employee:
+  - (iii) the day that the employee ceases employment.
+
+<details><summary>Amendment history</summary>
+
+- Section 101FB: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 727](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401732) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2490310"></a>
+
+#### 101FC De minimis: other contributions and hybrid schemes amount
+
+For a payment of gross salary or wages to an employee, an employer does not have to pay a compulsory employer contribution for the employee, if, in respect of the payment of gross salary or wages, one of the following amounts is equal to or more than the relevant **CEC rate** in [section 101D(4)](#DLM1233474):
+
+- (a) the amount of **other contributions** that meets the requirements of [section 101D(5)(b)](#DLM1233474) divided by the employee's salary or wages (as defined for the relevant registered superannuation scheme):
+- (b) the **hybrid schemes amount** that meets the requirements of [section 101D(6) to (8)](#DLM1233474) divided by the employee's salary or wages (as defined for the relevant registered superannuation scheme).
+
+<details><summary>Amendment history</summary>
+
+- Section 101FC: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 727](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401732) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
 <a id="DLM1233489"></a>
 
 #### 101G Rules: providers
@@ -2381,11 +2449,16 @@ member’s contribution × vesting percentage.
 
 (2) The contribution vests in the member immediately after it is paid to the provider, despite any provision to the contrary.
 
-(3) If a member of a KiwiSaver scheme or complying superannuation fund will be entitled within 2 months to withdraw an amount from the fund or scheme under [clause 4(3)](#DLM379491) of the KiwiSaver scheme rules (which relates to lock-in of funds) or a rule the same as that clause, the provider must send a notice to the Commissioner stating the date on which the member will be entitled to withdraw. The Commissioner may notify the member’s employer of the date, for the purposes of the employer applying this subpart.
+(3) If a member of a KiwiSaver scheme will be entitled within 2 months to withdraw an amount from the fund or scheme under [clause 4(3)](#DLM379491) of the KiwiSaver scheme rules (which relates to lock-in of funds), the provider must send a notice to the Commissioner stating the date on which the member will be entitled to withdraw. The Commissioner may notify the member’s employer of the date, for the purposes of the employer applying this subpart.
+
+(4) If a member of a complying superannuation fund will be entitled within 2 months to withdraw an amount from the fund under a rule the same as [clause 4(3)](#DLM379491) of the KiwiSaver scheme rules, the provider must send a notice to the member's employer stating the date on which the member will be entitled to withdraw.
 
 <details><summary>Amendment history</summary>
 
 - Section 101G: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101G(3): amended, on 6 October 2009, by [section 728(1)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401735) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101G(3): amended, on 6 October 2009, by [section 728(1)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401735) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101G(4): added, on 6 October 2009, by [section 728(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401735) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -3002,7 +3075,7 @@ The trustee of a KiwiSaver scheme or a complying superannuation fund must provid
 
 #### 128A Terms relating to members’ tax credits implied into trust deed
 
-(1) Terms necessary for giving effect to the law relating to the tax credits described in [section KJ 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 are implied into a trust deed that establishes—
+(1) Terms necessary for giving effect to the law relating to the tax credits described in [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 are implied into a trust deed that establishes—
 
 - (a) a KiwiSaver scheme in relation to the KiwiSaver scheme:
 - (b) a complying superannuation fund in relation to the complying superannuation fund.
@@ -3015,10 +3088,11 @@ The trustee of a KiwiSaver scheme or a complying superannuation fund must provid
 <details><summary>Amendment history</summary>
 
 - Section 128A: inserted, on 1 July 2007, by [section 66](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408525) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 128A(1): amended (with effect from 1 July 2007), on 19 December 2007, by [section 73(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107303) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 128A(2): amended (with effect from 1 July 2007), on 19 December 2007, by [section 73(b)(i)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107303) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 128A(2)(a): amended (with effect from 1 July 2007), on 19 December 2007, by [section 73(b)(ii)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107303) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 128A(2)(b): amended (with effect from 1 July 2007), on 19 December 2007, by [section 73(b)(iii)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107303) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 128A(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 729](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 128A(1): amended (with effect on 1 July 2007), on 19 December 2007, by [section 73(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107303) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 128A(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 73(b)(i)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107303) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 128A(2)(a): amended (with effect on 1 July 2007), on 19 December 2007, by [section 73(b)(ii)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107303) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 128A(2)(b): amended (with effect on 1 July 2007), on 19 December 2007, by [section 73(b)(iii)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107303) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -3035,7 +3109,7 @@ The trustee of a KiwiSaver scheme or a complying superannuation fund must provid
 
 <details><summary>Amendment history</summary>
 
-- Section 128B: inserted (with effect from 1 July 2007), on 19 December 2007, by [section 74](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107304) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 128B: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 74](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107304) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -3043,7 +3117,7 @@ The trustee of a KiwiSaver scheme or a complying superannuation fund must provid
 
 #### 128C Terms relating to lump sum payments by complying superannuation funds
 
-(1) Terms necessary for giving effect to paragraph (cc) of the definition of **complying fund rules** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 are implied into a trust deed that establishes a complying superannuation fund in relation to the complying superannuation fund.
+(1) Terms necessary for giving effect to clause 2(c) in [schedule 28](../2007/97-income-tax-act-2007.md#DLM1695106) of the Income Tax Act 2007 are implied into a trust deed that establishes a complying superannuation fund in relation to the complying superannuation fund.
 
 (2) The terms—
 
@@ -3053,6 +3127,7 @@ The trustee of a KiwiSaver scheme or a complying superannuation fund must provid
 <details><summary>Amendment history</summary>
 
 - Section 128C: inserted, on 1 April 2008, by [section 75](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107306) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 128C(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 730](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178978) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -3454,7 +3529,7 @@ On the registration of a KiwiSaver scheme under [section 150](#DLM379170) taking
 <details><summary>Amendment history</summary>
 
 - Section 153(d): amended, on 1 April 2008, by [section 78(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107311) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 153(d): amended (with effect from 1 October 2007), on 19 December 2007, by [section 78(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107311) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 153(d): amended (with effect on 1 October 2007), on 19 December 2007, by [section 78(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107311) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -4435,8 +4510,8 @@ For the avoidance of doubt, the Crown or any other person does not give investme
 
 <details><summary>Amendment history</summary>
 
-- Section 211(1)(b): amended (with effect from 1 July 2007), on 19 December 2007, by [section 90(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107326) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 211(2): amended (with effect from 1 July 2007), on 19 December 2007, by [section 90(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107326) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 211(1)(b): amended (with effect on 1 July 2007), on 19 December 2007, by [section 90(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107326) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 211(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 90(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107326) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -4513,7 +4588,7 @@ For the avoidance of doubt, the Crown or any other person does not give investme
 
 <details><summary>Amendment history</summary>
 
-- Section 215(2)(a): substituted (with effect from 1 July 2007), on 19 December 2007, by [section 92(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107328) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 215(2)(a): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 92(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107328) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 215(3): amended, on 19 December 2007, by [section 92(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107328) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 215(4): amended, on 1 April 2009, by [section 92(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107328) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 215(4)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
@@ -4581,7 +4656,7 @@ For the avoidance of doubt, the Crown or any other person does not give investme
 
 <details><summary>Amendment history</summary>
 
-- Section 219(2): added (with effect from 1 July 2007), on 19 December 2007, by [section 95](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107332) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 219(2): added (with effect on 1 July 2007), on 19 December 2007, by [section 95](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107332) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -4616,9 +4691,9 @@ For the avoidance of doubt, the Crown or any other person does not give investme
 
 <details><summary>Amendment history</summary>
 
-- Section 221(1): amended (with effect from 1 July 2007), on 19 December 2007, by [section 96(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107333) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 221(2): amended (with effect from 1 July 2007), on 19 December 2007, by [section 96(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107333) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 221(3): amended (with effect from 1 July 2007), on 19 December 2007, by [section 96(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107333) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 221(1): amended (with effect on 1 July 2007), on 19 December 2007, by [section 96(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107333) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 221(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 96(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107333) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 221(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 96(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107333) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -4680,7 +4755,7 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 
 #### 226 Crown contribution
 
-(1) The Crown must pay a contribution to the first KiwiSaver scheme of which a person (**A**) is a member.
+(1) The Crown must pay 1 contribution to the first KiwiSaver scheme of which a person (**A**) is a member.
 
 (1A) The contribution must be paid as soon as practicable after the date provided by subsection (1B) or (1C).
 
@@ -4697,16 +4772,18 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 
 (3) The amount of the contribution that must be paid by the Crown is $1,000 or such other amount as may be prescribed by the Governor-General by Order in Council.
 
-(4) A person who ceases being a member of any KiwiSaver scheme and subsequently becomes a member of a KiwiSaver scheme is not entitled to be paid a contribution under this section again.
+(4) If A ceases being a member of the first KiwiSaver scheme of which they are a member because the Commissioner accepts an opt-out notice outside the time limit in [section 16](#DLM378847) or because A's enrolment is invalid, and the amount of the contribution under this section was never paid, then the next KiwiSaver scheme of which A is a member is treated as their first one, for the purposes of this section and entitlement to the contribution.
 
 <details><summary>Amendment history</summary>
 
-- Section 226(1): substituted (with effect from 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(1A): inserted (with effect from 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(1B): inserted (with effect from 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1): amended (with effect on 1 July 2007), on 6 October 2009, by [section 731(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401736) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 226(1A): inserted (with effect on 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1B): inserted (with effect on 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(1C): inserted, on 19 December 2007, by [section 98(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(2): amended (with effect from 1 July 2007), on 19 December 2007, by [section 98(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 98(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(2B): inserted, on 19 December 2007, by [section 98(4)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(4): substituted (with effect on 1 July 2007), on 6 October 2009, by [section 731(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401736) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -4782,9 +4859,10 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (f) after the total amount secured by the mortgage is paid, ongoing contributions are not diverted from the person’s KiwiSaver scheme and complying superannuation funds:
 - (g) if the person chooses to cease the mortgage diversion facility before the amounts secured by the mortgage are fully paid, the contributions are redirected towards retirement savings:
 - (h) the provider, and not the Commissioner, is responsible for paying the amount diverted under the mortgage diversion facility:
-- (i) the amount diverted from a person’s KiwiSaver scheme and complying superannuation funds is a fixed dollar amount, and is capped at not more than the total of—
+- (i) the amount diverted from a person’s KiwiSaver scheme and complying superannuation funds is capped at not more than the total of—
   - (i) half of the total contributions deducted for or contributed by the person, received by their KiwiSaver scheme provider; and
   - (ii) half of the person’s contributions to their complying superannuation funds, but limited to 4% of their annual gross base salary or wages for each complying superannuation fund:
+- (ia) an amount may not be diverted if it was received by the relevant provider before the provider has received from the person a request to divert amounts under the mortgage diversion facility:
 - (j) employer contributions may not be diverted:
 - (k) the facility is available for new mortgages and existing mortgages.
 
@@ -4810,6 +4888,8 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - Section 229(3)(eb): inserted, on 1 June 2009, by [section 5](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095416) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
 - Section 229(2)(f): amended, on 19 December 2007, by [section 99(6)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107336) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 229(2)(i): substituted, on 19 December 2007, by [section 99(7)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107336) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(2)(i): amended (with effect on 1 July 2008), on 6 October 2009, by [section 732(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178979) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 229(2)(ia): inserted (with effect on 1 July 2008), on 6 October 2009, by [section 732(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178979) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -5041,11 +5121,10 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
 #### 8 Withdrawal for purpose of purchase of first home
 
-(1) This clause applies to a member if,—
+(1) This clause applies to a member if the member has not made a withdrawal under this clause before (whether or not from the member's current KiwiSaver scheme or from a KiwiSaver scheme to which the person previously belonged) and,––
 
-- (a) in the case of a member in respect of whom the Commissioner has received contributions, at least 3 years have expired after the Commissioner received the first contribution in respect of the person (whether or not a contribution in relation to the scheme of which the member is currently a member); and
-- (b) in the case of any other member, the person has been a member of 1 or more KiwiSaver schemes for a period of 3 years or more; and
-- (c) in the case of any member, the member has not made a withdrawal under this clause before (whether or not from the member’s current KiwiSaver scheme or from a KiwiSaver scheme to which the person previously belonged).
+- (a) at least 3 years have expired after the Commissioner received the first contribution in respect of the person (whether or not a contribution in relation to the scheme of which the member is currently a member); or
+- (b) the person has been a member of 1 or more KiwiSaver schemes for a period of 3 years or more.
 
 (2) Every amount of contribution that is deducted from salary or wages under this Act is treated, for the purpose of subclause (1)(a), as received by the Commissioner on the 15th day of the month in which the deduction is made.
 
@@ -5082,15 +5161,25 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 8(1): substituted, on 6 October 2009, by [section 733(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 1 clause 8(8): amended, on 1 April 2008, by [section 102(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
 <a id="DLM379700"></a>
 
-#### 9 Withdrawal by member’s personal representative
+#### 9 Withdrawal on death
 
-If a member dies, the trustees must, on application by the member’s personal representative, pay to that person an amount that is equal to the value of the member’s accumulation at the date on which the application is accepted as part of the member’s estate.
+If a member dies, the trustees must,––
+
+- (a) on application by the member's personal representative, pay to that person an amount that is equal to the value of the member's accumulation at the date on which the application is accepted as part of the member's estate; or
+- (b) if the requirements of [section 65](../1969/52-administration-act-1969.md#DLM393030) of the Administration Act 1969 are met, pay to the relevant person any sum authorised by that section, subject to that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: substituted (with effect on 1 July 2007), on 6 October 2009, by [section 733(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM379701"></a>
 
@@ -5165,7 +5254,7 @@ If a member dies, the trustees must, on application by the member’s personal r
 
 #### 14 Withdrawal or transfer to foreign scheme in cases of permanent emigration
 
-(1) A member may, on application to the trustees, and no earlier than 1 year after the member’s permanent emigration from New Zealand, withdraw an amount equal to the value of the member’s accumulation less the amount of the Crown contribution arising from a tax credit under [section KJ 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) on the date of withdrawal.
+(1) A member may, on application to the trustees, and no earlier than 1 year after the member’s permanent emigration from New Zealand, withdraw an amount equal to the value of the member’s accumulation less the amount of the Crown contribution arising from a tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) on the date of withdrawal.
 
 (2) A member may, on application to the trustees, at any time after the member’s permanent emigration from New Zealand, have the trustees transfer the member’s accumulation less the amount of Crown contribution arising from a tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) to a foreign superannuation scheme authorised for that purpose under regulations made under [section 228](#DLM379479).
 
@@ -5180,9 +5269,10 @@ If a member dies, the trustees must, on application by the member’s personal r
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 14(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 733(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 1 clause 14(1): amended, on 1 July 2007, by section [69(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408530) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Schedule 1 clause 14(2): amended, on 1 April 2008, by [section 102(9)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Schedule 1 clause 14(2): amended (with effect from 1 July 2007), on 19 December 2007, by [section 102(8)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Schedule 1 clause 14(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 102(8)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -5206,14 +5296,18 @@ A employee member may, at any time, take a contributions holiday in accordance w
 
 #### 17 Crown contributions: tax credits
 
-Despite [rules 4 to 14](#DLM379491), the amount of the Crown contribution arising from a tax credit under [section KJ 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) may not be withdrawn—
+Despite [rules 4 to 14](#DLM379491), the amount of the Crown contribution arising from a tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) may not be withdrawn—
 
-- (a) before the member gives the fund provider (as that term is defined in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) a statutory declaration stating the periods for which the person has their principal place of residence in New Zealand; and
-- (b) to the extent to which the fund provider has notice that their claim for a tax credit is wrong, because the number of included days under [section KJ 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 is wrong.
+- (a) before the member, the personal representative, or the relevant person under [section 65](../1969/52-administration-act-1969.md#DLM393030) of the Administration Act 1969 (as the case may be) gives the **fund provider** (as defined in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)) a statutory declaration stating, to the best of their knowledge, the periods for which the member has their principal place of residence in New Zealand; and
+- (b) to the extent to which the fund provider has notice that their claim for a tax credit is wrong, because they have got the time for which the member meets the requirements of [section MK 2](../2007/97-income-tax-act-2007.md#DLM1518602) of the Income Tax Act 2007 wrong.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 17: added, on 1 July 2007, by [section 69(3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408530) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Schedule 1 clause 17: amended (with effect on 1 April 2008), on 6 October 2009, by [section 733(5)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 1 clause 17(a): substituted (with effect on 1 July 2007), on 6 October 2009, by [section 733(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 1 clause 17(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 733(5)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 1 clause 17(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 733(5)(c)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -5376,7 +5470,7 @@ Despite [rules 4 to 14](#DLM379491), the amount of the Crown contribution arisin
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 6 October 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -5416,6 +5510,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [Part 4](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967)
 
 Taxation (Budget Tax Measures) Act 2009 (2009 No 14): [sections 5–6](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095416)
 
