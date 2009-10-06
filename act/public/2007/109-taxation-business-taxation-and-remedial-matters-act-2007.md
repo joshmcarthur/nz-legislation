@@ -9,9 +9,9 @@ assent: "2007-12-19"
 
 # Taxation (Business Taxation and Remedial Matters) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/109/en/2008-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/109/en/2009-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2008
+**Version as at:** 6 October 2009
 
 **Assent:** 19 December 2007
 
@@ -5937,9 +5937,15 @@ In section ME 1(2)(i), “section 24” is replaced by “section 266”.
 > - (b) is not an amount of debit balance in respect of which the election is made:
 > - (c) does not relate to the election.
 
-(2) Subsection [(1)](#DLM1172295) applies for a person for the 2005–06 and later income years, unless the person has, for the relevant income year, taken a tax position in a return of income furnished to the Commissioner before 17 May 2007 that ignores the existence of subsection [(1)](#DLM1172295).
+(2) Subsection [(1)](#DLM1172295) applies for a person for the 1997–98 and later income years, unless the person has, for the relevant income year, taken a tax position in a return of income furnished to the Commissioner before 17 May 2007 that ignores the existence of subsection [(1)](#DLM1172295).
 
 (3) If subsection [(1)](#DLM1172295) does not apply to a person for an income year because of subsection [(2)](#DLM1172295), the person may treat subsection [(1)](#DLM1172295) as not existing.
+
+<details><summary>Amendment history</summary>
+
+- Section 287(2): amended (with effect on 1 April 1997), on 6 October 2009, by [section 860](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401900) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1172297"></a>
 
@@ -12253,13 +12259,15 @@ In the Income Tax Act 2007, the reference to the title of schedule 1 “Basic ta
 
 ### 1 General
 
-This is an eprint of the Taxation (Business Taxation and Remedial Matters) Act 2007. It incorporates all the amendments to the Act as at 15 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 25 February 2008. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Taxation (Business Taxation and Remedial Matters) Act 2007. It incorporates all the amendments to the Act as at 6 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 25 February 2008. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 860](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401900)
 
 Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [section 28](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764967)
 
