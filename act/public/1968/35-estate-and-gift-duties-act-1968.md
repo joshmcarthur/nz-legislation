@@ -9,9 +9,9 @@ assent: "1968-11-25"
 
 # Estate and Gift Duties Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2009-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 6 October 2009
 
 **Assent:** 25 November 1968
 
@@ -87,8 +87,6 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 - Deceased serviceman: this definition was repealed, as from 24 May 1999, by section [4](../1999/64-estate-duty-repeal-act-1999.md#DLM30079) Estate Duty Repeal Act 1999 (1999 No 64). *See* section [14](../1999/64-estate-duty-repeal-act-1999.md#DLM30503) of that Act as to the repealed provisions of section [2](#DLM385598), Parts [1 to 3](#DLM386332), and Schedule [1](#DLM387467) of this Act continuing to apply to the estate of any person who died before 17 December 1992.
 
 </details>
-
-**Dutiable gift** means a dutiable gift within the meaning of section [63](#DLM386776) of this Act
 
 **Emergency force**
 
@@ -282,6 +280,21 @@ and includes a body corporate and, unless the context otherwise requires, the ad
 
 </details>
 
+**dutiable gift** means a dutiable gift within the meaning of section [63](#DLM386776) of this Act
+
+**general power of appointment** includes—
+
+- (a) any power or authority created on or before the 31st day of March 1967 that—
+  - (i) is conferred by the will of any person dying on or before that date, or is conferred by any settlement *inter vivos* executed on or before that date, or is created in any other manner on or before that date; and
+  - (ii) enables, or would enable if the holder were of full capacity, the holder of the power or authority to appoint or dispose of any property, or to charge any sum of money upon any property, as the holder thinks fit for the holder's own benefit; and
+  - (iii) is exercisable by instrument *inter vivos* or by will; and
+  - (iv) is not a power or authority exercisable by a person in a fiduciary capacity under a disposition not made by the person, or exercisable by a mortgagee:
+- (b) any power or authority created on or after the 1st day of April 1967 that—
+  - (i) is conferred by the will of any person dying on or after that date, or is conferred by any settlement *inter vivos* executed on or after that date, or is created in any other manner on or after that date; and
+  - (ii) enables, or would enable if the holder were of full capacity, the holder of the power or authority to obtain or appoint or dispose of any property, or to charge any sum of money upon any property, as the holder thinks fit for the holder's own benefit; and
+  - (iii) is exercisable orally or by instrument *inter vivos* or by will or otherwise; and
+  - (iv) is not a power or authority exercisable by a person in a fiduciary capacity under a disposition not made by the person, or exercisable by a mortgagee
+
 **Final balance**
 
 <details><summary>Amendment history</summary>
@@ -362,6 +375,7 @@ Provided that where the consideration in money or money's worth is inadequate, t
 
 <details><summary>Amendment history</summary>
 
+- Section 2(2) **general power of appointment**: inserted, on 6 October 2009, by [section 857](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179050) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (3)(b) was amended, as from 26 April 2005, by section [3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) Estate and Gift Duties Amendment Act 2005 (2005 No 8) by substituting “marriage or civil union” for “marriage”.
 - Subsection (3)(b) was amended, as from 26 April 2005, by section [3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) Estate and Gift Duties Amendment Act 2005 (2005 No 8) by substituting “in a marriage or civil union with the other or with” for “married to the other or to”.
 - Subsection (3)(b) was amended, as from 1 April 2007, by section [3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) Estate and Gift Duties Amendment Act 2005 (2005 No 8) by substituting “, civil union or de facto relationship” for “or civil union” in both places it occurs.
@@ -3073,13 +3087,17 @@ Section [100](#DLM387465)
 
 ### 1 General
 
-This is an eprint of the Estate and Gift Duties Act 1968. It incorporates all the amendments to the Estate and Gift Duties Act 1968 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Estate and Gift Duties Act 1968. It incorporates all the amendments to the Act as at 6 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 857](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179050)
 
 Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [section 57](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328111)
 
