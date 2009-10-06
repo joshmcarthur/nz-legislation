@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2009-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2009
+**Version as at:** 6 October 2009
 
 **Assent:** 3 December 1985
 
@@ -198,11 +198,7 @@ but does not include—
 
 **Dwelling** means any building, premises, structure, or other place, or any part thereof, used predominantly as a place of residence or abode of any individual, together with any appurtenances belonging thereto and enjoyed with it; but does not include a commercial dwelling
 
-**emissions unit** means—
-
-- (a) a New Zealand unit:
-- (b) a Kyoto unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002:
-- (c) an approved overseas unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
+**emissions unit** means a unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
 
 **Exempt supply** means a supply that is exempt from tax pursuant to section [14](#DLM83078) of this Act
 
@@ -317,6 +313,8 @@ Provided that nothing in this definition shall apply to any insurance specified 
 
 </details>
 
+**loyalty programme** means a consumer incentive scheme under which a customer can obtain loyalty points that are redeemable for goods or services
+
 **Member** includes a partner, a joint venturer, a trustee, or a member of an unincorporated body
 
 <details><summary>Amendment history</summary>
@@ -352,9 +350,7 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 </details>
 
-**New Zealand** means New Zealand as defined in section YA 1 of the Income Tax Act 2007
-
-**New Zealand unit** means a New Zealand unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
+**New Zealand** means New Zealand as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **Non-profit body** means any society, association, or organisation, whether incorporated or not,—
 
@@ -419,14 +415,7 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **provisional tax** means provisional tax as defined in section YA 1 of the Income Tax Act 2007
 
-**Public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
-
-<details><summary>Amendment history</summary>
-
-- Public authority: this definition was amended, as from 1 July 1991, by section 2(3) Goods and Services Tax Amendment Act 1991 (1991 No 11) by inserting the words “; and includes officers of Parliament”.
-- Public authority: this definition was amended, as from 10 April 1995, by section 2(2)(a) Goods and Services Tax Amendment Act 1995 (1995 No 22) by substituting the words “Crown entities, State enterprises” for the words “corporations, agencies”.
-
-</details>
+**Public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament, the Parliamentary Service, and the Office of the Clerk of the House of Representatives; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
 
 **Recipient**, in relation to any supply of goods and services, means the person receiving the supply
 
@@ -624,6 +613,7 @@ where—
 
 - Section 2(1) **balance date**: substituted, on 1 October 2007, by [section 283(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) **company**: amended, on 1 April 2008, by [section 30](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185187) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section 2(1) **emissions unit**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 704(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) **emissions unit**: inserted, on 1 January 2009, by [section 78](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585524) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - hire purchase agreement: this definition was inserted, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
 - Section 2(1) **hire purchase agreement**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -631,12 +621,18 @@ where—
 - hire purchase agreement: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “paragraph (g)” for the words “paragraph (b)(iii)”.
 - Section 2(1) **income year**: inserted, on 1 October 2007, by [section 283(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) **income year**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **loyalty programme**: inserted, on 6 October 2009, by [section 704(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 4).
 - Section 2(1) **New Zealand**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - New Zealand: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - New Zealand: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
+- Section 2(1) **New Zealand unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 704(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) **New Zealand unit**: inserted, on 1 January 2009, by [section 78](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585524) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 2(1) **provisional tax**: inserted, on 1 October 2007, by [section 283(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) **provisional tax**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **public authority**: amended (with effect on 1 August 1988), on 6 October 2009, by [section 704(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 2(1) **public authority**: amended (with effect on 1 October 1986), on 6 October 2009, by [section 704(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Public authority: this definition was amended, as from 1 July 1991, by section 2(3) Goods and Services Tax Amendment Act 1991 (1991 No 11) by inserting the words “; and includes officers of Parliament”.
+- Public authority: this definition was amended, as from 10 April 1995, by section 2(2)(a) Goods and Services Tax Amendment Act 1995 (1995 No 22) by substituting the words “Crown entities, State enterprises” for the words “corporations, agencies”.
 - Section 2(1) **resident**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Resident: the proviso was substituted, as from 3 December 1985, by section 2(6) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “sections OE 1 and OE 2(1) of the Income Tax Act 1994” for the words “section 241 of the Income Tax Act 1976”.
@@ -1077,7 +1073,7 @@ Provided that this subsection shall not apply in respect of any payment received
 
 the amount recovered is deemed to be consideration received for a supply of services performed in the course of that insurer's taxable activity, and a supply of services is deemed to be performed on the day of the insurer's receipt of the amount.
 
-(14) If a supply is charged with tax under section [8](#DLM82299), but section [11](#DLM82734), [11A](#DLM83012), [11AB](#DLM83035) or [11B](#DLM83039) requires part of the supply to be charged at the rate of 0%, that part of the supply is treated as being a separate supply.
+(14) If a supply is charged with a tax under [section 8](#DLM82299), but [section 11](#DLM82734), [11A](#DLM83012), [11AB](#DLM83035), [11B](#DLM83039), or [11C](#DLM2457234) requires part of the supply to be charged at the rate of 0%, that part of the supply is treated as being a separate supply.
 
 (14B) If part of a supply of an equity security or participatory security is the supply of a right to receive supplies of goods and services that are not exempt supplies, the supply of the right is treated as being a supply of goods and services made for a consideration.
 
@@ -1202,8 +1198,7 @@ will, for the avoidance of doubt but subject to subsections [(17)](#DLM81877), [
 - Subsection (13A) was substituted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118).
 - Subsection (13B) was inserted by section [52(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407441) Taxation (Remedial Provisions) Act 1996 (1996 No 159) with application to supplies made as from 1 October 1986. *See* section [52(2)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407441) and (3) of that Act as to its application.
 - Subsection (13B)(b) was substituted by section [86(8)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsection (14) was substituted by section [86(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by omitting the word “indemnity”, with application as from 10 October 2000.
-- Subsection (14) was amended, as from 1 July 2003, by section [153](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187114) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the expression “, 11AB” after the expression “11A”.
+- Section 5(14): substituted, on 6 October 2009, by [section 705](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401706) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (14B) was inserted, as from 3 April 2006, by section [285(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370722) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for supplies of financial services made as from 3 April 2006.
 - Subsections (15) and (16) were inserted by section [3(1)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371275) Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75). *See* section [3(2)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371275) of that Act as to the application of this amendment to any supplies made as from 11 August 1995, and section [3(3)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371275) of that Act as to the application of this amendment with respect to a supply made to a registered person under an unconditional contract entered into before the 11th day of August 1995.
 - Subsection (17) was amended by section [86(10)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “section 21F” for the words “section 21(5) of this Act”, with application as from 10 October 2000.
@@ -1216,11 +1211,12 @@ will, for the avoidance of doubt but subject to subsections [(17)](#DLM81877), [
 
 #### 5B Supply of certain imported services
 
-For the purpose of the definition of output tax and sections [8(1)](#DLM82299), [15](#DLM83096), [15A](#DLM83408), [19A](#DLM83449), [20(4)](#DLM83479), [20B](#DLM83876), [25AA](#DLM84314), [51](#DLM84824), [52](#DLM84836), [57](#DLM84893), [75](#DLM85281), [76(6)](#DLM85289), [78B](#DLM85512), [78BA](#DLM85527) and [78C](#DLM85529), a supply of services that is treated by section [8(4B)](#DLM82299) as being made in New Zealand is treated as being made by the recipient of the supply in the course or furtherance of a taxable activity carried on by the recipient.
+For the purpose of the definition of output tax and sections [8(1)](#DLM82299), [15A to 15E](#DLM83408), [19A](#DLM83449), [20(4)](#DLM83479), [20B](#DLM83876), [25AA](#DLM84314), [51](#DLM84824), [52](#DLM84836), [57](#DLM84893), [75](#DLM85281), [76(6)](#DLM85289), [78B](#DLM85512), [78BA](#DLM85527) and [78C](#DLM85529), a supply of services that is treated by section [8(4B)](#DLM82299) as being made in New Zealand is treated as being made by the recipient of the supply in the course or furtherance of a taxable activity carried on by the recipient.
 
 <details><summary>Amendment history</summary>
 
 - Section 5B was inserted, as from 1 January 2005, by section [145](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232931) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
+- Section 5B: amended (with effect on 1 April 2007), on 6 October 2009, by [section 706](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178965) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1407,6 +1403,13 @@ This Act shall bind the Crown.
 - (b) the date on which payment is required by the instalment notice:
 - (c) the date on which payment is received
 
+(9) Despite subsection (1), an operator of a loyalty programme who meets the requirements of [section 11C](#DLM2457234) may treat a supply of services in a loyalty transaction as taking place at the time at which the loyalty points are redeemed for reward. But this subsection does not apply to a token, stamp, or voucher to which [section 5(11D) to (11H)](#DLM81877) applies.
+
+(10) For the purposes of subsection (9), in a case where the operator is not resident in New Zealand but the supply of services is treated under [section 8(4B)](#DLM82299) as made in New Zealand, the purchaser referred to in [section 11C](#DLM2457234) may treat the supply as taking place at the time at which the loyalty points are redeemed for reward if—
+
+- (a) the operator meets the first and second requirements set out in [section 11C](#DLM2457234); and
+- (b) the purchaser meets the third requirement imposed on the operator under [section 11C](#DLM2457234).
+
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 24 March 1988, by section 6(1) Goods and Services Tax Amendment Act 1988 (1988 No 7) by inserting the words “or the recipient”.
@@ -1430,6 +1433,8 @@ This Act shall bind the Crown.
 - Subsection (7) was inserted, as from 1 July 1989, by section [86](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44).
 - Subsection (7) was amended, as from 10 April 1995, by section 4 Goods and Services Tax Amendment Act 1995 (1995 No 22) by omitting the words “paragraph (b) of”.
 - Subsection (8) was inserted by section [88(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70882) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
+- Section 9(9): added, on 6 October 2009, by [section 707](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401707) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 9(10): added, on 6 October 2009, by [section 707](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401707) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -1485,7 +1490,7 @@ This Act shall bind the Crown.
 
 (3E) The value of a supply of services that is treated by section [8(4B)](#DLM82299) as being made in New Zealand is the amount that, before the addition of the tax charged, is equal to the amount of the consideration for the supply.
 
-(4) Where any supply of goods is a supply which would, but for section [11(3)](#DLM82734), be charged with tax at the rate of zero percent, the consideration in money for that supply shall be deemed to be an amount equal to the purchase price of those goods to the supplier:
+(4) Where any supply of goods is a supply which would, but for section [11(3)](#DLM82734) or (3C), be charged with tax at the rate of zero percent, the consideration in money for that supply shall be deemed to be an amount equal to the purchase price of those goods to the supplier:
 
 Provided that in any case where the deduction of input tax referred to in that proviso has been made by any other person (where that supplier and that other person are associated persons), the consideration in money for that supply shall be deemed to be an amount equal to the purchase price of those goods to that other person:
 
@@ -1601,6 +1606,7 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Section 10(3D)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3D)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was substituted, as from 3 December 1985, by section 8(4) Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 10(4): amended, on 6 October 2009, by [section 708](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401708) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (4) was amended by section [89(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section 11(3)” for the words “the proviso to section 11(1) of this Act”, with application as from 10 October 2000.
 - Subsection (4) first proviso was amended, as from 1 April 1993, by section 4 Goods and Services Tax Amendment Act 1993 (1993 No 10) by omitting the words “the greater of the purchase price of those goods to that supplier and the”.
 - Subsection (5) was amended, as from 3 December 1985, by section 8(5)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words “any taxable supply of goods and services is made” for the words “goods and services are supplied”
@@ -1732,6 +1738,20 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - (a) the registered person, or another person associated with the registered person, has deducted, under section [20(3)](#DLM83479), input tax as defined in section [3A(1)(c)](#DLM81865) in respect of the goods; or
 - (b) the goods have been or will be reimported into New Zealand by the supplier.
 
+(3B) Subsection (3)(a) does not apply to a supply of goods if the recipient gives the registered person at or before the time of the supply an undertaking in writing that neither the recipient nor an associated person will cause the goods to be reimported into New Zealand in a condition that is substantially the same as the condition the goods were in when the supply was charged with tax under subsection (1)(a) to (1)(l).
+
+(3C) Despite subsection (3B), a registered person is treated as having supplied goods in the course or furtherance of a taxable activity and must be charged with tax at the rate specified in [section 8](#DLM82299) if—
+
+- (a) the supply of the goods by the registered person was charged with tax under subsection (1)(a) to (l); and
+- (b) the goods are imported into New Zealand; and
+- (c) the goods are reacquired by the registered person in substantially the same condition as the condition the goods were in when the supply was charged with tax under subsection (1)(a) to (l); and
+- (d) the registered person deducted under [section 20(3)](#DLM83479) input tax as defined in [section 3A(1)(c)](#DLM81865) in relation to the original supply of the goods under subsection (1)(a) to (l).
+
+(3D) Subsection (3C)—
+
+- (a) applies at the time the goods are reacquired by the registered person:
+- (b) does not apply if tax is paid under [section 12](#DLM83048) on the importation of the goods into New Zealand.
+
 (4) If subsection (1)(d), (e), or (eb) applies and the person required to export the goods does not do so within 28 days beginning on the day of the time of supply or a longer period that the Commissioner has allowed under subsection [(5)](#DLM82734), the supply of the goods must be charged with tax at the rate specified in section [8](#DLM82299) despite subsection (1)(d), (e), and (eb) but subject to subsection [(1)(a)](#DLM82734), [(1)(b)](#DLM82734) and subsection [(5)](#DLM82734).
 
 (5) The Commissioner may extend the 28-day period before a supply of goods is charged with tax at the rate specified in section [8](#DLM82299) if the Commissioner has determined, after the supplier has applied in writing, that—
@@ -1827,6 +1847,9 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Subsections (2A) and (2B) were inserted by section [80(2)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39203) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 20 May 1999.
 - Subsection (3) was inserted, as from 3 December 1985, by section 9(9) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (3) was repealed, as from 1 October 1989, by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75).
+- Section 11(3B): inserted, on 6 October 2009, by [section 709](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 11(3C): inserted, on 6 October 2009, by [section 709](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 11(3D): inserted, on 6 October 2009, by [section 709](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsections (4) and (5) were inserted, as from 3 December 1985, by section 9(10) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 11 was substituted, by section [90(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70886) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
 - Section 11(1)(eb): inserted (with effect from 17 May 2007), on 19 December 2007, by [section 273(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -1902,10 +1925,13 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
     - (A) a 12-month period that includes the taxable period; or
     - (B) a period acceptable to the Commissioner; and
   - (ii) not less than 75% of the total value of the supplies referred to in subparagraph [(i)](#DLM83012) consists of taxable supplies that are not charged with tax at the rate of 0% under this paragraph or under paragraph (q); or
-- (s) the services are a New Zealand unit, and the supply is the transfer of the emissions unit under [section 64](../2002/40-climate-change-response-act-2002.md#DLM1662494) of the Climate Change Response Act 2002 or under Part 4, [subpart 2](../2002/40-climate-change-response-act-2002.md#DLM1662498) of that Act; or
+- (s) the services are an emissions unit and the supply is the transfer of the emissions unit under—
+  - (i) [section 64](../2002/40-climate-change-response-act-2002.md#DLM1662494) of the Climate Change Response Act 2002:
+  - (ii) Part 4, [subpart 2](../2002/40-climate-change-response-act-2002.md#DLM1662498) of that Act:
+  - (iii) a covenant entered under the [Forests (Permanent Forest Sink) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md); or
 - (t) the services are an emissions unit, and the supply is the surrender of the emissions unit under [section 63](../2002/40-climate-change-response-act-2002.md#DLM1662493) of the Climate Change Response Act 2002; or
 - (u) the services are supplied as consideration for a supply that is chargeable at the rate of 0% under paragraph (s) or (t); or
-- (v) the services are an emissions unit, and the supply is the sale or other disposal of the emissions unit.
+- (v) the services are an emissions unit and the supply is a sale or other disposal of the emissions unit, other than a transfer of the emissions unit from the Crown without payment of a price.
 
 (1B) Subsection [(1)(j)](#DLM83012) does not apply to a supply of services that is treated by section [8(4B)](#DLM82299) as being made in New Zealand unless the nature of the services is such that the services can be physically received at no time and place other than the time and place at which the services are physically performed.
 
@@ -1944,9 +1970,10 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Section 11A(1)(r): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(r) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Section 11A(1)(r)(ii): amended, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 11A(1)(s): added, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(s): substituted, on 6 October 2009, by [section 710(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(t): added, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11A(1)(u): added, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(v): substituted, on 6 October 2009, by [section 710(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(v): added, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Subsection (1B) was inserted, as from 1 January 2005 by section [149(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
 - Subsection (1B) was substituted, as from 1 January 2005, by section [145(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326442) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -2010,6 +2037,37 @@ A supply of services that is chargeable with tax under section [8](#DLM82299) mu
 - Subsections (1B) and (1C) were inserted by section [151(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232938) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application to contributions that are made as from 25 November 2003.
 - Section 11B(1D): inserted, on 17 September 2008, by [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
 - Section 11B(1E): inserted, on 17 September 2008, by [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
+
+</details>
+
+<a id="DLM2457234"></a>
+
+#### 11C Treatment of supplies by operators of loyalty programmes
+
+(1) This section applies when an operator of a loyalty programme makes a supply of services by entering into an arrangement (a **loyalty transaction**) with another person (the **purchaser**) through which the operator receives consideration for providing loyalty points to a third person as directed by the purchaser.
+
+(2) The operator may defer the time of the supply of the services under [section 9(9)](#DLM82419) to the time at which loyalty points are redeemed for reward if they meet the requirements of subsections (3) to (5).
+
+(3) The first requirement is that 25% or more of the operator's taxable supplies must be zero-rated supplies of goods or services. The 25% threshold—
+
+- (a) may be met by including the taxable activity of an associated person:
+- (b) must be met for the 12-month period that ends with the month in which the supply of services under the loyalty transaction is made, and the operator must have reasonable grounds for believing the threshold will be met for the 12-month period that begins with the month in which that supply of services is made.
+
+(4) The second requirement is that —
+
+- (a) the operator or an associated person must make supplies of goods or services in a business activity (the **main business activity**) that is an activity other than a business of operating a loyalty programme; and
+- (b) the loyalty points supplied by the operator must only be able to be redeemed for reward as part of the main business activity.
+
+(5) The third requirement is that when the loyalty points are redeemed, the operator must be able to identify whether—
+
+- (a) tax under [section 8](#DLM82299) has been imposed on the supply of the loyalty points:
+- (b) the time of supply has been deferred under [section 9(9)](#DLM82419).
+
+(6) If the operator has a partner in an associated loyalty programme, the second requirement is still treated as met if, in addition to those requirements, loyalty points supplied by the operator are able to be redeemed for reward by the partner.
+
+<details><summary>Amendment history</summary>
+
+- Section 11C: inserted, on 6 October 2009, by [section 711](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401711) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -3252,7 +3310,7 @@ Despite section [21(1)](#DLM83898), a registered person is not treated as supply
   - (i) the date on which the person furnishes a return of income under section [37](../1994/166-tax-administration-act-1994.md#DLM351161) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) for the tax year for which the deduction is allowed; and
   - (ii) the date by which the person must furnish a return of income under section [37](../1994/166-tax-administration-act-1994.md#DLM351161) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) for the tax year for which the deduction is allowed.
 
-(5) For the purpose of subsection [(4)](#DLM83958), expenditure does not include an entertainment allowance to an employee or a reimbursing payment that is exempt income under section CW 17 or CW 18 of the Income Tax Act 2007.
+(5) For the purpose of subsection [(4)](#DLM83958), expenditure does not include an entertainment allowance to an employee or a reimbursing payment that is exempt income under [section CW 17](../2007/97-income-tax-act-2007.md#DLM1513183), CW 17B, CW 17C, or [CW 18](../2007/97-income-tax-act-2007.md#DLM1513185) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
@@ -3263,6 +3321,7 @@ Despite section [21(1)](#DLM83898), a registered person is not treated as supply
 - Subsection (3) was substituted by section [68(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86471) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to fringe benefits provided or granted: (a) as from 1 January 2002, for an employer who pays fringe benefit tax on a quarterly basis; and (b) as from 1 April 2001, for an employer who pays fringe benefit tax on an annual basis; and (c) as from the 2000-01 income year, for an employer who pays fringe benefit tax on an income year basis.
 - Subsection (4) was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 - Section 21I(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 21I(5): amended (with effect on 1 April 2005), on 6 October 2009, by [section 712](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178966) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 21I(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section CW 13 or CW 14 of the Income Tax Act 2004” for the words “section CB 12 of the Income Tax Act 1994”.
 
@@ -6013,13 +6072,17 @@ This Act is the Climate Change Response (Emissions Trading) Amendment Act 2008.
 
 ### 1 General
 
-This is an eprint of the Goods and Services Tax Act 1985. It incorporates all the amendments to the Act as at 1 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Goods and Services Tax Act 1985. It incorporates all the amendments to the Act as at 6 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 704–713](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698)
 
 Taxation (Business Tax Measures) Act 2009 (2009 No 5): [sections 25–27](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825921)
 
