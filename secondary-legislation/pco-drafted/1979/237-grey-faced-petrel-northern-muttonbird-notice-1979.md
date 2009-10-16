@@ -2,6 +2,7 @@
 title: "Grey-faced Petrel (Northern Muttonbird) Notice 1979"
 work: "secondary-legislation/pco-drafted/1979/237"
 number: "SR 1979/237"
+made: "1979-11-05"
 gazetted: "1979-11-08"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1979-11-08"
 
 # Grey-faced Petrel (Northern Muttonbird) Notice 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/237-grey-faced-petrel-northern-muttonbird-notice-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/237-grey-faced-petrel-northern-muttonbird-notice-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/237-grey-faced-petrel-northern-muttonbird-notice-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/237/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/237-grey-faced-petrel-northern-muttonbird-notice-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/237-grey-faced-petrel-northern-muttonbird-notice-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/237-grey-faced-petrel-northern-muttonbird-notice-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/237/en/2009-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 October 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered in the Department of Internal Affairs.
 
@@ -70,9 +77,16 @@ Each Committee may exercise any powers conferred on it by this notice only in re
 - (c) Mokohinau Islands:
 - (d) Aldermen Islands:
 - (e) Rabbit and Penguin Islands (Slipper Group):
+- (ea) Moutohorā (also known as Whale Island):
 - (f) Motunau or Plate Island.
 
 (2) Notwithstanding subclause [(1)](#DLM67704) of this clause, no permits may be issued in respect of Motukawanui Island (Cavalli Islands Group) for any birding season after the 1980 birding season.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(1)(ea): inserted, on 16 October 2009, by [clause 4](../2009/305-grey-faced-petrel-northern-muttonbird-amendment-notice-2009.md#DLM2432818) of the Grey-Faced Petrel (Northern Muttonbird) Amendment Notice 2009 (SR 2009/305).
+
+</details>
 
 <a id="DLM67705"></a>
 
@@ -155,7 +169,14 @@ Cl [4](#DLM67702)
 | Aotea (Great Barrier) Maori Committee | Mokohinau. |
 | Commissioner of Crown Lands for North Auckland Land District and Trustees for the Aldermen Islands | Aldermen |
 | Rawhiti Maori Executive | Rabbit and Penguin (Slipper Group) |
+| Te Tapatoru ā Toi | Moutohorā (also known as Whale) |
 | Pukehina Maori Committee | Motunau or Plate. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Te Tapatoru ā Toi: inserted, on 16 October 2009, by [clause 5](../2009/305-grey-faced-petrel-northern-muttonbird-amendment-notice-2009.md#DLM2432806) of the Grey-Faced Petrel (Northern Muttonbird) Amendment Notice 2009 (SR 2009/305).
+
+</details>
 
 <a id="DLM67715"></a>
 
@@ -165,16 +186,22 @@ Cl [5](#DLM67703)
 
 ![Image](237-grey-faced-petrel-northern-muttonbird-notice-1979/reg_nzl_pub.1979_237_end_sch.second_frm.168_gph.169_v1.jpg) Northern Muttonbird Season 19.... PERMIT TO BE CARRIED ON PERSON Name Island Permit to hunt or kill young of the grey-faced petrel (or northern muttonbird, oi, kuia, or titi) under the Wildlife Act 1953 and the Grey-Faced Petrel (Northern Muttonbird) Notice 1979. The holder of this permit...................... Surname ................................... Christian names of....No .... Street .................................................... Town ..........................Calling or Occupation is hereby authorised to hunt or kill on Name Island between the second Saturday of November 19.. and the 7th day of December 19.. (both days inclusive) young of the grey-faced petrel before they are able to fly, subject to the above Act and regulations thereunder and the provisions of the Grey-Faced Petrel (Northern Muttonbird) Notice 1979. Permit holders are requested to bury all offal and other refuse or remove it from the island. Dated at ................. this .....day of ............19.. for Name being a Committee as defined by the above notice. Dated at Wellington this 5th day of November 1979
 
-<a id="DLM67719"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice replaces the Grey-Faced Petrel (Northern Muttonbird) Notice 1969.
-
-There has been a change of ownership and status of a number of islands. In the Cavalli Islands Group, the main island (Motukawanui Island) has been bought by the Crown and birding will not be permitted on that island after 1980. Certain other islands have been excluded at the request of owners (eg, in the Slipper Group) or where bird numbers have been too low to sustain an annual season. Several of the Whangamata Islands have been excluded because they have been declared a Wildlife Sanctuary. In the Aldermen Islands authorisation of birding has been changed to bring it into line with a Maori Land Court order which transferred the ownership to the Crown, subject to certain conditions.
-
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 8 November 1979.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Grey-faced Petrel (Northern Muttonbird) Notice 1979. It incorporates all the amendments to the notice as at 16 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Grey-Faced Petrel (Northern Muttonbird) Amendment Notice 2009](../2009/305-grey-faced-petrel-northern-muttonbird-amendment-notice-2009.md#DLM2432811) (SR 2009/305)
