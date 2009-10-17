@@ -9,9 +9,9 @@ assent: "1992-09-25"
 
 # Mutual Assistance in Criminal Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2007-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2009-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2007
+**Version as at:** 17 October 2009
 
 **Assent:** 25 September 1992
 
@@ -68,7 +68,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **Document** has the same meaning as in section [2(1)](../1982/156-official-information-act-1982.md#DLM64790) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)
 
-**Financial institution** has the same meaning as in section 2(1) of the [Proceeds of Crime Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+**financial institution** means either a person within the meaning of financial institution as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 or as defined in [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
 **Foreign country** means any country other than New Zealand
 
@@ -207,6 +207,7 @@ a reference in this Act to the Central Authority of that foreign country, in rel
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **financial institution**: substituted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Subsection (6) was inserted, as from 18 June 2002, by section [3(3)](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146230) Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
 
 </details>
@@ -1698,13 +1699,15 @@ Section [24A](#DLM274080)
 
 ### 1 General
 
-This is an eprint of the Mutual Assistance in Criminal Matters Act 1992. It incorporates all the amendments to the Mutual Assistance in Criminal Matters Act 1992 as at 20 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Mutual Assistance in Criminal Matters Act 1992. It incorporates all the amendments to the Mutual Assistance in Criminal Matters Act 1992 as at 17 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
 
 Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 48(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034488)
 
