@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2008-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2009-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 17 October 2009
 
 **Assent:** 10 October 1975
 
@@ -800,6 +800,7 @@ for the purpose of—
 
 - (a) the enforcement or intended enforcement of this section or any other provision of this Act or any other enactment relating to a specified drug offence or any other serious offence; or
 - (b) the enforcement or intended enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md); or
+- (ba) the enforcement or intended enforcement of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700); or
 - (c) the enforcement or intended enforcement of the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
 
 (7) Subject to subsection (8), this section does not apply if—
@@ -819,6 +820,7 @@ for the purpose of—
 - Section 12B(1) **specified drug offence** paragraph (a): amended, on 22 June 2005, by [section 11](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356240) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 12B(2): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 12B(3): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 12B(6)(ba): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
 
@@ -5498,7 +5500,7 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 17 October 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -5510,7 +5512,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5538,6 +5540,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(i), (ii), (iv), (b)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
