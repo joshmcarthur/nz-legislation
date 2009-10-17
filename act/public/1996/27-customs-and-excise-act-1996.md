@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2009-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 17 October 2009
 
 **Assent:** 4 June 1996
 
@@ -323,7 +323,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - Customs-approved secure package: this definition: inserted, on 2 July 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Customs seal: this definition: inserted, on 2 July 2004, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - dangerous item: this definition: inserted, on 6 March 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- duty: paragraph (c) of this definition: amended, on 22 November 2006, by [section 6(2)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392195) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
+- duty: paragraph (c)of this definition: amended, on 22 November 2006, by [section 6(2)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392195) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
 - duty: paragraph (e) of this definition: inserted, on 1 July 2003, by [section 13(1)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198344) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 2(1) **duty** paragraph (f): added, on 1 October 2008, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - electronic publication: this definition: inserted, on 9 October 2002, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
@@ -457,7 +457,7 @@ The Customs flag shall be the New Zealand Ensign with the addition in the fly of
 
 <details><summary>Amendment history</summary>
 
-- The heading to Part 2: amended, on 2 July 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 2 heading: amended, on 2 July 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -465,7 +465,7 @@ The Customs flag shall be the New Zealand Ensign with the addition in the fly of
 
 <details><summary>Amendment history</summary>
 
-- This heading: inserted, on 2 July 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md)of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Heading: inserted, on 2 July 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md)of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -483,7 +483,7 @@ The Customs flag shall be the New Zealand Ensign with the addition in the fly of
 
 <details><summary>Amendment history</summary>
 
-- This heading: inserted, on 2 July 2004, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) Customs and Excise Amendment Act 2004 (2004 No 55).
+- Heading: inserted, on 2 July 2004, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -526,7 +526,7 @@ unless that area is licensed as a Customs controlled area.
 
 - (a) an application for a licence; and
 - (b) any information requested by the Chief Executive under [section 11(2)](#DLM378163) of this Act; and
-- (c) any variations to the application made under [section 11(3)](#DLM378163) of this Act,—
+- (c) any variations to the application made under section 11(3) of this Act,—
 
 the Chief Executive may grant a licence for the area, or may refuse the application.
 
@@ -628,7 +628,7 @@ The obligations and liabilities under this Act of a licensee in respect of anyth
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 18: amended, on 2 July 2004, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 18 heading: amended, on 2 July 2004, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -644,7 +644,7 @@ In such circumstances and for such period of time as may be prescribed, no charg
 
 <details><summary>Amendment history</summary>
 
-- This heading: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Heading: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -666,7 +666,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Sections 19A to 19H: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19A : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -680,7 +680,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Sections 19A to 19H: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19B : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -700,7 +700,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Sections 19A to 19H: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19C : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -716,7 +716,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Sections 19A to 19H: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19D : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -728,7 +728,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Sections 19A to 19H: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19AE: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -745,7 +745,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Sections 19A to 19H: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19F : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -762,7 +762,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Sections 19A to 19H: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19G : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -782,7 +782,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 <details><summary>Amendment history</summary>
 
-- Sections 19A to 19H: inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 19H : inserted, on 2 July 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -872,7 +872,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 (3) A person referred to in [section 145A(l)](#DLM378963) must—
 
-- (a) answer any questions asked by a Customs officer under [section 145A](#DLM378963); and
+- (a) answer any questions asked by a Customs officer under section 145A; and
 - (b) produce any documents within his or her possession or control that a Customs officer demands under [section 147A](#DLM378969).
 
 <details><summary>Amendment history</summary>
@@ -946,7 +946,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 (1C) If any craft berths, lands, anchors, or otherwise arrives at a place other than a Customs place by reason of an authorisation under subsection (1)(b),—
 
 - (a) the same powers may be exercised under this Act in relation to that craft as if it had arrived at a Customs place in accordance with [Part 3](#DLM378191), and the same obligations apply; and
-- (b) the same powers may be exercised under this Act in relation to persons and goods on that craft as if those persons or goods were in a Customs controlled area, following arrival of the craft in accordance with [Part 3](#DLM378191), and the same obligations apply.
+- (b) the same powers may be exercised under this Act in relation to persons and goods on that craft as if those persons or goods were in a Customs controlled area, following arrival of the craft in accordance with Part 3, and the same obligations apply.
 
 (2) The person in charge of the craft—
 
@@ -1071,7 +1071,7 @@ A person preparing to board a craft for departure from New Zealand must comply w
 
 <details><summary>Amendment history</summary>
 
-- This heading: inserted, on 6 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Headinginserted, on 6 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
 
@@ -1096,7 +1096,7 @@ A person preparing to board a craft for departure from New Zealand must comply w
 
 <details><summary>Amendment history</summary>
 
-- Sections 32A to 32C: inserted, on 6 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 32A: inserted, on 6 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
 
@@ -1139,7 +1139,7 @@ A person preparing to board a craft for departure from New Zealand must comply w
 
 <details><summary>Amendment history</summary>
 
-- Sections 32A to 32C: inserted, on 6 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 32B: inserted, on 6 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
 
@@ -1189,11 +1189,11 @@ A person preparing to board a craft for departure from New Zealand must comply w
 - (b) a Customs place; or
 - (c) a place approved by the Chief Executive for the purposes of—
   - (i) the arrival of a craft in New Zealand; or
-  - (ii) the departure of a craft from New Zealand
+  - (ii) the departure of a craft from New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Sections 32A to 32C: inserted, on 6 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 32C: inserted, on 6 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
 
@@ -1319,7 +1319,7 @@ Without limiting the power to make regulations conferred by [section 286](#DLM38
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1349,11 +1349,11 @@ In this Part, unless the context otherwise requires,—
 - (b) a travel operator (being a person who organises the carriage, handling, or transportation of goods or persons, or both, from New Zealand to a point outside New Zealand, or from a point outside New Zealand to New Zealand, for commercial purposes) or the agent of a travel operator:
 - (c) an owner, occupier, or operator of a Customs controlled area used for the purpose specified in [section 10(d) or (e)](#DLM378162):
 - (d) an operator of a business that handles, packs, stores, or transports goods that are to be transported from New Zealand to a point outside New Zealand:
-- (e) any persons, or classes of persons, involved in any other way in the carriage, handling, or transportation of goods, or persons, or both, from New Zealand to a point outside New Zealand, or from a point outside New Zealand to New Zealand, for commercial purposes, being persons or classes of persons prescribed for the purposes of this paragraph
+- (e) any persons, or classes of persons, involved in any other way in the carriage, handling, or transportation of goods, or persons, or both, from New Zealand to a point outside New Zealand, or from a point outside New Zealand to New Zealand, for commercial purposes, being persons or classes of persons prescribed for the purposes of this paragraph.
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1378,7 +1378,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1395,7 +1395,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1426,7 +1426,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1453,7 +1453,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1472,7 +1472,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1490,7 +1490,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1520,7 +1520,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1553,7 +1553,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1589,7 +1589,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1605,13 +1605,13 @@ In this Part, unless the context otherwise requires,—
   - (i) the countering of the risk or threat referred to in section 38J(1)(a)(i) would be frustrated; or (as the case requires)
   - (ii) the prevention, detection, investigation, prosecution, or punishment of the relevant offence would be frustrated.
 
-(2) In that situation, the Chief Executive may, with no further authority than this section, have the things specified in [section 38J(2)(a) and (b)](#DLM378284) done as if the doing of those things were authorised by a search and viewing warrant under [section 38J(4)](#DLM378284).
+(2) In that situation, the Chief Executive may, with no further authority than this section, have the things specified in [section 38J(2)(a) and (b)](#DLM378284) done as if the doing of those things were authorised by a search and viewing warrant under section 38J(4).
 
 (3) However, if the Chief Executive acts under subsection (2), he or she must within 72 hours apply under [section 38J(2)](#DLM378284) for a search and viewing warrant in relation to the matter.
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1633,7 +1633,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1670,7 +1670,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1699,7 +1699,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1720,7 +1720,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1732,7 +1732,7 @@ Neither the Crown nor the Chief Executive or a Customs officer or an authorised 
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -1750,7 +1750,7 @@ Nothing in this Part—
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (sections 38A to 38Q): inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Part 3A: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2028,7 +2028,7 @@ For the purposes of this Act, the time of exportation is the time when the expor
 
 <details><summary>Amendment history</summary>
 
-- This heading: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Heading: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2051,7 +2051,7 @@ For the purposes of this Act, the time of exportation is the time when the expor
 
 <details><summary>Amendment history</summary>
 
-- Sections 53A to 53J: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53A: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2075,7 +2075,7 @@ A notice of appointment under [section 53A](#DLM378436) must also require the of
 
 <details><summary>Amendment history</summary>
 
-- Sections 53A to 53J: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53B: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2083,7 +2083,7 @@ A notice of appointment under [section 53A](#DLM378436) must also require the of
 
 <details><summary>Amendment history</summary>
 
-- This heading: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Heading: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2107,7 +2107,7 @@ A notice of appointment under [section 53A](#DLM378436) must also require the of
 
 <details><summary>Amendment history</summary>
 
-- Sections 53A to 53J: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53C: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2122,7 +2122,7 @@ The purpose of a secure exports scheme is to help to ensure that goods to be exp
 
 <details><summary>Amendment history</summary>
 
-- Sections 53A to 53J: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53D: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2151,7 +2151,7 @@ The purpose of a secure exports scheme is to help to ensure that goods to be exp
 
 <details><summary>Amendment history</summary>
 
-- Sections 53A to 53J: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53E: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2175,7 +2175,7 @@ A secure exports scheme must include express acknowledgements by the exporter co
 
 <details><summary>Amendment history</summary>
 
-- Sections 53A to 53J: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53F: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2189,7 +2189,7 @@ A secure exports scheme must include express acknowledgements by the exporter co
 
 <details><summary>Amendment history</summary>
 
-- Sections 53A to 53J: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53G: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2203,7 +2203,7 @@ A secure exports scheme must include express acknowledgements by the exporter co
 
 <details><summary>Amendment history</summary>
 
-- Sections 53A to 53J: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53H: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2217,7 +2217,7 @@ A secure exports scheme must include express acknowledgements by the exporter co
 
 <details><summary>Amendment history</summary>
 
-- Sections 53A to 53J: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53I: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2229,7 +2229,7 @@ The Chief Executive may, at any time, review the operation of any Customs-approv
 
 <details><summary>Amendment history</summary>
 
-- Sections 53A to 53J: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 53J: inserted, on 2 July 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2809,7 +2809,6 @@ For the purposes of this Part of this Act, goods are deemed to be removed for ho
 
 <details><summary>Amendment history</summary>
 
-- Section 75A: inserted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 75A: repealed, on 1 July 2003, by [section 13(2)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198344) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 
 </details>
@@ -3200,7 +3199,7 @@ where—
 - (Y) is the amount of any duty being the relevant duty, which, having been paid in accordance with [section 91(1)](#DLM378669) of this Act, is caused to be refunded in accordance with the outcome of a successful appeal; and
 - (Z) is the specified rate of interest as determined in accordance with subsection (3) of this section.
 
-(3) The specified rate of interest per annum that is to apply for the purposes of this section shall be the rate determined by the Secretary to the Treasury pursuant to [section 120(5)](../1994/166-tax-administration-act-1994.md#DLM354987) of the Tax Administration Act 1994, and that rate shall have application for the same period as specified for the purposes of [section 120](../1994/166-tax-administration-act-1994.md#DLM354987) of that Act.
+(3) The specified rate of interest per annum that is to apply for the purposes of this section shall be the rate determined by the Secretary to the Treasury pursuant to [section 120(5)](../1994/166-tax-administration-act-1994.md#DLM354987) of the Tax Administration Act 1994, and that rate shall have application for the same period as specified for the purposes of section 120 of that Act.
 
 (4) Where the Chief Executive is satisfied that the amount of any interest paid to an appellant in accordance with subsection (2) of this section is in excess of the proper amount, the Chief Executive may recover the amount of the excess in accordance with the provisions of [section 115](#DLM378906) of this Act as if that amount were money refunded by the Customs in error.
 
@@ -3281,7 +3280,7 @@ For the purposes of [section 97](#DLM378681) of this Act, one person is related 
 - (d) if the person and the other person are companies,—
   - (i) where the person is a holding company or a subsidiary of the other person within the meaning of section 158 of the Companies Act 1955 or [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, as the case may be; or
   - (ii) where the person owns or controls shares that in aggregate carry the right to exercise or control the exercise of 20 percent or more of the voting power at meetings of the other person or the other person owns or controls shares that in aggregate carry the right to exercise or control the exercise of 20 percent or more of the voting power at meetings of the person; or
-  - (iii) where the person and the other person have the same holding company within the meaning of section 158 of the Companies Act 1955 or [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, or a third person owns or controls shares in each of them that carry the right to exercise or control the exercise of 20 percent or more of the voting power at meetings of each of them.
+  - (iii) where the person and the other person have the same holding company within the meaning of section 158 of the Companies Act 1955 or section 5 of the Companies Act 1993, or a third person owns or controls shares in each of them that carry the right to exercise or control the exercise of 20 percent or more of the voting power at meetings of each of them.
 
 <details><summary>Amendment history</summary>
 
@@ -3418,7 +3417,7 @@ the Chief Executive shall be taken to have surrendered the charge to the Officia
 
 <details><summary>Amendment history</summary>
 
-- Section 99(2)(b): amended, on 26 April 1999, by [section 18](../1999/19-companies-amendment-act-1999.md#DLM22786) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 99(2)(b): amended, on 26 April 1999, by [section 19](../1999/19-companies-amendment-act-1999.md#DLM22787) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -3449,7 +3448,7 @@ the Chief Executive shall be taken to have surrendered the charge to the Officia
 
 (3) In the case of a company that is in liquidation, the amount of any duty to which this section applies shall be paid in accordance with the requirements of section 286 of, and Schedule 8C to, the Companies Act 1955, or [section 312](../1993/105-companies-act-1993.md#DLM322807) of, and [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) to the Companies Act 1993, as the case may be.
 
-(4) In the case of a company in respect of the property of which a receiver is appointed in circumstances to which [section 30](../1993/122-receiverships-act-1993.md#DLM327741) of the Receiverships Act 1993 applies, the amount of duty to which this section applies shall be paid in accordance with the requirements of [section 30(2)](../1993/122-receiverships-act-1993.md#DLM327741) of the Receiverships Act 1993.
+(4) In the case of a company in respect of the property of which a receiver is appointed in circumstances to which [section 30](../1993/122-receiverships-act-1993.md#DLM327741) of the Receiverships Act 1993 applies, the amount of duty to which this section applies shall be paid in accordance with the requirements of section 30(2) of the Receiverships Act 1993.
 
 (5) In the case of an unincorporated body of persons (including a partnership or a joint venture or the trustees of a trust) that is put into liquidation, the amount of any duty to which this section applies shall be paid in accordance with [section 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
 
@@ -3767,7 +3766,7 @@ Without limiting the power to make regulations conferred by [section 286](#DLM38
 (1) A person may make an application, in respect of particular goods specified in the application, to the Chief Executive for a Customs ruling in respect of any one or more of the following matters:
 
 - (a) the Tariff classification of those goods under [Part 1](../1988/155-tariff-act-1988.md#DLM137538) of Schedule 1 to the Tariff Act 1988:
-- (b) the excise classification of those goods under [Schedule 3](../1993/105-companies-act-1993.md#DLM323510) to this Act:
+- (b) the excise classification of those goods under [Schedule 3](#DLM380251) to this Act:
 - (c) whether or not those goods are, for the purposes of the Tariff and in accordance with any applicable regulations made under this Act, the produce or manufacture of a particular country or group of countries, referred to in the application:
 - (d) whether or not those goods are subject to a specified duty concession under [Part 2](../1988/155-tariff-act-1988.md#DLM137538) of Schedule 1 to the Tariff Act 1988 referred to in the application.
 
@@ -3934,7 +3933,7 @@ the amount of the duty otherwise payable is not recoverable as a debt due to the
 - (a) an amount of duty payable under this Act has not been paid or declared for payment or would not have been paid or declared for payment; or
 - (b) the entry is otherwise materially incorrect,—
 
-the Chief Executive may give notice in writing to the person who made the entry stating that unless, within 20 working days after the date on which notice is given, that person satisfies the Chief Executive that the person is entitled to be exempted from the imposition of a penalty under [section 130](#DLM378932) of this Act, the Chief Executive will issue a penalty notice under subsection (2) of this section.
+the Chief Executive may give notice in writing to the person who made the entry stating that unless, within 20 working days after the date on which notice is given, that person satisfies the Chief Executive that the person is entitled to be exempted from the imposition of a penalty under section 130 of this Act, the Chief Executive will issue a penalty notice under subsection (2) of this section.
 
 (2) Where a person to whom a notice is given under subsection (1) of this section does not, within the period referred to in that subsection, satisfy the Chief Executive that the person is entitled to be exempted under [section 130](#DLM378932) of this Act from the imposition of a penalty under this section, the Chief Executive shall issue a notice to that person requiring that person to pay to the Chief Executive by way of penalty and in addition to the duty, if any, payable under this Act,—
 
@@ -4054,8 +4053,8 @@ No person shall transmit to, or receive information from, a Customs computerised
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 132: substituted, on 2 July 2004, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55) .
-- Subsection (2): substituted, on 2 July 2004, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 132 heading: substituted, on 2 July 2004, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55) .
+- Section 132(2): substituted, on 2 July 2004, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -4204,7 +4203,7 @@ for the purpose of performing any function or exercising any power that the offi
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(d): amended, on 1 October 1996, by section 4 of the Customs and Excise Amendment Act 1996 (1996 No 80).
+- Section 140(1)(d): amended, on 1 October 1996, by section 4 of the Customs and Excise Amendment Act 1996 (1996 No 80).
 
 </details>
 
@@ -4326,7 +4325,7 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 145: amended, on 2 July 2004, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 145 heading: amended, on 2 July 2004, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 145(2): substituted, on 9 October 2002, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 
 </details>
@@ -4487,7 +4486,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 148: amended, on 2 July 2004, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 148 heading: amended, on 2 July 2004, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 148(2): substituted, on 3 July 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/83-customs-and-excise-amendment-act-no-3-1998.md) of the Customs and Excise Amendment Act (No 3) 1998 (1998 No 83).
 - Section 148(2)(b)(v): inserted, on 22 November 2004, by [section 85](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319826) of the Human Assisted Reproductive Technology Act 2004 (2004 No 92).
 - Section 148(2): substituted, on 6 March 2007, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
@@ -4535,7 +4534,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 <details><summary>Amendment history</summary>
 
-- Sections 148A and 148B: inserted, on 2 July 2004, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 148A: inserted, on 2 July 2004, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -4571,7 +4570,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 <details><summary>Amendment history</summary>
 
-- Sections 148A and 148B: inserted, on 2 July 2004, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 148B: inserted, on 2 July 2004, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 148B(1): amended, on 17 September 2008, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 148B(1)(e): amended, on 6 March 2007, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 148B(1)(f): inserted, on 6 March 2007, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
@@ -4660,7 +4659,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 <details><summary>Amendment history</summary>
 
-- Sections 149A to 149D: inserted, on 9 October 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 149A: inserted, on 9 October 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 149A(2)(b): amended, on 2 July 2004, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
@@ -4701,7 +4700,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 <details><summary>Amendment history</summary>
 
-- Sections 149A to 149D: inserted, on 9 October 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 149B: inserted, on 9 October 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 
 </details>
 
@@ -4756,7 +4755,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 <details><summary>Amendment history</summary>
 
-- Sections 149A to 149D: inserted, on 9 October 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 149C: inserted, on 9 October 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 149C(1): substituted, on 2 July 2004, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 149C(1A): inserted, on 2 July 2004, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
@@ -4781,7 +4780,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 <details><summary>Amendment history</summary>
 
-- Sections 149A to 149D: inserted, on 9 October 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 149D: inserted, on 9 October 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 
 </details>
 
@@ -5108,12 +5107,13 @@ A Customs officer or authorised person may, without warrant, seize and detain go
   - (ii) are being, or have been, imported into New Zealand; and
 - (b) the goods came to his or her attention, or into his or her possession, during a search, inspection, audit, or examination under—
   - (i) this Act; or
-  - (ii) [part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 (which relates to reporting of imports and exports of cash); and
+  - (ii) [subpart 6](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140932) of Part 2 and [sections 114](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140998) and [115](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353130) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; and
 - (c) he or she has good cause to suspect that the goods are tainted property (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991).
 
 <details><summary>Amendment history</summary>
 
-- Sections 166A to 166F: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 166A: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 166A(b)(ii): substituted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
 
@@ -5132,7 +5132,7 @@ A Customs officer or authorised person may, without warrant, seize and detain go
 
 <details><summary>Amendment history</summary>
 
-- Sections 166A to 166F: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 166B: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -5153,13 +5153,15 @@ A Customs officer or authorised person may, without warrant, seize and detain go
 
 - (a) the rest of this Act (for example, [Part 14](#DLM379910)):
 - (b) [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md):
+- (ba) [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
 - (c) [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
 - (d) [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
 - (e) [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490).
 
 <details><summary>Amendment history</summary>
 
-- Sections 166A to 166F: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 166C: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 166C(4)(ba): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
 
@@ -5186,7 +5188,7 @@ A Customs officer or authorised person may, without warrant, seize and detain go
 
 <details><summary>Amendment history</summary>
 
-- Sections 166A to 166F: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 166D: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -5212,7 +5214,7 @@ A Customs officer or authorised person may, without warrant, seize and detain go
 
 <details><summary>Amendment history</summary>
 
-- Sections 166A to 166F: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 166E: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -5235,7 +5237,7 @@ A Customs officer or authorised person may, without warrant, seize and detain go
 
 <details><summary>Amendment history</summary>
 
-- Sections 166A to 166F: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 166F: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -5356,7 +5358,7 @@ A Customs officer or authorised person may, without warrant, seize and detain go
 
 <details><summary>Amendment history</summary>
 
-- Sections 168A and 168B: inserted, on 6 March 2007, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 168A: inserted, on 6 March 2007, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
 
@@ -5377,7 +5379,7 @@ A Customs officer or authorised person may, without warrant, seize and detain go
 
 <details><summary>Amendment history</summary>
 
-- Sections 168A and 168B: inserted, on 6 March 2007, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 168B: inserted, on 6 March 2007, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
 
@@ -5567,7 +5569,7 @@ Neither the Crown nor a Customs officer, member of the Police, a member of the A
 
 <details><summary>Amendment history</summary>
 
-- Sections 175B and 175C: inserted, on 6 March 2007, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 175B: inserted, on 6 March 2007, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
 
@@ -5599,7 +5601,7 @@ Neither the Crown nor a Customs officer, member of the Police, a member of the A
 
 <details><summary>Amendment history</summary>
 
-- Sections 175B and 175C: inserted, on 6 March 2007, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 175C: inserted, on 6 March 2007, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
 
@@ -5772,8 +5774,8 @@ to authenticate a transmission of information to the Customs computerised entry 
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 186: amended, on 2 July 2004, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- section 186(1): amended, on 2 July 2004, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 186 heading: amended, on 2 July 2004, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 186(1): amended, on 2 July 2004, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -5856,7 +5858,7 @@ to authenticate a transmission of information to the Customs computerised entry 
 
 <details><summary>Amendment history</summary>
 
-- This heading: amended, on 6 March 2007, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Heading: amended, on 6 March 2007, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
 </details>
 
@@ -6243,7 +6245,7 @@ the person so acting and the person in charge of the craft each commits an offen
 
 <details><summary>Amendment history</summary>
 
-- Sections 205A and 205B: inserted, on 1 October 2004, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 205A: inserted, on 1 October 2004, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -6265,7 +6267,7 @@ the person so acting and the person in charge of the craft each commits an offen
 
 <details><summary>Amendment history</summary>
 
-- Sections 205A and 205B: inserted, on 1 October 2004, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 205B: inserted, on 1 October 2004, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -6396,7 +6398,7 @@ For the purposes of this Act,—
 <details><summary>Amendment history</summary>
 
 - Section 209A: inserted, on 9 October 2002, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- The heading to section 209A: amended, on 22 February 2005, by [section 43(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333753) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209A heading: amended, on 22 February 2005, by [section 43(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333753) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209A(1): substituted, on 22 February 2005, by [section 43(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333753) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 
 </details>
@@ -7063,7 +7065,7 @@ The goods that are the subject of an appeal under [section 235B](#DLM2382448) ar
 - (a) the appeal is discontinued; or
 - (b) the decision of the Customs Appeal Authority on the appeal neither—
   - (i) disallows the seizure of the goods under [section 233(1)(b)](#DLM379928) (as applied by [section 255(1)](#DLM379960)); nor
-  - (ii) grants relief under [section 233(1)(b)](#DLM379928) (as applied by [section 255(1)](#DLM379960)).
+  - (ii) grants relief under section 233(1)(b) (as applied by section 255(1)).
 
 <details><summary>Amendment history</summary>
 
@@ -7499,7 +7501,7 @@ Subject to any limitations imposed in regulations made under this Act, the Chief
 
 (2) In this section,—
 
-- (a) the term **postal article** means any letter, parcel, packet, or other article whatever received or transmitted by or through a postal operator; and includes any such articles imported by air courier companies:
+- (a) the term **postal article** means any letter, parcel, packet, or other article whatever received or transmitted by or through a postal operator; and includes any such articles imported by air courier companies
 - (b) the term **postal operator** means a postal operator within the meaning of the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257).
 
 (3) Without limiting the power to make regulations conferred by [section 286](#DLM380168) of this Act, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
@@ -7604,7 +7606,7 @@ In [section 280B](#DLM380103), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 280A and 280B: inserted, on 27 April 2002, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 280A: inserted, on 27 April 2002, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
 
 </details>
 
@@ -7641,7 +7643,7 @@ In [section 280B](#DLM380103), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 280A and 280B: inserted, on 27 April 2002, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 280B: inserted, on 27 April 2002, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
 
 </details>
 
@@ -7683,7 +7685,7 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Sections 280C to 280F: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md) Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280C: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md)of the Customs and Excise Amendment Act 2006 (2006 No 7).
 
 </details>
 
@@ -7719,7 +7721,7 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Sections 280C to 280F: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md) Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280D: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md)of the Customs and Excise Amendment Act 2006 (2006 No 7).
 
 </details>
 
@@ -7738,7 +7740,7 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Sections 280C to 280F: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md) Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280E: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md)of the Customs and Excise Amendment Act 2006 (2006 No 7).
 
 </details>
 
@@ -7772,7 +7774,7 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Sections 280C to 280F: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md) Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280F: inserted, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md)of the Customs and Excise Amendment Act 2006 (2006 No 7).
 
 </details>
 
@@ -7794,7 +7796,7 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Sections 280G to 280I: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 280G: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -7827,7 +7829,7 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Sections 280G to 280I: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 280H: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -7870,7 +7872,7 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Sections 280G to 280I: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 280I: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -8045,7 +8047,7 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 
 <details><summary>Amendment history</summary>
 
-- Sections 281 and 282: substituted, on 2 July 2004, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 281: substituted, on 2 July 2004, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -8072,7 +8074,7 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 
 <details><summary>Amendment history</summary>
 
-- Sections 281 and 282: substituted, on 2 July 2004, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 282: substituted, on 2 July 2004, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -8577,15 +8579,7 @@ is taken to include a reference to the Customs Act 1966.
 
 #### 307 Zero-rating—duty-free goods
 
-(1) [Section 11(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM82734) of the Goods and Services Tax Act 1985 is hereby amended by repealing paragraph (af) of section 11(1) (as inserted by section 3(1) of the Goods and Services Tax Amendment Act 1992), and substituting the following paragraph:
-
-> - (af) the goods are supplied, by a supplier licensed pursuant to section 12 of the Customs and Excise Act 1996, to—
->   - (i) an inbound air traveller; or
->   - (ii) an outbound air traveller who uplifts the goods upon returning to New Zealand—
->
->   within an area licensed pursuant to section 12 of the Customs and Excise Act 1996 as a Customs controlled area for the processing of persons arriving in or departing from New Zealand; or
-
-.
+(1) *Amendment(s) incorporated in the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM82734).*
 
 (2) This section shall apply to supplies made on or after the 1st day of October 1986.
 
@@ -8595,17 +8589,13 @@ is taken to include a reference to the Customs Act 1966.
 
 #### 308 Tariff items substituted
 
-[Part 1](../1988/155-tariff-act-1988.md#DLM137538) of Schedule 1 to the Tariff Act 1988 is hereby amended by omitting the items specified in [Schedule 9](#DLM381219) to this Act, and substituting the items specified in [Schedule 10](#DLM381220) to this Act.
+*Amendment(s) incorporated in the [Act(s)](../1988/155-tariff-act-1988.md#DLM137538).*
 
 <a id="DLM380211"></a>
 
 #### 309 New concession reference inserted
 
-[Part 2](../1988/155-tariff-act-1988.md#DLM137538) of Schedule 1 to the Tariff Act 1988 is hereby amended by inserting, after the item relating to Reference Number 90, the following Reference Number and item:
-
-> |  |  |  |
-> | --- | --- | --- |
-> | 91 | Goods imported into New Zealand that are partly the manufacture or produce of another country or countries and partly the manufacture or produce of New Zealand | Free |
+*Amendment(s) incorporated in the [Act(s)](../1988/155-tariff-act-1988.md#DLM137538).*
 
 <a id="DLM380213"></a>
 
@@ -8619,7 +8609,7 @@ Goods manufactured or produced wholly or in part by prison labour, or within or 
 
 Every article whose sale in New Zealand would be an offence against the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) or the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md).
 
-Every pipe or other utensil whose importation into New Zealand is absolutely prohibited by a notice issued under section 22(1A) of the Misuse of Drugs Act 1975.
+Every pipe or other utensil whose importation into New Zealand is absolutely prohibited by a notice issued under [section 22(1A)](../1975/116-misuse-of-drugs-act-1975.md#DLM436453) of the Misuse of Drugs Act 1975.
 
 <details><summary>Amendment history</summary>
 
@@ -8652,7 +8642,7 @@ Every pipe or other utensil whose importation into New Zealand is absolutely pro
 - (a) are within a group or range of imported goods produced by a particular industry or industry sector that includes identical goods or similar goods in relation to the goods being valued; and
 - (b) for the purposes of—
   - (i) clause 6, were exported from any country; and
-  - (ii) [clause 7](#DLM380248), were produced in and exported from the country in and from which the goods being valued were produced and exported:
+  - (ii) [clause 7](#DLM380248), were produced in and exported from the country in and from which the goods being valued were produced and exported
 
 **identical goods** means imported goods that—
 
@@ -9003,7 +8993,7 @@ at which the greatest number of units of the goods is sold where, in the opinion
 - Schedule 3 Part B: amended, on 1 October 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/260-excise-and-excise-equivalent-duties-other-spirits-restructure-amendment-order.md) of the Excise and Excise-equivalent Duties (Other Spirits Restructure) Amendment Order 2008 (SR 2008/260).
 - Schedule 3 note 2: amended, on 1 October 2008, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Schedule 3: amended, on 15 May 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/18-customs-and-excise-amendment-act-1998.md) of the Customs and Excise Amendment Act 1998 (1998 No 18).
-- Schedule 3: amended, on 1 June 1998, by clause 2 of the Excise and Excise-Equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 1997.
+- Schedule 3: amended, on 1 June 1998, by clause 2 of the Excise and Excise-Equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 1997(SR 1997/73).
 - Schedule 3: amended, on 1 December 1998, by clause 2 of the Excise and Excise-Equivalent Duties (Tobacco Products Indexation) Amendment Order 1998 (SR 1998/337).
 - Schedule 3: amended, on 1 June 1999, by clause 2 of the Excise-Equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 1999 (SR 1999/114).
 - Schedule 3: amended, on 1 June 2000, by clause 3 of the Excise-Equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2000 (SR 2000/70).
@@ -9112,403 +9102,403 @@ Where the value of the goods cannot be determined under [clause 1](#DLM380298) o
 
 #### Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215299"></a>
 
 #### Air Facilitation Act 1993 (1993 No 6)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/6-air-facilitation-act-1993.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/6-air-facilitation-act-1993.md).*
 
 <a id="DLM2215400"></a>
 
 #### Air Facilitation (Domestic Passengers and Cargo) Act 1994 (1994 No 100)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md).*
 
 <a id="DLM2215401"></a>
 
 #### Alcoholic Liquor Advisory Council Act 1976 (1976 No 143)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215402"></a>
 
 #### Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215403"></a>
 
 #### Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md).*
 
 <a id="DLM2215404"></a>
 
 #### Animal Remedies Act 1967 (1967 No 51)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215405"></a>
 
 #### Antiquities Act 1975 (1975 No 41)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215406"></a>
 
 #### Biosecurity Act 1993 (1993 No 95)
 
-Amendment(s) incorporated into the [Act(s)](../1993/95-biosecurity-act-1993.md#DLM314622).
+*Amendment(s) incorporated into the [Act(s)](../1993/95-biosecurity-act-1993.md#DLM314622).*
 
 <a id="DLM2215407"></a>
 
 #### Civil Aviation Act 1990 (1990 No 98)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).*
 
 <a id="DLM2215408"></a>
 
 #### Companies Act 1955 (1955 No 63)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215409"></a>
 
 #### Companies Act 1993 (1993 No 105)
 
-Amendment(s) incorporated into the [Act(s)](../1993/105-companies-act-1993.md#DLM319569).
+*Amendment(s) incorporated into the [Act(s)](../1993/105-companies-act-1993.md#DLM319569).*
 
 <a id="DLM2215410"></a>
 
 #### Cook Islands Act 1915 (1915 No 40)
 
-Amendment(s) incorporated into the [Act(s)](../1915/40-cook-islands-act-1915.md#DLM181593).
+*Amendment(s) incorporated into the [Act(s)](../1915/40-cook-islands-act-1915.md#DLM181593).*
 
 <a id="DLM2215412"></a>
 
 #### Cook Islands Amendment Act 1961 (1961 No 15)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/15-cook-islands-amendment-act-1961.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/15-cook-islands-amendment-act-1961.md).*
 
 <a id="DLM2215413"></a>
 
 #### Copyright Act 1994 (1994 No 143)
 
-Amendment(s) incorporated into the [Act(s)](../1994/143-copyright-act-1994.md#DLM345633).
+*Amendment(s) incorporated into the [Act(s)](../1994/143-copyright-act-1994.md#DLM345633).*
 
 <a id="DLM2215414"></a>
 
 #### Customs Law Act 1908 (1908 No 36)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/36-customs-law-act-1908.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/36-customs-law-act-1908.md).*
 
 <a id="DLM2215415"></a>
 
 #### Dangerous Goods Act 1974 (1974 No 26)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215416"></a>
 
 #### Dumping and Countervailing Duties Act 1988 (1988 No 158)
 
-Amendment(s) incorporated in the [Act(s)](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947).
+*Amendment(s) incorporated in the [Act(s)](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947).*
 
 <a id="DLM2215417"></a>
 
 #### Explosives Act 1957 (1957 No 19)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215418"></a>
 
 #### Fair Trading Act 1986 (1986 No 121)
 
-Amendment(s) incorporated into the [Act(s)](../1986/121-fair-trading-act-1986.md#DLM96438).
+Amendment(s) incorporated into the *[Act(s)](../1986/121-fair-trading-act-1986.md#DLM96438)*.
 
 <a id="DLM2215419"></a>
 
 #### Films, Videos, and Publications Classification Act 1993 (1993 No 94)
 
-Amendment(s) incorporated into the [Act(s)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894).
+*Amendment(s) incorporated into the [Act(s)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894).*
 
 <a id="DLM2215420"></a>
 
 #### Finance Act 1989 (1989 No 13)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md).*
 
 <a id="DLM2215421"></a>
 
 #### Finance Act (No 2) 1993 (1993 No 83)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/83-finance-act-no-2-1993.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/83-finance-act-no-2-1993.md).*
 
 <a id="DLM2215422"></a>
 
 #### Financial Transactions Reporting Act 1996 (1996 No 9)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).*
 
 <a id="DLM2215423"></a>
 
 #### Flags, Emblems, and Names Protection Act 1981 (1981 No 47)
 
-Amendment(s) incorporated into the [Act(s)](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51357).
+*Amendment(s) incorporated into the [Act(s)](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51357).*
 
 <a id="DLM2215424"></a>
 
 #### Food Act 1981 (1981 No 45)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md).*
 
 <a id="DLM2215425"></a>
 
 #### Forests Act 1949 (1949 No 19)
 
-Amendment(s) incorporated into the [Act(s)](../1949/19-forests-act-1949.md#DLM255625).
+*Amendment(s) incorporated into the [Act(s)](../1949/19-forests-act-1949.md#DLM255625).*
 
 <a id="DLM2215426"></a>
 
 #### Goods and Services Tax Act 1985 (1985 No 141)
 
-Amendment(s) incorporated into the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+*Amendment(s) incorporated into the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).*
 
 <a id="DLM2215427"></a>
 
 #### Goods and Services Tax Amendment Act 1986 (1986 No 43)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215428"></a>
 
 #### Goods and Services Tax Amendment Act 1988 (1988 No 7)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215429"></a>
 
 #### Goods and Services Tax Amendment Act 1989 (1989 No 8)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215430"></a>
 
 #### Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215431"></a>
 
 #### Goods and Services Tax Amendment Act 1990 (1990 No 64)
 
-Amendment(s) incorporated into the [Act(s)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM212692).
+*Amendment(s) incorporated into the [Act(s)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM212692).*
 
 <a id="DLM2215432"></a>
 
 #### Goods and Services Tax Amendment Act 1992 (1992 No 2)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215433"></a>
 
 #### Harbours Act 1950 (1950 No 34)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215434"></a>
 
 #### Harbours Amendment Act (No 2) 1988 (1988 No 92)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215435"></a>
 
 #### Heavy Engineering Research Levy Act 1978 (1978 No 81)
 
-Amendment(s) incorporated into the [Act(s)](../1978/81-heavy-engineering-research-levy-act-1978.md#DLM25390).
+*Amendment(s) incorporated into the [Act(s)](../1978/81-heavy-engineering-research-levy-act-1978.md#DLM25390).*
 
 <a id="DLM2215436"></a>
 
 #### Immigration Act 1987 (1987 No 74)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).*
 
 <a id="DLM2215437"></a>
 
 #### Import Control Act 1988 (1988 No 157)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215438"></a>
 
 #### Income Tax Act 1994 (1994 No 164)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md).*
 
 <a id="DLM2215439"></a>
 
 #### Insolvency Act 1967 (1967 No 54)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).*
 
 <a id="DLM2215440"></a>
 
 #### Limitation Act 1950 (1950 No 65)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md).*
 
 <a id="DLM2215441"></a>
 
 #### Marine Mammals Protection Act 1978 (1978 No 80)
 
-Amendment(s) incorporated into the [Act(s)](../1978/80-marine-mammals-protection-act-1978.md#DLM25110).
+*Amendment(s) incorporated into the [Act(s)](../1978/80-marine-mammals-protection-act-1978.md#DLM25110).*
 
 <a id="DLM2215442"></a>
 
 #### Maritime Transport Act 1994 (1994 No 104)
 
-Amendment(s) incorporated into the [Act(s)](../1994/104-maritime-transport-act-1994.md#DLM334659).
+*Amendment(s) incorporated into the [Act(s)](../1994/104-maritime-transport-act-1994.md#DLM334659).*
 
 <a id="DLM2215443"></a>
 
 #### Meat Export Control Act 1921–22 (1921–22 No 73)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215444"></a>
 
 #### Medicines Act 1981 (1981 No 118)
 
-Amendment(s) incorporated into the [Act(s)](../1981/118-medicines-act-1981.md#DLM53789).
+*Amendment(s) incorporated into the [Act(s)](../1981/118-medicines-act-1981.md#DLM53789).*
 
 <a id="DLM2215445"></a>
 
 #### Misuse of Drugs Act 1975 (1975 No 116)
 
-Amendment(s) incorporated into the [Act(s)](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).
+*Amendment(s) incorporated into the [Act(s)](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).*
 
 <a id="DLM2215446"></a>
 
 #### Misuse of Drugs Amendment Act 1978 (1978 No 65)
 
-Amendment(s) incorporated into the [Act(s)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069).
+*Amendment(s) incorporated into the [Act(s)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069).*
 
 <a id="DLM2215447"></a>
 
 #### Niue Act 1966 (1966 No 38)
 
-Amendment(s) incorporated into the [Act(s)](../1966/38-niue-act-1966.md#DLM374780).
+*Amendment(s) incorporated into the [Act(s)](../1966/38-niue-act-1966.md#DLM374780).*
 
 <a id="DLM2215448"></a>
 
 #### Ombudsmen Act 1975 (1975 No 9)
 
-Amendment(s) incorporated into the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM430983).
+*Amendment(s) incorporated into the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM430983).*
 
 <a id="DLM2215449"></a>
 
 #### Ozone Layer Protection Act 1990 (1990 No 50)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215450"></a>
 
 #### Ozone Layer Protection Amendment Act 1993 (1993 No 3)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215451"></a>
 
 #### Passports Act 1992 (1992 No 92)
 
-Amendment(s) incorporated into the [Act(s)](../1992/92-passports-act-1992.md#DLM277432).
+*Amendment(s) incorporated into the [Act(s)](../1992/92-passports-act-1992.md#DLM277432).*
 
 <a id="DLM2215452"></a>
 
 #### Privacy Act 1993 (1993 No 28)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).*
 
 <a id="DLM2215453"></a>
 
 #### Ship Registration Act 1992 (1992 No 89)
 
-Amendment(s) incorporated into the [Act(s)](../1992/89-ship-registration-act-1992.md#DLM275026).
+*Amendment(s) incorporated into the [Act(s)](../1992/89-ship-registration-act-1992.md#DLM275026).*
 
 <a id="DLM2215454"></a>
 
 #### State Sector Act 1988 (1988 No 20)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).*
 
 <a id="DLM2215455"></a>
 
 #### Summary Proceedings Act 1957 (1957 No 87)
 
-Amendment(s) incorporated into the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+*Amendment(s) incorporated into the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM310742).*
 
 <a id="DLM2215457"></a>
 
 #### Tariff Act 1988 (1988 No 155)
 
-Amendment(s) incorporated into the [Act(s)](../1988/155-tariff-act-1988.md#DLM136767).
+*Amendment(s) incorporated into the [Act(s)](../1988/155-tariff-act-1988.md#DLM136767).*
 
 <a id="DLM2215458"></a>
 
 #### Tariff Amendment Act 1989 (1989 No 48)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215459"></a>
 
 #### Temporary Safeguard Authorities Act 1987 (1987 No 88)
 
-Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md).
+*Amendment(s) incorporated into the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md).*
 
 <a id="DLM2215461"></a>
 
 #### Trade in Endangered Species Act 1989 (1989 No 18)
 
-Amendment(s) incorporated into the [Act(s)](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965).
+*Amendment(s) incorporated into the [Act(s)](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965).*
 
 <a id="DLM2215462"></a>
 
 #### Trade in Endangered Species Amendment Act 1991 (1991 No 100)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215463"></a>
 
 #### Trade Marks Act 1953 (1953 No 66)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215464"></a>
 
 #### Transit New Zealand Act 1989 (1989 No 75)
 
-Amendment(s) incorporated into the [Act(s)](../1989/75-transit-new-zealand-act-1989.md#DLM173368).
+*Amendment(s) incorporated into the [Act(s)](../1989/75-transit-new-zealand-act-1989.md#DLM173368).*
 
 <a id="DLM2215465"></a>
 
 #### Wheat Industry Research Levies Act 1989 (1989 No 64)
 
-Amendment(s) incorporated into the [Act(s)](../1989/64-wheat-industry-research-levies-act-1989.md#DLM167916).
+*Amendment(s) incorporated into the [Act(s)](../1989/64-wheat-industry-research-levies-act-1989.md#DLM167916).*
 
 <a id="DLM2215466"></a>
 
 #### Wine Makers Act 1981 (1981 No 125)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM2215467"></a>
 
 #### Wool Industry Act 1977 (1977 No 92)
 
-Amendment(s) incorporated into the Act(s).
+*Amendment(s) incorporated into the Act(s).*
 
 <a id="DLM380832"></a>
 
@@ -9520,97 +9510,97 @@ Amendment(s) incorporated into the Act(s).
 
 #### Anthrax Prevention Regulations 1987 (SR 1987/345)
 
-Amendment(s) incorporated into the [regulation(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/345-anthrax-prevention-regulations-1987.md).
+*Amendment(s) incorporated into the [regulation(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/345-anthrax-prevention-regulations-1987.md).*
 
 <a id="DLM2215469"></a>
 
 #### Copyright (Border Protection) Regulations 1994 (SR 1994/309)
 
-Amendment(s) incorporated into the [regulation(s)](../../../secondary-legislation/pco-drafted/1994/309-copyright-border-protection-regulations-1994.md#DLM198197).
+*Amendment(s) incorporated into the [regulation(s)](../../../secondary-legislation/pco-drafted/1994/309-copyright-border-protection-regulations-1994.md#DLM198197).*
 
 <a id="DLM2215470"></a>
 
 #### Forest Produce Import and Export Regulations 1989 (SR 1989/235)
 
-Amendment(s) incorporated into the regulation(s).
+*Amendment(s) incorporated into the regulation(s).*
 
 <a id="DLM2215471"></a>
 
 #### Immigration Regulations 1991 (SR 1991/241)
 
-Amendment(s) incorporated into the regulation(s).
+*Amendment(s) incorporated into the regulation(s).*
 
 <a id="DLM2215472"></a>
 
 #### Trade Marks (Border Protection and Transitional Applications) Regulations 1994 (SR 1994/306)
 
-Amendment(s) incorporated into the regulation(s).
+*Amendment(s) incorporated into the regulation(s).*
 
 <a id="DLM2215473"></a>
 
 #### United Nations Sanctions (Angola) Regulations 1993 (SR 1993/336)
 
-Amendment(s) incorporated into the regulation(s).
+*Amendment(s) incorporated into the regulation(s).*
 
 <a id="DLM2215474"></a>
 
 #### United Nations Sanctions (Federal Republic of Yugoslavia (Serbia and Montenegro)) Regulations 1992 (SR 1992/160)
 
-Amendment(s) incorporated into the regulation(s).
+*Amendment(s) incorporated into the regulation(s).*
 
 <a id="DLM2215475"></a>
 
 #### United Nations Sanctions (Haiti) Regulations 1994 (SR 1994/113)
 
-Amendment(s) incorporated into the regulation(s).
+*Amendment(s) incorporated into the regulation(s).*
 
 <a id="DLM2215476"></a>
 
 #### United Nations Sanctions (Iraq) Regulations 1991 (SR 1991/92)
 
-Amendment(s) incorporated into the [regulation(s)](../../../secondary-legislation/pco-drafted/1991/92-united-nations-sanctions-iraq-regulations-1991.md#DLM146838).
+*Amendment(s) incorporated into the [regulation(s)](../../../secondary-legislation/pco-drafted/1991/92-united-nations-sanctions-iraq-regulations-1991.md#DLM146838).*
 
 <a id="DLM2215477"></a>
 
 #### United Nations Sanctions (Liberia) Regulations 1992 (SR 1992/371)
 
-Amendment(s) incorporated into the regulation(s).
+*Amendment(s) incorporated into the regulation(s).*
 
 <a id="DLM2215478"></a>
 
 #### United Nations Sanctions (Libya) Regulations 1993 (SR 1993/377)
 
-Amendment(s) incorporated into the regulation(s).
+*Amendment(s) incorporated into the regulation(s).*
 
 <a id="DLM2215479"></a>
 
 #### United Nations Sanctions (Republic of Bosnia and Herzegovina) Regulations 1994 (SR 1994/281)
 
-Amendment(s) incorporated into the regulation(s).
+*Amendment(s) incorporated into the regulation(s).*
 
 <a id="DLM2215480"></a>
 
 #### United Nations Sanctions (Rwanda) Regulations 1994 (SR 1994/114)
 
-Amendment(s) incorporated into the regulation(s).
+*Amendment(s) incorporated into the regulation(s).*
 
 <a id="DLM2215481"></a>
 
 #### United Nations Sanctions (Somalia) Regulations 1992 (SR 1992/42)
 
-Amendment(s) incorporated into the [regulation(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/42-united-nations-sanctions-somalia-regulations-1992.md).
+*Amendment(s) incorporated into the [regulation(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/42-united-nations-sanctions-somalia-regulations-1992.md).*
 
 <a id="DLM2215482"></a>
 
 #### United Nations Sanctions (Yugoslavia) Regulations 1991 (SR 1991/237)
 
-Amendment(s) incorporated into the regulation(s).
+*Amendment(s) incorporated into the regulation(s).*
 
 <a id="DLM2215483"></a>
 
 #### Wine Makers Regulations 1990 (SR 1990/77)
 
-Amendment(s) incorporated into the regulation(s).
+*Amendment(s) incorporated into the regulation(s).*
 
 <a id="DLM381216"></a>
 
@@ -9622,13 +9612,13 @@ Amendment(s) incorporated into the regulation(s).
 
 #### Age of Majority Act 1970 (1970 No 137)
 
-So much of [Schedule 1](../1970/137-age-of-majority-act-1970.md#DLM396810) as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the [Act(s)](../1970/137-age-of-majority-act-1970.md#DLM396810).*
 
 <a id="DLM2215485"></a>
 
 #### Constitution Act 1986 (1986 No 114)
 
-So much of [Schedule 1](../1986/114-constitution-act-1986.md#DLM94264) as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the [Act(s)](../1986/114-constitution-act-1986.md#DLM94264).*
 
 <a id="DLM2215486"></a>
 
@@ -9822,61 +9812,61 @@ So much of [Schedule 1](../1986/114-constitution-act-1986.md#DLM94264) as relate
 
 #### Dumping and Countervailing Duties Act 1988 (1988 No 158)
 
-[Section 20](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138395).
+*Amendment(s) incorporated in the [Act(s)](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138395).*
 
 <a id="DLM2215534"></a>
 
 #### Finance Act 1989 (1989 No 13)
 
-[Section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md).*
 
 <a id="DLM2215535"></a>
 
 #### Goods and Services Tax Amendment Act 1986 (1986 No 43)
 
-Section 10.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215536"></a>
 
 #### Goods and Services Tax Amendment Act 1988 (1988 No 7)
 
-Section 9.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215537"></a>
 
 #### Goods and Services Tax Amendment Act 1989 (1989 No 8)
 
-Section 4.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215538"></a>
 
 #### Official Information Amendment Act 1987 (1987 No 8)
 
-So much of [Schedule 3](../1987/8-official-information-amendment-act-1987.md#DLM101358) as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the [Act(s)](../1987/8-official-information-amendment-act-1987.md#DLM101358).*
 
 <a id="DLM2215539"></a>
 
 #### Public Finance Act 1989 (1989 No 44)
 
-So much of [Schedule 1](../1989/44-public-finance-act-1989.md#DLM163182) as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM163182).*
 
 <a id="DLM2215540"></a>
 
 #### State-Owned Enterprises Amendment Act 1987 (1987 No 117)
 
-So much of Schedule 1 as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2215541"></a>
 
 #### State Sector Act 1988 (1988 No 20)
 
-So much of [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).*
 
 <a id="DLM2215542"></a>
 
 #### Tariff Act 1988 (1988 No 155)
 
-So much of [Schedule 2](../1988/155-tariff-act-1988.md#DLM137539) as relates to the Customs Act 1966.
+*Amendment(s) incorporated in the [Act(s)](../1988/155-tariff-act-1988.md#DLM137539).*
 
 <a id="DLM2215543"></a>
 
@@ -10206,6 +10196,8 @@ So much of [Schedule 2](../1988/155-tariff-act-1988.md#DLM137539) as relates to 
 
 [s 308](#DLM380210)
 
+*Amendment(s) incorporated in the Act(s).*
+
 **Customs and Excise Amendment Act (No 3) 2008**
 
 2008-09-16
@@ -10246,7 +10238,7 @@ Sections 231 to 235 of the principal Act, as in force before the commencement of
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Act as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Act as at 17 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -10255,6 +10247,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
 
 Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/221-excise-and-excise-equivalent-duties-motor-spirits-amendment-order-2009.md)
 
