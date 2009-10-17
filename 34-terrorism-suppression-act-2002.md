@@ -9,17 +9,19 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2009-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 17 October 2009
 
 **Assent:** 17 October 2002
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 2
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-The Parliament of New Zealand enacts as follows:
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade and the Ministry of Justice.
 
 <a id="DLM151494"></a>
 
@@ -35,9 +37,15 @@ This Act is the Terrorism Suppression Act 2002.
 
 #### 2 Commencement
 
-(1) Except as provided in subsection [(2)](#DLM151496), this Act comes into force on the day after the date on which it receives the Royal assent.
+(1) Except as provided in subsection (2), this Act comes into force on the day after the date on which it receives the Royal assent.
 
-(2) Sections [18](#DLM152745), [63 to 66](#DLM153337), [68](#DLM153349), [69](#DLM153351), [76](#DLM153368), [79](#DLM153374), and [80](#DLM153376) come into force on a date appointed by Order in Council.
+(2) [Sections 18](#DLM152745), [63 to 66](#DLM153337), [68](#DLM153349), [69](#DLM153351), [76](#DLM2456106), [79](#DLM2456109), and [80](#DLM2456110) come into force on a date appointed by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 18, 63–66, 68, 69, 76, 79, and 80 brought into force, on 5 December 2002, by the [Terrorism Suppression Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/353-terrorism-suppression-act-commencement-order-2002.md#DLM166712) (SR 2002/353).
+
+</details>
 
 <a id="DLM151497"></a>
 
@@ -67,7 +75,7 @@ The purpose of this Act is—
 
 (1) In this Act, unless the context otherwise requires,—
 
-**act** against a specified terrorism convention means an act—
+**act against a specified terrorism convention** means an act—
 
 - (a) that constitutes an offence as defined in a specified terrorism convention; and
 - (b) that is not excluded from the application of the specified terrorism convention (for example, because an international aspect required by 1 or more of its provisions does not exist)
@@ -81,13 +89,13 @@ The purpose of this Act is—
 - (a) associated with Usama bin Laden; and
 - (b) an entity to which that measure is to be applied
 
-**Anti-terrorism Resolution** means Resolution 1373 (2001) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 28 September 2001, a copy of which is set out in Schedule [4](#DLM154166)
+**Anti-terrorism Resolution** means Resolution 1373 (2001) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 28 September 2001, a copy of which is set out in [Schedule 4](#DLM154166)
 
-**Bombings Convention** means the International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations at New York on 15 December 1997, a copy of the English text of which is set out in Schedule [1](#DLM153382)
+**Bombings Convention** means the International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations at New York on 15 December 1997, a copy of the English text of which is set out in [Schedule 1](#DLM153382)
 
-**carried out**, in relation to a terrorist act, has the meaning given to it in section [25(1)](#DLM152757)
+**carried out**, in relation to a terrorist act, has the meaning given to it in [section 25(1)](#DLM152757)
 
-**classified security information** has the meaning given to it in section [32(1)](#DLM152767)
+**classified security information** has the meaning given to it in [section 32(1)](#DLM152767)
 
 **country** includes any State, territory, province, or other part of a country
 
@@ -101,13 +109,7 @@ The purpose of this Act is—
 - (a) for the time being designated under [section 20](#DLM152750) or [22](#DLM152753) as a terrorist entity or associated entity; or
 - (b) that is a United Nations listed terrorist entity
 
-**duly authorised military device** means an explosive article, including, but not restricted to, a shell, bomb, projectile, mine, missile, rocket, shaped charge, grenade, and perforator, manufactured exclusively for lawful military or police purposes and approved for those purposes by the Environmental Risk Management Authority
-
-<details><summary>Amendment history</summary>
-
-- duly authorised military device: this definition was inserted, as from 18 January 2004, by section [4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
-
-</details>
+**duly authorised military device** means an explosive article, including, but not restricted to, a shell, bomb, projectile, mine, missile, rocket, shaped charge, grenade, and perforator, manufactured exclusively for lawful military or Police purposes and approved for those purposes by the Environmental Risk Management Authority
 
 **entity** means a person, group, trust, partnership, or fund, or an unincorporated association or organisation
 
@@ -118,20 +120,14 @@ The purpose of this Act is—
   - (i) toxic chemicals, biological agents or toxins or similar substances; or
   - (ii) radiation or radioactive material
 
-**facility and financial institution** have the meanings referred to in section [44(5)](#DLM152784)
+**facility** and **financial institution** have the meanings referred to in [section 44(5)](#DLM152784)
 
-**Financing Convention** means the International Convention for the Suppression of the Financing of Terrorism, adopted by the General Assembly of the United Nations at New York on 9 December 1999, a copy of the English text of which is set out in Schedule [2](#DLM153723)
+**Financing Convention** means the International Convention for the Suppression of the Financing of Terrorism, adopted by the General Assembly of the United Nations at New York on 9 December 1999, a copy of the English text of which is set out in [Schedule 2](#DLM153723)
 
 **financing of terrorism**—
 
-- (a) means an offence against section [8(1)](#DLM152710) or [(2A)](#DLM152710); but
-- (b) despite paragraph (a), in sections [18](#DLM152745), [68](#DLM153349), and [69](#DLM153351), means an offence of that kind involving a terrorist act of a kind referred to in section [5(1)(b)](#DLM152702) or [(c)](#DLM152702)
-
-<details><summary>Amendment history</summary>
-
-- financing of terrorism: paragraph (a) of this definition was amended, as from 22 June 2005, by section [3](../2005/83-terrorism-suppression-amendment-act-2005.md#DLM358598) Terrorism Suppression Amendment Act 2005 (2005 No 83) by substituting the expression “section 8(1) or (2A)” for the expression “section 8(1)”.
-
-</details>
+- (a) means an offence against [section 8(1) or (2A)](#DLM152710); but
+- (b) despite paragraph (a), in [sections 18](#DLM152745), [68](#DLM153349), and [69](#DLM153351), means an offence of that kind involving a terrorist act of a kind referred to in [section 5(1)(b) or (c)](#DLM152702)
 
 **funds**—
 
@@ -148,15 +144,9 @@ The purpose of this Act is—
 
 **international organisation** means any organisation of States or Governments of States, or any organ or agency of any organisation of that kind
 
-**make available** has the meaning given to it in section [10(6)](#DLM152716)
+**make available** has the meaning given to it in [section 10(6)](#DLM152716)
 
 **manufacture** means any process, including reprocessing, that produces plastic explosives
-
-<details><summary>Amendment history</summary>
-
-- manufacture: this definition was inserted, as from 18 January 2004, by section [4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
-
-</details>
 
 **nuclear facility** means—
 
@@ -167,27 +157,9 @@ The purpose of this Act is—
 
 **nuclear material** has the same meaning as in Article 1(a) of the Nuclear Material Convention
 
-<details><summary>Amendment history</summary>
+**Nuclear Material Convention** means the Convention on the Physical Protection of Nuclear Material, done at New York and Vienna on 3 March 1980, a copy of the English text of which is set out in [Schedule 2A](#DLM153779)
 
-- nuclear material: this definition was inserted, as from 18 January 2004, by section [4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
-
-</details>
-
-**Nuclear Material Convention** means the Convention on the Physical Protection of Nuclear Material, done at New York and Vienna on 3 March 1980, a copy of the English text of which is set out in Schedule [2A](#DLM153779)
-
-<details><summary>Amendment history</summary>
-
-- Nuclear Material Convention: this definition was inserted, as from 18 January 2004, by section [4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
-
-</details>
-
-**nuclear material offence** means an offence against section [13C](#DLM152732)
-
-<details><summary>Amendment history</summary>
-
-- nuclear material offence: this definition was inserted, as from 18 January 2004, by section [4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
-
-</details>
+**nuclear material offence** means an offence against [section 13C](#DLM152732)
 
 **Nuclear Terrorism Convention** means the Convention for the Suppression of Acts of Nuclear Terrorism, adopted by the General Assembly of the United Nations in New York on 13 April 2005, a copy of the English text of which is set out in [Schedule 2C](#DLM1108482)
 
@@ -195,30 +167,18 @@ The purpose of this Act is—
 
 **Official Assignee** means the Official Assignee of New Zealand
 
-**ordinarily resident in New Zealand** has the meaning given to it in subsection [(2)](#DLM152400)
+**ordinarily resident in New Zealand** has the meaning given to it in subsection (2)
 
-**place of public use** —
+**place of public use**—
 
 - (a) means those parts of any building, land, street, waterway, or other location that are accessible or open to members of the public (whether continuously, periodically, or occasionally, and whether for free or on payment of a charge, and whether any owner or occupier of the place is lawfully entitled to exclude or eject any person from the place); and
 - (b) includes any commercial, business, cultural, historical, educational, religious, governmental, entertainment, recreational, or similar place that is so accessible or open to the public
 
 **plastic explosives** means explosive products, including explosives in flexible or elastic sheet form, formulated with 1 or more high explosives that, in their pure form, have a vapour pressure less than 10-4 Pa at a temperature of 25°C; and are formulated with a binder material and are, as a mixture, malleable or flexible at room temperature
 
-<details><summary>Amendment history</summary>
+**Plastic Explosives Convention** means the Convention on the Marking of Plastic Explosives for the Purpose of Detection, done at Montreal on 1 March 1991, a copy of the English text of which is set out in [Schedule 2B](#DLM154120)
 
-- plastic explosives: this definition was inserted, as from 18 January 2004, by section [4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
-
-</details>
-
-**Plastic Explosives Convention** means the Convention on the Marking of Plastic Explosives for the Purpose of Detection, done at Montreal on 1 March 1991, a copy of the English text of which is set out in Schedule [2B](#DLM154120)
-
-<details><summary>Amendment history</summary>
-
-- Plastic Explosives Convention: this definition was inserted, as from 18 January 2004, by section [4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
-
-</details>
-
-**privileged communication** has the meaning given to it in section [45](#DLM152785)
+**privileged communication** has the meaning given to it in [section 45](#DLM152785)
 
 **property**—
 
@@ -233,21 +193,15 @@ The purpose of this Act is—
 - (b) a radioactive material dispersal device; or
 - (c) a radiation-emitting device
 
-**radioactive material** has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md)
+**radioactive material** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Radiation Protection Act 1965
 
-<details><summary>Amendment history</summary>
+**relevant date** has the meaning given to it in [section 69(4)](#DLM153351)
 
-- radioactive material: this definition was inserted, as from 18 January 2004, by section [4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+**relevant place, facility, or system** has the meaning given to it in [section 7(2)](#DLM152707)
 
-</details>
+**relevant State** has the meaning given to it in [section 66(3)](#DLM153345)
 
-**relevant date** has the meaning given to it in section [69(4)](#DLM153351)
-
-**relevant place, facility, or system** has the meaning given to it in section [7(2)](#DLM152707)
-
-**relevant State** has the meaning given to it in section [66(3)](#DLM153345)
-
-**relevant States Parties** has the meaning given to it in section [63(2)](#DLM153337)
+**relevant States Parties** has the meaning given to it in [section 63(2)](#DLM153337)
 
 **Resolution 1267** means Resolution 1267 (1999) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 15 October 1999, a copy of the English text of which is set out in [Schedule 4A](#DLM1108939)
 
@@ -260,18 +214,18 @@ The purpose of this Act is—
 - (a) an intelligence and security agency; or
 - (b) the New Zealand Police
 
-**specified terrorism convention** means any treaty specified in Schedule [3](#DLM154155)
+**specified terrorism convention** means any treaty specified in [Schedule 3](#DLM154155)
 
-**State or government facility** means any conveyance (for example, an aircraft, train, ship, ferry, truck, bus, taxi, or car) or facility (whether permanent or temporary) used or occupied by any of the following persons in connection with their official duties
+**State or government facility** means any conveyance (for example, an aircraft, train, ship, ferry, truck, bus, taxi, or car) or facility (whether permanent or temporary) used or occupied by any of the following persons in connection with their official duties:
 
 - (a) representatives of a State:
 - (b) members of the executive, legislative, or judicial branch of the Government of a State:
 - (c) employees or officials of a State, or of any other public authority or entity:
 - (d) employees or officials of an intergovernmental organisation
 
-**suspicious property report** means a report under section [43](#DLM152782) and that (except as provided in section [44(2)](#DLM152784)) contains the details specified in Schedule [5](#DLM154177)
+**suspicious property report** means a report under [section 43](#DLM152782) and that (except as provided in [section 44(2)](#DLM152784)) contains the details specified in [Schedule 5](#DLM154177)
 
-**suspicious transaction report** has the meaning referred to in section [44(5)](#DLM152784)
+**suspicious transaction report** has the meaning referred to in [section 44(5)](#DLM152784)
 
 **Taliban** means the Afghan faction known as the Taliban, which also calls itself the Islamic Emirate of Afghanistan
 
@@ -280,18 +234,18 @@ The purpose of this Act is—
 - (a) is not Usama bin Laden, an Al-Qaida entity, or the Taliban; but
 - (b) is designated, by or under those resolutions, as an entity to which that measure is to be applied
 
-**terrorist act** is defined in section [5(1)](#DLM152702)
+**terrorist act** is defined in [section 5(1)](#DLM152702)
 
 **terrorist act in armed conflict** means an act—
 
 - (a) that occurs in a situation of armed conflict; and
 - (b) the purpose of which, by its nature or context, is to intimidate a population, or to compel a government or an international organisation to do or abstain from doing any act; and
 - (c) that is intended to cause death or serious bodily injury to a civilian or other person not taking an active part in the hostilities in that situation; and
-- (d) that is not excluded from the application of the Financing Convention by article [3](#DLM153743) of that Convention
+- (d) that is not excluded from the application of the Financing Convention by [article 3](#DLM2476638) of that Convention
 
-**terrorist bombing** means an offence against section [7(1)](#DLM152707)
+**terrorist bombing** means an offence against [section 7(1)](#DLM152707)
 
-**transaction** has the meaning referred to in section [44(5)](#DLM152784).
+**transaction** has the meaning referred to in [section 44(5)](#DLM152784)
 
 **United Nations listed terrorist entity** means an entity that is—
 
@@ -300,15 +254,9 @@ The purpose of this Act is—
 - (c) the Taliban; or
 - (d) a Taliban entity
 
-**unmarked**, in relation to a plastic explosive, means that has not had introduced into it at manufacture, in accordance with the technical annex to the Plastic Explosives Convention, a detection agent listed in Part [2](#DLM154153) of that annex.
+**unmarked**, in relation to a plastic explosive, means that has not had introduced into it at manufacture, in accordance with the technical annex to the Plastic Explosives Convention, a detection agent listed in [Part 2](#DLM154153) of that annex.
 
-<details><summary>Amendment history</summary>
-
-- unmarked: this definition was inserted, as from 18 January 2004, by section [4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
-
-</details>
-
-(2) For the purposes of this Act, a person must be treated as being ordinarily resident in New Zealand if—
+(2) For the purposes of this Act, a person must be treated as being **ordinarily resident in New Zealand** if—
 
 - (a) the person's home is in New Zealand; or
 - (b) the person is residing in New Zealand with the intention of residing in New Zealand indefinitely; or
@@ -323,17 +271,27 @@ The purpose of this Act is—
 - Section 4(1) **Al-Qaida entity**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **deal with**: substituted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **designated terrorist entity**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) **duly authorised military device**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) **financing of terrorism** paragraph (a): amended, on 22 June 2005, by [section 3](../2005/83-terrorism-suppression-amendment-act-2005.md#DLM358598) of the Terrorism Suppression Amendment Act 2005 (2005 No 83).
+- Section 4(1) **manufacture**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) **nuclear facility**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) **nuclear material**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) **Nuclear Material Convention**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) **nuclear material offence**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) **Nuclear Terrorism Convention**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **nuclear terrorism offence**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) **plastic explosives**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) **Plastic Explosives Convention**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) **radioactive device**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) **radioactive material**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) **Resolution 1267**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **Resolution 1333**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **Resolution 1390**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **Taliban**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **Taliban entity**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **United Nations listed terrorist entity**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Subsection (3) was inserted, as from 18 January 2004, by section [4(2)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Section 4(1) **unmarked**: added, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(3): added, on 18 January 2004, by [section 4(2)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -343,31 +301,31 @@ The purpose of this Act is—
 
 (1) An act is a **terrorist act** for the purposes of this Act if—
 
-- (a) the act falls within subsection [(2)](#DLM152702); or
-- (b) the act is an act against a specified terrorism convention (as defined in section [4(1)](#DLM152400)); or
-- (c) the act is a terrorist act in armed conflict (as defined in section [4(1)](#DLM152400)).
+- (a) the act falls within subsection (2); or
+- (b) the act is an act against a specified terrorism convention (as defined in [section 4(1)](#DLM152400)); or
+- (c) the act is a terrorist act in armed conflict (as defined in [section 4(1)](#DLM152400)).
 
-(2) An act falls within this subsection if it is intended to cause, in any 1 or more countries, 1 or more of the outcomes specified in subsection [(3)](#DLM152702), and is carried out for the purpose of advancing an ideological, political, or religious cause, and with the following intention:
+(2) An act falls within this subsection if it is intended to cause, in any 1 or more countries, 1 or more of the outcomes specified in subsection (3), and is carried out for the purpose of advancing an ideological, political, or religious cause, and with the following intention:
 
 - (a) to induce terror in a civilian population; or
 - (b) to unduly compel or to force a government or an international organisation to do or abstain from doing any act.
 
-(3) The outcomes referred to in subsection [(2)](#DLM152702) are—
+(3) The outcomes referred to in subsection (2) are—
 
 - (a) the death of, or other serious bodily injury to, 1 or more persons (other than a person carrying out the act):
 - (b) a serious risk to the health or safety of a population:
-- (c) destruction of, or serious damage to, property of great value or importance, or major economic loss, or major environmental damage, if likely to result in 1 or more outcomes specified in paragraphs [(a)](#DLM152702), [(b)](#DLM152702), and [(d)](#DLM152702):
+- (c) destruction of, or serious damage to, property of great value or importance, or major economic loss, or major environmental damage, if likely to result in 1 or more outcomes specified in paragraphs (a), (b), and (d):
 - (d) serious interference with, or serious disruption to, an infrastructure facility, if likely to endanger human life:
 - (e) introduction or release of a disease-bearing organism, if likely to devastate the national economy of a country.
 
-(4) However, an act does not fall within subsection [(2)](#DLM152702) if it occurs in a situation of armed conflict and is, at the time and in the place that it occurs, in accordance with rules of international law applicable to the conflict.
+(4) However, an act does not fall within subsection (2) if it occurs in a situation of armed conflict and is, at the time and in the place that it occurs, in accordance with rules of international law applicable to the conflict.
 
 (5) To avoid doubt, the fact that a person engages in any protest, advocacy, or dissent, or engages in any strike, lockout, or other industrial action, is not, by itself, a sufficient basis for inferring that the person—
 
-- (a) is carrying out an act for a purpose, or with an intention, specified in subsection [(2)](#DLM152702); or
-- (b) intends to cause an outcome specified in subsection [(3)](#DLM152702).
+- (a) is carrying out an act for a purpose, or with an intention, specified in subsection (2); or
+- (b) intends to cause an outcome specified in subsection (3).
 
-1969 No 24 s [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md); 1987 No 74 s [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); 1987 No 179 s 2(1); Terrorism Act 2000 s 1 (UK); Criminal Code s 83.01(1) (Canada)
+1969 No 24 [s 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md); 1987 No 74 [s 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); 1987 No 179 [s 2(1)](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124828); Terrorism Act 2000 s 1 (UK); Criminal Code s 83.01(1) (Canada)
 
 <a id="DLM152704"></a>
 
@@ -414,7 +372,7 @@ This Act binds the Crown.
   - (i) of the relevant place, facility, or system; and
   - (ii) that results, or is likely to result, in major economic loss.
 
-(2) In subsection [(1)](#DLM152707), **relevant place, facility, or system** means—
+(2) In subsection (1), **relevant place, facility, or system** means—
 
 - (a) a place of public use:
 - (b) a State or government facility:
@@ -442,7 +400,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 8(2): repealed, on 20 November 2007, by [section 7](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034434) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Subsection (2A) was inserted, as from 22 June 2005, by section [4](../2005/83-terrorism-suppression-amendment-act-2005.md#DLM358599) Terrorism Suppression Amendment Act 2005 (2005 No 83).
+- Section 8(2A): inserted, on 22 June 2005, by [section 4](../2005/83-terrorism-suppression-amendment-act-2005.md#DLM358599) of the Terrorism Suppression Amendment Act 2005 (2005 No 83).
 
 </details>
 
@@ -454,26 +412,26 @@ This Act binds the Crown.
 
 (1) A person commits an offence who, without lawful justification or reasonable excuse, deals with any property knowing that the property is—
 
-- (a) property owned or controlled, directly or indirectly, a designated terrorist entity; or
-- (b) property derived or generated from any property of the kind specified in paragraph [(a)](#DLM152713).
+- (a) property owned or controlled, directly or indirectly, by a designated terrorist entity; or
+- (b) property derived or generated from any property of the kind specified in paragraph (a).
 
 (2) For the purposes of subsection (1), examples of a reasonable excuse for dealing with property referred to in those provisions are—
 
 - (a) where the dealing with the property comprises an act that does no more than satisfy essential human needs of (or of a dependant of) an individual designated under this Act:
 - (b) where a financial institution acts to freeze assets of a designated terrorist entity.
 
-(3) Subsection [(1)](#DLM152713) does not apply—
+(3) Subsection (1) does not apply—
 
-- (a) if the Prime Minister has, under section [11](#DLM152719), authorised the dealing with the property; or
-- (b) if the property concerned is the subject of a direction under section [48](#DLM153316) and the dealing concerned forms part of the exercise by the Official Assignee of his or her powers under section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (as modified and applied by section [51(a)](#DLM153319)).
+- (a) if the Prime Minister has, under [section 11](#DLM152719), authorised the dealing with the property; or
+- (b) if the property concerned is the subject of a direction under [section 48](#DLM153316) and the dealing concerned forms part of the exercise by the Official Assignee of his or her powers under [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 (as modified and applied by [section 51(a)](#DLM153319)).
 
-(4) A person who commits an offence against subsection [(1)](#DLM152713) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
+(4) A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
 
 (5) *\[Repealed\]*
 
-(6) A reference in the definition of **deal with** in [section 4](#DLM152400) to the transfer of property that is a security includes a reference to a transfer of the security by way of loan, mortgage, pledge, or bailment, whether in respect of a legal or an equitable interest.
+(6) A reference in the definition of deal with in [section 4](#DLM152400) to the transfer of property that is a security includes a reference to a transfer of the security by way of loan, mortgage, pledge, or bailment, whether in respect of a legal or an equitable interest.
 
-SR 2001/26 rr 3(2), 15
+SR 2001/26 [rr 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/26-united-nations-sanctions-afghanistan-regulations-2001.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/26-united-nations-sanctions-afghanistan-regulations-2001.md)
 
 <details><summary>Amendment history</summary>
 
@@ -497,15 +455,15 @@ SR 2001/26 rr 3(2), 15
 
 (3) An example of making property available with a reasonable excuse, for the purposes of subsection (1), is where the property (for example, items of food, clothing, or medicine) is made available in an act that does no more than satisfy essential human needs of (or of a dependant of) an individual designated under this Act.
 
-(4) Subsection [(1)](#DLM152716) does not apply if the Prime Minister has, under section [11](#DLM152719), authorised the making available of the property or services.
+(4) Subsection (1) does not apply if the Prime Minister has, under [section 11](#DLM152719), authorised the making available of the property or services.
 
-(5) A person who commits an offence against subsection [(1)](#DLM152716) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
+(5) A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
 
 (6) In this section, **make available**, in relation to any property or services, means to make the property or services available in any way and by any means (for example, to send, transfer, deliver, or provide the property or services).
 
-(7) A reference in subsection [(6)](#DLM152716) to the transfer of property that is a security includes a reference to a transfer of the security by way of loan, mortgage, pledge, or bailment, whether in respect of a legal or an equitable interest.
+(7) A reference in subsection (6) to the transfer of property that is a security includes a reference to a transfer of the security by way of loan, mortgage, pledge, or bailment, whether in respect of a legal or an equitable interest.
 
-SR 2001/26 rr 3(2), 16
+SR 2001/26 [rr 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/26-united-nations-sanctions-afghanistan-regulations-2001.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/26-united-nations-sanctions-afghanistan-regulations-2001.md)
 
 <details><summary>Amendment history</summary>
 
@@ -521,21 +479,21 @@ SR 2001/26 rr 3(2), 16
 
 #### 11 Authorisations by Prime Minister
 
-(1) The Prime Minister may, by notice in writing, permit any activity or transaction or class or classes of activities or transactions that would otherwise be prohibited by section [9(1)](#DLM152713) or section [10(1)](#DLM152716).
+(1) The Prime Minister may, by notice in writing, permit any activity or transaction or class or classes of activities or transactions that would otherwise be prohibited by [section 9(1)](#DLM152713) or [section 10(1)](#DLM152716).
 
 (2) Any authorisation of that kind—
 
 - (a) may be subject to terms or conditions; and
 - (b) may be amended, revoked, or revoked and replaced.
 
-(3) If a person has obtained an authorisation of that kind, another person involved in carrying out the activity or transaction or class or classes of activities or transactions to which the authorisation relates is not subject to section [9(1)](#DLM152713) or section [10(1)](#DLM152716).
+(3) If a person has obtained an authorisation of that kind, another person involved in carrying out the activity or transaction or class or classes of activities or transactions to which the authorisation relates is not subject to [section 9(1)](#DLM152713) or [section 10(1)](#DLM152716).
 
-(4) However, subsection [(3)](#DLM152719) does not apply if—
+(4) However, subsection (3) does not apply if—
 
-- (a) the authorisation is subject to terms or conditions imposed under subsection [(2)(a)](#DLM152719); and
+- (a) the authorisation is subject to terms or conditions imposed under subsection (2)(a); and
 - (b) those terms or conditions are not satisfied.
 
-SR 2001/26 rr [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/26-united-nations-sanctions-afghanistan-regulations-2001.md), 16(2); Criminal Code s 83.09 (Canada)
+SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/26-united-nations-sanctions-afghanistan-regulations-2001.md), [16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/26-united-nations-sanctions-afghanistan-regulations-2001.md); Criminal Code s 83.09 (Canada)
 
 ### Recruitment of members of terrorist groups
 
@@ -548,7 +506,7 @@ SR 2001/26 rr [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (a) a designated terrorist entity; or
 - (b) an entity that carries out, or participates in the carrying out of, 1 or more terrorist acts.
 
-(2) A person who commits an offence against subsection [(1)](#DLM152721) is liable on conviction on indictment to imprisonment for a term not exceeding 14 years.
+(2) A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 14 years.
 
 <details><summary>Amendment history</summary>
 
@@ -562,14 +520,14 @@ SR 2001/26 rr [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 #### 13 Participating in terrorist groups
 
-(1) A person commits an offence who participates in a group or organisation for the purpose stated in subsection [(2)](#DLM152723), knowing that or being reckless as to whether the group or organisation is—
+(1) A person commits an offence who participates in a group or organisation for the purpose stated in subsection (2), knowing that or being reckless as to whether the group or organisation is—
 
 - (a) a designated terrorist entity; or
 - (b) an entity that carries out, or participates in the carrying out of, 1 or more terrorist acts.
 
-(2) The purpose referred to in subsection [(1)](#DLM152723) is to enhance the ability of any entity (being an entity of the kind referred to in subsection [(1)(a)](#DLM152723) or [(b)](#DLM152723)) to carry out, or to participate in the carrying out of, 1 or more terrorist acts.
+(2) The purpose referred to in subsection (1) is to enhance the ability of any entity (being an entity of the kind referred to in subsection (1)(a) or (b)) to carry out, or to participate in the carrying out of, 1 or more terrorist acts.
 
-(3) A person who commits an offence against subsection [(1)](#DLM152723) is liable on conviction on indictment to imprisonment for a term not exceeding 14 years.
+(3) A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 14 years.
 
 <details><summary>Amendment history</summary>
 
@@ -582,7 +540,7 @@ SR 2001/26 rr [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 18 January 2004, by section [5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Heading: inserted, on 18 January 2004, by [section 5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -595,11 +553,11 @@ SR 2001/26 rr [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (a) knowing, or being reckless as to whether, that person intends to carry out a terrorist act; or
 - (b) knowing, or being reckless as to whether, that person has carried out a terrorist act.
 
-(2) A person who commits an offence against subsection [(1)](#DLM152726) is liable on conviction on indictment to a term of imprisonment not exceeding 7 years.
+(2) A person who commits an offence against subsection (1) is liable on conviction on indictment to a term of imprisonment not exceeding 7 years.
 
 <details><summary>Amendment history</summary>
 
-- Section 13A was inserted, as from 18 January 2004, by section [5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Section 13A: inserted, on 18 January 2004, by [section 5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -607,7 +565,7 @@ SR 2001/26 rr [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 17 February 2004, by section [5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [5](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227968) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Heading: inserted, on 18 January 2004, by [section 5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -620,9 +578,9 @@ SR 2001/26 rr [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (a) possesses, uses, or manufactures unmarked plastic explosives, knowing they are unmarked; or
 - (b) imports or exports unmarked plastic explosives to or from New Zealand, knowing they are unmarked.
 
-(2) Subsection [(1)](#DLM152730) does not apply in respect of unmarked plastic explosives (not being explosives to which subsection [(3)](#DLM152730) applies) that were lawfully manufactured in, or imported into New Zealand before the commencement of this section and that may, subject to the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), be transported or possessed by—
+(2) Subsection (1) does not apply in respect of unmarked plastic explosives (not being explosives to which subsection (3) applies) that were lawfully manufactured in, or imported into New Zealand before the commencement of this section and that may, subject to the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), be transported or possessed by—
 
-- (a) a person who performs military or police functions during the period that begins with the entry into force of this section and ends 15 years later; or
+- (a) a person who performs military or Police functions during the period that begins with the entry into force of this section and ends 15 years later; or
 - (b) any other person during the period that begins with the entry into force of this section and ends 3 years later.
 
 (3) Nothing in this section applies to unmarked plastic explosives—
@@ -635,7 +593,7 @@ SR 2001/26 rr [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <details><summary>Amendment history</summary>
 
-- Section 13B was inserted, as from 17 February 2004, by section [5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [5](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227968) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Section 13B: inserted, on 17 February 2004, by [section 5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -649,21 +607,22 @@ SR 2001/26 rr [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
   - (i) that causes death, injury, or disease to any person or substantial damage to property; or
   - (ii) with intent to cause, or being reckless as to whether it causes death, injury, or disease to any person or substantial damage to property; or
   - (iii) that causes, or is likely to cause, substantial damage to the environment; or
-- (b) commits theft, as defined in section [219](../1961/43-crimes-act-1961.md#DLM329897) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), of nuclear material knowing that it was nuclear material; or
+- (b) commits theft, as defined in [section 219](../1961/43-crimes-act-1961.md#DLM329897) of the Crimes Act 1961, of nuclear material knowing that it was nuclear material; or
 - (c) fraudulently obtains nuclear material, knowing that it was nuclear material; or
 - (d) makes a demand for nuclear material by threat, or by use of force, or by any other form of intimidation with intent to steal it; or
 - (e) with intent to intimidate, threatens to use nuclear material to cause—
   - (i) death, injury, or disease to any person; or
-  - (ii) substantial damage to any property; or
+  - (ii) substantial damage to any property or to the environment; or
 - (f) with intent to compel any person, international organisation, or State to do, or refrain from doing, any act, threatens to steal nuclear material; or
 - (g) without lawful authority, commits an act, or threatens to commit an act against a nuclear facility, or interferes with the operation of a nuclear facility with intent to cause, or being reckless as to whether it causes, death or serious injury to any person or substantial damage to property or to the environment by exposure to radiation or release of radioactive substances.
 
-(2) A person who commits an offence against subsection [(1)](#DLM152732) is liable on conviction on indictment to imprisonment for a term not exceeding 10 years, or a fine not exceeding $500,000, or both.
+(2) A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 10 years, or a fine not exceeding $500,000, or both.
 
 <details><summary>Amendment history</summary>
 
-- Sections 13C and 13D were inserted, as from 18 January 2004, by section [5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Section 13C: inserted, on 18 January 2004, by [section 5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 13C(1)(a)(iii): added, on 20 November 2007, by [section 12(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034439) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13C(1)(e)(ii): amended, on 20 November 2007, by [section 12(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034439) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13C(1)(f): amended, on 20 November 2007, by [section 12(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034439) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13C(1)(g): added, on 20 November 2007, by [section 12(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034439) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
@@ -673,7 +632,7 @@ SR 2001/26 rr [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 18 January 2004, by section [5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Heading: inserted, on 18 January 2004, by [section 5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -685,7 +644,7 @@ A person commits an offence and is liable on conviction on indictment to a term 
 
 <details><summary>Amendment history</summary>
 
-- Sections 13C and 13D were inserted, as from 18 January 2004, by section [5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Section 13D: inserted, on 18 January 2004, by [section 5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -729,19 +688,15 @@ A person commits an offence and is liable on conviction on indictment to a term 
 
 (1) Each of [sections 7 to 13](#DLM152707) and [13B to 13E](#DLM152730) applies in respect of acts that occurred wholly outside New Zealand, as provided in [sections 15 to 18](#DLM152741).
 
-(2) Subsection [(1)](#DLM152739) does not affect the application of sections [7 to 13](#DLM152707) in respect of—
+(2) Subsection (1) does not affect the application of [sections 7 to 13](#DLM152707) in respect of—
 
 - (a) acts that occurred wholly within New Zealand; or
-- (b) an offence that, under section [7](../1961/43-crimes-act-1961.md#DLM328024) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), is deemed
-
-to be committed in New Zealand; or
-
-- (c) acts that, under section [8A](../1961/43-crimes-act-1961.md#DLM328042) of that Act, are deemed to have taken place within New Zealand.
+- (b) an offence that, under [section 7](../1961/43-crimes-act-1961.md#DLM328024) of the Crimes Act 1961, is deemed to be committed in New Zealand; or
+- (c) acts that, under [section 8A](../1961/43-crimes-act-1961.md#DLM328042) of that Act, are deemed to have taken place within New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Section 14(1): amended, on 20 November 2007, by [section 14](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034443) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Subsection (1) was amended, as from 18 January 2004, by section [6](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219467) Terrorism Suppression Amendment Act 2003 (2003 No 106) by inserting the words “and 13B to 13D” after the words “sections 7 to 13”. *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
 
 </details>
 
@@ -749,7 +704,7 @@ to be committed in New Zealand; or
 
 #### 15 Offences apply to acts outside New Zealand by New Zealand citizens or on New Zealand aircraft and ships
 
-Proceedings may be brought in a New Zealand court for any offence against this Act (other than one against section [43](#DLM152782) or section [47](#DLM152787) or section [47G](#DLM153313)) if the acts alleged to constitute the offence occurred wholly outside New Zealand, but were done—
+Proceedings may be brought in a New Zealand court for any offence against this Act (other than one against [section 43](#DLM152782) or [section 47](#DLM152787) or [section 47G](#DLM153313)) if the acts alleged to constitute the offence occurred wholly outside New Zealand, but were done—
 
 - (a) by a New Zealand citizen:
 - (b) by a person who is ordinarily resident in New Zealand but is not a citizen of any State:
@@ -763,7 +718,7 @@ Proceedings may be brought in a New Zealand court for any offence against this A
 
 <details><summary>Amendment history</summary>
 
-- Section 15 was amended, as from 12 December 2003, by section [9(2)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) Terrorism Suppression Amendment Act 2003 (2003 No 106) by inserting the words “or section 47G” after the expression “section 47”. *See* clause [3(2)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) [Terrorism Suppression Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223404) (SR 2003/317).
+- Section 15: amended, on 12 December 2003, by [section 9(2)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -796,23 +751,23 @@ Even if the acts alleged to constitute the offence occurred wholly outside New Z
 
 <details><summary>Amendment history</summary>
 
-- Section 18 was substituted, as from 18 January 2004, by section [7](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219468) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Section 18: substituted, on 18 January 2004, by [section 7](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219468) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 18: amended, on 20 November 2007, by [section 15](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034444) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 </details>
 
 <a id="DLM152747"></a>
 
-#### 19 Application of [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
+#### 19 Application of Crimes Act 1961
 
-The following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) do not apply in respect of any offence against this Act (except one against section [43](../1961/43-crimes-act-1961.md#DLM328262) or section [47](../1961/43-crimes-act-1961.md#DLM328266) or section [47G](#DLM153313)):
+The following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) do not apply in respect of any offence against this Act (except one against [section 43](#DLM152782) or [section 47](#DLM152787) or [section 47G](#DLM153313)):
 
-- (a) section [8](../1961/43-crimes-act-1961.md#DLM328038) (which relates to jurisdiction in respect of crimes on ships or aircraft beyond New Zealand):
-- (b) section [400](../1961/43-crimes-act-1961.md#DLM332165) (which requires the consent of the Attorney-General to proceedings in certain cases for offences on ships or aircraft).
+- (a) [section 8](../1961/43-crimes-act-1961.md#DLM328038) (which relates to jurisdiction in respect of crimes on ships or aircraft beyond New Zealand):
+- (b) [section 400](../1961/43-crimes-act-1961.md#DLM332165) (which requires the consent of the Attorney-General to proceedings in certain cases for offences on ships or aircraft).
 
 <details><summary>Amendment history</summary>
 
-- Section 19 was amended, as from 12 December 2003 by section [9(2)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) Terrorism Suppression Amendment Act 2003 (2003 No 106) by inserting the words “or section 47G” after the expression “section 47”. *See* clause [3(2)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) [Terrorism Suppression Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223404) (SR 2003/317).
+- Section 19: amended, on 12 December 2003, by [section 9(2)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -826,17 +781,17 @@ The following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DL
 
 (2) On or after designating an entity as a terrorist entity under this Act, the Prime Minister may designate 1 or more other entities as an associated entity under this section.
 
-(3) The Prime Minister may exercise the power given by subsection [(2)](#DLM152750) only if the Prime Minister has good cause to suspect that the other entity—
+(3) The Prime Minister may exercise the power given by subsection (2) only if the Prime Minister has good cause to suspect that the other entity—
 
 - (a) is knowingly facilitating the carrying out of 1 or more terrorist acts by, or with the participation of, the terrorist entity (for example, by financing those acts, in full or in part); or
 - (b) is acting on behalf of, or at the direction of,—
-  - (i) the terrorist entity, knowing that the terrorist entity has done what is referred to in subsection [(1)](#DLM152750); or
-  - (ii) an entity designated as an associated entity under subsection [(2)](#DLM152750) and paragraph [(a)](#DLM152750), knowing that the associated entity is doing what is referred to in paragraph [(a)](#DLM152750); or
-- (c) is an entity (other than an individual) that is wholly owned or effectively controlled, directly or indirectly, by the terrorist entity, or by an entity designated under subsection [(2)](#DLM152750) and paragraph [(a)](#DLM152750) or paragraph [(b)](#DLM152750).
+  - (i) the terrorist entity, knowing that the terrorist entity has done what is referred to in subsection (1); or
+  - (ii) an entity designated as an associated entity under subsection (2) and paragraph (a), knowing that the associated entity is doing what is referred to in paragraph (a); or
+- (c) is an entity (other than an individual) that is wholly owned or effectively controlled, directly or indirectly, by the terrorist entity, or by an entity designated under subsection (2) and paragraph (a) or paragraph (b).
 
 (4) Before designating an entity as a terrorist or associated entity under this section, the Prime Minister must consult with the Attorney-General and the Minister of Foreign Affairs and Trade about the proposed designation.
 
-(5) After an entity is designated as a terrorist or associated entity under this section, the Prime Minister and the Attorney-General must, if practicable before the making of the designation is publicly notified under section [21(c)](#DLM152751) and, if not so practicable, as soon as possible after that notification,—
+(5) After an entity is designated as a terrorist or associated entity under this section, the Prime Minister and the Attorney-General must, if practicable before the making of the designation is publicly notified under [section 21(c)](#DLM152751) and, if not so practicable, as soon as possible after that notification,—
 
 - (a) advise the Leader of the Opposition of the making of the designation; and
 - (b) if requested to do so by the Leader of the Opposition, brief that Leader as to the factual basis for the making of the designation.
@@ -845,20 +800,20 @@ The following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DL
 
 #### 21 Further provisions relating to interim designation
 
-A designation under section [20](#DLM152750)—
+A designation under [section 20](#DLM152750)—
 
 - (a) may be made in respect of an entity only once, and therefore may not be made in respect of an entity who—
-  - (i) is the subject of an earlier designation made under section [20](#DLM152750) that has not yet expired or been revoked; or
-  - (ii) was the subject of a designation under section [20](#DLM152750) that has expired or been revoked:
+  - (i) is the subject of an earlier designation made under [section 20](#DLM152750) that has not yet expired or been revoked; or
+  - (ii) was the subject of a designation under [section 20](#DLM152750) that has expired or been revoked:
 - (b) takes effect on being made, and must be made in writing signed by the Prime Minister:
 - (c) must be publicly notified—
   - (i) by a notice (in the prescribed form (if any)) indicating that it has been made being published in the *Gazette* as soon as practicable; and
-  - (ii) in any other way the Prime Minister directs under section [28(1)](#DLM152760):
+  - (ii) in any other way the Prime Minister directs under [section 28(1)](#DLM152760):
 - (d) must also be notified—
   - (i) by a notice (in the prescribed form (if any)) indicating that it has been made being given (in the prescribed manner (if any)) with all reasonable speed to the designated entity, if practicable, where that entity or a representative of it is in New Zealand; and
-  - (ii) by a notice indicating that it has been made being given to any other persons or bodies, as the Prime Minister directs under section [28(2)](#DLM152760):
-- (e) expires on the close of the 30th day after the day on which it is made, unless it has earlier been revoked by the Prime Minister under section [34](#DLM152771), or by the making of a final designation in respect of the entity concerned, under section [22](#DLM152753):
-- (f) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) or otherwise) or other proceedings before a court and is not sooner revoked under section [23(b)](#DLM152754) or section [34](#DLM152771), continues to operate until those proceedings are withdrawn or finally determined.
+  - (ii) by a notice indicating that it has been made being given to any other persons or bodies, as the Prime Minister directs under [section 28(2)](#DLM152760):
+- (e) expires on the close of the 30th day after the day on which it is made, unless it has earlier been revoked by the Prime Minister under [section 34](#DLM152771), or by the making of a final designation in respect of the entity concerned, under [section 22](#DLM152753):
+- (f) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court and is not sooner revoked under [section 23(b)](#DLM152754) or [section 34](#DLM152771), continues to operate until those proceedings are withdrawn or finally determined.
 
 ### Final designation
 
@@ -870,13 +825,13 @@ A designation under section [20](#DLM152750)—
 
 (2) On or after designating an entity as a terrorist entity under this Act, the Prime Minister may designate 1 or more other entities as an associated entity under this section.
 
-(3) The Prime Minister may exercise the power given by subsection [(2)](#DLM152753) only if the Prime Minister believes on reasonable grounds that the other entity—
+(3) The Prime Minister may exercise the power given by subsection (2) only if the Prime Minister believes on reasonable grounds that the other entity—
 
 - (a) is knowingly facilitating the carrying out of 1 or more terrorist acts by, or with the participation of, the terrorist entity (for example, by financing those acts, in full or in part); or
 - (b) is acting on behalf of, or at the direction of,—
-  - (i) the terrorist entity, knowing that the terrorist entity has done what is referred to in subsection [(1)](#DLM152753); or
-  - (ii) an entity designated as an associated entity under subsection [(2)](#DLM152753) and paragraph [(a)](#DLM152753), knowing that the associated entity is doing what is referred to in paragraph [(a)](#DLM152753); or
-- (c) is an entity (other than an individual) that is wholly owned or effectively controlled, directly or indirectly, by the terrorist entity, or by an entity designated under subsection [(2)](#DLM152753) and paragraph [(a)](#DLM152753) or paragraph [(b)](#DLM152753).
+  - (i) the terrorist entity, knowing that the terrorist entity has done what is referred to in subsection (1); or
+  - (ii) an entity designated as an associated entity under subsection (2) and paragraph (a), knowing that the associated entity is doing what is referred to in paragraph (a); or
+- (c) is an entity (other than an individual) that is wholly owned or effectively controlled, directly or indirectly, by the terrorist entity, or by an entity designated under subsection (2) and paragraph (a) or paragraph (b).
 
 (4) Before designating an entity as a terrorist or associated entity under this section, the Prime Minister must consult with the Attorney-General about the proposed designation.
 
@@ -884,23 +839,23 @@ A designation under section [20](#DLM152750)—
 
 #### 23 Further provisions relating to final designation
 
-A designation under section [22](#DLM152753)—
+A designation under [section 22](#DLM152753)—
 
 - (a) may be made in respect of an entity who—
-  - (i) has never been the subject of a designation made under section [20](#DLM152750); or
-  - (ii) is the subject of a designation under section [20](#DLM152750) that has not yet expired or been revoked; or
-  - (iii) was the subject of a designation under section [20](#DLM152750) that has expired or been revoked:
-- (b) if it is made in respect of an entity who is the subject of a designation made under section [20](#DLM152750) and that has not yet expired or been revoked, revokes that designation under section [20](#DLM152750):
-- (c) may be made in respect of an entity who was earlier the subject of a designation made under section [22](#DLM152753) and that has expired or been revoked (the earlier designation) only if it is based on information that became available after the expiry or revocation of the earlier designation and is significantly different from the information on which the earlier designation was based:
+  - (i) has never been the subject of a designation made under [section 20](#DLM152750); or
+  - (ii) is the subject of a designation under [section 20](#DLM152750) that has not yet expired or been revoked; or
+  - (iii) was the subject of a designation under [section 20](#DLM152750) that has expired or been revoked:
+- (b) if it is made in respect of an entity who is the subject of a designation made under [section 20](#DLM152750) and that has not yet expired or been revoked, revokes that designation under section 20:
+- (c) may be made in respect of an entity who was earlier the subject of a designation made under [section 22](#DLM152753) and that has expired or been revoked (the **earlier designation**) only if it is based on information that became available after the expiry or revocation of the earlier designation and is significantly different from the information on which the earlier designation was based:
 - (d) takes effect on being made, and must be made in writing signed by the Prime Minister:
 - (e) must be publicly notified—
   - (i) by a notice (in the prescribed form (if any)) indicating that it has been made being published in the *Gazette* as soon as practicable; and
-  - (ii) in any other way the Prime Minister directs under section [28(1)](#DLM152760):
+  - (ii) in any other way the Prime Minister directs under [section 28(1)](#DLM152760):
 - (f) must also be notified—
   - (i) by a notice (in the prescribed form (if any)) indicating that it has been made being given (in the prescribed manner (if any)) with all reasonable speed to the designated entity, if practicable, where that entity or a representative of it is in New Zealand; and
-  - (ii) by a notice indicating that it has been made being given to any other persons or bodies, as the Prime Minister directs under section [28(2)](#DLM152760):
+  - (ii) by a notice indicating that it has been made being given to any other persons or bodies, as the Prime Minister directs under [section 28(2)](#DLM152760):
 - (g) *\[Repealed\]*
-- (h) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under Part [I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) or otherwise) or other proceedings before a court and is not sooner revoked under section [34](#DLM152771), continues to operate until those proceedings are withdrawn or finally determined.
+- (h) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court and is not sooner revoked under [section 34](#DLM152771), continues to operate until those proceedings are withdrawn or finally determined.
 
 <details><summary>Amendment history</summary>
 
@@ -915,17 +870,17 @@ A designation under section [22](#DLM152753)—
 
 #### 24 Entity or property need not be in New Zealand
 
-An entity may be designated under section [20](#DLM152750) or section [22](#DLM152753) whether or not any of the following is in New Zealand:
+An entity may be designated under [section 20](#DLM152750) or [section 22](#DLM152753) whether or not any of the following is in New Zealand:
 
 - (a) the entity:
 - (b) property owned or controlled, directly or indirectly, by the entity:
-- (c) property derived or generated from any property of the kind referred to in paragraph [(b)](#DLM152756).
+- (c) property derived or generated from any property of the kind referred to in paragraph (b).
 
 <a id="DLM152757"></a>
 
 #### 25 Carrying out and facilitating terrorist acts
 
-(1) For the purposes of this Act, a terrorist act is carried out if any 1 or more of the following occurs:
+(1) For the purposes of this Act, a terrorist act is **carried out** if any 1 or more of the following occurs:
 
 - (a) planning or other preparations to carry out the act, whether it is actually carried out or not:
 - (b) a credible threat to carry out the act, whether it is actually carried out or not:
@@ -942,7 +897,7 @@ An entity may be designated under section [20](#DLM152750) or section [22](#DLM1
 
 #### 26 Content of notice to designated entity
 
-A notice under section [21(d)(i)](#DLM152751) or section [23(f)(i)](#DLM152754) (to notify the designated entity of the making of the designation under section [20](#DLM152750) or section [22](#DLM152753))—
+A notice under [section 21(d)(i)](#DLM152751) or [section 23(f)(i)](#DLM152754) (to notify the designated entity of the making of the designation under [section 20](#DLM152750) or [section 22](#DLM152753))—
 
 - (a) must state the section under which the designation is made, and whether the entity concerned is designated as a terrorist entity or as an associated entity:
 - (b) may describe the entity concerned by reference to any name or names or associates or other details by which the entity may be identified:
@@ -962,10 +917,10 @@ A notice under section [21(d)(i)](#DLM152751) or section [23(f)(i)](#DLM152754) 
 
 #### 27 Content of notice to public and others
 
-(1) Subsection [(2)](#DLM152759) applies to—
+(1) Subsection (2) applies to—
 
-- (a) a notice under section [21(c)(i)](#DLM152751) or section [23(e)(i)](#DLM152754) (to notify publicly the making of a designation under section [20](#DLM152750) or section [22](#DLM152753)); and
-- (b) a notice under section [21(d)(ii)](#DLM152751) or section [23(f)(ii)](#DLM152754) (to notify specified persons or bodies of the making of a designation under section [20](#DLM152750) or section [22](#DLM152753)).
+- (a) a notice under [section 21(c)(i)](#DLM152751) or [section 23(e)(i)](#DLM152754) (to notify publicly the making of a designation under [section 20](#DLM152750) or [section 22](#DLM152753)); and
+- (b) a notice under [section 21(d)(ii)](#DLM152751) or [section 23(f)(ii)](#DLM152754) (to notify specified persons or bodies of the making of a designation under [section 20](#DLM152750) or [section 22](#DLM152753)).
 
 (2) The notice—
 
@@ -987,40 +942,40 @@ A notice under section [21(d)(i)](#DLM152751) or section [23(f)(i)](#DLM152754) 
 
 #### 28 Further notification of making of designation
 
-(1) The Prime Minister may, for the purposes of section [21(c)(ii)](#DLM152751) or section [23(e)(ii)](#DLM152754), direct that the making of a designation under section [20](#DLM152750) or section [22](#DLM152753) be publicly notified (other than by notice in the *Gazette*, and either in the prescribed manner or form or both (if any) or in any other manner or form or both that the Prime Minister thinks fit).
+(1) The Prime Minister may, for the purposes of [section 21(c)(ii)](#DLM152751) or [section 23(e)(ii)](#DLM152754), direct that the making of a designation under [section 20](#DLM152750) or [section 22](#DLM152753) be publicly notified (other than by notice in the *Gazette*, and either in the prescribed manner or form or both (if any) or in any other manner or form or both that the Prime Minister thinks fit).
 
-(2) The Prime Minister may, for the purposes of section [21(d)(ii)](#DLM152751) or section [23(f)(ii)](#DLM152754), direct that notice of the making of a designation under section [20](#DLM152750) or section [22](#DLM152753) be given (either in the prescribed manner or in any other manner that the Prime Minister thinks fit) to any persons or bodies that the Prime Minister thinks fit (for example, to any registered banks or other persons—
+(2) The Prime Minister may, for the purposes of [section 21(d)(ii)](#DLM152751) or [section 23(f)(ii)](#DLM152754), direct that notice of the making of a designation under [section 20](#DLM152750) or [section 22](#DLM152753) be given (either in the prescribed manner or in any other manner that the Prime Minister thinks fit) to any persons or bodies that the Prime Minister thinks fit (for example, to any registered banks or other persons—
 
-- (a) who may possess property which may be property to which section [9(1)](#DLM152713) relates; or
-- (b) who may make available property or services to which section [10(1)](#DLM152716) may relate).
+- (a) who may possess property which may be property to which [section 9(1)](#DLM152713) relates; or
+- (b) who may make available property or services to which [section 10(1)](#DLM152716) may relate).
 
 <a id="DLM152761"></a>
 
 #### 29 Designations not invalid for certain reasons
 
-No designation under section [20](#DLM152750) or section [22](#DLM152753) is invalid just because—
+No designation under [section 20](#DLM152750) or [section 22](#DLM152753) is invalid just because—
 
 - (a) the entity concerned was not, before the designation was made, given notice that it may be made, or a chance to comment on whether it should be made, or both:
-- (b) the making of it has not been notified, or notice of the making of it has not been given, in the manner or form required by section [21](#DLM152751) or section [23](#DLM152754).
+- (b) the making of it has not been notified, or notice of the making of it has not been given, in the manner or form required by [section 21](#DLM152751) or [section 23](#DLM152754).
 
 <a id="DLM152762"></a>
 
 #### 29A Changes of description of designated entities
 
-(1) If satisfied that an entity designated under section [22](#DLM152753) should have a description other than that under which the entity was designated (or than the description stated in the most recent notice under this subsection relating to the entity), the Prime Minister may, by signing a written notice to that effect, state a new description for the entity.
+(1) If satisfied that an entity designated under [section 22](#DLM152753) should have a description other than that under which the entity was designated (or than the description stated in the most recent notice under this subsection relating to the entity), the Prime Minister may, by signing a written notice to that effect, state a new description for the entity.
 
 (2) The notice must identify the entity by reference to—
 
 - (a) its most recent description; and
 - (b) the notice in the *Gazette* in which that description was stated.
 
-(3) Sections [23(e)](#DLM152754) and [23(f)](#DLM152754) apply to the notice as if it were a designation under section [22](#DLM152753); and section [28(2)](#DLM152760) applies accordingly.
+(3) [Sections 23(e)](#DLM152754) and 23(f) apply to the notice as if it were a designation under [section 22](#DLM152753); and [section 28(2)](#DLM152760) applies accordingly.
 
-(4) The stating of the new description does not affect the designation of the entity and (in particular) does not affect the application of section [35(1)](#DLM152772) to it.
+(4) The stating of the new description does not affect the designation of the entity and (in particular) does not affect the application of [section 35(1)](#DLM152772) to it.
 
 <details><summary>Amendment history</summary>
 
-- Section 29A was inserted, as from 17 November 2003 by section [8](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219470) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [3(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) [Terrorism Suppression Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223404) (SR 2003/317).
+- Section 29A: inserted, on 17 November 2003, by [section 8](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219470) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -1030,7 +985,7 @@ No designation under section [20](#DLM152750) or section [22](#DLM152753) is inv
 
 #### 30 Information available to Prime Minister
 
-In considering whether to make or to revoke a designation under section [20](#DLM152750) or section [22](#DLM152753) or section [34](#DLM152771), the Prime Minister may take into account any relevant information, including classified security information.
+In considering whether to make or to revoke a designation under [section 20](#DLM152750) or [section 22](#DLM152753) or [section 34](#DLM152771), the Prime Minister may take into account any relevant information, including classified security information.
 
 <a id="DLM152766"></a>
 
@@ -1051,25 +1006,25 @@ In considering whether to make or to revoke a designation under section [20](#DL
 (1) In this Act, **classified security information** means information—
 
 - (a) relevant to whether there are or may be grounds for designating an identifiable entity under this Act as a terrorist entity or as an associated entity; and
-- (b) held by a specified agency (as defined in section [4(1)](#DLM152400)); and
-- (c) that the head of the specified agency certifies in writing (in the prescribed form (if any)) cannot be disclosed except to the extent provided in section [38](#DLM152775) or section [39](#DLM152777) because, in the opinion of the head of the specified agency—
-  - (i) the information is information of a kind specified in subsection [(2)](#DLM152767); and
-  - (ii) disclosure of the information would be disclosure of a kind specified in subsection [(3)](#DLM152767).
+- (b) held by a specified agency (as defined in [section 4(1)](#DLM152400)); and
+- (c) that the head of the specified agency certifies in writing (in the prescribed form (if any)) cannot be disclosed except to the extent provided in [section 38](#DLM152775) or [section 39](#DLM152777) because, in the opinion of the head of the specified agency—
+  - (i) the information is information of a kind specified in subsection (2); and
+  - (ii) disclosure of the information would be disclosure of a kind specified in subsection (3).
 
-(2) Information falls within subsection [(1)(c)(i)](#DLM152767) if it—
+(2) Information falls within subsection (1)(c)(i) if it—
 
 - (a) might lead to the identification of, or provide details of, the source of the information, the nature, content, or scope of the information, or the nature or type of the assistance or operational methods available to the specified agency; or
 - (b) is about particular operations that have been undertaken, or are being or are proposed to be undertaken, in pursuance of any of the functions of the specified agency; or
 - (c) has been provided to the specified agency by the government of another country or by an agency of a government of another country or by an international organisation, and is information that cannot be disclosed by the specified agency because the government or agency or organisation by which the information has been provided will not consent to the disclosure.
 
-(3) Disclosure of information falls within subsection [(1)(c)(ii)](#DLM152767) if the disclosure would be likely—
+(3) Disclosure of information falls within subsection (1)(c)(ii) if the disclosure would be likely—
 
 - (a) to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 - (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the government of another country or any agency of such a government, or by any international organisation; or
 - (c) to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial; or
 - (d) to endanger the safety of any person.
 
-1987 No 74 s [114B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+1987 No 74 [s 114B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 ### Review, revocation, and expiry of designations
 
@@ -1077,33 +1032,33 @@ In considering whether to make or to revoke a designation under section [20](#DL
 
 #### 33 Judicial review of designations
 
-Nothing in this Act prevents a person from bringing any judicial review (whether under Part [I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) or otherwise) or other proceedings before a court arising out of, or relating to, the making of a designation under this Act.
+Nothing in this Act prevents a person from bringing any judicial review (whether under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court arising out of, or relating to, the making of a designation under this Act.
 
 <a id="DLM152771"></a>
 
 #### 34 Revocation of designations
 
-(1) The Prime Minister may at any time revoke a designation made under section [20](#DLM152750) or section [22](#DLM152753), either on the Prime Minister's own initiative or on an application in writing for the purpose—
+(1) The Prime Minister may at any time revoke a designation made under [section 20](#DLM152750) or [section 22](#DLM152753), either on the Prime Minister's own initiative or on an application in writing for the purpose—
 
 - (a) by the entity who is the subject of the designation; or
 - (b) by a third party with an interest in the designation that, in the Prime Minister's opinion, is an interest apart from any interest in common with the public.
 
-(2) Without limiting subsection [(1)(b)](#DLM152771), a party may have an interest in a designation apart from any interest in common with the public through—
+(2) Without limiting subsection (1)(b), a party may have an interest in a designation apart from any interest in common with the public through—
 
-- (a) possessing or controlling, or having an interest in, property to which section [9](#DLM152713) applies as a result of the designation; or
-- (b) making available property or services to which section [10](#DLM152716) applies as a result of the designation; or
+- (a) possessing or controlling, or having an interest in, property to which [section 9](#DLM152713) applies as a result of the designation; or
+- (b) making available property or services to which [section 10](#DLM152716) applies as a result of the designation; or
 - (c) having an especially close association with the designated entity or its interests or objectives.
 
-(3) An application under subsection [(1)](#DLM152771) for revocation of a designation must be based on the grounds—
+(3) An application under subsection (1) for revocation of a designation must be based on the grounds—
 
-- (a) that the designation should not stand because the entity concerned does not satisfy the test stated in section [20(1)](#DLM152750) or [(3)](#DLM151497) or, as the case requires, in section [22(1)](#DLM152753) or [(3)](#DLM151497); or
+- (a) that the designation should not stand because the entity concerned does not satisfy the test stated in [section 20(1) or (3)](#DLM152750) or, as the case requires, in [section 22(1) or (3)](#DLM152753); or
 - (b) that the entity concerned is no longer involved in any way in acts of the kind that made, or that would make, the entity eligible for designation.
 
-(4) However, the Prime Minister may not refuse an application to revoke a designation under section [20](#DLM152750) or section [22](#DLM152753) without having first consulted with the Attorney-General about the proposed refusal.
+(4) However, the Prime Minister may not refuse an application to revoke a designation under [section 20](#DLM152750) or [section 22](#DLM152753) without having first consulted with the Attorney-General about the proposed refusal.
 
-(5) Except as provided in subsection [(4)](#DLM152771), subsection [(1)](#DLM152771) overrides every other provision of this Act.
+(5) Except as provided in subsection (4), subsection (1) overrides every other provision of this Act.
 
-1987 No 74 s [114N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+1987 No 74 [s 114N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <a id="DLM152772"></a>
 
@@ -1158,20 +1113,20 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 (1) This section applies to any proceedings in a court arising out of, or relating to, the making of a designation under this Act.
 
-(2) The Court must determine the proceedings on the basis of information available to it (whether or not that information has been disclosed to or responded to by all parties to the proceedings).
+(2) The court must determine the proceedings on the basis of information available to it (whether or not that information has been disclosed to or responded to by all parties to the proceedings).
 
 (3) If information presented, or proposed to be presented, by the Crown includes classified security information,—
 
 - (a) except where proceedings are before the Court of Appeal, the proceedings must be heard and determined by the Chief High Court Judge, or by 1 or more Judges nominated by the Chief High Court Judge, or both; and
-- (b) the Court must, on a request for the purpose by the Attorney-General and if satisfied that it is desirable to do so for the protection of (either all or part of) the classified security information, receive or hear (the relevant part or all of) the classified security information in the absence of—
+- (b) the court must, on a request for the purpose by the Attorney-General and if satisfied that it is desirable to do so for the protection of (either all or part of) the classified security information, receive or hear (the relevant part or all of) the classified security information in the absence of—
   - (i) the designated entity concerned; and
   - (ii) all barristers or solicitors (if any) representing that entity; and
   - (iii) members of the public.
 
 (4) Without limiting subsection (3), if the designated entity concerned participates in proceedings,—
 
-- (a) the Court must approve a summary of the information of the kind referred to in [section 32(2)](#DLM152767) that is presented by the Attorney-General except to the extent that a summary of any particular part of the information would itself involve disclosure that would be likely to prejudice the interests referred to in section 32(3); and
-- (b) on being approved by the Court a copy of the statement must be given to the entity concerned.
+- (a) the court must approve a summary of the information of the kind referred to in [section 32(2)](#DLM152767) that is presented by the Attorney-General except to the extent that a summary of any particular part of the information would itself involve disclosure that would be likely to prejudice the interests referred to in section 32(3); and
+- (b) on being approved by the court a copy of the statement must be given to the entity concerned.
 
 (5) Nothing in this section limits [section 27](../1950/54-crown-proceedings-act-1950.md#DLM261978) of the Crown Proceedings Act 1950 or any rule of law that authorises or requires the withholding of a document or the refusal to answer a question on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest.
 
@@ -1201,10 +1156,10 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 (1) Any general practices and procedures that may be necessary to implement the procedures specified in [section 38](#DLM152775) and to ensure that classified security information is protected in all proceedings to which that section relates must be agreed between the Chief Justice and the Attorney-General as soon as practicable after the commencement of this section, and revised from time to time.
 
-(2) Without limiting the generality of subsection [(1)](#DLM152778), general practices and procedures may be agreed under that subsection on the following matters:
+(2) Without limiting the generality of subsection (1), general practices and procedures may be agreed under that subsection on the following matters:
 
 - (a) measures relating to the physical protection of the information during all proceedings to which [section 38](#DLM152775) relates:
-- (b) the manner in which the information may be provided to the Court:
+- (b) the manner in which the information may be provided to the court:
 - (c) measures to preserve the integrity of the information until any appeals are withdrawn or finally determined.
 
 <details><summary>Amendment history</summary>
@@ -1231,12 +1186,12 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 #### 42 Notification of revocation, expiry, or invalidity of designations
 
-(1) If a designation under this Act expires or is revoked or is found to be or to have been invalid, under section [34](#DLM152771) or section [35](#DLM152772) or by virtue of any judicial review (whether under Part [I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) or otherwise) or other proceedings before a court, the Prime Minister must—
+(1) If a designation under this Act expires or is revoked or is found to be or to have been invalid, under [section 34](#DLM152771) or [section 35](#DLM152772) or by virtue of any judicial review (whether under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court, the Prime Minister must—
 
 - (a) ensure that notice of the revocation or expiry or invalidity is published in the *Gazette* as soon as practicable; and
-- (b) take all reasonable steps to ensure that notice of the revocation or expiry or invalidity is given, in the manner and form required by section [21(d)](#DLM152751) or section [23(f)](#DLM152754), to every person and body specified in subsection [(2)](#DLM152780) who is not already aware of it.
+- (b) take all reasonable steps to ensure that notice of the revocation or expiry or invalidity is given, in the manner and form required by [section 21(d)](#DLM152751) or [section 23(f)](#DLM152754), to every person and body specified in subsection (2) who is not already aware of it.
 
-(2) The persons and bodies referred to in subsection [(1)(b)](#DLM152780) are every person or body to whom notice of the making of the designation was given under section [21(d)](#DLM152751) or section [23(f)](#DLM152754).
+(2) The persons and bodies referred to in subsection (1)(b) are every person or body to whom notice of the making of the designation was given under [section 21(d)](#DLM152751) or [section 23(f)](#DLM152754).
 
 ### Duty to report suspicions relating to property
 
@@ -1247,17 +1202,17 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 (1) This section applies to—
 
 - (a) property owned or controlled, directly or indirectly, by a designated terrorist entity; and
-- (b) property derived or generated from any property of the kind specified in paragraph [(a)](#DLM152782).
+- (b) property derived or generated from any property of the kind specified in paragraph (a).
 
-(2) A financial institution or other person in possession or immediate control of property that the financial institution or other person suspects on reasonable grounds is or may be property to which this section applies must, as soon as practicable after forming that suspicion, report it to the Commissioner of Police, in accordance with section [44](#DLM152784).
+(2) A financial institution or other person in possession or immediate control of property that the financial institution or other person suspects on reasonable grounds is or may be property to which this section applies must, as soon as practicable after forming that suspicion, report it to the Commissioner of Police, in accordance with [section 44](#DLM152784).
 
-(3) Nothing in subsection [(2)](#DLM152782) requires any lawyer to disclose any privileged communication (as defined in section [45](#DLM152785)).
+(3) Nothing in subsection (2) requires any lawyer to disclose any privileged communication (as defined in [section 45](#DLM152785)).
 
-(4) Every person who knowingly contravenes subsection [(2)](#DLM152782) commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 1 year.
+(4) Every person who knowingly contravenes subsection (2) commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 1 year.
 
-(5) In this section, **financial institution** has the meaning referred to in section [44(5)](#DLM152784).
+(5) In this section, **financial institution** has the meaning referred to in [section 44(5)](#DLM152784).
 
-1996 No 9 s [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+1996 No 9 [s 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1270,28 +1225,38 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 #### 44 Nature of suspicious property report
 
-(1) Except as provided in subsection [(2)](#DLM152784), every report under section [43](#DLM152782) must—
+(1) Except as provided in subsection (2), every report under [section 43](#DLM152782) must—
 
-- (a) contain the details specified in Schedule [5](#DLM154177); and
-- (b) if made by a financial institution, be signed by someone authorised to sign reports under section [43](#DLM152782) on behalf of the financial institution (unless the report is forwarded by email or another similar means of communication); and
-- (c) if made by any other person, be signed by the person or by someone authorised to sign reports under section [43](#DLM152782) on behalf of the person (unless the report is forwarded by email or another similar means of communication); and
+- (a) contain the details specified in [Schedule 5](#DLM154177); and
+- (b) if made by a financial institution or by a reporting entity, be signed by someone authorised to sign reports under [section 43](#DLM152782) on behalf of the financial institution or the reporting entity (unless the report is forwarded by email or another similar means of communication); and
+- (c) if made by any other person, be signed by the person or by someone authorised to sign reports under [section 43](#DLM152782) on behalf of the person (unless the report is forwarded by email or another similar means of communication); and
 - (d) be forwarded, in writing, to the Commissioner of Police at Police National Headquarters at Wellington—
   - (i) by way of transmission by fax; or
-  - (ii) by another means (including, without limitation, by email or another similar means of communication) that may be agreed from time to time between that Commissioner and the financial institution or person concerned.
+  - (ii) by another means (including, without limitation, by email or another similar means of communication) that may be agreed from time to time between that Commissioner and the financial institution or reporting entity, as the case may be, or person concerned.
 
-(2) However, if the urgency of the situation requires, a report under section [43](#DLM152782) may be made orally to any member of the police authorised for the purpose by the Commissioner of Police, but in any case of that kind the financial institution or other person must, as soon as practicable, forward to that Commissioner a report that complies with the requirements of subsection [(1)](#DLM152784).
+(2) However, if the urgency of the situation requires, a report under [section 43](#DLM152782) may be made orally to any constable authorised for the purpose by the Commissioner of Police, but in any case of that kind the financial institution or the reporting entity or other person must, as soon as practicable, forward to that Commissioner a report that complies with the requirements of subsection (1).
 
-(3) The Commissioner of Police may confer the authority to receive a report under subsection [(2)](#DLM152784) on any specified member of the police or on members of the police of any specified level of position or class, or on any member or members of the police for the time being holding any specified office or specified class of offices.
+(3) The Commissioner of Police may confer the authority to receive a report under subsection (2) on any specified constable or on constables of any specified level of position or class, or on any constable or constables for the time being holding any specified office or specified class of offices.
 
-(4) If a report under section [43](#DLM152782) is made by or on behalf of a financial institution in respect of property that came into the possession or immediate control of the financial institution through a transaction conducted or proposed to be conducted through the financial institution, the financial institution need not make a suspicious transaction report in respect of the transaction or proposed transaction unless asked to do so by or on behalf of the Commissioner of Police.
+(4) If a report under [section 43](#DLM152782) is made by or on behalf of a financial institution or reporting entity in respect of property that came into the possession or immediate control of the financial institution or reporting entity through a transaction conducted or proposed to be conducted through the financial institution or reporting entity, the financial institution or reporting entity need not make a suspicious transaction report in respect of the transaction or proposed transaction unless asked to do so by or on behalf of the Commissioner of Police.
 
-(5) In this section, section [47](#DLM152787), and Schedule [5](#DLM154177), **facility**, **financial institution**, **suspicious transaction report**, and **transaction** have the meanings given to them in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
+(5) In this section, [section 47](#DLM152787), and [Schedule 5](#DLM154177),—
 
-1996 No 9 s [15(2)-(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+- (a) in the case of a financial institution to which the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) applies, **facility**, **financial institution**, **suspicious transaction report**, and **transaction** have the meanings given to them in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of that Act; and
+- (b) in the case of a reporting entity to which the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) applies, **facility**, **reporting entity**, **suspicious transaction report**, and **transaction** have the meanings given to them in [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of that Act.
+
+1996 No 9 [s 15(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 44(1)(b): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 44(1)(d)(ii): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 44(2): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 44(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 44(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 44(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 44(4): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 44(5): substituted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
 
@@ -1299,13 +1264,13 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 #### 45 Privileged communication defined
 
-(1) For the purposes of section [43(3)](#DLM152782), a communication is a privileged communication only if—
+(1) For the purposes of [section 43(3)](#DLM152782), a communication is a privileged communication only if—
 
 - (a) it is a confidential communication, whether oral or written, passing between—
   - (i) a lawyer in his or her professional capacity and another lawyer in that capacity; or
   - (ii) a lawyer in his or her professional capacity and his or her client,—
 
-whether made directly or indirectly through an agent of either; and
+  whether made directly or indirectly through an agent of either; and
 
 - (b) it is made or brought into existence for the purpose of obtaining or giving legal advice or assistance; and
 - (c) it is not made or brought into existence for the purpose of committing or furthering the commission of some illegal or wrongful act.
@@ -1314,7 +1279,7 @@ whether made directly or indirectly through an agent of either; and
 
 (3) For the purposes of this section, references to a lawyer include a firm or an incorporated law firm (within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)) in which he or she is, or is held out to be, a partner, director, or shareholder.
 
-1996 No 9 s [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+1996 No 9 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1327,21 +1292,21 @@ whether made directly or indirectly through an agent of either; and
 
 #### 46 Protection of persons
 
-(1) A person has immunity from civil, criminal, or disciplinary proceedings under subsection [(2)](#DLM152786) if the person—
+(1) A person has immunity from civil, criminal, or disciplinary proceedings under subsection (2) if the person—
 
-- (a) acts in purported compliance with the requirements of section [9](#DLM152713) or section [10](#DLM152716) or both; or
-- (b) reports a suspicion to the Commissioner of Police under section [43](#DLM152782); or
+- (a) acts in purported compliance with the requirements of [section 9](#DLM152713) or [section 10](#DLM152716) or both; or
+- (b) reports a suspicion to the Commissioner of Police under [section 43](#DLM152782); or
 - (c) otherwise discloses information to the Commissioner of Police in connection with a report of that kind.
 
-(2) No civil, criminal, or disciplinary proceedings lie against a person to whom subsection [(1)](#DLM152786) applies—
+(2) No civil, criminal, or disciplinary proceedings lie against a person to whom subsection (1) applies—
 
-- (a) in respect of the acts of the person in good faith and with reasonable care in purported compliance with the requirements of section [9](#DLM152713) or section [10](#DLM152716) or both; or
-- (b) in respect of the report or disclosure, or the manner of the report or disclosure, by that person, of the information referred to in subsection [(1)(b)](#DLM152786) and [(c)](#DLM152786); or
+- (a) in respect of the acts of the person in good faith and with reasonable care in purported compliance with the requirements of [section 9](#DLM152713) or [section 10](#DLM152716) or both; or
+- (b) in respect of the report or disclosure, or the manner of the report or disclosure, by that person, of the information referred to in subsection (1)(b) and (c); or
 - (c) for any consequences that follow from the report or disclosure of that information.
 
-(3) However, subsection [(2)(b)](#DLM152786) and [(c)](#DLM152786) do not apply if the information was reported or disclosed in bad faith, or without reasonable care having been taken in determining, before the report or disclosure, that the property is or may be property to which section [43](#DLM152782) applies.
+(3) However, subsection (2)(b) and (c) do not apply if the information was reported or disclosed in bad faith, or without reasonable care having been taken in determining, before the report or disclosure, that the property is or may be property to which [section 43](#DLM152782) applies.
 
-1996 No 9 s [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+1996 No 9 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
 
 <a id="DLM152787"></a>
 
@@ -1349,28 +1314,35 @@ whether made directly or indirectly through an agent of either; and
 
 (1) This section applies in respect of the following information:
 
-- (a) any report under section [43](#DLM152782):
+- (a) any report under [section 43](#DLM152782):
 - (b) any information the disclosure of which will identify, or is reasonably likely to identify, any person—
-  - (i) as a person who, in his or her capacity as an officer, employee, or agent of a financial institution, has handled or identified property that was the subject of a report under section [43](#DLM152782); or
-  - (ii) as a person who has prepared a report under section [43](#DLM152782); or
-  - (iii) as a person who has made a report under section [43](#DLM152782):
-- (c) any information that discloses or is reasonably likely to disclose the existence of a report under section [43](#DLM152782).
+  - (i) as a person who, in his or her capacity as an officer, employee, or agent of a financial institution or reporting entity, has handled or identified property that was the subject of a report under [section 43](#DLM152782); or
+  - (ii) as a person who has prepared a report under [section 43](#DLM152782); or
+  - (iii) as a person who has made a report under [section 43](#DLM152782):
+- (c) any information that discloses or is reasonably likely to disclose the existence of a report under [section 43](#DLM152782).
 
-(2) No member of the police may disclose any information to which this section applies except for the purposes of the enforcement of this Act, or for the purposes of the detection, investigation, and prosecution of an offence under this Act.
+(2) No constable may disclose any information to which this section applies except for the purposes of the enforcement of this Act, or for the purposes of the detection, investigation, and prosecution of an offence under this Act.
 
-(3) Nothing in subsection [(2)](#DLM152787) limits the provision of assistance under the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056).
+(3) Nothing in subsection (2) limits the provision of assistance under the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056).
 
-(4) No person may disclose, in any judicial proceeding (within the meaning of section [108](../1961/43-crimes-act-1961.md#DLM328793) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)) any information to which this section applies, unless the Judge or, as the case requires, the person presiding at the proceeding, is satisfied that the disclosure of the information is necessary in the interests of justice.
+(4) No person may disclose, in any judicial proceeding (within the meaning of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961) any information to which this section applies, unless the Judge or, as the case requires, the person presiding at the proceeding, is satisfied that the disclosure of the information is necessary in the interests of justice.
 
-(5) Every person who knowingly contravenes subsection [(4)](#DLM152787) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
+(5) Every person who knowingly contravenes subsection (4) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
 
-1996 No 9 s [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+1996 No 9 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 47(1)(b)(i): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 47(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 ### Customs' powers in relation to certain property
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 12 December 2003 by section [9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [3(2)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) [Terrorism Suppression Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223404) (SR 2003/317).
+- Heading: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -1382,7 +1354,8 @@ whether made directly or indirectly through an agent of either; and
 
 - (a) the goods came to his or her attention, or into his or her possession, during a search, inspection, audit, or examination under—
   - (i) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
-  - (ii) Part [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) (which relates to reporting of imports and exports of cash); and
+  - (ia) [subpart 6](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140932) of Part 2 and [sections 114](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140998) and [115](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353130) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; or
+  - (ii) [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 (which relates to reporting of imports and exports of cash); and
 - (b) the goods are in New Zealand and he or she is satisfied that they either—
   - (i) are being, or are intended to be, exported from New Zealand; or
   - (ii) are being, or have been, imported into New Zealand; and
@@ -1393,15 +1366,16 @@ whether made directly or indirectly through an agent of either; and
   - (i) that the goods are cash or cash equivalents owned or controlled, directly or indirectly, by an entity; and
   - (ii) that the entity is an entity that carries out, or participates in the carrying out of, 1 or more terrorist acts.
 
-(2) In this section and sections [47B to 47G](#DLM153303),—
+(2) In this section and [sections 47B to 47G](#DLM153303),—
 
-**authorised person**, **Chief Executive**, **the Customs**, **Customs officer** or **officer**, **exportation**, **goods**, and **importation** have the meanings given to them in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**authorised person**, **Chief Executive**, **the Customs**, **Customs officer** or **officer**, **exportation**, **goods**, and **importation** have the meanings given to them in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **cash equivalents** includes (without limitation) bearer bonds, gemstones, money orders, postal notes, precious metals, and travellers cheques.
 
 <details><summary>Amendment history</summary>
 
-- Sections 47A to 47G were inserted, as from 12 December 2003 by section [9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [3(2)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) [Terrorism Suppression Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223404) (SR 2003/317).
+- Section 47A: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47A(1)(a)(ia): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 47A(1)(c)(ii): amended, on 20 November 2007, by [section 25(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034456) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 47A(1)(d)(ii): substituted, on 20 November 2007, by [section 25(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034456) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
@@ -1411,91 +1385,93 @@ whether made directly or indirectly through an agent of either; and
 
 #### 47B Return of cash necessary to satisfy essential human needs
 
-(1) The power to detain goods under section [47A](#DLM152790) does not extend to, and the Customs must if practicable return immediately, cash seized under section [47A](#DLM152790) if the Customs is satisfied that the cash is (or that things for which it might be exchanged are) necessary to satisfy the essential human needs—
+(1) The power to detain goods under [section 47A](#DLM152790) does not extend to, and the Customs must if practicable return immediately, cash seized under section 47A if the Customs is satisfied that the cash is (or that things for which it might be exchanged are) necessary to satisfy the essential human needs—
 
 - (a) of (or of a dependant of) an individual from whom the cash has been seized; and
 - (b) arising on, or within 7 days after, the date on which the detention would otherwise be effected.
 
-(2) Nothing in subsection [(1)](#DLM153303) requires the Customs to return any cash that the Customs is satisfied is not necessary for the purpose specified in that subsection.
+(2) Nothing in subsection (1) requires the Customs to return any cash that the Customs is satisfied is not necessary for the purpose specified in that subsection.
 
-(3) If the 7-day period referred to in section [47D(1)(a)](#DLM153307) is extended under section [47E](#DLM153309), subsection [(1)](#DLM153303) applies to the extension, and the reference in subsection [(1)(b)](#DLM153303) to 7 days must be read as a reference to the number of days (not exceeding 21) of that 7-day period as extended.
+(3) If the 7-day period referred to in [section 47D(1)(a)](#DLM153307) is extended under [section 47E](#DLM153309), subsection (1) applies to the extension, and the reference in subsection (1)(b) to 7 days must be read as a reference to the number of days (not exceeding 21) of that 7-day period as extended.
 
 <details><summary>Amendment history</summary>
 
-- Sections 47A to 47G were inserted, as from 12 December 2003 by section [9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [3(2)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) [Terrorism Suppression Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223404) (SR 2003/317).
+- Section 47B: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
 <a id="DLM153305"></a>
 
-#### 47C Further provisions about detention under section [47A](#DLM152790)
+#### 47C Further provisions about detention under section 47A
 
 (1) Reasonable force may be used if it is necessary for any of the following purposes:
 
-- (a) to seize goods under section [47A](#DLM152790):
-- (b) to detain goods under section [47A](#DLM152790).
+- (a) to seize goods under [section 47A](#DLM152790):
+- (b) to detain goods under [section 47A](#DLM152790).
 
-(2) If the person from whom goods have been seized and detained under section [47A](#DLM152790) is identified but is not present when the seizure and detention occurs (for example, because the goods concerned are in mail or cargo or in unaccompanied baggage), the Customs must make all reasonable efforts to notify that person of the detention and seizure as soon as practicable.
+(2) If the person from whom goods have been seized and detained under [section 47A](#DLM152790) is identified but is not present when the seizure and detention occurs (for example, because the goods concerned are in mail or cargo or in unaccompanied baggage), the Customs must make all reasonable efforts to notify that person of the detention and seizure as soon as practicable.
 
-(3) Goods detained under section [47A](#DLM152790) must be taken to such place of security as a Customs officer or authorised person directs, and there detained, unless section [47F](#DLM153311) applies.
+(3) Goods detained under [section 47A](#DLM152790) must be taken to such place of security as a Customs officer or authorised person directs, and there detained, unless [section 47F](#DLM153311) applies.
 
-(4) Section [175](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (which protects persons acting under authority of that Act) applies, with all necessary modifications, in relation to the exercise of a power under any of sections [47A to 47F](#DLM152790) of this Act.
+(4) [Section 175](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (which protects persons acting under authority of that Act) applies, with all necessary modifications, in relation to the exercise of a power under any of [sections 47A to 47F](#DLM152790) of this Act.
 
-(5) Nothing in section [47A](#DLM152790) limits or affects powers under the following Acts:
+(5) Nothing in [section 47A](#DLM152790) limits or affects powers under the following Acts:
 
 - (a) [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
+- (ab) [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
 - (b) [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md):
 - (c) [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
 - (d) [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md).
 
 <details><summary>Amendment history</summary>
 
-- Sections 47A to 47G were inserted, as from 12 December 2003 by section [9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [3(2)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) [Terrorism Suppression Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223404) (SR 2003/317).
+- Section 47C: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47C(5)(ab): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
 
 <a id="DLM153307"></a>
 
-#### 47D Return of goods detained under section [47A](#DLM152790)
+#### 47D Return of goods detained under section 47A
 
-(1) In this section, investigation period, in relation to goods seized and detained under section [47A](#DLM152790),—
+(1) In this section, **investigation period**, in relation to goods seized and detained under [section 47A](#DLM152790),—
 
 - (a) means the period of 7 days after the date on which the goods were seized and detained; and
-- (b) includes any extension of that period granted by the High Court under section [47E](#DLM153309).
+- (b) includes any extension of that period granted by the High Court under [section 47E](#DLM153309).
 
-(2) Goods seized and detained under section [47A](#DLM152790) must be returned to the person from whom they were seized as soon as practicable after whichever of the following occurs first:
+(2) Goods seized and detained under [section 47A](#DLM152790) must be returned to the person from whom they were seized as soon as practicable after whichever of the following occurs first:
 
 - (a) the completion of all relevant investigations, if they show either—
-  - (i) that the goods are not property of the kind referred to in section [47A(1)(c)(i)](#DLM152790) or [(d)(i)](#DLM152790); or
-  - (ii) that the entity is not an entity of the kind referred to in section [47A(1)(c)(ii)](#DLM152790) or [(d)(ii)](#DLM152790):
+  - (i) that the goods are not property of the kind referred to in [section 47A(1)(c)(i) or (d)(i)](#DLM152790); or
+  - (ii) that the entity is not an entity of the kind referred to in [section 47A(1)(c)(ii) or (d)(ii)](#DLM152790):
 - (b) the expiry of the investigation period.
 
-(3) However, the Customs need not return the goods as provided in subsection [(2)](#DLM153307), and may continue to detain them pending a direction by the Prime Minister under section [48](#DLM153316) that the Official Assignee take custody and control of them, if the Customs is advised by, or on behalf of, the Prime Minister—
+(3) However, the Customs need not return the goods as provided in subsection (2), and may continue to detain them pending a direction by the Prime Minister under [section 48](#DLM153316) that the Official Assignee take custody and control of them, if the Customs is advised by, or on behalf of, the Prime Minister—
 
 - (a) that the goods are property of any kind owned or controlled, directly or indirectly, by an entity; and
 - (b) that the entity is a designated terrorist entity.
 
 <details><summary>Amendment history</summary>
 
-- Sections 47A to 47G were inserted, as from 12 December 2003 by section [9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [3(2)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) [Terrorism Suppression Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223404) (SR 2003/317).
+- Section 47D: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 47D(3)(b): amended, on 20 November 2007, by [section 26](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034457) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 </details>
 
 <a id="DLM153309"></a>
 
-#### 47E Extension of 7-day period in section [47D(1)(a)](#DLM153307)
+#### 47E Extension of 7-day period in section 47D(1)(a)
 
-(1) The 7-day period in section [47D(1)(a)](#DLM153307) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that Court is satisfied—
+(1) The 7-day period in [section 47D(1)(a)](#DLM153307) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that court is satisfied—
 
-- (a) that the good cause to suspect required by section [47A(1)(c)](#DLM152790) or [(d)](#DLM152790) exists; and
+- (a) that the good cause to suspect required by [section 47A(1)(c) or (d)](#DLM152790) exists; and
 - (b) that the extension to be granted is necessary to enable investigations in or outside New Zealand in relation to the goods or entity to be completed.
 
 (2) The application must be made in writing and served on the person from whom the goods were seized (if that person can be identified and located), and must include the following particulars:
 
 - (a) a description of the goods detained:
 - (b) the date on which the detention commenced:
-- (c) a statement of the facts supporting the good cause to suspect required by section [47A(1)(c)](#DLM152790) or [(d)](#DLM152790); and
+- (c) a statement of the facts supporting the good cause to suspect required by [section 47A(1)(c) or (d)](#DLM152790); and
 - (d) a statement of reasons why the extension sought is necessary to enable investigations in or outside New Zealand in relation to the goods or entity to be completed.
 
 (3) The person from whom the goods were seized is entitled to appear and be heard on the application.
@@ -1504,32 +1480,32 @@ whether made directly or indirectly through an agent of either; and
 
 <details><summary>Amendment history</summary>
 
-- Sections 47A to 47G were inserted, as from 12 December 2003 by section [9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [3(2)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) [Terrorism Suppression Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223404) (SR 2003/317).
+- Section 47E: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
 <a id="DLM153311"></a>
 
-#### 47F Custody of certain goods detained under section [47A](#DLM152790)
+#### 47F Custody of certain goods detained under section 47A
 
-(1) If goods detained under section [47A](#DLM152790) are a craft, vehicle, or animal, a Customs officer may leave those goods in the custody of either—
+(1) If goods detained under [section 47A](#DLM152790) are a craft, vehicle, or animal, a Customs officer may leave those goods in the custody of either—
 
 - (a) the person from whom the goods have been seized; or
 - (b) any other person authorised by the Customs officer and who consents to having such custody.
 
-(2) Every person who has the custody of goods under subsection [(1)](#DLM153311) must, until a final decision is made under section [47D](#DLM153307) as to whether or not they are to be returned, hold them in safekeeping, without charge to the Crown and in accordance with any reasonable conditions that may be imposed by the Customs.
+(2) Every person who has the custody of goods under subsection (1) must, until a final decision is made under [section 47D](#DLM153307) as to whether or not they are to be returned, hold them in safekeeping, without charge to the Crown and in accordance with any reasonable conditions that may be imposed by the Customs.
 
-(3) A person to whom subsection [(2)](#DLM153311) applies must also—
+(3) A person to whom subsection (2) applies must also—
 
 - (a) make the goods available to a Customs officer on request; and
 - (b) not alter, or dispose of, or remove the goods from New Zealand, unless he or she is authorised to do so by a Customs officer; and
 - (c) return the goods on demand to the custody of the Customs.
 
-1996 No 27 s [226(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+1996 No 27 [s 226(7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
 <details><summary>Amendment history</summary>
 
-- Sections 47A to 47G were inserted, as from 12 December 2003 by section [9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [3(2)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) [Terrorism Suppression Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223404) (SR 2003/317).
+- Section 47F: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -1537,19 +1513,19 @@ whether made directly or indirectly through an agent of either; and
 
 #### 47G Offences in relation to certain detained goods
 
-(1) Every person commits an offence who, having custody of goods pursuant to section [47F(1)](#DLM153311), acts in breach of any requirement of, or imposed pursuant to, section [47F(2)](#DLM153311) or [(3)](#DLM153311).
+(1) Every person commits an offence who, having custody of goods pursuant to [section 47F(1)](#DLM153311), acts in breach of any requirement of, or imposed pursuant to, section 47F(2) or (3).
 
-(2) Every person who commits an offence against subsection [(1)](#DLM153313) is liable on summary conviction to a fine not exceeding $5,000.
+(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $5,000.
 
-(3) Every person commits an offence who, without the permission of the Chief Executive, takes or carries away or otherwise converts to his or her own use goods to which section [47F(2)](#DLM153311) and [(3)](#DLM153311) applies.
+(3) Every person commits an offence who, without the permission of the Chief Executive, takes or carries away or otherwise converts to his or her own use goods to which [section 47F(2) and (3)](#DLM153311) applies.
 
-(4) Every person who commits an offence against subsection [(3)](#DLM153313) is liable on summary conviction to imprisonment for a term not exceeding 12 months, or to a fine not exceeding an amount equal to 3 times the value of the goods to which the offence relates.
+(4) Every person who commits an offence against subsection (3) is liable on summary conviction to imprisonment for a term not exceeding 12 months, or to a fine not exceeding an amount equal to 3 times the value of the goods to which the offence relates.
 
-1996 No 27 s [215](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+1996 No 27 [s 215](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
 <details><summary>Amendment history</summary>
 
-- Sections 47A to 47G were inserted, as from 12 December 2003 by section [9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [3(2)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) [Terrorism Suppression Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223404) (SR 2003/317).
+- Section 47G: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -1562,7 +1538,7 @@ whether made directly or indirectly through an agent of either; and
 (1) The Prime Minister may, if satisfied that it is desirable to do so, direct the Official Assignee to take custody and control of property in New Zealand, if an entity is subject to a designation under [section 22](#DLM152753) or is a United Nations listed terrorist entity and the Prime Minister believes on reasonable grounds that the property is—
 
 - (a) property owned or controlled, directly or indirectly, by the entity; or
-- (b) property derived or generated from property of the kind referred to in paragraph [(a)](#DLM153316).
+- (b) property derived or generated from property of the kind referred to in paragraph (a).
 
 (2) The direction—
 
@@ -1572,7 +1548,7 @@ whether made directly or indirectly through an agent of either; and
 
 (3) A person who has custody or control of property specified in the direction must allow the Official Assignee to take custody and control of that property in accordance with the direction.
 
-1991 No 120 s [42(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+1991 No 120 [s 42(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1584,31 +1560,31 @@ whether made directly or indirectly through an agent of either; and
 
 #### 49 Notice of direction
 
-(1) Notice of the making of a direction under section [48](#DLM153316) must be given—
+(1) Notice of the making of a direction under [section 48](#DLM153316) must be given—
 
 - (a) with all reasonable speed to the designated entity concerned, if practicable, where that entity or a representative of it is in New Zealand; and
 - (b) to any other person that the Prime Minister has reason to believe may have an interest in the property concerned.
 
-(2) No direction under section [48](#DLM153316) is invalid just because notice of the making of it has not been given in the manner required by subsection [(1)(a)](#DLM153317) or [(b)](#DLM153317).
+(2) No direction under [section 48](#DLM153316) is invalid just because notice of the making of it has not been given in the manner required by subsection (1)(a) or (b).
 
 <a id="DLM153318"></a>
 
 #### 50 Variation, revocation, or expiry of direction
 
-(1) Having made a direction under section [48](#DLM153316), the Prime Minister may—
+(1) Having made a direction under [section 48](#DLM153316), the Prime Minister may—
 
 - (a) make another direction varying—
   - (i) the property to which the direction relates:
   - (ii) terms and conditions to which the direction is subject:
-- (b) revoke the direction under section [48](#DLM153316).
+- (b) revoke the direction under [section 48](#DLM153316).
 
-(2) The powers given by subsection [(1)(a)](#DLM153318) and [(b)](#DLM153318) are exercisable at any time after the making of the direction, and either on the Prime Minister's own initiative or on an application for the purpose in writing by or on behalf of the Official Assignee or a person who claims an interest in the property concerned.
+(2) The powers given by subsection (1)(a) and (b) are exercisable at any time after the making of the direction, and either on the Prime Minister's own initiative or on an application for the purpose in writing by or on behalf of the Official Assignee or a person who claims an interest in the property concerned.
 
-(3) If not earlier revoked, a direction under section [48](#DLM153316) in relation to property of an entity expires—
+(3) If not earlier revoked, a direction under [section 48](#DLM153316) in relation to property of an entity expires—
 
 - (a) on the entity ceasing to be subject to the designation under [section 22](#DLM152753); or
 - (ab) on the entity ceasing to be a United Nations listed terrorist entity; or
-- (b) on a forfeiture order being made under section [55](#DLM153324) in relation to the property concerned, in which case section [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (as modified and applied by section [57(c)](#DLM153326) of this Act) applies.
+- (b) on a forfeiture order being made under [section 55](#DLM153324) in relation to the property concerned, in which case [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 (as modified and applied by [section 57(c)](#DLM153326) of this Act) applies.
 
 <details><summary>Amendment history</summary>
 
@@ -1618,81 +1594,81 @@ whether made directly or indirectly through an agent of either; and
 
 <a id="DLM153319"></a>
 
-#### 51 Further provisions on management of property subject to section [9](#DLM152713)
+#### 51 Further provisions on management of property subject to section 9
 
-The following sections of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) apply, with the following (and all other necessary) modifications, to property that is the subject of a direction under section [48](#DLM153316), as if that direction were a restraining order and a direction under section [42(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act:
+The following sections of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) apply, with the following (and all other necessary) modifications, to property that is the subject of a direction under [section 48](#DLM153316), as if that direction were a restraining order and a direction under [section 42(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act:
 
-- (a) section [50](#DLM153318) (which relates to powers of the Official Assignee to preserve the property):
-- (b) sections [57](#DLM153326) and [58](#DLM153327) (which relate to registration of directions, and make it an offence to dispose of or deal with the property in contravention of a direction, knowing that the direction has been made in respect of the property):
-- (c) section [59](#DLM153329) (which relates to applications to the High Court for orders that certain dispositions or dealings be set aside, except that the applications must be made by the Attorney-General, not by the Solicitor-General):
-- (d) section [61](#DLM153331) (which relates to the Official Assignee's liability for payment of rates, etc, on the property):
-- (e) section [62](#DLM153334) (which relates to an indemnity for the Official Assignee, except that the indemnity must relate only to the exercise or performance, or purported exercise or performance, or omission to exercise or perform, functions, duties, and powers of the Official Assignee under this Act):
-- (f) section [63](#DLM153337), except subsection [(1)(b)(i)](#DLM152707) (which section relates to costs recoverable by the Official Assignee, and any regulations made under that Act for the purposes of that section apply, with all necessary modifications, accordingly):
-- (g) sections [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) and [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (which relate to the Official Assignee making and revoking delegations, except that the delegations must relate only to functions, duties, and powers of the Official Assignee under this Act).
+- (a) [section 50](#DLM153318) (which relates to powers of the Official Assignee to preserve the property):
+- (b) [sections 57](#DLM153326) and [58](#DLM153327) (which relate to registration of directions, and make it an offence to dispose of or deal with the property in contravention of a direction, knowing that the direction has been made in respect of the property):
+- (c) [section 59](#DLM153329) (which relates to applications to the High Court for orders that certain dispositions or dealings be set aside, except that the applications must be made by the Attorney-General, not by the Solicitor-General):
+- (d) [section 61](#DLM153331) (which relates to the Official Assignee's liability for payment of rates, etc, on the property):
+- (e) [section 62](#DLM153334) (which relates to an indemnity for the Official Assignee, except that the indemnity must relate only to the exercise or performance, or purported exercise or performance, or omission to exercise or perform, functions, duties, and powers of the Official Assignee under this Act):
+- (f) [section 63](#DLM153337), except subsection (1)(b)(i) (which section relates to costs recoverable by the Official Assignee, and any regulations made under that Act for the purposes of that section apply, with all necessary modifications, accordingly):
+- (g) [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) and [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (which relate to the Official Assignee making and revoking delegations, except that the delegations must relate only to functions, duties, and powers of the Official Assignee under this Act).
 
-Relief for third parties if property is subject to section [9](#DLM152713) or application for forfeiture, or is forfeited
+### Relief for third parties if property is subject to section 9 or application for forfeiture, or is forfeited
 
 <a id="DLM153320"></a>
 
 #### 52 Third parties may apply for relief
 
-(1) A person who claims an interest in specified property that is subject to the prohibition in section [9](#DLM152713) (not being property to which subsection [(2)](#DLM153320) applies) may apply to the High Court for an order under section [54](#DLM153322).
+(1) A person who claims an interest in specified property that is subject to the prohibition in [section 9](#DLM152713) (not being property to which subsection (2) applies) may apply to the High Court for an order under [section 54](#DLM153322).
 
-(2) A person who claims an interest in specified property that is the subject of an application, under section [55(1)](#DLM153324), for an order under section [55](#DLM153324) (an order that the property is forfeited to the Crown) may, before the order under section [55](#DLM153324) is made, apply to the High Court for an order under section [54](#DLM153322).
+(2) A person who claims an interest in specified property that is the subject of an application, under [section 55(1)](#DLM153324), for an order under section 55 (an order that the property is forfeited to the Crown) may, before the order under section 55 is made, apply to the High Court for an order under [section 54](#DLM153322).
 
-(3) If not prevented by section [53](#DLM153321), a person who claims an interest in specified property forfeited to the Crown under an order under section [55](#DLM153324) may apply to the High Court for an order under section [54](#DLM153322)—
+(3) If not prevented by [section 53](#DLM153321), a person who claims an interest in specified property forfeited to the Crown under an order under [section 55](#DLM153324) may apply to the High Court for an order under [section 54](#DLM153322)—
 
-- (a) within 6 months after the date on which the order under section [55](#DLM153324) is made; or
-- (b) within any further time the Court allows on an application for that purpose made before or after the end of that 6-month period.
+- (a) within 6 months after the date on which the order under [section 55](#DLM153324) is made; or
+- (b) within any further time the court allows on an application for that purpose made before or after the end of that 6-month period.
 
 (4) No entity who is the subject of the designation concerned may make an application under this section.
 
 (5) A person who makes an application under this section must serve notice of the application on the Attorney-General, who is a party to any proceedings on the application.
 
-1991 No 120 s [17(1)-(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md), [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+1991 No 120 [s 17(1)–(3), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <a id="DLM153321"></a>
 
-#### 53 Limits on applications under section [52(3)](#DLM153320)
+#### 53 Limits on applications under section 52(3)
 
-(1) A person on whom notice of the application for an order under section [55](#DLM153324), or of any amendment to the application, was served, or who appeared at the hearing of the application, may apply under section [52(3)](#DLM153320) only with the leave of the Court.
+(1) A person on whom notice of the application for an order under [section 55](#DLM153324), or of any amendment to the application, was served, or who appeared at the hearing of the application, may apply under [section 52(3)](#DLM153320) only with the leave of the court.
 
-(2) The Court must not grant leave unless there are special reasons for doing so.
+(2) The court must not grant leave unless there are special reasons for doing so.
 
-(3) Without limiting the generality of subsection [(2)](#DLM153321), the Court may grant leave if it is satisfied—
+(3) Without limiting the generality of subsection (2), the court may grant leave if it is satisfied—
 
-- (a) that the applicant had good reason for failing to attend the hearing of the application for an order under section [55](#DLM153324); or
-- (b) that evidence proposed to be adduced by the applicant in connection with the application under section [52(3)](#DLM153320) was not reasonably available to the applicant at the time of the hearing of the application for the order under section [55](#DLM153324).
+- (a) that the applicant had good reason for failing to attend the hearing of the application for an order under [section 55](#DLM153324); or
+- (b) that evidence proposed to be adduced by the applicant in connection with the application under [section 52(3)](#DLM153320) was not reasonably available to the applicant at the time of the hearing of the application for the order under [section 55](#DLM153324).
 
-1991 No 120 s [17(4)-(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+1991 No 120 [s 17(4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <a id="DLM153322"></a>
 
 #### 54 Court may grant relief to third party
 
-(1) Subsection [(2)](#DLM153322) applies where—
+(1) Subsection (2) applies where—
 
-- (a) a person applies to the High Court under section [52(1)](#DLM153320) or [(2)](#DLM151496) or [(3)](#DLM151497) in respect of an interest in property; and
-- (b) the Court is satisfied that the applicant's claim to that interest is valid.
+- (a) a person applies to the High Court under [section 52(1) or (2) or (3)](#DLM153320) in respect of an interest in property; and
+- (b) the court is satisfied that the applicant's claim to that interest is valid.
 
-(2) The Court must, subject to subsection [(3)](#DLM153322), make an order declaring the nature, extent, and value of the applicant's interest in the property and,—
+(2) The court must, subject to subsection (3), make an order declaring the nature, extent, and value of the applicant's interest in the property and,—
 
-- (a) if the application is under section [52(1)](#DLM153320), declaring that the interest is no longer subject to the prohibition in section [9](#DLM152713):
-- (b) if the application is under section [52(2)](#DLM153320),—
-  - (i) directing that the interest must not be included in an order under section [55](#DLM153324) made in respect of the proceedings that gave rise to the application; and
-  - (ii) declaring that the interest is no longer subject to the prohibition in section [9](#DLM152713):
-- (c) if the application is under section [52(3)](#DLM153320), either—
+- (a) if the application is under [section 52(1)](#DLM153320), declaring that the interest is no longer subject to the prohibition in [section 9](#DLM152713):
+- (b) if the application is under [section 52(2)](#DLM153320),—
+  - (i) directing that the interest must not be included in an order under [section 55](#DLM153324) made in respect of the proceedings that gave rise to the application; and
+  - (ii) declaring that the interest is no longer subject to the prohibition in [section 9](#DLM152713):
+- (c) if the application is under [section 52(3)](#DLM153320), either—
   - (i) directing the Crown to transfer the interest to the applicant; or
-  - (ii) declaring that there is payable by the Crown to the applicant an amount equal to the value of the interest declared by the Court.
+  - (ii) declaring that there is payable by the Crown to the applicant an amount equal to the value of the interest declared by the court.
 
-(3) The Court may, if it thinks fit, refuse to make an order under subsection [(2)](#DLM153322), because it is satisfied that—
+(3) The court may, if it thinks fit, refuse to make an order under subsection (2), because it is satisfied that—
 
 - (a) the applicant was knowingly involved in any way in the carrying out of the terrorist acts that are the basis of the designation of the entity as a designated terrorist entity, or is wholly owned or effectively controlled, directly or indirectly, by that entity; or
-- (b) if the applicant acquired the interest at the time of or after the designation of the entity as a designated terrorist entity, the applicant did not acquire the interest in the property in good faith and for value, without knowing or having reason to believe that the property was, at the time of the acquisition, property subject to the prohibition in section [9](#DLM152713).
+- (b) if the applicant acquired the interest at the time of or after the designation of the entity as a designated terrorist entity, the applicant did not acquire the interest in the property in good faith and for value, without knowing or having reason to believe that the property was, at the time of the acquisition, property subject to the prohibition in [section 9](#DLM152713).
 
-(4) However, nothing in subsection [(3)](#DLM153322) requires a refusal to make an order under subsection [(2)](#DLM153322), or limits the circumstances in which the Court may refuse to make an order of that kind.
+(4) However, nothing in subsection (3) requires a refusal to make an order under subsection (2), or limits the circumstances in which the court may refuse to make an order of that kind.
 
-1991 No 120 s [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+1991 No 120 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1710,16 +1686,16 @@ Relief for third parties if property is subject to section [9](#DLM152713) or ap
 (1) The High Court may, on an application by the Attorney-General for the purpose, order that specified property is forfeited to the Crown if it is in New Zealand and is—
 
 - (a) property owned or controlled, directly or indirectly, by an entity who is the subject of a designation under [section 22](#DLM152753) or is a United Nations listed terrorist entity; or
-- (b) property derived or generated from property of the kind referred to in paragraph [(a)](#DLM153324).
+- (b) property derived or generated from property of the kind referred to in paragraph (a).
 
-(2) However, an order of that kind may only be made if the Court considers it appropriate that the specified property not remain subject to the prohibition in [section 9](#DLM152713), but be forfeited to the Crown.
+(2) However, an order of that kind may only be made if the court considers it appropriate that the specified property not remain subject to the prohibition in [section 9](#DLM152713), but be forfeited to the Crown.
 
-(3) In considering whether to make an order under this section in respect of particular property, the Court may have regard to—
+(3) In considering whether to make an order under this section in respect of particular property, the court may have regard to—
 
 - (a) any undue hardship that is reasonably likely to be caused to any person by the operation of such an order:
 - (b) the nature and extent of the entity's interest in the property, and the nature and extent of other interests in it (if any).
 
-1991 No 120 s [15(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md), [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+1991 No 120 [s 15(2)(b), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1730,47 +1706,47 @@ Relief for third parties if property is subject to section [9](#DLM152713) or ap
 
 <a id="DLM153325"></a>
 
-#### 56 Notice of application under section [55](#DLM153324)
+#### 56 Notice of application under section 55
 
-(1) The Attorney-General is required to name as a respondent to an application under section [55](#DLM153324) only those persons who are known to the Attorney-General to have an interest in the property that is the subject of the application.
+(1) The Attorney-General is required to name as a respondent to an application under [section 55](#DLM153324) only those persons who are known to the Attorney-General to have an interest in the property that is the subject of the application.
 
-(2) The Attorney-General must serve notice of an application under section [55](#DLM153324) (in any manner, and within any time, the High Court may direct) on any person—
+(2) The Attorney-General must serve notice of an application under [section 55](#DLM153324) (in any manner, and within any time, the High Court may direct) on any person—
 
 - (a) who there is reason to believe may have an interest in the property; and
 - (b) that the High Court directs.
 
 (3) Any person who claims an interest in the property is entitled to appear and to adduce evidence at the hearing of the application.
 
-(4) Subsection [(3)](#DLM153325) is subject to section [38](#DLM152775).
+(4) Subsection (3) is subject to [section 38](#DLM152775).
 
 <a id="DLM153326"></a>
 
-#### 57 Further provisions relating to orders under section [55](#DLM153324)
+#### 57 Further provisions relating to orders under section 55
 
-The following sections of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) apply, with the following (and all other necessary) modifications, to the making, effect, operation, and discharge of an order under section [55](#DLM153324), as if the order were a forfeiture order under section [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act:
+The following sections of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) apply, with the following (and all other necessary) modifications, to the making, effect, operation, and discharge of an order under [section 55](#DLM153324), as if the order were a forfeiture order under [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act:
 
-- (a) section [15(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) and [(4) to (7)](#DLM152400) (which relate to the terms of the order and to any directions that are necessary and convenient for giving effect to it, including the issue of warrants authorising officers of Court to enter and search any place or thing and to seize any document required to effect the transfer of the property):
-- (b) section [16](#DLM152743) (which relates to the effect of the order, except that the reference in subsection [(4)(b)](#DLM152719) to the Minister must be read as a reference to the Attorney-General, and references in subsections [(5)](#DLM153329) and [(6)](#DLM153329) to the making of a forfeiture order or the entering of a person's conviction must be read as references to the making of an order under section [55](#DLM153324) and to the making of an order under section [35(2)](#DLM152772)):
-- (c) section [54](#DLM153322) (which relates to the Official Assignee discharging the order, except that—
-  - (i) the reference to a restraining order must be read as a reference to a direction under section [48](#DLM153316):
+- (a) [section 15(3)(a) and (4) to (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (which relate to the terms of the order and to any directions that are necessary and convenient for giving effect to it, including the issue of warrants authorising officers of court to enter and search any place or thing and to seize any document required to effect the transfer of the property):
+- (b) [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (which relates to the effect of the order, except that the reference in subsection (4)(b) to the Minister must be read as a reference to the Attorney-General, and references in subsections (5) and (6) to the making of a forfeiture order or the entering of a person's conviction must be read as references to the making of an order under [section 55](#DLM153324) and to the making of an order under [section 35(2)](#DLM152772)):
+- (c) [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (which relates to the Official Assignee discharging the order, except that—
+  - (i) the reference to a restraining order must be read as a reference to a direction under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
   - (ii) the direction to discharge must be given by the Attorney-General, not by the Minister:
-  - (iii) in determining the relevant appeal period referred to in section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act, references in section [16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) and [(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act to the making of a forfeiture order or the entering of a person's conviction must be read as references to the making of an order under section [55](#DLM153324) and to the making of an order under section [35(2)](#DLM152772):
-  - (iv) the reference to sections [17 to 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act must be read as a reference to sections [52 to 61](#DLM153320) of this Act).
+  - (iii) in determining the relevant appeal period referred to in [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act, references in section 16(5) and (6) of that Act to the making of a forfeiture order or the entering of a person's conviction must be read as references to the making of an order under [section 55](#DLM153324) and to the making of an order under [section 35(2)](#DLM152772):
+  - (iv) the reference to [sections 17 to 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act must be read as a reference to [sections 52 to 61](#DLM153320) of this Act).
 
 <a id="DLM153327"></a>
 
-#### 58 Appeal against decision on application under section [55](#DLM153324)
+#### 58 Appeal against decision on application under section 55
 
-(1) A party to an application under section [55](#DLM153324) may appeal to the Court of Appeal against the decision of the High Court.
+(1) A party to an application under [section 55](#DLM153324) may appeal to the Court of Appeal against the decision of the High Court.
 
-(2) Subject to [sections 38](#DLM152775) and [40](#DLM152778), the procedure for the appeal must be in accordance with rules of Court.
+(2) Subject to [sections 38](#DLM152775) and [40](#DLM152778), the procedure for the appeal must be in accordance with rules of court.
 
-(3) For the avoidance of doubt, an appeal under subsection [(1)](#DLM153327) is a civil proceeding for the purposes of the Supreme Court Act 2003.
+(3) For the avoidance of doubt, an appeal under subsection (1) is a civil proceeding for the purposes of the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md).
 
 <details><summary>Amendment history</summary>
 
 - Section 58(2): amended, on 20 November 2007, by [section 31](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034462) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Subsection (3) was inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 58(3): added, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -1780,23 +1756,23 @@ The following sections of the [Proceeds of Crime Act 1991](https://github.com/jo
 
 (1) *\[Repealed\]*
 
-(2) The revocation, under section [34](#DLM152771), of a designation that has been renewed by an order made under section [35(2)](#DLM152772), does not discharge any order made under section [55](#DLM153324) against property of the entity who was the subject of the designation.
+(2) The revocation, under [section 34](#DLM152771), of a designation that has been renewed by an order made under [section 35(2)](#DLM152772), does not discharge any order made under [section 55](#DLM153324) against property of the entity who was the subject of the designation.
 
-(3) If an order under [section 55](#DLM153324) in respect of any property is discharged  by a Court hearing an appeal, under [section 58](#DLM153327), against the making of the order, the Attorney-General must,—
+(3) If an order under [section 55](#DLM153324) in respect of any property is discharged  by a court hearing an appeal, under [section 58](#DLM153327), against the making of the order, the Attorney-General must,—
 
-- (a) as soon as practicable after the discharge of the order, serve notice of the discharge of the order under section [55](#DLM153324) (in any manner, and within any time, the Court may direct) on any person who the Attorney-General has reason to believe may have had an interest in the property immediately before the making of the order; and
-- (b) if required to do so by a Court, serve notice of the discharge of the order under section [55](#DLM153324) (in any manner, and within any time, the Court may direct) on such persons as the Court may specify.
+- (a) as soon as practicable after the discharge of the order, serve notice of the discharge of the order under [section 55](#DLM153324) (in any manner, and within any time, the court may direct) on any person who the Attorney-General has reason to believe may have had an interest in the property immediately before the making of the order; and
+- (b) if required to do so by a court, serve notice of the discharge of the order under [section 55](#DLM153324) (in any manner, and within any time, the court may direct) on such persons as the court may specify.
 
-(4) Every notice under subsection [(3)](#DLM153329) must include a statement that a person claiming an interest in the property may apply under subsection [(5)](#DLM153329) for the transfer of the interest to that person.
+(4) Every notice under subsection (3) must include a statement that a person claiming an interest in the property may apply under subsection (5) for the transfer of the interest to that person.
 
 (5) If an order under [section 55](#DLM153324) is discharged, any person claiming an interest in the property immediately before the making of the order may apply to the Attorney-General, in writing, for the transfer of the interest to that person.
 
-(6) If the Attorney-General is satisfied that any claim made under subsection [(5)](#DLM153329) in respect of any interest in property is valid, the Attorney-General must,—
+(6) If the Attorney-General is satisfied that any claim made under subsection (5) in respect of any interest in property is valid, the Attorney-General must,—
 
 - (a) if the interest is still vested in the Crown, arrange for the interest to be transferred to the claimant; or
-- (b) in any other case, and subject to section [60](#DLM153330), arrange for payment to the claimant of an amount equal to the value of the interest.
+- (b) in any other case, and subject to [section 60](#DLM153330), arrange for payment to the claimant of an amount equal to the value of the interest.
 
-1991 No 120 s [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+1991 No 120 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1812,26 +1788,26 @@ The following sections of the [Proceeds of Crime Act 1991](https://github.com/jo
 
 #### 60 Attorney-General may apply for directions
 
-(1) In any case where there is any question as to the validity of any claim made under section [59(5)](#DLM153329),—
+(1) In any case where there is any question as to the validity of any claim made under [section 59(5)](#DLM153329),—
 
 - (a) the Attorney-General may apply to the High Court for directions concerning the claim; and
-- (b) the Court may give any directions in the matter it thinks just.
+- (b) the court may give any directions in the matter it thinks just.
 
-(2) If an application is made under subsection [(1)](#DLM153330),—
+(2) If an application is made under subsection (1),—
 
-- (a) the Attorney-General must serve notice of the application (in any manner, and within any time, the Court may direct) on every person that the Attorney-General has reason to believe may have an interest in the application:
-- (b) the Court may, at any time before the final determination of the application, direct the Attorney-General to serve notice of the application (in any manner, and within any time, the Court may direct) on such persons as the Court may specify:
+- (a) the Attorney-General must serve notice of the application (in any manner, and within any time, the court may direct) on every person that the Attorney-General has reason to believe may have an interest in the application:
+- (b) the court may, at any time before the final determination of the application, direct the Attorney-General to serve notice of the application (in any manner, and within any time, the court may direct) on such persons as the court may specify:
 - (c) every person who claims an interest in the application is entitled to appear and to adduce evidence at the hearing of the application.
 
-1991 No 120 s [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+1991 No 120 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <a id="DLM153331"></a>
 
 #### 61 Double benefit not permitted
 
-If, on an application made under section [52(3)](#DLM153320) in respect of any interest in any property, the Court has made an order under section [54(2)(c)](#DLM153322) declaring that there is payable by the Crown to the applicant an amount equal to the value of the interest declared by the Court, an amount equal to the amount so declared must be deducted from any amount required to be paid, under section [59(6)(b)](#DLM153329), to that applicant in respect of that interest.
+If, on an application made under [section 52(3)](#DLM153320) in respect of any interest in any property, the court has made an order under [section 54(2)(c)](#DLM153322) declaring that there is payable by the Crown to the applicant an amount equal to the value of the interest declared by the court, an amount equal to the amount so declared must be deducted from any amount required to be paid, under [section 59(6)(b)](#DLM153329), to that applicant in respect of that interest.
 
-1991 No 120 s [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+1991 No 120 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <a id="DLM153332"></a>
 
@@ -1850,7 +1826,7 @@ amendment by s 33 (2007 No 102): 'the Nuclear Terrorism Convention,' inserted af
 <details><summary>Amendment history</summary>
 
 - Section 62: amended, on 20 November 2007, by [section 33](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034464) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 62 was amended, as from 18 January 2004, by section [10](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219492) Terrorism Suppression Amendment Act 2003 (2003 No 106) by substituting the words “Bombings Convention, the Financing Convention, the Nuclear Material Convention, or the Plastic Explosives Convention” for the words “Bombings Convention or, as the case requires, under the Financing Convention”. *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Section 62: amended, on 18 January 2004, by [section 10](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219492) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -1860,11 +1836,11 @@ amendment by s 33 (2007 No 102): 'the Nuclear Terrorism Convention,' inserted af
 
 #### 63 Application of sections 64 and 65
 
-(1) [Sections 64](#DLM153341) and [65](#DLM153343) apply whenever the Attorney-General receives information that there may be present in New Zealand a person who has committed, or is alleged to have committed, an offence referred to in article 2 of the Bombings Convention, or article 2 of the Financing Convention, or article 7 of the Nuclear Material Convention, or article 2 of the Nuclear Terrorism Convention, as the case requires.
+(1) [Sections 64](#DLM153341) and [65](#DLM153343) apply whenever the Attorney-General receives information that there may be present in New Zealand a person who has committed, or is alleged to have committed, an offence referred to in [article 2](#DLM2476605) of the Bombings Convention, or [article 2](#DLM2476636) of the Financing Convention, or [article 7](#DLM2476683) of the Nuclear Material Convention, or [article 2](#DLM2476740) of the Nuclear Terrorism Convention, as the case requires.
 
-(2) In [sections 64](#DLM153341) and [65](#DLM153343), relevant **States Parties** means—
+(2) In [sections 64](#DLM153341) and [65](#DLM153343), **relevant States Parties** means—
 
-- (a) any States Parties that have established jurisdiction in accordance with article 6(1) or (2) of the Bombings Convention, or article 7(1) or (2) of the Financing Convention, or article 8 of the Nuclear Material Convention, or article 8 of the Nuclear Terrorism Convention; and
+- (a) any States Parties that have established jurisdiction in accordance with [article 6(1) or (2)](#DLM2476609) of the Bombings Convention, or [article 7(1) or (2)](#DLM2476642) of the Financing Convention, or [article 8](#DLM2476684) of the Nuclear Material Convention, or [article 8](#DLM2476746) of the Nuclear Terrorism Convention; and
 - (b) any other interested States Parties the Attorney-General considers it advisable to inform or notify.
 
 <details><summary>Amendment history</summary>
@@ -1877,7 +1853,7 @@ amendment by s 33 (2007 No 102): 'the Nuclear Terrorism Convention,' inserted af
 
 #### 64 Attorney-General to indicate to relevant States Parties whether New Zealand to exercise jurisdiction
 
-When an investigation has been undertaken under New Zealand law of the facts contained in the information (being the investigation contemplated by article 7(1) of the Bombings Convention, or article 9(1) of the Financing Convention, or article 9 of the Nuclear Material Convention, or article 10 of the Nuclear Terrorism Convention, as the case requires, the Attorney-General must—
+When an investigation has been undertaken under New Zealand law of the facts contained in the information (being the investigation contemplated by [article 7(1)](#DLM2476610) of the Bombings Convention, or [article 9(1)](#DLM2476644) of the Financing Convention, or [article 9](#DLM2476685) of the Nuclear Material Convention, or [article 10](#DLM2476748) of the Nuclear Terrorism Convention, as the case requires, the Attorney-General must—
 
 - (a) inform the relevant States Parties promptly of the findings of the investigation; and
 - (b) indicate promptly to the relevant States Parties whether New Zealand intends to exercise jurisdiction.
@@ -1892,7 +1868,7 @@ When an investigation has been undertaken under New Zealand law of the facts con
 
 #### 65 Attorney-General to notify relevant States Parties if person taken into custody
 
-If the measures taken under New Zealand law to ensure the person's presence for the purpose of prosecution or extradition (being the measures contemplated by article 7 of the Bombings Convention, or article 9 of the Financing Convention, or article 9 of the Nuclear Material Convention, or article 10 of the Nuclear Terrorism Convention, as the case requires) include taking the person into custody, the Attorney-General must, immediately after the person is taken into custody, notify the relevant States Parties, either directly or through the Secretary-General of the United Nations, of—
+If the measures taken under New Zealand law to ensure the person's presence for the purpose of prosecution or extradition (being the measures contemplated by [article 7](#DLM2476610) of the Bombings Convention, or [article 9](#DLM2476644) of the Financing Convention, or [article 9](#DLM2476685) of the Nuclear Material Convention, or [article 10](#DLM2476748) of the Nuclear Terrorism Convention, as the case requires) include taking the person into custody, the Attorney-General must, immediately after the person is taken into custody, notify the relevant States Parties, either directly or through the Secretary-General of the United Nations, of—
 
 - (a) the fact that the person is in custody; and
 - (b) the circumstances that justify the person's detention.
@@ -1907,7 +1883,7 @@ If the measures taken under New Zealand law to ensure the person's presence for 
 
 #### 66 Rights of certain persons taken into custody to communicate with consular representative, etc
 
-(1) This section applies to a person who is taken into custody in New Zealand as part of the measures referred to in section [65](#DLM153343) and who is neither—
+(1) This section applies to a person who is taken into custody in New Zealand as part of the measures referred to in [section 65](#DLM153343) and who is neither—
 
 - (a) a New Zealand citizen; nor
 - (b) a person who is ordinarily resident in New Zealand but is not a citizen of any State.
@@ -1917,7 +1893,7 @@ If the measures taken under New Zealand law to ensure the person's presence for 
 - (a) to communicate without delay with the nearest appropriate representative of the relevant State; and
 - (b) to be visited by a representative of the relevant State.
 
-(3) In subsection [(2)](#DLM153345), **relevant State**, in relation to a person, means—
+(3) In subsection (2), **relevant State**, in relation to a person, means—
 
 - (a) the State of which the person is a citizen; or
 - (b) the State that is otherwise entitled to protect the person's rights; or
@@ -1931,13 +1907,13 @@ If the measures taken under New Zealand law to ensure the person's presence for 
 
 (1) No proceedings for any offence against this Act may be instituted in any court except with the consent of the Attorney-General.
 
-(2) However, a person alleged to have committed any offence against this Act may be arrested, or a warrant for the person's arrest may be issued and executed, and the person may be remanded in custody or on bail, even though the Attorney-General's consent under subsection [(1)](#DLM153347) has not been obtained.
+(2) However, a person alleged to have committed any offence against this Act may be arrested, or a warrant for the person's arrest may be issued and executed, and the person may be remanded in custody or on bail, even though the Attorney-General's consent under subsection (1) has not been obtained.
 
-(3) Despite subsections [(1)](#DLM153347) and [(2)](#DLM153347), nothing in this section applies in respect of an offence against section [43](#DLM152782) or section [47](#DLM152787) or section [47G](#DLM153313).
+(3) Despite subsections (1) and (2), nothing in this section applies in respect of an offence against [section 43](#DLM152782) or [section 47](#DLM152787) or [section 47G](#DLM153313).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended, as from 12 December 2003 by section [14](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219496) Terrorism Suppression Amendment Act 2003 (2003 No 106) by adding the words “or section 47G”. *See* clause [3(2)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) [Terrorism Suppression Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223404) (SR 2003/317).
+- Section 67(3): amended, on 12 December 2003, by [section 14](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219496) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -1953,14 +1929,14 @@ If a person is prosecuted for terrorist bombing or financing of terrorism, the A
 
 #### 69 Offences deemed to be included in extradition treaties
 
-(1) For the purposes of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and any Order in Council in force under section [15](../1999/55-extradition-act-1999.md#DLM26205) or section [104](../1999/55-extradition-act-1999.md#DLM27321) of that Act, terrorist bombing, financing of terrorism, and any nuclear material offence or nuclear terrorism offence are each, if not already described in the treaty, deemed to be an offence described in any extradition treaty concluded before the relevant date and for the time being in force between New Zealand and any country that is a party to any of the following conventions, or to which any of the following conventions extends:
+(1) For the purposes of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and any Order in Council in force under [section 15](../1999/55-extradition-act-1999.md#DLM26205) or [section 104](../1999/55-extradition-act-1999.md#DLM27321) of that Act, terrorist bombing, financing of terrorism, and any nuclear material offence or nuclear terrorism offence are each, if not already described in the treaty, deemed to be an offence described in any extradition treaty concluded before the relevant date and for the time being in force between New Zealand and any country that is a party to any of the following conventions, or to which any of the following conventions extends:
 
-- (a) the Bombings Convention; or
-- (b) the Financing Convention; or
-- (c) the Nuclear Material Convention, or
-- (d) the Nuclear Terrorism Convention.
+- (a) the [Bombings Convention](#DLM153382); or
+- (b) the [Financing Convention](#DLM153723); or
+- (c) the [Nuclear Material Convention](#DLM153779); or
+- (d) the [Nuclear Terrorism Convention](#DLM1108482).
 
-(2) If under subsection [(1)](#DLM153351) an offence is deemed to be an offence described in an extradition treaty, no person may be surrendered for the offence in accordance with the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) if the conduct alleged to constitute the offence occurred before the relevant date.
+(2) If under subsection (1) an offence is deemed to be an offence described in an extradition treaty, no person may be surrendered for the offence in accordance with the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) if the conduct alleged to constitute the offence occurred before the relevant date.
 
 (3) Subsection (2) does not prevent the person from being surrendered for an offence (other than terrorist bombing, financing of terrorism, a nuclear material offence, or a nuclear terrorism offence) described in the extradition treaty and constituted by conduct that also constitutes or may constitute terrorist bombing, financing of terrorism, a nuclear material offence, or a nuclear terrorism offence.
 
@@ -1972,13 +1948,13 @@ If a person is prosecuted for terrorist bombing or financing of terrorism, the A
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 18 January 2004, by section [15(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219497) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Section 69(1): substituted, on 18 January 2004, by [section 15(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219497) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 69(1): amended, on 20 November 2007, by [section 37(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034472) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 69(1)(c): amended, on 20 November 2007, by [section 37(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034472) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 69(1)(d): added, on 20 November 2007, by [section 37(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034472) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Subsection (3) was substituted, as from 18 January 2004, by section [15(2)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219497) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Section 69(3): substituted, on 18 January 2004, by [section 15(2)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219497) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 69(3): amended, on 20 November 2007, by [section 37(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034472) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Subsection (4) was substituted, as from 18 January 2004, by section [15(3)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219497) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Section 69(4): substituted, on 18 January 2004, by [section 15(3)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219497) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 69(4)(b): amended, on 20 November 2007, by [section 37(4)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034472) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 69(4)(c): added, on 20 November 2007, by [section 37(4)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034472) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
@@ -2008,17 +1984,17 @@ If a person is prosecuted for terrorist bombing or financing of terrorism, the A
 
 <a id="DLM153360"></a>
 
-#### 71 [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) not affected
+#### 71 Proceeds of Crime Act 1991 not affected
 
 Nothing in this Act affects the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md).
 
 <a id="DLM153361"></a>
 
-#### 72 [United Nations Act 1946](../1946/7-united-nations-act-1946.md#DLM240501) not affected
+#### 72 United Nations Act 1946 not affected
 
-(1) Nothing in section [9](#DLM152713) or section [10](#DLM152716) or section [12](#DLM152721) or section [13](#DLM152723), or in any other provision of this Act giving effect to the Anti-terrorism Resolution, affects the [United Nations Act 1946](../1946/7-united-nations-act-1946.md#DLM240501) or any regulations made under it.
+(1) Nothing in [section 9](#DLM152713) or [section 10](#DLM152716) or [section 12](#DLM152721) or [section 13](#DLM152723), or in any other provision of this Act giving effect to the Anti-terrorism Resolution, affects the [United Nations Act 1946](../1946/7-united-nations-act-1946.md#DLM240501) or any regulations made under it.
 
-(2) Without limiting the generality of subsection [(1)](#DLM153361), regulations may be made under section [2](../1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../1946/7-united-nations-act-1946.md#DLM240501) for the purpose of giving effect to the Anti-terrorism Resolution, or to other decisions of or on behalf of the Security Council of the United Nations that recall or reaffirm and are to give further or better effect to, the Anti-terrorism Resolution.
+(2) Without limiting the generality of subsection (1), regulations may be made under [section 2](../1946/7-united-nations-act-1946.md#DLM240510) of the United Nations Act 1946 for the purpose of giving effect to the Anti-terrorism Resolution, or to other decisions of or on behalf of the Security Council of the United Nations that recall or reaffirm and are to give further or better effect to, the Anti-terrorism Resolution.
 
 ### Regulations
 
@@ -2040,7 +2016,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 (1) The United Nations Sanctions (Terrorism Suppression and Afghanistan Measures) Regulations 2001 (SR 2001/351) are revoked.
 
-(2) Regulation 20A of the United Nations Sanctions (Afghanistan) Regulations 2001 (SR 2001/26) is consequentially revoked.
+(2) *Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/26-united-nations-sanctions-afghanistan-regulations-2001.md)*.
 
 <a id="DLM153366"></a>
 
@@ -2056,90 +2032,55 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 ### Amendment to Extradition Act 1999
 
-<a id="DLM153368"></a>
+<a id="DLM2456106"></a>
 
-#### 76 Amendment to [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627)
+#### 76 Amendment to Extradition Act 1999
 
-Section [101A(2)](../1999/55-extradition-act-1999.md#DLM27300) of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) is amended by adding the following paragraph:
-
-> - (ga) section 69 of the Terrorism Suppression Act 2002.
+*Amendment(s) incorporated in the [Act(s)](../1999/55-extradition-act-1999.md#DLM27300)*.
 
 ### Amendment to Financial Transactions Reporting Act 1996
 
-<a id="DLM153370"></a>
+<a id="DLM2456107"></a>
 
-#### 77 Amendment to [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+#### 77 Amendment to Financial Transactions Reporting Act 1996
 
-Section [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by inserting, after the words “section 19 of this Act”, the words “and to section 44(4) of the Terrorism Suppression Act 2002”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)*.
 
 ### Amendment to Immigration Act 1987
 
-<a id="DLM153372"></a>
+<a id="DLM2456108"></a>
 
-#### 78 Amendment to [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+#### 78 Amendment to Immigration Act 1987
 
-Section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) is amended by inserting in paragraph [(d)](#DLM152702) of the definition of **act of terrorism**, after the expression “1980”, the expression “or the Maritime Crimes Act 1999 or against section 7(1) or section 8(1) of the Terrorism Suppression Act 2002”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)*.
 
 ### Amendments to Mutual Assistance in Criminal Matters Act 1992
 
-<a id="DLM153374"></a>
+<a id="DLM2456109"></a>
 
 #### 79 Schedule amended to refer to Bombings Convention
 
-The [Schedule](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM275002) of the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) is amended by inserting, in its appropriate numerical order, the following row:
+*Amendment(s) incorporated in the [Act(s)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM275013)*.
 
-> |  |  |  |  |
-> | --- | --- | --- | --- |
-> | 23 | The International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations at New York on 15 December 1997 | An offence against the following section of the Terrorism Suppression Act 2002: |  |
-> |  |  | *section* | *subject matter* |
-> |  |  | 7(1) | terrorist bombing |
-
-<a id="DLM153376"></a>
+<a id="DLM2456110"></a>
 
 #### 80 Schedule amended to refer to Financing Convention
 
-The [Schedule](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM275002) of the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) is amended by inserting, in its appropriate numerical order, the following row:
-
-> |  |  |  |  |  |
-> | --- | --- | --- | --- | --- |
-> | 24 | The International Convention for the Suppression of the Financing of Terrorism, adopted by the General Assembly of the United Nations at New York section of the on 9 December 1999 | An offence— |  |  |
-> |  |  | (a) | against the following Terrorism Suppression Act 2002: |  |
-> |  |  |  | *section* | *subject matter* |
-> |  |  |  | 8(1) | financing of terrorism; and |
-> |  |  | (b) | that involves a terrorist act of a kind referred to in section 5(1)(b) or (c) of that Act |  |
+*Amendment(s) incorporated in the [Act(s)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM275013)*.
 
 ### Amendment to Proceeds of Crime Act 1991
 
-<a id="DLM153379"></a>
+<a id="DLM2456111"></a>
 
-#### 81 Amendment to [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+#### 81 Amendment to Proceeds of Crime Act 1991
 
-Section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) is amended by repealing the definition of **tainted property**, and substituting the following definition:
-
-> **tainted property**,—
->
-> - (a) in relation to a serious offence, means—
->   - (i) property used to commit, or to facilitate the commission of, the offence; or
->   - (ii) proceeds of the offence; and
-> - (b) when used without reference to a particular offence, means tainted property in relation to any serious offence; and
-> - (c) in relation to a serious offence that is an offence against section 8(1) of the Terrorism Suppression Act 2002, includes funds (as defined in section 4(1) of that Act) allocated for the purpose of committing that serious offence; and
-> - (d) *\[Blank\]*
->
-> in relation to a foreign serious offence that, if committed within the jurisdiction of New Zealand, would correspond to an offence against section 8(1) of the Terrorism Suppression Act 2002, includes funds (as so defined) allocated for the purpose of committing that foreign serious offence.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)*.
 
 <a id="DLM153382"></a>
 
-## Schedule 1
+## Schedule 1 International Convention for the Suppression of Terrorist Bombings
 
-s [4(1)](#DLM152400)
-
-<a id="DLM153383"></a>
-
-## International Convention for the Suppression of Terrorist Bombings
-
-<a id="DLM153384"></a>
-
-## Preamble
+[s 4(1)](#DLM152400)
 
 The States Parties to this Convention,
 
@@ -2167,178 +2108,146 @@ Noting that the activities of military forces of States are governed by rules of
 
 Have agreed as follows:
 
-<a id="DLM153399"></a>
+<a id="DLM2476604"></a>
 
-#### Article 1
+### Article 1
 
 For the purposes of this Convention:
 
-(1) **State or government facility** includes any permanent or temporary facility or conveyance that is used or occupied by representatives of a State, members of Government, the legislature or the judiciary or by officials or employees of a State or any other public authority or entity or by employees or officials of an intergovernmental organization in connection with their official duties.
+- (1.) “State or government facility” includes any permanent or temporary facility or conveyance that is used or occupied by representatives of a State, members of Government, the legislature or the judiciary or by officials or employees of a State or any other public authority or entity or by employees or officials of an intergovernmental organization in connection with their official duties.
+- (2.) “Infrastructure facility” means any publicly or privately owned facility providing or distributing services for the benefit of the public, such as water, sewage, energy, fuel or communications.
+- (3.) “Explosive or other lethal device” means:
+  - (a) An explosive or incendiary weapon or device that is designed, or has the capability, to cause death, serious bodily injury or substantial material damage; or
+  - (b) A weapon or device that is designed, or has the capability, to cause death, serious bodily injury or substantial material damage through the release, dissemination or impact of toxic chemicals, biological agents or toxins or similar substances or radiation or radioactive material.
+- (4.) “Military forces of a State” means the armed forces of a State which are organized, trained and equipped under its internal law for the primary purpose of national defence or security, and persons acting in support of those armed forces who are under their formal command, control and responsibility.
+- (5.) “Place of public use”means those parts of any building, land, street, waterway or other location that are accessible or open to members of the public, whether continuously, periodically or occasionally, and encompasses any commercial, business, cultural, historical, educational, religious, governmental, entertainment, recreational or similar place that is so accessible or open to the public.
+- (6.) “Public transportation system” means all facilities, conveyances and instrumentalities, whether publicly or privately owned, that are used in or for publicly available services for the transportation of persons or cargo.
 
-(2) **Infrastructure facility** means any publicly or privately owned facility providing or distributing services for the benefit of the public, such as water, sewage, energy, fuel or communications.
+<a id="DLM2476605"></a>
 
-(3) **Explosive or other lethal device** means:
+### Article 2
 
-- (a) An explosive or incendiary weapon or device that is designed, or has the capability, to cause death, serious bodily injury or substantial material damage; or
-- (b) A weapon or device that is designed, or has the capability, to cause death, serious bodily injury or substantial material damage through the release, dissemination or impact of toxic chemicals, biological agents or toxins or similar substances or radiation or radioactive material.
+- (1.) Any person commits an offence within the meaning of this Convention if that person unlawfully and intentionally delivers, places, discharges or detonates an explosive or other lethal device in, into or against a place of public use, a State or government facility, a public transportation system or an infrastructure facility:
+  - (a) With the intent to cause death or serious bodily injury; or
+  - (b) With the intent to cause extensive destruction of such a place, facility or system, where such destruction results in or is likely to result in major economic loss.
+- (2.) Any person also commits an offence if that person attempts to commit an offence as set forth in paragraph 1.
+- (3.) Any person also commits an offence if that person:
+  - (a) Participates as an accomplice in an offence as set forth in paragraph 1 or 2; or
+  - (b) Organizes or directs others to commit an offence as set forth in paragraph 1 or 2; or
+  - (c) In any other way contributes to the commission of one or more offences as set forth in paragraph 1 or 2 by a group of persons acting with a common purpose; such contribution shall be intentional and either be made with the aim of furthering the general criminal activity or purpose of the group or be made in the knowledge of the intention of the group to commit the offence or offences concerned.
 
-(4) **Military forces of a State** means the armed forces of a State which are organized, trained and equipped under its internal law for the primary purpose of national defence or security, and persons acting in support of those armed forces who are under their formal command, control and responsibility.
+<a id="DLM2476606"></a>
 
-(5) **Place of public use** means those parts of any building, land, street, waterway or other location that are accessible or open to members of the public, whether continuously, periodically or occasionally, and encompasses any commercial, business, cultural, historical, educational, religious, governmental, entertainment, recreational or similar place that is so accessible or open to the public.
-
-(6) **Public transportation system** means all facilities, conveyances and instrumentalities, whether publicly or privately owned, that are used in or for publicly available services for the transportation of persons or cargo.
-
-<a id="DLM153700"></a>
-
-#### Article 2
-
-(1) Any person commits an offence within the meaning of this Convention if that person unlawfully and intentionally delivers, places, discharges or detonates an explosive or other lethal device in, into or against a place of public use, a State or government facility, a public transportation system or an infrastructure facility:
-
-- (a) With the intent to cause death or serious bodily injury; or
-- (b) With the intent to cause extensive destruction of such a place, facility or system, where such destruction results in or is likely to result in major economic loss.
-
-(2) Any person also commits an offence if that person attempts to commit an offence as set forth in paragraph 1.
-
-(3) Any person also commits an offence if that person:
-
-- (a) Participates as an accomplice in an offence as set forth in paragraph 1 or 2; or
-- (b) Organizes or directs others to commit an offence as set forth in paragraph 1 or 2; or
-- (c) In any other way contributes to the commission of one or more offences as set forth in paragraph 1 or 2 by a group of persons acting with a common purpose; such contribution shall be intentional and either be made with the aim of furthering the general criminal activity or purpose of the group or be made in the knowledge of the intention of the group to commit the offence or offences concerned.
-
-<a id="DLM153701"></a>
-
-#### Article 3
+### Article 3
 
 This Convention shall not apply where the offence is committed within a single State, the alleged offender and the victims are nationals of that State, the alleged offender is found in the territory of that State and no other State has a basis under Article 6, paragraph 1, or Article 6, paragraph 2, of this Convention to exercise jurisdiction, except that the provisions of Articles 10 to 15 shall, as appropriate, apply in those cases.
 
-<a id="DLM153702"></a>
+<a id="DLM2476607"></a>
 
-#### Article 4
+### Article 4
 
 Each State Party shall adopt such measures as may be necessary:
 
 - (a) To establish as criminal offences under its domestic law the offences set forth in Article 2 of this Convention;
 - (b) To make those offences punishable by appropriate penalties which take into account the grave nature of those offences.
 
-<a id="DLM153703"></a>
+<a id="DLM2476608"></a>
 
-#### Article 5
+### Article 5
 
 Each State Party shall adopt such measures as may be necessary, including, where appropriate, domestic legislation, to ensure that criminal acts within the scope of this Convention, in particular where they are intended or calculated to provoke a state of terror in the general public or in a group of persons or particular persons, are under no circumstances justifiable by considerations of a political, philosophical, ideological, racial, ethnic, religious or other similar nature and are punished by penalties consistent with their grave nature.
 
-<a id="DLM153704"></a>
+<a id="DLM2476609"></a>
 
-#### Article 6
+### Article 6
 
-(1) Each State Party shall take such measures as may be necessary to establish its jurisdiction over the offences set forth in Article 2 when:
+- (1.) Each State Party shall take such measures as may be necessary to establish its jurisdiction over the offences set forth in Article 2 when:
+  - (a) The offence is committed in the territory of that State; or
+  - (b) The offence is committed on board a vessel flying the flag of that State or an aircraft which is registered under the laws of that State at the time the offence is committed; or
+  - (c) The offence is committed by a national of that State.
+- (2.) A State Party may also establish its jurisdiction over any such offence when:
+  - (a) The offence is committed against a national of that State; or
+  - (b) The offence is committed against a State or government facility of that State abroad, including an embassy or other diplomatic or consular premises of that State; or
+  - (c) The offence is committed by a stateless person who has his or her habitual residence in the territory of that State; or
+  - (d) The offence is committed in an attempt to compel that State to do or abstain from doing any act; or
+  - (e) The offence is committed on board an aircraft which is operated by the Government of that State.
+- (3.) Upon ratifying, accepting, approving or acceding to this Convention, each State Party shall notify the Secretary-General of the United Nations of the jurisdiction it has established in accordance with paragraph 2 under its domestic law. Should any change take place, the State Party concerned shall immediately notify the Secretary-General.
+- (4.) Each State Party shall likewise take such measures as may be necessary to establish its jurisdiction over the offences set forth in Article 2 in cases where the alleged offender is present in its territory and it does not extradite that person to any of the States Parties which have established their jurisdiction in accordance with paragraph 1 or 2.
+- (5.) This Convention does not exclude the exercise of any criminal jurisdiction established by a State Party in accordance with its domestic law.
 
-- (a) The offence is committed in the territory of that State; or
-- (b) The offence is committed on board a vessel flying the flag of that State or an aircraft which is registered under the laws of that State at the time the offence is committed; or
-- (c) The offence is committed by a national of that State.
+<a id="DLM2476610"></a>
 
-(2) A State Party may also establish its jurisdiction over any such offence when:
+### Article 7
 
-- (a) The offence is committed against a national of that State; or
-- (b) The offence is committed against a State or government facility of that State abroad, including an embassy or other diplomatic or consular premises of that State; or
-- (c) The offence is committed by a stateless person who has his or her habitual residence in the territory of that State; or
-- (d) The offence is committed in an attempt to compel that State to do or abstain from doing any act; or
-- (e) The offence is committed on board an aircraft which is operated by the Government of that State.
+- (1.) Upon receiving information that a person who has committed or who is alleged to have committed an offence as set forth in Article 2 may be present in its territory, the State Party concerned shall take such measures as may be necessary under its domestic law to investigate the facts contained in the information.
+- (2.) Upon being satisfied that the circumstances so warrant, the State Party in whose territory the offender or alleged offender is present shall take the appropriate measures under its domestic law so as to ensure that person's presence for the purpose of prosecution or extradition.
+- (3.) Any person regarding whom the measures referred to in paragraph 2 are being taken shall be entitled to:
+  - (a) Communicate without delay with the nearest appropriate representative of the State of which that person is a national or which is otherwise entitled to protect that person's rights or, if that person is a stateless person, the State in the territory of which that person habitually resides;
+  - (b) Be visited by a representative of that State;
+  - (c) Be informed of that person's rights under subparagraphs (a) and (b).
+- (4.) The rights referred to in paragraph 3 shall be exercised in conformity with the laws and regulations of the State in the territory of which the offender or alleged offender is present, subject to the provision that the said laws and regulations must enable full effect to be given to the purposes for which the rights accorded under paragraph 3 are intended.
+- (5.) The provisions of paragraphs 3 and 4 shall be without prejudice to the right of any State Party having a claim to jurisdiction in accordance with Article 6, subparagraph 1 (c) or 2 (c), to invite the International Committee of the Red Cross to communicate with and visit the alleged offender.
+- (6.) When a State Party, pursuant to this Article, has taken a person into custody, it shall immediately notify, directly or through the Secretary-General of the United Nations, the States Parties which have established jurisdiction in accordance with Article 6, paragraphs 1 and 2, and, if it considers it advisable, any other interested States Parties, of the fact that such person is in custody and of the circumstances which warrant that person's detention. The State which makes the investigation contemplated in paragraph 1 shall promptly inform the said States Parties of its findings and shall indicate whether it intends to exercise jurisdiction.
 
-(3) Upon ratifying, accepting, approving or acceding to this Convention, each State Party shall notify the Secretary-General of the United Nations of the jurisdiction it has established in accordance with paragraph 2 under its domestic law. Should any change take place, the State Party concerned shall immediately notify the Secretary-General.
+<a id="DLM2476611"></a>
 
-(4) Each State Party shall likewise take such measures as may be necessary to establish its jurisdiction over the offences set forth in Article 2 in cases where the alleged offender is present in its territory and it does not extradite that person to any of the States Parties which have established their jurisdiction in accordance with paragraph 1 or 2.
+### Article 8
 
-(5) This Convention does not exclude the exercise of any criminal jurisdiction established by a State Party in accordance with its domestic law.
+- (1.) The State Party in the territory of which the alleged offender is present shall, in cases to which Article 6 applies, if it does not extradite that person, be obliged, without exception whatsoever and whether or not the offence was committed in its territory, to submit the case without undue delay to its competent authorities for the purpose of prosecution, through proceedings in accordance with the laws of that State. Those authorities shall take their decision in the same manner as in the case of any other offence of a grave nature under the law of that State.
+- (2.) Whenever a State Party is permitted under its domestic law to extradite or otherwise surrender one of its nationals only upon the condition that the person will be returned to that State to serve the sentence imposed as a result of the trial or proceeding for which the extradition or surrender of the person was sought, and this State and the State seeking the extradition of the person agree with this option and other terms they may deem appropriate, such a conditional extradition or surrender shall be sufficient to discharge the obligation set forth in paragraph 1.
 
-<a id="DLM153705"></a>
+<a id="DLM2476612"></a>
 
-#### Article 7
+### Article 9
 
-(1) Upon receiving information that a person who has committed or who is alleged to have committed an offence as set forth in Article 2 may be present in its territory, the State Party concerned shall take such measures as may be necessary under its domestic law to investigate the facts contained in the information.
+- (1.) The offences set forth in Article 2 shall be deemed to be included as extraditable offences in any extradition treaty existing between any of the States Parties before the entry into force of this Convention. States Parties undertake to include such offences as extraditable offences in every extradition treaty to be subsequently concluded between them.
+- (2.) When a State Party which makes extradition conditional on the existence of a treaty receives a request for extradition from another State Party with which it has no extradition treaty, the requested State Party may, at its option, consider this Convention as a legal basis for extradition in respect of the offences set forth in Article 2. Extradition shall be subject to the other conditions provided by the law of the requested State.
+- (3.) States Parties which do not make extradition conditional on the existence of a treaty shall recognize the offences set forth in Article 2 as extraditable offences between themselves, subject to the conditions provided by the law of the requested State.
+- (4.) If necessary, the offences set forth in Article 2 shall be treated, for the purposes of extradition between States Parties, as if they had been committed not only in the place in which they occurred but also in the territory of the States that have established jurisdiction in accordance with Article 6, paragraphs 1 and 2.
+- (5.) The provisions of all extradition treaties and arrangements between States Parties with regard to offences set forth in Article 2 shall be deemed to be modified as between State Parties to the extent that they are incompatible with this Convention.
 
-(2) Upon being satisfied that the circumstances so warrant, the State Party in whose territory the offender or alleged offender is present shall take the appropriate measures under its domestic law so as to ensure that person's presence for the purpose of prosecution or extradition.
+<a id="DLM2476613"></a>
 
-(3) Any person regarding whom the measures referred to in paragraph 2 are being taken shall be entitled to:
+### Article 10
 
-- (a) Communicate without delay with the nearest appropriate representative of the State of which that person is a national or which is otherwise entitled to protect that person's rights or, if that person is a stateless person, the State in the territory of which that person habitually resides;
-- (b) Be visited by a representative of that State;
-- (c) Be informed of that person's rights under subparagraphs (a) and (b).
+- (1.) States Parties shall afford one another the greatest measure of assistance in connection with investigations or criminal or extradition proceedings brought in respect of the offences set forth in Article 2, including assistance in obtaining evidence at their disposal necessary for the proceedings.
+- (2.) States Parties shall carry out their obligations under paragraph 1 in conformity with any treaties or other arrangements on mutual legal assistance that may exist between them. In the absence of such treaties or arrangements, States Parties shall afford one another assistance in accordance with their domestic law.
 
-(4) The rights referred to in paragraph 3 shall be exercised in conformity with the laws and regulations of the State in the territory of which the offender or alleged offender is present, subject to the provision that the said laws and regulations must enable full effect to be given to the purposes for which the rights accorded under paragraph 3 are intended.
+<a id="DLM2476614"></a>
 
-(5) The provisions of paragraphs 3 and 4 shall be without prejudice to the right of any State Party having a claim to jurisdiction in accordance with Article 6, subparagraph 1 (c) or 2 (c), to invite the International Committee of the Red Cross to communicate with and visit the alleged offender.
-
-(6) When a State Party, pursuant to this Article, has taken a person into custody, it shall immediately notify, directly or through the Secretary-General of the United Nations, the States Parties which have established jurisdiction in accordance with Article 6, paragraphs 1 and 2, and, if it considers it advisable, any other interested States Parties, of the fact that such person is in custody and of the circumstances which warrant that person's detention. The State which makes the investigation contemplated in paragraph 1 shall promptly inform the said States Parties of its findings and shall indicate whether it intends to exercise jurisdiction.
-
-<a id="DLM153706"></a>
-
-#### Article 8
-
-(1) The State Party in the territory of which the alleged offender is present shall, in cases to which Article 6 applies, if it does not extradite that person, be obliged, without exception whatsoever and whether or not the offence was committed in its territory, to submit the case without undue delay to its competent authorities for the purpose of prosecution, through proceedings in accordance with the laws of that State. Those authorities shall take their decision in the same manner as in the case of any other offence of a grave nature under the law of that State.
-
-(2) Whenever a State Party is permitted under its domestic law to extradite or otherwise surrender one of its nationals only upon the condition that the person will be returned to that State to serve the sentence imposed as a result of the trial or proceeding for which the extradition or surrender of the person was sought, and this State and the State seeking the extradition of the person agree with this option and other terms they may deem appropriate, such a conditional extradition or surrender shall be sufficient to discharge the obligation set forth in paragraph 1.
-
-<a id="DLM153707"></a>
-
-#### Article 9
-
-(1) The offences set forth in Article 2 shall be deemed to be included as extraditable offences in any extradition treaty existing between any of the States Parties before the entry into force of this Convention. States Parties undertake to include such offences as extraditable offences in every extradition treaty to be subsequently concluded between them.
-
-(2) When a State Party which makes extradition conditional on the existence of a treaty receives a request for extradition from another State Party with which it has no extradition treaty, the requested State Party may, at its option, consider this Convention as a legal basis for extradition in respect of the offences set forth in Article 2. Extradition shall be subject to the other conditions provided by the law of the requested State.
-
-(3) States Parties which do not make extradition conditional on the existence of a treaty shall recognize the offences set forth in Article 2 as extraditable offences between themselves, subject to the conditions provided by the law of the requested State.
-
-(4) If necessary, the offences set forth in Article 2 shall be treated, for the purposes of extradition between States Parties, as if they had been committed not only in the place in which they occurred but also in the territory of the States that have established jurisdiction in accordance with Article 6, paragraphs 1 and 2.
-
-(5) The provisions of all extradition treaties and arrangements between States Parties with regard to offences set forth in Article 2 shall be deemed to be modified as between State Parties to the extent that they are incompatible with this Convention.
-
-<a id="DLM153708"></a>
-
-#### Article 10
-
-(1) States Parties shall afford one another the greatest measure of assistance in connection with investigations or criminal or extradition proceedings brought in respect of the offences set forth in Article 2, including assistance in obtaining evidence at their disposal necessary for the proceedings.
-
-(2) States Parties shall carry out their obligations under paragraph 1 in conformity with any treaties or other arrangements on mutual legal assistance that may exist between them. In the absence of such treaties or arrangements, States Parties shall afford one another assistance in accordance with their domestic law.
-
-<a id="DLM153709"></a>
-
-#### Article 11
+### Article 11
 
 None of the offences set forth in Article 2 shall be regarded, for the purposes of extradition or mutual legal assistance, as a political offence or as an offence connected with a political offence or as an offence inspired by political motives. Accordingly, a request for extradition or for mutual legal assistance based on such an offence may not be refused on the sole ground that it concerns a political offence or an offence connected with a political offence or an offence inspired by political motives.
 
-<a id="DLM153710"></a>
+<a id="DLM2476615"></a>
 
-#### Article 12
+### Article 12
 
 Nothing in this Convention shall be interpreted as imposing an obligation to extradite or to afford mutual legal assistance, if the requested State Party has substantial grounds for believing that the request for extradition for offences set forth in Article 2 or for mutual legal assistance with respect to such offences has been made for the purpose of prosecuting or punishing a person on account of that person's race, religion, nationality, ethnic origin or political opinion or that compliance with the request would cause prejudice to that person's position for any of these reasons.
 
-<a id="DLM153711"></a>
+<a id="DLM2476616"></a>
 
-#### Article 13
+### Article 13
 
-(1) A person who is being detained or is serving a sentence in the territory of one State Party whose presence in another State Party is requested for purposes of testimony, identification or otherwise providing assistance in obtaining evidence for the investigation or prosecution of offences under this Convention may be transferred if the following conditions are met:
+- (1.) A person who is being detained or is serving a sentence in the territory of one State Party whose presence in another State Party is requested for purposes of testimony, identification or otherwise providing assistance in obtaining evidence for the investigation or prosecution of offences under this Convention may be transferred if the following conditions are met:
+  - (a) The person freely gives his or her informed consent; and
+  - (b) The competent authorities of both States agree, subject to such conditions as those States may deem appropriate.
+- (2.) For the purposes of this Article:
+  - (a) The State to which the person is transferred shall have the authority and obligation to keep the person transferred in custody, unless otherwise requested or authorized by the State from which the person was transferred;
+  - (b) The State to which the person is transferred shall without delay implement its obligation to return the person to the custody of the State from which the person was transferred as agreed beforehand, or as otherwise agreed, by the competent authorities of both States;
+  - (c) The State to which the person is transferred shall not require the State from which the person was transferred to initiate extradition proceedings for the return of the person;
+  - (d) The person transferred shall receive credit for service of the sentence being served in the State from which he was transferred for time spent in the custody of the State to which he was transferred.
+- (3.) Unless the State Party from which a person is to be transferred in accordance with this article so agrees, that person, whatever his or her nationality, shall not be prosecuted or detained or subjected to any other restriction of his or her personal liberty in the territory of the State to which that person is transferred in respect of acts or convictions anterior to his or her departure from the territory of the State from which such person was transferred.
 
-- (a) The person freely gives his or her informed consent; and
-- (b) The competent authorities of both States agree, subject to such conditions as those States may deem appropriate.
+<a id="DLM2476617"></a>
 
-(2) For the purposes of this Article:
-
-- (a) The State to which the person is transferred shall have the authority and obligation to keep the person transferred in custody, unless otherwise requested or authorized by the State from which the person was transferred;
-- (b) The State to which the person is transferred shall without delay implement its obligation to return the person to the custody of the State from which the person was transferred as agreed beforehand, or as otherwise agreed, by the competent authorities of both States;
-- (c) The State to which the person is transferred shall not require the State from which the person was transferred to initiate extradition proceedings for the return of the person;
-- (d) The person transferred shall receive credit for service of the sentence being served in the State from which he was transferred for time spent in the custody of the State to which he was transferred.
-
-(3) Unless the State Party from which a person is to be transferred in accordance with this article so agrees, that person, whatever his or her nationality, shall not be prosecuted or detained or subjected to any other restriction of his or her personal liberty in the territory of the State to which that person is transferred in respect of acts or convictions anterior to his or her departure from the territory of the State from which such person was transferred.
-
-<a id="DLM153712"></a>
-
-#### Article 14
+### Article 14
 
 Any person who is taken into custody or regarding whom any other measures are taken or proceedings are carried out pursuant to this Convention shall be guaranteed fair treatment, including enjoyment of all rights and guarantees in conformity with the law of the State in the territory of which that person is present and applicable provisions of international law, including international law of human rights.
 
-<a id="DLM153713"></a>
+<a id="DLM2476618"></a>
 
-#### Article 15
+### Article 15
 
 States Parties shall cooperate in the prevention of the offences set forth in Article 2, particularly:
 
@@ -2346,71 +2255,64 @@ States Parties shall cooperate in the prevention of the offences set forth in Ar
 - (b) By exchanging accurate and verified information in accordance with their national law, and coordinating administrative and other measures taken as appropriate to prevent the commission of offences as set forth in Article 2;
 - (c) Where appropriate, through research and development regarding methods of detection of explosives and other harmful substances that can cause death or bodily injury, consultations on the development of standards for marking explosives in order to identify their origin in post-blast investigations, exchange of information on preventive measures, cooperation and transfer of technology, equipment and related materials.
 
-<a id="DLM153714"></a>
+<a id="DLM2476619"></a>
 
-#### Article 16
+### Article 16
 
 The State Party where the alleged offender is prosecuted shall, in accordance with its domestic law or applicable procedures, communicate the final outcome of the proceedings to the Secretary-General of the United Nations, who shall transmit the information to the other States Parties.
 
-<a id="DLM153715"></a>
+<a id="DLM2476620"></a>
 
-#### Article 17
+### Article 17
 
 The States Parties shall carry out their obligations under this Convention in a manner consistent with the principles of sovereign equality and territorial integrity of States and that of non-intervention in the domestic affairs of other States.
 
-<a id="DLM153716"></a>
+<a id="DLM2476621"></a>
 
-#### Article 18
+### Article 18
 
 Nothing in this Convention entitles a State Party to undertake in the territory of another State Party the exercise of jurisdiction and performance of functions which are exclusively reserved for the authorities of that other State Party by its domestic law.
 
-<a id="DLM153717"></a>
+<a id="DLM2476622"></a>
 
-#### Article 19
+### Article 19
 
-(1) Nothing in this Convention shall affect other rights, obligations and responsibilities of States and individuals under international law, in particular the purposes and principles of the Charter of the United Nations and international humanitarian law.
+- (1.) Nothing in this Convention shall affect other rights, obligations and responsibilities of States and individuals under international law, in particular the purposes and principles of the Charter of the United Nations and international humanitarian law.
+- (2.) The activities of armed forces during an armed conflict, as those terms are understood under international humanitarian law, which are governed by that law, are not governed by this Convention, and the activities undertaken by military forces of a State in the exercise of their official duties, inasmuch as they are governed by other rules of international law, are not governed by this Convention.
 
-(2) The activities of armed forces during an armed conflict, as those terms are understood under international humanitarian law, which are governed by that law, are not governed by this Convention, and the activities undertaken by military forces of a State in the exercise of their official duties, inasmuch as they are governed by other rules of international law, are not governed by this Convention.
+<a id="DLM2476623"></a>
 
-<a id="DLM153718"></a>
+### Article 20
 
-#### Article 20
+- (1.) Any dispute between two or more States Parties concerning the interpretation or application of this Convention which cannot be settled through negotiation within a reasonable time shall, at the request of one of them, be submitted to arbitration. If, within six months from the date of the request for arbitration, the parties are unable to agree on the organization of the arbitration, any one of those parties may refer the dispute to the International Court of Justice, by application, in conformity with the Statute of the Court.
+- (2.) Each state may at the time of signature, ratification, acceptance or approval of this Convention or accession thereto declare that it does not consider itself bound by paragraph 1. The other States Parties shall not be bound by paragraph 1 with respect to any State Party which has made such a reservation.
+- (3.) Any State which has made a reservation in accordance with paragraph 2 may at any time withdraw that reservation by notification to the Secretary-General of the United Nations.
 
-(1) Any dispute between two or more States Parties concerning the interpretation or application of this Convention which cannot be settled through negotiation within a reasonable time shall, at the request of one of them, be submitted to arbitration. If, within six months from the date of the request for arbitration, the parties are unable to agree on the organization of the arbitration, any one of those parties may refer the dispute to the International Court of Justice, by application, in conformity with the Statute of the Court.
+<a id="DLM2476624"></a>
 
-(2) Each state may at the time of signature, ratification, acceptance or approval of this Convention or accession thereto declare that it does not consider itself bound by paragraph 1. The other States Parties shall not be bound by paragraph 1 with respect to any State Party which has made such a reservation.
+### Article 21
 
-(3) Any State which has made a reservation in accordance with paragraph 2 may at any time withdraw that reservation by notification to the Secretary-General of the United Nations.
+- (1.) This Convention shall be open for signature by all States from 12 January 1998 until 31 December 1999 at United Nations Headquarters in New York.
+- (2.) This Convention is subject to ratification, acceptance or approval. The instruments of ratification, acceptance or approval shall be deposited with the Secretary-General of the United Nations.
+- (3.) This Convention shall be open to accession by any State. The instruments of accession shall be deposited with the Secretary-General of the United Nations.
 
-<a id="DLM153719"></a>
+<a id="DLM2476625"></a>
 
-#### Article 21
+### Article 22
 
-(1) This Convention shall be open for signature by all States from 12 January 1998 until 31 December 1999 at United Nations Headquarters in New York.
+- (1.) This Convention shall enter into force on the thirtieth day following the date of the deposit of the twenty-second instrument of ratification, acceptance, approval or accession with the Secretary-General of the United Nations.
+- (2.) For each State ratifying, accepting, approving or acceding to the Convention after the deposit of the twenty-second instrument of ratification, acceptance, approval or accession, the Convention shall enter into force on the thirtieth day after deposit by such State of its instrument of ratification, acceptance, approval or accession.
 
-(2) This Convention is subject to ratification, acceptance or approval. The instruments of ratification, acceptance or approval shall be deposited with the Secretary-General of the United Nations.
+<a id="DLM2476626"></a>
 
-(3) This Convention shall be open to accession by any State. The instruments of accession shall be deposited with the Secretary-General of the United Nations.
+### Article 23
 
-<a id="DLM153720"></a>
+- (1.) Any State Party may denounce this Convention by written notification to the Secretary-General of the United Nations.
+- (2.) Denunciation shall take effect one year following the date on which notification is received by the Secretary-General of the United Nations.
 
-#### Article 22
+<a id="DLM2476627"></a>
 
-(1) This Convention shall enter into force on the thirtieth day following the date of the deposit of the twenty-second instrument of ratification, acceptance, approval or accession with the Secretary-General of the United Nations.
-
-(2) For each State ratifying, accepting, approving or acceding to the Convention after the deposit of the twenty-second instrument of ratification, acceptance, approval or accession, the Convention shall enter into force on the thirtieth day after deposit by such State of its instrument of ratification, acceptance, approval or accession.
-
-<a id="DLM153721"></a>
-
-#### Article 23
-
-(1) Any State Party may denounce this Convention by written notification to the Secretary-General of the United Nations.
-
-(2) Denunciation shall take effect one year following the date on which notification is received by the Secretary-General of the United Nations.
-
-<a id="DLM153722"></a>
-
-#### Article 24
+### Article 24
 
 The original of this Convention, of which the Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Secretary-General of the United Nations, who shall send certified copies thereof to all States.
 
@@ -2420,15 +2322,15 @@ IN WITNESS WHEREOF, the undersigned, being duly authorized thereto by their resp
 
 ## Schedule 2 International Convention for the Suppression of the Financing of Terrorism
 
-s [4(1)](#DLM152400)
+[s 4(1)](#DLM152400)
 
-<a id="DLM153725"></a>
+<a id="DLM2476629"></a>
 
 ## Preamble
 
 *The States Parties to this Convention*,
 
-Bearing in mind the purposes and principles of the Charter of the United Nations concerning the maintenance of international peace and security and the promotion of good-neighbourliness and friendly relations and cooperation among States,
+*Bearing in mind* the purposes and principles of the Charter of the United Nations concerning the maintenance of international peace and security and the promotion of good-neighbourliness and friendly relations and cooperation among States,
 
 *Deeply concerned* about the worldwide escalation of acts of terrorism in all its forms and manifestations,
 
@@ -2454,393 +2356,296 @@ Bearing in mind the purposes and principles of the Charter of the United Nations
 
 *Have agreed as follows*:
 
-<a id="DLM153741"></a>
+<a id="DLM2476632"></a>
 
-#### Article 1
+### Article 1
 
 For the purposes of this Convention:
 
-(1) **Funds** means assets of every kind, whether tangible or intangible, movable or immovable, however acquired, and legal documents or instruments in any form, including electronic or digital, evidencing title to, or interest in, such assets, including, but not limited to, bank credits, travellers cheques, bank cheques, money orders, shares, securities, bonds, drafts, letters of credit.
+- (1.) “Funds” means assets of every kind, whether tangible or intangible, movable or immovable, however acquired, and legal documents or instruments in any form, including electronic or digital, evidencing title to, or interest in, such assets, including, but not limited to, bank credits, travellers cheques, bank cheques, money orders, shares, securities, bonds, drafts, letters of credit.
+- (2.) “A State or governmental facility” means any permanent or temporary facility or conveyance that is used or occupied by representatives of a State, members of Government, the legislature or the judiciary or by officials or employees of a State or any other public authority or entity or by employees or officials of an intergovernmental organization in connection with their official duties.
+- (3.) “Proceeds” means any funds derived from or obtained, directly or indirectly, through the commission of an offence set forth in article 2.
 
-(2) **A State or governmental facility** means any permanent or temporary facility or conveyance that is used or occupied by representatives of a State, members of Government, the legislature or the judiciary or by officials or employees of a State or any other public authority or entity or by employees or officials of an intergovernmental organization in connection with their official duties.
+<a id="DLM2476636"></a>
 
-(3) Proceeds means any funds derived from or obtained, directly or indirectly, through the commission of an offence set forth in article 2.
+### Article 2
 
-<a id="DLM153742"></a>
+- (1.) Any person commits an offence within the meaning of this Convention if that person by any means, directly or indirectly, unlawfully and wilfully, provides or collects funds with the intention that they should be used or in the knowledge that they are to be used, in full or in part, in order to carry out:
+  - (a) An act which constitutes an offence within the scope of and as defined in one of the treaties listed in the annex; or
+  - (b) Any other act intended to cause death or serious bodily injury to a civilian, or to any other person not taking an active part in the hostilities in a situation of armed conflict, when the purpose of such act, by its nature or context, is to intimidate a population, or to compel a government or an international organization to do or to abstain from doing any act.
 
-#### Article 2
+|  |  |  |
+| --- | --- | --- |
+| 2. | (a) | On depositing its instrument of ratification, acceptance, approval or accession, a State Party which is not a party to a treaty listed in the annex may declare that, in the application of this Convention to the State Party, the treaty shall be deemed not to be included in the annex referred to in paragraph 1, subparagraph (a). The declaration shall cease to have effect as soon as the treaty enters into force for the State Party, which shall notify the depositary of this fact; |
+|  | (b) | When a State Party ceases to be a party to a treaty listed in the annex, it may make a declaration as provided for in this article, with respect to that treaty. |
 
-(1) Any person commits an offence within the meaning of this Convention if that person by any means, directly or indirectly, unlawfully and wilfully, provides or collects funds with the intention that they should be used or in the knowledge that they are to be used, in full or in part, in order to carry out:
+- (3.) For an act to constitute an offence set forth in paragraph 1, it shall not be necessary that the funds were actually used to carry out an offence referred to in paragraph 1, subparagraphs (a) or (b).
+- (4.) Any person also commits an offence if that person attempts to commit an offence as set forth in paragraph 1 of this article.
+- (5.) Any person also commits an offence if that person:
+  - (a) Participates as an accomplice in an offence as set forth in paragraph 1 or 4 of this article;
+  - (b) Organizes or directs others to commit an offence as set forth in paragraph 1 or 4 of this article;
+  - (c) Contributes to the commission of one or more offences as set forth in paragraphs 1 or 4 of this article by a group of persons acting with a common purpose. Such contribution shall be intentional and shall either:
+    - (i) Be made with the aim of furthering the criminal activity or criminal purpose of the group, where such activity or purpose involves the commission of an offence as set forth in paragraph 1 of this article; or
+    - (ii) Be made in the knowledge of the intention of the group to commit an offence as set forth in paragraph 1 of this article.
 
-- (a) An act which constitutes an offence within the scope of and as defined in one of the treaties listed in the annex; or
-- (b) Any other act intended to cause death or serious bodily injury to a civilian, or to any other person not taking an active part in the hostilities in a situation of armed conflict, when the purpose of such act, by its nature or context, is to intimidate a population, or to compel a government or an international organization to do or to abstain from doing any act.
+<a id="DLM2476638"></a>
 
-(2)
-
-- (a) On depositing its instrument of ratification, acceptance, approval or accession, a State Party which is not a party to a treaty listed in the annex may declare that, in the application of this Convention to the State Party, the treaty shall be deemed not to be included in the annex referred to in paragraph 1, subparagraph (a). The declaration shall cease to have effect as soon as the treaty enters into force for the State Party, which shall notify the depositary of this fact;
-- (b) When a State Party ceases to be a party to a treaty listed in the annex, it may make a declaration as provided for in this article, with respect to that treaty.
-
-(3) For an act to constitute an offence set forth in paragraph 1, it shall not be necessary that the funds were actually used to carry out an offence referred to in paragraph 1, subparagraphs (a) or (b).
-
-(4) Any person also commits an offence if that person attempts to commit an offence as set forth in paragraph 1 of this article 5. Any person also commits an offence if that person:
-
-- (a) Participates as an accomplice in an offence as set forth in paragraph 1 or 4 of this article;
-- (b) Organizes or directs others to commit an offence as set forth in paragraph 1 or 4 of this article;
-- (c) Contributes to the commission of one or more offences as set forth in paragraphs 1 or 4 of this article by a group of persons acting with a common purpose. Such contribution shall be intentional and shall either:
-  - (i) Be made with the aim of furthering the criminal activity or criminal purpose of the group, where such activity or purpose involves the commission of an offence as set forth in paragraph 1 of this article; or
-  - (ii) Be made in the knowledge of the intention of the group to commit an offence as set forth in paragraph 1 of this article.
-
-<a id="DLM153743"></a>
-
-#### Article 3
+### Article 3
 
 This Convention shall not apply where the offence is committed within a single State, the alleged offender is a national of that State and is present in the territory of that State and no other State has a basis under article 7, paragraph 1, or article 7, paragraph 2, to exercise jurisdiction, except that the provisions of articles 12 to 18 shall, as appropriate, apply in those cases.
 
-<a id="DLM153744"></a>
+<a id="DLM2476639"></a>
 
-#### Article 4
+### Article 4
 
 Each State Party shall adopt such measures as may be necessary:
 
 - (a) To establish as criminal offences under its domestic law the offences set forth in article 2;
 - (b) To make those offences punishable by appropriate penalties which take into account the grave nature of the offences.
 
-<a id="DLM153745"></a>
+<a id="DLM2476640"></a>
 
-#### Article 5
+### Article 5
 
-(1) Each State Party, in accordance with its domestic legal principles, shall take the necessary measures to enable a legal entity located in its territory or organized under its laws to be held liable when a person responsible for the management or control of that legal entity has, in that capacity, committed an offence set forth in article 2. Such liability may be criminal, civil or administrative.
+- (1.) Each State Party, in accordance with its domestic legal principles, shall take the necessary measures to enable a legal entity located in its territory or organized under its laws to be held liable when a person responsible for the management or control of that legal entity has, in that capacity, committed an offence set forth in article 2. Such liability may be criminal, civil or administrative.
+- (2.) Such liability is incurred without prejudice to the criminal liability of individuals having committed the offences.
+- (3.) Each State Party shall ensure, in particular, that legal entities liable in accordance with paragraph 1 above are subject to effective, proportionate and dissuasive criminal, civil or administrative sanctions. Such sanctions may include monetary sanctions.
 
-(2) Such liability is incurred without prejudice to the criminal liability of individuals having committed the offences.
+<a id="DLM2476641"></a>
 
-(3) Each State Party shall ensure, in particular, that legal entities liable in accordance with paragraph 1 above are subject to effective, proportionate and dissuasive criminal, civil or administrative sanctions. Such sanctions may include monetary sanctions.
-
-<a id="DLM153746"></a>
-
-#### Article 6
+### Article 6
 
 Each State Party shall adopt such measures as may be necessary, including, where appropriate, domestic legislation, to ensure that criminal acts within the scope of this Convention are under no circumstances justifiable by considerations of a political, philosophical, ideological, racial, ethnic, religious or other similar nature.
 
-<a id="DLM153747"></a>
+<a id="DLM2476642"></a>
 
-#### Article 7
+### Article 7
 
-(1) Each State Party shall take such measures as may be necessary to establish its jurisdiction over the offences set forth in article 2 when:
+- (1.) Each State Party shall take such measures as may be necessary to establish its jurisdiction over the offences set forth in article 2 when:
+  - (a) The offence is committed in the territory of that State;
+  - (b) The offence is committed on board a vessel flying the flag of that State or an aircraft registered under the laws of that State at the time the offence is committed;
+  - (c) The offence is committed by a national of that State.
+- (2.) A State Party may also establish its jurisdiction over any such offence when:
+  - (a) The offence was directed towards or resulted in the carrying out of an offence referred to in article 2, paragraph 1, subparagraph (a) or (b), in the territory of or against a national of that State;
+  - (b) The offence was directed towards or resulted in the carrying out of an offence referred to in article 2, paragraph 1, subparagraph (a) or (b), against a State or government facility of that State abroad, including diplomatic or consular premises of that State;
+  - (c) The offence was directed towards or resulted in an offence referred to in article 2, paragraph 1, subparagraph (a) or (b), committed in an attempt to compel that State to do or abstain from doing any act;
+  - (d) The offence is committed by a stateless person who has his or her habitual residence in the territory of that State;
+  - (e) The offence is committed on board an aircraft which is operated by the Government of that State.
+- (3.) Upon ratifying, accepting, approving or acceding to this Convention, each State Party shall notify the Secretary-General of the United Nations of the jurisdiction it has established in accordance with paragraph 2. Should any change take place, the State Party concerned shall immediately notify the Secretary-General.
+- (4.) Each State Party shall likewise take such measures as may be necessary to establish its jurisdiction over the offences set forth in article 2 in cases where the alleged offender is present in its territory and it does not extradite that person to any of the States Parties that have established their jurisdiction in accordance with paragraphs 1 or 2.
+- (5.) When more than one State Party claims jurisdiction over the offences set forth in article 2, the relevant States Parties shall strive to coordinate their actions appropriately, in particular concerning the conditions for prosecution and the modalities for mutual legal assistance.
+- (6.) Without prejudice to the norms of general international law, this Convention does not exclude the exercise of any criminal jurisdiction established by a State Party in accordance with its domestic law.
 
-- (a) The offence is committed in the territory of that State;
-- (b) The offence is committed on board a vessel flying the flag of that State or an aircraft registered under the laws of that State at the time the offence is committed;
-- (c) The offence is committed by a national of that State.
+<a id="DLM2476643"></a>
 
-(2) A State Party may also establish its jurisdiction over any such offence when:
+### Article 8
 
-- (a) The offence was directed towards or resulted in the carrying out of an offence referred to in article 2, paragraph 1, subparagraph (a) or (b), in the territory of or against a national of that State;
-- (b) The offence was directed towards or resulted in the carrying out of an offence referred to in article 2, paragraph 1, subparagraph (a) or (b), against a State or government facility of that State abroad, including diplomatic or consular premises of that State;
-- (c) The offence was directed towards or resulted in an offence referred to in article 2, paragraph 1, subparagraph (a) or (b), committed in an attempt to compel that State to do or abstain from doing any act;
-- (d) The offence is committed by a stateless person who has his or her habitual residence in the territory of that State;
-- (e) The offence is committed on board an aircraft which is operated by the Government of that State.
+- (1.) Each State Party shall take appropriate measures, in accordance with its domestic legal principles, for the identification, detection and freezing or seizure of any funds used or allocated for the purpose of committing the offences set forth in article 2 as well as the proceeds derived from such offences, for purposes of possible forfeiture.
+- (2.) Each State Party shall take appropriate measures, in accordance with its domestic legal principles, for the forfeiture of funds used or allocated for the purpose of committing the offences set forth in article 2 and the proceeds derived from such offences.
+- (3.) Each State Party concerned may give consideration to concluding agreements on the sharing with other States Parties, on a regular or case-by-case basis, of the funds derived from the forfeitures referred to in this article.
+- (4.) Each State Party shall consider establishing mechanisms whereby the funds derived from the forfeitures referred to in this article are utilized to compensate the victims of offences referred to in article 2, paragraph 1, subparagraph (a) or (b), or their families.
+- (5.) The provisions of this article shall be implemented without prejudice to the rights of third parties acting in good faith.
 
-(3) Upon ratifying, accepting, approving or acceding to this Convention, each State Party shall notify the Secretary-General of the United Nations of the jurisdiction it has established in accordance with paragraph 2. Should any change take place, the State Party concerned shall immediately notify the Secretary-General.
+<a id="DLM2476644"></a>
 
-(4) Each State Party shall likewise take such measures as may be necessary to establish its jurisdiction over the offences set forth in article 2 in cases where the alleged offender is present in its territory and it does not extradite that person to any of the States Parties that have established their jurisdiction in accordance with paragraphs 1 or 2.
+### Article 9
 
-(5) When more than one State Party claims jurisdiction over the offences set forth in article 2, the relevant States Parties shall strive to coordinate their actions appropriately, in particular concerning the conditions for prosecution and the modalities for mutual legal assistance.
+- (1.) Upon receiving information that a person who has committed or who is alleged to have committed an offence set forth in article 2 may be present in its territory, the State Party concerned shall take such measures as may be necessary under its domestic law to investigate the facts contained in the information.
+- (2.) Upon being satisfied that the circumstances so warrant, the State Party in whose territory the offender or alleged offender is present shall take the appropriate measures under its domestic law so as to ensure that person's presence for the purpose of prosecution or extradition.
+- (3.) Any person regarding whom the measures referred to in paragraph 2 are being taken shall be entitled to:
+  - (a) Communicate without delay with the nearest appropriate representative of the State of which that person is a national or which is otherwise entitled to protect that person's rights or, if that person is a stateless person, the State in the territory of which that person habitually resides;
+  - (b) Be visited by a representative of that State;
+  - (c) Be informed of that person's rights under subparagraphs (a) and (b).
+- (4.) The rights referred to in paragraph 3 shall be exercised in conformity with the laws and regulations of the State in the territory of which the offender or alleged offender is present, subject to the provision that the said laws and regulations must enable full effect to be given to the purposes for which the rights accorded under paragraph 3 are intended.
+- (5.) The provisions of paragraphs 3 and 4 shall be without prejudice to the right of any State Party having a claim to jurisdiction in accordance with article 7, paragraph 1, subparagraph (b), or paragraph 2, subparagraph (b), to invite the International Committee of the Red Cross to communicate with and visit the alleged offender.
+- (6.) When a State Party, pursuant to the present article, has taken a person into custody, it shall immediately notify, directly or through the Secretary-General of the United Nations, the States Parties which have established jurisdiction in accordance with article 7, paragraph 1 or 2, and, if it considers it advisable, any other interested States Parties, of the fact that such person is in custody and of the circumstances which warrant that person's detention. The State which makes the investigation contemplated in paragraph 1 shall promptly inform the said States Parties of its findings and shall indicate whether it intends to exercise jurisdiction.
 
-(6) Without prejudice to the norms of general international law, this Convention does not exclude the exercise of any criminal jurisdiction established by a State Party in accordance with its domestic law.
+<a id="DLM2476645"></a>
 
-<a id="DLM153748"></a>
+### Article 10
 
-#### Article 8
+- (1.) The State Party in the territory of which the alleged offender is present shall, in cases to which article 7 applies, if it does not extradite that person, be obliged, without exception whatsoever and whether or not the offence was committed in its territory, to submit the case without undue delay to its competent authorities for the purpose of prosecution, through proceedings in accordance with the laws of that State. Those authorities shall take their decision in the same manner as in the case of any other offence of a grave nature under the law of that State.
+- (2.) Whenever a State Party is permitted under its domestic law to extradite or otherwise surrender one of its nationals only upon the condition that the person will be returned to that State to serve the sentence imposed as a result of the trial or proceeding for which the extradition or surrender of the person was sought, and this State and the State seeking the extradition of the person agree with this option and other terms they may deem appropriate, such a conditional extradition or surrender shall be sufficient to discharge the obligation set forth in paragraph 1.
 
-(1) Each State Party shall take appropriate measures, in accordance with its domestic legal principles, for the identification, detection and freezing or seizure of any funds used or allocated for the purpose of committing the offences set forth in article 2 as well as the proceeds derived from such offences, for purposes of possible forfeiture.
+<a id="DLM2476646"></a>
 
-(2) Each State Party shall take appropriate measures, in accordance with its domestic legal principles, for the forfeiture of funds used or allocated for the purpose of committing the offences set forth in article 2 and the proceeds derived from such offences.
+### Article 11
 
-(3) Each State Party concerned may give consideration to concluding agreements on the sharing with other States Parties, on a regular or case-by-case basis, of the funds derived from the forfeitures referred to in this article.
+- (1.) The offences set forth in article 2 shall be deemed to be included as extraditable offences in any extradition treaty existing between any of the States Parties before the entry into force of this Convention. States Parties undertake to include such offences as extraditable offences in every extradition treaty to be subsequently concluded between them.
+- (2.) When a State Party which makes extradition conditional on the existence of a treaty receives a request for extradition from another State Party with which it has no extradition treaty, the requested State Party may, at its option, consider this Convention as a legal basis for extradition in respect of the offences set forth in article 2. Extradition shall be subject to the other conditions provided by the law of the requested State.
+- (3.) States Parties which do not make extradition conditional on the existence of a treaty shall recognize the offences set forth in article 2 as extraditable offences between themselves, subject to the conditions provided by the law of the requested State.
+- (4.) If necessary, the offences set forth in article 2 shall be treated, for the purposes of extradition between States Parties, as if they had been committed not only in the place in which they occurred but also in the territory of the States that have established jurisdiction in accordance with article 7, paragraphs 1 and 2.
+- (5.) The provisions of all extradition treaties and arrangements between States Parties with regard to offences set forth in article 2 shall be deemed to be modified as between States Parties to the extent that they are incompatible with this Convention.
 
-(4) Each State Party shall consider establishing mechanisms whereby the funds derived from the forfeitures referred to in this article are utilized to compensate the victims of offences referred to in article 2, paragraph 1, subparagraph (a) or (b), or their families.
+<a id="DLM2476647"></a>
 
-(5) The provisions of this article shall be implemented without prejudice to the rights of third parties acting in good faith.
+### Article 12
 
-<a id="DLM153749"></a>
+- (1.) States Parties shall afford one another the greatest measure of assistance in connection with criminal investigations or criminal or extradition proceedings in respect of the offences set forth in article 2, including assistance in obtaining evidence in their possession necessary for the proceedings.
+- (2.) States Parties may not refuse a request for mutual legal assistance on the ground of bank secrecy.
+- (3.) The requesting Party shall not transmit nor use information or evidence furnished by the requested Party for investigations, prosecutions or proceedings other than those stated in the request without the prior consent of the requested Party.
+- (4.) Each State Party may give consideration to establishing mechanisms to share with other States Parties information or evidence needed to establish criminal, civil or administrative liability pursuant to article 5.
+- (5.) States Parties shall carry out their obligations under paragraphs 1 and 2 in conformity with any treaties or other arrangements on mutual legal assistance or information exchange that may exist between them. In the absence of such treaties or arrangements, States Parties shall afford one another assistance in accordance with their domestic law.
 
-#### Article 9
+<a id="DLM2476648"></a>
 
-(1) Upon receiving information that a person who has committed or who is alleged to have committed an offence set forth in article 2 may be present in its territory, the State Party concerned shall take such measures as may be necessary under its domestic law to investigate the facts contained in the information.
-
-(2) Upon being satisfied that the circumstances so warrant, the State Party in whose territory the offender or alleged offender is present shall take the appropriate measures under its domestic law so as to ensure that person's presence for the purpose of prosecution or extradition.
-
-(3) Any person regarding whom the measures referred to in paragraph 2 are being taken shall be entitled to:
-
-- (a) Communicate without delay with the nearest appropriate representative of the State of which that person is a national or which is otherwise entitled to protect that person's rights or, if that person is a stateless person, the State in the territory of which that person habitually resides;
-- (b) Be visited by a representative of that State;
-- (c) Be informed of that person's rights under subparagraphs (a) and (b).
-
-(4) The rights referred to in paragraph 3 shall be exercised in conformity with the laws and regulations of the State in the territory of which the offender or alleged offender is present, subject to the provision that the said laws and regulations must enable full effect to be given to the purposes for which the rights accorded under paragraph 3 are intended.
-
-(5) The provisions of paragraphs 3 and 4 shall be without prejudice to the right of any State Party having a claim to jurisdiction in accordance with article 7, paragraph 1, subparagraph (b), or paragraph 2, subparagraph (b), to invite the International Committee of the Red Cross to communicate with and visit the alleged offender.
-
-(6) When a State Party, pursuant to the present article, has taken a person into custody, it shall immediately notify, directly or through the Secretary-General of the United Nations, the States Parties which have established jurisdiction in accordance with article 7, paragraph 1 or 2, and, if it considers it advisable, any other interested States Parties, of the fact that such person is in custody and of the circumstances which warrant that person's detention. The State which makes the investigation contemplated in paragraph 1 shall promptly inform the said States Parties of its findings and shall indicate whether it intends to exercise jurisdiction.
-
-<a id="DLM153750"></a>
-
-#### Article 10
-
-(1) The State Party in the territory of which the alleged offender is present shall, in cases to which article 7 applies, if it does not extradite that person, be obliged, without exception whatsoever and whether or not the offence was committed in its territory, to submit the case without undue delay to its competent authorities for the purpose of prosecution, through proceedings in accordance with the laws of that State. Those authorities shall take their decision in the same manner as in the case of any other offence of a grave nature under the law of that State.
-
-(2) Whenever a State Party is permitted under its domestic law to extradite or otherwise surrender one of its nationals only upon the condition that the person will be returned to that State to serve the sentence imposed as a result of the trial or proceeding for which the extradition or surrender of the person was sought, and this State and the State seeking the extradition of the person agree with this option and other terms they may deem appropriate, such a conditional extradition or surrender shall be sufficient to discharge the obligation set forth in paragraph 1.
-
-<a id="DLM153751"></a>
-
-#### Article 11
-
-(1) The offences set forth in article 2 shall be deemed to be included as extraditable offences in any extradition treaty existing between any of the States Parties before the entry into force of this Convention. States Parties undertake to include such offences as extraditable offences in every extradition treaty to be subsequently concluded between them.
-
-(2) When a State Party which makes extradition conditional on the existence of a treaty receives a request for extradition from another State Party with which it has no extradition treaty, the requested State Party may, at its option, consider this Convention as a legal basis for extradition in respect of the offences set forth in article 2. Extradition shall be subject to the other conditions provided by the law of the requested State.
-
-(3) States Parties which do not make extradition conditional on the existence of a treaty shall recognize the offences set forth in article 2 as extraditable offences between themselves, subject to the conditions provided by the law of the requested State.
-
-(4) If necessary, the offences set forth in article 2 shall be treated, for the purposes of extradition between States Parties, as if they had been committed not only in the place in which they occurred but also in the territory of the States that have established jurisdiction in accordance with article 7, paragraphs 1 and 2.
-
-(5) The provisions of all extradition treaties and arrangements between States Parties with regard to offences set forth in article 2 shall be deemed to be modified as between States Parties to the extent that they are incompatible with this Convention.
-
-<a id="DLM153752"></a>
-
-#### Article 12
-
-(1) States Parties shall afford one another the greatest measure of assistance in connection with criminal investigations or criminal or extradition proceedings in respect of the offences set forth in article 2, including assistance in obtaining evidence in their possession necessary for the proceedings.
-
-(2) States Parties may not refuse a request for mutual legal assistance on the ground of bank secrecy.
-
-(3) The requesting Party shall not transmit nor use information or evidence furnished by the requested Party for investigations, prosecutions or proceedings other than those stated in the request without the prior consent of the requested Party.
-
-(4) Each State Party may give consideration to establishing mechanisms to share with other States Parties information or evidence needed to establish criminal, civil or administrative liability pursuant to article 5.
-
-(5) States Parties shall carry out their obligations under paragraphs 1 and 2 in conformity with any treaties or other arrangements on mutual legal assistance or information exchange that may exist between them. In the absence of such treaties or arrangements, States Parties shall afford one another assistance in accordance with their domestic law.
-
-<a id="DLM153753"></a>
-
-#### Article 13
+### Article 13
 
 None of the offences set forth in article 2 shall be regarded, for the purposes of extradition or mutual legal assistance, as a fiscal offence. Accordingly, States Parties may not refuse a request for extradition or for mutual legal assistance on the sole ground that it concerns a fiscal offence.
 
-<a id="DLM153754"></a>
+<a id="DLM2476649"></a>
 
-#### Article 14
+### Article 14
 
 None of the offences set forth in article 2 shall be regarded for the purposes of extradition or mutual legal assistance as a political offence or as an offence connected with a political offence or as an offence inspired by political motives. Accordingly, a request for extradition or for mutual legal assistance based on such an offence may not be refused on the sole ground that it concerns a political offence or an offence connected with a political offence or an offence inspired by political motives.
 
-<a id="DLM153755"></a>
+<a id="DLM2476650"></a>
 
-#### Article 15
+### Article 15
 
 Nothing in this Convention shall be interpreted as imposing an obligation to extradite or to afford mutual legal assistance, if the requested State Party has substantial grounds for believing that the request for extradition for offences set forth in article 2 or for mutual legal assistance with respect to such offences has been made for the purpose of prosecuting or punishing a person on account of that person's race, religion, nationality, ethnic origin or political opinion or that compliance with the request would cause prejudice to that person's position for any of these reasons.
 
-<a id="DLM153756"></a>
+<a id="DLM2476651"></a>
 
-#### Article 16
+### Article 16
 
-(1) A person who is being detained or is serving a sentence in the territory of one State Party whose presence in another State Party is requested for purposes of identification, testimony or otherwise providing assistance in obtaining evidence for the investigation or prosecution of offences set forth in article 2 may be transferred if the following conditions are met:
+- (1.) A person who is being detained or is serving a sentence in the territory of one State Party whose presence in another State Party is requested for purposes of identification, testimony or otherwise providing assistance in obtaining evidence for the investigation or prosecution of offences set forth in article 2 may be transferred if the following conditions are met:
+  - (a) The person freely gives his or her informed consent;
+  - (b) The competent authorities of both States agree, subject to such conditions as those States may deem appropriate.
+- (2.) For the purposes of the present article:
+  - (a) The State to which the person is transferred shall have the authority and obligation to keep the person transferred in custody, unless otherwise requested or authorized by the State from which the person was transferred;
+  - (b) The State to which the person is transferred shall without delay implement its obligation to return the person to the custody of the State from which the person was transferred as agreed beforehand, or as otherwise agreed, by the competent authorities of both States;
+  - (c) The State to which the person is transferred shall not require the State from which the person was transferred to initiate extradition proceedings for the return of the person;
+  - (d) The person transferred shall receive credit for service of the sentence being served in the State from which he or she was transferred for time spent in the custody of the State to which he or she was transferred.
+- (3.) Unless the State Party from which a person is to be transferred in accordance with the present article so agrees, that person, whatever his or her nationality, shall not be prosecuted or detained or subjected to any other restriction of his or her personal liberty in the territory of the State to which that person is transferred in respect of acts or convictions anterior to his or her departure from the territory of the State from which such person was transferred.
 
-- (a) The person freely gives his or her informed consent;
-- (b) The competent authorities of both States agree, subject to such conditions as those States may deem appropriate.
+<a id="DLM2476652"></a>
 
-(2) For the purposes of the present article:
-
-- (a) The State to which the person is transferred shall have the authority and obligation to keep the person transferred in custody, unless otherwise requested or authorized by the State from which the person was transferred;
-- (b) The State to which the person is transferred shall without delay implement its obligation to return the person to the custody of the State from which the person was transferred as agreed beforehand, or as otherwise agreed, by the competent authorities of both States;
-- (c) The State to which the person is transferred shall not require the State from which the person was transferred to initiate extradition proceedings for the return of the person;
-- (d) The person transferred shall receive credit for service of the sentence being served in the State from which he or she was transferred for time spent in the custody of the State to which he or she was transferred.
-
-(3) Unless the State Party from which a person is to be transferred in accordance with the present article so agrees, that person, whatever his or her nationality, shall not be prosecuted or detained or subjected to any other restriction of his or her personal liberty in the territory of the State to which that person is transferred in respect of acts or convictions anterior to his or her departure from the territory of the State from which such person was transferred.
-
-<a id="DLM153757"></a>
-
-#### Article 17
+### Article 17
 
 Any person who is taken into custody or regarding whom any other measures are taken or proceedings are carried out pursuant to this Convention shall be guaranteed fair treatment, including enjoyment of all rights and guarantees in conformity with the law of the State in the territory of which that person is present and applicable provisions of international law, including international human rights law.
 
-<a id="DLM153758"></a>
+<a id="DLM2476653"></a>
 
-#### Article 18
+### Article 18
 
-(1) States Parties shall cooperate in the prevention of the offences set forth in article 2 by taking all practicable measures, inter alia, by adapting their domestic legislation, if necessary, to prevent and counter preparations in their respective territories for the commission of those offences within or outside their territories, including:
+- (1.) States Parties shall cooperate in the prevention of the offences set forth in article 2 by taking all practicable measures, *inter alia*, by adapting their domestic legislation, if necessary, to prevent and counter preparations in their respective territories for the commission of those offences within or outside their territories, including:
+  - (a) Measures to prohibit in their territories illegal activities of persons and organizations that knowingly encourage, instigate, organize or engage in the commission of offences set forth in article 2;
+  - (b) Measures requiring financial institutions and other professions involved in financial transactions to utilize the most efficient measures available for the identification of their usual or occasional customers, as well as customers in whose interest accounts are opened, and to pay special attention to unusual or suspicious transactions and report transactions suspected of stemming from a criminal activity. For this purpose, States Parties shall consider:
+    - (i) Adopting regulations prohibiting the opening of accounts the holders or beneficiaries of which are unidentified or unidentifiable, and measures to ensure that such institutions verify the identity of the real owners of such transactions;
+    - (ii) With respect to the identification of legal entities, requiring financial institutions, when necessary, to take measures to verify the legal existence and the structure of the customer by obtaining, either from a public register or from the customer or both, proof of incorporation, including information concerning the customer's name, legal form, address, directors and provisions regulating the power to bind the entity;
+    - (iii) Adopting regulations imposing on financial institutions the obligation to report promptly to the competent authorities all complex, unusual large transactions and unusual patterns of transactions, which have no apparent economic or obviously lawful purpose, without fear of assuming criminal or civil liability for breach of any restriction on disclosure of information if they report their suspicions in good faith;
+    - (iv) Requiring financial institutions to maintain, for at least five years, all necessary records on transactions, both domestic or international.
+- (2.) States Parties shall further cooperate in the prevention of offences set forth in article 2 by considering:
+  - (a) Measures for the supervision, including, for example, the licensing of all money-transmission agencies;
+  - (b) Feasible measures to detect or monitor the physical cross-border transportation of cash and bearer negotiable instruments, subject to strict safeguards to ensure proper use of information and without impeding in any way the freedom of capital movements.
+- (3.) States Parties shall further cooperate in the prevention of the offences set forth in article 2 by exchanging accurate and verified information in accordance with their domestic law and coordinating administrative and other measures taken, as appropriate, to prevent the commission of offences set forth in article 2, in particular by:
+  - (a) Establishing and maintaining channels of communication between their competent agencies and services to facilitate the secure and rapid exchange of information concerning all aspects of offences set forth in article 2;
+  - (b) Cooperating with one another in conducting inquiries, with respect to the offences set forth in article 2, concerning:
+    - (i) The identity, whereabouts and activities of persons in respect of whom reasonable suspicion exists that they are involved in such offences;
+    - (ii) The movement of funds relating to the commission of such offences.
+- (4.) States Parties may exchange information through the International Criminal Police Organization (Interpol).
 
-- (a) Measures to prohibit in their territories illegal activities of persons and organizations that knowingly encourage, instigate, organize or engage in the commission of offences set forth in article 2;
-- (b) Measures requiring financial institutions and other professions involved in financial transactions to utilize the most efficient measures available for the identification of their usual or occasional customers, as well as customers in whose interest accounts are opened, and to pay special attention to unusual or suspicious transactions and report transactions suspected of stemming from a criminal activity. For this purpose, States Parties shall consider:
-  - (i) Adopting regulations prohibiting the opening of accounts the holders or beneficiaries of which are unidentified or unidentifiable, and measures to ensure that such institutions verify the identity of the real owners of such transactions;
-  - (ii) With respect to the identification of legal entities, requiring financial institutions, when necessary, to take measures to verify the legal existence and the structure of the customer by obtaining, either from a public register or from the customer or both, proof of incorporation, including information concerning the customer's name, legal form, address, directors and provisions regulating the power to bind the entity;
-  - (iii) Adopting regulations imposing on financial institutions the obligation to report promptly to the competent authorities all complex, unusual large transactions and unusual patterns of transactions, which have no apparent economic or obviously lawful purpose, without fear of assuming criminal or civil liability for breach of any restriction on disclosure of information if they report their suspicions in good faith;
-  - (iv) Requiring financial institutions to maintain, for at least five years, all necessary records on transactions, both domestic or international.
+<a id="DLM2476654"></a>
 
-(2) States Parties shall further cooperate in the prevention of offences set forth in article 2 by considering:
-
-- (a) Measures for the supervision, including, for example, the licensing, of all money-transmission agencies;
-- (b) Feasible measures to detect or monitor the physical cross-border transportation of cash and bearer negotiable instruments, subject to strict safeguards to ensure proper use of information and without impeding in any way the freedom of capital movements.
-
-(3) States Parties shall further cooperate in the prevention of the offences set forth in article 2 by exchanging accurate and verified information in accordance with their domestic law and coordinating administrative and other measures taken, as appropriate, to prevent the commission of offences set forth in article 2, in particular by:
-
-- (a) Establishing and maintaining channels of communication between their competent agencies and services to facilitate the secure and rapid exchange of information concerning all aspects of offences set forth in article 2;
-- (b) Cooperating with one another in conducting inquiries, with respect to the offences set forth in article 2, concerning:
-  - (i) The identity, whereabouts and activities of persons in respect of whom reasonable suspicion exists that they are involved in such offences;
-  - (ii) The movement of funds relating to the commission of such offences.
-
-(4) States Parties may exchange information through the International Criminal Police Organization (Interpol).
-
-<a id="DLM153759"></a>
-
-#### Article 19
+### Article 19
 
 The State Party where the alleged offender is prosecuted shall, in accordance with its domestic law or applicable procedures, communicate the final outcome of the proceedings to the Secretary-General of the United Nations, who shall transmit the information to the other States Parties.
 
-<a id="DLM153760"></a>
+<a id="DLM2476655"></a>
 
-#### Article 20
+### Article 20
 
 The States Parties shall carry out their obligations under this Convention in a manner consistent with the principles of sovereign equality and territorial integrity of States and that of non-intervention in the domestic affairs of other States.
 
-<a id="DLM153761"></a>
+<a id="DLM2476656"></a>
 
-#### Article 21
+### Article 21
 
 Nothing in this Convention shall affect other rights, obligations and responsibilities of States and individuals under international law, in particular the purposes of the Charter of the United Nations, international humanitarian law and other relevant conventions.
 
-<a id="DLM153762"></a>
+<a id="DLM2476657"></a>
 
-#### Article 22
+### Article 22
 
 Nothing in this Convention entitles a State Party to undertake in the territory of another State Party the exercise of jurisdiction or performance of functions which are exclusively reserved for the authorities of that other State Party by its domestic law.
 
-<a id="DLM153763"></a>
+<a id="DLM2476658"></a>
 
-#### Article 23
+### Article 23
 
-(1) The annex may be amended by the addition of relevant treaties that:
+- (1.) The annex may be amended by the addition of relevant treaties that:
+  - (a) Are open to the participation of all States;
+  - (b) Have entered into force;
+  - (c) Have been ratified, accepted, approved or acceded to by at least twenty-two States Parties to the present Convention.
+- (2.) After the entry into force of this Convention, any State Party may propose such an amendment. Any proposal for an amendment shall be communicated to the depositary in written form. The depositary shall notify proposals that meet the requirements of paragraph 1 to all States Parties and seek their views on whether the proposed amendment should be adopted.
+- (3.) The proposed amendment shall be deemed adopted unless one third of the States Parties object to it by a written notification not later than 180 days after its circulation.
+- (4.) The adopted amendment to the annex shall enter into force 30 days after the deposit of the twenty-second instrument of ratification, acceptance or approval of such amendment for all those States Parties having deposited such an instrument. For each State Party ratifying, accepting or approving the amendment after the deposit of the twenty-second instrument, the amendment shall enter into force on the thirtieth day after deposit by such State Party of its instrument of ratification, acceptance or approval.
 
-- (a) Are open to the participation of all States;
-- (b) Have entered into force;
-- (c) Have been ratified, accepted, approved or acceded to by at least twenty-two States Parties to the present Convention.
+<a id="DLM2476659"></a>
 
-(2) After the entry into force of this Convention, any State Party may propose such an amendment. Any proposal for an amendment shall be communicated to the depositary in written form. The depositary shall notify proposals that meet the requirements of paragraph 1 to all States Parties and seek their views on whether the proposed amendment should be adopted.
+### Article 24
 
-(3) The proposed amendment shall be deemed adopted unless one third of the States Parties object to it by a written notification not later than 180 days after its circulation.
+- (1.) Any dispute between two or more States Parties concerning the interpretation or application of this Convention which cannot be settled through negotiation within a reasonable time shall, at the request of one of them, be submitted to arbitration. If, within six months from the date of the request for arbitration, the parties are unable to agree on the organization of the arbitration, any one of those parties may refer the dispute to the International Court of Justice, by application, in conformity with the Statute of the Court.
+- (2.) Each State may at the time of signature, ratification, acceptance or approval of this Convention or accession thereto declare that it does not consider itself bound by paragraph 1. The other States Parties shall not be bound by paragraph 1 with respect to any State Party which has made such a reservation.
+- (3.) Any State which has made a reservation in accordance with paragraph 2 may at any time withdraw that reservation by notification to the Secretary-General of the United Nations.
 
-(4) The adopted amendment to the annex shall enter into force 30 days after the deposit of the twenty-second instrument of ratification, acceptance or approval of such amendment for all those States Parties having deposited such an instrument. For each State Party ratifying, accepting or approving the amendment after the deposit of the twenty-second instrument, the amendment shall enter into force on the thirtieth day after deposit by such State Party of its instrument of ratification, acceptance or approval.
+<a id="DLM2476660"></a>
 
-<a id="DLM153764"></a>
+### Article 25
 
-#### Article 24
+- (1.) This Convention shall be open for signature by all States from 10 January 2000 to 31 December 2001 at United Nations Headquarters in New York.
+- (2.) This Convention is subject to ratification, acceptance or approval. The instruments of ratification, acceptance or approval shall be deposited with the Secretary-General of the United Nations.
+- (3.) This Convention shall be open to accession by any State. The instruments of accession shall be deposited with the Secretary-General of the United Nations.
 
-(1) Any dispute between two or more States Parties concerning the interpretation or application of this Convention which cannot be settled through negotiation within a reasonable time shall, at the request of one of them, be submitted to arbitration. If, within six months from the date of the request for arbitration, the parties are unable to agree on the organization of the arbitration, any one of those parties may refer the dispute to the International Court of Justice, by application, in conformity with the Statute of the Court.
+<a id="DLM2476661"></a>
 
-(2) Each State may at the time of signature, ratification, acceptance or approval of this Convention or accession thereto declare that it does not consider itself bound by paragraph 1. The other States Parties shall not be bound by paragraph 1 with respect to any State Party which has made such a reservation.
+### Article 26
 
-(3) Any State which has made a reservation in accordance with paragraph 2 may at any time withdraw that reservation by notification to the Secretary-General of the United Nations.
+- (1.) This Convention shall enter into force on the thirtieth day following the date of the deposit of the twenty-second instrument of ratification, acceptance, approval or accession with the Secretary-General of the United Nations.
+- (2.) For each State ratifying, accepting, approving or acceding to the Convention after the deposit of the twenty-second instrument of ratification, acceptance, approval or accession, the Convention shall enter into force on the thirtieth day after deposit by such State of its instrument of ratification, acceptance, approval or accession.
 
-<a id="DLM153765"></a>
+<a id="DLM2476662"></a>
 
-#### Article 25
+### Article 27
 
-(1) This Convention shall be open for signature by all States from 10 January 2000 to 31 December 2001 at United Nations Headquarters in New York.
+- (1.) Any State Party may denounce this Convention by written notification to the Secretary-General of the United Nations.
+- (2.) Denunciation shall take effect one year following the date on which notification is received by the Secretary-General of the United Nations.
 
-(2) This Convention is subject to ratification, acceptance or approval. The instruments of ratification, acceptance or approval shall be deposited with the Secretary-General of the United Nations.
+<a id="DLM2476663"></a>
 
-(3) This Convention shall be open to accession by any State. The instruments of accession shall be deposited with the Secretary-General of the United Nations.
-
-<a id="DLM153766"></a>
-
-#### Article 26
-
-(1) This Convention shall enter into force on the thirtieth day following the date of the deposit of the twenty-second instrument of ratification, acceptance, approval or accession with the Secretary-General of the United Nations.
-
-(2) For each State ratifying, accepting, approving or acceding to the Convention after the deposit of the twenty-second instrument of ratification, acceptance, approval or accession, the Convention shall enter into force on the thirtieth day after deposit by such State of its instrument of ratification, acceptance, approval or accession.
-
-<a id="DLM153767"></a>
-
-#### Article 27
-
-(1) Any State Party may denounce this Convention by written notification to the Secretary-General of the United Nations.
-
-(2) Denunciation shall take effect one year following the date on which notification is received by the Secretary-General of the United Nations.
-
-<a id="DLM153768"></a>
-
-#### Article 28
+### Article 28
 
 The original of this Convention, of which the Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Secretary-General of the United Nations who shall send certified copies thereof to all States.
 
 IN WITNESS WHEREOF, the undersigned, being duly authorized thereto by their respective Governments, have signed this Convention, opened for signature at United Nations Headquarters in New York on 10 January 2000.
 
-<a id="DLM153769"></a>
+<a id="DLM2512300"></a>
 
-## Annex
+### Annex
 
-<a id="DLM153770"></a>
-
-#### 1
-
-Convention for the Suppression of Unlawful Seizure of Aircraft, done at The Hague on 16 December 1970.
-
-<a id="DLM153771"></a>
-
-#### 2
-
-Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on 23 September 1971.
-
-<a id="DLM153772"></a>
-
-#### 3
-
-Convention on the Prevention and Punishment of Crimes against Internationally Protected Persons, including Diplomatic Agents, adopted by the General Assembly of the United Nations on 14 December 1973.
-
-<a id="DLM153773"></a>
-
-#### 4
-
-International Convention against the Taking of Hostages, adopted by the General Assembly of the United Nations on 17 December 1979.
-
-<a id="DLM153774"></a>
-
-#### 5
-
-Convention on the Physical Protection of Nuclear Material, adopted at Vienna on 3 March 1980.
-
-<a id="DLM153775"></a>
-
-#### 6
-
-Protocol for the Suppression of Unlawful Acts of Violence at Airports Serving International Civil Aviation, supplementary to the Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on 24 February 1988.
-
-<a id="DLM153776"></a>
-
-#### 7
-
-Convention for the Suppression of Unlawful Acts against the Safety of Maritime Navigation, done at Rome on 10 March 1988.
-
-<a id="DLM153777"></a>
-
-#### 8
-
-Protocol for the Suppression of Unlawful Acts against the Safety of Fixed Platforms located on the Continental Shelf, done at Rome on 10 March 1988.
-
-<a id="DLM153778"></a>
-
-#### 9
-
-International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations on 15 December 1997.
+- (1.) Convention for the Suppression of Unlawful Seizure of Aircraft, done at The Hague on 16 December 1970.
+- (2.) Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on 23 September 1971.
+- (3.) Convention on the Prevention and Punishment of Crimes against Internationally Protected Persons, including Diplomatic Agents, adopted by the General Assembly of the United Nations on 14 December 1973.
+- (4.) International Convention against the Taking of Hostages, adopted by the General Assembly of the United Nations on 17 December 1979.
+- (5.) Convention on the Physical Protection of Nuclear Material, adopted at Vienna on 3 March 1980.
+- (6.) Protocol for the Suppression of Unlawful Acts of Violence at Airports Serving International Civil Aviation, supplementary to the Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on 24 February 1988.
+- (7.) Convention for the Suppression of Unlawful Acts against the Safety of Maritime Navigation, done at Rome on 10 March 1988.
+- (8.) Protocol for the Suppression of Unlawful Acts against the Safety of Fixed Platforms located on the Continental Shelf, done at Rome on 10 March 1988.
+- (9.) International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations on 15 December 1997.
 
 <a id="DLM153779"></a>
 
-## Schedule 2A CONVENTION ON THE PHYSICAL PROTECTION OF NUCLEAR MATERIAL AND NUCLEAR FACILITIES
+## Schedule 2A Convention on the Physical Protection of Nuclear Material and Nuclear Facilities
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2A was inserted, as from 18 January 2004, by section [16](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219499) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Schedule 2A: inserted, on 18 January 2004, by [section 16](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219499) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Schedule 2A heading: substituted, on 20 November 2007, by [section 40](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034475) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Schedule 2A preamble: substituted, on 20 November 2007, by [section 40](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034475) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 </details>
 
-*The States Parties to this Convention,*
+*The States Parties to this Convention*,
 
 *Recognizing* the right of all States to develop and apply nuclear energy for peaceful purposes and their legitimate interests in the potential benefits to be derived from the peaceful application of nuclear energy,
 
@@ -2874,21 +2679,23 @@ International Convention for the Suppression of Terrorist Bombings, adopted by t
 
 *Have agreed* as follows:
 
-<a id="DLM153795"></a>
+<details><summary>Amendment history</summary>
 
-#### ARTICLE 1
+- Schedule 2A Preamble: substituted, on 20 November 2007, by [section 40](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034475) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
+</details>
+
+<a id="DLM2476668"></a>
+
+### Article 1
 
 For the purposes of this Convention:
 
-(a) “nuclear material” means plutonium except that with isotopic concentration exceeding 80% in plutonium-238; uranium-233; uranium enriched in the isotopes 235 or 233; uranium containing the mixture of isotopes as occurring in nature other than in the form of ore or ore-residue; any material containing one or more of the foregoing;
-
-(b) “uranium enriched in the isotope 235 or 233” means uranium containing the isotopes 235 or 233 or both in an amount such that the abundance ratio of the sum of these isotopes to the isotope 238 is greater than the ratio of the isotope 235 to the isotope 238 occurring in nature;
-
-(c) “international nuclear transport” means the carriage of a consignment of nuclear material by any means of transportation intended to go beyond the territory of the State where the shipment originates beginning with the departure from a facility of the shipper in that State and ending with the arrival at a facility of the receiver within the State of ultimate destination,
-
-(d) “nuclear facility” means a facility (including associated buildings and equipment) in which nuclear material is produced, processed, used, handled, stored or disposed of, if damage to or interference with such facility could lead to the release of significant amounts of radiation or radioactive material;
-
-(e) “sabotage” means any deliberate act directed against a nuclear facility or nuclear material in use, storage or transport which could directly or indirectly endanger the health and safety of personnel, the public or the environment by exposure to radiation or release of radioactive substances.
+- (a.) “nuclear material” means plutonium except that with isotopic concentration exceeding 80% in plutonium-238; uranium-233; uranium enriched in the isotopes 235 or 233; uranium containing the mixture of isotopes as occurring in nature other than in the form of ore or ore-residue; any material containing one or more of the foregoing;
+- (b.) “uranium enriched in the isotope 235 or 233” means uranium containing the isotopes 235 or 233 or both in an amount such that the abundance ratio of the sum of these isotopes to the isotope 238 is greater than the ratio of the isotope 235 to the isotope 238 occurring in nature;
+- (c.) “international nuclear transport” means the carriage of a consignment of nuclear material by any means of transportation intended to go beyond the territory of the State where the shipment originates beginning with the departure from a facility of the shipper in that State and ending with the arrival at a facility of the receiver within the State of ultimate destination.
+- (d) “nuclear facility” means a facility (including associated buildings and equipment) in which nuclear material is produced, processed, used, handled, stored or disposed of, if damage to or interference with such facility could lead to the release of significant amounts of radiation or radioactive material;
+- (e) “sabotage” means any deliberate act directed against a nuclear facility or nuclear material in use, storage or transport which could directly or indirectly endanger the health and safety of personnel, the public or the environment by exposure to radiation or release of radioactive substances.
 
 <details><summary>Amendment history</summary>
 
@@ -2897,9 +2704,9 @@ For the purposes of this Convention:
 
 </details>
 
-<a id="DLM1109017"></a>
+<a id="DLM2476674"></a>
 
-#### Article 1A
+### Article 1A
 
 The purposes of this Convention are to achieve and maintain worldwide effective physical protection of nuclear material used for peaceful purposes and of nuclear facilities used for peaceful purposes; to prevent and combat offences relating to such material and facilities worldwide; as well as to facilitate co-operation among States Parties to those ends.
 
@@ -2909,24 +2716,22 @@ The purposes of this Convention are to achieve and maintain worldwide effective 
 
 </details>
 
-<a id="DLM153796"></a>
+<a id="DLM2476675"></a>
 
-#### ARTICLE 2
+### Article 2
 
-(1) This Convention shall apply to nuclear material used for peaceful purposes in use, storage and transport and to nuclear facilities used for peaceful purposes, provided, however, that articles 3 and 4 and paragraph 4 of article 5 of this Convention shall only apply to such nuclear material while in international nuclear transport.
+- (1.) This Convention shall apply to nuclear material used for peaceful purposes in use, storage and transport and to nuclear facilities used for peaceful purposes, provided, however, that articles 3 and 4 and paragraph 4 of article 5 of this Convention shall only apply to such nuclear material while in international nuclear transport.
+- (2.) The responsibility for the establishment, implementation and maintenance of a physical protection regime within a State Party rests entirely with that State.
+- (3.) Apart from the commitments expressly undertaken by States Parties under this Convention, nothing in this Convention shall be interpreted as affecting the sovereign rights of a State.
 
-(2) The responsibility for the establishment, implementation and maintenance of a physical protection regime within a State Party rests entirely with that State.
+|  |  |  |
+| --- | --- | --- |
+| 4. | (a) | Nothing in this Convention shall affect other rights, obligations and responsibilities of States Parties under international law, in particular the purposes and principles of the Charter of the United Nations and international humanitarian law. |
+|  | (b) | The activities of armed forces during an armed conflict, as those terms are understood under international humanitarian law, which are governed by that law, are not governed by this Convention, and the activities undertaken by the military forces of a State in the exercise of their official duties, inasmuch as they are governed by other rules of international law, are not governed by this Convention. |
+|  | (c) | Nothing in this Convention shall be construed as a lawful authorization to use or threaten to use force against nuclear material or nuclear facilities used for peaceful purposes. |
+|  | (d) | Nothing in this Convention condones or makes lawful otherwise unlawful acts, nor precludes prosecution under other laws. |
 
-(3) Apart from the commitments expressly undertaken by States Parties under this Convention, nothing in this Convention shall be interpreted as affecting the sovereign rights of a State.
-
-(4.)
-
-- (a) Nothing in this Convention shall affect other rights, obligations and responsibilities of States Parties under international law, in particular the purposes and principles of the Charter of the United Nations and international humanitarian law.
-- (b) The activities of armed forces during an armed conflict, as those terms are understood under international humanitarian law, which are governed by that law, are not governed by this Convention, and the activities undertaken by the military forces of a State in the exercise of their official duties, inasmuch as they are governed by other rules of international law, are not governed by this Convention.
-- (c) Nothing in this Convention shall be construed as a lawful authorization to use or threaten to use force against nuclear material or nuclear facilities used for peaceful purposes.
-- (d) Nothing in this Convention condones or makes lawful otherwise unlawful acts, nor precludes prosecution under other laws.
-
-(5.) This Convention shall not apply to nuclear material used or retained for military purposes or to a nuclear facility containing such material.
+- (5.) This Convention shall not apply to nuclear material used or retained for military purposes or to a nuclear facility containing such material.
 
 <details><summary>Amendment history</summary>
 
@@ -2934,9 +2739,9 @@ The purposes of this Convention are to achieve and maintain worldwide effective 
 
 </details>
 
-<a id="DLM1109019"></a>
+<a id="DLM2476677"></a>
 
-#### Article 2A
+### Article 2A
 
 - (1.) Each State Party shall establish, implement and maintain an appropriate physical protection regime applicable to nuclear material and nuclear facilities under its jurisdiction, with the aim of:
   - (a) protecting against theft and other unlawful taking of nuclear material in use, storage and transport;
@@ -2949,57 +2754,58 @@ The purposes of this Convention are to achieve and maintain worldwide effective 
   - (c) take other appropriate measures necessary for the physical protection of nuclear material and nuclear facilities.
 - (3.) In implementing the obligations under paragraphs 1 and 2, each State Party shall, without prejudice to any other provisions of this Convention, apply insofar as is reasonable and practicable the following Fundamental Principles of Physical Protection of Nuclear Material and Nuclear Facilities.
 
-  *Fundamental Principle A*: Responsibility of the State
+**Fundamental Principle A: Responsibility of the State**
 
-  The responsibility for the establishment, implementation and maintenance of a physical protection regime within a State rests entirely with that State.
+- The responsibility for the establishment, implementation and maintenance of a physical protection regime within a State rests entirely with that State.
 
-  *Fundamental Principle B*: Responsibilities During International Transport
+**Fundamental Principle B: Responsibilities During International Transport**
 
-  The responsibility of a State for ensuring that nuclear material is adequately protected extends to the international transport thereof, until that responsibility is properly transferred to another State, as appropriate.
+- The responsibility of a State for ensuring that nuclear material is adequately protected extends to the international transport thereof, until that responsibility is properly transferred to another State, as appropriate.
 
-  *Fundamental Principle C*: Legislative and Regulatory Framework
+**Fundamental Principle C: Legislative and Regulatory Framework**
 
-  The State is responsible for establishing and maintaining a legislative and regulatory framework to govern physical protection. This framework should provide for the establishment of applicable physical protection requirements and include a system of evaluation and licensing or other procedures to grant authorization. This framework should include a system of inspection of nuclear facilities and transport to verify compliance with applicable requirements and conditions of the license or other authorizing document, and to establish a means to enforce applicable requirements and conditions, including effective sanctions.
+- The State is responsible for establishing and maintaining a legislative and regulatory framework to govern physical protection. This framework should provide for the establishment of applicable physical protection requirements and include a system of evaluation and licensing or other procedures to grant authorization. This framework should include a system of inspection of nuclear facilities and transport to verify compliance with applicable requirements and conditions of the license or other authorizing document, and to establish a means to enforce applicable requirements and conditions, including effective sanctions.
 
-  *Fundamental Principle D*: Competent Authority
+**Fundamental Principle D: Competent Authority**
 
-  The State should establish or designate a competent authority which is responsible for the implementation of the legislative and regulatory framework, and is provided with adequate authority, competence and financial and human resources to fulfill its assigned responsibilities. The State should take steps to ensure an effective independence between the functions of the State's competent authority and those of any other body in charge of the promotion or utilization of nuclear energy.
+- The State should establish or designate a competent authority which is responsible for the implementation of the legislative and regulatory framework, and is provided with adequate authority, competence and financial and human resources to fulfill its assigned responsibilities. The State should take steps to ensure an effective independence between the functions of the State's competent authority and those of any other body in charge of the promotion or utilization of nuclear energy.
 
-  *Fundamental Principle E*: Responsibility of the License Holders
+**Fundamental Principle E: Responsibility of the License Holders**
 
-  The responsibilities for implementing the various elements of physical protection within a State should be clearly identified. The State should ensure that the prime responsibility for the implementation of physical protection of nuclear material or of nuclear facilities rests with the holders of the relevant licenses or of other authorizing documents (e.g., operators or shippers).
+- The responsibilities for implementing the various elements of physical protection within a State should be clearly identified. The State should ensure that the prime responsibility for the implementation of physical protection of nuclear material or of nuclear facilities rests with the holders of the relevant licenses or of other authorizing documents (e.g., operators or shippers).
 
-  *Fundamental Principle F*: Security Culture
+**Fundamental Principle F: Security Culture**
 
-  All organizations involved in implementing physical protection should give due priority to the security culture, to its development and maintenance necessary to ensure its effective implementation in the entire organization.
+- All organizations involved in implementing physical protection should give due priority to the security culture, to its development and maintenance necessary to ensure its effective implementation in the entire organization.
 
-  *Fundamental Principle G*: Threat
+**Fundamental Principle G: Threat**
 
-  The State's physical protection should be based on the State's current evaluation of the threat.
+- The State's physical protection should be based on the State's current evaluation of the threat.
 
-  *Fundamental Principle H*: Graded Approach
+**Fundamental Principle H: Graded Approach**
 
-  Physical protection requirements should be based on a graded approach, taking into account the current evaluation of the threat, the relative attractiveness, the nature of the material and potential consequences associated with the unauthorized removal of nuclear material and with the sabotage against nuclear material or nuclear facilities.
+- Physical protection requirements should be based on a graded approach, taking into account the current evaluation of the threat, the relative attractiveness, the nature of the material and potential consequences associated with the unauthorized removal of nuclear material and with the sabotage against nuclear material or nuclear facilities.
 
-  *Fundamental Principle I*: Defence in Depth
+**Fundamental Principle I: Defence in Depth**
 
-  The State's requirements for physical protection should reflect a concept of several layers and methods of protection (structural or other technical, personnel and organizational) that have to be overcome or circumvented by an adversary in order to achieve his objectives.
+- The State's requirements for physical protection should reflect a concept of several layers and methods of protection (structural or other technical, personnel and organizational) that have to be overcome or circumvented by an adversary in order to achieve his objectives.
 
-  *Fundamental Principle J*: Quality Assurance
+**Fundamental Principle J: Quality Assurance**
 
-  A quality assurance policy and quality assurance programmes should be established and implemented with a view to providing confidence that specified requirements for all activities important to physical protection are satisfied.
+- A quality assurance policy and quality assurance programmes should be established and implemented with a view to providing confidence that specified requirements for all activities important to physical protection are satisfied.
 
-  *Fundamental Principle K*: Contingency Plans
+**Fundamental Principle K: Contingency Plans**
 
-  Contingency (emergency) plans to respond to unauthorized removal of nuclear material or sabotage of nuclear facilities or nuclear material, or attempts thereof, should be prepared and appropriately exercised by all license holders and authorities concerned.
+- Contingency (emergency) plans to respond to unauthorized removal of nuclear material or sabotage of nuclear facilities or nuclear material, or attempts thereof, should be prepared and appropriately exercised by all license holders and authorities concerned.
 
-  *Fundamental Principle L*: Confidentiality
+**Fundamental Principle L: Confidentiality**
 
-  The State should establish requirements for protecting the confidentiality of information, the unauthorized disclosure of which could compromise the physical protection of nuclear material and nuclear facilities.
+- The State should establish requirements for protecting the confidentiality of information, the unauthorized disclosure of which could compromise the physical protection of nuclear material and nuclear facilities.
 
-- (4.)
-  - (a) The provisions of this article shall not apply to any nuclear material which the State Party reasonably decides does not need to be subject to the physical protection regime established pursuant to paragraph 1, taking into account the nature of the material, its quantity and relative attractiveness and the potential radiological and other consequences associated with any unauthorized act directed against it and the current evaluation of the threat against it.
-  - (b) Nuclear material which is not subject to the provisions of this article pursuant to subparagraph (a) should be protected in accordance with prudent management practice.
+|  |  |  |
+| --- | --- | --- |
+| 4. | (a) | The provisions of this article shall not apply to any nuclear material which the State Party reasonably decides does not need to be subject to the physical protection regime established pursuant to paragraph 1, taking into account the nature of the material, its quantity and relative attractiveness and the potential radiological and other consequences associated with any unauthorized act directed against it and the current evaluation of the threat against it. |
+|  | (b) | Nuclear material which is not subject to the provisions of this article pursuant to subparagraph (a) should be protected in accordance with prudent management practice. |
 
 <details><summary>Amendment history</summary>
 
@@ -3007,56 +2813,45 @@ The purposes of this Convention are to achieve and maintain worldwide effective 
 
 </details>
 
-<a id="DLM153797"></a>
+<a id="DLM2476679"></a>
 
-#### ARTICLE 3
+### Article 3
 
-Each State Party shall take appropriate steps within the framework of its national law and consistent with international law to ensure as far as practicable that, during international nuclear transport, nuclear material within its territory, or on board a ship or aircraft under its jurisdiction insofar as such ship or aircraft is engaged in the transport to or from that State, is protected at the levels described in Annex I.
+Each State Party shall take appropriate steps within the framework of its national law and consistent with international law to ensure as far as practicable that, during international nuclear transport, nuclear material within its territory, or on board a ship or aircraft under its jurisdiction insofar as such ship or aircraft is engaged in the transport to or from that State, is protected at the levels described in Annex 1.
 
-<a id="DLM153798"></a>
+<a id="DLM2476680"></a>
 
-#### ARTICLE 4
+### Article 4
 
-(1) Each State Party shall not export or authorize the export of nuclear material unless the State Party has received assurances that such material will be protected during the international nuclear transport at the levels described in Annex I.
+- (1.) Each State Party shall not export or authorize the export of nuclear material unless the State Party has received assurances that such material will be protected during the international nuclear transport at the levels described in Annex 1.
+- (2.) Each State Party shall not import or authorize the import of nuclear material from a State not party to this Convention unless the State Party has received assurances that such material will during the international nuclear transport be protected at the levels described in Annex 1.
+- (3.) A State Party shall not allow the transit of its territory by land or internal waterways or through its airports or seaports of nuclear material between States that are not parties to this Convention unless the State Party has received assurances as far as practicable that this nuclear material will be protected during international nuclear transport at the levels described in Annex 1.
+- (4.) Each State Party shall apply within the framework of its national law the levels of physical protection described in Annex I to nuclear material being transported from a part of that State to another part of the same State through international waters or airspace.
+- (5.) The State Party responsible for receiving assurances that the nuclear material will be protected at the levels described in Annex I according to paragraphs I to 3 shall identify and inform in advance States which the nuclear material is expected to transit by land or internal waterways, or whose airports or seaports it is expected to enter.
+- (6.) The responsibility for obtaining assurances referred to in paragraph I may be transferred, by mutual agreement, to the State Party involved in the transport as the importing State.
+- (7.) Nothing in this article shall be interpreted as in any way affecting the territorial sovereignty and jurisdiction of a State, including that over its airspace and territorial sea.
 
-(2) Each State Party shall not import or authorize the import of nuclear material from a State not party to this Convention unless the State Party has received assurances that such material will during the international nuclear transport be protected at the levels described in Annex I.
+<a id="DLM2476681"></a>
 
-(3) A State Party shall not allow the transit of its territory by land or internal waterways or through its airports or seaports of nuclear material between States that are not parties to this Convention unless the State Party has received assurances as far as practicable that this nuclear material will be protected during international nuclear transport at the levels described in Annex I.
+### Article 5
 
-(4) Each State Party shall apply within the framework of its national law the levels of physical protection described in Annex I to nuclear material being transported from a part of that State to another part of the same State through international waters or airspace.
+- (1.) States Parties shall identify and make known to each other directly or through the International Atomic Energy Agency their point of contact in relation to matters within the scope of this Convention.
+- (2.) In the case of theft, robbery or any other unlawful taking of nuclear material or credible threat thereof, States Parties shall, in accordance with their national law, provide co-operation and assistance to the maximum feasible extent in the recovery and protection of such material to any State that so requests. In particular:
+  - (a) a State Party shall take appropriate steps to inform as soon as possible other States, which appear to it to be concerned, of any theft, robbery or other unlawful taking of nuclear material or credible threat thereof, and to inform, where appropriate, the International Atomic Energy Agency and other relevant international organizations;
+  - (b) in doing so, as appropriate, the States Parties concerned shall exchange information with each other, the International Atomic Energy Agency and other relevant international organizations with a view to protecting threatened nuclear material, verifying the integrity of the shipping container or recovering unlawfully taken nuclear material and shall:
+    - (i) co-ordinate their efforts through diplomatic and other agreed channels;
+    - (ii) render assistance, if requested;
+    - (iii) ensure the return of recovered nuclear material stolen or missing as a consequence of the above-mentioned events.
 
-(5) The State Party responsible for receiving assurances that the nuclear material will be protected at the levels described in Annex I according to paragraphs [1 to 3](#DLM153798) shall identify and inform in advance States which the nuclear material is expected to transit by land or internal waterways, or whose airports or seaports it is expected to enter.
+  The means of implementation of this co-operation shall be determined by the States Parties concerned.
 
-(6) The responsibility for obtaining assurances referred to in paragraph [1](#DLM153798) may be transferred, by mutual agreement, to the State Party involved in the transport as the importing State.
-
-(7) Nothing in this article shall be interpreted as in any way affecting the territorial sovereignty and jurisdiction of a State, including that over its airspace and territorial sea.
-
-<a id="DLM153799"></a>
-
-#### ARTICLE 5
-
-(1.) States Parties shall identify and make known to each other directly or through the International Atomic Energy Agency their point of contact in relation to matters within the scope of this Convention.
-
-(2.) In the case of theft, robbery or any other unlawful taking of nuclear material or credible threat thereof, States Parties shall, in accordance with their national law, provide co-operation and assistance to the maximum feasible extent in the recovery and protection of such material to any State that so requests. In particular:
-
-- (a) a State Party shall take appropriate steps to inform as soon as possible other States, which appear to it to be concerned, of any theft, robbery or other unlawful taking of nuclear material or credible threat thereof, and to inform, where appropriate, the International Atomic Energy Agency and other relevant international organizations;
-- (b) in doing so, as appropriate, the States Parties concerned shall exchange information with each other, the International Atomic Energy Agency and other relevant international organizations with a view to protecting threatened nuclear material, verifying the integrity of the shipping container or recovering unlawfully taken nuclear material and shall:
-  - (i) co-ordinate their efforts through diplomatic and other agreed channels;
-  - (ii) render assistance, if requested;
-  - (iii) ensure the return of recovered nuclear material stolen or missing as a consequence of the above-mentioned events.
-
-The means of implementation of this co-operation shall be determined by the States Parties concerned.
-
-(3.) In the case of a credible threat of sabotage of nuclear material or a nuclear facility or in the case of sabotage thereof, States Parties shall, to the maximum feasible extent, in accordance with their national law and consistent with their relevant obligations under international law, cooperate as follows:
-
-- (a) if a State Party has knowledge of a credible threat of sabotage of nuclear material or a nuclear facility in another State, the former shall decide on appropriate steps to be taken in order to inform that State as soon as possible and, where appropriate, the International Atomic Energy Agency and other relevant international organizations of that threat, with a view to preventing the sabotage;
-- (b) in the case of sabotage of nuclear material or a nuclear facility in a State Party and if in its view other States are likely to be radiologically affected, the former, without prejudice to its other obligations under international law, shall take appropriate steps to inform as soon as possible the State or the States which are likely to be radiologically affected and to inform, where appropriate, the International Atomic Energy Agency and other relevant international organizations, with a view to minimizing or mitigating the radiological consequences thereof;
-- (c) if in the context of sub-paragraphs (a) and (b), a State Party requests assistance, each State Party to which a request for assistance is directed shall promptly decide and notify the requesting State Party, directly or through the International Atomic Energy Agency, whether it is in a position to render the assistance requested and the scope and terms of the assistance that may be rendered;
-- (d) co-ordination of the co-operation under subparagraphs (a) to (c) shall be through diplomatic or other agreed channels. The means of implementation of this cooperation shall be determined bilaterally or multilaterally by the States Parties concerned.
-
-(4.) States Parties shall co-operate and consult, as appropriate, with each other directly or through the International Atomic Energy Agency and other relevant international organizations, with a view to obtaining guidance on the design, maintenance and improvement of systems of physical protection of nuclear material in international transport.
-
-(5.) A State Party may consult and co-operate, as appropriate, with other States Parties directly or through the International Atomic Energy Agency and other relevant international organizations, with a view to obtaining their guidance on the design, maintenance and improvement of its national system of physical protection of nuclear material in domestic use, storage and transport and of nuclear facilities.
+- (3.) In the case of a credible threat of sabotage of nuclear material or a nuclear facility or in the case of sabotage thereof, States Parties shall, to the maximum feasible extent, in accordance with their national law and consistent with their relevant obligations under international law, cooperate as follows:
+  - (a) if a State Party has knowledge of a credible threat of sabotage of nuclear material or a nuclear facility in another State, the former shall decide on appropriate steps to be taken in order to inform that State as soon as possible and, where appropriate, the International Atomic Energy Agency and other relevant international organizations of that threat, with a view to preventing the sabotage;
+  - (b) in the case of sabotage of nuclear material or a nuclear facility in a State Party and if in its view other States are likely to be radiologically affected, the former, without prejudice to its other obligations under international law, shall take appropriate steps to inform as soon as possible the State or the States which are likely to be radiologically affected and to inform, where appropriate, the International Atomic Energy Agency and other relevant international organizations, with a view to minimizing or mitigating the radiological consequences thereof;
+  - (c) if in the context of sub-paragraphs (a) and (b), a State Party requests assistance, each State Party to which a request for assistance is directed shall promptly decide and notify the requesting State Party, directly or through the International Atomic Energy Agency, whether it is in a position to render the assistance requested and the scope and terms of the assistance that may be rendered;
+  - (d) co-ordination of the co-operation under sub-paragraphs (a) to (c) shall be through diplomatic or other agreed channels. The means of implementation of this cooperation shall be determined bilaterally or multilaterally by the States Parties concerned.
+- (4.) States Parties shall co-operate and consult, as appropriate, with each other directly or through the International Atomic Energy Agency and other relevant international organizations, with a view to obtaining guidance on the design, maintenance and improvement of systems of physical protection of nuclear material in international transport.
+- (5.) A State Party may consult and co-operate, as appropriate, with other States Parties directly or through the International Atomic Energy Agency and other relevant international organizations, with a view to obtaining their guidance on the design, maintenance and improvement of its national system of physical protection of nuclear material in domestic use, storage and transport and of nuclear facilities.
 
 <details><summary>Amendment history</summary>
 
@@ -3064,13 +2859,12 @@ The means of implementation of this co-operation shall be determined by the Stat
 
 </details>
 
-<a id="DLM154100"></a>
+<a id="DLM2476682"></a>
 
-#### ARTICLE 6
+### Article 6
 
-(1.) States Parties shall take appropriate measures consistent with their national law to protect the confidentiality of any information which they receive in confidence by virtue of the provisions of this Convention from another State Party or through participation in an activity carried out for the implementation of this Convention. If States Parties provide information to international organizations or to States that are not parties to this Convention in confidence, steps shall be taken to ensure that the confidentiality of such information is protected. A State Party that has received information in confidence from another State Party may provide this information to third parties only with the consent of that other State Party.
-
-(2.) States Parties shall not be required by this Convention to provide any information which they are not permitted to communicate pursuant to national law or which would jeopardize the security of the State concerned or the physical protection of nuclear material or nuclear facilities.
+- (1.) States Parties shall take appropriate measures consistent with their national law to protect the confidentiality of any information which they receive in confidence by virtue of the provisions of this Convention from another State Party or through participation in an activity carried out for the implementation of this Convention. If States Parties provide information to international organizations or to States that are not parties to this Convention in confidence, steps shall be taken to ensure that the confidentiality of such information is protected. A State Party that has received information in confidence from another State Party may provide this information to third parties only with the consent of that other State Party.
+- (2.) States Parties shall not be required by this Convention to provide any information which they are not permitted to communicate pursuant to national law or which would jeopardize the security of the State concerned or the physical protection of nuclear material or nuclear facilities.
 
 <details><summary>Amendment history</summary>
 
@@ -3078,31 +2872,30 @@ The means of implementation of this co-operation shall be determined by the Stat
 
 </details>
 
-<a id="DLM154101"></a>
+<a id="DLM2476683"></a>
 
-#### ARTICLE 7
+### Article 7
 
-(1.) The intentional commission of:
+- (1.) The intentional commission of:
+  - (a) an act without lawful authority which constitutes the receipt, possession, use, transfer, alteration, disposal or dispersal of nuclear material and which causes or is likely to cause death or serious injury to any person or substantial damage to property or to the environment;
+  - (b) a theft or robbery of nuclear material;
+  - (c) an embezzlement or fraudulent obtaining of nuclear material;
+  - (d) an act which constitutes the carrying, sending, or moving of nuclear material into or out of a State without lawful authority;
+  - (e) an act directed against a nuclear facility, or an act interfering with the operation of a nuclear facility, where the offender intentionally causes, or where he knows that the act is likely to cause, death or serious injury to any person or substantial damage to property or to the environment by exposure to radiation or release of radioactive substances, unless the act is undertaken in conformity with the national law of the State Party in the territory of which the nuclear facility is situated;
+  - (f) an act constituting a demand for nuclear material by threat or use of force or by any other form of intimidation;
+  - (g) a threat:
+    - (i) to use nuclear material to cause death or serious injury to any person or substantial damage to property or to the environment or to commit the offence described in subparagraph (e), or
+    - (ii) to commit an offence described in subparagraphs (b) and (e) in order to compel a natural or legal person, international organization or State to do or to refrain from doing any act;
+  - (h) an attempt to commit any offence described in sub-paragraphs (a) to (e);
+  - (i) an act which constitutes participation in any offence described in sub-paragraphs (a) to (h);
+  - (j) an act of any person who organizes or directs others to commit an offence described in sub-paragraphs (a) to (h); and
+  - (k) an act which contributes to the commission of any offence described in sub-paragraphs (a) to (h) by a group of persons acting with a common purpose; such act shall be intentional and shall either:
+    - (i) be made with the aim of furthering the criminal activity or criminal purpose of the group, where such activity or purpose involves the commission of an offence described in sub-paragraphs (a) to (g), or
+    - (ii) be made in the knowledge of the intention of the group to commit an offence described in sub-paragraphs (a) to (g)
 
-- (a) an act without lawful authority which constitutes the receipt, possession, use, transfer, alteration, disposal or dispersal of nuclear material and which causes or is likely to cause death or serious injury to any person or substantial damage to property or to the environment;
-- (b) a theft or robbery of nuclear material;
-- (c) an embezzlement or fraudulent obtaining of nuclear material;
-- (d) an act which constitutes the carrying, sending, or moving of nuclear material into or out of a State without lawful authority;
-- (e) an act directed against a nuclear facility, or an act interfering with the operation of a nuclear facility, where the offender intentionally causes, or where he knows that the act is likely to cause, death or serious injury to any person or substantial damage to property or to the environment by exposure to radiation or release of radioactive substances, unless the act is undertaken in conformity with the national law of the State Party in the territory of which the nuclear facility is situated;
-- (f) an act constituting a demand for nuclear material by threat or use of force or by any other form of intimidation;
-- (g) a threat:
-  - (i) to use nuclear material to cause death or serious injury to any person or substantial damage to property or to the environment or to commit the offence described in subparagraph (e), or
-  - (ii) to commit an offence described in subparagraphs (b) and (e) in order to compel a natural or legal person, international organization or State to do or to refrain from doing any act;
-- (h) an attempt to commit any offence described in sub-paragraphs (a) to (e);
-- (i) an act which constitutes participation in any offence described in sub-paragraphs (a) to (h);
-- (j) an act of any person who organizes or directs others to commit an offence described in sub-paragraphs (a) to (h); and
-- (k) an act which contributes to the commission of any offence described in sub-paragraphs (a) to (h) by a group of persons acting with a common purpose; such act shall be intentional and shall either:
-  - (i) be made with the aim of furthering the criminal activity or criminal purpose of the group, where such activity or purpose involves the commission of an offence described in sub-paragraphs (a) to (g), or
-  - (ii) be made in the knowledge of the intention of the group to commit an offence described in sub-paragraphs (a) to (g)
+  shall be made a punishable offence by each State Party under its national law.
 
-shall be made a punishable offence by each State Party under its national law.
-
-(2) Each State Party shall make the offences described in this article punishable by appropriate penalties which take into account their grave nature.
+- (2.) Each State Party shall make the offences described in this article punishable by appropriate penalties which take into account their grave nature.
 
 <details><summary>Amendment history</summary>
 
@@ -3110,48 +2903,41 @@ shall be made a punishable offence by each State Party under its national law.
 
 </details>
 
-<a id="DLM154102"></a>
+<a id="DLM2476684"></a>
 
-#### ARTICLE 8
+### Article 8
 
-(1) Each State Party shall take such measures as may be necessary to establish its jurisdiction over the offences set forth in article [7](#DLM154101) in the following cases:
+- (1.) Each State Party shall take such measures as may be necessary to establish its jurisdiction over the offences set forth in article 7 in the following cases:
+  - (a.) when the offence is committed in the territory of that State or on board a ship or aircraft registered in that State;
+  - (b.) when the alleged offender is a national of that State.
+- (2.) Each State Party shall likewise take such measures as may be necessary to establish its jurisdiction over these offences in cases where the alleged offender is present in its territory and it does not extradite him pursuant to article 11 to any of the States mentioned in paragraph 1.
+- (3.) This Convention does not exclude any criminal jurisdiction exercised in accordance with national law.
+- (4.) In addition to the States Parties mentioned in paragraphs I and 2, each State Party may, consistent with international law, establish its jurisdiction over the offences set forth in article 7 when it is involved in international nuclear transport as the exporting or importing State.
 
-- (a) when the offence is committed in the territory of that State or on board a ship or aircraft registered in that State;
-- (b) when the alleged offender is a national of that State.
+<a id="DLM2476685"></a>
 
-(2) Each State Party shall likewise take such measures as may be necessary to establish its jurisdiction over these offences in cases where the alleged offender is present in its territory and it does not extradite him pursuant to article [11](#DLM154105) to any of the States mentioned in paragraph [1](#DLM154102).
+### Article 9
 
-(3) This Convention does not exclude any criminal jurisdiction exercised in accordance with national law.
+Upon being satisfied that the circumstances so warrant, the State Party in whose territory the alleged offender is present shall take appropriate measures, including detention, under its national law to ensure his presence for the purpose of prosecution or extradition. Measures taken according to this article shall be notified without delay to the States required to establish jurisdiction pursuant to article 8 and, where appropriate, all other States concerned.
 
-(4) In addition to the States Parties mentioned in paragraphs [1](#DLM154102) and [2](#DLM154102), each State Party may, consistent with international law, establish its jurisdiction over the offences set forth in article [7](#DLM154101) when it is involved in international nuclear transport as the exporting or importing State.
+<a id="DLM2476686"></a>
 
-<a id="DLM154103"></a>
-
-#### ARTICLE 9
-
-Upon being satisfied that the circumstances so warrant, the State Party in whose territory the alleged offender is present shall take appropriate measures, including detention, under its national law to ensure his presence for the purpose of prosecution or extradition. Measures taken according to this article shall be notified without delay to the States required to establish jurisdiction pursuant to article [8](#DLM154102) and, where appropriate, all other States concerned.
-
-<a id="DLM154104"></a>
-
-#### ARTICLE 10
+### Article 10
 
 The State Party in whose territory the alleged offender is present shall, if it does not extradite him, submit, without exception whatsoever and without undue delay, the case to its competent authorities for the purpose of prosecution, through proceedings in accordance with the laws of that State.
 
-<a id="DLM154105"></a>
+<a id="DLM2476687"></a>
 
-#### ARTICLE 11
+### Article 11
 
-(1) The offences in article [7](#DLM154101) shall be deemed to be included as extraditable offences in any extradition treaty existing between States Parties. States Parties undertake to include those offences as extraditable offences in every future extradition treaty to be concluded between them.
+- (1.) The offences in article 7 shall be deemed to be included as extraditable offences in any extradition treaty existing between States Parties. States Parties undertake to include those offences as extraditable offences in every future extradition treaty to be concluded between them.
+- (2.) If a State Party which makes extradition conditional on the existence of a treaty receives a request for extradition from another State Party with which it has no extradition treaty, it may at its option consider this Convention as the legal basis for extradition in respect of those offences. Extradition shall be subject to the other conditions provided by the law of the requested State.
+- (3.) States Parties which do not make extradition conditional on the existence of a treaty shall recognize those offences as extraditable offences between themselves subject to the conditions provided by the law of the requested State.
+- (4.) Each of the offences shall be treated, for the purpose of extradition between States Parties, as if it had been committed not only in the place in which it occurred but also in the territories of the States Parties required to establish their jurisdiction in accordance with paragraph I of article 8.
 
-(2) If a State Party which makes extradition conditional on the existence of a treaty receives a request for extradition from another State Party with which it has no extradition treaty, it may at its option consider this Convention as the legal basis for extradition in respect of those offences. Extradition shall be subject to the other conditions provided by the law of the requested State.
+<a id="DLM2476688"></a>
 
-(3) States Parties which do not make extradition conditional on the existence of a treaty shall recognize those offences as extraditable offences between themselves subject to the conditions provided by the law of the requested State.
-
-(4) Each of the offences shall be treated, for the purpose of extradition between States Parties, as if it had been committed not only in the place in which it occurred but also in the territories of the States Parties required to establish their jurisdiction in accordance with paragraph [1](#DLM154102) of article 8.
-
-<a id="DLM1109025"></a>
-
-#### Article 11A
+### Article 11A
 
 None of the offences set forth in article 7 shall be regarded for the purposes of extradition or mutual legal assistance, as a political offence or as an offence connected with a political offence or as an offence inspired by political motives. Accordingly, a request for extradition or for mutual legal assistance based on such an offence may not be refused on the sole ground that it concerns a political offence or an offence connected with a political offence or an offence inspired by political motives.
 
@@ -3161,9 +2947,9 @@ None of the offences set forth in article 7 shall be regarded for the purposes o
 
 </details>
 
-<a id="DLM1109026"></a>
+<a id="DLM2476689"></a>
 
-#### Article 11B
+### Article 11B
 
 Nothing in this Convention shall be interpreted as imposing an obligation to extradite or to afford mutual legal assistance, if the requested State Party has substantial grounds for believing that the request for extradition for offences set forth in article 7 or for mutual legal assistance with respect to such offences has been made for the purpose of prosecuting or punishing a person on account of that person's race, religion, nationality, ethnic origin or political opinion or that compliance with the request would cause prejudice to that person's position for any of these reasons.
 
@@ -3173,23 +2959,22 @@ Nothing in this Convention shall be interpreted as imposing an obligation to ext
 
 </details>
 
-<a id="DLM154106"></a>
+<a id="DLM2476690"></a>
 
-#### ARTICLE 12
+### Article 12
 
-Any person regarding whom proceedings are being carried out in connection with any of the offences set forth in article [7](#DLM154101) shall be guaranteed fair treatment at all stages of the proceedings.
+Any person regarding whom proceedings are being carried out in connection with any of the offences set forth in article 7 shall be guaranteed fair treatment at all stages of the proceedings.
 
-<a id="DLM154107"></a>
+<a id="DLM2476691"></a>
 
-#### ARTICLE 13
+### Article 13
 
-(1) States Parties shall afford one another the greatest measure of assistance in connection with criminal proceedings brought in respect of the offences set forth in article [7](#DLM154101), including the supply of evidence at their disposal necessary for the proceedings. The law of the State requested shall apply in all cases.
+- (1.) States Parties shall afford one another the greatest measure of assistance in connection with criminal proceedings brought in respect of the offences set forth in article 7, including the supply of evidence at their disposal necessary for the proceedings. The law of the State requested shall apply in all cases.
+- (2.) The provisions of paragraph I shall not affect obligations under any other treaty, bilateral or multilateral, which governs or will govern, in whole or in part, mutual assistance in criminal matters.
 
-(2) The provisions of paragraph [1](#DLM154107) shall not affect obligations under any other treaty, bilateral or multilateral, which governs or will govern, in whole or in part, mutual assistance in criminal matters.
+<a id="DLM2476692"></a>
 
-<a id="DLM1109029"></a>
-
-#### Article 13A
+### Article 13A
 
 Nothing in this Convention shall affect the transfer of nuclear technology for peaceful purposes that is undertaken to strengthen the physical protection of nuclear material and nuclear facilities.
 
@@ -3199,15 +2984,13 @@ Nothing in this Convention shall affect the transfer of nuclear technology for p
 
 </details>
 
-<a id="DLM154108"></a>
+<a id="DLM2476693"></a>
 
-#### ARTICLE 14
+### Article 14
 
-(1) Each State Party shall inform the depositary of its laws and regulations which give effect to this Convention. The depositary shall communicate such information periodically to all States Parties.
-
-(2) The State Party where an alleged offender is prosecuted shall, wherever practicable, first communicate the final outcome of the proceedings to the States directly concerned. The State Party shall also communicate the final outcome to the depositary who shall inform all States.
-
-(3.) Where an offence involves nuclear material in domestic use, storage or transport, and both the alleged offender and the nuclear material remain in the territory of the State Party in which the offence was committed, or where an offence involves a nuclear facility and the alleged offender remains in the territory of the State Party in which the offence was committed, nothing in this Convention shall be interpreted as requiring that State Party to provide information concerning criminal proceedings arising out of such an offence.
+- (1.) Each State Party shall inform the depositary of its laws and regulations which give effect to this Convention. The depositary shall communicate such information periodically to all States Parties.
+- (2.) The State Party where an alleged offender is prosecuted shall, wherever practicable, first communicate the final outcome of the proceedings to the States directly concerned. The State Party shall also communicate the final outcome to the depositary who shall inform all States.
+- (3.) Where an offence involves nuclear material in domestic use, storage or transport, and both the alleged offender and the nuclear material remain in the territory of the State Party in which the offence was committed, or where an offence involves a nuclear facility and the alleged offender remains in the territory of the State Party in which the offence was committed, nothing in this Convention shall be interpreted as requiring that State Party to provide information concerning criminal proceedings arising out of such an offence.
 
 <details><summary>Amendment history</summary>
 
@@ -3215,19 +2998,18 @@ Nothing in this Convention shall affect the transfer of nuclear technology for p
 
 </details>
 
-<a id="DLM154109"></a>
+<a id="DLM2476694"></a>
 
-#### ARTICLE 15
+### Article 15
 
 The Annexes constitute an integral part of this Convention
 
-<a id="DLM154110"></a>
+<a id="DLM2476695"></a>
 
-#### ARTICLE 16
+### Article 16
 
-(1.) A conference of States Parties shall be convened by the depositary five years after the entry into force of the Amendment adopted on 8 July 2005 to review the implementation of this Convention and its adequacy as concerns the preamble, the whole of the operative part and the annexes in the light of the then prevailing situation.
-
-(2.) At intervals of not less than five years thereafter, the majority of States Parties may obtain, by submitting a proposal to this effect to the depositary, the convening of further conferences with the same objective.
+- (1.) A conference of States Parties shall be convened by the depositary five years after the entry into force of the Amendment adopted on 8 July 2005 to review the implementation of this Convention and its adequacy as concerns the preamble, the whole of the operative part and the annexes in the light of the then prevailing situation.
+- (2.) At intervals of not less than five years thereafter, the majority of States Parties may obtain, by submitting a proposal to this effect to the depositary, the convening of further conferences with the same objective.
 
 <details><summary>Amendment history</summary>
 
@@ -3235,76 +3017,66 @@ The Annexes constitute an integral part of this Convention
 
 </details>
 
-<a id="DLM154111"></a>
+<a id="DLM2476696"></a>
 
-#### ARTICLE 17
+### Article 17
 
-(1) In the event of a dispute between two or more States Parties concerning the interpretation or application of this Convention, such States Parties shall consult with a view to the settlement of the dispute by negotiation, or by any other peaceful means of settling disputes acceptable to all parties to the dispute.
+- (1.) In the event of a dispute between two or more States Parties concerning the interpretation or application of this Convention, such States Parties shall consult with a view to the settlement of the dispute by negotiation, or by any other peaceful means of settling disputes acceptable to all parties to the dispute.
+- (2.) Any dispute of this character which cannot be settled in the manner prescribed in paragraph I shall, at the request of any party to such dispute, be submitted to arbitration or referred to the International Court of Justice for decision. Where a dispute is submitted to arbitration, if, within six months from the date of the request, the parties to the dispute are unable to agree on the organization of the arbitration, a party may request the President of the International Court of Justice or the Secretary-General of the United Nations to appoint one or more arbitrators. In case of conflicting requests by the parties to the dispute, the request to the Secretary-General of the United Nations shall have priority.
+- (3.) Each State Party may at the time of signature, ratification, acceptance or approval of this Convention or accession thereto declare that it does not consider itself bound by either or both of the dispute settlement procedures provided for in paragraph 2. The other States Parties shall not be bound by a dispute settlement procedure provided for in paragraph 2, with respect to a State Party which has made a reservation to that procedure.
+- (4.) Any State Party which has made a reservation in accordance with paragraph 3 may at any time withdraw that reservation by notification to the depositary.
 
-(2) Any dispute of this character which cannot be settled in the manner prescribed in paragraph [1](#DLM154111) shall, at the request of any party to such dispute, be submitted to arbitration or referred to the International Court of Justice for decision. Where a dispute is submitted to arbitration, if, within six months from the date of the request, the parties to the dispute are unable to agree on the organization of the arbitration, a party may request the President of the International Court of Justice or the Secretary-General of the United Nations to appoint one or more arbitrators. In case of conflicting requests by the parties to the dispute, the request to the Secretary-General of the United Nations shall have priority.
+<a id="DLM2476697"></a>
 
-(3) Each State Party may at the time of signature, ratification, acceptance or approval of this Convention or accession thereto declare that it does not consider itself bound by either or both of the dispute settlement procedures provided for in paragraph [2](#DLM154111). The other States Parties shall not be bound by a dispute settlement procedure provided for in paragraph [2](#DLM154111), with respect to a State Party which has made a reservation to that procedure.
+### Article 18
 
-(4) Any State Party which has made a reservation in accordance with paragraph [3](#DLM154111) may at any time withdraw that reservation by notification to the depositary.
+- (1.) This Convention shall be open for signature by all States at the Headquarters of the International Atomic Energy Agency in Vienna and at the Headquarters of the United Nations in New York from 3 March 1980 until its entry into force.
+- (2.) This Convention is subject to ratification, acceptance or approval by the signatory States.
+- (3.) After its entry into force, this Convention will be open for accession by all States.
+  - (a.) This Convention shall be open for signature or accession by international organizations and regional organizations of an integration or other nature, provided that any such organization is constituted by sovereign States and has competence in respect of the negotiation, conclusion and application of international agreements in matters covered by this Convention.
+  - (b.) In matters within their competence, such organizations shall, on their own behalf, exercise the rights and fulfill the responsibilities which this Convention attributes to States Parties.
+  - (c.) When becoming party to this Convention such an organization shall communicate to the depositary a declaration indicating which States are members thereof and which articles of this Convention do not apply to it
+  - (d.) Such an organization shall not hold any vote additional to those of its Member States.
+- (4.) Instruments of ratification, acceptance, approval or accession shall be deposited with the depositary.
 
-<a id="DLM154112"></a>
+<a id="DLM2476698"></a>
 
-#### ARTICLE 18
+### Article 19
 
-(1) (1). This Convention shall be open for signature by all States at the Headquarters of the International Atomic Energy Agency in Vienna and at the Headquarters of the United Nations in New York from 3 March 1980 until its entry into force.
+- (1.) This Convention shall enter into force on the thirtieth day following the date of deposit of the twenty first instrument of ratification, acceptance or approval with the depositary.
+- (2.) For each State ratifying, accepting, approving or acceding to the Convention after the date of deposit of the twenty first instrument of ratification, acceptance or approval, the Convention shall enter into force on the thirtieth day after the deposit by such State of its instrument of ratification, acceptance, approval or accession.
 
-(2) (2). This Convention is subject to ratification, acceptance or approval by the signatory States.
+<a id="DLM2476699"></a>
 
-(3) (3). After its entry into force, this Convention will be open for accession by all States.
+### Article 20
 
-- (a) This Convention shall be open for signature or accession by international organizations and regional organizations of an integration or other nature, provided that any such organization is constituted by sovereign States and has competence in respect of the negotiation, conclusion and application of international agreements in matters covered by this Convention.
-- (b) In matters within their competence, such organizations shall, on their own behalf, exercise the rights and fulfill the responsibilities which this Convention attributes to States Parties.
-- (c) When becoming party to this Convention such an organization shall communicate to the depositary a declaration indicating which States are members thereof and which articles of this Convention do not apply to it
-- (d) Such an organization shall not hold any vote additional to those of its Member States.
+- (1.) Without prejudice to article 16 a State Party may propose amendments to this Convention. The proposed amendment shall be submitted to the depositary who shall circulate it immediately to all States Parties. If a majority of States Parties request the depositary to convene a conference to consider the proposed amendments, the depositary shall invite all States Parties to attend such a conference to begin not sooner than thirty days after the invitations are issued. Any amendment adopted at the conference by a two-thirds majority of all States Parties shall be promptly circulated by the depositary to all States Parties.
+- (2.) The amendment shall enter into force for each State Party that deposits its instrument of ratification, acceptance or approval of the amendment on the thirtieth day after the date on which two thirds of the States Parties have deposited their instruments of ratification, acceptance or approval with the depositary. Thereafter, the amendment shall enter into force for any other State Party on the day on which that State Party deposits its instrument of ratification, acceptance or approval of the amendment.
 
-(4) Instruments of ratification, acceptance, approval or accession shall be deposited with the depositary.
+<a id="DLM2476700"></a>
 
-<a id="DLM154113"></a>
+### Article 21
 
-#### ARTICLE 19
+- (1.) Any State Party may denounce this Convention by written notification to the depositary.
+- (2.) Denunciation shall take effect one hundred and eighty days following the date on which notification is received by the depositary.
 
-(1) This Convention shall enter into force on the thirtieth day following the date of deposit of the twenty first instrument of ratification, acceptance or approval with the depositary.
+<a id="DLM2476701"></a>
 
-(2) For each State ratifying, accepting, approving or acceding to the Convention after the date of deposit of the twenty first instrument of ratification, acceptance or approval, the Convention shall enter into force on the thirtieth day after the deposit by such State of its instrument of ratification, acceptance, approval or accession.
-
-<a id="DLM154114"></a>
-
-#### ARTICLE 20
-
-(1) Without prejudice to article [16](#DLM154110) a State Party may propose amendments to this Convention. The proposed amendment shall be submitted to the depositary who shall circulate it immediately to all States Parties. If a majority of States Parties request the depositary to convene a conference to consider the proposed amendments, the depositary shall invite all States Parties to attend such a conference to begin not sooner than thirty days after the invitations are issued. Any amendment adopted at the conference by a two-thirds majority of all States Parties shall be promptly circulated by the depositary to all States Parties.
-
-(2) The amendment shall enter into force for each State Party that deposits its instrument of ratification, acceptance or approval of the amendment on the thirtieth day after the date on which two thirds of the States Parties have deposited their instruments of ratification, acceptance or approval with the depositary. Thereafter, the amendment shall enter into force for any other State Party on the day on which that State Party deposits its instrument of ratification, acceptance or approval of the amendment.
-
-<a id="DLM154115"></a>
-
-#### ARTICLE 21
-
-(1) Any State Party may denounce this Convention by written notification to the depositary.
-
-(2) Denunciation shall take effect one hundred and eighty days following the date on which notification is received by the depositary.
-
-<a id="DLM154116"></a>
-
-#### ARTICLE 22
+### Article 22
 
 The depositary shall promptly notify all States of:
 
-- (a) each signature of this Convention;
-- (b) each deposit of an instrument of ratification, acceptance, approval or accession:
-- (c) any reservation or withdrawal in accordance with article [17](#DLM154111);
-- (d) communication made by an organization in accordance with paragraph [4(c)](#DLM154112) of article 18;
-- (e) the entry into force of this Convention;
-- (f) the entry into force of any amendment to this Convention; and
-- (g) any denunciation made under article [21](#DLM154115).
+- (a.) each signature of this Convention;
+- (b.) each deposit of an instrument of ratification, acceptance, approval or accession:
+- (c.) any reservation or withdrawal in accordance with article 17;
+- (d.) communication made by an organization in accordance with paragraph 4(c) of article 18;
+- (e.) the entry into force of this Convention;
+- (f.) the entry into force of any amendment to this Convention; and
+- (g.) any denunciation made under article 21.
 
-<a id="DLM154117"></a>
+<a id="DLM2476702"></a>
 
-#### ARTICLE 23
+### Article 23
 
 The original of this Convention, of which the Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Director General of the International Atomic Energy Agency who shall send certified copies thereof to all States.
 
@@ -3312,30 +3084,30 @@ IN WITNESS WHEREOF, the undersigned, being duly authorized, have signed this Con
 
 opened for signature at Vienna and at New York on 3 March 1980.
 
-<a id="DLM154118"></a>
+<a id="DLM2512313"></a>
 
-## Schedule I
+### Annex 1
 
 Levels of Physical Protection to be Applied in International Transport of Nuclear Material as Categorized in Annex II
 
-- (1) Levels of physical protection for nuclear material during storage incidental to international nuclear transport include:
-  - (a) For Category III materials, storage within an area to which access is controlled;
-  - (b) For Category II materials, storage within an area under constant surveillance by guards or electronic devices, surrounded by a physical barrier with a limited number of points of entry under appropriate control or any area with an equivalent level of physical protection;
-- (2) For Category I material, storage within a protected area as defined for Category II above, to which, in addition, access is restricted to persons whose trustworthiness has been determined, and which is under surveillance by guards who are in close communication with appropriate response forces. Specific measures taken in this context should have as their object the detection and prevention of any assault, unauthorized access or unauthorized removal of material.
-- (3) Levels of physical protection for nuclear material during international transport include:
-  - (a) For Category II and III materials, transportation shall take place under special precautions including prior arrangements among sender, receiver, and carrier, and prior agreement between natural or legal persons subject to the jurisdiction and regulation of exporting and importing States, specifying time, place and procedures for transferring transport responsibility;
-  - (b) For Category I materials, transportation shall take place under special precautions identified above for transportation of Category II and III materials, and in addition, under constant surveillance by escorts and under conditions which assure close communication with appropriate response forces;
-  - (c) For natural uranium other than in the form of ore or ore residue transportation protection for quantities exceeding 500 kilograms U shall include advance notification of shipment specifying mode of transport, expected time of arrival and confirmation of receipt of shipment.
+- (1.) Levels of physical protection for nuclear material during storage incidental to international nuclear transport include:
+  - (a.) For Category III materials, storage within an area to which access is controlled;
+  - (b.) For Category II materials, storage within an area under constant surveillance by guards or electronic devices, surrounded by a physical barrier with a limited number of points of entry under appropriate control or any area with an equivalent level of physical protection;
+- (2.) For Category I material, storage within a protected area as defined for Category II above, to which, in addition, access is restricted to persons whose trustworthiness has been determined, and which is under surveillance by guards who are in close communication with appropriate response forces. Specific measures taken in this context should have as their object the detection and prevention of any assault, unauthorized access or unauthorized removal of material.
+- (3.) Levels of physical protection for nuclear material during international transport include:
+  - (a.) For Category II and III materials, transportation shall take place under special precautions including prior arrangements among sender, receiver, and carrier, and prior agreement between natural or legal persons subject to the jurisdiction and regulation of exporting and importing States, specifying time, place and procedures for transferring transport responsibility;
+  - (b.) For Category I materials, transportation shall take place under special precautions identified above for transportation of Category II and III materials, and in addition, under constant surveillance by escorts and under conditions which assure close communication with appropriate response forces;
+  - (c.) For natural uranium other than in the form of ore or ore-residue transportation protection for quantities exceeding 500 kilograms U shall include advance notification of shipment specifying mode of transport, expected time of arrival and confirmation of receipt of shipment.
 
-<a id="DLM154119"></a>
+<a id="DLM2512314"></a>
 
-## Schedule 2
+### Annex 2
 
-- (a) All plutonium except that with isotopic concentration exceeding 80% in plutonium-238.
-- (b) Material not irradiated in a reactor or material irradiated in a reactor but with a radiation level equal to or less than 1 gray/hour (100 rads/hour) at one metre unshielded.
-- (c) Quantities not falling in Category III and natural uranium should be protected in accordance with prudent management practice,
-- (d) Although this level of protection is recommended, it would be open to States, upon evaluation of the specific circumstances, to assign a different category of physical protection.
-- (e) Other fuel which by virtue of its original fissile material content is classified as Category I and II before irradiation may be reduced one category level while the radiation level from the fuel exceeds 1 gray/hour (100 rads/hour) at one metre unshielded.
+- (a.) All plutonium except that with isotopic concentration exceeding 80% in plutonium-238.
+- (b/) Material not irradiated in a reactor or material irradiated in a reactor but with a radiation level equal to or less than 1 gray/hour (100 rads/hour) at one metre unshielded.
+- (c.) Quantities not falling in Category III and natural uranium should be protected in accordance with prudent management practice,
+- (d.) Although this level of protection is recommended, it would be open to States, upon evaluation of the specific circumstances, to assign a different category of physical protection.
+- (e/) Other fuel which by virtue of its original fissile material content is classified as Category I and II before irradiation may be reduced one category level while the radiation level from the fuel exceeds 1 gray/hour (100 rads/hour) at one metre unshielded.
 
 <details><summary>Amendment history</summary>
 
@@ -3350,15 +3122,13 @@ Levels of Physical Protection to be Applied in International Transport of Nuclea
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2B was inserted, as from 17 February 2004, by section [16](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219499) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [5](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227968) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Schedule 2B: inserted, on 17 February 2004, by [section 16](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219499) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
-<a id="DLM154123"></a>
+<a id="DLM2470680"></a>
 
-## Preamble
-
-DONE AT MONTREAL, ON 1 MARCH 1991
+## Done at Montreal, on 1 March 1991
 
 THE STATES PARTIES to this Convention,
 
@@ -3380,207 +3150,169 @@ NOTING with satisfaction the role played by the Council of the International Civ
 
 HAVE AGREED as follows:
 
-<a id="DLM154136"></a>
+<a id="DLM2476707"></a>
 
-#### Article 1
+### Article 1
 
 For the purposes of this Convention:
 
-(1) “Explosives” mean explosive products, commonly known as plastic explosives, including explosives in flexible or elastic sheet form, as described in the Technical Annex to this Convention.
+- (1.) “Explosives” mean explosive products, commonly known as plastic explosives, including explosives in flexible or elastic sheet form, as described in the Technical Annex to this Convention.
+- (2.) “Detection agent” means a substance as described in the Technical Annex to this Convention which is introduced into an explosive to render it detectable.
+- (3.) “Marking” means introducing into an explosive a detection agent in accordance with the Technical Annex to this Convention.
+- (4.) “Manufacture” means any process, including reprocessing, that produces explosives.
+- (5.) “Duly authorized military devices” include, but are not restricted to, shells, bombs, projectiles, mines, missiles, rockets, shaped charges, grenades and perforators manufactured exclusively for military or police purposes according to the laws and regulations of the State Party concerned.
+- (6.) “Producer State” means any State in whose territory explosives are manufactured.
 
-(2) “Detection agent” means a substance as described in the Technical Annex to this Convention which is introduced into an explosive to render it detectable.
+<a id="DLM2476714"></a>
 
-(3) “Marking” means introducing into an explosive a detection agent in accordance with the Technical Annex to this Convention.
-
-(4) “Manufacture” means any process, including reprocessing, that produces explosives.
-
-(5) “Duly authorized military devices” include, but are not restricted to, shells, bombs, projectiles, mines, missiles, rockets, shaped charges, grenades and perforators manufactured exclusively for military or police purposes according to the laws and regulations of the State Party concerned.
-
-(6) “Producer State” means any State in whose territory explosives are manufactured.
-
-<a id="DLM154137"></a>
-
-#### Article 2
+### Article 2
 
 Each State Party shall take the necessary and effective measures to prohibit and prevent the manufacture in its territory of unmarked explosives.
 
-<a id="DLM154138"></a>
+<a id="DLM2476715"></a>
 
-#### Article 3
+### Article 3
 
-(1) Each State Party shall take the necessary and effective measures to prohibit and prevent the movement into or out of its territory of unmarked explosives.
+- (1.) Each State Party shall take the necessary and effective measures to prohibit and prevent the movement into or out of its territory of unmarked explosives.
+- (2.) The preceding paragraph shall not apply in respect of movements for purposes not inconsistent with the objectives of this Convention, by authorities of a State Party performing military or police functions, of unmarked explosives under the control of that State Party in accordance with paragraph 1 of Article IV.
 
-(2) The preceding paragraph shall not apply in respect of movements for purposes not inconsistent with the objectives of this Convention, by authorities of a State Party performing military or police functions, of unmarked explosives under the control of that State Party in accordance with paragraph [1](#DLM154139) of Article 4.
+<a id="DLM2476716"></a>
 
-<a id="DLM154139"></a>
+### Article 4
 
-#### Article 4
+- (1.) Each State Party shall take the necessary measures to exercise strict and effective control over the possession and transfer of possession of unmarked explosives which have been manufactured in or brought into its territory prior to the entry into force of this Convention in respect of that State, so as to prevent their diversion or use for purposes inconsistent with the objectives of this Convention.
+- (2.) Each State Party shall take the necessary measures to ensure that all stocks of those explosives referred to in paragraph 1 of this Article not held by its authorities performing military or police functions are destroyed or consumed for purposes not inconsistent with the objectives of this Convention, marked or rendered permanently ineffective, within a period of three years from the entry into force of this Convention in respect of that State.
+- (3.) Each State Party shall take the necessary measures to ensure that all stocks of those explosives referred to in paragraph 1 of this Article held by its authorities performing military or police functions and that are not incorporated as an integral part of duly authorized military devices are destroyed or consumed for purposes not inconsistent with the objectives of this Convention, marked or rendered permanently ineffective, within a period of fifteen years from the entry into force of this Convention in respect of that State.
+- (4.) Each State Party shall take the necessary measures to ensure the destruction, as soon as possible, in its territory of unmarked explosives which may be discovered therein and which are not referred to in the preceding paragraphs of this Article, other than stocks of unmarked explosives held by its authorities performing military or police functions and incorporated as an integral part of duly authorized military devices at the date of the entry into force of this Convention in respect of that State.
+- (5.) Each State Party shall take the necessary measures to exercise strict and effective control over the possession and transfer of possession of the explosives referred to in paragraph II of Part 1 of the Technical Annex to this Convention so as to prevent their diversion or use for purposes inconsistent with the objectives of this Convention.
+- (\[6.\]) Each State Party shall take the necessary measures to ensure the destruction, as soon as possible, in its territory of unmarked explosives manufactured since the coming into force of this Convention in respect of that State that are not incorporated as specified in paragraph II (d) of Part 1 of the Technical Annex to this Convention and of unmarked explosives which no longer fall within the scope of any other subparagraphs of the said paragraph II.
 
-(1) Each State Party shall take the necessary measures to exercise strict and effective control over the possession and transfer of possession of unmarked explosives which have been manufactured in or brought into its territory prior to the entry into force of this Convention in respect of that State, so as to prevent their diversion or use for purposes inconsistent with the objectives of this Convention.
+<a id="DLM2476717"></a>
 
-(2) Each State Party shall take the necessary measures to ensure that all stocks of those explosives referred to in paragraph [1](#DLM154139) of this Article not held by its authorities performing military or police functions are destroyed or consumed for purposes not inconsistent with the objectives of this Convention, marked or rendered permanently ineffective, within a period of three years from the entry into force of this Convention in respect of that State.
+### Article 5
 
-(3) Each State Party shall take the necessary measures to ensure that all stocks of those explosives referred to in paragraph [1](#DLM154139) of this Article held by its authorities performing military or police functions and that are not incorporated as an integral part of duly authorized military devices are destroyed or consumed for purposes not inconsistent with the objectives of this Convention, marked or rendered permanently ineffective, within a period of fifteen years from the entry into force of this Convention in respect of that State.
+- (1.) There is established by this Convention an International Explosives Technical Commission (hereinafter referred to as “the Commission”) consisting of not less than fifteen nor more than nineteen members appointed by the Council of the International Civil Aviation Organization (hereinafter referred to as “the Council”) from among persons nominated by States Parties to this Convention.
+- (2.) The members of the Commission shall be experts having direct and substantial experience in matters relating to the manufacture or detection of, or research in, explosives.
+- (3.) Members of the Commission shall serve for a period of three years and shall be eligible for re-appointment.
+- (4.) Sessions of the Commission shall be convened, at least once a year at the Headquarters of the International Civil Aviation Organization, or at such places and times as may be directed or approved by the Council.
+- (5.) The Commission shall adopt its rules of procedure, subject to the approval of the Council.
 
-(4) Each State Party shall take the necessary measures to ensure the destruction, as soon as possible, in its territory of unmarked explosives which may be discovered therein and which are not referred to in the preceding paragraphs of this Article, other than stocks of unmarked explosives held by its authorities performing military or police functions and incorporated as an integral part of duly authorized military devices at the date of the entry into force of this Convention in respect of that State.
+<a id="DLM2476718"></a>
 
-(5) Each State Party shall take the necessary measures to exercise strict and effective control over the possession and transfer of possession of the explosives referred to in paragraph [2](#DLM154152) of Part 1 of the Technical Annex to this Convention so as to prevent their diversion or use for purposes inconsistent with the objectives of this Convention.
+### Article 6
 
-(\[6\]) Each State Party shall take the necessary measures to ensure the destruction, as soon as possible, in its territory of unmarked explosives manufactured since the coming into force of this Convention in respect of that State that are not incorporated as specified in paragraph [2(d)](#DLM154152) of Part 1 of the Technical Annex to this Convention and of unmarked explosives which no longer fall within the scope of any other subparagraphs of the said paragraph [2](#DLM154152).
+- (1.) The Commission shall evaluate technical developments relating to the manufacture, marking and detection of explosives.
+- (2.) The Commission, through the Council, shall report its findings to the States Parties and international organizations concerned.
+- (3.) Whenever necessary, the Commission shall make recommendations to the Council for amendments to the Technical Annex to this Convention. The Commission shall endeavour to take its decisions on such recommendations by consensus. In the absence of consensus the Commission shall take such decisions by a two-thirds majority vote of its members.
+- (\[4.\]) The Council may, on the recommendation of the Commission, propose to States Parties amendments to the Technical Annex to this Convention.
 
-<a id="DLM154140"></a>
+<a id="DLM2476719"></a>
 
-#### Article 5
+### Article 7
 
-(1) 1\. There is established by this Convention an International Explosives Technical Commission (hereinafter referred to as “the Commission”) consisting of not less than fifteen nor more than nineteen members appointed by the Council of the International Civil Aviation Organization (hereinafter referred to as “the Council”) from among persons nominated by States Parties to this Convention.
+- (1.) Any State Party may, within ninety days from the date of notification of a proposed amendment to the Technical Annex to this Convention, transmit to the Council its comments. The Council shall communicate these comments to the Commission as soon as possible for its consideration. The Council shall invite any State Party which comments on or objects to the proposed amendment to consult the Commission.
+- (2.) The Commission shall consider the views of States Parties made pursuant to the preceding paragraph and report to the Council. The Council, after consideration of the Commission's report, and taking into account the nature of the amendment and the comments of States Parties, including producer States, may propose the amendment to all States Parties for adoption.
+- (3.) If a proposed amendment has not been objected to by five or more States Parties by means of written notification to the Council within ninety days from the date of notification of the amendment by the Council, it shall be deemed to have been adopted, and shall enter into force one hundred and eighty days thereafter or after such other period as specified in the proposed amendment for States Parties not having expressly objected thereto.
+- (4.) States Parties having expressly objected to the proposed amendment may, subsequently, by means of the deposit of an instrument of acceptance or approval, express their consent to be bound by the provisions of the amendment.
+- (5.) If five or more States Parties have objected to the proposed amendment, the Council shall refer it to the Commission for further consideration.
+- (6.) If the proposed amendment has not been adopted in accordance with paragraph 3 of this Article, the Council may also convene a conference of all States Parties.
 
-(2) 2\. The members of the Commission shall be experts having direct and substantial experience in matters relating to the manufacture or detection of, or research in, explosives.
+<a id="DLM2476720"></a>
 
-(3) 3\. Members of the Commission shall serve for a period of three years and shall be eligible for re-appointment.
+### Article 8
 
-(4) Sessions of the Commission shall be convened, at least once a year at the Headquarters of the International Civil Aviation Organization, or at such places and times as may be directed or approved by the Council.
+- (1.) States Parties shall, if possible, transmit to the Council information that would assist the Commission in the discharge of its functions under paragraph 1 of Article VI.
+- (2.) States Parties shall keep the Council informed of measures they have taken to implement the provisions of this Convention. The Council shall communicate such information to all States Parties and international organizations concerned.
 
-(5) The Commission shall adopt its rules of procedure, subject to the approval of the Council.
+<a id="DLM2476721"></a>
 
-<a id="DLM154141"></a>
-
-#### Article 6
-
-(1) The Commission shall evaluate technical developments relating to the manufacture, marking and detection of explosives.
-
-(2) The Commission, through the Council, shall report its findings to the States Parties and international organizations concerned.
-
-(3) Whenever necessary, the Commission shall make recommendations to the Council for amendments to the Technical Annex to this Convention. The Commission shall endeavour to take its decisions on such recommendations by consensus. In the absence of consensus the Commission shall take such decisions by a two-thirds majority vote of its members.
-
-(\[4\]) The Council may, on the recommendation of the Commission, propose to States Parties amendments to the Technical Annex to this Convention.
-
-<a id="DLM154142"></a>
-
-#### Article 7
-
-(1) Any State Party may, within ninety days from the date of notification of a proposed amendment to the Technical Annex to this Convention, transmit to the Council its comments. The Council shall communicate these comments to the Commission as soon as possible for its consideration. The Council shall invite any State Party which comments on or objects to the proposed amendment to consult the Commission.
-
-(2) The Commission shall consider the views of States Parties made pursuant to the preceding paragraph and report to the Council. The Council, after consideration of the Commission's report, and taking into account the nature of the amendment and the comments of States Parties, including producer States, may propose the amendment to all States Parties for adoption.
-
-(3) If a proposed amendment has not been objected to by five or more States Parties by means of written notification to the Council within ninety days from the date of notification of the amendment by the Council, it shall be deemed to have been adopted, and shall enter into force one hundred and eighty days thereafter or after such other period as specified in the proposed amendment for States Parties not having expressly objected thereto.
-
-(4) States Parties having expressly objected to the proposed amendment may, subsequently, by means of the deposit of an instrument of acceptance or approval, express their consent to be bound by the provisions of the amendment.
-
-(5) If five or more States Parties have objected to the proposed amendment, the Council shall refer it to the Commission for further consideration.
-
-(6) If the proposed amendment has not been adopted in accordance with paragraph [3](#DLM154142) of this Article, the Council may also convene a conference of all States Parties.
-
-<a id="DLM154143"></a>
-
-#### Article 8
-
-(1) States Parties shall, if possible, transmit to the Council information that would assist the Commission in the discharge of its functions under paragraph [1](#DLM154141) of Article 6.
-
-(2) States Parties shall keep the Council informed of measures they have taken to implement the provisions of this Convention. The Council shall communicate such information to all States Parties and international organizations concerned.
-
-<a id="DLM154144"></a>
-
-#### Article 9
+### Article 9
 
 The Council shall, in co-operation with States Parties and international organizations concerned, take appropriate measures to facilitate the implementation of this Convention, including the provision of technical assistance and measures for the exchange of information relating to technical developments in the marking and detection of explosives.
 
-<a id="DLM154145"></a>
+<a id="DLM2476722"></a>
 
-#### Article 10
+### Article 10
 
 The Technical Annex to this Convention shall form an integral part of this Convention.
 
-<a id="DLM154146"></a>
+<a id="DLM2476723"></a>
 
-#### Article 11
+### Article 11
 
-(1) Any dispute between two or more States Parties concerning the interpretation or application of this Convention which cannot be settled through negotiation shall, at the request of one of them, be submitted to arbitration. If within six months from the date of the request for arbitration the Parties are unable to agree on the organization of the arbitration, any one of those Parties may refer the dispute to the International Court of Justice by request in conformity with the Statute of the Court.
+- (1.) Any dispute between two or more States Parties concerning the interpretation or application of this Convention which cannot be settled through negotiation shall, at the request of one of them, be submitted to arbitration. If within six months from the date of the request for arbitration the Parties are unable to agree on the organization of the arbitration, any one of those Parties may refer the dispute to the International Court of Justice by request in conformity with the Statute of the Court.
+- (2.) Each State Party may, at the time of signature, ratification, acceptance or approval of this Convention or accession thereto, declare that it does not consider itself bound by the preceding paragraph. The other States Parties shall not be bound by the preceding paragraph with respect to any State Party having made such a reservation.
+- (3.) Any State Party having made a reservation in accordance with the preceding paragraph may at any time withdraw this reservation by notification to the Depositary.
 
-(2) Each State Party may, at the time of signature, ratification, acceptance or approval of this Convention or accession thereto, declare that it does not consider itself bound by the preceding paragraph. The other States Parties shall not be bound by the preceding paragraph with respect to any State Party having made such a reservation.
+<a id="DLM2476724"></a>
 
-(3) Any State Party having made a reservation in accordance with the preceding paragraph may at any time withdraw this reservation by notification to the Depositary.
+### Article 12
 
-<a id="DLM154147"></a>
+Except as provided in Article XI no reservation may be made to this Convention.
 
-#### Article 12
+<a id="DLM2476725"></a>
 
-Except as provided in Article [11](#DLM154146) no reservation may be made to this Convention.
+### Article 13
 
-<a id="DLM154148"></a>
+- (1.) This Convention shall be open for signature in Montreal on 1 March 1991 by States participating in the International Conference on Air Law held at Montreal from 12 February to 1 March 1991. After 1 March 1991 the Convention shall be open to all States for signature at the Headquarters of the International Civil Aviation Organization in Montreal until it enters into force in accordance with paragraph 3 of this Article. Any State which does not sign this Convention may accede to it at any time.
+- (2.) This Convention shall be subject to ratification, acceptance, approval or accession by States. Instruments of ratification, acceptance, approval or accession shall be deposited with the International Civil Aviation Organization, which is hereby designated the Depositary. When depositing its instrument of ratification, acceptance, approval or accession, each State shall declare whether or not it is a producer State.
+- (3.) This Convention shall enter into force on the sixtieth day following the date of deposit of the thirty-fifth instrument of ratification, acceptance, approval or accession with the Depositary, provided that no fewer than five such States have declared pursuant to paragraph 2 of this Article that they are producer States. Should thirty-five such instruments be deposited prior to the deposit of their instruments by five producer States, this Convention shall enter into force on the sixtieth day following the date of deposit of the instrument of ratification, acceptance, approval or accession of the fifth producer State.
+- (4.) For other States, this Convention shall enter into force sixty days following the date of deposit of their instruments of ratification, acceptance, approval or accession.
+- (5.) As soon as this Convention comes into force, it shall be registered by the Depositary pursuant to Article 102 of the Charter of the United Nations and pursuant to Article 83 of the Convention on International Civil Aviation (Chicago, 1944).
 
-#### Article 13
+<a id="DLM2476726"></a>
 
-(1) This Convention shall be open for signature in Montreal on 1 March 1991 by States participating in the International Conference on Air Law held at Montreal from 12 February to 1 March 1991. After 1 March 1991 the Convention shall be open to all States for signature at the Headquarters of the International Civil Aviation Organization in Montreal until it enters into force in accordance with paragraph [3](#DLM154148) of this Article. Any State which does not sign this Convention may accede to it at any time.
-
-(2) This Convention shall be subject to ratification, acceptance, approval or accession by States. Instruments of ratification, acceptance, approval or accession shall be deposited with the International Civil Aviation Organization, which is hereby designated the Depositary. When depositing its instrument of ratification, acceptance, approval or accession, each State shall declare whether or not it is a producer State.
-
-(3) This Convention shall enter into force on the sixtieth day following the date of deposit of the thirty-fifth instrument of ratification, acceptance, approval or accession with the Depositary, provided that no fewer than five such States have declared pursuant to paragraph [2](#DLM154148) of this Article that they are producer States. Should thirty-five such instruments be deposited prior to the deposit of their instruments by five producer States, this Convention shall enter into force on the sixtieth day following the date of deposit of the instrument of ratification, acceptance, approval or accession of the fifth producer State.
-
-(4) For other States, this Convention shall enter into force sixty days following the date of deposit of their instruments of ratification, acceptance, approval or accession.
-
-(5) As soon as this Convention comes into force, it shall be registered by the Depositary pursuant to Article 102 of the Charter of the United Nations and pursuant to Article 83 of the Convention on International Civil Aviation (Chicago, 1944).
-
-<a id="DLM154149"></a>
-
-#### Article 14
+### Article 14
 
 The Depositary shall promptly notify all signatories and States Parties of:
 
-(1) each signature of this Convention and date thereof;
+- (1.) each signature of this Convention and date thereof;
+- (2.) each deposit of an instrument of ratification, acceptance, approval or accession and date thereof, giving special reference to whether the State has identified itself as a producer State;
+- (3.) the date of entry into force of this Convention;
+- (4.) the date of entry into force of any amendment to this Convention or its Technical Annex;
+- (5.) any denunciation made under Article XV; and
+- (6.) any declaration made under paragraph 2 of Article XI.
 
-(2) each deposit of an instrument of ratification, acceptance, approval or accession and date thereof, giving special reference to whether the State has identified itself as a producer State;
+<a id="DLM2476727"></a>
 
-(3) the date of entry into force of this Convention;
+### Article 15
 
-(4) the date of entry into force of any amendment to this Convention or its Technical Annex;
-
-(5) any denunciation made under Article [15](#DLM154150); and
-
-(6) any declaration made under paragraph [2](#DLM154146) of Article 11.
-
-<a id="DLM154150"></a>
-
-#### Article 15
-
-(1) Any State Party may denounce this Convention by written notification to the Depositary.
-
-(2) Denunciation shall take effect one hundred and eighty days following the date on which notification is received by the Depositary.
+- (1.) Any State Party may denounce this Convention by written notification to the Depositary.
+- (2.) Denunciation shall take effect one hundred and eighty days following the date on which notification is received by the Depositary.
 
 IN WITNESS WHEREOF the undersigned Plenipotentiaries, being duly authorized thereto by their Governments, have signed this Convention.
 
 DONE at Montreal, this first day of March, one thousand nine hundred and ninety-one, in one original, drawn up in five authentic texts in the English, French, Russian, Spanish and Arabic languages.
 
-<a id="DLM154151"></a>
+<a id="DLM2476729"></a>
 
-## TECHNICAL ANNEX
+### Technical Annex Part 1: Description of Explosives
 
-<a id="DLM154152"></a>
+- (1.) The explosives referred to in paragraph 1 of Article 1 of this Convention are those that:
+  - are formulated with one or more high explosives which in their pure form have a vapour pressure less than 10-4 Pa at a temperature of 25-C;
+  - (a.) are formulated with a binder material; and
+  - (b.) are, as a mixture, malleable or flexible at normal room temperature.
+- (2.) The following explosives, even though meeting the description of explosive in paragraph 1 of this Part, shall not be considered to be explosives as long as they continue to be held or used for the purposes specified below or remain incorporated as there specified, namely those explosive that:
+  - (a.) are manufactured, or held, in limited quantities solely for use in duly authorized research, development or testing of new or modified explosives;
+  - (b.) are manufactured, or held, in limited quantities solely for use in duly authorized training in explosives detection and/or development or testing of explosives detection equipment;
+  - (c.) are manufactured, or held, in limited quantities solely for duly authorized forensic science purposes; or
+  - (d.) are destined to be and are incorporated as an integral part of duly authorized military devices in the territory of the producer State within three years after the coming into force of this Convention in respect of that State. Such devices produced in this period of three years shall be deemed to be duly authorized military devices within paragraph 4 of Article 4 of this Convention.
+- (3.) In this Part:
 
-### 1 DESCRIPTION OF EXPLOSIVES
+  “duly authorized” in paragraph 2 (a), (b) and (c) means permitted according to the laws and regulations of the State Party concerned; and “high explosives” include but are not restricted to cyclotetramethylenetetranitramine (HMX), pentaerythritol tetranitrate (PETN) and cyclotrimethylenetrinitramine (RDX)
 
-- (1) The explosives referred to in paragraph [1](#DLM154136) of Article 1 of this Convention are those that:
-  - • are formulated with one or more high explosives which in their pure form have a vapour pressure less than 10-4 Pa at a temperature of 25-C;
-  - (a) are formulated with a binder material; and
-  - (b) are, as a mixture, malleable or flexible at normal room temperature.
-- (2) The following explosives, even though meeting the description of explosive in paragraph [1](#DLM154152) of this Part, shall not be considered to be explosives as long as they continue to be held or used for the purposes specified below or remain incorporated as there specified, namely those explosive that:
-  - (a) are manufactured, or held, in limited quantities solely for use in duly authorized research, development or testing of new or modified explosives;
-  - (b) are manufactured, or held, in limited quantities solely for use in duly authorized training in explosives detection and/or development or testing of explosives detection equipment;
-  - (c) are manufactured, or held, in limited quantities solely for duly authorized forensic science purposes; or
-  - (d) are destined to be and are incorporated as an integral part of duly authorized military devices in the territory of the producer State within three years after the coming into force of this Convention in respect of that State. Such devices produced in this period of three years shall be deemed to be duly authorized military devices within paragraph [4](#DLM154139) of Article 4 of this Convention.
-- (3) In this Part:
+<a id="DLM2476731"></a>
 
-  “duly authorized” in paragraph [2(a)](#DLM154152), [(b)](#DLM154152) and [(c)](#DLM154152) means permitted according to the laws and regulations of the State Party concerned; and “high explosives” include but are not restricted to cyclotetramethylenetetranitramine (HMX), pentaerythritol tetranitrate (PETN) and cyclotrimethylenetrinitramine (RDX)
+### Part 2: Detection Agents
 
-<a id="DLM154153"></a>
+The present version of the Conventions and Protocols might differ slightly from the consolidated official English versions which were - by end of November 2000 - not available to TPB in electronic form. Please contact the Codification Division of the UN Office of Legal Affairs (United Nations, Room S-3450 A, New York, N.Y. 10017, USA) for the official versions in English and other official UN languages.
 
-### 2 DETECTION AGENTS
-
-The present version of the Conventions and Protocols might differ slightly from the consolidated official English versions which were by end of November 2000 - not available to TPB in electronic form. Please contact the Codification Division of the UN Office of Legal Affairs (United Nations, Room S-3450 A, New York, N.Y. 10017, USA) for the official versions in English and other official UN languages.
+Table:
 
 | *Name of detection agent* | *Molecular formula* | *Molecular weight* | *Minimum concentration* |
 | --- | --- | --- | --- |
 | Ethylene glycol dinitrate (EGDN) | C2H4(NO3)2 | 152 | 0.2% by mass |
-| 2,3-Dimethyl-2,3dinitrobutane (DMNB) | C6H12(NO2)2 | 176 | 0.1% by mass |
+| 2,3-Dimethyl-2,3dinitro butane (DMNB) | C6H12(NO2)2 | 176 | 0.1% by mass |
 | para-Mononitrololuene (p-MNT) | C7H7NO2 | 137 | 0.5% by mass |
 | ortho-Mononitrolouene (o-MNT) | C7H7NO2 | 137 | 0.5% by mass |
 
@@ -3592,15 +3324,15 @@ Any explosive which, as a result of its normal formulation contains any of the d
 
 [s 4(1)](#DLM152400)
 
-<a id="DLM1108483"></a>
-
-## International Convention for the Suppression of Acts of Nuclear Terrorism
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2C: inserted, on 20 November 2007, by [section 41](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034476) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 </details>
+
+<a id="DLM2476732"></a>
+
+## International Convention for the Suppression of Acts of Nuclear Terrorism
 
 *The States Parties to this Convention,*
 
@@ -3632,9 +3364,9 @@ Any explosive which, as a result of its normal formulation contains any of the d
 
 *Have agreed* as follows:
 
-<a id="DLM1108901"></a>
+<a id="DLM2476733"></a>
 
-#### Article 1
+### Article 1
 
 For the purposes of this Convention:
 
@@ -3652,9 +3384,9 @@ For the purposes of this Convention:
 - (5.) “State or government facility” includes any permanent or temporary facility or conveyance that is used or occupied by representatives of a State, members of a Government, the legislature or the judiciary or by officials or employees of a State or any other public authority or entity or by employees or officials of an intergovernmental organization in connection with their official duties.
 - (6.) “Military forces of a State” means the armed forces of a State which are organized, trained and equipped under its internal law for the primary purpose of national defence or security and persons acting in support of those armed forces who are under their formal command, control and responsibility.
 
-<a id="DLM1108909"></a>
+<a id="DLM2476740"></a>
 
-#### Article 2
+### Article 2
 
 - (1.) Any person commits an offence within the meaning of this Convention if that person unlawfully and intentionally:
   - (a) Possesses radioactive material or makes or possesses a device:
@@ -3673,39 +3405,39 @@ For the purposes of this Convention:
   - (b) Organizes or directs others to commit an offence as set forth in paragraph 1, 2 or 3 of the present article; or
   - (c) In any other way contributes to the commission of one or more offences as set forth in paragraph 1, 2 or 3 of the present article by a group of persons acting with a common purpose; such contribution shall be intentional and either be made with the aim of furthering the general criminal activity or purpose of the group or be made in the knowledge of the intention of the group to commit the offence or offences concerned.
 
-<a id="DLM1108910"></a>
+<a id="DLM2476741"></a>
 
-#### Article 3
+### Article 3
 
 This Convention shall not apply where the offence is committed within a single State, the alleged offender and the victims are nationals of that State, the alleged offender is found in the territory of that State and no other State has a basis under article 9, paragraph 1 or 2, to exercise jurisdiction, except that the provisions of articles 7, 12, 14, 15, 16 and 17 shall, as appropriate, apply in those cases.
 
-<a id="DLM1108911"></a>
+<a id="DLM2476742"></a>
 
-#### Article 4
+### Article 4
 
 - (1.) Nothing in this Convention shall affect other rights, obligations and responsibilities of States and individuals under international law, in particular the purposes and principles of the Charter of the United Nations and international humanitarian law.
 - (2.) The activities of armed forces during an armed conflict, as those terms are understood under international humanitarian law, which are governed by that law are not governed by this Convention, and the activities undertaken by military forces of a State in the exercise of their official duties, inasmuch as they are governed by other rules of international law, are not governed by this Convention.
 - (3.) The provisions of paragraph 2 of the present article shall not be interpreted as condoning or making lawful otherwise unlawful acts, or precluding prosecution under other laws.
 - (4.) This Convention does not address, nor can it be interpreted as addressing, in any way, the issue of the legality of the use or threat of use of nuclear weapons by States.
 
-<a id="DLM1108912"></a>
+<a id="DLM2476743"></a>
 
-#### Article 5
+### Article 5
 
 Each State Party shall adopt such measures as may be necessary:
 
 - (a) To establish as criminal offences under its national law the offences set forth in article 2;
 - (b) To make those offences punishable by appropriate penalties which take into account the grave nature of these offences.
 
-<a id="DLM1108913"></a>
+<a id="DLM2476744"></a>
 
-#### Article 6
+### Article 6
 
 Each State Party shall adopt such measures as may be necessary, including, where appropriate, domestic legislation, to ensure that criminal acts within the scope of this Convention, in particular where they are intended or calculated to provoke a state of terror in the general public or in a group of persons or particular persons, are under no circumstances justifiable by considerations of a political, philosophical, ideological, racial, ethnic, religious or other similar nature and are punished by penalties consistent with their grave nature.
 
-<a id="DLM1108914"></a>
+<a id="DLM2476745"></a>
 
-#### Article 7
+### Article 7
 
 - (1.) States Parties shall cooperate by:
   - (a) Taking all practicable measures, including, if necessary, adapting their national law, to prevent and counter preparations in their respective territories for the commission within or outside their territories of the offences set forth in article 2, including measures to prohibit in their territories illegal activities of persons, groups and organizations that encourage, instigate, organize, knowingly finance or knowingly provide technical assistance or information or engage in the perpetration of those offences;
@@ -3714,17 +3446,17 @@ Each State Party shall adopt such measures as may be necessary, including, where
 - (3.) States Parties shall not be required by this Convention to provide any information which they are not permitted to communicate pursuant to national law or which would jeopardize the security of the State concerned or the physical protection of nuclear material.
 - (4.) States Parties shall inform the Secretary-General of the United Nations of their competent authorities and liaison points responsible for sending and receiving the information referred to in the present article. The Secretary-General of the United Nations shall communicate such information regarding competent authorities and liaison points to all States Parties and the International Atomic Energy Agency. Such authorities and liaison points must be accessible on a continuous basis.
 
-<a id="DLM1108915"></a>
+<a id="DLM2476746"></a>
 
-#### Article 8
+### Article 8
 
 For purposes of preventing offences under this Convention, States Parties shall make every effort to adopt appropriate measures to ensure the protection of radioactive material, taking into account relevant recommendations and functions of the International Atomic Energy Agency.
 
-<a id="DLM1108916"></a>
+<a id="DLM2476747"></a>
 
-#### Article 9
+### Article 9
 
-- (1) Each State Party shall take such measures as may be necessary to establish its jurisdiction over the offences set forth in article 2 when:
+- (1.) Each State Party shall take such measures as may be necessary to establish its jurisdiction over the offences set forth in article 2 when:
   - (a) The offence is committed in the territory of that State; or
   - (b) The offence is committed on board a vessel flying the flag of that State or an aircraft which is registered under the laws of that State at the time the offence is committed; or
   - (c) The offence is committed by a national of that State.
@@ -3738,9 +3470,9 @@ For purposes of preventing offences under this Convention, States Parties shall 
 - (4.) Each State Party shall likewise take such measures as may be necessary to establish its jurisdiction over the offences set forth in article 2 in cases where the alleged offender is present in its territory and it does not extradite that person to any of the States Parties which have established their jurisdiction in accordance with paragraph 1 or 2 of the present article.
 - (5.) This Convention does not exclude the exercise of any criminal jurisdiction established by a State Party in accordance with its national law.
 
-<a id="DLM1108917"></a>
+<a id="DLM2476748"></a>
 
-#### Article 10
+### Article 10
 
 - (1.) Upon receiving information that an offence set forth in article 2 has been committed or is being committed in the territory of a State Party or that a person who has committed or who is alleged to have committed such an offence may be present in its territory, the State Party concerned shall take such measures as may be necessary under its national law to investigate the facts contained in the information.
 - (2.) Upon being satisfied that the circumstances so warrant, the State Party in whose territory the offender or alleged offender is present shall take the appropriate measures under its national law so as to ensure that person's presence for the purpose of prosecution or extradition.
@@ -3752,51 +3484,51 @@ For purposes of preventing offences under this Convention, States Parties shall 
 - (5.) The provisions of paragraphs 3 and 4 of the present article shall be without prejudice to the right of any State Party having a claim to jurisdiction in accordance with article 9, paragraph 1 (c) or 2 (c), to invite the International Committee of the Red Cross to communicate with and visit the alleged offender.
 - (6.) When a State Party, pursuant to the present article, has taken a person into custody, it shall immediately notify, directly or through the Secretary-General of the United Nations, the States Parties which have established jurisdiction in accordance with article 9, paragraphs 1 and 2, and, if it considers it advisable, any other interested States Parties, of the fact that that person is in custody and of the circumstances which warrant that person's detention. The State which makes the investigation contemplated in paragraph 1 of the present article shall promptly inform the said States Parties of its findings and shall indicate whether it intends to exercise jurisdiction.
 
-<a id="DLM1108918"></a>
+<a id="DLM2476749"></a>
 
-#### Article 11
+### Article 11
 
 - (1.) The State Party in the territory of which the alleged offender is present shall, in cases to which article 9 applies, if it does not extradite that person, be obliged, without exception whatsoever and whether or not the offence was committed in its territory, to submit the case without undue delay to its competent authorities for the purpose of prosecution, through proceedings in accordance with the laws of that State. Those authorities shall take their decision in the same manner as in the case of any other offence of a grave nature under the law of that State.
 - (2.) Whenever a State Party is permitted under its national law to extradite or otherwise surrender one of its nationals only upon the condition that the person will be returned to that State to serve the sentence imposed as a result of the trial or proceeding for which the extradition or surrender of the person was sought, and this State and the State seeking the extradition of the person agree with this option and other terms they may deem appropriate, such a conditional extradition or surrender shall be sufficient to discharge the obligation set forth in paragraph 1 of the present article.
 
-<a id="DLM1108919"></a>
+<a id="DLM2476750"></a>
 
-#### Article 12
+### Article 12
 
 Any person who is taken into custody or regarding whom any other measures are taken or proceedings are carried out pursuant to this Convention shall be guaranteed fair treatment, including enjoyment of all rights and guarantees in conformity with the law of the State in the territory of which that person is present and applicable provisions of international law, including international law of human rights.
 
-<a id="DLM1108920"></a>
+<a id="DLM2476751"></a>
 
-#### Article 13
+### Article 13
 
-- (1) The offences set forth in article 2 shall be deemed to be included as extraditable offences in any extradition treaty existing between any of the States Parties before the entry into force of this Convention. States Parties undertake to include such offences as extraditable offences in every extradition treaty to be subsequently concluded between them.
+- (1.) The offences set forth in article 2 shall be deemed to be included as extraditable offences in any extradition treaty existing between any of the States Parties before the entry into force of this Convention. States Parties undertake to include such offences as extraditable offences in every extradition treaty to be subsequently concluded between them.
 - (2.) When a State Party which makes extradition conditional on the existence of a treaty receives a request for extradition from another State Party with which it has no extradition treaty, the requested State Party may, at its option, consider this Convention as a legal basis for extradition in respect of the offences set forth in article 2. Extradition shall be subject to the other conditions provided by the law of the requested State.
 - (3.) States Parties which do not make extradition conditional on the existence of a treaty shall recognize the offences set forth in article 2 as extraditable offences between themselves, subject to the conditions provided by the law of the requested State.
 - (4.) If necessary, the offences set forth in article 2 shall be treated, for the purposes of extradition between States Parties, as if they had been committed not only in the place in which they occurred but also in the territory of the States that have established jurisdiction in accordance with article 9, paragraphs 1 and 2.
 - (5.) The provisions of all extradition treaties and arrangements between States Parties with regard to offences set forth in article 2 shall be deemed to be modified as between States Parties to the extent that they are incompatible with this Convention.
 
-<a id="DLM1108921"></a>
+<a id="DLM2476752"></a>
 
-#### Article 14
+### Article 14
 
 - (1.) States Parties shall afford one another the greatest measure of assistance in connection with investigations or criminal or extradition proceedings brought in respect of the offences set forth in article 2, including assistance in obtaining evidence at their disposal necessary for the proceedings.
 - (2.) States Parties shall carry out their obligations under paragraph 1 of the present article in conformity with any treaties or other arrangements on mutual legal assistance that may exist between them. In the absence of such treaties or arrangements, States Parties shall afford one another assistance in accordance with their national law.
 
-<a id="DLM1108922"></a>
+<a id="DLM2476753"></a>
 
-#### Article 15
+### Article 15
 
 None of the offences set forth in article 2 shall be regarded, for the purposes of extradition or mutual legal assistance, as a political offence or as an offence connected with a political offence or as an offence inspired by political motives. Accordingly, a request for extradition or for mutual legal assistance based on such an offence may not be refused on the sole ground that it concerns a political offence or an offence connected with a political offence or an offence inspired by political motives.
 
-<a id="DLM1108923"></a>
+<a id="DLM2476754"></a>
 
-#### Article 16
+### Article 16
 
 Nothing in this Convention shall be interpreted as imposing an obligation to extradite or to afford mutual legal assistance if the requested State Party has substantial grounds for believing that the request for extradition for offences set forth in article 2 or for mutual legal assistance with respect to such offences has been made for the purpose of prosecuting or punishing a person on account of that person's race, religion, nationality, ethnic origin or political opinion or that compliance with the request would cause prejudice to that person's position for any of these reasons.
 
-<a id="DLM1108924"></a>
+<a id="DLM2476755"></a>
 
-#### Article 17
+### Article 17
 
 - (1.) A person who is being detained or is serving a sentence in the territory of one State Party whose presence in another State Party is requested for purposes of testimony, identification or otherwise providing assistance in obtaining evidence for the investigation or prosecution of offences under this Convention may be transferred if the following conditions are met:
   - (a) The person freely gives his or her informed consent; and
@@ -3808,89 +3540,92 @@ Nothing in this Convention shall be interpreted as imposing an obligation to ext
   - (d) The person transferred shall receive credit for service of the sentence being served in the State from which he or she was transferred for time spent in the custody of the State to which he or she was transferred.
 - (3.) Unless the State Party from which a person is to be transferred in accordance with the present article so agrees, that person, whatever his or her nationality, shall not be prosecuted or detained or subjected to any other restriction of his or her personal liberty in the territory of the State to which that person is transferred in respect of acts or convictions anterior to his or her departure from the territory of the State from which such person was transferred.
 
-<a id="DLM1108925"></a>
+<a id="DLM2476756"></a>
 
-#### Article 18
+### Article 18
 
 - (1.) Upon seizing or otherwise taking control of radioactive material, devices or nuclear facilities, following the commission of an offence set forth in article 2, the State Party in possession of such items shall:
   - (a) Take steps to render harmless the radioactive material, device or nuclear facility;
   - (b) Ensure that any nuclear material is held in accordance with applicable International Atomic Energy Agency safeguards; and
   - (c) Have regard to physical protection recommendations and health and safety standards published by the International Atomic Energy Agency.
 - (2.) Upon the completion of any proceedings connected with an offence set forth in article 2, or sooner if required by international law, any radioactive material, device or nuclear facility shall be returned, after consultations (in particular, regarding modalities of return and storage) with the States Parties concerned to the State Party to which it belongs, to the State Party of which the natural or legal person owning such radioactive material, device or facility is a national or resident, or to the State Party from whose territory it was stolen or otherwise unlawfully obtained.
-- (3.)
-  - (a) Where a State Party is prohibited by national or international law from returning or accepting such radioactive material, device or nuclear facility or where the States Parties concerned so agree, subject to paragraph 3(b) of the present article, the State Party in possession of the radioactive material, devices or nuclear facilities shall continue to take the steps described in paragraph 1 of the present article; such radioactive material, devices or nuclear facilities shall be used only for peaceful purposes;
-  - (b) Where it is not lawful for the State Party in possession of the radioactive material, devices or nuclear facilities to possess them, that State shall ensure that they are placed as soon as possible in the possession of a State for which such possession is lawful and which, where appropriate, has provided assurances consistent with the requirements of paragraph 1 of the present article in consultation with that State, for the purpose of rendering it harmless; such radioactive material, devices or nuclear facilities shall be used only for peaceful purposes.
+
+|  |  |  |
+| --- | --- | --- |
+| 3. | (a) | Where a State Party is prohibited by national or international law from returning or accepting such radioactive material, device or nuclear facility or where the States Parties concerned so agree, subject to paragraph 3(b) of the present article, the State Party in possession of the radioactive material, devices or nuclear facilities shall continue to take the steps described in paragraph 1 of the present article; such radioactive material, devices or nuclear facilities shall be used only for peaceful purposes; |
+|  | (b) | Where it is not lawful for the State Party in possession of the radioactive material, devices or nuclear facilities to possess them, that State shall ensure that they are placed as soon as possible in the possession of a State for which such possession is lawful and which, where appropriate, has provided assurances consistent with the requirements of paragraph 1 of the present article in consultation with that State, for the purpose of rendering it harmless; such radioactive material, devices or nuclear facilities shall be used only for peaceful purposes. |
+
 - (4.) If the radioactive material, devices or nuclear facilities referred to in paragraphs 1 and 2 of the present article do not belong to any of the States Parties or to a national or resident of a State Party or was not stolen or otherwise unlawfully obtained from the territory of a State Party, or if no State is willing to receive such items pursuant to paragraph 3 of the present article, a separate decision concerning its disposition shall, subject to paragraph 3 (b) of the present article, be taken after consultations between the States concerned and any relevant international organizations.
 - (5.) For the purposes of paragraphs 1, 2, 3 and 4 of the present article, the State Party in possession of the radioactive material, device or nuclear facility may request the assistance and cooperation of other States Parties, in particular the States Parties concerned, and any relevant international organizations, in particular the International Atomic Energy Agency. States Parties and the relevant international organizations are encouraged to provide assistance pursuant to this paragraph to the maximum extent possible.
-- (6.) The States Parties involved in the disposition or retention of the radioactive material, device or nuclear facility pursuant to the present article shall info' in the Director General of the International Atomic Energy Agency of the manner in which such an item was disposed of or retained. The Director General of the International Atomic Energy Agency shall transmit the information to the other States Parties.
+- (6.) The States Parties involved in the disposition or retention of the radioactive material, device or nuclear facility pursuant to the present article shall inform the Director General of the International Atomic Energy Agency of the manner in which such an item was disposed of or retained. The Director General of the International Atomic Energy Agency shall transmit the information to the other States Parties.
 - (7.) In the event of any dissemination in connection with an offence set forth in article 2, nothing in the present article shall affect in any way the rules of international law governing liability for nuclear damage, or other rules of international law.
 
-<a id="DLM1108926"></a>
+<a id="DLM2476758"></a>
 
-#### Article 19
+### Article 19
 
 The State Party where the alleged offender is prosecuted shall, in accordance with its national law or applicable procedures, communicate the final outcome of the proceedings to the Secretary-General of the United Nations, who shall transmit the information to the other States Parties.
 
-<a id="DLM1108927"></a>
+<a id="DLM2476759"></a>
 
-#### Article 20
+### Article 20
 
 States Parties shall conduct consultations with one another directly or through the Secretary-General of the United Nations, with the assistance of international organizations as necessary, to ensure effective implementation of this Convention.
 
-<a id="DLM1108928"></a>
+<a id="DLM2476760"></a>
 
-#### Article 21
+### Article 21
 
 The States Parties shall carry out their obligations under this Convention in a manner consistent with the principles of sovereign equality and territorial integrity of States and that of non-intervention in the domestic affairs of other States.
 
-<a id="DLM1108929"></a>
+<a id="DLM2476761"></a>
 
-#### Article 22
+### Article 22
 
 Nothing in this Convention entitles a State Party to undertake in the territory of another State Party the exercise of jurisdiction and performance of functions which are exclusively reserved for the authorities of that other State Party by its national law.
 
-<a id="DLM1108930"></a>
+<a id="DLM2476762"></a>
 
-#### Article 23
+### Article 23
 
 - (1.) Any dispute between two or more States Parties concerning the interpretation or application of this Convention which cannot be settled through negotiation within a reasonable time shall, at the request of one of them, be submitted to arbitration. If, within six months of the date of the request for arbitration, the parties are unable to agree on the organization of the arbitration, any one of those parties may refer the dispute to the International Court of Justice, by application, in conformity with the Statute of the Court.
 - (2.) Each State may, at the time of signature, ratification, acceptance or approval of this Convention or accession thereto, declare that it does not consider itself bound by paragraph 1 of the present article. The other States Parties shall not be bound by paragraph 1 with respect to any State Party which has made such a reservation.
 - (3.) Any State which has made a reservation in accordance with paragraph 2 of the present article may at any time withdraw that reservation by notification to the Secretary-General of the United Nations.
 
-<a id="DLM1108931"></a>
+<a id="DLM2476763"></a>
 
-#### Article 24
+### Article 24
 
 - (1.) This Convention shall be open for signature by all States from 14 September 2005 until 31 December 2006 at United Nations Headquarters in New York.
 - (2.) This Convention is subject to ratification, acceptance or approval. The instruments of ratification, acceptance or approval shall be deposited with the Secretary-General of the United Nations.
 - (3.) This Convention shall be open to accession by any State. The instruments of accession shall be deposited with the Secretary-General of the United Nations.
 
-<a id="DLM1108932"></a>
+<a id="DLM2476764"></a>
 
-#### Article 25
+### Article 25
 
 - (1.) This Convention shall enter into force on the thirtieth day following the date of the deposit of the twenty-second instrument of ratification, acceptance, approval or accession with the Secretary-General of the United Nations.
 - (2.) For each State ratifying, accepting, approving or acceding to the Convention after the deposit of the twenty-second instrument of ratification, acceptance, approval or accession, the Convention shall enter into force on the thirtieth day after deposit by such State of its instrument of ratification, acceptance, approval or accession.
 
-<a id="DLM1108933"></a>
+<a id="DLM2476765"></a>
 
-#### Article 26
+### Article 26
 
 - (1.) A State Party may propose an amendment to this Convention. The proposed amendment shall be submitted to the depositary, who circulates it immediately to all States Parties.
 - (2.) If the majority of the States Parties request the depositary to convene a conference to consider the proposed amendments, the depositary shall invite all States Parties to attend such a conference to begin no sooner than three months after the invitations are issued.
 - (3.) The conference shall make every effort to ensure amendments are adopted by consensus. Should this not be possible, amendments shall be adopted by a two-thirds majority of all States Parties. Any amendment adopted at the conference shall be promptly circulated by the depositary to all States Parties.
 - (4.) The amendment adopted pursuant to paragraph 3 of the present article shall enter into force for each State Party that deposits its instrument of ratification, acceptance, accession or approval of the amendment on the thirtieth day after the date on which two thirds of the States Parties have deposited their relevant instrument. Thereafter, the amendment shall enter into force for any State Party on the thirtieth day after the date on which that State deposits its relevant instrument.
 
-<a id="DLM1108934"></a>
+<a id="DLM2476766"></a>
 
-#### Article 27
+### Article 27
 
 - (1.) Any State Party may denounce this Convention by written notification to the Secretary-General of the United Nations.
 - (2.) Denunciation shall take effect one year following the date on which notification is received by the Secretary-General of the United Nations.
 
-<a id="DLM1108935"></a>
+<a id="DLM2476767"></a>
 
-#### Article 28
+### Article 28
 
 The original of this Convention, of which the Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Secretary-General of the United Nations, who shall send certified copies thereof to all States.
 
@@ -3900,57 +3635,57 @@ IN WITNESS WHEREOF, the undersigned, being duly authorized thereto by their resp
 
 ## Schedule 3 Specified terrorism conventions
 
-s [4(1)](#DLM152400)
+[s 4(1)](#DLM152400)
 
-<a id="DLM154156"></a>
+<a id="DLM2521000"></a>
 
 #### 1
 
 Convention for the Suppression of Unlawful Seizure of Aircraft, done at The Hague on 16 December 1970.
 
-<a id="DLM154157"></a>
+<a id="DLM2521001"></a>
 
 #### 2
 
 Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on 23 September 1971.
 
-<a id="DLM154158"></a>
+<a id="DLM2521002"></a>
 
 #### 3
 
 Convention on the Prevention and Punishment of Crimes against Internationally Protected Persons, including Diplomatic Agents, adopted by the General Assembly of the United Nations on 14 December 1973.
 
-<a id="DLM154159"></a>
+<a id="DLM2521003"></a>
 
 #### 4
 
 International Convention against the Taking of Hostages, adopted by the General Assembly of the United Nations on 17 December 1979.
 
-<a id="DLM154160"></a>
+<a id="DLM2521004"></a>
 
 #### 5
 
 Protocol for the Suppression of Unlawful Acts of Violence at Airports Serving International Civil Aviation, supplementary to the Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on 24 February 1988.
 
-<a id="DLM154161"></a>
+<a id="DLM2521005"></a>
 
 #### 6
 
 Convention for the Suppression of Unlawful Acts against the Safety of Maritime Navigation, done at Rome on 10 March 1988.
 
-<a id="DLM154162"></a>
+<a id="DLM2521006"></a>
 
 #### 7
 
 Protocol for the Suppression of Unlawful Acts against the Safety of Fixed Platforms located on the Continental Shelf, done at Rome on 10 March 1988.
 
-<a id="DLM154163"></a>
+<a id="DLM2521007"></a>
 
 #### 8
 
 International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations at New York on 15 December 1997.
 
-<a id="DLM154164"></a>
+<a id="DLM2521008"></a>
 
 #### 9
 
@@ -3958,11 +3693,11 @@ Convention on the Physical Protection of Nuclear Material, done at New York and 
 
 <details><summary>Amendment history</summary>
 
-- Paragraph 9 was inserted, as from 18 January 2004, by section [17](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219900) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
+- Schedule 3 clause 9: added, on 18 January 2004, by [section 17](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219900) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
-<a id="DLM1109746"></a>
+<a id="DLM2521009"></a>
 
 #### 10
 
@@ -3978,11 +3713,11 @@ Convention for the Suppression of Acts of Nuclear Terrorism, adopted by the Gene
 
 ## Schedule 4 United Nations Security Council Resolution 1373 (2001)
 
-s [4(1)](#DLM152400)
+[s 4(1)](#DLM152400)
 
-<a id="DLM154167"></a>
+<a id="DLM2521010"></a>
 
-###### Adopted by the Security Council at its 4385th meeting, on 28 September 2001
+## Adopted by the Security Council at its 4385th meeting, on 28 September 2001
 
 *The Security Council*,
 
@@ -4006,80 +3741,33 @@ s [4(1)](#DLM152400)
 
 *Acting* under Chapter VII of the Charter of the United Nations,
 
-<a id="DLM154168"></a>
-
-#### 1
-
-*Decides* that all States shall:
-
-- (a) Prevent and suppress the financing of terrorist acts;
-- (b) Criminalize the wilful provision or collection, by any means, directly or indirectly, of funds by their nationals or in their territories with the intention that the funds should be used, or in the knowledge that they are to be used, in order to carry out terrorist acts;
-- (c) Freeze without delay funds and other financial assets or economic resources of persons who commit, or attempt to commit, terrorist acts or participate in or facilitate the commission of terrorist acts; of entities owned or controlled directly or indirectly by such persons; and of persons and entities acting on behalf of, or at the direction of such persons and entities, including funds derived or generated from property owned or controlled directly or indirectly by such persons and associated persons and entities;
-- (d) Prohibit their nationals or any persons and entities within their territories from making any funds, financial assets or economic resources or financial or other related services available, directly or indirectly, for the benefit of persons who commit or attempt to commit or facilitate or participate in the commission of terrorist acts, of entities owned or controlled, directly or indirectly, by such persons and of persons and entities acting on behalf of or at the direction of such persons;
-
-<a id="DLM154169"></a>
-
-#### 2
-
-*Decides also* that all States shall:
-
-- (a) Refrain from providing any form of support, active or passive, to entities or persons involved in terrorist acts, including by suppressing recruitment of members of terrorist groups and eliminating the supply of weapons to terrorists;
-- (b) Take the necessary steps to prevent the commission of terrorist acts, including by provision of early warning to other States by exchange of information;
-- (c) Deny safe haven to those who finance, plan, support, or commit terrorist acts, or provide safe havens;
-- (d) Prevent those who finance, plan, facilitate or commit terrorist acts from using their respective territories for those purposes against other States or their citizens;
-- (e) Ensure that any person who participates in the financing, planning, preparation or perpetration of terrorist acts or in supporting terrorist acts is brought to justice and ensure that, in addition to any other measures against them, such terrorist acts are established as serious criminal offences in domestic laws and regulations and that the punishment duly reflects the seriousness of such terrorist acts;
-- (f) Afford one another the greatest measure of assistance in connection with criminal investigations or criminal proceedings relating to the financing or support of terrorist acts, including assistance in obtaining evidence in their possession necessary for the proceedings;
-- (g) Prevent the movement of terrorists or terrorist groups by effective border controls and controls on issuance of identity papers and travel documents, and through measures for preventing counterfeiting, forgery or fraudulent use of identity papers and travel documents;
-
-<a id="DLM154170"></a>
-
-#### 3
-
-*Calls* upon all States to:
-
-- (a) Find ways of intensifying and accelerating the exchange of operational information, especially regarding actions or movements of terrorist persons or networks; forged or falsified travel documents; traffic in arms, explosives or sensitive materials; use of communications technologies by terrorist groups; and the threat posed by the possession of weapons of mass destruction by terrorist groups;
-- (b) Exchange information in accordance with international and domestic law and cooperate on administrative and judicial matters to prevent the commission of terrorist acts;
-- (c) Cooperate, particularly through bilateral and multilateral arrangements and agreements, to prevent and suppress terrorist attacks and take action against perpetrators of such acts;
-- (d) Become parties as soon as possible to the relevant international conventions and protocols relating to terrorism, including the International Convention for the Suppression of the Financing of Terrorism of 9 December 1999;
-- (e) Increase cooperation and fully implement the relevant international conventions and protocols relating to terrorism and Security Council resolutions 1269 (1999) and 1368 (2001);
-- (f) Take appropriate measures in conformity with the relevant provisions of national and international law, including international standards of human rights, before granting refugee status, for the purpose of ensuring that the asylum-seeker has not planned, facilitated or participated in the commission of terrorist acts;
-- (g) Ensure, in conformity with international law, that refugee status is not abused by the perpetrators, organizers or facilitators of terrorist acts, and that claims of political motivation are not recognized as grounds for refusing requests for the extradition of alleged terrorists;
-
-<a id="DLM154171"></a>
-
-#### 4
-
-*Notes* with concern the close connection between international terrorism and transnational organized crime, illicit drugs, money-laundering, illegal arms-trafficking, and illegal movement of nuclear, chemical, biological and other potentially deadly materials, and in this regard *emphasizes* the need to enhance coordination of efforts on national, subregional, regional and international levels in order to strengthen a global response to this serious challenge and threat to international security;
-
-<a id="DLM154172"></a>
-
-#### 5
-
-*Declares* that acts, methods, and practices of terrorism are contrary to the purposes and principles of the United Nations and that knowingly financing, planning and inciting terrorist acts are also contrary to the purposes and principles of the United Nations;
-
-<a id="DLM154173"></a>
-
-#### 6
-
-*Decides* to establish, in accordance with rule 28 of its provisional rules of procedure, a Committee of the Security Council, consisting of all the members of the Council, to monitor implementation of this resolution, with the assistance of appropriate expertise, and *calls upon* all States to report to the Committee, no later than 90 days from the date of adoption of this resolution and thereafter according to a timetable to be proposed by the Committee, on the steps they have taken to implement this resolution;
-
-<a id="DLM154174"></a>
-
-#### 7
-
-*Directs* the Committee to delineate its tasks, submit a work programme within 30 days of the adoption of this resolution, and to consider the support it requires, in consultation with the Secretary-General;
-
-<a id="DLM154175"></a>
-
-#### 8
-
-*Expresses* its determination to take all necessary steps in order to ensure the full implementation of this resolution, in accordance with its responsibilities under the Charter;
-
-<a id="DLM154176"></a>
-
-#### 9
-
-*Decides* to remain seized of this matter.
+- (1.) *Decides* that all States shall:
+  - (a) Prevent and suppress the financing of terrorist acts;
+  - (b) Criminalize the wilful provision or collection, by any means, directly or indirectly, of funds by their nationals or in their territories with the intention that the funds should be used, or in the knowledge that they are to be used, in order to carry out terrorist acts;
+  - (c) Freeze without delay funds and other financial assets or economic resources of persons who commit, or attempt to commit, terrorist acts or participate in or facilitate the commission of terrorist acts; of entities owned or controlled directly or indirectly by such persons; and of persons and entities acting on behalf of, or at the direction of such persons and entities, including funds derived or generated from property owned or controlled directly or indirectly by such persons and associated persons and entities;
+  - (d) Prohibit their nationals or any persons and entities within their territories from making any funds, financial assets or economic resources or financial or other related services available, directly or indirectly, for the benefit of persons who commit or attempt to commit or facilitate or participate in the commission of terrorist acts, of entities owned or controlled, directly or indirectly, by such persons and of persons and entities acting on behalf of or at the direction of such persons;
+- (2.) *Decides also* that all States shall:
+  - (a) Refrain from providing any form of support, active or passive, to entities or persons involved in terrorist acts, including by suppressing recruitment of members of terrorist groups and eliminating the supply of weapons to terrorists;
+  - (b) Take the necessary steps to prevent the commission of terrorist acts, including by provision of early warning to other States by exchange of information;
+  - (c) Deny safe haven to those who finance, plan, support, or commit terrorist acts, or provide safe havens;
+  - (d) Prevent those who finance, plan, facilitate or commit terrorist acts from using their respective territories for those purposes against other States or their citizens;
+  - (e) Ensure that any person who participates in the financing, planning, preparation or perpetration of terrorist acts or in supporting terrorist acts is brought to justice and ensure that, in addition to any other measures against them, such terrorist acts are established as serious criminal offences in domestic laws and regulations and that the punishment duly reflects the seriousness of such terrorist acts;
+  - (f) Afford one another the greatest measure of assistance in connection with criminal investigations or criminal proceedings relating to the financing or support of terrorist acts, including assistance in obtaining evidence in their possession necessary for the proceedings;
+  - (g) Prevent the movement of terrorists or terrorist groups by effective border controls and controls on issuance of identity papers and travel documents, and through measures for preventing counterfeiting, forgery or fraudulent use of identity papers and travel documents;
+- (3.) *Calls* upon all States to:
+  - (a) Find ways of intensifying and accelerating the exchange of operational information, especially regarding actions or movements of terrorist persons or networks; forged or falsified travel documents; traffic in arms, explosives or sensitive materials; use of communications technologies by terrorist groups; and the threat posed by the possession of weapons of mass destruction by terrorist groups;
+  - (b) Exchange information in accordance with international and domestic law and cooperate on administrative and judicial matters to prevent the commission of terrorist acts;
+  - (c) Cooperate, particularly through bilateral and multilateral arrangements and agreements, to prevent and suppress terrorist attacks and take action against perpetrators of such acts;
+  - (d) Become parties as soon as possible to the relevant international conventions and protocols relating to terrorism, including the International Convention for the Suppression of the Financing of Terrorism of 9 December 1999;
+  - (e) Increase cooperation and fully implement the relevant international conventions and protocols relating to terrorism and Security Council resolutions 1269 (1999) and 1368 (2001);
+  - (f) Take appropriate measures in conformity with the relevant provisions of national and international law, including international standards of human rights, before granting refugee status, for the purpose of ensuring that the asylum-seeker has not planned, facilitated or participated in the commission of terrorist acts;
+  - (g) Ensure, in conformity with international law, that refugee status is not abused by the perpetrators, organizers or facilitators of terrorist acts, and that claims of political motivation are not recognized as grounds for refusing requests for the extradition of alleged terrorists;
+- (4.) *Notes* with concern the close connection between international terrorism and transnational organized crime, illicit drugs, money-laundering, illegal arms-trafficking, and illegal movement of nuclear, chemical, biological and other potentially deadly materials, and in this regard *emphasizes* the need to enhance coordination of efforts on national, subregional, regional and international levels in order to strengthen a global response to this serious challenge and threat to international security;
+- (5.) *Declares* that acts, methods, and practices of terrorism are contrary to the purposes and principles of the United Nations and that knowingly financing, planning and inciting terrorist acts are also contrary to the purposes and principles of the United Nations;
+- (6.) *Decides* to establish, in accordance with rule 28 of its provisional rules of procedure, a Committee of the Security Council, consisting of all the members of the Council, to monitor implementation of this resolution, with the assistance of appropriate expertise, and *calls upon* all States to report to the Committee, no later than 90 days from the date of adoption of this resolution and thereafter according to a timetable to be proposed by the Committee, on the steps they have taken to implement this resolution;
+- (7.) *Directs* the Committee to delineate its tasks, submit a work programme within 30 days of the adoption of this resolution, and to consider the support it requires, in consultation with the Secretary-General;
+- (8.) *Expresses* its determination to take all necessary steps in order to ensure the full implementation of this resolution, in accordance with its responsibilities under the Charter;
+- (9.) *Decides* to remain seized of this matter.
 
 <a id="DLM1108939"></a>
 
@@ -4093,9 +3781,13 @@ s [4(1)](#DLM152400)
 
 </details>
 
-**Resolution 1267 (1999)**
+<a id="DLM2521012"></a>
 
-**Adopted by the Security Council at its 4051st meeting on 15 October 1999**
+###### Resolution 1267 (1999)
+
+<a id="DLM2521013"></a>
+
+###### Adopted by the Security Council at its 4051st meeting on 15 October 1999
 
 *The Security Council,*
 
@@ -4111,7 +3803,7 @@ s [4(1)](#DLM152400)
 
 *Deploring* the fact that the Taliban continues to provide safe haven to Usama bin Laden and to allow him and others associated with him to operate a network of terrorist training camps from Taliban-controlled territory and to use Afghanistan as a base from which to sponsor international terrorist operations,
 
-*Noting* the indictment of Usama bin Laden and his associates by the United States of America for, inter alia, the 7 August 1998 bombings of the United States embassies in Nairobi, Kenya, and Dar es Salaam, Tanzania and for conspiring to kill American nationals outside the United States, and noting also the request of the United States of America to the Taliban to surrender them for trial (S/1999/1021),
+*Noting* the indictment of Usama bin Laden and his associates by the United States of America for, *inter alia*, the 7 August 1998 bombings of the United States embassies in Nairobi, Kenya, and Dar es Salaam, Tanzania and for conspiring to kill American nationals outside the United States, and noting also the request of the United States of America to the Taliban to surrender them for trial (S/1999/1021),
 
 *Determining* that the failure of the Taliban authorities to respond to the demands in paragraph 13 of resolution 1214 (1998) constitutes a threat to international peace and security,
 
@@ -4122,7 +3814,7 @@ s [4(1)](#DLM152400)
 - (1.) *Insists* that the Afghan faction known as the Taliban, which also calls itself the Islamic Emirate of Afghanistan, comply promptly with its previous resolutions and in particular cease the provision of sanctuary and training for international terrorists and their organizations, take appropriate effective measures to ensure that the territory under its control is not used for terrorist installations and camps, or for the preparation or organization of terrorist acts against other States or their citizens, and cooperate with efforts to bring indicted terrorists to justice;
 - (2.) *Demands* that the Taliban turn over Usama bin Laden without further delay to appropriate authorities in a country where he has been indicted, or to appropriate authorities in a country where he will be returned to such a country, or to appropriate authorities in a country where he will be arrested and effectively brought to justice;
 - (3.) *Decides* that on 14 November 1999 all States shall impose the measures set out in paragraph 4 below, unless the Council has previously decided, on the basis of a report of the Secretary-General, that the Taliban has fully complied with the obligation set out in paragraph 2 above;
-- (4.) *Decides* further that, in order to enforce paragraph 2 above, all States shall:
+- (4.) *Decides further* that, in order to enforce paragraph 2 above, all States shall:
   - (a) Deny permission for any aircraft to take off from or land in their territory if it is owned, leased or operated by or on behalf of the Taliban as designated by the Committee established by paragraph 6 below, unless the particular flight has been approved in advance by the Committee on the grounds of humanitarian need, including religious obligation such as the performance of the Hajj;
   - (b) Freeze funds and other financial resources, including funds derived or generated from property owned or controlled directly or indirectly by the Taliban, or by any undertaking owned or controlled by the Taliban, as designated by the Committee established by paragraph 6 below, and ensure that neither they nor any other funds or financial resources so designated are made available, by their nationals or by any persons within their territory, to or for the benefit of the Taliban or any undertaking owned or controlled, directly or indirectly, by the Taliban, except as may be authorized by the Committee on a case-by-case basis on the grounds of humanitarian need;
 - (5.) *Urges* all States to cooperate with efforts to fulfil the demand in paragraph 2 above, and to consider further measures against Usama bin Laden and his associates;
@@ -4157,11 +3849,15 @@ s [4(1)](#DLM152400)
 
 </details>
 
-**Resolution 1333 (2000)**
+<a id="DLM2521014"></a>
 
-**Adopted by the Security Council at its 4251st meeting, on 19 December 2000**
+###### Resolution 1333 (2000)
 
-The Security Council,
+<a id="DLM2521015"></a>
+
+###### Adopted by the Security Council at its 4251st meeting, on 19 December 2000
+
+*The Security Council*,
 
 *Reaffirming* its previous resolutions, in particular resolution 1267 (1999) of 15 October 1999 and the statements of its President on the situation in Afghanistan,
 
@@ -4169,21 +3865,21 @@ The Security Council,
 
 *Recognizing* the critical humanitarian needs of the Afghan people,
 
-*Supporting* the efforts of the Personal Representative of the Secretary General for Afghanistan to advance a peace process through political negotiations between the Afghan parties aimed at the establishment of a broad-based, multi-ethnic, and fully representative government, and *calling for* the warring factions to cooperate fully with those efforts to conclude a ceasefire and begin discussions leading to a political settlement, by moving forward promptly in the process of dialogue to which they have committed themselves,
+*Supporting* the efforts of the Personal Representative of the Secretary-General for Afghanistan to advance a peace process through political negotiations between the Afghan parties aimed at the establishment of a broad-based, multi-ethnic, and fully representative government, and *calling for* the warring factions to cooperate fully with those efforts to conclude a ceasefire and begin discussions leading to a political settlement, by moving forward promptly in the process of dialogue to which they have committed themselves,
 
 *Noting* the December 2000 meeting of the Afghan Support Group which emphasized that the situation in Afghanistan is a complex one that requires a comprehensive, integrated approach to a peace process and issues of narcotics trafficking, terrorism, human rights, and international humanitarian and development aid,
 
 *Recalling* the relevant international counter-terrorism conventions and in particular the obligations of parties to those conventions to extradite or prosecute terrorists,
 
-*Strongly* condemning the continuing use of the areas of Afghanistan under the control of the Afghan faction known as Taliban, which also calls itself the Islamic Emirate of Afghanistan (hereinafter known as the Taliban), for the sheltering and training of terrorists and planning of terrorist acts, and *reaffirming* its conviction that the suppression of international terrorism is essential for the maintenance of international peace and security,
+*Strongly condemning* the continuing use of the areas of Afghanistan under the control of the Afghan faction known as Taliban, which also calls itself the Islamic Emirate of Afghanistan (hereinafter known as the Taliban), for the sheltering and training of terrorists and planning of terrorist acts, and *reaffirming* its conviction that the suppression of international terrorism is essential for the maintenance of international peace and security,
 
 *Noting* the importance of the Taliban acting in accordance with the 1961 Single Convention, the 1971 Convention on Psychotropic Substances, and the 1988 Convention against Illicit Traffic in Narcotic Drugs and Psychotropic Substances, and the commitments of the 1998 Twentieth Special Session of the General Assembly on Narcotic Drugs, including to work closely with the United Nations Drug Control Programme,
 
-*Noting* that the Taliban benefits directly from the cultivation of illicit opium by imposing a tax on its production and indirectly benefits from the processing and trafficking of such opium, and *recognizing* that these substantial resources strengthen the Taliban' s capacity to harbour terrorists,
+*Noting* that the Taliban benefits directly from the cultivation of illicit opium by imposing a tax on its production and indirectly benefits from the processing and trafficking of such opium, and *recognizing* that these substantial resources strengthen the Taliban's capacity to harbour terrorists,
 
 *Deploring* the fact that the Taliban continues to provide safehaven to Usama bin Laden and to allow him and others associated with him to operate a network of terrorist training camps from Taliban-controlled territory and to use Afghanistan as a base from which to sponsor international terrorist operations,
 
-*Noting* the indictment of Usama bin Laden and his associates by the United States of America for, inter alia, the 7 August 1998 bombings of the United States embassies in Nairobi, Kenya and Dar es Salaam, Tanzania and for conspiring to kill American nationals outside the United States, and noting also the request of the United States of America to the Taliban to surrender them for trial (S/1999/1021),
+*Noting* the indictment of Usama bin Laden and his associates by the United States of America for, inter alia, the 7 August 1998 bombings of the United States embassies in Nairobi, Kenya and Dar es Salaam, Tanzania and for conspiring to kill American nationals outside the United States, and *noting also* the request of the United States of America to the Taliban to surrender them for trial (S/1999/1021),
 
 *Reiterating* its deep concern over the continuing violations of international humanitarian law and of human rights, particularly discrimination against women and girls, and over the significant rise in the illicit production of opium,
 
@@ -4217,7 +3913,7 @@ The Security Council,
   - (c) To freeze without delay funds and other financial assets of Usama bin Laden and individuals and entities associated with him as designated by the Committee, including those in the Al-Qaida organization, and including funds derived or generated from property owned or controlled directly or indirectly by Usama bin Laden and individuals and entities associated with him, and to ensure that neither they nor any other funds or financial resources are made available, by their nationals or by any persons within their territory, directly or indirectly for the benefit of Usama bin Laden, his associates or any entities owned or controlled, directly or indirectly, by Usama bin Laden or individuals and entities associated with him including the Al-Qaida organization and *requests* the Committee to maintain an updated list, based on information provided by States and regional organizations, of the individuals and entities designated as being associated with Usama bin Laden, including those in the Al-Qaida organization;
 - (9.) *Demands* that the Taliban, as well as others, halt all illegal drugs activities and work to virtually eliminate the illicit cultivation of opium poppy, the proceeds of which finance Taliban terrorist activities;
 - (10.) *Decides* that all States shall prevent the sale, supply or transfer, by their nationals or from their territories, of the chemical acetic anhydride to any person in the territory of Afghanistan under Taliban control as designated by the Committee or to any person for the purpose of any activity carried on in, or operated from, the territory under Taliban control as designated by the Committee;
-- (11.) *Decides* also that all States are required to deny any aircraft permission to take off from, land in or over-fly their territories if that aircraft has taken off from, or is destined to land at, a place in the territory of Afghanistan designated by the Committee as being under Taliban control, unless the particular flight has been approved in advance by the Committee on the grounds of humanitarian need, including religious obligations such as the performance of the Hajj, or on the grounds that the flight promotes discussion of a peaceful resolution of the conflict in Afghanistan, or is likely to promote Taliban compliance with this resolution or with resolution 1267 (1999);
+- (11.) *Decides also* that all States are required to deny any aircraft permission to take off from, land in or over-fly their territories if that aircraft has taken off from, or is destined to land at, a place in the territory of Afghanistan designated by the Committee as being under Taliban control, unless the particular flight has been approved in advance by the Committee on the grounds of humanitarian need, including religious obligations such as the performance of the Hajj, or on the grounds that the flight promotes discussion of a peaceful resolution of the conflict in Afghanistan, or is likely to promote Taliban compliance with this resolution or with resolution 1267 (1999);
 - (12.) *Decides further* that the Committee shall maintain a list of approved organizations and governmental relief agencies which are providing humanitarian assistance to Afghanistan, including the United Nations and its agencies, governmental relief agencies providing humanitarian assistance, the International Committee of the Red Cross and non-governmental organizations as appropriate, that the prohibition imposed by paragraph 11 above shall not apply to humanitarian flights operated by, or on behalf of, organizations and governmental relief agencies on the list approved by the Committee, that the Committee shall keep the list under regular review, adding new organizations and governmental relief agencies as appropriate and that the Committee shall remove organizations and governmental agencies from the list if it decides that they are operating, or are likely to operate, flights for other than humanitarian purposes, and shall notify such organizations and governmental agencies immediately that any flights operated by them, or on their behalf, are thereby subject to the provisions of paragraph 11 above;
 - (13.) *Calls upon* the Taliban to ensure the safe and unhindered access of relief personnel and aid to all those in need in the territory under their control, and underlines that the Taliban must provide guarantees for the safety, security and freedom of movement for United Nations and associated humanitarian relief personnel;
 - (14.) *Urges* States to take steps to restrict the entry into or transit through their territory of all senior officials of the rank of Deputy Minister or higher in the Taliban, the equivalent rank of armed personnel under the control of the Taliban, and other senior advisers and dignitaries of the Taliban, unless those officials are travelling for humanitarian purposes, including religious obligation such as the performance of the Hajj, or where the travel promotes discussion of a peaceful resolution of the conflict in Afghanistan or involves compliance with this resolution or resolution 1267 (1999);
@@ -4257,9 +3953,13 @@ The Security Council,
 
 </details>
 
-**Resolution 1390 (2002)**
+<a id="DLM2521016"></a>
 
-**Adopted by the Security Council at its 4452nd meeting, on 16 January 2002**
+###### Resolution 1390 (2002)
+
+<a id="DLM2521017"></a>
+
+###### Adopted by the Security Council at its 4452nd meeting, on 16 January 2002
 
 *The Security Council*,
 
@@ -4269,7 +3969,7 @@ The Security Council,
 
 *Reaffirming* also its resolutions 1368 (2001) of 12 September 2001 and 1373 (2001) of 28 September 2001, and *reiterating* its support for international efforts to root out terrorism, in accordance with the Charter of the United Nations,
 
-*Reaffirming* its unequivocal condemnation of the terrorist attacks which took place in New York, Washington and Pennsylvania on 11 September 2001, expressing its determination to prevent all such acts, *noting* the continued activities of Usama bin Laden and the Al Qaida network in supporting international terrorism, and expressing its determination to root out this network,
+*Reaffirming* its unequivocal condemnation of the terrorist attacks which took place in New York, Washington and Pennsylvania on 11 September 2001, expressing its determination to prevent all such acts, *noting* the continued activities of Usama bin Laden and the Al-Qaida network in supporting international terrorism, and expressing its determination to root out this network,
 
 *Noting* the indictments of Usama bin Laden and his associates by the United States of America for, inter alia, the 7 August 1998 bombings of the United States embassies in Nairobi, Kenya and Dar es Salaam, Tanzania,
 
@@ -4308,9 +4008,9 @@ The Security Council,
 
 ## Schedule 5 Details to be included in suspicious property reports
 
-s [44(1)(a)](#DLM152784)
+[s 44(1)(a)](#DLM152784)
 
-<a id="DLM154178"></a>
+<a id="DLM2521018"></a>
 
 #### 1
 
@@ -4318,45 +4018,76 @@ The name, and (if available) the last known address, of the designated terrorist
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 paragraph 1: amended, on 20 November 2007, by [section 44](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034479) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Schedule 5 clause 1: amended, on 20 November 2007, by [section 44](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034479) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 </details>
 
-<a id="DLM154179"></a>
+<a id="DLM2521019"></a>
 
 #### 2
 
-For property that came into the possession or immediate control of a financial institution through a transaction conducted or proposed to be conducted through the financial institution and involving a facility with the financial institution:
+For property that came into the possession or immediate control of a financial institution or reporting entity through a transaction conducted or proposed to be conducted through the financial institution or reporting entity and involving a facility with the financial institution or reporting entity:
 
-- (a) the grounds on which the financial institution holds the suspicion referred to in section [43(2)](#DLM152782) and the date on which that suspicion was formed:
-- (b) (to the best of the knowledge of the financial institution) the date on which the financial institution became aware of the existence of the property, and (if readily available to the financial institution) the type of, and all other available identifying information about, the property:
-- (c) (if readily available electronically to the financial institution)—
+- (a) the grounds on which the financial institution or reporting entity holds the suspicion referred to in [section 43(2)](#DLM152782) and the date on which that suspicion was formed:
+- (b) (to the best of the knowledge of the financial institution or reporting entity) the date on which the financial institution or reporting entity became aware of the existence of the property, and (if readily available to the financial institution or reporting entity) the type of, and all other available identifying information about, the property:
+- (c) (if readily available electronically to the financial institution or reporting entity)—
   - (i) the nature of the transaction; and
   - (ii) the date of the transaction:
 - (d) the type and identifying number of the facility:
-- (e) the value of the property in the facility (if known to the person preparing the report for the financial institution):
-- (f) the name, address, date of birth (if applicable), and (if known to the person preparing the report for the financial institution) occupation (or, if appropriate, business or principal activity) of the person in whose name the facility is operated, and (if available to the person preparing the report for the financial institution) details of any documentary or other evidence held by the financial institution and used to establish the identity of that person:
-- (g) the names of the signatories to the facility and (if available to the person preparing the report for the financial institution) details of any documentary or other evidence held by the financial institution and used to establish the identity of the signatories to the facility:
-- (h) (if readily available electronically to the financial institution) the name, address, date of birth (if applicable), and occupation (or, if appropriate, business or principal activity) of each person conducting the transaction and of any person on whose behalf the transaction is conducted:
-- (i) (if applicable) the branch name, address, and telephone number of the financial institution which provided the facility involved in the transaction or the financial institution through which the transaction was conducted, as the case may be.
+- (e) the value of the property in the facility (if known to the person preparing the report for the financial institution or reporting entity):
+- (f) the name, address, date of birth (if applicable), and (if known to the person preparing the report for the financial institution or reporting entity) occupation (or, if appropriate, business or principal activity) of the person in whose name the facility is operated, and (if available to the person preparing the report for the financial institution or reporting entity) details of any documentary or other evidence held by the financial institution or reporting entity and used to establish the identity of that person:
+- (g) the names of the signatories to the facility and (if available to the person preparing the report for the financial institution or reporting entity) details of any documentary or other evidence held by the financial institution or reporting entity and used to establish the identity of the signatories to the facility:
+- (h) (if readily available electronically to the financial institution or reporting entity) the name, address, date of birth (if applicable), and occupation (or, if appropriate, business or principal activity) of each person conducting the transaction and of any person on whose behalf the transaction is conducted:
+- (i) (if applicable) the branch name, address, and telephone number of the financial institution or reporting entity which provided the facility involved in the transaction or the financial institution or reporting entity through which the transaction was conducted, as the case may be.
 
-<a id="DLM154180"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 2: amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(a): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(b): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(c): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(e): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(f): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(g): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(h): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 2(i): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+
+</details>
+
+<a id="DLM2521020"></a>
 
 #### 3
 
-For other property in the possession or immediate control of a financial institution or any other person—
+For other property in the possession or immediate control of a financial institution or reporting entity or any other person—
 
-- (a) the grounds on which the financial institution or other person holds the suspicion referred to in section [43(2)](#DLM152782) and the date on which that suspicion was formed:
-- (b) (to the best of the knowledge of the financial institution or other person) the date on which the financial institution or other person became aware of the existence of the property, and (if readily available to the financial institution or other person) the type of, and all other available identifying information about, the property:
-- (c) the value of the property (if known to the financial institution or other person):
-- (d) (if available to the financial institution or other person) the name, address, date of birth (if applicable), and occupation (or, if appropriate, business or principal activity) of the person who owns the property (if it is not owned by the entity), and details of any documentary or other evidence held by the financial institution or other person and used to establish the identity of the person who owns the property:
-- (e) (if available to the financial institution or other person) the name, address, date of birth (if applicable), and occupation (or, if appropriate, business or principal activity) of the person who controls the property (if it is not controlled by the entity), and details of any documentary or other evidence held by the financial institution or other person and used to establish the identity of the person who controls the property.
+- (a) the grounds on which the financial institution or reporting entity or other person holds the suspicion referred to in [section 43(2)](#DLM152782) and the date on which that suspicion was formed:
+- (b) (to the best of the knowledge of the financial institution or reporting entity or other person) the date on which the financial institution or reporting entity or other person became aware of the existence of the property, and (if readily available to the financial institution or reporting entity or other person) the type of, and all other available identifying information about, the property:
+- (c) the value of the property (if known to the financial institution or reporting entity or other person):
+- (d) (if available to the financial institution or reporting entity or other person) the name, address, date of birth (if applicable), and occupation (or, if appropriate, business or principal activity) of the person who owns the property (if it is not owned by the entity), and details of any documentary or other evidence held by the financial institution or reporting entity or other person and used to establish the identity of the person who owns the property:
+- (e) (if available to the financial institution or reporting entity or other person) the name, address, date of birth (if applicable), and occupation (or, if appropriate, business or principal activity) of the person who controls the property (if it is not controlled by the entity), and details of any documentary or other evidence held by the financial institution or reporting entity or other person and used to establish the identity of the person who controls the property.
 
-<a id="DLM154181"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 3: amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 3(a): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 3(b): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 3(c): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 3(d): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Schedule 5 clause 3(e): amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+
+</details>
+
+<a id="DLM2521021"></a>
 
 #### 4
 
-If the report is made in relation to property controlled or possessed by a financial institution, the name, position, and phone and fax number of the person authorised by the financial institution to prepare and submit the report. In all other cases, the name, position (if relevant), and phone and fax numbers of the person who prepared the report.
+If the report is made in relation to property controlled or possessed by a financial institution or reporting entity, the name, position, and phone and fax number of the person authorised by the financial institution or reporting entity to prepare and submit the report. In all other cases, the name, position (if relevant), and phone and fax numbers of the person who prepared the report.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 4: amended, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+
+</details>
 
 **Terrorism Suppression Amendment Act 2007**
 
@@ -4364,13 +4095,13 @@ If the report is made in relation to property controlled or possessed by a finan
 
 see section 2
 
-<a id="DLM1034394"></a>
+<a id="DLM1034394_BUG_651273"></a>
 
 #### 1 Title
 
-This Act is the Terrorism Suppression Amendment Act 2007.
+This Act is the [Terrorism Suppression Amendment Act 2007](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034390).
 
-<a id="DLM1034395"></a>
+<a id="DLM1034395_BUG_651273"></a>
 
 #### 2 Commencement
 
@@ -4378,28 +4109,71 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ## Part 1 Amendments to principal Act
 
-<a id="DLM1034474"></a>
+<a id="DLM1034474_BUG_651273"></a>
 
 #### 39 Transitional provision relating to entity designated under section 20 or 22
 
-(1) Every designation of an entity under [section 20](#DLM152750) or [22](#DLM152753) of the principal Act before the commencement of this Act is deemed to be revoked under [section 34](#DLM152771) of the principal Act.
+(1) Every designation of an entity under section 20 or 22 of the principal Act before the commencement of this Act is deemed to be revoked under section 34 of the principal Act.
 
-(2) *Amendment incorporated in the principal Act*
+(2) *Amendment(s) incorporated in the Act(s).*
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Terrorism Suppression Act 2002. It incorporates all the amendments to the Terrorism Suppression Act 2002 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Terrorism Suppression Act 2002. The reprint incorporates all the amendments to the Act as at 17 October 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
+
+Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Terrorism Suppression Amendment Act 2007 (2007 No 102)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
+
+[Terrorism Suppression Amendment Act 2005](../2005/83-terrorism-suppression-amendment-act-2005.md#DLM358591) (2005 No 83)
+
+[Terrorism Suppression Amendment Act 2003](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219433) (2003 No 106)
+
+Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
+
+[Terrorism Suppression Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/353-terrorism-suppression-act-commencement-order-2002.md#DLM166712) (SR 2002/353)
