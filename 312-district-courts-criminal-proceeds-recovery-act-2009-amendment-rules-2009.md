@@ -1,0 +1,73 @@
+---
+title: "District Courts (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009"
+work: "secondary-legislation/pco-drafted/2009/312"
+number: "SR 2009/312"
+made: "2009-10-19"
+gazetted: "2009-10-22"
+---
+
+<a id="DLM2437300"></a>
+
+# District Courts (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/312-district-courts-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/312-district-courts-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/312-district-courts-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/312/en/2009-10-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 19th day of October 2009
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief District Court Judge and at least 2 other members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a District Court Judge), makes the following rules.
+
+**Rules**
+
+<a id="DLM2437304"></a>
+
+#### 1 Title
+
+These rules are the District Courts (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009.
+
+<a id="DLM2437305"></a>
+
+#### 2 Commencement
+
+These rules come into force on 1 December 2009.
+
+<a id="DLM2437306"></a>
+
+#### 3 Principal rules amended
+
+These rules amend the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
+
+2009-12-01
+
+[District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<a id="DLM2437307"></a>
+
+#### 4 Application of this Part
+
+[Rule 6.1.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) is amended by revoking paragraph (t) and substituting the following paragraph:
+
+> - (t) Criminal Proceeds (Recovery) Act 2009:
+
+.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+<a id="DLM2437309"></a>
+
+## Explanatory note
+
+*This note is not part of the rules, but is intended to indicate their general effect.*
+
+These rules, which come into force on 1 December 2009, amend the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md). The amendment requires applications to a District Court under the [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) to be filed as originating applications.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 22 October 2009.
+
+These rules are administered by the Ministry of Justice.
