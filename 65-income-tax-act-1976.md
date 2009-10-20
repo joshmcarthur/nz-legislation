@@ -5,9 +5,11 @@ number: "1976 No 65"
 assent: "1976-12-09"
 ---
 
+<a id="DLM2474800"></a>
+
 # Income Tax Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/65-income-tax-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/65-income-tax-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/65/en/2009-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/65-income-tax-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/65-income-tax-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/65/en/2009-10-20B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 9 December 1976
 
