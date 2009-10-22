@@ -10,9 +10,17 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2009-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 22 October 2009
+
+Michael Hardie Boys, Governor General
+
+**Order in Council**
+
+At Wellington this 19th day of August 1996
+
+Present:<br>His Excellency the Governor-General in Council
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -20,7 +28,9 @@ A general outline of these changes is set out in the notes at the end of this ep
 
 These regulations are administered in the New Zealand Customs.
 
-PURSUANT to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
 
 <a id="DLM220034"></a>
 
@@ -36,15 +46,15 @@ PURSUANT to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**The Act** means the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**the Act** means the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
-**Certificate of identity** has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+**certificate of identity** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
-**Exclusive economic zone** has the same meaning as in section [2(1)](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442587) of the [Territorial Sea and Exclusive Economic Zone Act 1977](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578).
+**exclusive economic zone** has the same meaning as in [section 2(1)](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442587) of the Territorial Sea and Exclusive Economic Zone Act 1977.
 
 (2) Expressions not defined in these regulations but defined in the Act have, in these regulations, the meanings so defined.
 
-(3) A reference in these regulations to a numbered form is a reference to a form so numbered in Schedule [2](#DLM221607) to these regulations.
+(3) A reference in these regulations to a numbered form is a reference to a form so numbered in [Schedule 2](#DLM221607) to these regulations.
 
 <a id="DLM220042"></a>
 
@@ -54,10 +64,10 @@ PURSUANT to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 
 #### 3 Working hours of Customs
 
-For the purposes of regulation [4](#DLM220044) of these regulations,—
+For the purposes of [regulation 4](#DLM220044) of these regulations,—
 
-- (a) Except as provided in paragraph [(b)](#DLM220043) of this regulation, the working hours of the Customs shall be from 8.00 am to 5.00 pm on Monday to Friday, inclusive:
-- (b) The working hours of the Customs at a Customs airport shall be those determined from time to time in respect of that airport by the Chief Executive.
+- (a) except as provided in paragraph (b) of this regulation, the working hours of the Customs shall be from 8.00 am to 5.00 pm on Monday to Friday, inclusive:
+- (b) the working hours of the Customs at a Customs airport shall be those determined from time to time in respect of that airport by the Chief Executive.
 
 <a id="DLM220044"></a>
 
@@ -65,21 +75,21 @@ For the purposes of regulation [4](#DLM220044) of these regulations,—
 
 (1) Whenever, for the purpose of carrying out any provision of the Act, any Customs officer is required to attend at any time outside the working hours of the Customs, the person in charge of or owner of any craft (or the agent of such a person), or the importer, or exporter, or licensee of a Customs controlled area, or other person concerned, in respect of whom or in respect of whose business such attendance is, in the opinion of the Chief Executive, necessary, shall pay a charge calculated in accordance with the following rates in respect of that attendance:
 
-- (a) For attendance on any day that is—
-  - (i) A working day (except the day after New Year's Day, or the day on which the anniversary of the province is observed in any particular place); or
-  - (ii) A Saturday,—
+- (a) for attendance on any day that is—
+  - (i) a working day (except the day after New Year's Day, or the day on which the anniversary of the province is observed in any particular place); or
+  - (ii) a Saturday,—
 
   $72.60 per hour or portion of an hour:
 
-- (b) For attendance on any other day (including the day after New Year's Day or the day on which the anniversary of the province is observed in any particular place), $81.80 per hour or portion of an hour.
+- (b) for attendance on any other day (including the day after New Year's Day or the day on which the anniversary of the province is observed in any particular place), $81.80 per hour or portion of an hour.
 
-(2) The Chief Executive may exempt any person or class of persons from the requirement to pay a charge under subclause [(1)](#DLM220044) of this regulation.
+(2) The Chief Executive may exempt any person or class of persons from the requirement to pay a charge under subclause (1) of this regulation.
 
 (3) A minimum charge of $245.40 shall be payable for the attendance of any officer on any day that is—
 
-- (a) The day after New Year's day or the day on which the anniversary of the province is observed in any particular place; or
-- (b) Not a working day; or
-- (c) Not a Saturday.
+- (a) the day after New Year's day or the day on which the anniversary of the province is observed in any particular place; or
+- (b) not a working day; or
+- (c) not a Saturday.
 
 (4) The charges prescribed by this regulation are inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
@@ -89,11 +99,11 @@ For the purposes of regulation [4](#DLM220044) of these regulations,—
 
 Where, in respect of any attendance for the purposes of the Act, any reasonable expenses are incurred or will be incurred by any Customs officer, the Chief Executive may require those expenses to be met by—
 
-- (a) The person in charge of or owner of any craft, or an agent of such a person; or
-- (b) The importer; or
-- (c) The exporter; or
-- (d) The licensee of a Customs controlled area; or
-- (e) Any other person concerned,—
+- (a) the person in charge of or owner of any craft, or an agent of such a person; or
+- (b) the importer; or
+- (c) the exporter; or
+- (d) the licensee of a Customs controlled area; or
+- (e) any other person concerned,—
 
 in respect of whom or in respect of whose business such attendance is, in the opinion of the Chief Executive, necessary.
 
@@ -105,19 +115,19 @@ in respect of whom or in respect of whose business such attendance is, in the op
 
 #### 6 Areas required to be licensed as Customs controlled areas
 
-Areas used for the following purposes are required pursuant to section [10(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to be licensed as Customs controlled areas:
+Areas used for the following purposes are required pursuant to [section 10(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to be licensed as Customs controlled areas:
 
 - (a) the storage, by or for 1 of the following, of wine manufactured in New Zealand, where that wine cannot be physically accommodated within the manufacturing area in which it was manufactured:—
   - (i) the manufacturer of the wine:
   - (ii) the first owner of the wine, if that person is not also the manufacturer of the wine:
-- (b) The storage of imported goods, or goods manufactured in a manufacturing area, of a kind that are subject to duty, and on which such duty has not been paid, pending the sale of those goods to—
-  - (i) Persons departing to or arriving from a country outside New Zealand; or
-  - (ii) Persons exercising an entitlement to the supply of goods free of duty under the Act, or any other Act.
+- (b) the storage of imported goods, or goods manufactured in a manufacturing area, of a kind that are subject to duty, and on which such duty has not been paid, pending the sale of those goods to—
+  - (i) persons departing to or arriving from a country outside New Zealand; or
+  - (ii) persons exercising an entitlement to the supply of goods free of duty under the Act, or any other Act.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was substituted, as from 1 January 2004, by section [127(1)](../../../act/public/2003/114-wine-act-2003.md#DLM223297) Wine Act 2003 (2003 No 114).
-- Paragraph (a) was substituted, as from 20 May 2004, by regulation [3](../2004/96-customs-and-excise-amendment-regulations-2004.md#DLM254831) Customs and Excise Amendment Regulations 2004 (SR 2004/96).
+- Paragraph (a): substituted, on 1 January 2004, by [section 127(1)](../../../act/public/2003/114-wine-act-2003.md#DLM223297) of the Wine Act 2003 (2003 No 114).
+- Paragraph (a): substituted, on 20 May 2004, by [regulation 3](../2004/96-customs-and-excise-amendment-regulations-2004.md#DLM254831) of the Customs and Excise Amendment Regulations 2004 (SR 2004/96).
 
 </details>
 
@@ -128,9 +138,9 @@ Areas used for the following purposes are required pursuant to section [10(f)](h
 Any area within a person's private house or dwelling place that is used by that person to manufacture—
 
 - (a) *\[Revoked\]*
-- (b) Beer, wine, or spirits, exclusively for his or her own personal use and not for sale to any other person—
+- (b) beer, wine, or spirits, exclusively for his or her own personal use and not for sale to any other person—
 
-is exempt from the requirement under section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to be licensed as a Customs controlled area.
+is exempt from the requirement under [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to be licensed as a Customs controlled area.
 
 <details><summary>Amendment history</summary>
 
@@ -142,7 +152,7 @@ is exempt from the requirement under section [10](https://github.com/joshmcarthu
 
 #### 8 Application for Customs controlled area licence
 
-(1) An application for an area to be licensed as a Customs controlled area shall be in form [1](#DLM221608) and shall contain the particulars specified in that form.
+(1) An application for an area to be licensed as a Customs controlled area shall be in form 1 and shall contain the particulars specified in that form.
 
 (2) The application shall be made at the office of the Customs that is nearest to the area in respect of which the licence is sought.
 
@@ -150,15 +160,15 @@ is exempt from the requirement under section [10](https://github.com/joshmcarthu
 
 #### 9 Form of licence
 
-Every Customs controlled area licence granted under the Act shall be in form [2](#DLM221614).
+Every Customs controlled area licence granted under the Act shall be in form 2.
 
 <a id="DLM220053"></a>
 
 #### 10 Annual licence fees
 
-(1) The annual licence fee payable in respect of a Customs controlled area specified in Schedule [1](#DLM221604) to these regulations shall be the amount specified in relation to that Customs controlled area in that Schedule.
+(1) The annual licence fee payable in respect of a Customs controlled area specified in [Schedule 1](#DLM221604) to these regulations shall be the amount specified in relation to that Customs controlled area in that Schedule.
 
-(2) Subject to subclause [(3)](#DLM220053) of this regulation, the annual licence fee shall be payable on the 1st day of July in any year.
+(2) Subject to subclause (3) of this regulation, the annual licence fee shall be payable on the 1st day of July in any year.
 
 (3) Where a licence is granted subject to the payment by the licensee of the prescribed annual licence fee, the prescribed annual licence fee, apportioned on a monthly basis for periods of less than 12 months, shall be paid within 5 working days after the date on which notice is given of the decision to grant the licence.
 
@@ -184,7 +194,7 @@ No charges shall be made by the licensee of a Customs controlled area for the re
 
 <details><summary>Amendment history</summary>
 
-- Part 2A (comprising regulations 11A and 11B) was inserted, as from 1 December 2004, by regulation [3](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295676) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Part 2A (comprising regulations 11A and 11B): inserted, on 1 December 2004, by [regulation 3](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295676) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -194,12 +204,12 @@ No charges shall be made by the licensee of a Customs controlled area for the re
 
 Every application for an area to be licensed as a CASE—
 
-- (a) must be in form [2A](#DLM221616); and
+- (a) must be in form 2A; and
 - (b) must be made at the Customs office that is nearest to the area in respect of which the licence is sought.
 
 <details><summary>Amendment history</summary>
 
-- Part 2A (comprising regulations 11A and 11B) was inserted, as from 1 December 2004, by regulation [3](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295676) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Part 2A (comprising regulations 11A and 11B): inserted, on 1 December 2004, by [regulation 3](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295676) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -207,11 +217,11 @@ Every application for an area to be licensed as a CASE—
 
 #### 11B Form of CASE licence
 
-Every CASE licence granted under the Act must be in form [2B](#DLM221620).
+Every CASE licence granted under the Act must be in form 2B.
 
 <details><summary>Amendment history</summary>
 
-- Part 2A (comprising regulations 11A and 11B) was inserted, as from 1 December 2004, by regulation [3](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295676) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Part 2A (comprising regulations 11A and 11B): inserted, on 1 December 2004, by [regulation 3](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295676) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -223,21 +233,21 @@ Every CASE licence granted under the Act must be in form [2B](#DLM221620).
 
 #### 12 Content of advance notice of arrival varies depending on type of craft and what carried
 
-(1) The notice required by section [21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must contain the information in regulation [12A](#DLM220067) and—
+(1) The notice required by [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must contain the information in [regulation 12A](#DLM220067) and—
 
-- (a) if the craft to which it relates is carrying cargo, the information in regulation [12B(1)](#DLM220069); and
-- (b) if the craft to which it relates is a ship or boat carrying cargo, the information in regulation [12B(2)](#DLM220069); and
-- (c) if the craft to which it relates is an aircraft, the information in regulation [12C](#DLM220071); and
-- (d) if the craft to which it relates is a ship or a boat, the information in regulation [12D(1)](#DLM220073); and
-- (e) if the craft to which it relates is a ship primarily involved in the transportation of passengers, the information in regulation [12D(2)](#DLM220073).
+- (a) if the craft to which it relates is carrying cargo, the information in [regulation 12B(1)](#DLM220069); and
+- (b) if the craft to which it relates is a ship or boat carrying cargo, the information in [regulation 12B(2)](#DLM220069); and
+- (c) if the craft to which it relates is an aircraft, the information in [regulation 12C](#DLM220071); and
+- (d) if the craft to which it relates is a ship or a boat, the information in [regulation 12D(1)](#DLM220073); and
+- (e) if the craft to which it relates is a ship primarily involved in the transportation of passengers, the information in [regulation 12D(2)](#DLM220073).
 
-(2) In regulations [12C](#DLM220071) and [12D](#DLM220073), **status** means, in relation to a person, that person's status in relation to a craft, for example, whether the person is a passenger on, or a crew member of, a craft.
+(2) In [regulations 12C](#DLM220071) and [12D](#DLM220073), **status** means, in relation to a person, that person's status in relation to a craft, for example, whether the person is a passenger on, or a crew member of, a craft.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(c) and (d) was substituted, as from 19 December 2002, by regulation [3](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180075) Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
-- Subclause (1)(e) was inserted, as from 19 December 2002, by regulation [3](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180075) Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
-- Regulation 12 was substituted, as from 1 December 2004, by regulation [4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Subclause (1)(c) and (d): substituted, on 19 December 2002, by [regulation 3](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180075) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Subclause (1)(e): inserted, on 19 December 2002, by [regulation 3](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180075) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Regulation 12: substituted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -245,7 +255,7 @@ Every CASE licence granted under the Act must be in form [2B](#DLM221620).
 
 #### 12A Content of advance notice of arrival
 
-The advance notice required by section [21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must contain the following information:
+The advance notice required by [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must contain the following information:
 
 - (a) the estimated date and time of arrival of the craft in New Zealand; and
 - (b) the Customs place or other place at which the craft will arrive; and
@@ -254,7 +264,7 @@ The advance notice required by section [21(1)(a)](https://github.com/joshmcarthu
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12A to 12D were inserted, as from 1 December 2004, by regulation [4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulations 12A to 12D: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -262,7 +272,7 @@ The advance notice required by section [21(1)(a)](https://github.com/joshmcarthu
 
 #### 12B Content of advance notice of arrival: craft carrying cargo
 
-(1) The advance notice required by section [21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act for all craft carrying cargo must contain the following information:
+(1) The advance notice required by [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act for all craft carrying cargo must contain the following information:
 
 - (a) a statement as to whether the cargo on the craft is arriving by air or by sea; and
 - (b) the name and voyage or flight number of the craft carrying the cargo; and
@@ -275,14 +285,14 @@ The advance notice required by section [21(1)(a)](https://github.com/joshmcarthu
 - (i) details of any packaging in which the cargo is packed; and
 - (j) the number of inward cargo reports intended to be given, and the names of the persons who will be giving them.
 
-(2) The advance notice required by section [21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act for all ships and boats carrying cargo must contain the following information:
+(2) The advance notice required by [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act for all ships and boats carrying cargo must contain the following information:
 
 - (a) details of the shipping containers in which the cargo is packed; and
 - (b) the place at which each container was packed and its point of final delivery.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12A to 12D were inserted, as from 1 December 2004, by regulation [4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulations 12A to 12D: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -290,7 +300,7 @@ The advance notice required by section [21(1)(a)](https://github.com/joshmcarthu
 
 #### 12C Content of advance notice of arrival: aircraft
 
-The advance notice required under section [21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act for all aircraft must contain the following information:
+The advance notice required under [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act for all aircraft must contain the following information:
 
 - (a) the type of aircraft; and
 - (b) the aircraft's registration number; and
@@ -309,7 +319,7 @@ The advance notice required under section [21(1)(a)](https://github.com/joshmcar
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12A to 12D were inserted, as from 1 December 2004, by regulation [4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulations 12A to 12D: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -334,11 +344,11 @@ The advance notice required under section [21(1)(a)](https://github.com/joshmcar
   - (iv) whether the person is disembarking at the Customs place and, if not, the port or place at which the person is expected to disembark; and
 - (j) the crew ranking or rating of every crew member on the ship or boat.
 
-(2) The advance notice required under section [21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act for all ships primarily involved in the transportation of passengers (for example, a cruise ship) must contain information on the expected time and date of departure of the craft from the Customs place or other place of departure.
+(2) The advance notice required under [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act for all ships primarily involved in the transportation of passengers (for example, a cruise ship) must contain information on the expected time and date of departure of the craft from the Customs place or other place of departure.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12A to 12D were inserted, as from 1 December 2004, by regulation [4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulations 12A to 12D: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -346,10 +356,10 @@ The advance notice required under section [21(1)(a)](https://github.com/joshmcar
 
 #### 13 Period of advance notice of arrival
 
-For the purposes of section [21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the period of advance notice required to be given is—
+For the purposes of [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the period of advance notice required to be given is—
 
-- (a) In the case of a ship, not less than 48 hours before the estimated time of arrival of the ship in New Zealand; and
-- (b) In the case of an aircraft, not less than 2 hours before the estimated time of arrival of the aircraft in New Zealand.
+- (a) in the case of a ship, not less than 48 hours before the estimated time of arrival of the ship in New Zealand; and
+- (b) in the case of an aircraft, not less than 2 hours before the estimated time of arrival of the aircraft in New Zealand.
 
 <a id="DLM220076"></a>
 
@@ -357,26 +367,26 @@ For the purposes of section [21(1)(a)](https://github.com/joshmcarthur/nz-legisl
 
 (1) The following persons must pay an inward cargo transaction fee:
 
-- (a) every person who gives the Customs advance notice of the matters in section [21(1)(a)(v)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [(vi)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act (which relate to cargo for discharge within New Zealand (whether commercial or non-commercial) and commercial cargo not intended for discharge within New Zealand):
-- (b) every person who lodges a document that the Chief Executive requires under regulation [26(2)](#DLM220504) when—
+- (a) every person who gives the Customs advance notice of the matters in [section 21(1)(a)(v) and (vi)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act (which relate to cargo for discharge within New Zealand (whether commercial or non-commercial) and commercial cargo not intended for discharge within New Zealand):
+- (b) every person who lodges a document that the Chief Executive requires under [regulation 26(2)](#DLM220504) when—
   - (i) that document relates to goods on a craft being imported by 1 or more importers; and
   - (ii) in relation to any 1 importer's goods, no duty is payable or the total duty payable is less than $50.
 
 (2) The inward cargo transaction fee is,—
 
-- (a) if the advance notice or document described in subclause [(1)](#DLM220076) relates to cargo or goods carried on a ship or boat, $352; or
-- (b) if the advance notice or document described in subclause [(1)](#DLM220076) relates to cargo or goods carried on an air-craft, $30.
+- (a) if the advance notice or document described in subclause (1) relates to cargo or goods carried on a ship or boat, $352; or
+- (b) if the advance notice or document described in subclause (1) relates to cargo or goods carried on an air-craft, $30.
 
 (3) The inward cargo transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the importation of goods:
 
-- (a) processing the information contained in an advance notice or document described in subclause [(1)](#DLM220076):
-- (b) identifying and assessing the nature of any risk associated with, or arising from, the cargo or goods to which an advance notice or document described in subclause [(1)](#DLM220076) relates:
-- (c) inspecting consignments identified under paragraph [(b)](#DLM220076) as giving rise to risk.
+- (a) processing the information contained in an advance notice or document described in subclause (1):
+- (b) identifying and assessing the nature of any risk associated with, or arising from, the cargo or goods to which an advance notice or document described in subclause (1) relates:
+- (c) inspecting consignments identified under paragraph (b) as giving rise to risk.
 
 (4) The inward cargo transaction fee is payable no later than the following date:
 
-- (a) if, on the last day of the month in which an advance notice or document described in subclause [(1)](#DLM220076) is given to the Customs (**month A**) the person required by subclause [(1)](#DLM220076) to pay an inward cargo transaction fee has incurred a total of $50 or more in inward cargo transaction fees, export entry transaction fees, and outward cargo transaction fees, the 20th day of the month following month A:
-- (b) if, on the last day of month A the person required by subclause [(1)](#DLM220076) to pay an inward cargo transaction fee has incurred a total of less than $50 in inward cargo transaction fees, export entry transaction fees, and outward cargo transaction fees, the earlier of the 2 following dates:
+- (a) if, on the last day of the month in which an advance notice or document described in subclause (1) is given to the Customs (**month A**) the person required by subclause (1) to pay an inward cargo transaction fee has incurred a total of $50 or more in inward cargo transaction fees, export entry transaction fees, and outward cargo transaction fees, the 20th day of the month following month A:
+- (b) if, on the last day of month A the person required by subclause (1) to pay an inward cargo transaction fee has incurred a total of less than $50 in inward cargo transaction fees, export entry transaction fees, and outward cargo transaction fees, the earlier of the 2 following dates:
   - (i) the 20th day of the month following the month in which the total of inward cargo transaction fees, export entry transaction fees, and outward cargo transaction fees incurred by the person becomes $50 or more:
   - (ii) the 20th day of the third month following month A.
 
@@ -386,7 +396,7 @@ For the purposes of section [21(1)(a)](https://github.com/joshmcarthur/nz-legisl
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13A was inserted, as from 1 December 2004, by regulation [3](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294605) Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
+- Regulation 13A: inserted, on 1 December 2004, by [regulation 3](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294605) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 
 </details>
 
@@ -394,10 +404,10 @@ For the purposes of section [21(1)(a)](https://github.com/joshmcarthur/nz-legisl
 
 #### 14 Inward report of craft
 
-The time within which an inward report must be delivered under section [26(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is—
+The time within which an inward report must be delivered under [section 26(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is—
 
-- (a) In the case of a ship, within 24 hours of arriving at a Customs place; and
-- (b) In the case of an aircraft, within 1 hour of arriving at a Customs place.
+- (a) in the case of a ship, within 24 hours of arriving at a Customs place; and
+- (b) in the case of an aircraft, within 1 hour of arriving at a Customs place.
 
 <a id="DLM220080"></a>
 
@@ -405,10 +415,10 @@ The time within which an inward report must be delivered under section [26(2)(a)
 
 A person who has arrived in New Zealand on a craft—
 
-- (a) That has returned to New Zealand after a journey that did not extend beyond the exclusive economic zone; and
-- (b) That did not meet during that journey with any other craft or persons entering the exclusive economic zone from a point outside New Zealand—
+- (a) that has returned to New Zealand after a journey that did not extend beyond the exclusive economic zone; and
+- (b) that did not meet during that journey with any other craft or persons entering the exclusive economic zone from a point outside New Zealand—
 
-is exempted from the requirements of subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of section 28 of the Act, and section [29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+is exempted from the requirements of subsections (1) and (3) of section 28 of the Act, and [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 <a id="DLM220081"></a>
 
@@ -416,29 +426,29 @@ is exempted from the requirements of subsections [(1)](https://github.com/joshmc
 
 Any craft that is to depart from New Zealand on a journey—
 
-- (a) That is not intended to extend beyond the exclusive economic zone; and
-- (b) That is not intended to include a meeting with any craft or persons entering the exclusive economic zone from a point outside New Zealand—
+- (a) that is not intended to extend beyond the exclusive economic zone; and
+- (b) that is not intended to include a meeting with any craft or persons entering the exclusive economic zone from a point outside New Zealand—
 
-is exempt from the requirements of sections [33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+is exempt from the requirements of [sections 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 <a id="DLM220082"></a>
 
 #### 17 Exemption from requirement to depart from Customs place and present outgoing baggage
 
-Any person who is on, or about to embark onto, a craft described in regulation [16](#DLM220081) of these regulations is exempt from the requirements of sections [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+Any person who is on, or about to embark onto, a craft described in [regulation 16](#DLM220081) of these regulations is exempt from the requirements of [sections 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 <a id="DLM220083"></a>
 
 #### 17A Delivery time of outward report of craft
 
-An outward report must be delivered to the Customs under section [34(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act,—
+An outward report must be delivered to the Customs under [section 34(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act,—
 
 - (a) in the case of a ship or boat, not less than 4 hours before the intended time of departure of the craft to which it relates; and
 - (b) in the case of an aircraft, not less than 30 minutes before the intended time of departure of the craft to which it relates.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17A was inserted, as from 1 December 2004, by regulation [5](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295687) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 17A: inserted, on 1 December 2004, by [regulation 5](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295687) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -454,22 +464,22 @@ All classes of goods for use or for consumption on board a craft, whether brough
 
 The conditions under which stores may be shipped free of duty, or under drawback of duty, are as follows:
 
-- (a) The stores shall be, in the opinion of the Chief Executive, appropriate in amount for the service of the craft, or for the use or consumption of passengers and crew on that craft; and
-- (b) The permission of the Chief Executive to ship such stores shall first be obtained by the person in charge of or the owner of the craft, or the agent thereof, and
-- (c) The stores shall be entered for export; and
-- (d) A receipt for all stores for craft received on board a craft shall be given by or on behalf of the person in charge of the craft, who shall, on demand, satisfy the Customs that specified stores have actually been shipped, or fitted into the craft; and
-- (e) The stores shall be shipped—
-  - (i) On craft about to depart (directly or otherwise) for any country outside New Zealand, or subject to the approval of the Chief Executive in each case, for any of the following places:
-    - (A) The Antipodes Islands:
-    - (B) The Auckland Islands:
-    - (C) The Bounty Islands:
+- (a) the stores shall be, in the opinion of the Chief Executive, appropriate in amount for the service of the craft, or for the use or consumption of passengers and crew on that craft; and
+- (b) the permission of the Chief Executive to ship such stores shall first be obtained by the person in charge of or the owner of the craft, or the agent thereof, and
+- (c) the stores shall be entered for export; and
+- (d) a receipt for all stores for craft received on board a craft shall be given by or on behalf of the person in charge of the craft, who shall, on demand, satisfy the Customs that specified stores have actually been shipped, or fitted into the craft; and
+- (e) the stores shall be shipped—
+  - (i) on craft about to depart (directly or otherwise) for any country outside New Zealand, or subject to the approval of the Chief Executive in each case, for any of the following places:
+    - (A) the Antipodes Islands:
+    - (B) the Auckland Islands:
+    - (C) the Bounty Islands:
     - (D) Campbell Island:
-    - (E) The Kermadec Islands:
+    - (E) the Kermadec Islands:
     - (F) Antarctica; or
-  - (ii) On the following craft, or classes of craft, departing from and returning to any port in New Zealand without going to any country outside New Zealand, namely—
-    - (A) Warships:
-    - (B) Seagoing vessels, not being warships, engaged solely under naval control in operations as may be approved by the Chief Executive:
-    - (C) Fishing vessels, as may be approved by the Chief Executive.
+  - (ii) on the following craft, or classes of craft, departing from and returning to any port in New Zealand without going to any country outside New Zealand, namely—
+    - (A) warships:
+    - (B) seagoing vessels, not being warships, engaged solely under naval control in operations as may be approved by the Chief Executive:
+    - (C) fishing vessels, as may be approved by the Chief Executive.
 
 <a id="DLM220087"></a>
 
@@ -477,10 +487,10 @@ The conditions under which stores may be shipped free of duty, or under drawback
 
 (1) The conditions under which stores are subject to duty are as follows:
 
-- (a) Where goods are entered as stores in accordance with regulation [19](#DLM220086) of these regulations, but are not shipped on the designated craft or where no evidence of such shipment is produced to the satisfaction of the Chief Executive; or
-- (b) Where stores, whether imported or shipped in New Zealand, are used or consumed in excess of the quantity approved by the Chief Executive for use on the craft while in New Zealand.
+- (a) where goods are entered as stores in accordance with [regulation 19](#DLM220086) of these regulations, but are not shipped on the designated craft or where no evidence of such shipment is produced to the satisfaction of the Chief Executive; or
+- (b) where stores, whether imported or shipped in New Zealand, are used or consumed in excess of the quantity approved by the Chief Executive for use on the craft while in New Zealand.
 
-(2) Stores described in subclause [(1)](#DLM220087) of this regulation shall be entered for home consumption and duty paid accordingly.
+(2) Stores described in subclause (1) of this regulation shall be entered for home consumption and duty paid accordingly.
 
 <a id="DLM220088"></a>
 
@@ -488,7 +498,7 @@ The conditions under which stores may be shipped free of duty, or under drawback
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (comprising regulations 20A and 20B) was inserted, as from 1 December 2004, by regulation [6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Part 3A (comprising regulations 20A and 20B): inserted, on 1 December 2004, by [regulation 6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -496,7 +506,7 @@ The conditions under which stores may be shipped free of duty, or under drawback
 
 #### 20A Access to information on border-crossing craft and border-crossing persons
 
-A person who is required to give the Customs access to information under section [38D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or section [38E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must provide the Customs with electronic access to the required information in a way that—
+A person who is required to give the Customs access to information under [section 38D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [section 38E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must provide the Customs with electronic access to the required information in a way that—
 
 - (a) enables the Customs to access the information from within New Zealand without the need to make an inter-national connection; and
 - (b) allows for a physical connection—
@@ -505,7 +515,7 @@ A person who is required to give the Customs access to information under section
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (comprising regulations 20A and 20B) was inserted, as from 1 December 2004, by regulation [6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Part 3A (comprising regulations 20A and 20B): inserted, on 1 December 2004, by [regulation 6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -513,7 +523,7 @@ A person who is required to give the Customs access to information under section
 
 #### 20B Access to business records
 
-A person to whom section [95A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must give the Customs electronic access to the records that he or she is required to keep under section [95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, in a way that—
+A person to whom [section 95A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must give the Customs electronic access to the records that he or she is required to keep under [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, in a way that—
 
 - (a) enables the Customs to access the information from within New Zealand without the need to make an international connection; and
 - (b) allows for a physical connection—
@@ -522,7 +532,7 @@ A person to whom section [95A](https://github.com/joshmcarthur/nz-legislation/bl
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (comprising regulations 20A and 20B) was inserted, as from 1 December 2004, by regulation [6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Part 3A (comprising regulations 20A and 20B): inserted, on 1 December 2004, by [regulation 6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -536,39 +546,39 @@ A person to whom section [95A](https://github.com/joshmcarthur/nz-legislation/bl
 
 The time within which entry of goods to which section [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be made is—
 
-- (a) In the case of goods imported by sea, not more than 5 days before the date on which the goods are to be imported but within 20 working days after the date of importation of the goods:
-- (b) In the case of goods imported by air, not more than 1 day before the date on which the goods are to be imported but within 20 working days after the date of importation of the goods:
-- (c) In the case of goods removed for home consumption from a Customs controlled area licensed for the purpose described in regulation [6(b)](#DLM220047) of these regulations, within 15 working days from the end of the month in which the goods were removed from the Customs controlled area:
-- (d) In the case of goods entered by way of an Import Entry for Transportation in New Zealand or for Removal for Export as prescribed by the Chief Executive in rules made under section [288(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act where a further entry is required by those rules, within 20 working days after the date on which the first entry was made in respect of those goods.
+- (a) in the case of goods imported by sea, not more than 5 days before the date on which the goods are to be imported but within 20 working days after the date of importation of the goods:
+- (b) in the case of goods imported by air, not more than 1 day before the date on which the goods are to be imported but within 20 working days after the date of importation of the goods:
+- (c) in the case of goods removed for home consumption from a Customs controlled area licensed for the purpose described in [regulation 6(b)](#DLM220047) of these regulations, within 15 working days from the end of the month in which the goods were removed from the Customs controlled area:
+- (d) in the case of goods entered by way of an Import Entry for Transportation in New Zealand or for Removal for Export as prescribed by the Chief Executive in rules made under [section 288(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act where a further entry is required by those rules, within 20 working days after the date on which the first entry was made in respect of those goods.
 
 <a id="DLM220096"></a>
 
 #### 22 Period for claiming imported goods
 
-The period within which imported goods must be claimed for the purposes of section [39(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is 3 months after the date of their importation.
+The period within which imported goods must be claimed for the purposes of [section 39(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is 3 months after the date of their importation.
 
 <a id="DLM220097"></a>
 
 #### 23 When entry of imported goods deemed to be made
 
-An entry of goods to which section [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies is deemed to have been made for the purposes of the Act,—
+An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies is deemed to have been made for the purposes of the Act,—
 
-- (a) In the case of an entry made by means of an electronic message, on the date and at the time that the Customs computerised entry processing system generates a lodgement number in respect of the receipt of that message; and
-- (b) In any other case, when the entry has been received by the Customs.
+- (a) in the case of an entry made by means of an electronic message, on the date and at the time that the Customs computerised entry processing system generates a lodgement number in respect of the receipt of that message; and
+- (b) in any other case, when the entry has been received by the Customs.
 
 <a id="DLM220098"></a>
 
 #### 24 Passing of entry of imported goods
 
-An entry of goods to which section [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies is deemed to have been passed in accordance with the Act,—
+An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies is deemed to have been passed in accordance with the Act,—
 
-- (a) In the case of an entry for home consumption, when the Customs computerised entry processing system debits the importer's deferred payment account, or raises a cash account in respect of the duty payable; and
-- (b) In the case of an entry of goods deemed to have been made in accordance with regulation [26](#DLM220504) of these regulations, when entry is deemed to have been made according to that regulation; and
+- (a) in the case of an entry for home consumption, when the Customs computerised entry processing system debits the importer's deferred payment account, or raises a cash account in respect of the duty payable; and
+- (b) in the case of an entry of goods deemed to have been made in accordance with regulation [26](#DLM220504) of these regulations, when entry is deemed to have been made according to that regulation; and
 - (c) in any other case, when a delivery order message is generated by the Customs.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) was substituted, as from 1 December 2004, by regulation [7](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295693) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Paragraph (c): substituted, on 1 December 2004, by [regulation 7](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295693) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -578,21 +588,21 @@ An entry of goods to which section [39(1)](https://github.com/joshmcarthur/nz-le
 
 (1) The following persons must pay an import entry transaction fee of $24.75:
 
-- (a) every person who makes an import entry under section [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in relation to goods on which the total duty payable is $50 or more:
-- (b) every person who lodges a document under regulation [25(i)(iii)](#DLM220503) in relation to goods on which the total duty payable is $50 or more:
-- (c) every person who lodges a document that the Chief Executive requires under regulation [26(2)](#DLM220504) in relation to goods imported on the same craft for a single importer on which the total duty payable is $50 or more.
+- (a) every person who makes an import entry under [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in relation to goods on which the total duty payable is $50 or more:
+- (b) every person who lodges a document under [regulation 25(i)(iii)](#DLM220503) in relation to goods on which the total duty payable is $50 or more:
+- (c) every person who lodges a document that the Chief Executive requires under [regulation 26(2)](#DLM220504) in relation to goods imported on the same craft for a single importer on which the total duty payable is $50 or more.
 
 (2) The import entry transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the importation of goods:
 
-- (a) processing the information contained in an import entry or document described in subclause [(1)](#DLM220500):
-- (b) identifying and assessing the nature of any risk associated with, or arising from, the goods to which an import entry or document described in subclause [(1)](#DLM220500) relates:
-- (c) inspecting consignments identified under paragraph [(b)](#DLM220500) as giving rise to risk.
+- (a) processing the information contained in an import entry or document described in subclause (1):
+- (b) identifying and assessing the nature of any risk associated with, or arising from, the goods to which an import entry or document described in subclause (1) relates:
+- (c) inspecting consignments identified under paragraph (b) as giving rise to risk.
 
-(3) The import entry transaction fee is payable with the duty payable on the goods in relation to which the import entry or the document described in subclause [(1)](#DLM220500) is made or lodged.
+(3) The import entry transaction fee is payable with the duty payable on the goods in relation to which the import entry or the document described in subclause (1) is made or lodged.
 
-(4) Despite subclause [(1)](#DLM220500), an import entry transaction fee is not payable if the import entry or document described in subclause [(1)](#DLM220500) relates only to—
+(4) Despite subclause (1), an import entry transaction fee is not payable if the import entry or document described in subclause (1) relates only to—
 
-- (a) goods that the Chief Executive is satisfied, under section [116(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, have been temporarily imported; or
+- (a) goods that the Chief Executive is satisfied, under [section 116(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, have been temporarily imported; or
 - (b) goods conveyed, removed, or transhipped for export; or
 - (c) goods subject to the control of the Customs that are to be transported from 1 Customs controlled area to another Customs controlled area for future Customs clearance; or
 - (d) goods in relation to which an entry has already been made and the duty paid because an entry was made in respect of those goods when an earlier consignment was found to be short packed, short shipped, or short landed; or
@@ -603,16 +613,16 @@ An entry of goods to which section [39(1)](https://github.com/joshmcarthur/nz-le
 
 (5) An import entry transaction fee is not payable, or if already paid must be refunded, if—
 
-- (a) the import entry to which it relates is cancelled under section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
-- (b) the document described in subclause [(1)](#DLM220500) to which it relates is withdrawn or cancelled with the permission of a Customs officer.
+- (a) the import entry to which it relates is cancelled under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
+- (b) the document described in subclause (1) to which it relates is withdrawn or cancelled with the permission of a Customs officer.
 
 (6) The import entry transaction fee is inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 24A was substituted, as from 1 December 2004, by regulation [4](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294608) Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
+- Regulation 24A: substituted, on 1 December 2004, by [regulation 4](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294608) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 24A(1): amended, on 1 July 2008, by [regulation 4](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057207) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
-- Regulation 24A was inserted, as from 1 December 2002, by regulation [3](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166762) Customs and Excise Amendment Regulations 2002 (SR 2002/356).
+- Regulation 24A: inserted, on 1 December 2002, by [regulation 3](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166762) of the Customs and Excise Amendment Regulations 2002 (SR 2002/356).
 
 </details>
 
@@ -620,47 +630,47 @@ An entry of goods to which section [39(1)](https://github.com/joshmcarthur/nz-le
 
 #### 25 Certain imported goods exempt from entry
 
-The following goods or classes of goods are exempt from the requirements of section [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+The following goods or classes of goods are exempt from the requirements of [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
 
-- (a) Any goods not unloaded in New Zealand that are destined for a point outside New Zealand:
-- (b) Any craft, not being owned or registered in New Zealand, that arrives in New Zealand from a foreign port or airport as part of an international voyage and—
-  - (i) During that voyage travels to one or more Customs places within New Zealand for a period no longer than 6 months before departing for a foreign port or airport; and
-  - (ii) Is engaged in the movement of cargo between Customs places in New Zealand:
-- (c) Any craft that arrives solely for repair during the course of an international voyage:
-- (d) A military craft forming part of the armed services of any foreign country:
-- (e) Any New Zealand owned or registered craft, not being imported as cargo, that has previously been entered for home consumption:
-- (f) Any craft built in New Zealand, not being imported as cargo, that has not previously been entered for export:
-- (g) Any stores to which regulation [18](#DLM220085) of these regulations applies on the condition that they are declared on a stores list and on a further condition that the stores are kept in a secure area to the satisfaction of the Chief Executive:
-- (h) The following goods subject to the condition that the importer enters into and complies with such convenants as may be required by the Chief Executive:
-  - (i) Any bulk cargo containers and accessories therefor, including clip-on refrigerator units:
-  - (ii) Any pallet that has a value of less than $100 and is imported laden; provided that the Chief Executive is satisfied that the pallet has not been imported for sale or re-use in New Zealand:
-  - (iii) Any pallet that has a value of less than $100 and is imported unladen and any pallet (whether imported laden or unladen) that has a value of $100 or more being in either case a pallet that is imported temporarily and in respect of which a permit under section [47(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act has been granted:
-  - (iv) Any wagons, trolleys, and wheeled pallets especially designed for the handling of bulk cargo containers:
-  - (v) Any lighters imported temporarily for the purpose of facilitating the loading and unloading of cargo:
-  - (vi) Any spools, bobbins, and similar articles that are used to convey or transport imported goods, and that are to be returned to the supplier of those goods:
-- (i) Any postal articles, on the condition that—
-  - (i) The goods have been imported by a person other than in the course of a business activity carried on by that person; and
-  - (ii) The goods are not subject to a licence or permit under any Act; and
-  - (iii) The importer complies with any requirement of the Chief Executive for the lodgement of any document (not being an entry) in respect of those goods.
+- (a) any goods not unloaded in New Zealand that are destined for a point outside New Zealand:
+- (b) any craft, not being owned or registered in New Zealand, that arrives in New Zealand from a foreign port or airport as part of an international voyage and—
+  - (i) during that voyage travels to one or more Customs places within New Zealand for a period no longer than 6 months before departing for a foreign port or airport; and
+  - (ii) is engaged in the movement of cargo between Customs places in New Zealand:
+- (c) any craft that arrives solely for repair during the course of an international voyage:
+- (d) a military craft forming part of the armed services of any foreign country:
+- (e) any New Zealand owned or registered craft, not being imported as cargo, that has previously been entered for home consumption:
+- (f) any craft built in New Zealand, not being imported as cargo, that has not previously been entered for export:
+- (g) any stores to which [regulation 18](#DLM220085) of these regulations applies on the condition that they are declared on a stores list and on a further condition that the stores are kept in a secure area to the satisfaction of the Chief Executive:
+- (h) the following goods subject to the condition that the importer enters into and complies with such convenants as may be required by the Chief Executive:
+  - (i) any bulk cargo containers and accessories therefor, including clip-on refrigerator units:
+  - (ii) any pallet that has a value of less than $100 and is imported laden; provided that the Chief Executive is satisfied that the pallet has not been imported for sale or re-use in New Zealand:
+  - (iii) any pallet that has a value of less than $100 and is imported unladen and any pallet (whether imported laden or unladen) that has a value of $100 or more being in either case a pallet that is imported temporarily and in respect of which a permit under [section 47(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act has been granted:
+  - (iv) any wagons, trolleys, and wheeled pallets especially designed for the handling of bulk cargo containers:
+  - (v) any lighters imported temporarily for the purpose of facilitating the loading and unloading of cargo:
+  - (vi) any spools, bobbins, and similar articles that are used to convey or transport imported goods, and that are to be returned to the supplier of those goods:
+- (i) any postal articles, on the condition that—
+  - (i) the goods have been imported by a person other than in the course of a business activity carried on by that person; and
+  - (ii) the goods are not subject to a licence or permit under any Act; and
+  - (iii) the importer complies with any requirement of the Chief Executive for the lodgement of any document (not being an entry) in respect of those goods.
 
 <a id="DLM220504"></a>
 
 #### 26 Certain goods deemed to be entered
 
-(1) The following goods or classes of goods shall be deemed to have been entered under section [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+(1) The following goods or classes of goods shall be deemed to have been entered under [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
 
-- (a) Goods that are temporarily imported into New Zealand under the authority of a Carnet de passages en douane for temporary admission issued pursuant to the Customs Convention on the ATA carnet for temporary admission, on presentation of the carnet:
-- (b) Goods being the personal baggage or household or other effects belonging to and accompanying passengers, or crew, in any craft, and not being motor vehicles or craft of any kind and not being dutiable goods imported for the purpose of sale, exchange, or as trade samples but including any such goods that are not required to be declared on any of forms [3](#DLM221623), [3A](#DLM221627), [4](#DLM221631), [4A](#DLM221634), [5](#DLM221637), [5A](#DLM221640), [6](#DLM221643), or [7](#DLM221646), when—
-  - (i) A declaration in either form [3](#DLM221623), [3A](#DLM221627), [4](#DLM221631), [4A](#DLM221634), [5](#DLM221637), [5A](#DLM221640), [6](#DLM221643), or [7](#DLM221646), as appropriate, is presented to a Customs officer; or
-  - (ii) The goods are lawfully removed from a Customs controlled area:
-- (c) Goods the total value of which is less than $1,000 where those goods are the only goods imported by the importer in any one craft or, in the case of postal articles, in any one mail when application is made by the importer for their delivery.
+- (a) goods that are temporarily imported into New Zealand under the authority of a Carnet de passages en douane for temporary admission issued pursuant to the Customs Convention on the ATA carnet for temporary admission, on presentation of the carnet:
+- (b) goods being the personal baggage or household or other effects belonging to and accompanying passengers, or crew, in any craft, and not being motor vehicles or craft of any kind and not being dutiable goods imported for the purpose of sale, exchange, or as trade samples but including any such goods that are not required to be declared on any of forms 3, 3A, 4, 4A, 5, 5A, 6, or 7, when—
+  - (i) a declaration in either form 3, 3A, 4, 4A, 5, 5A, 6, or 7, as appropriate, is presented to a Customs officer; or
+  - (ii) the goods are lawfully removed from a Customs controlled area:
+- (c) goods the total value of which is less than $1,000 where those goods are the only goods imported by the importer in any one craft or, in the case of postal articles, in any one mail when application is made by the importer for their delivery.
 
-(2) Notwithstanding paragraph [(c)](#DLM220504) of subclause (1) of this regulation, where the Chief Executive requires any document to be lodged with the Customs in respect of any goods referred to in that paragraph [(c)](#DLM220504), the goods will not be deemed to be entered until the document has been lodged and accepted by the Chief Executive.
+(2) Notwithstanding paragraph (c) of subclause (1) of this regulation, where the Chief Executive requires any document to be lodged with the Customs in respect of any goods referred to in that paragraph (c), the goods will not be deemed to be entered until the document has been lodged and accepted by the Chief Executive.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b) was amended, as from 1 August 1999, by regulation [2](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289221) Customs and Excise Amendment Regulations 1999 by inserting, after the expression “forms 3,”, the expression “3A,”, and by inserting, after the expression “form 3,”, the expression “3A,”.
-- Subclause (1)(b) was amended, as from 3 February 2003, by regulation [4](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180076) Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420) by substituting the expression “4, 4A, 5, 5A” for the expression “4, 5” in both places in which it appears.
+- Subclause (1)(b): amended, on 1 August 1999, by [regulation 2](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289221) of the Customs and Excise Amendment Regulations 1999 .
+- Subclause (1)(b): amended, on 3 February 2003, by [regulation 4](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180076) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
 
 </details>
 
@@ -668,19 +678,19 @@ The following goods or classes of goods are exempt from the requirements of sect
 
 #### 27 Manner of specifying volume of alcohol
 
-Where, in respect of an entry required by section [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the volume of the alcohol in any beverage is required to be shown, the person making the entry shall specify the volume of alcohol in accordance with the alcohol strength stated by the manufacturer in the invoice, or on the label of the product concerned.
+Where, in respect of an entry required by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the volume of the alcohol in any beverage is required to be shown, the person making the entry shall specify the volume of alcohol in accordance with the alcohol strength stated by the manufacturer in the invoice, or on the label of the product concerned.
 
 <a id="DLM220508"></a>
 
 #### 28 When entry of goods for export to be made
 
-The time within which entry of goods to which section [49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be made is not less than 48 hours before the goods are shipped for export.
+The time within which entry of goods to which [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be made is not less than 48 hours before the goods are shipped for export.
 
 <a id="DLM220509"></a>
 
 #### 28A Export entry transaction fee
 
-(1) Every person who makes an export entry under section [49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must,—
+(1) Every person who makes an export entry under [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must,—
 
 - (a) if the entry relates to goods being entered for export under a Customs-approved secure exports scheme, pay an export entry transaction fee of $10; or
 - (b) in any other case, pay an export entry transaction fee of $14.25.
@@ -689,22 +699,22 @@ The time within which entry of goods to which section [49(1)](https://github.com
 
 - (a) processing the information contained in an export entry:
 - (b) identifying and assessing the nature of any risk associated with, or arising from, the goods to which an export entry relates:
-- (c) inspecting consignments identified under paragraph [(b)](#DLM220509) as giving rise to risk.
+- (c) inspecting consignments identified under paragraph (b) as giving rise to risk.
 
 (3) The export entry transaction fee is payable no later than the following date:
 
-- (a) if, on the last day of the month in which an export entry is made (**month A**) the person required by subclause [(1)](#DLM220509) to pay an export entry transaction fee has incurred a total of $50 or more in export entry transaction fees, inward cargo transaction fees, and outward cargo transaction fees, the 20th day of the month following month A:
-- (b) if, on the last day of month A the person required by subclause [(1)](#DLM220509) to pay an export entry transaction fee has incurred a total of less than $50 in export entry transaction fees, inward cargo transaction fees, and outward cargo transaction fees, the earlier of the 2 following dates:
+- (a) if, on the last day of the month in which an export entry is made (**month A**) the person required by subclause (1) to pay an export entry transaction fee has incurred a total of $50 or more in export entry transaction fees, inward cargo transaction fees, and outward cargo transaction fees, the 20th day of the month following month A:
+- (b) if, on the last day of month A the person required by subclause (1) to pay an export entry transaction fee has incurred a total of less than $50 in export entry transaction fees, inward cargo transaction fees, and outward cargo transaction fees, the earlier of the 2 following dates:
   - (i) the 20th day of the month following the month in which the total of export entry transaction fees, inward cargo transaction fees, and outward cargo transaction fees incurred by the person becomes $50 or more:
   - (ii) the 20th day of the third month following month A.
 
-(4) An export entry transaction fee is not payable, or if already paid must be refunded, if the export entry to which it relates is cancelled under section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+(4) An export entry transaction fee is not payable, or if already paid must be refunded, if the export entry to which it relates is cancelled under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 (5) The export entry transaction fee is inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28A was inserted, as from 1 December 2004, by regulation [5](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294610) Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
+- Regulation 28A: inserted, on 1 December 2004, by [regulation 5](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294610) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 28A(1)(a): amended, on 1 July 2008, by [regulation 5(1)](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057208) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
 - Regulation 28A(1)(b): amended, on 1 July 2008, by [regulation 5(2)](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057208) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
 
@@ -714,11 +724,11 @@ The time within which entry of goods to which section [49(1)](https://github.com
 
 #### 28B Passing of entry of goods for export
 
-An entry of goods for export under section [49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is deemed to have been passed for the purposes of the Act when a delivery order message is generated by the Customs in respect of that entry.
+An entry of goods for export under [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is deemed to have been passed for the purposes of the Act when a delivery order message is generated by the Customs in respect of that entry.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28B was inserted, as from 1 December 2004, by regulation [8](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295694) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 28B: inserted, on 1 December 2004, by [regulation 8](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295694) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -726,28 +736,28 @@ An entry of goods for export under section [49(1)](https://github.com/joshmcarth
 
 #### 29 Goods for export exempt from entry
 
-(1) The following goods or classes of goods are exempt from the requirements of section [49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+(1) The following goods or classes of goods are exempt from the requirements of [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
 
-- (a) Bona fide gifts to persons resident outside New Zealand:
-- (b) Trade samples supplied without charge to persons resident outside New Zealand:
-- (c) Passenger's baggage and effects except—
-  - (i) Goods sold from a Customs controlled area licensed for the purpose described in section [10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, or in regulation [6(b)](#DLM220047) of these regulations; or
-  - (ii) Goods subject to a claim for a drawback of duty:
-- (d) Goods exported by diplomatic missions:
-- (e) Film and video tape exported for use overseas and return to New Zealand:
-- (f) Commercial documents and newspapers:
-- (g) Ships and aircraft leaving New Zealand under their own power, other than those departing for sale overseas:
-- (h) Goods sent by parcel post for repair and return:
-- (i) Goods of a type normally used for commercial or business purposes, such as laptops (including palmtop and notebook) computers and peripheral equipment (eg, portable printers), portable typewriters, cellular telephones, video and other photographic equipment carried by a passenger leaving New Zealand:
-- (j) Any goods having an FOB value not exceeding $1,000 and not being—
-  - (i) Goods sold from a Customs controlled area licensed for the purpose described in section [10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, or in regulation [6(b)](#DLM220047) of these regulations; or
-  - (ii) Goods subject to a claim for a drawback of duty.
+- (a) bona fide gifts to persons resident outside New Zealand:
+- (b) trade samples supplied without charge to persons resident outside New Zealand:
+- (c) passenger's baggage and effects except—
+  - (i) goods sold from a Customs controlled area licensed for the purpose described in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, or in [regulation 6(b)](#DLM220047) of these regulations; or
+  - (ii) goods subject to a claim for a drawback of duty:
+- (d) goods exported by diplomatic missions:
+- (e) film and video tape exported for use overseas and return to New Zealand:
+- (f) commercial documents and newspapers:
+- (g) ships and aircraft leaving New Zealand under their own power, other than those departing for sale overseas:
+- (h) goods sent by parcel post for repair and return:
+- (i) goods of a type normally used for commercial or business purposes, such as laptops (including palmtop and notebook) computers and peripheral equipment (eg, portable printers), portable typewriters, cellular telephones, video and other photographic equipment carried by a passenger leaving New Zealand:
+- (j) any goods having an FOB value not exceeding $1,000 and not being—
+  - (i) goods sold from a Customs controlled area licensed for the purpose described in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, or in [regulation 6(b)](#DLM220047) of these regulations; or
+  - (ii) goods subject to a claim for a drawback of duty.
 
-(2) Any goods to which subclause [(1)](#DLM220514) of this regulation applies shall be deemed to have been entered when the bill of lading or air consignment note or air waybill, as the case may be, is presented to a Customs officer, or accepted for posting by New Zealand Post Limited.
+(2) Any goods to which subclause (1) of this regulation applies shall be deemed to have been entered when the bill of lading or air consignment note or air waybill, as the case may be, is presented to a Customs officer, or accepted for posting by New Zealand Post Limited.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was amended, as from 1 December 2004, by regulation [9](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295696) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379) by substituting the word “entered” for the word “exported”.
+- Subclause (2): amended, on 1 December 2004, by [regulation 9](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295696) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -755,30 +765,30 @@ An entry of goods for export under section [49(1)](https://github.com/joshmcarth
 
 #### 29A Outward cargo transaction fee
 
-(1) Every person who delivers a document of the kind referred to in subclause [(2)](#DLM220516) to the Customs must pay an outward cargo transaction fee specified in subclause [(3)](#DLM220516).
+(1) Every person who delivers a document of the kind referred to in subclause (2) to the Customs must pay an outward cargo transaction fee specified in subclause (3).
 
 (2) The document is—
 
 - (a) a document that—
-  - (i) the Chief Executive requires to support an out-ward report under section [34(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; and
+  - (i) the Chief Executive requires to support an out-ward report under [section 34(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; and
   - (ii) relates to cargo on the craft in respect of which the outward report is made; or
-- (b) a document of the kind referred to in regulation [29(2)](#DLM220514) that is presented to a Customs officer for the purpose of obtaining permission for the goods described in that document to be loaded for export.
+- (b) a document of the kind referred to in [regulation 29(2)](#DLM220514) that is presented to a Customs officer for the purpose of obtaining permission for the goods described in that document to be loaded for export.
 
 (3) The outward cargo transaction fee is,—
 
-- (a) if a document described in subclause [(2)](#DLM220516) relates to cargo carried on a ship or boat, $22.50; or
-- (b) if a document described in subclause [(2)](#DLM220516) relates to cargo carried on an aircraft, $7.50.
+- (a) if a document described in subclause (2) relates to cargo carried on a ship or boat, $22.50; or
+- (b) if a document described in subclause (2) relates to cargo carried on an aircraft, $7.50.
 
 (4) The outward cargo transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the exportation of goods:
 
-- (a) processing the information contained in a document described in subclause [(2)](#DLM220516):
-- (b) identifying and assessing the nature of any risk associated with, or arising from, the cargo to which a document described in subclause [(2)](#DLM220516) relates:
-- (c) inspecting consignments identified under paragraph [(b)](#DLM220516) as giving rise to risk.
+- (a) processing the information contained in a document described in subclause (2):
+- (b) identifying and assessing the nature of any risk associated with, or arising from, the cargo to which a document described in subclause (2) relates:
+- (c) inspecting consignments identified under paragraph (b) as giving rise to risk.
 
 (5) The outward cargo transaction fee is payable no later than the following date:
 
-- (a) if, on the last day of the month in which a document described in subclause [(2)](#DLM220516) is delivered to the Customs (**month A**) the person required by subclause [(1)](#DLM220516) to pay an outward cargo transaction fee has incurred a total of $50 or more in outward cargo transaction fees, inward cargo transaction fees, and export entry transaction fees, the 20th day of the month following month A:
-- (b) if, on the last day of month A the person required by subclause [(1)](#DLM220516) to pay an outward transaction fee has incurred a total of less than $50 in outward cargo transaction fees, inward cargo transaction fees, and export entry transaction fees, the earlier of the 2 following dates:
+- (a) if, on the last day of the month in which a document described in subclause (2) is delivered to the Customs (**month A**) the person required by subclause (1) to pay an outward cargo transaction fee has incurred a total of $50 or more in outward cargo transaction fees, inward cargo transaction fees, and export entry transaction fees, the 20th day of the month following month A:
+- (b) if, on the last day of month A the person required by subclause (1) to pay an outward transaction fee has incurred a total of less than $50 in outward cargo transaction fees, inward cargo transaction fees, and export entry transaction fees, the earlier of the 2 following dates:
   - (i) the 20th day of the month following the month in which the total of outward cargo transaction fees, inward cargo transaction fees, and export entry transaction fees incurred by the person becomes $50 or more:
   - (ii) the 20th day of the third month following month A.
 
@@ -788,7 +798,7 @@ An entry of goods for export under section [49(1)](https://github.com/joshmcarth
 
 <details><summary>Amendment history</summary>
 
-- Regulation 29A was inserted, as from 1 December 2004, by regulation [6](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294613) Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
+- Regulation 29A: inserted, on 1 December 2004, by [regulation 6](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294613) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 29A(3)(a): amended, on 1 July 2008, by [regulation 6(1)](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057209) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
 - Regulation 29A(3)(b): amended, on 1 July 2008, by [regulation 6(2)](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057209) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
 
@@ -802,13 +812,13 @@ An entry of goods for export under section [49(1)](https://github.com/joshmcarth
 
 #### 30 Notification of rates of exchange
 
-The determinations of the fair rates of exchange of foreign currency made by the Chief Executive pursuant to section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be notified in a New Zealand Customs Service publication.
+The determinations of the fair rates of exchange of foreign currency made by the Chief Executive pursuant to [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be notified in a New Zealand Customs Service publication.
 
 <a id="DLM220521"></a>
 
 #### 31 Warrant for compulsory acquisition of goods
 
-The warrant for compulsory acquisition of goods under section [63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be in form [8](#DLM221650).
+The warrant for compulsory acquisition of goods under [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be in form 8.
 
 <a id="DLM220522"></a>
 
@@ -820,7 +830,7 @@ The warrant for compulsory acquisition of goods under section [63(2)](https://gi
 
 #### 32 Interpretation
 
-In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,—
+In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,—
 
 **adjusted value**, in relation to any goods, means the value of the goods determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act
 
@@ -859,21 +869,22 @@ In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,�
     - (D) depreciation on buildings:
     - (E) maintenance and repair:
     - (F) rates and taxes:
-    - (G) the cost of leasing of plant and equipment:
-  - (vii) the cost of energy, fuel, water, lighting, lubricants, rags, and other materials and supplies not directly incorporated in goods manufactured in the territory of the exporting party:
-  - (viii) the cost of storing goods at the place or places in which a process, operated by the principal manufacturer in Australia, is performed:
-  - (ix) the cost of royalties or licences in respect of patented machines or processes used in the manufacture of the goods or in respect of the right to manufacture the goods:
-  - (x) the cost of subscriptions to standards institutions, and industry and research associations:
-  - (xi) the cost of the provision of medical care, cleaning services, cleaning materials and equipment, training materials, and safety and protective clothing and equipment:
-  - (xii) the cost of the disposal of non-recyclable waste:
-  - (xiii) the cost of subsidising a cafeteria in the place or places in which a process, operated by the principal manufacturer in Australia, is performed, to the extent not recovered by financial returns:
-  - (xiv) the cost of security in the place or places in which a process, operated by the principal manufacturer in Australia, is performed:
-  - (xv) the cost of computer facilities allocated to the process of manufacture of the goods:
-  - (xvi) the cost of contracting out, within the territories of either or both parties, part of the manufacturing process, including any associated transport or storage costs:
-  - (xvii) the cost of employee transport:
-  - (xviii) the cost of vehicle expenses:
-  - (xix) the cost of any fringe benefits tax or tax of a similar nature:
-  - (xx) the cost of transporting goods in Australia between places in which 1 or more processes are performed by, or on behalf of, the principal manufacturer; and
+    - (G) *\[Revoked\]*
+  - (vii) the cost of leasing of plant and equipment:
+  - (viii) the cost of energy, fuel, water, lighting, lubricants, rags, and other materials and supplies not directly incorporated in goods manufactured in the territory of the exporting party:
+  - (ix) the cost of storing goods at the place or places in which a process, operated by the principal manufacturer in Australia, is performed:
+  - (x) the cost of royalties or licences in respect of patented machines or processes used in the manufacture of the goods or in respect of the right to manufacture the goods:
+  - (xi) the cost of subscriptions to standards institutions, and industry and research associations:
+  - (xii) the cost of the provision of medical care, cleaning services, cleaning materials and equipment, training materials, and safety and protective clothing and equipment:
+  - (xiii) the cost of the disposal of non-recyclable waste:
+  - (xiv) the cost of subsidising a cafeteria in the place or places in which a process, operated by the principal manufacturer in Australia, is performed, to the extent not recovered by financial returns:
+  - (xv) the cost of security in the place or places in which a process, operated by the principal manufacturer in Australia, is performed:
+  - (xvi) the cost of computer facilities allocated to the process of manufacture of the goods:
+  - (xvii) the cost of contracting out, within the territories of either or both parties, part of the manufacturing process, including any associated transport or storage costs:
+  - (xviii) the cost of employee transport:
+  - (xix) the cost of vehicle expenses:
+  - (xx) the cost of any fringe benefits tax or tax of a similar nature:
+  - (xxi) the cost of transporting goods in Australia between places in which 1 or more processes are performed by, or on behalf of, the principal manufacturer; and
 - (c) does not include any of the following costs:
   - (i) any costs or expense relating to the general expense of doing business (including, but not limited to, any cost or expense relating to insurance or to executive, financial, sales, advertising, marketing, accounting, or legal services):
   - (ii) the cost of telephone, mail, or other means of communication:
@@ -940,13 +951,13 @@ In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 **non-originating materials** means materials that are not originating materials
 
-**originating goods** means goods of a class specified in regulation [33(2)](#DLM220579) that meet all applicable criteria specified by regulations [33 to 39C](#DLM220579)
+**originating goods** means goods of a class specified in [regulation 33(2)](#DLM220579) that meet all applicable criteria specified by [regulations 33 to 39C](#DLM220579)
 
 **originating materials** means originating goods or indirect materials
 
 **party** means Australia or New Zealand
 
-**preferential treatment** means the application, under section [7(1)(a)](../../../act/public/1988/155-tariff-act-1988.md#DLM137077) of the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), of the Tariff to goods that are the produce or manufacture of Australia
+**preferential treatment** means the application, under [section 7(1)(a)](../../../act/public/1988/155-tariff-act-1988.md#DLM137077) of the Tariff Act 1988, of the Tariff to goods that are the produce or manufacture of Australia
 
 **principal manufacturer** means the person in the territory of a party who performs, or has had performed on its behalf, the last process of the manufacture of goods
 
@@ -974,17 +985,32 @@ In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,�
 <details><summary>Amendment history</summary>
 
 - Regulation 32 **adjusted value**: substituted, on 13 December 2007, by [regulation 4(1)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
-- Regulation 32 **allowable expenditure** paragraph (b)(xiii): amended, on 13 December 2007, by [regulation 4(2)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(vi)(G): revoked, on 22 October 2009, by [regulation 4(1)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(vii): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(viii): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(ix): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(x): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xi): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xii): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xiii): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xiv): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xv): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xvi): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xvii): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xviii): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xix): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xx): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xxi): inserted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 - Regulation 32 **ANZCERTA**: inserted, on 13 December 2007, by [regulation 4(4)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 32 **Customs Valuation Agreement**: revoked, on 13 December 2007, by [regulation 4(3)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
-- Factory or works: this definition was revoked, as from 15 January 2004, by regulation [3(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Factory or works cost: this definition was revoked, as from 15 January 2004, by regulation [3(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Factory or works cost: this definition was inserted, as from 15 January 2004, by regulation [3(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Manufacturer: this definition was revoked, as from 15 January 2004, by regulation [3(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Materials: this definition was amended, as from 15 January 2004, by regulation [3(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by substituting the words “manufacturing facilities” for the words “the factory or works”.
-- principal manufacturer: this definition was inserted, as from 15 January 2004, by regulation [3(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Qualifying area content: this definition was amended, as from 15 January 2004, by regulation [3(4)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by inserting the word “principal” after the words “by the”.
-- Regulations 32 to 39 were substituted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- **factory or works**: revoked, on 15 January 2004, by [regulation 3(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- **factory or works cost**: revoked, on 15 January 2004, by [regulation 3(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- **factory or works cost**: inserted, on 15 January 2004, by [regulation 3(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- **manufacturer**: revoked, on 15 January 2004, by [regulation 3(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- **materials**: amended, on 15 January 2004, by [regulation 3(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- **principal manufacturer**: inserted, on 15 January 2004, by [regulation 3(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- **qalifying area content**: amended, on 15 January 2004, by [regulation 3(4)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -992,7 +1018,7 @@ In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 #### 33 Originating goods
 
-(1) For the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), goods imported from Australia are taken to be the produce or manufacture of Australia if they fall into 1 or more classes specified in subclause [(2)](#DLM220579).
+(1) For the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), goods imported from Australia are taken to be the produce or manufacture of Australia if they fall into 1 or more classes specified in subclause (2).
 
 (2) The classes of goods are—
 
@@ -1012,12 +1038,12 @@ In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b)(i)(C) was amended, as from 15 January 2004, by regulation [4(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by inserting the words “to be manufactured raw materials” after the expression “1983”.
-- Subclause (1)(b)(ii) and (c)(ii) was amended, as from 15 January 2004, by regulation [4(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by inserting the word “principal” after the words “by the”.
-- Subclause (1)(c)(ii)(A) was substituted, as from 15 January 2004, by regulation [4(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(b)(i)(C): amended, on 15 January 2004, by [regulation 4(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(b)(ii) and (c)(ii): amended, on 15 January 2004, by [regulation 4(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(c)(ii)(A): substituted, on 15 January 2004, by [regulation 4(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
 - Regulation 33(2): substituted, on 13 December 2007, by [regulation 5](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034942) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
-- Subclause (2)(a) was revoked, as from 15 January 2004, by regulation [4(4)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Regulations 32 to 39 were substituted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Subclause (2)(a): revoked, on 15 January 2004, by [regulation 4(4)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1027,7 +1053,7 @@ In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 (1) Goods are not originating goods if, while outside the territories of the parties, they undergo any production or other operation.
 
-(2) Subclause [(1)](#DLM220585) does not apply to operations that consist merely of 1 or more of the following:
+(2) Subclause (1) does not apply to operations that consist merely of 1 or more of the following:
 
 - (a) unloading, reloading, and storing:
 - (b) repacking:
@@ -1036,38 +1062,41 @@ In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 15 January 2004, by regulation [5(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by substituting the words “is, subject to regulation 38,” for the words “shall be”.
-- Subclause (1)(a) was substituted, as from 15 January 2004, by regulation [5(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (1)(b) was amended, as from 15 January 2004, by regulation [5(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by inserting the words “incurred by the principal manufacturer in relation to the production of the goods” after the words “Labour costs”.
-- Subclause (1)(b)(i) was amended, as from 15 January 2004, by regulation [5(4)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by omitting the word “Manufacturing”.
-- Subclause (1)(b)(ii) was amended, as from 15 January 2004, by regulation [5(5)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by omitting the words “factory or works”.
-- Subclause (1)(b)(ii)(H) was amended, as from 15 January 2004, by regulation [5(6)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by omitting the words “within the factory”.
-- Subclause (1)(c) was amended, as from 15 January 2004, by regulation [5(7)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by substituting the words “overhead expenses incurred by the principal manufacturer in relation to the production of the goods” for the words “Factory overhead expenses”.
-- Subclause (1)(c)(ix) was amended, as from 15 January 2004, by regulation [5(8)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by omitting the words “at the factory”.
-- Subclause (1)(c)(xii) was amended, as from 15 January 2004, by regulation [5(9)(a)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by omitting the word “Factory”.
-- Subclause (1)(c)(xii) was amended, as from 15 January 2004, by regulation [5(9)(b)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by omitting the word “factory”.
-- Subclause (1)(c)(xv) was amended, as from 15 January 2004, by regulation [5(10)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by substituting the words “vehicle expenses directly related to the manufacture of the goods” for the words “factory vehicle expenses”.
-- Subclause (1)(d) was amended, as from 15 January 2004, by regulation [5(11)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by substituting the words “incurred by the principal manufacturer in relation to” for the word “of”.
-- Subclause (2)(h) was amended, as from 15 January 2004, by regulation [5(12)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by substituting the words “principal manufacturer's” for the words “Manufacturer's”.
-- Subclause (2)(i) was revoked, as from 15 January 2004, by regulation [5(13)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclauses (3) and (4) were amended, as from 15 January 2004, by regulation [5(14)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by inserting the word “principal” after the words “by the”.
-- Regulations 32 to 39 were substituted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Subclause (1): amended, on 15 January 2004, by [regulation 5(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(a): substituted, on 15 January 2004, by [regulation 5(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(b): amended, on 15 January 2004, by [regulation 5(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(b)(i): amended, on 15 January 2004, by [regulation 5(4)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(b)(ii): amended, on 15 January 2004, by [regulation 5(5)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(b)(ii)(H): amended, on 15 January 2004, by [regulation 5(6)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(c): amended, on 15 January 2004, by [regulation 5(7)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(c)(ix): amended, on 15 January 2004, by [regulation 5(8)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(c)(xii): amended, on 15 January 2004, by [regulation 5(9)(a)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(c)(xii): amended, on 15 January 2004, by [regulation 5(9)(b)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(c)(xv): amended, on 15 January 2004, by [regulation 5(10)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1)(d): amended, on 15 January 2004, by [regulation 5(11)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (2)(h): amended, on 15 January 2004, by [regulation 5(12)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (2)(i): revoked, on 15 January 2004, by [regulation 5(13)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclauses (3) and (4): amended, on 15 January 2004, by [regulation 5(14)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238967) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
 <a id="DLM220702"></a>
 
-#### 35 Goods where value of non-originating materials is 10% or less
+#### 35 Goods where value of non-originating materials that do not satisfy required change in tariff classification is 10% or less
 
-Goods partly produced from non-originating materials are taken to be originating goods, even though they do not satisfy a change in tariff classification required by Schedule [7](#DLM221977), if—
+Goods wholly or partly produced from non-originating materials are taken to be originating goods, even though they do not satisfy a change in tariff classification required by [Schedule 7](#DLM221977), if—
 
-- (a) the value of all non-originating materials used or consumed in the production of the goods does not exceed 10% of the adjusted value of the good; and
-- (b) the goods meet all other applicable criteria of regulations [33 to 39C](#DLM220579).
+- (a) the value of all non-originating materials used or consumed in the production of the goods and that are non-originating materials that do not satisfy a change in tariff classification required by [Schedule 7](#DLM221977) does not exceed 10% of the adjusted value of the goods; and
+- (b) the goods meet all other applicable criteria of [regulations 33 to 39C](#DLM220579).
 
 <details><summary>Amendment history</summary>
 
-- Paragraphs (b) and (c) were amended, as from 15 January 2004, by regulation [6](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238968) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by inserting the word “principal” after the words “by the”.
-- Regulations 32 to 39 were substituted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 35 heading: amended, on 22 October 2009, by [regulation 5(1)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337518) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 35: amended, on 22 October 2009, by [regulation 5(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337518) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 35(a): amended, on 22 October 2009, by [regulation 5(3)(a)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337518) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
+- Regulation 35(a): amended, on 22 October 2009, by [regulation 5(3)(b)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337518) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 
 </details>
 
@@ -1077,39 +1106,52 @@ Goods partly produced from non-originating materials are taken to be originating
 
 (1) In any case where [Schedule 7](#DLM221977) requires the regional value content of specified goods to be calculated by the build-down method, the value of that content is calculated as follows:
 
-![Regional Value Content Formula](232-customs-and-excise-regulations-1996/customsreg36%281%29.jpg)
+|  |  |  |
+| --- | --- | --- |
+| RVC = | AV − VNM | × 100 |
+| AV |  |  |
 
-where—
-
-- (RVC) is the regional value content, expressed as a percentage
-- (AV) is the adjusted value
-- (VNM) is the value of non-originating materials (not including materials that are self-produced) that are acquired and used or consumed by the producer in the production of the goods.
+|  |  |
+| --- | --- |
+| where— |  |
+| RVC | is the regional value content, expressed as a percentage |
+| AV | is the adjusted value |
+| VNM | is the value of non-originating materials (not including materials that are self-produced) that are acquired and used or consumed by the producer in the production of the goods. |
 
 (2) In any case where [Schedule 7](#DLM221977) requires the regional value content of specified goods to be calculated by the build-up method, the value of that content is calculated as follows:
 
-![Regional Value Content Formula](232-customs-and-excise-regulations-1996/customsreg36%282%29.jpg)
+|  |  |  |
+| --- | --- | --- |
+| RVC = | VOM | × 100 |
+| AV |  |  |
 
-where—
+|  |  |
+| --- | --- |
+| where— |  |
+| RVC | is the regional value content, expressed as a percentage |
+| AV | is the adjusted value |
+| VOM | is the value of originating materials that are acquired or self-produced, and used or consumed by the producer in the production of the goods. |
 
-- (RVC) is the regional value content, expressed as a percentage
-- (AV) is the adjusted value
-- (VOM) is the value of originating materials that are acquired or self-produced, and used or consumed by the producer in the production of the goods.
+(3) In any case where Schedule [7](#DLM221977) requires the regional value content of specified goods to be calculated by the factory cost method or for the purposes of calculating the regional value content of goods by that method under [regulation 33(2)(c)](#DLM220579) or (e)(ii), the value of that content is calculated as follows:
 
-(3) In any case where Schedule [7](#DLM221977) requires the regional value content of specified goods to be calculated by the factory cost method or for the purposes of calculating the regional value content of goods by that method under regulation [33(2)(c)](#DLM220579) or [33(2)(f)(ii)](#DLM220579), the value of that content is calculated as follows:
+|  |  |  |
+| --- | --- | --- |
+| RVC = | QE | × 100 |
+| FC |  |  |
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2006_397_bdy_reg.4_reg.36_sreg.3_eqn.29_gph.30_v1.jpg)
-
-where—
-
-- (RVC) is the regional value content, expressed as a percentage
-- (QE) is the qualifying expenditure on the goods
-- (FC) is the factory cost of producing the goods.
+|  |  |
+| --- | --- |
+| where— |  |
+| RVC | is the regional value content, expressed as a percentage |
+| QE | is the qualifying expenditure on the goods |
+| FC | is the factory cost of producing the goods. |
 
 <details><summary>Amendment history</summary>
 
-- Regulations 32 to 39 were substituted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 36(1): substituted, on 13 December 2007, by [regulation 6](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034943) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 36(2): substituted, on 13 December 2007, by [regulation 6](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034943) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
+- Regulation 36(3): amended, on 22 October 2009, by [regulation 6](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337531) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 
 </details>
 
@@ -1125,21 +1167,21 @@ where—
 - (b) the regional value content of those goods would be at least 50% if an unforeseen circumstance had not occurred; and
 - (c) the situation caused by the unforeseen circumstance is unlikely to continue.
 
-(3) When the Chief Executive makes a statement under subclause [(2)](#DLM220713), the following goods are deemed to have a regional value content of at least 50%:
+(3) When the Chief Executive makes a statement under subclause (2), the following goods are deemed to have a regional value content of at least 50%:
 
 - (a) the goods in respect of which the statement was made:
-- (b) any similar goods in a subsequent shipment that are also affected by the unforeseen circumstance described under subclause [(2)(b)](#DLM220713).
+- (b) any similar goods in a subsequent shipment that are also affected by the unforeseen circumstance described under subclause (2)(b).
 
-(4) The Chief Executive may at any time amend or revoke any statement made under subclause [(2)](#DLM220713) to reflect changed circumstances.
+(4) The Chief Executive may at any time amend or revoke any statement made under subclause (2) to reflect changed circumstances.
 
-(5) For the purposes of subclause [(3)](#DLM220713), **similar goods**, in relation to goods in a particular shipment, means goods that—
+(5) For the purposes of subclause (3), **similar goods**, in relation to goods in a particular shipment, means goods that—
 
 - (a) are contained in another shipment that is imported by the same importer from the same manufacturer; and
 - (b) contain the same materials and undergo the same process or processes of manufacture as the goods in the first-mentioned shipment.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 32 to 39 were substituted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1147,7 +1189,7 @@ where—
 
 #### 38 Value of materials
 
-(1) For the purpose of calculating the regional value content of goods in accordance with regulations [33 to 37](#DLM220579) and Schedule [7](#DLM221977), the value of materials used or consumed in the production of the goods is as follows:
+(1) For the purpose of calculating the regional value content of goods in accordance with [regulations 33 to 37](#DLM220579) and [Schedule 7](#DLM221977), the value of materials used or consumed in the production of the goods is as follows:
 
 - (a) for materials that the producer of the goods imports—
   - (i) into Australia, the value of the materials as calculated under the Customs Act 1901 (Australia):
@@ -1155,13 +1197,13 @@ where—
 - (b) for materials acquired in the territory where the goods are produced, the cost of acquisition and the cost of transporting the materials to the producer of the goods if that cost is not included in the cost of acquisition:
 - (c) for materials that are self-produced, the sum of all expenses incurred in the production of the materials, including general expenses, and an amount for profit equivalent to the profit added in the normal course of trade.
 
-(2) The value of originating materials obtained under subclause [(1)](#DLM220716) may be adjusted by adding to that value any of the following items if they have not been included under that subclause:
+(2) The value of originating materials obtained under subclause (1) may be adjusted by adding to that value any of the following items if they have not been included under that subclause:
 
 - (a) the costs of freight, insurance, packing, and all other costs incurred in transporting the materials within or between the territories of the parties to the location of the producer:
 - (b) duties, taxes, and customs brokerage fees on the materials paid in the territory of either or both parties, other than duties and taxes that are waived, refunded, refundable, or otherwise recoverable, including credit against duty or tax paid or payable:
 - (c) the cost of waste and spoilage resulting from the use of the materials in the production of the goods, less the value of renewable scrap or by-products.
 
-(3) The value of non-originating materials obtained under subclause [(1)](#DLM220716) may be adjusted by subtracting from that value any of the following items if they have been included under that subclause:
+(3) The value of non-originating materials obtained under subclause (1) may be adjusted by subtracting from that value any of the following items if they have been included under that subclause:
 
 - (a) the costs of freight, insurance, packing, and all other costs incurred in transporting the materials within or between the territories of the parties to the location of the producer:
 - (b) duties, taxes, and customs brokerage fees on the materials paid in the territory of either or both parties, other than duties and taxes that are waived, refunded, refundable, or otherwise recoverable, including credit against duty or tax paid or payable:
@@ -1171,13 +1213,13 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was substituted, as from 15 January 2004, by regulation [7(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (1): substituted, on 15 January 2004, by [regulation 7(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
 - Regulation 38(1)(a): substituted, on 13 December 2007, by [regulation 7](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034948) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
-- Subclause (2) was amended, as from 15 January 2004, by regulation [7(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by inserting the words “, labour, or overhead” after the word “material” in both places where it appears.
-- Subclause (3) was substituted, as from 15 January 2004, by regulation [7(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
-- Subclause (4) was amended, as from 15 January 2004, by regulation [7(4)(a)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by inserting the word “principal” after the words “cost to the”.
-- Subclause (4) was amended, as from 15 January 2004, by regulation [7(4)(b)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by inserting the words “, labour, or overheads” after the word “materials” in both places where it appears.
-- Regulations 32 to 39 were substituted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Subclause (2): amended, on 15 January 2004, by [regulation 7(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (3): substituted, on 15 January 2004, by [regulation 7(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (4): amended, on 15 January 2004, by [regulation 7(4)(a)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Subclause (4): amended, on 15 January 2004, by [regulation 7(4)(b)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) of the Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1191,11 +1233,11 @@ where—
 - (b) the quantities and value of the accessories, spare parts, or tools are customary for the originating goods; and
 - (c) in any case where the goods are subject to a regional value content requirement, the value of the accessories, spare parts, or tools is taken into account as originating or non-originating materials, as the case may be, in calculating the regional value content of the goods.
 
-(2) Subclause [(1)](#DLM220723) does not apply if the accessories, spare parts, or tools have been added solely for the purpose of artificially raising the regional value content of the goods.
+(2) Subclause (1) does not apply if the accessories, spare parts, or tools have been added solely for the purpose of artificially raising the regional value content of the goods.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 32 to 39 were substituted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulations 32 to 39: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1208,11 +1250,11 @@ where—
 - (a) by physical separation of each of the goods or materials; or
 - (b) through the use of any inventory management method, such as averaging, last in and first out, or first in and first out, as recognised in generally accepted accounting principles.
 
-(2) An inventory management method selected under subclause [(1)(b)](#DLM220725) for particular fungible goods or materials must continue to be used for those fungible goods or materials throughout the fiscal year of the producer that selected the inventory management method.
+(2) An inventory management method selected under subclause (1)(b) for particular fungible goods or materials must continue to be used for those fungible goods or materials throughout the fiscal year of the producer that selected the inventory management method.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 39A to 39G were inserted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1220,15 +1262,15 @@ where—
 
 #### 39B Packaging materials and containers
 
-(1) Packaging materials and containers in which goods are packaged for retail sale, if classified with those goods, are not included in determining whether non-originating materials used or consumed in the production of those goods have undergone the applicable change in tariff classification as set out in Schedule [7](#DLM221977).
+(1) Packaging materials and containers in which goods are packaged for retail sale, if classified with those goods, are not included in determining whether non-originating materials used or consumed in the production of those goods have undergone the applicable change in tariff classification as set out in [Schedule 7](#DLM221977).
 
-(2) If goods described in subclause [(1)](#DLM220727) are subject to a regional value content requirement, the value of the packaging materials and containers used for retail sale are taken into account as originating or non-originating, as the case may be, in calculating the regional value content.
+(2) If goods described in subclause (1) are subject to a regional value content requirement, the value of the packaging materials and containers used for retail sale are taken into account as originating or non-originating, as the case may be, in calculating the regional value content.
 
 (3) Packaging materials and containers for shipment in which goods are packed exclusively for transport are not included in determining the origin of the goods.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 39A to 39G were inserted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 39B(1): amended, on 13 December 2007, by [regulation 8](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034949) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 
 </details>
@@ -1239,11 +1281,12 @@ where—
 
 (1) Indirect materials are deemed originating materials without regard to where they are produced, and their value is determined by their cost recorded in the accounting records of the producer of the goods.
 
-(2) Subclause [(1)](#DLM220729) does not apply if an importer of goods has elected that the origin of the goods be assessed by the method referred to in regulation [33(2)(f)](#DLM220579).
+(2) Subclause (1) does not apply if an importer of goods has elected that the origin of the goods be assessed in accordance with [regulation 33(2)(e)](#DLM220579).
 
 <details><summary>Amendment history</summary>
 
-- Regulations 39A to 39G were inserted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 39C(2): amended, on 22 October 2009, by [regulation 7](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337533) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 
 </details>
 
@@ -1259,7 +1302,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Regulations 39A to 39G were inserted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 39D(2): amended, on 13 December 2007, by [regulation 9](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034950) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 
 </details>
@@ -1280,7 +1323,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Regulations 39A to 39G were inserted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 39E(2): amended, on 13 December 2007, by [regulation 10](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034951) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 
 </details>
@@ -1295,12 +1338,12 @@ To determine whether goods imported into New Zealand from Australia qualify as o
   - (i) the importer:
   - (ii) the exporter, producer, or principal manufacturer in Australia:
 - (b) requesting the importer to arrange for the exporter, producer, or principal manufacturer to provide information directly to the Customs:
-- (c) requiring a declaration to be provided under regulation [39D](#DLM220731):
+- (c) requiring a declaration to be provided under [regulation 39D](#DLM220731):
 - (d) requesting the customs administration of Australia to visit the premises of the exporter, producer, or principal manufacturer in Australia, in accordance with any procedures jointly adopted by the parties for the review of the records and the observation of the facilities of exporters, producers, or principal manufacturers.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 39A to 39G were inserted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 39F: amended, on 13 December 2007, by [regulation 11(1)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034952) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 39F(a)(ii): amended, on 13 December 2007, by [regulation 11(2)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034952) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 39F(b): amended, on 13 December 2007, by [regulation 11(2)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034952) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
@@ -1320,7 +1363,7 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 <details><summary>Amendment history</summary>
 
 - Regulation 39G: substituted, on 13 December 2007, by [regulation 12](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034953) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
-- Regulations 39A to 39G were inserted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulations 39A to 39G: inserted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -1332,41 +1375,41 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
 (1) The following classes of goods are deemed, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), to be the produce or manufacture of Canada, namely—
 
-- (a) Goods wholly the produce of Canada:
-- (b) Goods manufactured in Canada, subject to the following conditions:
-  - (i) That the process last performed in the manufacture of the goods was performed in Canada; and
-  - (ii) That in respect of the goods, the expenditure—
-    - (A) In material that is of Canadian origin, or of New Zealand origin, or of Canadian and New Zealand origin; or
-    - (B) In other items of factory or works cost (as defined in this regulation) incurred in Canada, or in New Zealand, or in Canada and New Zealand; or
-    - (C) Partly in such material and partly in such other items as aforesaid,—
+- (a) goods wholly the produce of Canada:
+- (b) goods manufactured in Canada, subject to the following conditions:
+  - (i) that the process last performed in the manufacture of the goods was performed in Canada; and
+  - (ii) that in respect of the goods, the expenditure—
+    - (A) in material that is of Canadian origin, or of New Zealand origin, or of Canadian and New Zealand origin; or
+    - (B) in other items of factory or works cost (as defined in this regulation) incurred in Canada, or in New Zealand, or in Canada and New Zealand; or
+    - (C) partly in such material and partly in such other items as aforesaid,—
 
     is not less than half of the factory or works cost of the goods in their finished state.
 
   Provided that with respect to specific goods, the Chief Executive may determine that the expenditure shall be less than half of the factory or works cost of the goods in their finished state.
 
-(2) Subclause [(1)](#DLM220740) of this regulation applies only in respect of goods exported directly from Canada to New Zealand, without entering the commerce of another country after shipment from Canada and before importation into New Zealand unless the Chief Executive otherwise permits and subject to such conditions as the Chief Executive in any case approves.
+(2) Subclause (1) of this regulation applies only in respect of goods exported directly from Canada to New Zealand, without entering the commerce of another country after shipment from Canada and before importation into New Zealand unless the Chief Executive otherwise permits and subject to such conditions as the Chief Executive in any case approves.
 
 (3) For the purposes of this regulation, the factory or works cost of any article shall be the sum of the following items:
 
-- (a) Cost of materials as received into factory, excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
-- (b) Manufacturing wages:
-- (c) Factory overhead expenses, namely—
-  - (i) All expenses directly or indirectly connected with manufacture, for example, rent, rates, and taxes in respect of factory:
-  - (ii) Motive power, gas, fuel, water, lighting, and heating of factory:
-  - (iii) Expenses of factory supervision, for example, wages and salaries of manager, supervisor, timekeepers, and guards:
-  - (iv) Repairs, renewals, and depreciation of plant, machinery, and tools:
-  - (v) Interest on capital outlay on plant, machinery, tools, and factory buildings:
-  - (vi) Royalties payable in respect of patented machines or processes used in the manufacture of the goods:
-- (d) Cost of containers other than the outside package.
+- (a) cost of materials as received into factory, excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
+- (b) manufacturing wages:
+- (c) factory overhead expenses, namely—
+  - (i) all expenses directly or indirectly connected with manufacture, for example, rent, rates, and taxes in respect of factory:
+  - (ii) motive power, gas, fuel, water, lighting, and heating of factory:
+  - (iii) expenses of factory supervision, for example, wages and salaries of manager, supervisor, timekeepers, and guards:
+  - (iv) repairs, renewals, and depreciation of plant, machinery, and tools:
+  - (v) interest on capital outlay on plant, machinery, tools, and factory buildings:
+  - (vi) royalties payable in respect of patented machines or processes used in the manufacture of the goods:
+- (d) cost of containers other than the outside package.
 
-(4) In calculating the factory or works cost in subclause [(3)](#DLM220740) if this regulation, and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
+(4) In calculating the factory or works cost in subclause (3) if this regulation, and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
 
-- (a) Manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the article in its finished condition:
-- (b) Royalties payable in respect of the finished goods:
-- (c) The cost of outside packages or any cost of packing the goods into them:
-- (d) Administrative and general office expenses:
-- (e) Any cost of conveying, insuring, or shipping the goods after their manufacture:
-- (f) Any other charges incurred after the completion of the manufacture of the goods.
+- (a) manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the article in its finished condition:
+- (b) royalties payable in respect of the finished goods:
+- (c) the cost of outside packages or any cost of packing the goods into them:
+- (d) administrative and general office expenses:
+- (e) any cost of conveying, insuring, or shipping the goods after their manufacture:
+- (f) any other charges incurred after the completion of the manufacture of the goods.
 
 ### Provisions relating to Malaysia
 
@@ -1376,40 +1419,40 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
 (1) The following classes of goods are deemed, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), to be the produce or manufacture of Malaysia, namely—
 
-- (a) Goods wholly the produce of Malaysia:
-- (b) Goods wholly manufactured in Malaysia from unmanufactured raw matenals:
-- (c) Goods partly manufactured in Malaysia, subject to the following conditions:
-  - (i) That the process last performed in the manufacture of the goods was performed in Malaysia; and
-  - (ii) That in respect of the goods, the expenditure—
-    - (A) In material that is of Malaysian origin; or
-    - (B) In other items of factory or works cost (as defined in this regulation) incurred in Malaysia, or
-    - (C) Partly in such material and partly in such other items as aforesaid,—
+- (a) goods wholly the produce of Malaysia:
+- (b) goods wholly manufactured in Malaysia from unmanufactured raw matenals:
+- (c) goods partly manufactured in Malaysia, subject to the following conditions:
+  - (i) that the process last performed in the manufacture of the goods was performed in Malaysia; and
+  - (ii) that in respect of the goods, the expenditure—
+    - (A) in material that is of Malaysian origin; or
+    - (B) in other items of factory or works cost (as defined in this regulation) incurred in Malaysia, or
+    - (C) partly in such material and partly in such other items as aforesaid,—
 
     is not less than half of the factory or works cost of the goods in their finished state.
 
-(2) Subclause [(1)](#DLM220742) of this regulation applies only in respect of goods exported directly from Malaysia to New Zealand, without entering the commerce of another country after shipment from Malaysia and before importation into New Zealand unless the Chief Executive otherwise permits and subject to such conditions as the Chief Executive in any case approves.
+(2) Subclause (1) of this regulation applies only in respect of goods exported directly from Malaysia to New Zealand, without entering the commerce of another country after shipment from Malaysia and before importation into New Zealand unless the Chief Executive otherwise permits and subject to such conditions as the Chief Executive in any case approves.
 
 (3) For the purposes of this regulation, the factory or works cost of any article shall be the sum of the following items:
 
-- (a) Cost of materials as received into factory, excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
-- (b) Manufacturing wages:
-- (c) Factory overhead expenses, namely—
-  - (i) All expenses directly or indirectly connected with manufacture, for example, rent, rates, and taxes in respect of factory:
-  - (ii) Motive power, gas, fuel, water, lighting, and heating of factory:
-  - (iii) Expenses of factory supervision, for example, wages and salaries of manager, supervisor, timekeepers, and guards:
-  - (iv) Repairs, renewals, and depreciation of plant, machinery, and tools:
-  - (v) Interest on capital outlay on plant, machinery, tools, and factory buildings:
-  - (vi) Royalties payable in respect of patented machines or processes used in the manufacture of the goods:
-- (d) Cost of containers other than the outside package.
+- (a) cost of materials as received into factory, excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
+- (b) manufacturing wages:
+- (c) factory overhead expenses, namely—
+  - (i) all expenses directly or indirectly connected with manufacture, for example, rent, rates, and taxes in respect of factory:
+  - (ii) motive power, gas, fuel, water, lighting, and heating of factory:
+  - (iii) expenses of factory supervision, for example, wages and salaries of manager, supervisor, timekeepers, and guards:
+  - (iv) repairs, renewals, and depreciation of plant, machinery, and tools:
+  - (v) interest on capital outlay on plant, machinery, tools, and factory buildings:
+  - (vi) royalties payable in respect of patented machines or processes used in the manufacture of the goods:
+- (d) cost of containers other than the outside package.
 
-(4) In calculating the factory or works cost in subclause [(3)](#DLM220742) of this regulation, and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
+(4) In calculating the factory or works cost in subclause (3) of this regulation, and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
 
-- (a) Manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the article in its finished condition:
-- (b) Royalties payable in respect of the finished goods:
-- (c) The cost of outside packages or any cost of packing the goods into them:
-- (d) Administrative and general office expenses:
-- (e) Any cost of conveying, insuring, or shipping the goods after their manufacture:
-- (f) Any other charges incurred after the completion of the manufacture of the goods.
+- (a) manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the article in its finished condition:
+- (b) royalties payable in respect of the finished goods:
+- (c) the cost of outside packages or any cost of packing the goods into them:
+- (d) administrative and general office expenses:
+- (e) any cost of conveying, insuring, or shipping the goods after their manufacture:
+- (f) any other charges incurred after the completion of the manufacture of the goods.
 
 ### Provisions relating to the United Kingdom of Great Britain and Northern Ireland, the Isle of Man, and the Channel Islands
 
@@ -1421,46 +1464,46 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
 (2) The following classes of goods are deemed, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), to be the produce or the manufacture of the countries included in Group I namely—
 
-- (a) Goods wholly the produce of one or more of the countries included in Group I:
-- (b) Goods wholly manufactured in one or more of the countries included in Group I from unmanufactured raw materials:
-- (c) Goods partly manufactured in one or more of the countries included in Group I subject to the following conditions:
-  - (i) That the process last performed in the manufacture of the goods was performed in a country included in Group I; and
-  - (ii) That in respect of the goods, the expenditure—
-    - (A) In material that is the origin of one or more countries included in Group I; or
-    - (B) In other items of factory or works cost (as defined in this regulation) incurred in one or more countries included in Group I; or
-    - (C) Partly in such material and partly in such other items as aforesaid,—
+- (a) goods wholly the produce of one or more of the countries included in Group I:
+- (b) goods wholly manufactured in one or more of the countries included in Group I from unmanufactured raw materials:
+- (c) goods partly manufactured in one or more of the countries included in Group I subject to the following conditions:
+  - (i) that the process last performed in the manufacture of the goods was performed in a country included in Group I; and
+  - (ii) that in respect of the goods, the expenditure—
+    - (A) in material that is the origin of one or more countries included in Group I; or
+    - (B) in other items of factory or works cost (as defined in this regulation) incurred in one or more countries included in Group I; or
+    - (C) partly in such material and partly in such other items as aforesaid,—
 
     is not less than half of the factory or works cost of the goods in their finished state.
 
-(3) Subclause [(1)](#DLM220744) of this regulation applies only in respect of goods exported directly from a country in Group I to New Zealand, without entering the commerce of another country (other than a country also listed in Group I) after shipment from that country and before importation into New Zealand unless the Chief Executive otherwise permits and subject to such conditions as the Chief Executive in any case approves.
+(3) Subclause (1) of this regulation applies only in respect of goods exported directly from a country in Group I to New Zealand, without entering the commerce of another country (other than a country also listed in Group I) after shipment from that country and before importation into New Zealand unless the Chief Executive otherwise permits and subject to such conditions as the Chief Executive in any case approves.
 
 (4) For the purposes of this regulation, the factory or works cost of any article shall be the sum of the following items:
 
-- (a) Cost of materials as received into factory, excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
-- (b) Manufacturing wages:
-- (c) Factory overhead expenses, namely—
-  - (i) All expenses directly or indirectly connected with manufacture, for example, rent, rates, and taxes in respect of factory:
-  - (ii) Motive power, gas, fuel, water, lighting, and heating of factory:
-  - (iii) Expenses of factory supervision, for example, wages and salaries of manager, supervisor, timekeepers, and guards:
-  - (iv) Repairs, renewals, and depreciation of plant, machinery, and tools:
-  - (v) Interest on capital outlay on plant, machinery, tools, and factory buildings:
-  - (vi) Royalties payable in respect of patented machines or processes used in the manufacture of the goods:
-- (d) Cost of containers other than the outside package.
+- (a) cost of materials as received into factory, excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
+- (b) manufacturing wages:
+- (c) factory overhead expenses, namely—
+  - (i) all expenses directly or indirectly connected with manufacture, for example, rent, rates, and taxes in respect of factory:
+  - (ii) motive power, gas, fuel, water, lighting, and heating of factory:
+  - (iii) expenses of factory supervision, for example, wages and salaries of manager, supervisor, timekeepers, and guards:
+  - (iv) repairs, renewals, and depreciation of plant, machinery, and tools:
+  - (v) interest on capital outlay on plant, machinery, tools, and factory buildings:
+  - (vi) royalties payable in respect of patented machines or processes used in the manufacture of the goods:
+- (d) cost of containers other than the outside package.
 
-(5) In calculating the factory or works cost in subclause [(4)](#DLM220744) of this regulation, and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
+(5) In calculating the factory or works cost in subclause (4) of this regulation, and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
 
-- (a) Manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the article in its finished condition:
-- (b) Royalties payable in respect of the finished goods:
-- (c) The cost of outside packages or any cost of packing the goods into them:
-- (d) Administrative and general office expenses:
-- (e) Any cost of conveying, insuring, or shipping the goods after their manufacture:
-- (f) Any other charges incurred after the completion of the manufacture of the goods.
+- (a) manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the article in its finished condition:
+- (b) royalties payable in respect of the finished goods:
+- (c) the cost of outside packages or any cost of packing the goods into them:
+- (d) administrative and general office expenses:
+- (e) any cost of conveying, insuring, or shipping the goods after their manufacture:
+- (f) any other charges incurred after the completion of the manufacture of the goods.
 
 ### Provisions relating to less developed countries
 
 <details><summary>Amendment history</summary>
 
-- This heading was substituted, as from 1 July 2001, by regulation [3](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29990) Customs and Excise Amendment Regulations 2001 (SR 2001/110). It previously read: “Provisions relating to less and least developed countries”.
+- This heading: substituted, on 1 July 2001, by [regulation 3](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29990) of the Customs and Excise Amendment Regulations 2001 (SR 2001/110). It previously read: “Provisions relating to less and least developed countries”.
 
 </details>
 
@@ -1472,54 +1515,54 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
 (2) The following classes of goods are deemed, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), to be the produce or manufacture of the countries included in Group II, namely—
 
-- (a) The following goods wholly obtained in any of the countries included in Group II:
-  - (i) Mineral products extracted from its soil or from its sea bed:
-  - (ii) Vegetable products harvested there:
-  - (iii) Live animals born and raised there:
-  - (iv) Products obtained there from live animals:
-  - (v) Products obtained by hunting or fishing conducted there:
-  - (vi) Products of sea fishing and other products taken from the sea by its vessels:
-  - (vii) Products made on board its factory ships exclusively from the products referred to in subparagraph [(vi)](#DLM220748) of this paragraph:
-  - (viii) Used articles collected there fit only for the recovery of raw materials:
-  - (ix) Waste and scrap resulting from manufacturing operations conducted there:
-  - (x) Products obtained there exclusively from products specified in subparagraphs [(i) to (ix)](#DLM220748) of this paragraph:
-- (b) Goods partly manufactured in the countries included in Group II subject to the following conditions:
-  - (i) That the process last performed in the manufacture of the goods was performed in a country included in Group II; and
-  - (ii) That in respect of the goods, the expenditure—
-    - (A) In material that is the origin of one or more countries included in Group II or of New Zealand; or
-    - (B) In other items of factory or works cost (as defined in this regulation) incurred in one or more countries included in Group II or in New Zealand; or
-    - (C) Partly in such material and partly in such other items as aforesaid,—
+- (a) the following goods wholly obtained in any of the countries included in Group II:
+  - (i) mineral products extracted from its soil or from its sea bed:
+  - (ii) vegetable products harvested there:
+  - (iii) live animals born and raised there:
+  - (iv) products obtained there from live animals:
+  - (v) products obtained by hunting or fishing conducted there:
+  - (vi) products of sea fishing and other products taken from the sea by its vessels:
+  - (vii) products made on board its factory ships exclusively from the products referred to in subparagraph (vi) of this paragraph:
+  - (viii) used articles collected there fit only for the recovery of raw materials:
+  - (ix) waste and scrap resulting from manufacturing operations conducted there:
+  - (x) products obtained there exclusively from products specified in subparagraphs (i) to (ix) of this paragraph:
+- (b) goods partly manufactured in the countries included in Group II subject to the following conditions:
+  - (i) that the process last performed in the manufacture of the goods was performed in a country included in Group II; and
+  - (ii) that in respect of the goods, the expenditure—
+    - (A) in material that is the origin of one or more countries included in Group II or of New Zealand; or
+    - (B) in other items of factory or works cost (as defined in this regulation) incurred in one or more countries included in Group II or in New Zealand; or
+    - (C) partly in such material and partly in such other items as aforesaid,—
 
     is not less than half of the factory or works cost of the goods in their finished state.
 
-(3) Subclause [(2)](#DLM220748) of this regulation applies only in respect of goods exported directly from a country in Group II to New Zealand, without entering the commerce of another country (other than a country also listed in Group II) after shipment from that country and before importation into New Zealand, unless the Chief Executive otherwise permits and subject to such conditions as he or she in any case approves.
+(3) Subclause (2) of this regulation applies only in respect of goods exported directly from a country in Group II to New Zealand, without entering the commerce of another country (other than a country also listed in Group II) after shipment from that country and before importation into New Zealand, unless the Chief Executive otherwise permits and subject to such conditions as he or she in any case approves.
 
 (4) For the purposes of this regulation, the factory or works cost of any article shall be the sum of the following items:
 
-- (a) Cost of materials as received into factory, excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
-- (b) Manufacturing wages:
-- (c) Factory overhead expenses, namely—
-  - (i) All expenses directly or indirectly connected with manufacture, for example, rent, rates, and taxes in respect of factory:
-  - (ii) Motive power, gas, fuel, water, lighting, and heating of factory:
-  - (iii) Expenses of factory supervision, for example, wages and salaries of manager, supervisor, timekeepers, and guards:
-  - (iv) Repairs, renewals, and depreciation of plant, machinery, and tools:
-  - (v) Interest on capital outlay on plant, machinery, tools, and factory buildings:
-  - (vi) Royalties payable in respect of patented machines or processes used in the manufacture of the goods:
-- (d) Cost of containers other than the outside package.
+- (a) cost of materials as received into factory, excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
+- (b) manufacturing wages:
+- (c) factory overhead expenses, namely—
+  - (i) all expenses directly or indirectly connected with manufacture, for example, rent, rates, and taxes in respect of factory:
+  - (ii) motive power, gas, fuel, water, lighting, and heating of factory:
+  - (iii) expenses of factory supervision, for example, wages and salaries of manager, supervisor, timekeepers, and guards:
+  - (iv) repairs, renewals, and depreciation of plant, machinery, and tools:
+  - (v) interest on capital outlay on plant, machinery, tools, and factory buildings:
+  - (vi) royalties payable in respect of patented machines or processes used in the manufacture of the goods:
+- (d) cost of containers other than the outside package.
 
-(5) In calculating the factory or works cost in subclause [(4)](#DLM220748) of this regulation, and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
+(5) In calculating the factory or works cost in subclause (4) of this regulation, and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
 
-- (a) Manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the article in its finished condition:
-- (b) Royalties payable in respect of the finished goods:
-- (c) The cost of outside packages or any cost of packing the goods into them:
-- (d) Administrative and general office expenses:
-- (e) Any cost of conveying, insuring, or shipping the goods after their manufacture:
-- (f) Any other charges incurred after the completion of the manufacture of the goods.
+- (a) manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the article in its finished condition:
+- (b) royalties payable in respect of the finished goods:
+- (c) the cost of outside packages or any cost of packing the goods into them:
+- (d) administrative and general office expenses:
+- (e) any cost of conveying, insuring, or shipping the goods after their manufacture:
+- (f) any other charges incurred after the completion of the manufacture of the goods.
 
 <details><summary>Amendment history</summary>
 
-- The heading was amended, as from 1 July 2001, by regulation [4(1)](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29992) Customs and Excise Amendment Regulations 2001 (SR 2001/110) by omitting the words “and least”.
-- Subclause (1) was substituted, as from 1 July 2001, by regulation [4(2)](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29992) Customs and Excise Amendment Regulations 2001 (SR 2001/110).
+- The heading: amended, on 1 July 2001, by [regulation 4(1)](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29992) of the Customs and Excise Amendment Regulations 2001 (SR 2001/110).
+- Subclause (1): substituted, on 1 July 2001, by [regulation 4(2)](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29992) of the Customs and Excise Amendment Regulations 2001 (SR 2001/110).
 
 </details>
 
@@ -1540,10 +1583,10 @@ To determine whether goods imported into New Zealand from Australia qualify as o
   - (iv) products obtained there from live animals:
   - (v) products obtained by hunting or fishing conducted there:
   - (vi) products of sea fishing and other products taken from the sea by its vessels:
-  - (vii) products made on board its factory ships exclusively from the products referred to in subparagraph [(vi)](#DLM220753):
+  - (vii) products made on board its factory ships exclusively from the products referred to in subparagraph (vi):
   - (viii) used articles collected there that are fit only for the recovery of raw materials:
   - (ix) waste and scrap resulting from manufacturing operations conducted there:
-  - (x) products obtained there exclusively from products specified in subparagraphs [(i) to (ix)](#DLM220753):
+  - (x) products obtained there exclusively from products specified in subparagraphs (i) to (ix):
 - (b) goods partly manufactured in the countries included in Group III, subject to the following conditions:
   - (i) that the process last performed in the manufacture of the goods was performed in a country included in Group III; and
   - (ii) that, in respect of the goods, the expenditure for the following is not less than half of the factory or works cost of the goods in their finished state:
@@ -1551,7 +1594,7 @@ To determine whether goods imported into New Zealand from Australia qualify as o
     - (B) expenditure in other items of factory or works cost (as defined in this regulation) incurred in 1 or more countries included in Group III or in New Zealand; or
     - (C) expenditure partly in any material referred to in subsubparagraph (A) and partly in any other items referred to in subsubparagraph (B).
 
-(3) Subclause [(2)](#DLM220753) applies only to goods exported directly from a country in Group III to New Zealand without entering the commerce of another country (other than a country also included in Group III) after shipment from that country and before importation into New Zealand, unless the Chief Executive otherwise permits and subject to any conditions that he or she in any case approves.
+(3) Subclause (2) applies only to goods exported directly from a country in Group III to New Zealand without entering the commerce of another country (other than a country also included in Group III) after shipment from that country and before importation into New Zealand, unless the Chief Executive otherwise permits and subject to any conditions that he or she in any case approves.
 
 (4) For the purposes of this regulation, the factory or works cost of any article must be the sum of the following items:
 
@@ -1566,7 +1609,7 @@ To determine whether goods imported into New Zealand from Australia qualify as o
   - (vi) royalties payable for patented machines or processes used in the manufacture of the goods:
 - (d) the cost of containers other than the outside package.
 
-(5) In calculating the factory or works cost in subclause [(4)](#DLM220753), and in calculating the expenditure in any item of factory or works cost, none of the following items must be included or considered:
+(5) In calculating the factory or works cost in subclause (4), and in calculating the expenditure in any item of factory or works cost, none of the following items must be included or considered:
 
 - (a) manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the article in its finished condition:
 - (b) royalties payable for the finished goods:
@@ -1577,7 +1620,7 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
 <details><summary>Amendment history</summary>
 
-- Regulation 43A and the preceding heading were inserted, as from 1 July 2001, by clause [5](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29994) Customs and Excise Amendment Regulations 2001 (SR 2001/110).
+- Regulation 43A and the preceding heading: inserted, on 1 July 2001, by [clause 5](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29994) of the Customs and Excise Amendment Regulations 2001 (SR 2001/110).
 
 </details>
 
@@ -1587,58 +1630,58 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
 #### 44 Interpretation
 
-In regulations [45 to 51](#DLM220776) of these regulations, unless the context otherwise requires,—
+In [regulations 45 to 51](#DLM220776) of these regulations, unless the context otherwise requires,—
 
-**Factory or works** means the place in a Forum Island Country where the last process in the manufacture of the goods was performed
+**factory or works** means the place in a Forum Island Country where the last process in the manufacture of the goods was performed
 
-**Factory or works cost**, in relation to any goods manufactured in a factory or works, means any expenditure—
+**factory or works cost**, in relation to any goods manufactured in a factory or works, means any expenditure—
 
-- (a) That either—
-  - (i) Is incurred directly by the manufacturer in the production of the goods; or
-  - (ii) Can reasonably be allocated to the production of the goods; and
-- (b) Is determined in accordance with regulation [46](#DLM220777) of these regulations:
+- (a) that either—
+  - (i) is incurred directly by the manufacturer in the production of the goods; or
+  - (ii) can reasonably be allocated to the production of the goods; and
+- (b) is determined in accordance with [regulation 46](#DLM220777) of these regulations:
 
-**Forum Island Country** means any of—
+**forum Island Country** means any of—
 
-- (a) The Cook Islands:
+- (a) the Cook Islands:
 - (b) Fiji:
 - (c) Kiribati:
 - (d) Niue:
 - (e) Papua New Guinea:
-- (f) The Solomon Islands:
+- (f) the Solomon Islands:
 - (g) Tonga:
 - (h) Tuvalu:
 - (i) Western Samoa:
 
-**Inner containers**—
+**inner containers**—
 
-- (a) Includes any container or containers into or on which any goods are packed on importation into New Zealand; but
-- (b) Does not include any container, pallet, or similar article carried by any ship or aircraft:
+- (a) includes any container or containers into or on which any goods are packed on importation into New Zealand; but
+- (b) does not include any container, pallet, or similar article carried by any ship or aircraft:
 
-**Manufacturer**, in relation to any goods, means the person who operates the factory or works where the last process in the manufacture of the goods is performed
+**manufacturer**, in relation to any goods, means the person who operates the factory or works where the last process in the manufacture of the goods is performed
 
-**Materials**—
+**materials**—
 
-- (a) Means all inputs into the manufacturing process (other than materials treated as overheads) used or consumed in the production of the finished goods, in the form in which they are received at the factory or works; and
-- (b) Includes unmanufactured raw products:
+- (a) means all inputs into the manufacturing process (other than materials treated as overheads) used or consumed in the production of the finished goods, in the form in which they are received at the factory or works; and
+- (b) includes unmanufactured raw products:
 
-**Other duties** includes sales tax, goods and services tax, anti-dumping duty and countervailing duty
+**other duties** includes sales tax, goods and services tax, anti-dumping duty and countervailing duty
 
-**Qualifying area content**, in relation to any goods, means the expenditure by the manufacturer on the items specified in regulation [45(1)(b)(ii)](#DLM220776) of these regulations
+**qualifying area content**, in relation to any goods, means the expenditure by the manufacturer on the items specified in [regulation 45(1)(b)(ii)](#DLM220776) of these regulations
 
-**Unmanufactured raw product**—
+**unmanufactured raw product**—
 
-- (a) Means any product that is both—
-  - (i) A product of any farm, mine, forest, fishery, or similar activity; and
-  - (ii) A product that is in its natural form or has undergone such basic processing as is customarily required to prepare the product for marketing in substantial volume in international trade; and
-- (b) Without limiting the generality of paragraph (a) of this definition, includes—
-  - (i) Animals
-  - (ii) Bones, hides, skins, and any other part of any animal:
-  - (iii) Greasy wool and scoured wool:
-  - (iv) Plants and parts of plants, including (without limitation) raw cotton, fruit, nuts, vegetables, grains, seeds (cleaned and graded), and green coffee beans:
-  - (v) Logs of timber with branches removed but otherwise unworked:
-  - (vi) Minerals in their natural form and ores:
-  - (vii) Crude petroleum.
+- (a) means any product that is both—
+  - (i) a product of any farm, mine, forest, fishery, or similar activity; and
+  - (ii) a product that is in its natural form or has undergone such basic processing as is customarily required to prepare the product for marketing in substantial volume in international trade; and
+- (b) without limiting the generality of paragraph (a) of this definition, includes—
+  - (i) animals
+  - (ii) bones, hides, skins, and any other part of any animal:
+  - (iii) greasy wool and scoured wool:
+  - (iv) plants and parts of plants, including (without limitation) raw cotton, fruit, nuts, vegetables, grains, seeds (cleaned and graded), and green coffee beans:
+  - (v) logs of timber with branches removed but otherwise unworked:
+  - (vi) minerals in their natural form and ores:
+  - (vii) crude petroleum.
 
 <a id="DLM220776"></a>
 
@@ -1646,31 +1689,31 @@ In regulations [45 to 51](#DLM220776) of these regulations, unless the context o
 
 (1) The following classes of goods are deemed, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), to be the produce or manufacture of Forum Island Countries, namely—
 
-- (a) The following goods wholly obtained in any of the Forum Island Countries:
-  - (i) Mineral products extracted from its soil or from its seabed:
-  - (ii) Vegetable products harvested there:
-  - (iii) Live animals born and raised there:
-  - (iv) Products obtained there from live animals:
-  - (v) Products obtained by hunting or fishing conducted there:
-  - (vi) Products of sea fishing and other products taken from the sea by its vessels:
-  - (vii) Products made on board its factory ships exclusively from the products referred to in subparagraph [(vi)](#DLM220776) of this paragraph:
-  - (viii) Used articles collected there fit only for the recovery of raw materials:
-  - (ix) Waste and scrap resulting from manufacturing operations conducted there:
-  - (x) Products obtained there exclusively from products specified in subparagraphs [(i) to (ix)](#DLM220776) of this paragraph:
-- (b) Goods partly manufactured in any Forum Island Country, subject to the following conditions:
-  - (i) That the last process in the manufacture of the goods was performed in a Forum Island Country; and
-  - (ii) That, in respect of the goods, and subject to regulations [47 to 50](#DLM220778) of these regulations, the expenditure by the manufacturer—
-    - (A) On labour and factory overheads (as defined in regulation [46](#DLM220777) of these regulations) incurred in a Forum island Country, or in New Zealand, or in a Forum Island Country and New Zealand; or
-    - (B) On qualifying materials (as defined in regulation [47](#DLM220778) of these regulations), or
-    - (C) On qualifying inner containers (as defined in regulation [48](#DLM220779) of these regulations); or
-    - (D) Partly on such materials and partly on such other items of factory or works cost (including inner containers) as aforesaid,—
+- (a) the following goods wholly obtained in any of the Forum Island Countries:
+  - (i) mineral products extracted from its soil or from its seabed:
+  - (ii) vegetable products harvested there:
+  - (iii) live animals born and raised there:
+  - (iv) products obtained there from live animals:
+  - (v) products obtained by hunting or fishing conducted there:
+  - (vi) products of sea fishing and other products taken from the sea by its vessels:
+  - (vii) products made on board its factory ships exclusively from the products referred to in subparagraph (vi) of this paragraph:
+  - (viii) used articles collected there fit only for the recovery of raw materials:
+  - (ix) waste and scrap resulting from manufacturing operations conducted there:
+  - (x) products obtained there exclusively from products specified in subparagraphs (i) to (ix) of this paragraph:
+- (b) goods partly manufactured in any Forum Island Country, subject to the following conditions:
+  - (i) that the last process in the manufacture of the goods was performed in a Forum Island Country; and
+  - (ii) that, in respect of the goods, and subject to [regulations 47 to 50](#DLM220778) of these regulations, the expenditure by the manufacturer—
+    - (A) on labour and factory overheads (as defined in [regulation 46](#DLM220777) of these regulations) incurred in a Forum island Country, or in New Zealand, or in a Forum Island Country and New Zealand; or
+    - (B) on qualifying materials (as defined in [regulation 47](#DLM220778) of these regulations), or
+    - (C) on qualifying inner containers (as defined in [regulation 48](#DLM220779) of these regulations); or
+    - (D) partly on such materials and partly on such other items of factory or works cost (including inner containers) as aforesaid,—
 
     is not less than 50 percent of the factory or works cost of the goods in their finished state.
 
-(2) Notwithstanding paragraph [(b)](#DLM220776) of subclause (1) of this regulation,—
+(2) Notwithstanding paragraph (b) of subclause (1) of this regulation,—
 
-- (a) With respect to any specific goods (being goods referred to in paragraph [(b)](#DLM220776) of subclause (1)), the Chief Executive may determine that the expenditure referred to in that paragraph shall be less than 50 percent of the factory or works cost of the goods in their finished state:
-- (b) With respect to any goods (being goods referred to in that paragraph [(b)](#DLM220776)) that are classified in the Tariff under the following Tariff headings, Tariff sub-headings, or Tariff items, namely,—
+- (a) with respect to any specific goods (being goods referred to in paragraph (b) of subclause (1)), the Chief Executive may determine that the expenditure referred to in that paragraph shall be less than 50 percent of the factory or works cost of the goods in their finished state:
+- (b) with respect to any goods (being goods referred to in that paragraph (b)) that are classified in the Tariff under the following Tariff headings, Tariff sub-headings, or Tariff items, namely,—
   - (i) 3926.20.22, 3926.20.31, 3926.20.41, 3926.20.61:
   - (ii) 4015.90,00:
   - (iii) 4203.10, 4303.10.09:
@@ -1681,70 +1724,70 @@ In regulations [45 to 51](#DLM220776) of these regulations, unless the context o
 
 (3) Where—
 
-- (a) A qualifying material is an unmanufactured raw product of Australia (within the meaning of regulation [32](#DLM220524) of these regulations); or
-- (b) A qualifying material is wholly manufactured in Australia from unmanufactured raw products of Australia or New Zealand (within the meaning of regulation [35](#DLM220702) of these regulations); or
-- (c) The last process in the manufacture of a qualifying material occurred in Australia and regulation [35(c)(i)](#DLM220702) of these regulations applies to that material,—
+- (a) a qualifying material is an unmanufactured raw product of Australia (within the meaning of [regulation 32](#DLM220524) of these regulations); or
+- (b) a qualifying material is wholly manufactured in Australia from unmanufactured raw products of Australia or New Zealand (within the meaning of regulation [35](#DLM220702) of these regulations); or
+- (c) the last process in the manufacture of a qualifying material occurred in Australia and [regulation 35(c)(i)](#DLM220702) of these regulations applies to that material,—
 
-then, unless the Chief Executive in any particular case permits otherwise, in addition to the requirements of subclauses [(1)(b)(ii)](#DLM220776) and [(2)(b)](#DLM220776) of this regulation, not less than 25 percent of the factory and works cost of the goods in their finished state shall comprise—
+then, unless the Chief Executive in any particular case permits otherwise, in addition to the requirements of subclauses (1)(b)(ii) and (2)(b) of this regulation, not less than 25 percent of the factory and works cost of the goods in their finished state shall comprise—
 
-- (d) Labour and factory overheads incurred in a Forum Island Country; or
-- (e) Qualifying materials referred to in subparagraph [(iii)](#DLM220778) or [(vi)](#DLM220778) of regulation 47(a) of these regulations; or
-- (f) Qualifying inner containers referred to in regulation [48](#DLM220779) of these regulations where the last process of manufacture occurs in a Forum Island Country; or
-- (g) Partly such materials and partly such other items of factory or works cost (including inner containers) specified in paragraph [(d)](#DLM220776), [(e)](#DLM220776), or [(f)](#DLM220776) of this subclause.
+- (d) labour and factory overheads incurred in a Forum Island Country; or
+- (e) qualifying materials referred to in subparagraph (iii) or (vi) of regulation 47(a) of these regulations; or
+- (f) qualifying inner containers referred to in [regulation 48](#DLM220779) of these regulations where the last process of manufacture occurs in a Forum Island Country; or
+- (g) partly such materials and partly such other items of factory or works cost (including inner containers) specified in paragraph (d), (e), or (f) of this subclause.
 
-(4) Subclause [(1)](#DLM220776) of this regulation applies to goods exported from a Forum Island Country, whether directly or indirectly, and whether or not the goods have entered the commerce of another country after shipment from a Forum Island Country and before importation into New Zealand.
+(4) Subclause (1) of this regulation applies to goods exported from a Forum Island Country, whether directly or indirectly, and whether or not the goods have entered the commerce of another country after shipment from a Forum Island Country and before importation into New Zealand.
 
-(5) Where any goods referred to in subclause [(1)(a)](#DLM220776) of this regulation are wholly obtained from a particular Forum Island Country, any inner containers in which the goods are packed shall be regarded as having the same origin as the goods they contain.
+(5) Where any goods referred to in subclause (1)(a) of this regulation are wholly obtained from a particular Forum Island Country, any inner containers in which the goods are packed shall be regarded as having the same origin as the goods they contain.
 
 <a id="DLM220777"></a>
 
 #### 46 Calculation of factory or works cost
 
-(1) For the purposes of regulation [45](#DLM220776) of these regulations, the factory or works cost of any goods shall be the sum of the following items:
+(1) For the purposes of [regulation 45](#DLM220776) of these regulations, the factory or works cost of any goods shall be the sum of the following items:
 
-- (a) Subject to regulation [50](#DLM220781) of these regulations, the cost to the manufacturer of bringing materials into the factory or works, including any freight and similar costs, but excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
-- (b) Labour costs, namely—
-  - (i) Manufacturing wages and benefits; and
-  - (ii) Other factory or works labour costs incurred in connection with any of the following:
-    - (A) The management of the process of manufacturing:
-    - (B) The receipt of materials:
-    - (C) The storage of materials:
-    - (D) Supervision:
-    - (E) Training:
-    - (F) Quality control:
-    - (G) The packing of goods into inner containers:
-    - (H) The handling and storage of the goods within the factory:
-- (c) Factory overhead expenses, being costs incurred in connection with any of the following:
-  - (i) Inspecting and testing materials and the goods:
-  - (ii) Insuring real property, plant, equipment, and materials used in the production of the goods, insuring work in progress and finished goods, liability insurance, accident compensation, and insurance against consequential loss from accident to plant and equipment:
-  - (iii) Dies, moulds, tooling, and the depreciation, maintenance, and repair of plant and equipment, without regard to whether such items originate in a Forum Island Country or New Zealand:
-  - (iv) Interest payments for plant, equipment, and wages:
-  - (v) Research, development, design, and engineering:
-  - (vi) Rent, leasing costs, mortgage interest, depreciation on buildings, maintenance, repair, rates, and taxes in respect of real property used in the production of the goods:
-  - (vii) Leasing of plant and equipment, without regard to whether such items originate in a Forum Island Country or New Zealand:
-  - (viii) Materials and supplies, not being directly incorporated in the manufactured goods, including (without limitation) energy, fuel, water, lighting, lubricants, and rags, without regard to whether such items originate in a Forum Island Country or New Zealand:
-  - (ix) Storage of the goods at the factory:
-  - (x) Royalties or licences in respect of patented machines or processes used in the manufacture of the goods, or in respect of the right to manufacture the goods:
-  - (xi) Subscriptions to standards institutions, and industry and research associations:
-  - (xii) Factory security, the provision of medical care, cleaning services, cleaning materials and equipment, training materials, the disposal of non-recyclable waste, safety and protective clothing and equipment, and the subsidisation of a factory cafeteria to the extent not covered by returns:
-  - (xiii) Computer facilities allocated to the process of the manufacture of the goods:
-  - (xiv) Contracting out of part of the manufacturing process within a Forum Island Country or New Zealand:
-  - (xv) Employee transport, factory vehicle expenses, and any tax in the nature of a fringe benefits tax payable on a cost specified in this paragraph or paragraph [(b)](#DLM220777) of this subclause:
-- (d) The costs of inner containers.
+- (a) subject to [regulation 50](#DLM220781) of these regulations, the cost to the manufacturer of bringing materials into the factory or works, including any freight and similar costs, but excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
+- (b) labour costs, namely—
+  - (i) manufacturing wages and benefits; and
+  - (ii) other factory or works labour costs incurred in connection with any of the following:
+    - (A) the management of the process of manufacturing:
+    - (B) the receipt of materials:
+    - (C) the storage of materials:
+    - (D) supervision:
+    - (E) training:
+    - (F) quality control:
+    - (G) the packing of goods into inner containers:
+    - (H) the handling and storage of the goods within the factory:
+- (c) factory overhead expenses, being costs incurred in connection with any of the following:
+  - (i) inspecting and testing materials and the goods:
+  - (ii) insuring real property, plant, equipment, and materials used in the production of the goods, insuring work in progress and finished goods, liability insurance, accident compensation, and insurance against consequential loss from accident to plant and equipment:
+  - (iii) dies, moulds, tooling, and the depreciation, maintenance, and repair of plant and equipment, without regard to whether such items originate in a Forum Island Country or New Zealand:
+  - (iv) interest payments for plant, equipment, and wages:
+  - (v) research, development, design, and engineering:
+  - (vi) rent, leasing costs, mortgage interest, depreciation on buildings, maintenance, repair, rates, and taxes in respect of real property used in the production of the goods:
+  - (vii) leasing of plant and equipment, without regard to whether such items originate in a Forum Island Country or New Zealand:
+  - (viii) materials and supplies, not being directly incorporated in the manufactured goods, including (without limitation) energy, fuel, water, lighting, lubricants, and rags, without regard to whether such items originate in a Forum Island Country or New Zealand:
+  - (ix) storage of the goods at the factory:
+  - (x) royalties or licences in respect of patented machines or processes used in the manufacture of the goods, or in respect of the right to manufacture the goods:
+  - (xi) subscriptions to standards institutions, and industry and research associations:
+  - (xii) factory security, the provision of medical care, cleaning services, cleaning materials and equipment, training materials, the disposal of non-recyclable waste, safety and protective clothing and equipment, and the subsidisation of a factory cafeteria to the extent not covered by returns:
+  - (xiii) computer facilities allocated to the process of the manufacture of the goods:
+  - (xiv) contracting out of part of the manufacturing process within a Forum Island Country or New Zealand:
+  - (xv) employee transport, factory vehicle expenses, and any tax in the nature of a fringe benefits tax payable on a cost specified in this paragraph or paragraph (b) of this subclause:
+- (d) the costs of inner containers.
 
-(2) In calculating the factory or works cost under subclause [(1)](#DLM220777) of this regulation and in calculating the expenditure on any item of factory or works cost, none of the following items shall be included or considered, except to the extent that they are specified in subclause [(1)](#DLM220777) of this regulation:
+(2) In calculating the factory or works cost under subclause (1) of this regulation and in calculating the expenditure on any item of factory or works cost, none of the following items shall be included or considered, except to the extent that they are specified in subclause (1) of this regulation:
 
-- (a) Costs relating to the general expense of doing business, including (without limitation) the cost of providing executive, financial, sales, advertising, marketing, accounting and legal services, or insurance:
-- (b) Costs for telephone, mail, and other means of communication:
-- (c) The cost of shipping containers or any cost of packing the goods into them:
-- (d) The cost of conveying, insuring, or shipping the goods after their manufacture is completed:
-- (e) Royalty payments related to a licensing agreement to distribute or sell the goods:
-- (f) Rent, mortgage interest, depreciation on buildings, property insurance premiums, maintenance, repair, taxes, or rates in respect of real property used by personnel charged with administrative functions:
-- (g) International travel expenses, including fares and accommodation:
-- (h) Manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the goods after their manufacture:
-- (i) Any other costs and expenses incurred after the completion of the manufacture of the goods.
+- (a) costs relating to the general expense of doing business, including (without limitation) the cost of providing executive, financial, sales, advertising, marketing, accounting and legal services, or insurance:
+- (b) costs for telephone, mail, and other means of communication:
+- (c) the cost of shipping containers or any cost of packing the goods into them:
+- (d) the cost of conveying, insuring, or shipping the goods after their manufacture is completed:
+- (e) royalty payments related to a licensing agreement to distribute or sell the goods:
+- (f) rent, mortgage interest, depreciation on buildings, property insurance premiums, maintenance, repair, taxes, or rates in respect of real property used by personnel charged with administrative functions:
+- (g) international travel expenses, including fares and accommodation:
+- (h) manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the goods after their manufacture:
+- (i) any other costs and expenses incurred after the completion of the manufacture of the goods.
 
-(3) In calculating any item of cost included in subclause [(1)](#DLM220777) of this regulation, a cost incurred by the manufacturer of the goods shall be included once only in the calculation of the factory or works cost.
+(3) In calculating any item of cost included in subclause (1) of this regulation, a cost incurred by the manufacturer of the goods shall be included once only in the calculation of the factory or works cost.
 
 (4) Depreciation of plant, equipment, and buildings shall be calculated in accordance with generally accepted accounting principles, as applied by the manufacturer.
 
@@ -1752,39 +1795,39 @@ then, unless the Chief Executive in any particular case permits otherwise, in ad
 
 #### 47 Qualifying materials
 
-For the purposes of regulation [45(1)(b)(ii)(B)](#DLM220776) of these regulations,—
+For the purposes of [regulation 45(1)(b)(ii)(B)](#DLM220776) of these regulations,—
 
-- (a) A material is a qualifying material if—
-  - (i) It is an unmanufactured raw product of Australia or New Zealand; or
-  - (ii) It is wholly manufactured in Australia or New Zealand, or in Australia and New Zealand, from unmanufactured raw products of Australia or New Zealand; or
-  - (iii) It is wholly obtained in a Forum Island Country and is a material referred to in regulation [45(1)(a)](#DLM220776) of these regulations; or
-  - (iv) It is a qualifying material as defined in regulation [35](#DLM220702) of these regulations and meets the 50 percent threshold requirement specified in regulation [33(1)(c)](#DLM220579) of these regulations; or
-  - (v) It is a qualifying material as defined in regulation [35](#DLM220702) of these regulations and the last process in the manufacture of the material occurred in New Zealand, but the material does not meet the 50 percent threshold requirement specified in regulation [33(1)(c)](#DLM220579) of these regulations; or
-  - (vi) The last process in the manufacture of the material occurred in a Forum Island Country:
-- (b) The total expenditure by the manufacturer on the materials referred to in any of subparagraphs [(i)](#DLM220778), [(ii)](#DLM220778), [(iii)](#DLM220778), or [(iv)](#DLM220778) of paragraph (a) of this regulation shall be treated as expenditure on qualifying materials:
-- (c) The total expenditure by the manufacturer on the materials referred to in subparagraph [(v)](#DLM220778) of paragraph (a) of this regulation shall be treated as expenditure on qualifying materials under regulation [35(c)(ii)](#DLM220702) of these regulations.
-- (d) The total expenditure by the manufacturer on the materials referred to in subparagraph [(vi)](#DLM220778) of paragraph (a) of this regulation shall be treated as expenditure on qualifying materials in the following manner:
-  - (i) Where the material would qualify in its own right under regulation [45(1)(b)(ii)](#DLM220776) of these regulations if it were to be imported into New Zealand from a Forum Island Country, then 100 percent of the expenditure on that material shall be treated as expenditure on qualifying materials:
-  - (ii) Where the material would not qualify in its own right under regulation [45(1)(b)(ii)](#DLM220776) of these regulations if it were to be imported into New Zealand from a Forum Island Country, then the percentage of the expenditure on that material that may be treated as expenditure on qualifying materials shall be equal to the percentage of qualifying area content in the factory or works cost of that material.
+- (a) a material is a qualifying material if—
+  - (i) it is an unmanufactured raw product of Australia or New Zealand; or
+  - (ii) it is wholly manufactured in Australia or New Zealand, or in Australia and New Zealand, from unmanufactured raw products of Australia or New Zealand; or
+  - (iii) it is wholly obtained in a Forum Island Country and is a material referred to in [regulation 45(1)(a)](#DLM220776) of these regulations; or
+  - (iv) it is a qualifying material as defined in [regulation 35](#DLM220702) of these regulations and meets the 50 percent threshold requirement specified in [regulation 33(1)(c)](#DLM220579) of these regulations; or
+  - (v) it is a qualifying material as defined in [regulation 35](#DLM220702) of these regulations and the last process in the manufacture of the material occurred in New Zealand, but the material does not meet the 50 percent threshold requirement specified in [regulation 33(1)(c)](#DLM220579) of these regulations; or
+  - (vi) the last process in the manufacture of the material occurred in a Forum Island Country:
+- (b) the total expenditure by the manufacturer on the materials referred to in any of subparagraphs (i), (ii), (iii), or (iv) of paragraph (a) of this regulation shall be treated as expenditure on qualifying materials:
+- (c) the total expenditure by the manufacturer on the materials referred to in subparagraph (v) of paragraph (a) of this regulation shall be treated as expenditure on qualifying materials under [regulation 35(c)(ii)](#DLM220702) of these regulations.
+- (d) the total expenditure by the manufacturer on the materials referred to in subparagraph (vi) of paragraph (a) of this regulation shall be treated as expenditure on qualifying materials in the following manner:
+  - (i) where the material would qualify in its own right under [regulation 45(1)(b)(ii)](#DLM220776) of these regulations if it were to be imported into New Zealand from a Forum Island Country, then 100 percent of the expenditure on that material shall be treated as expenditure on qualifying materials:
+  - (ii) where the material would not qualify in its own right under [regulation 45(1)(b)(ii)](#DLM220776) of these regulations if it were to be imported into New Zealand from a Forum Island Country, then the percentage of the expenditure on that material that may be treated as expenditure on qualifying materials shall be equal to the percentage of qualifying area content in the factory or works cost of that material.
 
 <a id="DLM220779"></a>
 
 #### 48 Qualifying inner containers
 
-For the purposes of regulation [45(1)(b)(ii)(C)](#DLM220776) of these regulations, a container is a qualifying inner container if—
+For the purposes of [regulation 45(1)(b)(ii)(C)](#DLM220776) of these regulations, a container is a qualifying inner container if—
 
-- (a) The last process in the manufacture of the container occurred in a Forum Island Country or New Zealand; and
-- (b) It contains not less than 50 percent qualifying area content.
+- (a) the last process in the manufacture of the container occurred in a Forum Island Country or New Zealand; and
+- (b) it contains not less than 50 percent qualifying area content.
 
 <a id="DLM220780"></a>
 
 #### 49 Waste, scrap, and recycled materials
 
-For the purposes of regulation [45(1)(b)(ii)(B)](#DLM220776) of these regulations,—
+For the purposes of [regulation 45(1)(b)(ii)(B)](#DLM220776) of these regulations,—
 
-- (a) Expenditure on waste and scrap resulting from manufacturing or processing operations conducted in a Forum Island Country or Australia or New Zealand; and
-- (b) Expenditure on used articles collected in a Forum Island Country or Australia or New Zealand, and fit only for the recovery of raw materials; and
-- (c) Expenditure on raw materials recovered from the waste, scrap, or used articles specified in paragraph [(a)](#DLM220780) or paragraph [(b)](#DLM220780) of this regulation,—
+- (a) expenditure on waste and scrap resulting from manufacturing or processing operations conducted in a Forum Island Country or Australia or New Zealand; and
+- (b) expenditure on used articles collected in a Forum Island Country or Australia or New Zealand, and fit only for the recovery of raw materials; and
+- (c) expenditure on raw materials recovered from the waste, scrap, or used articles specified in paragraph (a) or paragraph (b) of this regulation,—
 
 shall be treated as if it were expenditure on materials wholly obtained in a Forum Island Country.
 
@@ -1792,20 +1835,20 @@ shall be treated as if it were expenditure on materials wholly obtained in a For
 
 #### 50 Special provisions for allocation of expenditure
 
-(1) For the purposes of regulation [46](#DLM220777) of these regulations, where any material has been supplied free of charge or at a reduced cost, the amount to be determined as expenditure on that material shall be determined—
+(1) For the purposes of [regulation 46](#DLM220777) of these regulations, where any material has been supplied free of charge or at a reduced cost, the amount to be determined as expenditure on that material shall be determined—
 
-- (a) In accordance with clause [3(1)(a)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 to the Act; and
-- (b) By adding thereto the costs of freight, insurance, packing, and all other costs incurred in transporting the materials into the factory or works, whether or not those costs have been incurred by the manufacturer.
+- (a) in accordance with clause [3(1)(a)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 to the Act; and
+- (b) by adding thereto the costs of freight, insurance, packing, and all other costs incurred in transporting the materials into the factory or works, whether or not those costs have been incurred by the manufacturer.
 
-(2) For the purposes of subclause [(1)](#DLM220781) of this regulation, where the person supplying the material is not the buyer of the goods in their finished state,—
+(2) For the purposes of subclause (1) of this regulation, where the person supplying the material is not the buyer of the goods in their finished state,—
 
-- (a) The supply shall be treated as if it were a supply by such a buyer; and
-- (b) The provisions of subclause [(1)](#DLM220781) of this regulation shall apply to that supply accordingly; and
-- (c) Where the Chief Executive is satisfied that the circumstances of any particular case so require, the Chief Executive may apply those provisions to any earlier supply of any material on a free of charge or reduced cost basis.
+- (a) the supply shall be treated as if it were a supply by such a buyer; and
+- (b) the provisions of subclause (1) of this regulation shall apply to that supply accordingly; and
+- (c) where the Chief Executive is satisfied that the circumstances of any particular case so require, the Chief Executive may apply those provisions to any earlier supply of any material on a free of charge or reduced cost basis.
 
-(3) Where the Chief Executive is satisfied that materials have been added or attached to the goods solely for the purpose of artificially raising the qualifying area content of the goods, the Chief Executive may exclude expenditure on those materials from the calculation of factory or works cost under regulation [46](#DLM220777) of these regulations.
+(3) Where the Chief Executive is satisfied that materials have been added or attached to the goods solely for the purpose of artificially raising the qualifying area content of the goods, the Chief Executive may exclude expenditure on those materials from the calculation of factory or works cost under [regulation 46](#DLM220777) of these regulations.
 
-(4) If the Chief Executive is satisfied that the cost to the manufacturer of materials exceeds the normal market value of the materials, the Chief Executive may exclude from the calculation of the factory or works cost under regulation [46](#DLM220777) of these regulations the amount determined by the Chief Executive to be the excess.
+(4) If the Chief Executive is satisfied that the cost to the manufacturer of materials exceeds the normal market value of the materials, the Chief Executive may exclude from the calculation of the factory or works cost under [regulation 46](#DLM220777) of these regulations the amount determined by the Chief Executive to be the excess.
 
 <a id="DLM220782"></a>
 
@@ -1813,31 +1856,31 @@ shall be treated as if it were expenditure on materials wholly obtained in a For
 
 (1) If the Chief Executive is satisfied, in relation to any goods, that—
 
-- (a) The qualifying area content of goods in a shipment of such goods that are claimed to originate in a Forum Island Country is 48 percent or more but less than 50 percent of the total factory or works cost of those goods; and
-- (b) The qualifying area content of those goods would be at least 50 percent of the total factory or works cost of those goods if an unforeseen circumstance had not occurred; and
-- (c) The situation caused by the unforeseen circumstance is unlikely to continue,—
+- (a) the qualifying area content of goods in a shipment of such goods that are claimed to originate in a Forum Island Country is 48 percent or more but less than 50 percent of the total factory or works cost of those goods; and
+- (b) the qualifying area content of those goods would be at least 50 percent of the total factory or works cost of those goods if an unforeseen circumstance had not occurred; and
+- (c) the situation caused by the unforeseen circumstance is unlikely to continue,—
 
 the Chief Executive may make a determination in writing to that effect and specify the period in respect of which the determination shall apply.
 
-(2) Where the Chief Executive makes a determination under subclause [(1)](#DLM220782) of this regulation, regulation [45(1)(b)](#DLM220776) of these regulations shall apply to all goods in respect of which that determination has been made,—
+(2) Where the Chief Executive makes a determination under subclause (1) of this regulation, [regulation 45(1)(b)](#DLM220776) of these regulations shall apply to all goods in respect of which that determination has been made,—
 
-- (a) For the purpose of the shipment of goods that is affected by the unforeseen circumstance; and
-- (b) For the purpose of any subsequent shipment of similar goods that is so affected during the period determined for the purpose by the Chief Executive,—
+- (a) for the purpose of the shipment of goods that is affected by the unforeseen circumstance; and
+- (b) for the purpose of any subsequent shipment of similar goods that is so affected during the period determined for the purpose by the Chief Executive,—
 
-as if the reference in regulation [45(1)(b)](#DLM220776) of these regulations to 50 percent were a reference to 48 percent.
+as if the reference in [regulation 45(1)(b)](#DLM220776) of these regulations to 50 percent were a reference to 48 percent.
 
-(3) The Chief Executive may at any time amend or revoke any determination made under subclause [(1)](#DLM220782) of this regulation to reflect changed circumstances.
+(3) The Chief Executive may at any time amend or revoke any determination made under subclause (1) of this regulation to reflect changed circumstances.
 
-(4) For the purposes of subclause [(2)](#DLM220782) of this regulation, the term **similar goods**, in relation to goods in a particular shipment, means goods that—
+(4) For the purposes of subclause (2) of this regulation, the term **similar goods**, in relation to goods in a particular shipment, means goods that—
 
-- (a) Are contained in another shipment that is imported by the same importer from the same manufacturer; and
-- (b) Contain the same materials and undergo the same process or processes of manufacture as the goods in the first-mentioned shipment.
+- (a) are contained in another shipment that is imported by the same importer from the same manufacturer; and
+- (b) contain the same materials and undergo the same process or processes of manufacture as the goods in the first-mentioned shipment.
 
 ### Provisions relating to Singapore
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51A to 51E and the preceding heading were inserted, as from 1 January 2001, by regulation [3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulations 51A to 51E and the preceding heading: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
 
 </details>
 
@@ -1845,7 +1888,7 @@ as if the reference in regulation [45(1)(b)](#DLM220776) of these regulations to
 
 #### 51A Interpretation
 
-In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,—
+In [regulations 51B to 51E](#DLM221109), unless the context otherwise requires,—
 
 **factory or works** means the place in Singapore where the last process of manufacture of the goods was performed
 
@@ -1854,7 +1897,7 @@ In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,�
 - (a) that either—
   - (i) is incurred directly by the manufacturer in the production of the goods; or
   - (ii) can reasonably be allocated to the production of the goods; and
-- (b) is determined in accordance with regulation [51C](#DLM221111)
+- (b) is determined in accordance with [regulation 51C](#DLM221111)
 
 **inner containers**—
 
@@ -1874,7 +1917,7 @@ In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 **process of manufacture** includes quality control checking and testing procedures if those procedures are applied to goods or materials other than goods classified in the Tariff as textiles or textile articles, clothing, headwear, or footwear under any of the following Tariff headings, Tariff sub-headings, or Tariff items
 
-- (aa) Extract from subheading 3006.10 sterile absorbable surgical or dental yarn and sterile surgical or dental adhesion barriers, whether or not absorbable:
+- (aa) extract from subheading 3006.10 sterile absorbable surgical or dental yarn and sterile surgical or dental adhesion barriers, whether or not absorbable:
 - (a) 3926.20 and 3926.90.01:
 - (b) 4015.11, 4015.19, and 4015.90:
 - (c) 42.03:
@@ -1885,13 +1928,7 @@ In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,�
 - (h) 9404.21, 9404.29, 9404.30, and 9404.90:
 - (i) 9606.21, 9606.22, 9606.29, 9606.30, and 96.07
 
-<details><summary>Amendment history</summary>
-
-- process of manufacture: paragraph (aa) of this definition was inserted, as from 1 January 2007, by regulation [4](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414439) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
-
-</details>
-
-**qualifying area content**, in relation to goods, means the items of expenditure specified in regulation [51B(2)(a)](#DLM221109)
+**qualifying area content**, in relation to goods, means the items of expenditure specified in [regulation 51B(2)(a)](#DLM221109)
 
 **specified product** means any of the following products wholly produced or obtained in Singapore or New Zealand, as the case may be
 
@@ -1911,7 +1948,13 @@ In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51A to 51E and the preceding heading were inserted, as from 1 January 2001, by regulation [3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- **process of manufacture**: paragraph (aa) of this definition: inserted, on 1 January 2007, by [regulation 4](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414439) of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
+
+</details>
+
+<details><summary>Amendment history</summary>
+
+- Regulations 51A to 51E and the preceding heading: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
 
 </details>
 
@@ -1922,28 +1965,28 @@ In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,�
 (1) The following classes of goods are, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), the produce or manufacture of Singapore, namely—
 
 - (a) goods that are wholly produced or obtained in Singapore and are specified products of that country:
-- (b) goods partly manufactured in Singapore, subject to the conditions in subclauses [(2)](#DLM221109) and [(3)](#DLM221109).
+- (b) goods partly manufactured in Singapore, subject to the conditions in subclauses (2) and (3).
 
-(2) For the purposes of subclause [(1)(b)](#DLM221109), the conditions are that the last process of manufacture of the goods was performed in Singapore and either—
+(2) For the purposes of subclause (1)(b), the conditions are that the last process of manufacture of the goods was performed in Singapore and either—
 
-- (a) that, in respect of the goods and subject to regulations [51D](#DLM221113) and [51E](#DLM221115), the expenditure on 1 or more of the following items is not less than 40% of the factory or works cost of the goods in their finished state:
-  - (i) qualifying materials (as defined in regulation [51D](#DLM221113)); or
-  - (ii) labour and overheads (as defined in regulation [51C(1)](#DLM221111)) incurred in either Singapore or New Zealand or both; or
+- (a) that, in respect of the goods and subject to [regulations 51D](#DLM221113) and [51E](#DLM221115), the expenditure on 1 or more of the following items is not less than 40% of the factory or works cost of the goods in their finished state:
+  - (i) qualifying materials (as defined in [regulation 51D](#DLM221113)); or
+  - (ii) labour and overheads (as defined in [regulation 51C(1)](#DLM221111)) incurred in either Singapore or New Zealand or both; or
   - (iii) partly on those qualifying materials and partly on labour and overheads incurred in either Singapore or New Zealand or both; or
 - (b) that, in respect of goods that do not contain any qualifying area content and for which quality control checking and testing procedures performed in Singapore are the last process of manufacture, the expenditure on those procedures is not less than 50% of the factory or works cost of the goods calculated after completion of the process of manufacture.
 
-(3) In relation to goods that contain some qualifying area content, and for which quality control checking and testing procedures performed in Singapore are the last process of manufacture, expenditure on those procedures may only be included in the calculation under subclause [(2)(a)](#DLM221109) if that expenditure is not less than 8% of the factory or works cost of the goods calculated after completion of the process of manufacture.
+(3) In relation to goods that contain some qualifying area content, and for which quality control checking and testing procedures performed in Singapore are the last process of manufacture, expenditure on those procedures may only be included in the calculation under subclause (2)(a) if that expenditure is not less than 8% of the factory or works cost of the goods calculated after completion of the process of manufacture.
 
-(4) Subclause [(1)](#DLM221109) applies only to—
+(4) Subclause (1) applies only to—
 
 - (a) goods exported directly from Singapore to New Zealand without entering the commerce of another country; and
 - (b) goods that, after being exported from Singapore and before importation into New Zealand, enter the commerce of Australia only for the purposes of unloading and reloading.
 
-(5) For the purposes of subclause [(1)(a)](#DLM221109), packing materials (including labels) and packing containers in which the goods are packed must be disregarded when determining whether or not the goods are wholly produced or obtained in Singapore.
+(5) For the purposes of subclause (1)(a), packing materials (including labels) and packing containers in which the goods are packed must be disregarded when determining whether or not the goods are wholly produced or obtained in Singapore.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51A to 51E and the preceding heading were inserted, as from 1 January 2001, by regulation [3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulations 51A to 51E and the preceding heading: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
 
 </details>
 
@@ -1951,9 +1994,9 @@ In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 #### 51C Calculation of factory or works cost
 
-(1) For the purposes of subclauses [(2)](#DLM221109) and [(3)](#DLM221109) of regulation 51B, the factory or works cost of any goods is the sum of the following items:
+(1) For the purposes of subclauses (2) and (3) of regulation 51B, the factory or works cost of any goods is the sum of the following items:
 
-- (a) subject to regulation [51E](#DLM221115), the actual cost to the manufacturer of bringing materials into the factory or works,—
+- (a) subject to [regulation 51E](#DLM221115), the actual cost to the manufacturer of bringing materials into the factory or works,—
   - (i) including any freight costs; but
   - (ii) excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
 - (b) labour costs incurred in connection with the manufacturing process, namely—
@@ -1985,9 +2028,9 @@ In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,�
   - (xii) factory security, the provision of medical care (including the provision of first-aid kits and medical supplies), cleaning services, cleaning materials and equipment, training materials, disposal of waste, safety and protective clothing and equipment, and the subsidisation of a factory cafeteria to the extent not covered by returns:
   - (xiii) computer facilities allocated to the process of manufacture of the goods:
   - (xiv) contracting out of part of the manufacturing process in Singapore or New Zealand:
-  - (xv) employee transport, factory vehicle expenses, and any tax in the nature of a fringe benefits tax payable on a cost specified in this paragraph or paragraph [(b)](#DLM221111).
+  - (xv) employee transport, factory vehicle expenses, and any tax in the nature of a fringe benefits tax payable on a cost specified in this paragraph or paragraph (b).
 
-(2) In calculating the expenditure on an item of factory or works cost, none of the following may be included, except to the extent that they are specified in subclause [(1)](#DLM221111):
+(2) In calculating the expenditure on an item of factory or works cost, none of the following may be included, except to the extent that they are specified in subclause (1):
 
 - (a) costs relating to the general expense of doing business, including the cost of providing executive, financial, sales, advertising, marketing, accounting, and legal services, or insurance:
 - (b) costs for telephone, mail, and other means of communication:
@@ -1999,13 +2042,13 @@ In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,�
 - (h) manufacturer's profits, or the profit or remuneration of any trader, agent, broker, or other person dealing in the goods after their manufacture:
 - (i) any other costs or expenses incurred after the completion of the manufacture of the goods.
 
-(3) In calculating any item of cost included in subclause [(1)](#DLM221111), a cost incurred by the manufacturer of the goods must be included once only in the calculation of the factory or works cost.
+(3) In calculating any item of cost included in subclause (1), a cost incurred by the manufacturer of the goods must be included once only in the calculation of the factory or works cost.
 
 (4) Depreciation of plant, equipment, and buildings must be calculated in accordance with generally accepted accounting principles, as applied by the manufacturer.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51A to 51E and the preceding heading were inserted, as from 1 January 2001, by regulation [3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulations 51A to 51E and the preceding heading: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
 
 </details>
 
@@ -2013,16 +2056,16 @@ In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 #### 51D Qualifying materials
 
-(1) For the purposes of regulation [51B(2)(a)](#DLM221109), a material is a qualifying material if—
+(1) For the purposes of [regulation 51B(2)(a)](#DLM221109), a material is a qualifying material if—
 
 - (a) it is wholly produced or obtained in Singapore or New Zealand and is a specified product; or
 - (b) it contains both—
   - (i) qualifying area content of Singapore or New Zealand (or both); and
   - (ii) content imported from any other country.
 
-(2) The total expenditure by the manufacturer on the materials referred to in subclause [(1)(a)](#DLM221113) must be treated as expenditure on qualifying materials.
+(2) The total expenditure by the manufacturer on the materials referred to in subclause (1)(a) must be treated as expenditure on qualifying materials.
 
-(3) Expenditure by the manufacturer on the materials referred to in subclause [(1)(b)](#DLM221113) must be treated as expenditure on qualifying materials in the following manner:
+(3) Expenditure by the manufacturer on the materials referred to in subclause (1)(b) must be treated as expenditure on qualifying materials in the following manner:
 
 - (a) 100% of the expenditure on that material must be treated as expenditure on qualifying materials if—
   - (i) the material has or is deemed to have no less than 40% qualifying area content of Singapore or New Zealand (or both); and
@@ -2035,7 +2078,7 @@ In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51A to 51E and the preceding heading were inserted, as from 1 January 2001, by regulation [3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulations 51A to 51E and the preceding heading: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) Customs and Excise Amendment Regulations 2000 (SR 2000/275).
 
 </details>
 
@@ -2043,22 +2086,22 @@ In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 #### 51E Special provisions for allocation of expenditure
 
-(1) For the purposes of regulation [51C](#DLM221111), if a material has been supplied free of charge or at a reduced cost,—
+(1) For the purposes of [regulation 51C](#DLM221111), if a material has been supplied free of charge or at a reduced cost,—
 
 - (a) the amount to be determined as expenditure on that material must be determined—
-  - (i) in accordance with clause [3(1)(a)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act; and
-  - (ii) by adding to the amount referred to in subparagraph [(i)](#DLM221115) the costs of freight, insurance, packing, and all other costs incurred in transporting the materials into the factory or works, whether or not those costs have been incurred by the manufacturer:
+  - (i) in accordance with [clause 3(1)(a)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act; and
+  - (ii) by adding to the amount referred to in subparagraph (i) the costs of freight, insurance, packing, and all other costs incurred in transporting the materials into the factory or works, whether or not those costs have been incurred by the manufacturer:
 - (b) the materials must be treated as if they had been purchased by the manufacturer.
 
 (2) If the Chief Executive is satisfied that the circumstances of a particular case so require, the Chief Executive may treat an earlier supply of material free of charge or at a reduced cost as if the materials had been purchased by the manufacturer.
 
-(3) The Chief Executive may exclude expenditure on any materials from the calculation of factory or works cost under regulation [51C](#DLM221111) if the Chief Executive is satisfied that the materials have been added or attached to the goods solely for the purpose of artificially raising the qualifying area content of the goods.
+(3) The Chief Executive may exclude expenditure on any materials from the calculation of factory or works cost under [regulation 51C](#DLM221111) if the Chief Executive is satisfied that the materials have been added or attached to the goods solely for the purpose of artificially raising the qualifying area content of the goods.
 
-(4) If the Chief Executive is satisfied that the cost to the manufacturer of materials exceeds the normal market value of the materials, the Chief Executive may exclude from the calculation of the factory or works cost under regulation [51C](#DLM221111) the amount determined by the Chief Executive to be the excess.
+(4) If the Chief Executive is satisfied that the cost to the manufacturer of materials exceeds the normal market value of the materials, the Chief Executive may exclude from the calculation of the factory or works cost under [regulation 51C](#DLM221111) the amount determined by the Chief Executive to be the excess.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51A to 51E and the preceding heading were inserted, as from 1 January 2001, by regulation [3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulations 51A to 51E and the preceding heading: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
 
 </details>
 
@@ -2066,7 +2109,7 @@ In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 1 July 2005, by regulation [3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Heading: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2074,11 +2117,11 @@ In regulations [51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 #### 51F Interpretation
 
-In regulations [51G](#DLM221149) to [51M](#DLM221164), unless the context otherwise requires,—
+In [regulations 51G](#DLM221149) to [51M](#DLM221164), unless the context otherwise requires,—
 
-**CIF** means the value (determined in accordance with Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act) of goods imported, and includes the cost of freight and insurance up to the port or place of entry into Thailand
+**CIF** means the value (determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act) of goods imported, and includes the cost of freight and insurance up to the port or place of entry into Thailand
 
-**FOB** means the free on board value (determined in accordance with Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act) of goods, including the cost of transport to the port or site of final shipment abroad
+**FOB** means the free on board value (determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act) of goods, including the cost of transport to the port or site of final shipment abroad
 
 **fungible goods or materials** means goods or materials that are interchangeable for commercial purposes, whose properties are essentially identical, and between which it is impractical to differentiate by visual examination
 
@@ -2151,7 +2194,7 @@ In regulations [51G](#DLM221149) to [51M](#DLM221164), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M were inserted, as from 1 July 2005, by regulation [3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2163,22 +2206,23 @@ In regulations [51G](#DLM221149) to [51M](#DLM221164), unless the context otherw
 
 - (a) are goods wholly obtained in New Zealand or Thailand; or
 - (b) are goods that—
-  - (i) satisfy the requirements of Schedule [3](#DLM221676) as a result of processes performed entirely in New Zealand or Thailand, or both; and
+  - (i) satisfy the requirements of [Schedule 3](#DLM221676) as a result of processes performed entirely in New Zealand or Thailand, or both; and
   - (ii) did not enter the commerce of another country after export from Thailand and before import into New Zealand, unless the Chief Executive otherwise permits subject to conditions approved by the Chief Executive either generally or in a particular case.
 
 (2) Originating materials of New Zealand, used in the production of particular goods in Thailand, are deemed to originate in Thailand.
 
-(3) Particular goods that do not satisfy a change in tariff classification required in accordance with Schedule [3](#DLM221676) are originating goods if—
+(3) Particular goods that do not satisfy a change in tariff classification required in accordance with [Schedule 3](#DLM221676) are originating goods if—
 
-- (a) the value of non-originating materials used in their production does not exceed 10% of the FOB value of the goods; and
+- (a) the value of non-originating materials used in their production and that do not satisfy a change in tariff classification required in accordance with [Schedule 3](#DLM221676) does not exceed 10% of the FOB value of the goods; and
 - (b) the goods meet all other applicable criteria of these regulations.
 
-(4) Except where goods are subject to a regional value content as required by Schedule [3](#DLM221676), goods produced by minimal operations or processes must not be treated as originating goods even where those minimal operations or processes meet the change of tariff classification requirements specified in that schedule.
+(4) Except where goods are subject to a regional value content as required by [Schedule 3](#DLM221676), goods produced by minimal operations or processes must not be treated as originating goods even where those minimal operations or processes meet the change of tariff classification requirements specified in that schedule.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M were inserted, as from 1 July 2005, by regulation [3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
-- Subclause (1)(b)(ii) was substituted, as from 18 January 2007, by regulation [4](../2006/398-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2006.md#DLM424661) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2006 (SR 2006/398).
+- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Subclause (1)(b)(ii): substituted, on 18 January 2007, by [regulation 4](../2006/398-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2006.md#DLM424661) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2006 (SR 2006/398).
+- Regulation 51G(3)(a): amended, on 22 October 2009, by [regulation 8](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337520) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 
 </details>
 
@@ -2192,11 +2236,11 @@ In regulations [51G](#DLM221149) to [51M](#DLM221164), unless the context otherw
 - (b) the quantities and value of the accessories, spare parts, or tools are customary for the originating goods; and
 - (c) in any case where the goods are subject to a regional value content requirement, the value of the accessories, spare parts, or tools is taken into consideration as originating or non-originating materials, as the case may be, in calculating the regional value content of the goods.
 
-(2) Subclause [(1)](#DLM221152) does not apply where the accessories, spare parts, or tools have been added solely for the purpose of artificially raising the regional value content of the goods.
+(2) Subclause (1) does not apply where the accessories, spare parts, or tools have been added solely for the purpose of artificially raising the regional value content of the goods.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M were inserted, as from 1 July 2005, by regulation [3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2209,11 +2253,11 @@ In regulations [51G](#DLM221149) to [51M](#DLM221164), unless the context otherw
 - (a) by physical separation of each of the goods or materials; or
 - (b) through the use of any inventory management method, such as averaging, last-in and first-out, or first-in and first-out, as recognised or otherwise generally accepted in the generally accepted accounting principles of Thailand.
 
-(2) An inventory management method selected under subclause [(1)(b)](#DLM221154) for particular fungible goods or materials must continue to be used for those fungible goods or materials throughout the fiscal year of the producer that selected the inventory management method.
+(2) An inventory management method selected under subclause (1)(b) for particular fungible goods or materials must continue to be used for those fungible goods or materials throughout the fiscal year of the producer that selected the inventory management method.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M were inserted, as from 1 July 2005, by regulation [3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131)of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2221,15 +2265,15 @@ In regulations [51G](#DLM221149) to [51M](#DLM221164), unless the context otherw
 
 #### 51J Packaging materials and containers
 
-(1) Packaging materials and containers in which goods are packaged for retail sale, if classified with those goods, are not included in determining whether non-originating materials used in the production of those goods have undergone the applicable change in tariff classification as set out in Schedule [3](#DLM221676).
+(1) Packaging materials and containers in which goods are packaged for retail sale, if classified with those goods, are not included in determining whether non-originating materials used in the production of those goods have undergone the applicable change in tariff classification as set out in [Schedule 3](#DLM221676).
 
-(2) if goods described in subclause [(1)](#DLM221156) are subject to a regional value content requirement, the value of the packaging materials and containers used for retail sale will be counted as originating or non-originating, as the case may be, in calculating a regional value content.
+(2) If goods described in subclause (1) are subject to a regional value content requirement, the value of the packaging materials and containers used for retail sale will be counted as originating or non-originating, as the case may be, in calculating a regional value content.
 
 (3) Packaging materials and containers for shipment in which goods are packaged for transport are not included in determining the origin of the good.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M were inserted, as from 1 July 2005, by regulation [3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2241,7 +2285,7 @@ An indirect material is deemed an originating material without regard to where i
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M were inserted, as from 1 July 2005, by regulation [3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131)of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2249,23 +2293,27 @@ An indirect material is deemed an originating material without regard to where i
 
 #### 51L Regional value content
 
-(1) Subject to subclauses [(2)](#DLM221160) and [(3)](#DLM221160), where Schedule [3](#DLM221676) specifies that goods are required to have a regional value content, the value of that content is calculated as follows:
+(1) Subject to subclauses (2) and (3), where [Schedule 3](#DLM221676) specifies that goods are required to have a regional value content, the value of that content is calculated as follows:
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2005_176_bdy_reg.3_gph.1_v1.jpg)
+|  |  |  |
+| --- | --- | --- |
+| RVC = | FOB − VNM | × 100 |
+| FOB |  |  |
 
-where—
+|  |  |
+| --- | --- |
+| where— |  |
+| RVC | is the regional value content expressed as a percentage |
+| FOB | is the FOB value of the goods |
+| VNM | (value of non-originating materials) is the CIF value of non-originating materials |
 
-- (RVC) is the regional value content expressed as a percentage
-- (FOB) is the FOB value of the goods
-- (VNM) (value of non-originating materials) is the CIF value of non-originating materials
-
-(2) If the FOB or CIF values do not exist or cannot be determined in accordance with clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act, the values are determined in accordance with the subsequent clauses to that schedule.
+(2) If the FOB or CIF values do not exist or cannot be determined in accordance with [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act, the values are determined in accordance with the subsequent clauses to that schedule.
 
 (3) For the purposes of calculating the regional value content, a calculation averaged over the producer's fiscal year may be used.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M were inserted, as from 1 July 2005, by regulation [3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2286,7 +2334,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51F to 51M were inserted, as from 1 July 2005, by regulation [3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulations 51F to 51M: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 
 </details>
 
@@ -2294,7 +2342,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 1 May 2006, by regulation [4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Heading: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2302,16 +2350,16 @@ where—
 
 #### 51N Interpretation
 
-In regulations [51N to 51Y](#DLM221168), unless the context otherwise requires,—
+In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,—
 
 **aquaculture** means the farming of aquatic plants and aquatic organisms, including crustaceans, fish, molluscs, and other aquatic invertebrates,—
 
 - (a) from seedstock, including eggs, fingerlings, fry, and larvae; or
 - (b) by intervention in the growth or rearing processes to enhance production, including feeding, protection from predators, or regular stocking
 
-**CIF** means the value (determined in accordance with Schedule [2](#DLM221607) of the Act) of goods imported, and includes the cost of freight and insurance up to the port or place of entry into the country of importation
+**CIF** means the value (determined in accordance with [Schedule 2](#DLM221607) of the Act) of goods imported, and includes the cost of freight and insurance up to the port or place of entry into the country of importation
 
-**FOB** means the free on board value (determined in accordance with Schedule [2](#DLM221607) of the Act) of goods, independent of the means of transportation, at the port or site of final shipment abroad.
+**FOB** means the free on board value (determined in accordance with [Schedule 2](#DLM221607) of the Act) of goods, independent of the means of transportation, at the port or site of final shipment abroad.
 
 **indirect material** means goods used—
 
@@ -2338,7 +2386,7 @@ In regulations [51N to 51Y](#DLM221168), unless the context otherwise requires,�
   - (v) affixing labels, marks, or other distinguishing signs on products or packaging:
   - (vi) mere dilution with water or any other substance that does not materially alter the characteristic of goods
 
-**non-originating goods** or **non-originating materials** means goods or materials that do not qualify as originating under regulations [51N to 51Y](#DLM221168)
+**non-originating goods** or **non-originating materials** means goods or materials that do not qualify as originating under [regulations 51N to 51Y](#DLM221168)
 
 **packaging materials and containers for shipment** means items used to protect goods during their transport, other than a container or packaging used for retail sale of the goods
 
@@ -2359,7 +2407,7 @@ In regulations [51N to 51Y](#DLM221168), unless the context otherwise requires,�
 
 - (a) the complete disassembly of used goods into individual parts; and
 - (b) the cleaning, inspecting, testing, or other processing of those parts; and
-- (c) 1 or more of the following processes required for the improvement of the parts to sound working condition in order to assemble them with other parts (including other recovered parts in the production of remanufactured goods as listed in Schedule [4](#DLM221679)):
+- (c) 1 or more of the following processes required for the improvement of the parts to sound working condition in order to assemble them with other parts (including other recovered parts in the production of remanufactured goods as listed in [Schedule 4](#DLM221679)):
   - (i) flame spraying:
   - (ii) knurling:
   - (iii) plating:
@@ -2368,7 +2416,7 @@ In regulations [51N to 51Y](#DLM221168), unless the context otherwise requires,�
   - (vi) rewinding:
   - (vii) welding
 
-**remanufactured goods**, as listed in Schedule [4](#DLM221679), means industrial goods that have been assembled in the territory of a party and—
+**remanufactured goods**, as listed in [Schedule 4](#DLM221679), means industrial goods that have been assembled in the territory of a party and—
 
 - (a) are entirely or partially composed of recovered goods; and
 - (b) have the same life expectancy and meet the same performance standards as new goods; and
@@ -2389,11 +2437,11 @@ In regulations [51N to 51Y](#DLM221168), unless the context otherwise requires,�
   - (i) the land, internal waters, and territorial sea of Singapore; and
   - (ii) any maritime area situated beyond the territorial sea that has been, or may in future be, designated under Singapore's domestic law, in accordance with international law, as an area that Singapore may exercise sovereign rights or jurisdiction over in relation to the sea, seabed, subsoil, and natural resources
 
-**transaction value** means the price paid or payable for goods determined in accordance with clauses [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act
+**transaction value** means the price paid or payable for goods determined in accordance with [clauses 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act
 
 **used**, in relation to goods or materials, means used or consumed in the production of goods
 
-**value** means the value determined in accordance with Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act
+**value** means the value determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act
 
 **wholly obtained goods** means goods originating in the territory of a party that are—
 
@@ -2417,7 +2465,7 @@ In regulations [51N to 51Y](#DLM221168), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y were inserted, as from 1 May 2006, by regulation [4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2430,21 +2478,22 @@ In regulations [51N to 51Y](#DLM221168), unless the context otherwise requires,�
 - (a) are wholly obtained in the territory of a party; or
 - (b) are produced solely in the territory of 1 or more parties exclusively from materials that originate, or are by these regulations deemed to originate, from 1 or more of the parties; or
 - (c) are produced in the territory of 1 or more parties using non-originating materials if—
-  - (i) the non-originating materials satisfy the requirements of Schedule [5](#DLM221682) or any other requirement of these regulations; and
+  - (i) the non-originating materials satisfy the requirements of [Schedule 5](#DLM221682) or any other requirement of these regulations; and
   - (ii) the goods meet all other applicable provisions of these regulations.
 
 (2) Materials that originate from the territory of any of the parties and are used in the production of particular goods in the territory of any other party are deemed to originate in the territory of the other party.
 
-(3) Particular goods that do not satisfy a change in tariff classification required by Schedule [5](#DLM221682) are originating goods if—
+(3) Particular goods that do not satisfy a change in tariff classification required by [Schedule 5](#DLM221682) are originating goods if—
 
-- (a) the value of non-originating materials used in their production does not exceed 10% of the transaction value of the goods calculated in accordance with regulation [51P](#DLM221212); and
+- (a) the value of non-originating materials used in their production and that do not satisfy a change in tariff classification required by [Schedule 5](#DLM221682) does not exceed 10% of the transaction value of the goods calculated in accordance with [regulation 51P](#DLM221212); and
 - (b) the goods meet all other applicable criteria of these regulations.
 
-(4) Except where goods are subject to a regional value content as required by Schedule [5](#DLM221682), goods produced by minimal operations or processes must not be treated as originating goods even where those minimal operations or processes meet the change of tariff classification requirement specified in that schedule.
+(4) Except where goods are subject to a regional value content as required by [Schedule 5](#DLM221682), goods produced by minimal operations or processes must not be treated as originating goods even where those minimal operations or processes meet the change of tariff classification requirement specified in that schedule.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y were inserted, as from 1 May 2006, by regulation [4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51O(3)(a): amended, on 22 October 2009, by [regulation 9](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337522) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 
 </details>
 
@@ -2452,32 +2501,34 @@ In regulations [51N to 51Y](#DLM221168), unless the context otherwise requires,�
 
 #### 51P Regional value content
 
-(1) Subject to subclauses [(2)](#DLM221212) and [(3)](#DLM221212), where Schedule [5](#DLM221682) specifies that goods are required to have a regional value content, the value of that content is calculated as follows:
+(1) Subject to subclauses (2) and (3), where [Schedule 5](#DLM221682) specifies that goods are required to have a regional value content, the value of that content is calculated as follows:
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2006_103_bdy_reg.4_eqn.2_gph.3_v1.jpg)
+|  |  |  |
+| --- | --- | --- |
+| RVC = | TV − VNM | × 100 |
+| TV |  |  |
 
-where—
+|  |  |
+| --- | --- |
+| where— |  |
+| RVC | is the regional value content expressed as a percentage |
+| TV | is the transaction value of the goods adjusted on an FOB basis, except as provided in subclause (3) |
+| VNM | (**value of non-originating materials**) is the transaction value of non-originating materials when they were first acquired or supplied to the producer of the goods, adjusted on a CIF basis, except as provided in subclause (4). |
 
-**RVC** is the regional value content expressed as a percentage
+(2) If the TV or VNM values do not exist or cannot be determined in accordance with [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act, the values are determined in accordance with [clauses 3 to 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that schedule.
 
-**TV** is the transaction value of the goods adjusted on an FOB basis, except as provided in subclause [(3)](#DLM221212)
-
-**VNM (value of non-originating materials)** is the transaction value of non-originating materials when they were first acquired or supplied to the producer of the goods, adjusted on a CIF basis, except as provided in subclause [(4)](#DLM221212).
-
-(2) If the TV or VNM values do not exist or cannot be determined in accordance with clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act, the values are determined in accordance with clauses [3 to 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that schedule.
-
-(3) For the purposes of the calculation required by subclause [(1)](#DLM221212), the value of non-originating materials must not be included if—
+(3) For the purposes of the calculation required by subclause (1), the value of non-originating materials must not be included if—
 
 - (a) those non-originating materials were used in the territory of a party to produce materials; and
 - (b) those materials were then used to produce the goods to which the calculation relates.
 
 (4) When the producer of goods does not export the goods directly, the value must be adjusted up to the point at which the purchaser received the goods within the territory of the party where the producer is located.
 
-(5) For the purposes of the calculation required by subclause [(1)](#DLM221212), in any case where the producer of goods who is in the territory of a party acquires non-originating materials in that territory, the value of the materials must not include freight, insurance, packing costs, or any other costs incurred in transporting the materials from the supplier's warehouse to the producer's location.
+(5) For the purposes of the calculation required by subclause (1), in any case where the producer of goods who is in the territory of a party acquires non-originating materials in that territory, the value of the materials must not include freight, insurance, packing costs, or any other costs incurred in transporting the materials from the supplier's warehouse to the producer's location.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y were inserted, as from 1 May 2006, by regulation [4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2491,11 +2542,11 @@ where—
 - (b) the quantities and value of the accessories, spare parts, or tools are normal for the originating goods; and
 - (c) in any case where the goods are subject to a regional value content requirement, the value of the accessories, spare parts, or tools is taken into consideration as originating or non-originating materials, as the case may be, in calculating the regional value content of the goods.
 
-(2) Subclause [(1)](#DLM221222) does not apply where the accessories, spare parts, or tools have been added solely for the purpose of artificially raising the regional value content of the goods.
+(2) Subclause (1) does not apply where the accessories, spare parts, or tools have been added solely for the purpose of artificially raising the regional value content of the goods.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y were inserted, as from 1 May 2006, by regulation [4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2503,15 +2554,15 @@ where—
 
 #### 51R Packaging materials and containers
 
-(1) Packaging materials and containers in which goods are packaged for retail sale, if classified with those goods, are not included in determining whether non-originating materials used in the production of those goods have undergone the applicable change in tariff classification as set out in Schedule [5](#DLM221682).
+(1) Packaging materials and containers in which goods are packaged for retail sale, if classified with those goods, are not included in determining whether non-originating materials used in the production of those goods have undergone the applicable change in tariff classification as set out in [Schedule 5](#DLM221682).
 
-(2) If goods described in subclause [(1)](#DLM221224) are subject to a regional value content requirement, the value of the packaging materials and containers used for retail sale are taken into consideration as originating or non-originating, as the case may be, in calculating the regional value content.
+(2) If goods described in subclause (1) are subject to a regional value content requirement, the value of the packaging materials and containers used for retail sale are taken into consideration as originating or non-originating, as the case may be, in calculating the regional value content.
 
 (3) Packaging materials and containers for shipment in which goods are packed exclusively for transport are not included in determining the origin of the goods.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y were inserted, as from 1 May 2006, by regulation [4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2523,7 +2574,7 @@ An indirect material is deemed an originating material without regard to where i
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y were inserted, as from 1 May 2006, by regulation [4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2531,11 +2582,11 @@ An indirect material is deemed an originating material without regard to where i
 
 #### 51T Transit through territories of non-parties
 
-Regulations [51O to 51S](#DLM221210) apply only in respect of goods transported directly between the parties, without entering the commerce of a non-party, unless the chief executive otherwise permits subject to conditions approved by the chief executive either generally or in a particular case.
+[Regulations 51O to 51S](#DLM221210) apply only in respect of goods transported directly between the parties, without entering the commerce of a non-party, unless the chief executive otherwise permits subject to conditions approved by the chief executive either generally or in a particular case.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y were inserted, as from 1 May 2006, by regulation [4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2546,12 +2597,12 @@ Regulations [51O to 51S](#DLM221210) apply only in respect of goods transported 
 (1) Goods are considered to be originating goods if they—
 
 - (a) include materials that were exported from a party to a non-party for processing and were subsequently reimported to the party; and
-- (b) meet the requirements set out in subclause [(2)](#DLM221230).
+- (b) meet the requirements set out in subclause (2).
 
 (2) The requirements are that—
 
-- (a) the goods are of a kind referred to in the tariff subheadings specified in Schedule [6](#DLM221965); and
-- (b) the total value of non-originating materials of the goods, calculated in accordance with subclause [(3)](#DLM221230), does not exceed 55% of their value; and
+- (a) the goods are of a kind referred to in the tariff subheadings specified in [Schedule 6](#DLM221965); and
+- (b) the total value of non-originating materials of the goods, calculated in accordance with subclause (3), does not exceed 55% of their value; and
 - (c) the materials that were exported from the party were wholly obtained or produced in the territory of the party or underwent, before being exported, processes of production or operation that went beyond minimal processes or operations; and
 - (d) the same producer produced the goods and the exported materials; and
 - (e) the reimported goods have been obtained through processes of production or operations of the exported materials; and
@@ -2559,17 +2610,17 @@ Regulations [51O to 51S](#DLM221210) apply only in respect of goods transported 
   - (i) performed in the territory of the party; and
   - (ii) the activity by which the goods were transformed into new goods different from the component parts or materials.
 
-(3) For the purposes of subclause [(2)(b)](#DLM221230), the total value of non-originating materials is—
+(3) For the purposes of subclause (2)(b), the total value of non-originating materials is—
 
 - (a) the value of any non-originating materials added in the territory of the party; plus
 - (b) the value of any other added materials; plus
 - (c) all other costs accumulated outside the territory of the party, including transportation costs.
 
-(4) This regulation prevails over regulation [51O](#DLM221210) and the product-specific requirements set out in Schedule [5](#DLM221682).
+(4) This regulation prevails over [regulation 51O](#DLM221210) and the product-specific requirements set out in [Schedule 5](#DLM221682).
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y were inserted, as from 1 May 2006, by regulation [4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2585,7 +2636,7 @@ Where an exporter in New Zealand becomes aware that the exporter has provided an
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y were inserted, as from 1 May 2006, by regulation [4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2599,7 +2650,7 @@ Where an exporter in New Zealand becomes aware that the exporter has provided an
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y were inserted, as from 1 May 2006, by regulation [4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2613,18 +2664,18 @@ Where an exporter in New Zealand becomes aware that the exporter has provided an
 - (b) requesting the customs administration of the exporting party to verify the origin of the goods:
 - (c) undertaking any other procedure that the Customs and the customs administration of the exporting party agree.
 
-(2) If the origin of goods cannot be determined in accordance with subclause [(1)](#DLM221236), the Customs may request, through the customs administration of the exporting party, to visit the premises of the exporter or producer in the territory of the exporting party to—
+(2) If the origin of goods cannot be determined in accordance with subclause (1), the Customs may request, through the customs administration of the exporting party, to visit the premises of the exporter or producer in the territory of the exporting party to—
 
 - (a) review any records that are relevant to origin of the goods; and
 - (b) observe the facilities used in the production of the goods.
 
 (3) The Customs must specify a period of 60 days from the date the written question or request is sent to the exporter or producer in which to respond.
 
-(4) The Customs may extend the period of 60 days specified under subclause [(3)](#DLM221236) by a maximum of 30 days.
+(4) The Customs may extend the period of 60 days specified under subclause (3) by a maximum of 30 days.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y were inserted, as from 1 May 2006, by regulation [4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2632,12 +2683,12 @@ Where an exporter in New Zealand becomes aware that the exporter has provided an
 
 #### 51Y Decision on origin
 
-(1) If the Customs is satisfied that the goods are originating goods under regulation [51X](#DLM221236), it must permit preferential access for the goods.
+(1) If the Customs is satisfied that the goods are originating goods under [regulation 51X](#DLM221236), it must permit preferential access for the goods.
 
 (2) Preferential tariff treatment may be denied if—
 
 - (a) the goods do not, or did not, meet the requirements of these regulations:
-- (b) the exporter or producer fails to respond fully to requests made by the Customs within the period specified under regulation [51X(3)](#DLM221236) or [(4)](#DLM221236):
+- (b) the exporter or producer fails to respond fully to requests made by the Customs within the period specified under [regulation 51X(3)](#DLM221236) or [(4)](#DLM221236):
 - (c) the requested customs administration is for any reason unable to comply with a request from the Customs to verify the origin of goods and advises the Customs of its inability or fails to respond to a request within 90 days:
 - (d) the exporter or producer does not agree to a visit by the Customs within 30 days of receiving the request.
 
@@ -2647,7 +2698,7 @@ Where an exporter in New Zealand becomes aware that the exporter has provided an
 
 <details><summary>Amendment history</summary>
 
-- Regulations 51N to 51Y were inserted, as from 1 May 2006, by regulation [4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulations 51N to 51Y: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 
 </details>
 
@@ -2745,18 +2796,17 @@ For the purposes of [regulation 51ZA](#DLM1657831), the following goods must be 
 
 (1) Where [Schedule 3A](#DLM1657864) refers to a regional value content the value of that content is calculated as follows:
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| RVC = |  | FOB – VNM | × 100 |
-|  | FOB |  |  |
+|  |  |  |
+| --- | --- | --- |
+| RVC = | FOB − VNM | × 100 |
+| FOB |  |  |
 
-where—
-
-*RVC* is the regional value content, expressed as a percentage
-
-*FOB* is the FOB value of the goods
-
-*VNM* is the CIF value of non-originating materials (including materials of undetermined origin).
+|  |  |
+| --- | --- |
+| where— |  |
+| RVC | is the regional value content, expressed as a percentage |
+| FOB | is the FOB value of the goods |
+| VNM | is the CIF value of non-originating materials (including materials of undetermined origin). |
 
 (2) The value of the non-originating materials is—
 
@@ -2939,18 +2989,18 @@ Where goods do not meet the tariff classification change requirements specified 
 
 #### 52 Time for lodgement of entry for excisable goods
 
-The time within which goods to which section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be entered is—
+The time within which goods to which [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be entered is—
 
-- (a) Except in the case of goods to which paragraph [(b)](#DLM221241) or paragraph [(c)](#DLM221241) of this regulation applies, 15 working days from the end of the month in which the goods were removed from the Customs controlled area:
-- (b) In the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
-  - (i) That are removed from a manufacturing area; and
-  - (ii) Where the total excise duty liability of the licensee in the period 1 July to 30 June in any one year is estimated by the licensee to be $5,000 or less,—
+- (a) except in the case of goods to which paragraph (b) or paragraph (c) of this regulation applies, 15 working days from the end of the month in which the goods were removed from the Customs controlled area:
+- (b) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
+  - (i) that are removed from a manufacturing area; and
+  - (ii) where the total excise duty liability of the licensee in the period 1 July to 30 June in any one year is estimated by the licensee to be $5,000 or less,—
 
   by the 15th working day of July in each year in respect of goods removed during the most recent 12-month period from 1 July to 30 June:
 
-- (c) In the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
-  - (i) That are removed from a manufacturing area; and
-  - (ii) Where the total excise duty liability of the licensee in the period 1 July to 30 June in any one year is estimated by the licensee to be more than $5,000 but less than $10,000,—
+- (c) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
+  - (i) that are removed from a manufacturing area; and
+  - (ii) where the total excise duty liability of the licensee in the period 1 July to 30 June in any one year is estimated by the licensee to be more than $5,000 but less than $10,000,—
 
   by the 15th working day of July in each year in respect of goods removed during the most recent 6-month period from 1 January to 30 June and by the 15th working day of January in each year in respect of goods removed during the most recent 6-month period from 1 July to 31 December.
 
@@ -2972,8 +3022,8 @@ The time within which goods to which section [70](https://github.com/joshmcarthu
 
 <details><summary>Amendment history</summary>
 
-- Regulation 52A was inserted, as from 15 October 1989, by regulation [3](#DLM220043) Customs and Excise Amendment Regulations (No 2) 1999 (SR 1999/309).
-- Regulation 52A was substituted, as from 9 January 2003, by regulation [4](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166764) Customs and Excise Amendment Regulations 2002 (SR 2002/356).
+- Regulation 52A: inserted, on 15 October 1989, by [regulation 3](#DLM220043) of the Customs and Excise Amendment Regulations (No 2) 1999 (SR 1999/309).
+- Regulation 52A: substituted, on 9 January 2003, by [regulation 4](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166764) of the Customs and Excise Amendment Regulations 2002 (SR 2002/356).
 
 </details>
 
@@ -2981,7 +3031,7 @@ The time within which goods to which section [70](https://github.com/joshmcarthu
 
 #### 53 Manner of specifying volume of alcohol
 
-Where, in respect of an entry required by section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the volume of alcohol in any alcoholic product is required to be shown, the person making the entry shall specify the volume of alcohol in accordance with the alcohol strength calculated in accordance with rules prescribed by the Chief Executive under section [288(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+Where, in respect of an entry required by [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the volume of alcohol in any alcoholic product is required to be shown, the person making the entry shall specify the volume of alcohol in accordance with the alcohol strength calculated in accordance with rules prescribed by the Chief Executive under [section 288(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 <a id="DLM221246"></a>
 
@@ -2999,50 +3049,50 @@ An entry of excisable goods is deemed to have been passed on the date it is sign
 
 #### 56 Certain goods removed from Customs controlled area exempt from entry
 
-(1) Subject to subclause [(2)](#DLM221248) of this regulation, goods subject to excise duty that are removed from a Customs controlled area in accordance with section [72(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, may be removed without being entered.
+(1) Subject to subclause (2) of this regulation, goods subject to excise duty that are removed from a Customs controlled area in accordance with [section 72(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, may be removed without being entered.
 
-(2) Subclause [(1)](#DLM221248) of this regulation shall not apply where a term, condition, or restriction imposed under section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in the licence granted in respect of the Customs controlled area requires that an entry shall be made.
+(2) Subclause (1) of this regulation shall not apply where a term, condition, or restriction imposed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in the licence granted in respect of the Customs controlled area requires that an entry shall be made.
 
 <a id="DLM221249"></a>
 
 #### 57 Payment of excise duty
 
-For the purposes of section [76(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the time within which excise duty must be paid is—
+For the purposes of [section 76(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the time within which excise duty must be paid is—
 
-- (a) In the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
-  - (i) That are removed from a manufacturing area; and
-  - (ii) Where the total excise duty liability of the licensee in the period 1 July to 30 June in any one year is estimated by the licensee to be $5,000 or less,—
+- (a) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
+  - (i) that are removed from a manufacturing area; and
+  - (ii) where the total excise duty liability of the licensee in the period 1 July to 30 June in any one year is estimated by the licensee to be $5,000 or less,—
 
   by the last working day of July in each year in respect of goods removed during the most recent 12-month period from 1 July to 30 June:
 
-- (b) In the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
-  - (i) That are removed from a manufacturing area; and
-  - (ii) Where the total excise duty liability of the licensee in the period 1 July to 30 June in any one year is estimated by the licensee to be more than $5,000 but less than $10,000,—
+- (b) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
+  - (i) that are removed from a manufacturing area; and
+  - (ii) where the total excise duty liability of the licensee in the period 1 July to 30 June in any one year is estimated by the licensee to be more than $5,000 but less than $10,000,—
 
   by the last working day of July in each year in respect of goods removed during the most recent 6-month period from 1 January to 30 June and by the last working day of January in each year in respect of goods removed during the most recent 6-month period from 1 July to 31 December:
 
-- (c) In the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
-  - (i) To which paragraphs [(a)](#DLM221249) and [(b)](#DLM221249) of this regulation do not apply; and
-  - (ii) That are removed from a manufacturing area or any area licensed for a purpose specified in regulation [6](#DLM220047) of these regulations,—
+- (c) in the case of alcoholic products specified in items 99.10 to 99.50 of Part A of Schedule 3 to the Act,—
+  - (i) to which paragraphs (a) and (b) of this regulation do not apply; and
+  - (ii) that are removed from a manufacturing area or any area licensed for a purpose specified in [regulation 6](#DLM220047) of these regulations,—
 
   the last working day of the month following the month in which the goods were removed from the Customs controlled area:
 
-- (d) In the case of other goods subject to excise duty that are removed from a manufacturing area, 15 working days after the last day of the month in which the goods were removed:
-- (e) In the case of goods being personal effects accompanying a person arriving from a point outside New Zealand, immediately on the presentation of a declaration required by regulation [26](#DLM220504) of these regulations:
-- (f) In the case of any other goods, immediately on removal from a Customs controlled area.
+- (d) in the case of other goods subject to excise duty that are removed from a manufacturing area, 15 working days after the last day of the month in which the goods were removed:
+- (e) in the case of goods being personal effects accompanying a person arriving from a point outside New Zealand, immediately on the presentation of a declaration required by [regulation 26](#DLM220504) of these regulations:
+- (f) in the case of any other goods, immediately on removal from a Customs controlled area.
 
 <a id="DLM221250"></a>
 
 #### 58 Duty credits
 
-The circumstances in which the licensee of a manufacturing area may claim, as a credit in the home consumption entry of goods required by section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, excise duty or excise-equivalent duty paid in respect of the goods, under section [85(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act are—
+The circumstances in which the licensee of a manufacturing area may claim, as a credit in the home consumption entry of goods required by [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, excise duty or excise-equivalent duty paid in respect of the goods, under [section 85(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act are—
 
-- (a) Where the goods are returned to the manufacturing area from which they were sold; and
-- (b) Where the goods are resold and re-entered for home consumption or export, or re-worked into product that is re-entered for home consumption or export.
+- (a) where the goods are returned to the manufacturing area from which they were sold; and
+- (b) where the goods are resold and re-entered for home consumption or export, or re-worked into product that is re-entered for home consumption or export.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 58 was amended, as from 9 January 2003, by regulation [5](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166766) Customs and Excise Amendment Regulations 2002 (SR 2002/356) by inserting the words “or excise-equivalent duty” after the words “excise duty”.
+- Regulation 58: amended, on 9 January 2003, by [regulation 5](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166766) of the Customs and Excise Amendment Regulations 2002 (SR 2002/356).
 
 </details>
 
@@ -3054,106 +3104,106 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
 
 #### 59 Business records
 
-(1) The business records required to be kept under section [95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be those records that are generated by, or that otherwise come within the possession or control of, the licensee, importer, or exporter, as the case may be, that are necessary to verify—
+(1) The business records required to be kept under [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be those records that are generated by, or that otherwise come within the possession or control of, the licensee, importer, or exporter, as the case may be, that are necessary to verify—
 
-- (a) Any entry required to be made under the Act; or
-- (b) The importation or exportation of any goods; or
-- (c) The custody or movement of any goods subject to the control of the Customs; or
-- (d) The manufacture of any goods subject to excise duty.
+- (a) any entry required to be made under the Act; or
+- (b) the importation or exportation of any goods; or
+- (c) the custody or movement of any goods subject to the control of the Customs; or
+- (d) the manufacture of any goods subject to excise duty.
 
-(2) Without limiting the generality of subclause [(1)](#DLM221253) of this regulation and subject to subclauses [(3) to (5)](#DLM221253) of this regulation, the following records are required to be kept:
+(2) Without limiting the generality of subclause (1) of this regulation and subject to subclauses (3) to (5) of this regulation, the following records are required to be kept:
 
-- (a) Shipping, importation, exportation, and transportation documentation including the following:
-  - (i) All entries required to be made under the Act:
-  - (ii) Entry documentation (including any declaration, certificate, permit, licence etc):
-  - (iii) Vouchers:
-  - (iv) Bills of lading, waybills, air waybills, consolidator waybills:
-  - (v) Shipping instructions, freight forwarders instructions:
-  - (vi) Insurance papers concerning any goods:
-  - (vii) Consignment notes:
-  - (viii) Import charges accounting details (including agent's fees, customs charges, wharf charges, and other fees and charges):
-  - (ix) Packing lists:
-  - (x) Manifests:
-  - (xi) Outturn records:
-  - (xii) Goods tally records:
-- (b) Ordering and purchase documentation including the following:
-  - (i) Orders, confirmations of orders:
-  - (ii) Purchase agreements:
-  - (iii) Products specifications:
-  - (iv) Contracts, conditions of purchase:
-  - (v) Royalty agreements, pricing agreements, negotiations on pricing agreements, warranty agreements:
-  - (vi) Invoices, proforma invoices:
-  - (vii) Commissions and brokerage agreements and details:
-  - (viii) Correspondence and any communication between the importer or exporter and any party related to the transaction:
-- (c) Manufacturing, stock, and resale documentation including the following:
-  - (i) Inwards goods register:
-  - (ii) Stock register:
-  - (iii) Sales records:
-  - (iv) Receipts journal:
-  - (v) Costing records:
-  - (vi) Production records:
-- (d) Banking and accounting information including the following:
-  - (i) Letters of credit, applications for letters of credit, bank drafts:
-  - (ii) Remittance advice:
-  - (iii) Receipts, cash books:
-  - (iv) Credit card transactions:
-  - (v) Telegraphic money transfers:
-  - (vi) Offshore monetary transactions:
-  - (vii) Cheque records:
-  - (viii) Evidence of payments by any other means, including information detailing non-cash compensation transactions:
-- (e) Chart and codes of accounts, accounting instruction manuals, and system and programme documentation that describes the accounting system used by the licensee, importer, exporter, or agent:
-- (f) Papers, books, registers, disks, films, tapes, sound tracks, and other devices or things in or on which information contained in the records described in paragraphs [(a) to (e)](#DLM221253) of this regulation are recorded or stored.
+- (a) shipping, importation, exportation, and transportation documentation including the following:
+  - (i) all entries required to be made under the Act:
+  - (ii) entry documentation (including any declaration, certificate, permit, licence etc):
+  - (iii) vouchers:
+  - (iv) bills of lading, waybills, air waybills, consolidator waybills:
+  - (v) shipping instructions, freight forwarders instructions:
+  - (vi) insurance papers concerning any goods:
+  - (vii) consignment notes:
+  - (viii) import charges accounting details (including agent's fees, customs charges, wharf charges, and other fees and charges):
+  - (ix) packing lists:
+  - (x) manifests:
+  - (xi) outturn records:
+  - (xii) goods tally records:
+- (b) ordering and purchase documentation including the following:
+  - (i) orders, confirmations of orders:
+  - (ii) purchase agreements:
+  - (iii) products specifications:
+  - (iv) contracts, conditions of purchase:
+  - (v) royalty agreements, pricing agreements, negotiations on pricing agreements, warranty agreements:
+  - (vi) invoices, proforma invoices:
+  - (vii) commissions and brokerage agreements and details:
+  - (viii) correspondence and any communication between the importer or exporter and any party related to the transaction:
+- (c) manufacturing, stock, and resale documentation including the following:
+  - (i) inwards goods register:
+  - (ii) stock register:
+  - (iii) sales records:
+  - (iv) receipts journal:
+  - (v) costing records:
+  - (vi) production records:
+- (d) banking and accounting information including the following:
+  - (i) letters of credit, applications for letters of credit, bank drafts:
+  - (ii) remittance advice:
+  - (iii) receipts, cash books:
+  - (iv) credit card transactions:
+  - (v) telegraphic money transfers:
+  - (vi) offshore monetary transactions:
+  - (vii) cheque records:
+  - (viii) evidence of payments by any other means, including information detailing non-cash compensation transactions:
+- (e) chart and codes of accounts, accounting instruction manuals, and system and programme documentation that describes the accounting system used by the licensee, importer, exporter, or agent:
+- (f) papers, books, registers, disks, films, tapes, sound tracks, and other devices or things in or on which information contained in the records described in paragraphs (a) to (e) of this regulation are recorded or stored.
 
-(3) Notwithstanding subclause [(2)](#DLM221253) of this regulation but subject to subclause [(1)](#DLM221253) of this regulation, the licensee of a Customs controlled area licensed for either or both of the purposes described in section [10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [10(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, shall keep or cause to be kept the records specified in paragraph [(a)](#DLM221253) and paragraph [(f)](#DLM221253) of subclause (2) of this regulation, but shall not be required to keep any of the other records specified in that subclause.
+(3) Notwithstanding subclause (2) of this regulation but subject to subclause (1) of this regulation, the licensee of a Customs controlled area licensed for either or both of the purposes described in [section 10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [10(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, shall keep or cause to be kept the records specified in paragraph (a) and paragraph (f) of subclause (2) of this regulation, but shall not be required to keep any of the other records specified in that subclause.
 
-(4) Notwithstanding subclause [(2)](#DLM221253) of this regulation, but subject to subclause [(1)](#DLM221253) of this regulation, the licensee of a Customs controlled area licensed for the purpose specified in regulation [6(a)](#DLM220047) of these regulations shall keep or cause to be kept the records specified in paragraphs [(a)](#DLM221253), [(b)](#DLM221253), [(c)](#DLM221253) and [(f)](#DLM221253) of subclause (2) of this regulation, but shall not be required to keep any of the other records specified in that subclause.
+(4) Notwithstanding subclause (2) of this regulation, but subject to subclause (1) of this regulation, the licensee of a Customs controlled area licensed for the purpose specified in [regulation 6(a)](#DLM220047) of these regulations shall keep or cause to be kept the records specified in paragraphs (a), (b), (c) and (f) of subclause (2) of this regulation, but shall not be required to keep any of the other records specified in that subclause.
 
-(5) Notwithstanding subclause [(2)](#DLM221253) of this regulation, but subject to subclause [(1)](#DLM221253) of this regulation, every exporter shall keep or cause to be kept the records specified in paragraphs [(a)](#DLM221253), [(b)](#DLM221253), and [(f)](#DLM221253) of subclause (2) of this regulation, but shall not be required to keep any of the other records specified in that subclause.
+(5) Notwithstanding subclause (2) of this regulation, but subject to subclause (1) of this regulation, every exporter shall keep or cause to be kept the records specified in paragraphs (a), (b), and (f) of subclause (2) of this regulation, but shall not be required to keep any of the other records specified in that subclause.
 
-(6) The records required to be kept by section [95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be kept for a period of 7 years.
+(6) The records required to be kept by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be kept for a period of 7 years.
 
 <a id="DLM221254"></a>
 
 #### 60 Goods damaged or deteriorated in condition
 
-The authority of the Chief Executive under section [113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods that are damaged or have deteriorated in condition prior to their release from the control of the Customs shall be subject to the following conditions:
+The authority of the Chief Executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods that are damaged or have deteriorated in condition prior to their release from the control of the Customs shall be subject to the following conditions:
 
-- (a) The Chief Executive must be satisfied that the damage or deterioration was not caused by the wilful act or negligence of the importer, or licensee of any Customs controlled area where the goods had been stored, or of any of the employees, or persons acting on behalf of the importer or licensee:
-- (b) The amount of the refund or remission of duty on any goods shall be in proportion to the extent to which the Chief Executive is satisfied that the goods are damaged or deteriorated in condition:
-- (c) Notwithstanding paragraph [(b)](#DLM221254) of this regulation, duty shall not be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the Chief Executive, or have been exported.
+- (a) the Chief Executive must be satisfied that the damage or deterioration was not caused by the wilful act or negligence of the importer, or licensee of any Customs controlled area where the goods had been stored, or of any of the employees, or persons acting on behalf of the importer or licensee:
+- (b) the amount of the refund or remission of duty on any goods shall be in proportion to the extent to which the Chief Executive is satisfied that the goods are damaged or deteriorated in condition:
+- (c) notwithstanding paragraph (b) of this regulation, duty shall not be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the Chief Executive, or have been exported.
 
 <a id="DLM221255"></a>
 
 #### 61 Goods destroyed, pillaged, or lost
 
-(1) The authority of the Chief Executive under section [113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods destroyed, pillaged, or lost prior to their release from the control of the Customs shall not be exercised unless the Chief Executive is satisfied that the destruction, pillage, or loss was not caused by the wilful act or negligence of the importer, or licensee of any Customs controlled area where the goods had been stored, or of any of the employees, or persons acting on behalf of the importer or licensee.
+(1) The authority of the Chief Executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods destroyed, pillaged, or lost prior to their release from the control of the Customs shall not be exercised unless the Chief Executive is satisfied that the destruction, pillage, or loss was not caused by the wilful act or negligence of the importer, or licensee of any Customs controlled area where the goods had been stored, or of any of the employees, or persons acting on behalf of the importer or licensee.
 
-(2) Notwithstanding subclause [(1)](#DLM221255) of this regulation, the authority of the Chief Executive under section [113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods destroyed, pillaged, or lost prior to their release from the control of the Customs shall not be exercised where the destruction, pillage, or loss has occurred while the goods were being transported between Customs controlled areas.
+(2) Notwithstanding subclause (1) of this regulation, the authority of the Chief Executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods destroyed, pillaged, or lost prior to their release from the control of the Customs shall not be exercised where the destruction, pillage, or loss has occurred while the goods were being transported between Customs controlled areas.
 
 <a id="DLM221256"></a>
 
 #### 62 Goods diminished in value
 
-The authority of the Chief Executive under section [113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit any duty on goods that have diminished in value prior to their release from the control of the Customs shall be subject to the following conditions:
+The authority of the Chief Executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit any duty on goods that have diminished in value prior to their release from the control of the Customs shall be subject to the following conditions:
 
-- (a) The refund or remission of duty is restricted to goods that have diminished in value while stored in a Customs controlled area licensed for the purpose described in section [10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
-- (b) In respect of imported goods, duty may be refunded or remitted only to the extent to which the duty that would be payable on the goods if exported from the country of exportation to New Zealand at the time at which the application for the refund or remission is made is less than the duty payable as determined in accordance with section [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
-- (c) Notwithstanding paragraphs [(a)](#DLM221256) and [(b)](#DLM221256) of this regulation, duty shall not in any case be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the Chief Executive.
+- (a) the refund or remission of duty is restricted to goods that have diminished in value while stored in a Customs controlled area licensed for the purpose described in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+- (b) in respect of imported goods, duty may be refunded or remitted only to the extent to which the duty that would be payable on the goods if exported from the country of exportation to New Zealand at the time at which the application for the refund or remission is made is less than the duty payable as determined in accordance with [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+- (c) notwithstanding paragraphs (a) and (b) of this regulation, duty shall not in any case be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the Chief Executive.
 
 <a id="DLM221257"></a>
 
 #### 63 Goods of faulty manufacture
 
-The authority of the Chief Executive under section [113(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on any goods that are of faulty manufacture shall be subject to the following conditions:
+The authority of the Chief Executive under [section 113(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on any goods that are of faulty manufacture shall be subject to the following conditions:
 
-- (a) The amount of the refund or remission on any goods shall be in proportion to the extent to which the Chief Executive is satisfied that the goods have diminished in value by reason of the fault in manufacture:
-- (b) Notwithstanding paragraph [(a)](#DLM221257) of this regulation, duty shall not be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the Chief Executive, or have been exported.
+- (a) the amount of the refund or remission on any goods shall be in proportion to the extent to which the Chief Executive is satisfied that the goods have diminished in value by reason of the fault in manufacture:
+- (b) notwithstanding paragraph (a) of this regulation, duty shall not be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the Chief Executive, or have been exported.
 
 <a id="DLM221258"></a>
 
 #### 64 Goods abandoned to the Crown
 
-The authority of the Chief Executive under section [113(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods abandoned to the Crown shall be exercised subject to the condition that the goods be disposed of or destroyed under the supervision of the Customs, in accordance with any directions issued by the Chief Executive (including any direction that the disposal or destruction be undertaken at the expense of the importer or owner of the goods).
+The authority of the Chief Executive under [section 113(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods abandoned to the Crown shall be exercised subject to the condition that the goods be disposed of or destroyed under the supervision of the Customs, in accordance with any directions issued by the Chief Executive (including any direction that the disposal or destruction be undertaken at the expense of the importer or owner of the goods).
 
 <a id="DLM221259"></a>
 
@@ -3167,15 +3217,18 @@ The authority of the Chief Executive under section [113(1)(c)](https://github.co
 
 #### 66 Security for duty on goods temporarily imported
 
-The condition under which a person giving security may be released from the provisions of that security for the purposes of section [116(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is that, unless otherwise permitted by the Chief Executive, written notice of an intention to export the goods shall be given not less than 6 working hours before the time at which the goods are due to be shipped for export.
+The condition under which a person giving security may be released from the provisions of that security for the purposes of [section 116(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is that, unless otherwise permitted by the Chief Executive, written notice of an intention to export the goods shall be given not less than 6 working hours before the time at which the goods are due to be shipped for export.
 
 <a id="DLM221261"></a>
 
 #### 67 Amount of drawback allowed
 
-Subject to regulations [68](#DLM221264), [69](#DLM221266), and [70](#DLM221267) of these regulations, the amount of duty allowed on drawback shall be the full amount of duty paid, or, in the case of goods used in New Zealand (other than goods referred to in section [117(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act or goods used only for trial, inspection, or demonstration), such a lesser amount to be calculated in accordance with the following formula—
+Subject to [regulations 68](#DLM221264), [69](#DLM221266), and [70](#DLM221267) of these regulations, the amount of duty allowed on drawback shall be the full amount of duty paid, or, in the case of goods used in New Zealand (other than goods referred to in [section 117(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act or goods used only for trial, inspection, or demonstration), such a lesser amount to be calculated in accordance with the following formula—
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_bdy_pt.viii_reg.67_eqn.47_gph.48_v1.jpg) a - X c b
+|  |  |
+| --- | --- |
+| a | × c |
+| b |  |
 
 where—
 
@@ -3187,22 +3240,22 @@ where—
 
 #### 68 Conditions on which drawback allowed
 
-(1) Except as provided in regulation [69](#DLM221266) of these regulations, drawback of duty may be allowed subject to the following conditions:
+(1) Except as provided in [regulation 69](#DLM221266) of these regulations, drawback of duty may be allowed subject to the following conditions:
 
-- (a) Unless otherwise allowed by the Chief Executive, written notice of not less than 6 working hours shall be given of an intention to ship goods for export under drawback and the exporter shall, when required by the Customs, make the goods available for examination:
-- (b) Where imported or excisable goods are exported or are to be exported under drawback, the exporter shall show on the drawback entry the kind, number, and date of the entry on which duty was paid, and shall if so required by the Customs produce the invoice or invoices relating to that entry together with such other documents or particulars as may be required by the Customs to verify the claim for drawback:
-- (c) On completion of the packing of the goods, the packages shall, if so required by the Chief Executive, be secured and sealed by any officer, and be forthwith conveyed to the place of shipment and shipped; or, if not so forthwith conveyed and shipped, the packages shall be removed to some place of security approved by the Chief Executive.
-- (d) Where—
-  - (i) A motor vehicle described in tariff heading 87.03 (other than a motor home or ambulance); or
-  - (ii) A light commercial vehicle of a kind that was, before the coming, into force of the Tariff (Motor Vehicles) Amendment Order 1998. described in any of tariff items 8704.21.11, 8704.31.11, or 8704.90.11—
+- (a) unless otherwise allowed by the Chief Executive, written notice of not less than 6 working hours shall be given of an intention to ship goods for export under drawback and the exporter shall, when required by the Customs, make the goods available for examination:
+- (b) where imported or excisable goods are exported or are to be exported under drawback, the exporter shall show on the drawback entry the kind, number, and date of the entry on which duty was paid, and shall if so required by the Customs produce the invoice or invoices relating to that entry together with such other documents or particulars as may be required by the Customs to verify the claim for drawback:
+- (c) on completion of the packing of the goods, the packages shall, if so required by the Chief Executive, be secured and sealed by any officer, and be forthwith conveyed to the place of shipment and shipped; or, if not so forthwith conveyed and shipped, the packages shall be removed to some place of security approved by the Chief Executive.
+- (d) where—
+  - (i) a motor vehicle described in tariff heading 87.03 (other than a motor home or ambulance); or
+  - (ii) a light commercial vehicle of a kind that was, before the coming, into force of the Tariff (Motor Vehicles) Amendment Order 1998. described in any of tariff items 8704.21.11, 8704.31.11, or 8704.90.11—
 
   is exported or is to be exported on or after 3 pm on 25 May 1998, the exporter satisfies the Chief Executive, whether by production of a contract of sale or otherwise, that the vehicle is not intended to be subsequently imported into New Zealand within a 12-month period following the date of the exportation of the vehicle.
 
-(2) The Chief Executive may, in his or her discretion, dispense with all or any of the requirements of paragraph [(b)](#DLM221264) of subclause (1) of this regulation.
+(2) The Chief Executive may, in his or her discretion, dispense with all or any of the requirements of paragraph (b) of subclause (1) of this regulation.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(d) was inserted, as from 3pm on 25 May 1998, by regulation [2](../1998/103-customs-and-excise-amendment-regulations-1998.md#DLM248197) Customs and Excise Amendment Regulations 1998 (SR 1998/103).
+- Subclause (1)(d): inserted, on 25 May 1998, by [regulation 2](../1998/103-customs-and-excise-amendment-regulations-1998.md#DLM248197) of the Customs and Excise Amendment Regulations 1998 (SR 1998/103).
 
 </details>
 
@@ -3210,7 +3263,7 @@ where—
 
 #### 69 Minimum amount of drawback allowable
 
-(1) Subject to subclause [(2)](#DLM221266) of this regulation, the minimum amount of drawback of duty allowable on goods in respect of an entry shall be $50.
+(1) Subject to subclause (2) of this regulation, the minimum amount of drawback of duty allowable on goods in respect of an entry shall be $50.
 
 (2) The circumstance in which drawback below $50 shall not be allowed is where the goods in respect of which the drawback of duty is claimed were exported by a person in the course of a business activity carried on by that person.
 
@@ -3222,20 +3275,20 @@ where—
 
 (2) The circumstances in which duty below $50 need not be collected are—
 
-- (a) When goods are imported by a member of the crew of any craft that arrives in New Zealand, and are declared on the crew declaration:
-- (b) When an entry for home consumption in respect of the importation of goods is made, or deemed to be made, or when no entry is required.
+- (a) when goods are imported by a member of the crew of any craft that arrives in New Zealand, and are declared on the crew declaration:
+- (b) when an entry for home consumption in respect of the importation of goods is made, or deemed to be made, or when no entry is required.
 
-(3) Notwithstanding subclause [(2)](#DLM221267) of this regulation, this regulation shall not apply to—
+(3) Notwithstanding subclause (2) of this regulation, this regulation shall not apply to—
 
-- (aa) Any tobacco products, that is, any goods specified in headings 24.02, 24.03, 99.60 and 99.65 of Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
-- (ab) any alcoholic beverages, that is any goods specified in headings 22.03, 22.04, 22.05, 22.06, 22.08, 99.10, 99.20, 99.25, 99.30, 99.45, and 99.50 of Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
-- (a) Any goods in respect of which a cause of forfeiture has arisen under the Act; or
-- (b) Goods on which a determination under the [Dumping and Countervailing Duties Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) has been made, except with the permission of the Minister of Commerce.
+- (aa) any tobacco products, that is, any goods specified in headings 24.02, 24.03, 99.60 and 99.65 of Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
+- (ab) any alcoholic beverages, that is any goods specified in headings 22.03, 22.04, 22.05, 22.06, 22.08, 99.10, 99.20, 99.25, 99.30, 99.45, and 99.50 of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
+- (a) any goods in respect of which a cause of forfeiture has arisen under the Act; or
+- (b) goods on which a determination under the [Dumping and Countervailing Duties Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) has been made, except with the permission of the Minister of Commerce.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3)(aa) was inserted, as from 8 June 2000, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/13-customs-and-excise-amendment-act-2000.md) Customs and Excise Amendment Act 2000 (2000 No 13)
-- Subclause (3)(ab) was inserted, as from 1 September 2007, by regulation [4](../2007/225-customs-and-excise-amendment-regulations-2007.md#DLM445317) Customs and Excise Amendment Regulations 2007 (SR 2007/225).
+- Subclause (3)(aa): inserted, on 8 June 2000, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/13-customs-and-excise-amendment-act-2000.md) of the Customs and Excise Amendment Act 2000 (2000 No 13)
+- Subclause (3)(ab): inserted, on 1 September 2007, by [regulation 4](../2007/225-customs-and-excise-amendment-regulations-2007.md#DLM445317) of the Customs and Excise Amendment Regulations 2007 (SR 2007/225).
 
 </details>
 
@@ -3243,7 +3296,7 @@ where—
 
 #### 71 Minimum amount of duty refundable
 
-(1) Subject to subclause [(2)](#DLM221270) of this regulation, the minimum amount of duty refundable on goods in respect of an entry shall be $50.
+(1) Subject to subclause (2) of this regulation, the minimum amount of duty refundable on goods in respect of an entry shall be $50.
 
 (2) The circumstance in which duty below $50 shall not be refunded is where the duty liability was incurred by a person in the course of a business activity carried on by that person.
 
@@ -3263,10 +3316,10 @@ where—
 
 #### 73 Time for making of Customs ruling
 
-The time prescribed for the purposes of section [120(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act within which a Customs ruling must be made is—
+The time prescribed for the purposes of [section 120(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act within which a Customs ruling must be made is—
 
-- (a) In the case of an application made under section [119(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, 150 days; and
-- (b) In all other cases, 40 days.
+- (a) in the case of an application made under [section 119(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, 150 days; and
+- (b) in all other cases, 40 days.
 
 <a id="DLM221274"></a>
 
@@ -3276,7 +3329,7 @@ The time prescribed for the purposes of section [120(2)](https://github.com/josh
 
 #### 74 Application for registration
 
-(1) An application to become a registered user of a Customs computerised entry processing system shall be in form [9](#DLM221652), and shall contain the particulars specified in that form.
+(1) An application to become a registered user of a Customs computerised entry processing system shall be in form 9, and shall contain the particulars specified in that form.
 
 (2) An applicant to become a registered user of a Customs computerised entry processing system must provide details of the hardware and software equipment to be used by him or her to transmit electronic messages.
 
@@ -3292,15 +3345,15 @@ The time prescribed for the purposes of section [120(2)](https://github.com/josh
 - (c) a deed poll of change of name; or
 - (d) any other comparable evidence of identity that is acceptable to the Chief Executive as evidence of the identity of the applicant.
 
-(5) If any form of personal identification required by subclause [(3)](#DLM221275), and if applicable subclause [(4)](#DLM221275), is not written in English,—
+(5) If any form of personal identification required by subclause (3), and if applicable subclause (4), is not written in English,—
 
 - (a) the applicant must provide an English translation of the personal identification; and
 - (b) the English translation provided must be certified by a translator nominated by the Chief Executive.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was substituted, as from 1 December 2004, by regulation [10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
-- Subclauses (3) to (5) were inserted, as from 1 December 2004, by regulation [10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Subclause (2): substituted, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Subclauses (3) to (5): inserted, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -3312,32 +3365,32 @@ The time prescribed for the purposes of section [120(2)](https://github.com/josh
 
 #### 75 Evidence of identity and entitlement to travel
 
-(1) The documents that a Customs officer may require to be produced for inspection under section [147(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act are as follows:
+(1) The documents that a Customs officer may require to be produced for inspection under [section 147(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act are as follows:
 
-- (a) Passport or certificate of identity:
-- (b) Tickets:
-- (c) Boarding pass:
-- (d) Driver's licence:
-- (e) Any identity card or similar document that has been issued to a person by the person's employer or by a financial institution, an organisation providing goods or services, an industrial union, a professional organisation, or a recreational organisation, that bears that person's signature or photograph.
+- (a) passport or certificate of identity:
+- (b) tickets:
+- (c) boarding pass:
+- (d) driver's licence:
+- (e) any identity card or similar document that has been issued to a person by the person's employer or by a financial institution, an organisation providing goods or services, an industrial union, a professional organisation, or a recreational organisation, that bears that person's signature or photograph.
 
-(2) A declaration required to be made under section [147(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be in form [10](#DLM221657).
+(2) A declaration required to be made under [section 147(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be in form 10.
 
 <a id="DLM221280"></a>
 
 #### 76 Disposal of samples of goods
 
-(1) This regulation applies to samples of goods that have been taken and used by the Customs for the purposes of section [151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+(1) This regulation applies to samples of goods that have been taken and used by the Customs for the purposes of [section 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 (2) Within one month after notice is given to the importer or exporter or owner, as the case may be, of the goods of the results of the examination, weighing, analysis, or testing, the importer, exporter, or owner, as the case may be, of the goods may apply to the Customs to have the goods released.
 
-(3) Subject to Parts [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act and subclause [(4)](#DLM221280) of this regulation, where an application is made under subclause [(2)](#DLM221280) of this regulation, the Customs shall release the goods to the importer, exporter, or owner, as the case may be, of the goods, who made the application.
+(3) Subject to [Parts 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act and subclause (4) of this regulation, where an application is made under subclause (2) of this regulation, the Customs shall release the goods to the importer, exporter, or owner, as the case may be, of the goods, who made the application.
 
 (4) The Customs may decline an application to release the goods made under this regulation if the goods have been consumed in the course of the examination, weighing, analysis, or testing of the goods.
 
 (5) Where—
 
-- (a) No application for the release of the goods is made within the period specified in subclause [(2)](#DLM221280) of this regulation; or
-- (b) An application is made, but the importer, exporter, or owner, as the case may be, of the goods who made the application fails to retrieve the goods within a period of one month after the date on which the application was received by the Customs,—
+- (a) no application for the release of the goods is made within the period specified in subclause (2) of this regulation; or
+- (b) an application is made, but the importer, exporter, or owner, as the case may be, of the goods who made the application fails to retrieve the goods within a period of one month after the date on which the application was received by the Customs,—
 
 the goods may be sold or destroyed by the Chief Executive as he or she thinks fit.
 
@@ -3345,23 +3398,23 @@ the goods may be sold or destroyed by the Chief Executive as he or she thinks fi
 
 #### 77 Securities for payment of duty
 
-The Chief Executive may require and take securities under section [156](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act of the following kinds:
+The Chief Executive may require and take securities under [section 156](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act of the following kinds:
 
-- (a) A bond (with or without sureties):
-- (b) A guarantee to her Majesty the Queen:
-- (c) A written undertaking in such form as the Chief Executive may require:
-- (d) A deposit of cash:
-- (e) A combination of any of the above.
+- (a) a bond (with or without sureties):
+- (b) a guarantee to her Majesty the Queen:
+- (c) a written undertaking in such form as the Chief Executive may require:
+- (d) a deposit of cash:
+- (e) a combination of any of the above.
 
 <a id="DLM221282"></a>
 
 #### 78 Search warrant
 
-Every search warrant issued pursuant to section [167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must be in form [11](#DLM221659).
+Every search warrant issued pursuant to [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must be in form 11.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 78 was amended, as from 9 January 2003, by regulation [6](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166767) Customs and Excise Amendment Regulations 2002 (SR 2002/356) by substituting the words “must be in” for the words “shall be”.
+- Regulation 78: amended, on 9 January 2003, by [regulation 6](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166767) of the Customs and Excise Amendment Regulations 2002 (SR 2002/356).
 
 </details>
 
@@ -3369,11 +3422,11 @@ Every search warrant issued pursuant to section [167](https://github.com/joshmca
 
 #### 78A Search and viewing warrant
 
-Every search and viewing warrant issued under section [38J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must be in form [11A](#DLM221663).
+Every search and viewing warrant issued under [section 38J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must be in form 11A.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 78A was inserted, as from 1 December 2004, by regulation [11](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295698) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 78A: inserted, on 1 December 2004, by [regulation 11](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295698) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -3381,7 +3434,7 @@ Every search and viewing warrant issued under section [38J](https://github.com/j
 
 #### 79 Report on emergency warrant
 
-A written report on the use of an emergency warrant under section [171(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be in form [12](#DLM221666).
+A written report on the use of an emergency warrant under [section 171(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be in form 12.
 
 <a id="DLM221287"></a>
 
@@ -3391,7 +3444,7 @@ A written report on the use of an emergency warrant under section [171(8)](https
 
 #### 80 Notice of seizure
 
-The notice of seizure of goods under section [227(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be in form [13](#DLM221668).
+The notice of seizure of goods under [section 227(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be in form 13.
 
 <a id="DLM221289"></a>
 
@@ -3403,15 +3456,15 @@ The notice of seizure of goods under section [227(1)](https://github.com/joshmca
 
 (1) An application for an appeal to be heard by a Customs Appeal Authority under the Act shall—
 
-- (a) Be in form [14](#DLM221670) and contain the particulars specified in that form; and
-- (b) Be filed in an office of the Tribunals Division of the Department for Courts; and
-- (c) Be accompanied by a fee of $400.
+- (a) be in form 14 and contain the particulars specified in that form; and
+- (b) be filed in an office of the Tribunals Division of the Department for Courts; and
+- (c) be accompanied by a fee of $400.
 
-(2) The fee prescribed by subclause [(1)(c)](#DLM221290) of this regulation is inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+(2) The fee prescribed by subclause (1)(c) of this regulation is inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(c) was amended, as from 1 July 2004, by regulation [3](../2004/163-customs-and-excise-amendment-regulations-no-2-2004.md#DLM264074)Customs and Excise Amendment Regulations (No 2) 2004 (SR 2004/163) by substituting the expression “$400” for the expression “$50”.
+- Subclause (1)(c): amended, on 1 July 2004, by [regulation 3](../2004/163-customs-and-excise-amendment-regulations-no-2-2004.md#DLM264074) of the Customs and Excise Amendment Regulations (No 2) 2004 (SR 2004/163).
 
 </details>
 
@@ -3419,15 +3472,15 @@ The notice of seizure of goods under section [227(1)](https://github.com/joshmca
 
 #### 81A Waiver of fee for appeal
 
-(1) In this regulation, **Registrar** means a person appointed under section [251](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+(1) In this regulation, **Registrar** means a person appointed under [section 251](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
-(2) The fee required under regulation [81](#DLM221290) may, on application to the Registrar by the person appealing, be waived if—
+(2) The fee required under [regulation 81](#DLM221290) may, on application to the Registrar by the person appealing, be waived if—
 
 - (a) the applicant has been granted legal aid in respect of the appeal; or
 - (b) the applicant has not been granted legal aid in respect of the appeal and the applicant—
-  - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), (h), and (j) of the definition of **income-tested benefit** in section 3(1) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
+  - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), (h), and (j) of the definition of **income-tested benefit** in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
   - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); or
-  - (iii) has a disposable income within the meaning of section [(4)(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md), and that disposable income does not exceed the amount referred to in section [9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of that Act.
+  - (iii) has a disposable income within the meaning of [section (4)(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000, and that disposable income does not exceed the amount referred to in [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of that Act.
 
 (3) The application to the Registrar for a waiver of the fee must be in a form approved for the purpose by the chief executive of the Ministry of Justice unless, in a particular case, the Registrar considers that an application in that form is not necessary.
 
@@ -3444,13 +3497,13 @@ The notice of seizure of goods under section [227(1)](https://github.com/joshmca
 (6) The Registrar may refund a fee that has already been paid if satisfied that—
 
 - (a) no application for a waiver of the fee was made; and
-- (b) the fee would have been waived, in accordance with subclause [(2)](#DLM221292), had that application been made; and
+- (b) the fee would have been waived, in accordance with subclause (2), had that application been made; and
 - (c) the criteria that would have justified that waiver still apply at the date of the application for the refund.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 81A was inserted, as from 1 July 2004, by regulation [4](../2004/163-customs-and-excise-amendment-regulations-no-2-2004.md#DLM264075) Customs and Excise Amendment Regulations (No 2) 2004 (SR 2004/163).
-- Subclause (2)(b)(ii) was amended, as from 21 April 2005, by section [9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting the words “New Zealand Superannuation and Retirement Income Act 2001” for the words “New Zealand Superannuation Act 2001”.
+- Regulation 81A: inserted, on 1 July 2004, by [regulation 4](../2004/163-customs-and-excise-amendment-regulations-no-2-2004.md#DLM264075) of the Customs and Excise Amendment Regulations (No 2) 2004 (SR 2004/163).
+- Subclause (2)(b)(ii): amended, on 21 April 2005, by [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 
 </details>
 
@@ -3458,7 +3511,7 @@ The notice of seizure of goods under section [227(1)](https://github.com/joshmca
 
 #### 82 Copy of application for appeal to be forwarded to Chief Executive
 
-Within 10 days after the date on which an application in accordance with regulation [81](#DLM221290) of these regulations is made, the Authority shall forward to the Chief Executive a copy of the application.
+Within 10 days after the date on which an application in accordance with [regulation 81](#DLM221290) of these regulations is made, the Authority shall forward to the Chief Executive a copy of the application.
 
 <a id="DLM221297"></a>
 
@@ -3476,7 +3529,7 @@ Within 10 days after the date on which an application in accordance with regulat
 
 #### 84 Form of declaration
 
-All declarations required or authorised by the Act shall, where not otherwise prescribed in these regulations or in rules made under section [288](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, be in form [15](#DLM221674).
+All declarations required or authorised by the Act shall, where not otherwise prescribed in these regulations or in rules made under [section 288](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, be in form 15.
 
 <a id="DLM221600"></a>
 
@@ -3492,68 +3545,68 @@ All declarations required or authorised by the Act shall, where not otherwise pr
 
 (1) In any case where the Chief Executive is empowered under the Act to sell any goods, the Chief Executive may sell such goods—
 
-- (a) By tender; or
-- (b) By auction.
+- (a) by tender; or
+- (b) by auction.
 
 (2) No bid or tender shall necessarily be accepted, and the goods may be re-offered until sold at a price satisfactory to the Chief Executive.
 
 (3) The Chief Executive, or any Customs officer authorised by the Chief Executive, may act as an auctioneer in the sale of the goods without being licensed in that behalf.
 
-(4) Notwithstanding subclause [(1)](#DLM221601) of this regulation, the Chief Executive may, in the case of perishable goods, accept such offer for purchase as may be made if the Chief Executive is satisfied with the amount offered.
+(4) Notwithstanding subclause (1) of this regulation, the Chief Executive may, in the case of perishable goods, accept such offer for purchase as may be made if the Chief Executive is satisfied with the amount offered.
 
 <a id="DLM221602"></a>
 
 #### 87 Dispersal of proceeds of sale
 
-(1) Except as may be provided in the Act, the proceeds of any sale made pursuant to regulation [86](#DLM221601) of these regulations are to be dispersed in the following manner and order of priority:
+(1) Except as may be provided in the Act, the proceeds of any sale made pursuant to [regulation 86](#DLM221601) of these regulations are to be dispersed in the following manner and order of priority:
 
-- (a) In payment of any costs and expenses incurred by the Customs in the storage or sale of the goods:
-- (b) In payment of any duty that may be owing in respect of the goods:
-- (c) In payment of Customs controlled area or other charges:
-- (d) In payment of any freight costs due in respect of the goods if written notice claiming such freight costs has been given to the Chief Executive:
-- (e) The residue of any proceeds shall be paid to the person, appearing to the Chief Executive, to be entitled thereto.
+- (a) in payment of any costs and expenses incurred by the Customs in the storage or sale of the goods:
+- (b) in payment of any duty that may be owing in respect of the goods:
+- (c) in payment of Customs controlled area or other charges:
+- (d) in payment of any freight costs due in respect of the goods if written notice claiming such freight costs has been given to the Chief Executive:
+- (e) ihe residue of any proceeds shall be paid to the person, appearing to the Chief Executive, to be entitled thereto.
 
-(2) Where no entry has been made in respect of the goods to which this regulation applies, the Chief Executive may, when assessing the duty that may be owing for the purposes of subclause [(1)(b)](#DLM221602) of this regulation, value the goods at the price for which they are sold and shall not be required to assess the goods for duty in accordance with Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to the Act.
+(2) Where no entry has been made in respect of the goods to which this regulation applies, the Chief Executive may, when assessing the duty that may be owing for the purposes of subclause (1)(b) of this regulation, value the goods at the price for which they are sold and shall not be required to assess the goods for duty in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to the Act.
 
 <a id="DLM221603"></a>
 
 #### 88 Application of Act to member of Armed Forces, access to Defence area, or craft under control of Defence Force
 
-(1) Except as provided in subclause [(2)](#DLM221603) of this regulation, and subject to the succeeding subclauses of this regulation, the powers conferred by Part [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act may be exercised in relation to—
+(1) Except as provided in subclause (2) of this regulation, and subject to the succeeding subclauses of this regulation, the powers conferred by [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act may be exercised in relation to—
 
-- (a) A member of the Armed Forces; or
-- (b) Access to a Defence area; or
-- (c) A craft under the control of the Defence Force,—
+- (a) a member of the Armed Forces; or
+- (b) access to a Defence area; or
+- (c) a craft under the control of the Defence Force,—
 
 in any circumstances where a Customs officer has reasonable cause to believe that an offence has been, is being, or is about to be, committed against the Act.
 
-(2) Notwithstanding subclause [(1)](#DLM221603) of this regulation, a Customs officer may exercise any power under section [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [155 to 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), or [163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in relation to—
+(2) Notwithstanding subclause (1) of this regulation, a Customs officer may exercise any power under [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [155 to 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), or [163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in relation to—
 
-- (a) A member of the Armed Forces; or
-- (b) Access to a Defence area; or
-- (c) A craft under the control of the Defence Force,—
+- (a) a member of the Armed Forces; or
+- (b) access to a Defence area; or
+- (c) a craft under the control of the Defence Force,—
 
 in the circumstances set out in, and in accordance with the provisions of, those sections notwithstanding that the Customs officer does not have reasonable cause to believe that an offence has been, is being, or is about to be, committed against the Act.
 
-(3) Subject to subclause [(4)](#DLM221603) of this regulation, where a Customs officer proposes to exercise any power conferred by Part [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act (except any of the powers referred to in subclause [(2)](#DLM221603) of this regulation) in relation to a member of the Armed Forces, the Customs officer shall advise the commanding officer of that member of the Armed Forces of the Customs officer's intention to exercise that power.
+(3) Subject to subclause (4) of this regulation, where a Customs officer proposes to exercise any power conferred by [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act (except any of the powers referred to in subclause (2) of this regulation) in relation to a member of the Armed Forces, the Customs officer shall advise the commanding officer of that member of the Armed Forces of the Customs officer's intention to exercise that power.
 
-(4) Subclause [(3)](#DLM221603) of this regulation shall not apply in any case where, in the opinion of the Customs officer, the delay that would be caused by the giving of the advice would unduly prejudice the exercise of the power.
+(4) Subclause (3) of this regulation shall not apply in any case where, in the opinion of the Customs officer, the delay that would be caused by the giving of the advice would unduly prejudice the exercise of the power.
 
-(5) Subject to subclauses [(6)](#DLM221603) and [(7)](#DLM221603) of this regulation, no Customs officer shall exercise any power of entry under the Act within a Defence area unless the Customs officer has first obtained the permission of the officer in charge of that Defence area to exercise the power of entry.
+(5) Subject to subclauses (6) and (7) of this regulation, no Customs officer shall exercise any power of entry under the Act within a Defence area unless the Customs officer has first obtained the permission of the officer in charge of that Defence area to exercise the power of entry.
 
-(6) An officer in charge of a Defence area in respect of which a Customs officer proposes to exercise a power of entry under the Act shall only withhold permission under subclause [(5)](#DLM221603) of this regulation where, in the opinion of that officer in charge, the exercise of the power of entry will prejudice the safety or security of the Defence area or any person within that area.
+(6) An officer in charge of a Defence area in respect of which a Customs officer proposes to exercise a power of entry under the Act shall only withhold permission under subclause (5) of this regulation where, in the opinion of that officer in charge, the exercise of the power of entry will prejudice the safety or security of the Defence area or any person within that area.
 
-(7) Notwithstanding subclause [(5)](#DLM221603) of this regulation, a Customs officer may exercise any power of entry under the Act within a Defence area if that Defence area is also a Customs controlled area.
+(7) Notwithstanding subclause (5) of this regulation, a Customs officer may exercise any power of entry under the Act within a Defence area if that Defence area is also a Customs controlled area.
 
-(8) Subject to subclause [(9)](#DLM221603) of this regulation, no Customs officer shall exercise any power of search on or in any craft under the control of the Defence Force unless the Customs officer has first obtained the permission of the commanding officer of that craft to exercise the power of search.
+(8) Subject to subclause (9) of this regulation, no Customs officer shall exercise any power of search on or in any craft under the control of the Defence Force unless the Customs officer has first obtained the permission of the commanding officer of that craft to exercise the power of search.
 
-(9) The commanding officer of a craft under the control of the Defence Force shall only withhold permission under subclause [(8)](#DLM221603) of this regulation where, in the opinion of that commanding officer, the exercise of the power of search will prejudice the safety or security of the craft or any person on or in that craft.
+(9) The commanding officer of a craft under the control of the Defence Force shall only withhold permission under subclause (8) of this regulation where, in the opinion of that commanding officer, the exercise of the power of search will prejudice the safety or security of the craft or any person on or in that craft.
 
 <a id="DLM221604"></a>
 
 ## Schedule 1 Annual licence fees for Customs controlled areas
 
-r [10](#DLM220053)
+[r 10](#DLM220053)
 
 <details><summary>Amendment history</summary>
 
@@ -3592,18 +3645,93 @@ r [10](#DLM220053)
 
 ### 1 Application for Customs controlled area licence
 
-Reg [8](#DLM220051)
+[r 8](#DLM220051)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.1_gph.53_v3.jpg) Section 11, Customs and Excise Act 1996 To the New Zealand Customs Service at: 1. Name of applicant: Trading as \[where applicable\]: Note: (a) Registered company: full registered name to be shown. (b) Partnership/Sole trader: full names of all persons involved and trading name if applicable. The Articles of Association are to be included with the application. 2. Application is hereby made for a Customs controlled area licence for the purposes of: (a) The manufacture of goods specified in Part A of the Third Schedule to the Customs and Excise Act 1996: (b) The deposit, keeping, or securing of imported or excisable goods, without payment of duty on the goods, pending the export of those goods: (c) The temporary holding of imported goods for the purposes of the examination of those goods under section 151 of the Customs and Excise Act 1996 (including the holding of the goods while they are awaiting examination): (d) The disembarkation, embarkation, or processing of persons arriving in or departing from New Zealand: (e) The processing of craft arriving in or departing from New Zealand or the loading or unloading of goods onto or from such craft: (f) the storage, by or for 1 of the following, of wine manufactured in New Zealand, where that wine cannot be physically accommodated within the manufacturing area in which it was manufactured: (i) the manufacturer of the wine: (ii) the first owner of the wine, if that person is not also the manufacturer of the wine: (g) The storage of imported goods, or goods manufactured in a manufacturing area, of a kind that are subject to duty, and on which such duty has not been paid, pending the sale of those goods to- (i) Persons departing to or arriving from a country outside New Zealand; or (ii) Persons exercising an entitlement to the supply of goods free of duty under the Customs and Excise Act 1996, or any other Act. Note: Delete the categories in (a) to (g) above that are not appropriate. Customs should be consulted if you are unsure which purpose is appropriate. 3. Address of principal place of business of applicant: 4. Address of other places at which the applicant carries on, or proposes to carry on business: Note: (a) State full address, postal address, telephone number in each place of business. (b) Indicate the nature of the business (or proposed business) at each place. 5. Legal description of the area to be licensed: Note: A detailed plan of the area should accompany this application. The plan should contain specific reference to any place where Customs controlled goods will be manufactured, stored or examined. Full details should be provided of any buildings, including dimensions, windows, doors and the nature of construction. 6. Specific activity to be undertaken in the area to be licensed and the hours of operation: 7. Any particular security measures that will be applied to the area to be licensed: 8. \[Where applicable\] Details of procedures and records used to account for the manufacture, movement, and storage of goods subject to the control of the Customs: If the application is for a Customs controlled area licence for any of the purposes specified in paragraph 2(a), (b), (f), and (g) above, complete paragraphs 9, 10, and 14 below. If the application is for a Customs controlled area licence for the purpose specified in paragraph 2(c) above, complete paragraphs 11, 12, and 14 below. If the application is for a Customs controlled area licence for the purpose specified in paragraph 2(d) above, complete paragraphs 13 and 14 below. 9. Details of the type of excisable goods to be manufactured or stored in the area to be licensed: Note: Description of the goods to be in the same form as in Part A of the Third Schedule to the Customs and Excise Act 1996 in the case of goods manufactured in New Zealand, and Part B of that Schedule in the case of imported goods. 10. Details of any licence currently held or previously held by the applicant to manufacture or store excisable goods in New Zealand: 11. Estimate of cargo volumes for the next three years in respect of the area to be licensed: 12. Nature of the cargo to be handled and equipment used for handling the cargo in respect of the area to be licensed: 13. Estimate of passenger volumes over the next three years in respect of the area to be licensed: 14. Contact person nominated by the applicant for the purpose of discussing this application: General information (i) In the case of an area licensed for any of the purposes specified in paragraph 2(b), (c), and (g) above, an annual licence fee shall be payable in accordance with the scale set out in the First Schedule to the Customs and Excise Regulations 1996. (ii) A form of security of a kind set out in regulation 77 of the Customs and Excise Regulations 1996 may be required. I hereby declare that the particulars contained in this application are true and correct. Signature of applicant: Date: ................ 19 ......
+[Section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.1_gph.80_v1.jpg)
+###### To the New Zealand Customs Service at:
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.1_gph.81_v1.jpg)
+- 1. Name of applicant:
+- Trading as \[*where applicable*\]:
+
+  |  |  |  |
+  | --- | --- | --- |
+  | *Note:* | *(a)* | *Registered company: full registered name to be shown.* |
+  |  | *(b)* | *Partnership/Sole trader: full names of all persons involved and trading name if applicable.* |
+  |  | *The Articles of Association are to be included with the application.* |  |
+
+- 2. Application is hereby made for a Customs controlled area licence for the purposes of:
+  - (a) the manufacture of goods specified in Part A of the [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to the Customs and Excise Act 1996:
+  - (b) the deposit, keeping, or securing of imported or excisable goods, without payment of duty on the goods, pending the export of those goods:
+  - (c) the temporary holding of imported goods for the purposes of the examination of those goods under [section 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (including the holding of the goods while they are awaiting examination):
+  - (d) the disembarkation, embarkation, or processing of persons arriving in or departing from New Zealand:
+  - (e) the processing of craft arriving in or departing from New Zealand or the loading or unloading of goods onto or from such craft:
+  - (f) the storage, by or for 1 of the following, of wine manufactured in New Zealand, where that wine cannot be physically accommodated within the manufacturing area in which it was manufactured:
+    - (i) the manufacturer of the wine:
+    - (ii) the first owner of the wine, if that person is not also the manufacturer of the wine:
+  - (g) the storage, by or for 1 of the following, of wine manufactured in New Zealand, where that wine cannot be physically accommodated within the manufacturing area in which it was manufactured—
+    - (i) the manufacturer of the wine:
+    - (ii) the first owner of the wine, if that person is not also the manufacturer of the wine:
+  - (h) the storage of imported goods, or goods manufactured in a manufacturing area of a kind that are subject to duty, and on which such duty has not been paid, pending the sale of those goods to—
+    - (i) persons departing to or arriving from a country outside New Zealand; or
+    - (ii) persons exercising an entitlement to the supply of goods free of duty under the Customs and Excise Act 1996, or any other Act.
+
+|  |  |
+| --- | --- |
+| *Note:* | *Delete the categories in (a) to (g) above that are not appropriate. Customs should be consulted if you are unsure which purpose is appropriate.* |
+
+- 3. Address of principal place of business of applicant:
+- 4. Address of other places at which the applicant carries on, or proposes to carry on business:
+
+|  |  |  |
+| --- | --- | --- |
+| *Note:* | *(a)* | *State full address, postal address, telephone number in each place of business.* |
+|  | *(b)* | *Indicate the nature of the business (or proposed business) at each place.* |
+
+- 5. Legal description of the area to be licensed:
+
+|  |  |
+| --- | --- |
+| *Note:* | *A detailed plan of the area should accompany this application. The plan should contain specific reference to any place where Customs controlled goods will be manufactured, stored or examined. Full details should be provided of any buildings, including dimensions, windows, doors and the nature of construction.* |
+
+- 6. Specific activity to be undertaken in the area to be licensed and the hours of operation:
+- 7. Any particular security measures that will be applied to the area to be licensed:
+- 8. \[*Where applicable*\] Details of procedures and records used to account for the manufacture, movement, and storage of goods subject to the control of the Customs:
+
+|  |  |
+| --- | --- |
+| • | If the application is for a Customs controlled area licence for any of the purposes specified in paragraph 2(a), (b), (f), and (g) above, complete paragraphs 9, 10, and 14 below. |
+| • | If the application is for a Customs controlled area licence for the purpose specified in paragraph 2(c) above, complete paragraphs 11, 12, and 14 below. |
+| • | If the application is for a Customs controlled area licence for the purpose specified in paragraph 2(d) above, complete paragraphs 13 and 14 below. |
+
+- 9. Details of the type of excisable goods to be manufactured or stored in the area to be licensed:
+
+|  |  |
+| --- | --- |
+| *Note:* | *Description of the goods to be in the same form as in Part A of the [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to the Customs and Excise Act 1996 in the case of goods manufactured in New Zealand, and Part B of that Schedule in the case of imported goods.* |
+
+- 10. Details of any licence currently held or previously held by the applicant to manufacture or store excisable goods in New Zealand:
+- 11. Estimate of cargo volumes for the next three years in respect of the area to be licensed:
+- 12. Nature of the cargo to be handled and equipment used for handling the cargo in respect of the area to be licensed:
+- 13. Estimate of passenger volumes over the next three years in respect of the area to be licensed:
+- 14. Contact person nominated by the applicant for the purpose of discussing this application:
+
+|  |  |
+| --- | --- |
+| **General information** |  |
+| *(i)* | *In the case of an area licensed for any of the purposes specified in paragraph 2(b), (c), and (g) above, an annual licence fee shall be payable in accordance with the scale set out in the [Schedule 1](#DLM221604) to the Customs and Excise Regulations 1996.* |
+| *(ii)* | *A form of security of a kind set out in [regulation 77](#DLM221281) of the Customs and Excise Regulations 1996 may be required.* |
+
+**I hereby declare that the particulars contained in this application are true and correct.**
+
+Signature of applicant:
+
+Date: \_\_\_\_ 19 \_\_\_\_ .
 
 <details><summary>Amendment history</summary>
 
-- Clause 2(f) was substituted, as from 1 January 2004, by section [127(2)](../../../act/public/2003/114-wine-act-2003.md#DLM223297) Wine Act 2003 (2003 No 114).
-- Clause 2(f) was substituted, as from 20 May 2004, by regulation [4](../2004/96-customs-and-excise-amendment-regulations-2004.md#DLM254832) Customs and Excise Amendment Regulations 2004 (SR 2004/96).
+- Clause 2(f): substituted, on 1 January 2004, by [section 127(2)](../../../act/public/2003/114-wine-act-2003.md#DLM223297) of the Wine Act 2003 (2003 No 114).
+- Clause 2(f): substituted, on 20 May 2004, by [regulation 4](../2004/96-customs-and-excise-amendment-regulations-2004.md#DLM254832) of the Customs and Excise Amendment Regulations 2004 (SR 2004/96).
 
 </details>
 
@@ -3611,23 +3739,57 @@ Reg [8](#DLM220051)
 
 ### 2 Customs controlled area licence
 
-Reg [9](#DLM220052)
+[r 9](#DLM220052)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.2_gph.54_v1.jpg) Section 12, Customs and Excise Act 1996 Pursuant to section 12 of the Customs and Excise Act 1996, I hereby grant to \[Name of licensee\] a Customs controlled area licence for the purposes of \[Specify purpose or purposes specified in section 10 of the Customs and Excise Act 1996 or regulation 6 of the Customs and Excise Regulations 1996 for which licence is granted\] for the area located at \[Specify area in respect of which licence granted\]. This licence is granted subject to the terms, conditions, and restrictions set out in the Procedure Statement issued with this licence. Dated at this day of 19 . Chief Executive of the New Zealand Customs Service Note: Section 13 of the Customs and Excise Act 1996 provides that the Chief Executive of the New Zealand Customs Service may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which this licence is subject.
+[Section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+
+Pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, I hereby grant to (Name of licensee) a Customs controlled area licence for the purposes of \[*specify purpose or purposes specified in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 or [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Regulations 1996 for which licence is granted*\] for the area located at \[*specify area in respect of which licence granted*\].
+
+This licence is granted subject to the terms, conditions, and restrictions set out in the Procedure Statement issued with this licence.
+
+Dated at \_\_\_\_ this \_\_\_\_ day of  \_\_\_\_ 19 \_\_\_\_  .
+
+Chief Executive of the New Zealand Customs Service
+
+|  |  |
+| --- | --- |
+| **Note:** | [Section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 provides that the Chief Executive of the New Zealand Customs Service may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which this licence is subject. |
 
 <a id="DLM221616"></a>
 
 ### 2A Application for CASE licence
 
-r [11A(a)](#DLM220057)
+[r 11A(a)](#DLM220057)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2004_379_end_sch.1_gph.8_v1.jpg)
+[Section 19C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2004_379_end_sch.1_gph.9_v1.jpg)
+**To** the New Zealand Customs Service
+
+at \[*place*\]
+
+Application is made for a CASE licence for the area specified in this application, for the purpose of storing goods for export (temporarily or otherwise) until they are transported (either directly or via another area or areas) to the place of shipment, and shipped.
+
+- 1 Name of applicant:
+- Trading as \[*if applicable*\]:
+  - \[Note:
+    - (a) *state full address, postal address, and telephone number for each place of business; and*
+    - (b) *indicate the nature of the business (or proposed business) at each place.*\]
+- 2 Address of applicant's principal place of business:
+- 3 Addresses of other places at which the applicant carries on, or proposes to carry on, business:
+  - \[Note:
+    - (a) *state full address, postal address, and telephone number for each place of business; and*
+    - (b) *indicate the nature of the business (or proposed business) at each place.*\]
+- 4 Legal description of area to be licensed as a CASE (Lot and DP number from Council area plan):
+
+|  |
+| --- |
+| \[*Note: A detailed plan of the area should accompany this application. The plan should contain specific reference to any place where goods subject to the control of the Customs will be stored or examined. Full details should be provided of any buildings, including dimensions, windows, doors, and the nature of construction.*\] |
+
+- 5 Specific activity to be undertaken in the area to be licensed and the hours of operation:
 
 <details><summary>Amendment history</summary>
 
-- Forms 2A and 2B were inserted, as from 1 December 2004, by regulation [12(1)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Forms 2A and 2B: inserted, on 1 December 2004, by [regulation 12(1)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -3635,13 +3797,23 @@ r [11A(a)](#DLM220057)
 
 ### 2B CASE Licence
 
-r [11B](#DLM220059)
+[r 11B](#DLM220059)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2004_379_end_sch.1_gph.10_v1.jpg)
+[Sections 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [19C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+
+Pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [section 19C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, I hereby grant a CASE licence to \[*name of licensee*\] for the area located at \[*specify area in respect of which the licence is granted*\].
+
+This licence enables the area specified above to be used for the purpose of storing goods for export (temporarily or otherwise) until they are transported (either directly or via another area or areas) to the place of shipment, and shipped.
+
+This licence is granted subject to the terms, conditions, and restrictions set out in the procedure statement issued with this licence.
+
+Dated at  \_\_\_\_ this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ .
+
+Chief Executive of the New Zealand Customs Service
 
 <details><summary>Amendment history</summary>
 
-- Forms 2A and 2B were inserted, as from 1 December 2004, by regulation [12(1)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Forms 2A and 2B:inserted, on 1 December 2004, by [regulation 12(1)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -3649,13 +3821,46 @@ r [11B](#DLM220059)
 
 ### 3 New Zealand passenger arrival card — Customs information
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.3_gph.55_v1.jpg)
+[r 26](#DLM220504)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.3_gph.56_v2.jpg)
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  | **NEW ZEALAND PASSENGER ARRIVAL CARD** |  |  |
+| ![Image](232-customs-and-excise-regulations-1996/1.jpg) |  |  |  |
+| family name |  |  |  |
+|  |  |  |  |
+|  | given or first names |  |  |
+|  |  |  |  |
+|  | passport number | c c c c c c c c c c c c |  |
+|  | flight number, orname of ship | c c c c c c c c c c c |  |
+|  |  |  |  |
+|  | nationality as shown on passport |  |  |
+|  |  |  |  |
+|  | date of birth  \_\_\_\_ day c c month c c year c c c c |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  | **Please turn over for more questions and to sign in** |
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Please answer the other side first** |  |  |  |  |  |  |
+| ![Image](232-customs-and-excise-regulations-1996/3.jpg) |  |  |  |  |  |  |
+|  | Are you bringing into New Zealand: See the Customs Notes |  |  |  |  |  |
+|  |  | Yes | No |  |  |  |
+| • | goods that may be prohibited or restricted? | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) |  |  |  |
+| • | goods over the personal concession for alcohol and tobacco products | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) |  |  |  |
+| • | goods over the NZ$700 personal concession, or for business or commercial use, or carried on behalf of other persons? | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) |  |  |  |
+| • | NZ$10,000 or more, or the equivalent in foreign currency? | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) | ![Image](232-customs-and-excise-regulations-1996/circle.jpg) |  |  |  |
+|  |  |  |  | ![Image](232-customs-and-excise-regulations-1996/7.jpg) | I declare that the information I have given is true, correct, and complete |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  | signature | date |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  | **Privacy** The information in this card is used for border security, data matching, immigration, statistical, and certain other purposes authorised by law. The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) provides you with rights of access to, and correction of, personal information held in readily retrievable form. (See the Privacy Statement.) |  |
 
 <details><summary>Amendment history</summary>
 
-- Form 3 was substituted, as from 1 August 1999, by regulation [3(1)](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289222) Customs and Excise Amendment Regulations 1999.
+- Form 3: substituted, on 1 August 1999, by [regulation 3(1)](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289222) of the Customs and Excise Amendment Regulations 1999.
 
 </details>
 
@@ -3663,15 +3868,76 @@ r [11B](#DLM220059)
 
 ### 3A Customs declared goods
 
-Reg [26](#DLM220504)
+[r 26](#DLM220504)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.3a_gph.59_v1.jpg) When you must make this declaration You must make this declaration if— • you answered yes to any of the first 3 questions, about goods, in part 3 of your New Zealand Passenger Arrival Card; or • you are asked by a Customs officer to make this declaration. What you must declare Please fill in the columns below for all goods that may be prohibited or restricted. Please fill in the columns below for all goods that you acquired overseas or from a duty free source in New Zealand and that— • are alcohol or tobacco products; or • are for business or commercial use; or • are carried on behalf of other persons; or • are of any other kind (except clothing, toiletries, or jewellery intended for your own personal use and not for gift, sale, or exchange). For more information, see the Customs Notes in the leaflet that was attached to your New Zealand Passenger Arrival Card. Description of Goods Price Paid Currency Official Use Only Declaration I (full name) declare the information I have given is true, correct, and complete. This declaration is also made in respect of \_\_\_\_ persons aged under 17 travelling with me. signature date Payment of Customs charges Payment of Customs charges may be made by cash or with an acceptable credit card. Privacy information This declaration is required under the Customs and Excise Act 1996. It will be collected from you by a Customs officer and will be held by the New Zealand Customs Service. The address of the New Zealand Customs Service is the Customhouse, 17-21 Whitmore Street, BOX 2218, Wellington. The Privacy Act 1993 provides you with rights of access to, and correction of, personal information held in readily retrievable form. Should you wish to exercise these rights, please contact the New Zealand Customs Service. The contact details are in the Privacy Statement in the leaflet that was attached to your New Zealand Passenger Arrival Card.
+###### When you must make this declaration
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.3a_gph.82_v1.jpg)
+You must make this declaration if—
+
+|  |  |
+| --- | --- |
+| • | you answered “yes” to any of the first 3 questions, about goods, in part 3 of your New Zealand Passenger Arrival Card; or |
+| • | you are asked by a Customs officer to make this declaration. |
+
+###### What you must declare
+
+Please fill in the columns below for **all** goods that may be prohibited or restricted.
+
+Please fill in the columns below for **all** goods that you acquired overseas or from a duty free source in New Zealand and that—
+
+|  |  |
+| --- | --- |
+| • | are alcohol or tobacco products; or |
+| • | are for business or commercial use; or |
+| • | are carried on behalf of other persons; or |
+| • | are of any other kind (except clothing, toiletries, or jewellery intended for your own personal use and not for gift, sale, or exchange). |
+
+For more information, see the Customs Notes in the leaflet that was attached to your New Zealand Passenger Arrival Card.
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Description of Goods | Price Paid | Currency | Official Use Only |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+###### Declaration
+
+I \[*full name*\] declare that the information I have given is true, correct, and complete. This declaration is also made in respect of  \_\_\_\_  persons aged under 17 travelling with me.
+
+|  |
+| --- |
+|  |
+| signature |
+|  |
+
+|  |
+| --- |
+|  |
+| date |
+|  |
+
+###### Payment of Customs charges
+
+Payment of Customs charges may be made by cash or with an acceptable credit card.
+
+###### Privacy information
+
+This declaration is required under the Customs and Excise Act 1996. It will be collected from you by a Customs officer and will be held by the New Zealand Customs Service. The address of the New Zealand Customs Service is the Customhouse, 17–21 Whitmore Street, Box 2218, Wellington.
+
+The Privacy Act 1993 provides you with rights of access to, and correction of, personal information held in readily retrievable form. Should you wish to exercise these rights, please contact the New Zealand Customs Service. The contact details are in the Privacy Statement in the leaflet that was attached to your New Zealand Passenger Arrival Card.
 
 <details><summary>Amendment history</summary>
 
-- Form 3A was inserted, as from 1 August 1999, by regulation [3(2)](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289222) Customs and Excise Amendment Regulations 1999.
+- Form 3A: inserted, on 1 August 1999, by [regulation 3(2)](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289222) of the Customs and Excise Amendment Regulations 1999.
 
 </details>
 
@@ -3679,13 +3945,13 @@ Reg [26](#DLM220504)
 
 ### 4 Aircrew declaration (New Zealand domiciled crew)
 
-Reg [26](#DLM220504)
+[r 26](#DLM220504)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2002_420_end_sch_frm.4_gph.7_v1.jpg)
+![Image](232-customs-and-excise-regulations-1996/form4.jpg)
 
 <details><summary>Amendment history</summary>
 
-- Form 4 was substituted, as from 3 February 2003, by regulation [5(1)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Form 4: substituted, on 3 February 2003, by [regulation 5(1)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
 
 </details>
 
@@ -3693,11 +3959,54 @@ Reg [26](#DLM220504)
 
 ### 4A Customs declared goods (New Zealand domiciled crew)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2002_420_end_sch_frm.4a_gph.8_v1.jpg)
+[r 26](#DLM220504)
+
+|  |  |
+| --- | --- |
+|  |  |
+| **When you must make this declaration** |  |
+| You must make this declaration if— |  |
+| • | you answered “yes” to any of the questions in the Customs section of your Aircrew Declaration (New Zealand Domiciled Crew); or |
+| • | you are asked by a Customs officer to make this declaration. |
+| **What you must declare** |  |
+| Please fill in the columns below for **all** goods, the importation of which may be unlawful or prohibited or restricted. |  |
+| Please fill in the columns below for **all** good that you are bringing into New Zealand that are— |  |
+| • | goods, including personal effects such as clothing, toiletries, and jewellery, that you acquired overseas or from a duty free source in New Zealand and are bringing into New Zealand for the first time; or |
+| • | alcohol or tobacco products; or |
+| • | goods for business, with a commercial use, or carried on the behalf of any other person(s). |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Description of Goods | Price Paid | Currency | Official Use Only |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+|  |
+| --- |
+| **Declaration** |
+|  |
+| I \_\_\_\_  \[*full name*\] declare that the information I have given is true, correct, and complete. |
+| Signature: \_\_\_\_  Date: |
+| **Payment of Customs charges** |
+| Payment of Customs charges may be made by cash or with an acceptable credit card. |
+| **Privacy Information** |
+| This declaration is required under the Customs and Excise Act 1996. It will be collected from you by a Customs officer and will be held by the New Zealand Customs Service. The address of the New Zealand Customs Service is the Customhouse 17–21 Whitmore Street, Box 2218, Wellington. The Privacy Act 1993 provides you with the right of access to, and correction of, personal information held in readily retrievable form. Should you wish to exercise these rights, please contact the New Zealand Customs Service. |
 
 <details><summary>Amendment history</summary>
 
-- Form 4A was inserted, as from 3 February 2003, by regulation [5(1)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Form 4A: inserted, on 3 February 2003, by regulation [regulation 5(1)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
 
 </details>
 
@@ -3705,13 +4014,13 @@ Reg [26](#DLM220504)
 
 ### 5 Aircrew declaration (New Zealand domiciled crew)
 
-Reg [26](#DLM220504)
+[r 26](#DLM220504)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2002_420_end_sch_frm.5_gph.9_v1.jpg)
+![Image](232-customs-and-excise-regulations-1996/form5.jpg)
 
 <details><summary>Amendment history</summary>
 
-- Form 5 was substituted, as from 3 February 2003, by regulation [5(2)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Form 5: substituted, on 3 February 2003, by [regulation 5(2)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
 
 </details>
 
@@ -3719,11 +4028,54 @@ Reg [26](#DLM220504)
 
 ### 5A Customs declared goods (New Zealand domiciled crew)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2002_420_end_sch_frm.5a_gph.10_v1.jpg)
+[r 26](#DLM220504)
+
+|  |  |
+| --- | --- |
+|  |  |
+| **When you must make this declaration** |  |
+| You must make this declaration if— |  |
+| • | you answered yes “to” any of the questions in the Customs section of your Aircrew Declaration (New Zealand Domiciled Crew); or |
+| • | you are asked by a Customs officer to make this declaration. |
+| **What you must declare** |  |
+| Please fill in the columns below for **all** goods, the importation of which may be unlawful or prohibited or restricted. |  |
+| Please fill in the columns below for **all** good that you are bringing into New Zealand that are— |  |
+| • | goods, including personal effects such as clothing, toiletries, and jewellery, that you acquired overseas or from a duty free source in New Zealand and are bringing into New Zealand for the first time; or |
+| • | alcohol or tobacco products; or |
+| • | goods for business, with a commercial use, or carried on the behalf of any other person(s). |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Description of Goods | Price Paid | Currency | Official Use Only |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+|  |
+| --- |
+| **Declaration** |
+|  |
+| I \_\_\_\_  \[*full name*\] declare that the information I have given is true, correct, and complete. |
+| Signature: \_\_\_\_  Date: |
+| **Payment of Customs charges** |
+| Payment of Customs charges may be made by cash or with an acceptable credit card. |
+| **Privacy Information** |
+| This declaration is required under the Customs and Excise Act 1996. It will be collected from you by a Customs officer and will be held by the New Zealand Customs Service. The address of the New Zealand Customs Service is the Customhouse 17–21 Whitmore Street, Box 2218, Wellington. The Privacy Act 1993 provides you with the right of access to, and correction of, personal information held in readily retrievable form. Should you wish to exercise these rights, please contact the New Zealand Customs Service. |
 
 <details><summary>Amendment history</summary>
 
-- Form 5A was inserted, as from 3 February 2003, by regulation [5(2)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Form 5A: inserted, on 3 February 2003, by [regulation 5(2)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
 
 </details>
 
@@ -3731,47 +4083,330 @@ Reg [26](#DLM220504)
 
 ### 6 Customs
 
-Reg [26](#DLM220504)
+[r 26](#DLM220504)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.6_gph.63_v1.jpg) INDIVIDUAL CREW DECLARATION (SEA) (NEW ZEALAND DOMICILED CREW) 1. Declaration of Goods (a) On arrival of the ship at the first port in New Zealand this form must be completed by each New Zealand domiciled member of the crew, in readiness to be handed to the Customs officer. The form is required in duplicate. Each person must state opposite his or her name all the goods in his or her possession or custody, other than those goods covered in paragraph 2 below, WHETHER TO BE LANDED OR NOT: (b) ALL GOODS FOUND IN THE SHIP AND NOT SHOWN ON THE FORM (EXCEPT THOSE GOODS EXEMPTED FROM DECLARATION), MAY BE LIABLE TO FORFEITURE AND THE OWNER OR PERSON IN POSSESSION TO PROSECUTION: (c) All goods must be produced to Customs on request. IF IN DOUBT ABOUT ANY ARTICLE, DECLARE IT. 2. Goods Not Required to be Declared: Personal effects are not required to be declared. Personal effects are defined as any clothing, toilet articles, or jewellery in your possession or custody that- \* Are intended for your own use or wear; and \* Are not intended for any other person or persons or for gift, sale, or exchange. 3. Goods that Must be Declared: (a) ALL GOODS IN YOUR POSSESSION OR CUSTODY other than those covered by paragraph 2: (b) Firearms and ammunition. 4. Landing of Goods in New Zealand No goods shall be landed without the written authority of a Customs officer. WARNING There are heavy penalties under New Zealand law for the illicit importation of drugs DRUG TRAFFICKING IS NOT WORTH THE RISK The declaration is required to be supplied to a Customs officer when you arrive in New Zealand. The Privacy Act 1993 provides rights of access to, and correction of, personal information held in readily retrievable form. The address of the agency that uses this form is: New Zealand Customs Service, The Customhouse, 17-21 Whitmore Street, Box 2218, Wellington. Read the reverse of this form before signing Signing Yes No If yes, please Port Date off this show the Port and of trip Date of: .......... Ship: ........ from: ........ arrived: ..... I, the undersigned, hereby declare in accordance with the instructions on the reverse side of this form that I have entered opposite my signature all goods which I own, or have in my possession or custody. I have declared all goods acquired overseas and from a Duty Free source in New Zealand which are required by this form to be declared, and I under take that none of these goods, nor any portion thereof, will be landed in New Zealand without the written authority of a Customs officer. NOTE: ALL GOODS EX NEW ZEALAND MUST BE EITHER: (1) listed in your Seaman's Book, or (2) accounted for on a Certificate of Export.
+###### INDIVIDUAL CREW DECLARATION (SEA) (NEW ZEALAND DOMICILED CREW)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.6_gph.83_v1.jpg)
+- 1. **Declaration of Goods**
+  - (a) On arrival of the ship at the first port in New Zealand this form must be completed by each New Zealand domiciled member of the crew, in readiness to be handed to the Customs officer. **The form is required in duplicate**. Each person must state opposite his or her name all the goods in his or her possession or custody, other than those goods covered in paragraph 2 below, WHETHER TO BE LANDED OR NOT:
+  - (b) ALL GOODS FOUND IN THE SHIP AND NOT SHOWN ON THE FORM (EXCEPT THOSE GOODS EXEMPTED FROM DECLARATION), MAY BE LIABLE TO FORFEITURE AND THE OWNER OR PERSON IN POSSESSION TO PROSECUTION:
+  - (c) All goods must be produced to Customs on request. IF IN DOUBT ABOUT ANY ARTICLE, DECLARE IT.
+- 2. **Goods not Required to be Declared:**
+- Personal effects are not required to be declared. Personal effects are defined as any clothing, toilet articles, or jewellery in your possession or custody that—
+  - • Are intended for your own use or wear; and
+  - • Are not intended for any other person or persons or for gift, sale, or exchange.
+- 3. **Goods that Must be Declared:**
+  - (a) ALL GOODS IN YOUR POSSESSION OR CUSTODY other than those covered by paragraph 2:
+  - (b) Firearms and ammunition.
+- 4. **Landing of Goods in New Zealand**
+- No goods shall be landed without the written authority of a Customs officer.
+
+###### **WARNING**
+
+###### **There are heavy penalties under New Zealand law for the illicit importation of drugs**
+
+###### **DRUG TRAFFICKING IS NOT WORTH THE RISK**
+
+|  |
+| --- |
+| This declaration is to be supplied to a Customs officer when you arrive in New Zealand. The Privacy Act 1993 provides rights of access to, and correction of, personal information held in readily retrievable form. The address of the agency that uses this form is: |
+| New Zealand Customs Service, The Customhouse, 17–21 Whitmore Street, Box 2218, Wellington. |
+
+|  |
+| --- |
+| Form 6—*continued* |
+| **Read the reverse of this form before signing** |
+| |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |
+| Signing off this trip | Yes | No | If yes, please show the Port and Date | Port of | Date |
+|  |  |  |  |  |  | |
+| of: \_\_\_\_  \_\_\_\_  Ship: \_\_\_\_  \_\_\_\_ from: \_\_\_\_  \_\_\_\_ arrived: |
+| I, the undersigned, hereby declare in accordance with the instructions on the reverse side of this form that I have entered opposite my signature all goods which I own, or have in my possession or custody. I have declared all goods acquired overseas and from a Duty Free source in New Zealand which are required by this form to be declared, and I undertake that none of these goods, nor any portion thereof, will be landed in New Zealand without the written authority of a Customs Officer. |
+| NOTE: ALL GOODS EX NEW ZEALAND MUST BE EITHER: (1) listed in your Seaman's Book, or (2) accounted for on a Certificate of Export. |
+| |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SURNAME (block capitals) | Tobacco Products | Alcohol | Port of<br>Landing | Other Goods | Purchas<br> Price | Port of<br>Landing | Customs Use Only |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| GIVEN OR FIRST NAMES |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| SIGNATURE |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| RANK |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | |
+
+|  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |
+| Signing off this trip | Yes | No | If yes, please show the Port and Date | Port of | Date |
+|  |  |  |  |  |  |
+
+|  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SURNAME (block capitals) | Tobacco Products | Alcohol | Port of<br>Landing | Other Goods | Purchas<br> Price | Port of<br>Landing | Customs Use Only |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| GIVEN OR FIRST NAMES |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| SIGNATURE |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| RANK |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
 
 <a id="DLM221646"></a>
 
 ### 7 Customs
 
-Reg [26](#DLM220504)
+[r 26](#DLM220504)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.7_gph.65_v1.jpg) INDIVIDUAL CREW DECLARATION (SEA) (NON-NEW ZEALAND DOMICILED CREW) 1. Declaration of Goods (a) On arrival of the ship at the first port in New Zealand, this form must be completed by the master, officers, and every member of the crew, in readiness to be handed to the Customs officer. ONE COPY ONLY OF THE FORM IS REQUIRED. (b) ALL GOODS FOUND IN THE SHIP AND NOT SHOWN ON THE FORM (EXCEPT THOSE GOODS EXEMPTED FROM DECLARATION) MAY BE LIABLE TO FORFEITURE AND THE OWNER OR PERSON IN POSSESSION TO PROSECUTION. (c) All goods must be produced to Customs on request, and will be liable to check at the port of departure for overseas. IF IN DOUBT ABOUT ANY ARTICLE, DECLARE IT. 2. Goods Not Required to be Declared: Personal effects are not required to be declared. Personal effects are defined as any clothing, toilet articles, or jewellery in your possession or custody that- \* Are intended for your own use or wear; and \* Are not intended for any other person or persons or for gift, sale, or exchange. 3. Goods that Must be Declared: (a) ALL GOODS FOR LANDING IN NEW ZEALAND: (b) Other goods destined for places outside New Zealand. (Only if total value exceeds NZ $100.): (c) All quantities of tobacco and alcohol products in your possession: (d) Firearms and ammunition. 4. Landing of Goods in New Zealand No goods shall be landed without the written authority of a Customs officer. 5. Placing of Goods under Seal The Customs officer may require any goods to be placed under seal while the vessel is in New Zealand. This includes articles or publications which could be regarded as indecent. WARNING There are heavy penalties under New Zealand law for the illicit importation of drugs. DRUG TRAFFICKING IS NOT WORTH THE RISK Declaration by Person in Charge I, ...........................................; Person in Charge of the hereby certify that this form consisting of pages numbered ........ to ........ contains my signature and the signatures of all officers and members of my crew, and they have been notified that all articles in their possession or custody, as detailed above, must be entered thereon. Master: ........................................... Date:............ Official Use: I certify that all goods shown as remaining under seal and all articles shown as being left in possession were on board or have been satisfactorily accounted for at the time of the ship's departure from New Zealand for .................................................... on the ............ day of ............ 19 ....... ................... Customs officer (Stamp) Port of .................. Date ................. Read the reverse of this form before signing Use as many spaces as necessary CREW DECLARATION Page No ........... Port of ........ Ship: .......... from: ........ arrived: ........... 19... I, the undersigned, person in charge, officer, or member of the crew, hereby declare in accordance with the instructions on the reverse side of this form that I have entered opposite my signature all goods which are required by this form to be declared, and I undertake that none of these goods, nor any portion thereof, will be landed in New Zealand without the authority of a Customs officer.
+###### INDIVIDUAL CREW DECLARATION (SEA) (NON-NEW ZEALAND DOMICILED CREW)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.7_gph.84_v1.jpg)
+- 1. **Declaration of Goods**
+  - (a) On arrival of the ship at the first port in New Zealand, this form must be completed by the master, officers, and every member of the crew, in readiness to be handed to the Customs officer. ONE COPY ONLY OF THE FORM IS REQUIRED.
+  - (b) ALL GOODS FOUND IN THE SHIP AND NOT SHOWN ON THE FORM (EXCEPT THOSE GOODS EXEMPTED FROM DECLARATION) MAY BE LIABLE TO FORFEITURE AND THE OWNER OR PERSON IN POSSESSION TO PROSECUTION.
+  - (c) All goods must be produced to Customs on request. IF IN DOUBT ABOUT ANY ARTICLE, DECLARE IT.
+- 2. **Goods not Required to be Declared:**
+- Personal effects are not required to be declared. Personal effects are defined as any clothing, toilet articles, or jewellery in your possession or custody that—
+  - • Are intended for your own use or wear; and
+  - • Are not intended for any other person or persons or for gift, sale, or exchange.
+- 3. **Goods that Must be Declared:**
+  - (a) ALL GOODS FOR LANDING IN NEW ZEALAND:
+  - (b) Other goods destined for places outside New Zealand. (Only if total value exceeds NZ $100.):
+  - (c) All quantities of tobacco and alcohol products in your possession:
+  - (d) Firearms and ammunition.
+- 4. **Landing of Goods in New Zealand**
+- No goods shall be landed without the written authority of a Customs officer.
+- 5. **Placing of Goods under Seal**
+- The Customs officer may require any goods to be placed under seal while the vessel is in New Zealand. This includes articles or publications which could be regarded as indecent.
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.7_gph.85_v1.jpg)
+###### **WARNING**
+
+###### **There are heavy penalties under New Zealand law for the illicit importation of drugs**
+
+###### **DRUG TRAFFICKING IS NOT WORTH THE RISK**
+
+###### Declaration by Person in Charge
+
+I, \_\_\_\_ ; Person in Charge of the “ \_\_\_\_ ” hereby certify that this form consisting of pages numbered  \_\_\_\_  to  \_\_\_\_  contains my signature and the signatures of all officers and members of my crew, and they have been notified that all articles in their possession or custody, as detailed above, must be entered thereon.
+
+Master: \_\_\_\_  Date:
+
+###### Official Use:
+
+I certify that all goods shown as remaining under seal and all articles shown as being left in possession were on board or have been satisfactorily accounted for at the time of the ship's departure from New Zealand for  \_\_\_\_  on the  \_\_\_\_  day of  \_\_\_\_  19  \_\_\_\_ .
+
+Customs officer
+
+|  |  |  |
+| --- | --- | --- |
+| (Stamp) | Port of | Date |
+
+|  |
+| --- |
+| Form 7—*continued* |
+|  |
+| **Read the reverse of this form before signing**<br>Use as many spaces as necessary |
+|  |
+| **CREW DECLARATION** |
+| Page No. \_\_\_\_ |
+| Port of  \_\_\_\_ Ship: \_\_\_\_ from \_\_\_\_ arrived \_\_\_\_ 19 \_\_\_\_ |
+| I, the undersigned, person in charge, officer, or member of the crew, hereby declare in accordance with the instructions on the reverse side of this form that I have entered opposite my signature all goods which are required by this form to be declared, and I undertake that none of these goods, nor any portion thereof, will be landed in New Zealand without the authority of a Customs officer. |
+|  |
+| |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | LIST OF GOODS REQUIRED TO BE DECLARED. **Note: please read the reverse side of this form.** |  |  |  |  |  |  |  |  |  |  |
+| Name (in block capitals)<br>Signature, Date. | Rank | Tobacco (grams) | Cigars (No.) | Cigar- ettes (No.) | Spirits (Bottles) | Wines (Bottles) | Beer (Bottles or Cans) | Firearms<br>and/or ammunition | Goods for landing in New Zealand: Port of Landing | Model and serial numbers | Value ($NZ) for goods to be landed | Customs Use Only |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  | |
+
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | LIST OF GOODS REQUIRED TO BE DECLARED. **Note: please read the reverse side of this form.** |  |  |  |  |  |  |  |  |  |  |
+| Name (in block capitals)<br>Signature, Date. | Rank | Tobacco (grams) | Cigars (No.) | Cigar- ettes (No.) | Spirits (Bottles) | Wines (Bottles) | Beer (Bottles or Cans) | Firearms<br>and/or ammunition | Goods for landing in New Zealand: Port of Landing | Model and serial numbers | Value ($NZ) for goods to be landed | Customs Use Only |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 <a id="DLM221650"></a>
 
 ### 8 Warrant for compulsory acquisition of goods
 
-Reg [31](#DLM220521)
+[r 31](#DLM220521)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.8_gph.67_v1.jpg) Section 63, Customs and Excise Act 1996 I, ........., Chief Executive of the New Zealand Customs Service, hereby exercise the Crown's right under section 63(1) of the Customs and Excise Act 1996 to acquire the goods described in the attached schedule from \[State name of person from whom goods are being acquired\] of \[Address\] Signature Date SCHEDULE OF GOODS BEING ACQUIRED \[Describe goods being acquired\]
+[Section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+
+I,  \_\_\_\_ ; Chief Executive of the New Zealand Customs Service, hereby exercise the Crown's right under section 63(1) of the Customs and Excise Act 1996 to acquire the goods described in the attached schedule from \[*state name of person from whom goods are being acquired*\] of \[*address*\] \_\_\_\_ .
+
+Signature
+
+Date
+
+###### SCHEDULE OF GOODS BEING ACQUIRED
+
+###### \[*Describe goods being acquired*\]
 
 <a id="DLM221652"></a>
 
 ### 9 Application for registration as a user of a Customs computerised entry processing system
 
-Reg [74(1)](#DLM221275)
+[r 74(1)](#DLM221275)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2004_379_end_sch.2_gph.11_v1.jpg)
+Section 132, Customs and Excise Act 1996
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2004_379_end_sch.2_gph.12_v1.jpg)
+Application for registration as a user of a Customs computerised entry processing system is made in accordance with the details set out below.
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2004_379_end_sch.2_gph.13_v1.jpg)
+|  |  |
+| --- | --- |
+|  |  |
+| **Section 1: Applicant identification details** | Customs Declarant Code: |
+| Surname: |  |
+|  |  |
+
+First names:
+
+Other names by which you are known:
+
+Date of birth:
+
+\_\_\_\_
+
+*Form of identification*
+
+Birth certificate No:
+
+Official photo identification:
+
+\*Passport No:
+
+\*New Zealand driver's licence No:
+
+\*Other comparable photo identification and No:
+
+\_\_\_\_
+
+Evidence of change in name, if your name is different from that on your birth certificate:
+
+\*Marriage certificate; or
+
+\*Dissolution of marriage order; or
+
+\*Deed poll of change of name; or
+
+\*Other comparable evidence of identity.
+
+\*Delete if inapplicable.
+
+###### Section 2: Applicant contact details
+
+*Work contact details*
+
+Company name:
+
+Mailing address:
+
+Physical address:
+
+Phone No:
+
+Email address:
+
+\_\_\_\_
+
+*Home contact details*
+
+Mailing address:
+
+Physical address:
+
+Phone No:
+
+Email address:
+
+###### Section 3: Reasons for registration
+
+|  |  |
+| --- | --- |
+| Indicate which of the following reasons apply: |  |
+| Importing goods for your own use | Yes/No |
+| Exporting goods in your own name | Yes/No |
+| Employed by or conducting business as a— |  |
+| Customs broker dealing in imports | Yes/No |
+| Company/entity that imports goods | Yes/No |
+| Customs broker dealing in exports | Yes/No |
+| Company/entity that exports goods | Yes/No |
+
+###### Section 4: Customs Client Code details
+
+If you are importing goods for your own use or exporting goods in your own name, state your Customs Client Code number:
+
+If you are employed by or conducting business as a company/entity that imports or exports goods, state the name/s and Customs Client Code/s of the company (*or* companies) or entity (*or* entities) in whose name you wish to lodge entries:
+
+If you are employed by or conducting business as a Customs broker, state the name/s or the Customs Client Code/s of the broker company (*or* companies) in whose name you wish to lodge entries:
+
+###### Section 5: Transmission details
+
+|  |  |
+| --- | --- |
+| How do you, or will you, transmit entries to the Customs? |  |
+| The New Zealand Customs Service's Internet<br>website (www.customsentry.govt.nz) | Yes/No |
+| A commercial software package | Yes/No |
+| \[*State name of commercial software package.*\] |  |
+| A system developed for your company | Yes/No |
+
+###### Section 6: Declaration
+
+I,  \_\_\_\_ , declare that the information I have provided is true, correct, and complete.
+
+I am aware of the provisions of [sections 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to 136 of the Customs and Excise Act 1996.
+
+Signature of applicant
+
+Date
+
+###### *Privacy Act 1993*
+
+You are advised that the information requested on this form is collected to enable you to enter goods by electronic messages in the prescribed form and for the Customs to verify the correctness of the entries for Customs purposes.
+
+The Customs and Excise Act 1996 provides that every entry of goods shall be made in such form and within such time and in such manner as may be prescribed. If you do not supply the information you will not be able to enter goods by means of an electronic message through the Customs computerised entry systems.
+
+- • the Business Assistance sections at Regional Ports; or
+- • any Customs Office.
 
 <details><summary>Amendment history</summary>
 
-- Form 9 was substituted, as from 1 December 2004, by regulation [12(2)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Form 9: substituted, on 1 December 2004, by [regulation 12(2)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -3779,23 +4414,84 @@ Reg [74(1)](#DLM221275)
 
 ### 10 Customs declaration regarding identity and entitlement to travel
 
-Reg [75](#DLM221279)
+[r 75](#DLM221279)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.10_gph.69_v1.jpg) Section 147, Customs and Excise Act 1996 I ........................, of ......................................... \[Full name\] \[Address\] having been required by a Customs officer to produce for inspection one or more of the documents specified in regulation 75 of the Customs and Excise Regulations 1996, and being unable to do so, declare that the particulars of my name and address specified above are true and correct. Signature: ............................... Date: ....................... Notes: 1. This declaration must be completed on demand made by a Customs officer. 2. The documents specified in regulation 75 of the Customs and Excise Regulations 1996 are: (a) Passport or certificate of identity: (b) Tickets: (c) Boarding pass: (d) Driver's licence: (e) Any identity card or similar document that has been issued to a person by the person's employer or by a financial institution, an organisation providing goods or services, an industrial union, a professional organisation, or a recreational organisation, that bears that person's signature or photograph. For Official Use Only Flight/Ship's Voyage No: Signature of Customs Officer: ................. Date: ................. Privacy Act 1993 This personal information collected by the New Zealand Customs service may be held pursuant to the Customs and Excise Act 1996. Under the Privacy Act you have certain rights of access to and correction of personal information held about you by the New Zealand Customs Service. Access may be sought from: New Zealand Customs service The Customhouse Whitmore Street Box 2218 Wellington
+[Section 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+
+I \[*full name*\], of \[*address*\], having been required by a Customs officer to produce for inspection one or more of the documents specified in [regulation 75](#DLM221279) of the Customs and Excise Regulations 1996, and being unable to do so, declare that the particulars of my name and address specified above are true and correct.
+
+Signature:<br>Date:
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| *Notes:* | *1.* | *This declaration must be completed on demand made by a Customs officer.* |  |
+|  | *2.* | *The documents specified in [regulation 75](#DLM221279) of the Customs and Excise Regulations 1996 are:* |  |
+|  |  | *(a)* | *Passport or certificate of identity:* |
+|  |  | *(b)* | *Tickets:* |
+|  |  | *(c)* | *Boarding pass:* |
+|  |  | *(d)* | *Driver's licence:* |
+|  |  | *(e)* | *Any identity card or similar document that has been issued to a person by the person's employer or by a financial institution, an organisation providing goods or services an industrial union, a professional organisation, or a recreational organisation, that bears that person's signature or photograph.* |
+
+**For Official Use Only**
+
+Flight/Ship's Voyage No.:
+
+Signature of Customs Officer: \_\_\_\_  Date:
+
+**Privacy Act 1993**
+
+This personal information collected by the New Zealand Customs Service may be held pursuant to the Customs and Excise Act 1996. Under the Privacy Act you have certain rights of access to and correction of personal information held about you by the New Zealand Customs Service. Access may be sought from:
+
+New Zealand Customs Service
+
+The Customhouse
+
+Whitmore Street
+
+Box 2218
+
+Wellington
 
 <a id="DLM221659"></a>
 
 ### 11 Search warrant
 
-Reg [78](#DLM221282)
+[r 78](#DLM221282)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2002_356_end_sch_frm.11_gph.8_v1.jpg)
+[Section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2002_356_end_sch_frm.11_gph.9_v1.jpg)
+**To** every Customs officer (*or* \[*full name*\], Customs officer)
+
+I am satisfied on an application, in writing made on oath, that there are reasonable grounds to believe that there is in or on \[*specify place or thing*\] the following thing, namely:\*
+
+- \*(a) any thing that there are reasonable grounds to believe may be evidence of—
+  - (i) the commission of an offence against \[*specify offence*\]; or
+  - (ii) the unlawful exportation or importation of \[*specify goods*\]; or
+- \*(b) any thing that there are reasonable grounds to believe is intended to be used for the purpose of—
+  - (i) committing an offence against \[*specify offence*\]; or
+  - (ii) unlawfully exporting or importing \[*specify goods*\]; or
+- \*(c) any thing that is liable to seizure under the Customs and Excise Act 1996.
+
+\*Delete if inapplicable.
+
+This is to authorise you—
+
+- (a) to enter and search the place or thing specified above on 1 occasion within 10 working days of the date of issue of this warrant at any time that is reasonable in the circumstances, subject to the following conditions (if any) \[*specify conditions*\]; and
+- (b) to use any assistance that is reasonable in the circumstances; and
+- (c) to use any force that is reasonable in the circumstances for making entry (whether by breaking open doors or otherwise) and for breaking open any thing and for preventing the removal from the premises of any thing; and
+- (d) to search for and seize any thing referred to in this warrant, and to seize any other thing that you have reasonable cause to suspect may be evidence of the commission of an offence in respect of which you could have obtained a warrant; and
+- (e) to detain a person who is at the specified place, or who arrives at that place while you are executing this warrant, until you are satisfied that the person is not connected with any thing referred to in this warrant; and
+- (f) to search a person who is at the specified place, or who arrives at that place while you are executing this warrant, if, while you are executing this warrant, you reasonably believe that the thing referred to in this warrant may be on the person's body. When executing this warrant, you are required to comply with [sections 168(3D) and (5) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [169](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [173](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+
+If you seize any thing under this warrant, you are required to comply with [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+
+Dated: \[*date*\].
+
+District Court Judge<br>(*or* Community Magistrate<br>*or* Justice of the Peace
 
 <details><summary>Amendment history</summary>
 
-- Form 11 was substituted, as from 9 January 2003, by regulation [7](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166768) Customs and Excise Amendment Regulations 2002 (SR 2002/356).
+- Form 11: substituted, on 9 January 2003, by [regulation 7](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166768) of the Customs and Excise Amendment Regulations 2002 (SR 2002/356).
 
 </details>
 
@@ -3805,11 +4501,34 @@ Reg [78](#DLM221282)
 
 r [78A](#DLM221284)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2004_379_end_sch.3_gph.14_v1.jpg)
+[Section 38J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+
+**To** every Customs officer (*or* \[*full name*\], Customs officer)
+
+This warrant relates to application \[*specify application number*\], made to me in writing on oath, under [section 38J(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (the **Act**).
+
+I am satisfied that the requirements of [section 38J(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act have been fulfilled, namely—
+
+- (a) that there are reasonable grounds to suspect that—
+  - \*(i) there is a risk or threat relevant to the purpose stated in [section 38B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
+  - \*(ii) a relevant offence, as defined in [section 38J(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act has been (*or* is being) (*or* will be) committed; and
+
+\*Delete if inapplicable.
+
+- (b) that the search criteria specified in the application to which this warrant relates are reasonably related to the information available to the Customs that gives rise to those reasonable grounds to suspect.
+
+This is to authorise you within 14 days after the day on which this warrant is granted to—
+
+- (a) search for information to which access is given under [section 38E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to determine whether it includes information that is relevant to the search criteria specified in the application to which this warrant relates; and
+- (b) view any information that is relevant to the search criteria specified in the application to which this warrant relates and that is included in information to which access is given under [section 38E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+
+Dated at  \_\_\_\_  this \_\_\_\_  day of  \_\_\_\_ 20 \_\_\_\_ .
+
+District Court Judge
 
 <details><summary>Amendment history</summary>
 
-- Form 11A was inserted, as from 1 December 2004, by regulation [12(3)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Form 11A: inserted, 1 December 2004, by [regulation 12(3)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
@@ -3817,41 +4536,129 @@ r [78A](#DLM221284)
 
 ### 12 Emergency warrant report form
 
-Reg [79](#DLM221286)
+[r 79](#DLM221286)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.12_gph.71_v1.jpg) Section 171(8), Customs and Excise Act 1996 To: ...................... \[District Court Judge, Justice of the Peace, or Registrar of a District Court who granted emergency warrant\] REPORT ON EXECUTION AND RESULTS OF EMERGENCY WARRANT 1. Emergency warrant granted on: 2. Customs Officer to whom warrant issued: 3. Date and time of entry: 4. Type of premises, place, or thing: 5. Time spent on premises: 6. Number, type, and purpose of assistants to person specified in warrant: 7. Force was (or was not) required to effect entry: 8. Owner/occupier was (or was not) present: 9. Results of warrant execution: (Reporting Officer) (Report Number) (Customs officer) (Date)
+[Section 171(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+
+**To**:  \_\_\_\_  \[*District Court Judge, Justice of the Peace, or Registrar of a District Court who granted emergency warrant*\]
+
+###### REPORT ON EXECUTION AND RESULTS OF EMERGENCY WARRANT
+
+- 1. Emergency warrant granted on:
+- 2. Customs Officer to whom warrant issued:
+- 3. Date and time of entry:
+- 4. Type of premises, place, or thing:
+- 5. Time spent on premises:
+- 6. Number, type, and purpose of assistants to person specified in warrant:
+- 7. Force was (*or* was not) required to effect entry:
+- 8. Owner/occupier was (*or* was not) present:
+- 9. Results of warrant execution:
+
+|  |  |
+| --- | --- |
+|  |  |
+| (Reporting Officer) | (Report Number) |
+|  |  |
+| (Customs officer) | (Date) |
 
 <a id="DLM221668"></a>
 
-### 13 Notice of seizure of goods under [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+### 13 Notice of seizure of goods under Customs and Excise Act 1996
 
-Reg [80](#DLM221288)
+[r 80](#DLM221288)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.13_gph.72_v1.jpg) Section 227, Customs and Excise Act 1996 CUSTOMS OFFICE: ......................... New Zealand. No To(1) (1) Insert name of importer or other person known or believed to have an interest in the goods. (2) Insert Take Notice that(2) particulars of the goods seized. (3) State the has/have been seized on the ....... of provision of section ............. 19 ............. as forfeited to 225 of Act that the Crown under(3) applies. (4) Insert on the grounds that(4) particulars as to cause of forfeiture. Dated at ............. this ......... day of ............ 19 ....... . Customs officer
+[Section 227](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+
+|  |  |  |
+| --- | --- | --- |
+| CUSTOMS OFFICE:  \_\_\_\_ New Zealand. |  |  |
+| No. |  |  |
+| (1) | Insert name of importer or other person known or believed to have an interest in the goods. | To <sup>(1)</sup> |
+| (2) | Insert particulars of the goods seized. | **Take Notice** that <sup>(2)</sup> |
+| (3) | State the provision of section 225 of Act | has/have been seized on the \_\_\_\_  of  \_\_\_\_ 19  \_\_\_\_  as forfeited to the Crown under <sup>(3)</sup> |
+| (4) | Insert particulars as to cause of forfeiture. | on the grounds that <sup>(4)</sup> |
+
+Customs officer
 
 <a id="DLM221670"></a>
 
 ### 14 Notice of appeal to Customs Appeal Authority
 
-Reg [81](#DLM221290)
+[r 81](#DLM221290)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.14_gph.73_v2.jpg) Section 254, Customs and Excise Act 1996 PART 1—APPELLANT DETAILS Appellant's name: of: Name of legal advisor or agent: Address for service of documents: Daytime phone number:....................Fax number: Area Code Telephone Number Area Code Telephone number PART 2—DECISION APPEALED AGAINST The Appellant hereby appeals against the decision of the Chief Executive of the New Zealand Customs Service dated the .................... day of ............................ 19 ...... that: PART 3—THE FACTS OF THE CASE The Appellant relies on the following facts in support of the appeal: PART 4—GROUNDS OF APPEAL The following are the grounds on which the Appellant bases this appeal: PART 5-LIST OF DOCUMENTS The Appellant relies on the following documents: Signature of Appellant..................Date or agent This form once completed is to be sent to: The Registrar Customs Appeal Authority Tribunals Division Department for Courts Box 5027 WELLINGTON
+[Section 254](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.14_gph.88_v2.jpg)
+###### PART 1—APPELLANT DETAILS
+
+Appellant's name:
+
+of:
+
+Name of legal advisor or agent:
+
+Address for service of documents:
+
+Daytime phone number:
+
+Fax number:
+
+*Area Code* \_\_\_\_ *Telephone number* \_\_\_\_ *Area Code* \_\_\_\_ *Fax number*
+
+###### PART 2—DECISION APPEALED AGAINST
+
+Name of person who made the decision appealed against \[*if known*\]:
+
+If applicable, the entry number relating to the goods in respect of which the decision appealed against was made:
+
+The Appellant hereby appeals against the decision of the Chief Executive of the New Zealand Customs Service dated the  \_\_\_\_  day of  \_\_\_\_ 19  \_\_\_\_ that:
+
+###### PART 3—THE FACTS OF THE CASE
+
+The Appellant relies on the following facts in support of the appeal:
+
+###### PART 4—GROUNDS OF APPEAL
+
+The following are the grounds on which the Appellant bases this appeal:
+
+###### PART 5—LIST OF DOCUMENTS
+
+The Appellant relies on the following documents:
+
+Signature of Appellant or agent
+
+Date
+
+**This form once completed is to be sent to:**
+
+The Registrar
+
+Customs Appeal Authority
+
+Tribunals Division
+
+Ministry of Justice
+
+Box 5027
+
+WELLINGTON
 
 <details><summary>Amendment history</summary>
 
-- Form 14 was amended, as from 1 December 2004, by regulation [12(4)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379) by inserting “Name of person who made the decision appealed against (if known): If applicable, the entry number relating to the goods in respect of which the decision appealed against was made:” after the heading.
+- Form 14: amended, on1 December 2004, by [regulation 12(4)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
 
 <a id="DLM221674"></a>
 
-### 15 Declaration under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+### 15 Declaration under the Customs and Excise Act 1996
 
-Reg [84](#DLM221299)
+[r 84](#DLM221299)
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.1996_232_end_sch.second_frm.15_gph.74_v1.jpg) I, (Full name) of hereby declare that Date: ...............Signature:
+I, \[*full name*\]  \_\_\_\_ of  \_\_\_\_ hereby declare that
+
+Date:
+
+Signature:
 
 <a id="DLM221676"></a>
 
@@ -3861,8 +4668,8 @@ rr [51G](#DLM221149), [51J](#DLM221156)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 was inserted, as from 1 July 2005, by regulation [4](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335171) Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
-- Schedule 3 was substituted, as from 1 January 2007, by regulation [5](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414440) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
+- Schedule 3: inserted, on 1 July 2005, by [regulation 4](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335171) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Schedule 3: substituted, on 1 January 2007, by [regulation 5](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414440) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
 
 </details>
 
@@ -6670,7 +7477,7 @@ r [51ZA](#DLM1657831)
 
 ## Schedule 4 Goods considered to be remanufactured goods
 
-r [51N](#DLM221168)
+[r 51N](#DLM221168)
 
 Goods classified in the following Tariff subheadings may be considered remanufactured goods, except for those designed principally for use in automotive goods of Tariff headings or subheadings 8702, 8703, 8704.21, 8704.31, 8704.32, 8706, and 8707
 
@@ -6678,8 +7485,8 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 was inserted, as from 1 May 2006, by regulation [5](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379375) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
-- Schedule 4 was amended, as from 1 Janaury 2007, by regulation [6](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414441) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the words “8542.31, 8542.32, 8542.33, and 8542.39” for the words “and 8542.21”.
+- Schedule 4: inserted, on 1 May 2006, by [regulation 5](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379375) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Schedule 4: amended, on 1 Janaury 2007, by [regulation 6](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414441) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
 
 </details>
 
@@ -6687,7 +7494,7 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 
 ## Schedule 5 Specific rules of origin
 
-rr [51O](#DLM221210), [51P](#DLM221212), [51R](#DLM221224), [51U](#DLM221230)
+[rr 51O](#DLM221210), [51P](#DLM221212), [51R](#DLM221224), [51U](#DLM221230)
 
 |  |  |
 | --- | --- |
@@ -7714,53 +8521,8 @@ rr [51O](#DLM221210), [51P](#DLM221212), [51R](#DLM221224), [51U](#DLM221230)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 was inserted, as from 1 May 2006, by regulation [5](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379375) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting item “14.04” for items “14.02–14.04”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “2826.12–2828.90” for items “2826.11–2828.90”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “2834.10–2836.92, 2836.99, and 2837.11–2837.20” for items “2834.10–2837.20”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by omitting item “28.38”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “28.50, 28.52, and 28.53” for items “28.50–28.51”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “2912.11, 2912.12, 2912.19, and 2912.21–2912.60” for items “2912.11–2912.60”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “2916.11–2918.30 and 2918.91–2918.99” for items “2916.11–2918.90”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “2920.11–2926.90” for items “2920.10–2926.90”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “3001.20–3003.90” for items “3001.10–3003.90”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “3005.10–3005.90, 3006.10, and 3006.20–3006.92” for items “3005.10–3006.80”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “3301.12–3301.90” for items “3301.11–3301.90”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “3403.11–3404.20, 3404.90, and 3405.10–3405.90” for items “3403.11–3405.90”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “4823.20–4823.90” for items “4823.12–4823.90”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting Chapter 54 heading “Man-made filaments; strip and the like of man-made textile materials” for Chapter 54 heading “Man-made filaments”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “6402.91–6402.99” for items “6402.30–6402.99”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “65.04–65.06” for items “65.03–65.06”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “7321.11–7321.89” for items “7321.11–7321.83”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “78.01–78.04, and 78.06” for items “78.01–78.06”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “79.01–79.05, and 79.07” for items “79.01–79.07”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “80.01–80.03, and 80.07” for items “80.01–80.07”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “8101.96–8101.97, and 8101.99” for items “8101.95–8101.99”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by omitting items “8112.30–8112.40”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the rule for item “8112.92”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the rule for item “8112.99”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting item “8442.30” for items “8442.10–8442.30”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “8443.11–8443.39” for items “8443.11–8443.60”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “8443.91–8443.99” for item “8443.90”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting item “84.87” for item “84.85”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by inserting items “8486.10–8486.90”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “8505.11–8505.20” for items “8505.11–8505.30”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the rule for item “8505.90”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by inserting items “8508.11–8508.60, and 8508.70”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by omitting items “8509.10–8509.20”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “8509.40–8509.80” for items “8509.30–8509.80”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “8517.11–8517.69” for items “8517.11–8517.80”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting item “8517.70” for item “8517.90”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “85.19–85.22, 85.23, and 85.25–85.29” for items “85.19–85.29”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “8542.31–8542.39” for items “8542.10–8542.70”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “8543.10–8543.70” for items “8543.11–8543.89”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by omitting items “9009.11–9009.30”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by omitting items “9009.91–9009.99”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “9403.10–9403.89” for items “9403.10–9403.80”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by omitting item “95.01”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by omitting item “9502.10”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by omitting items “9502.91–9502.99”.
-- Schedule 5 was amended, as from 1 January 2007, by regulation [7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting items “95.03, and 95.04–95.08” for items “95.03–95.08”.
+- Schedule 5: inserted, on 1 May 2006, by [regulation 5](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379375) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Schedule 5: amended, on 1 January 2007, by [regulation 7](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414442) of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
 
 </details>
 
@@ -7768,7 +8530,7 @@ rr [51O](#DLM221210), [51P](#DLM221212), [51R](#DLM221224), [51U](#DLM221230)
 
 ## Schedule 6 Goods to which regulation 51U applies
 
-r [5lU](#DLM221230)
+[r 5lU](#DLM221230)
 
 Goods classified in the following Tariff subheadings are goods to which regulation [51U](#DLM221230) applies:
 
@@ -7776,17 +8538,8 @@ Goods classified in the following Tariff subheadings are goods to which regulati
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 was inserted, as from 1 May 2006, by regulation [5](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379375) Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
-- Schedule 6 was amended, as from 1 January 2007, by regulation [8](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414443) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the expressions “8443.91 and 8443.99” for the expression “8443.90”.
-- Schedule 6 was amended, as from 1 January 2007, by regulation [8](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414443) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the words “8509.80 (floor polishers only)” for the expression “8509.20”.
-- Schedule 6 was amended, as from 1 January 2007, by regulation [8](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414443) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the words “8519.81 (magnetic tape recorders incorporating sound reproducing apparatus only)” for the expressions “8520.32 / 8520.33 / 8520.39”.
-- Schedule 6 was amended, as from 1 January 2007, by regulation [8](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414443) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the words “8519.81 and 8519.89 (sound recording apparatus other than dictating machines, telephone answering machines, and other magnetic tape recorders incorporating sound reproducing apparatus only)” for the expression “8520.90”.
-- Schedule 6 was amended, as from 1 January 2007, by regulation [8](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414443) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the expression “8523.21” for the expressions “8523.30 / 8524.60”.
-- Schedule 6 was amended, as from 1 January 2007, by regulation [8](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414443) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the words “8517.61, 8525.50, and 8517.62 (transmission apparatus for radio-telephony, radio-telegraphy, radio-broad-casting or television broadcasting only)” for the expression “8525.10”.
-- Schedule 6 was amended, as from 1 January 2007, by regulation [8](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414443) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the words “8525.80 (television cameras only)” for the expression “8525.30”.
-- Schedule 6 was amended, as from 1 January 2007, by regulation [8](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414443) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the expressions “8542.31 / 8542.32 / 8542.33 / 8543.39” for the expressions “8542.21 / 8542.29”.
-- Schedule 6 was amended, as from 1 January 2007, by regulation [8](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414443) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the words “8544.42 (only for other electrical conductors, for voltage not exceeding 80 V: fitted with connectors)” for the expression “8544.41”.
-- Schedule 6 was amended, as from 1 January 2007, by regulation [8](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414443) Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333) by substituting the expressions “9403.81 / 9403.89” for the expression “9403.80”.
+- Schedule 6: inserted, on 1 May 2006, by [regulation 5](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379375) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Schedule 6: amended, on 1 January 2007, by [regulation 8](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414443) of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
 
 </details>
 
@@ -7794,11 +8547,11 @@ Goods classified in the following Tariff subheadings are goods to which regulati
 
 ## Schedule 7 Product-specific rules of origin for Australian goods
 
-rr [33(2)(c)](#DLM220579), [35](#DLM220702), [36](#DLM220705), [38(1)](#DLM220716), [39B(1)](#DLM220727)
+[rr 33(2)(c)](#DLM220579), [35](#DLM220702), [36](#DLM220705), [38(1)](#DLM220716), [39B(1)](#DLM220727)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 was inserted, as from 1 January 2007, by regulation [5](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM424648) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Schedule 7: inserted, on 1 January 2007, by [regulation 5](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM424648) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
 
@@ -7806,9 +8559,7 @@ rr [33(2)(c)](#DLM220579), [35](#DLM220702), [36](#DLM220705), [38(1)](#DLM22071
 | --- |
 | *“Schedule 7: Product-specific rules of origin for Australian goods” is not available on this website. For the latest version of the schedule see www.customs.govt.nz.* |
 
-MARIE SHROFF,
-
-Clerk of the Executive Council.
+Marie Shroff,<br>Clerk of the Executive Council.
 
 <a id="DLM221980"></a>
 
@@ -7818,39 +8569,39 @@ Clerk of the Executive Council.
 
 These regulations, which come into force on 1 October 1996, make provision for various matters under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
 
-*Part [1](#DLM220042)* deals with matters of administration, in particular the working hours of the Customs, and charges and expenses for the attendance of Customs officers.
+*[Part 1](#DLM220042)* deals with matters of administration, in particular the working hours of the Customs, and charges and expenses for the attendance of Customs officers.
 
-*Part [2](#DLM220046)* deals with Customs controlled areas.
+*[Part 2](#DLM220046)* deals with Customs controlled areas.
 
-*Part [3](#DLM220061)* deals with matters relating to the arrival and departure of goods, persons, and craft.
+*[Part 3](#DLM220061)* deals with matters relating to the arrival and departure of goods, persons, and craft.
 
-*Part [4](#DLM220094)* deals with the entry and accounting for goods.
+*[Part 4](#DLM220094)* deals with the entry and accounting for goods.
 
-*Part [5](#DLM220519)* prescribes certain matters in relation to duties generally.
+*[Part 5](#DLM220519)* prescribes certain matters in relation to duties generally.
 
-*Part [6](#DLM220522)* contains regulations relating to the determination of the country of produce or manufacture of goods.
+*[Part 6](#DLM220522)* contains regulations relating to the determination of the country of produce or manufacture of goods.
 
-*Part [7](#DLM221240)* prescribes certain matters in relation to excise and excise-equivalent duties.
+*[Part 7](#DLM221240)* prescribes certain matters in relation to excise and excise-equivalent duties.
 
-*Part [8](#DLM221252)* deals with certain matters concerning the assessment and recovery of duty.
+*[Part 8](#DLM221252)* deals with certain matters concerning the assessment and recovery of duty.
 
-*Part [9](#DLM221271)* deals with Customs rulings.
+*[Part 9](#DLM221271)* deals with Customs rulings.
 
-*Part [10](#DLM221274)* deals with applications for registration as a user of a Customs computerised entry processing system.
+*[Part 10](#DLM221274)* deals with applications for registration as a user of a Customs computerised entry processing system.
 
-*Part [11](#DLM221278)* deals with certain matters concerning the powers of Customs officers.
+*[Part 11](#DLM221278)* deals with certain matters concerning the powers of Customs officers.
 
-*Part [12](#DLM221287)* relates to the notice to be given where goods are seized under the Act.
+*[Part 12](#DLM221287)* relates to the notice to be given where goods are seized under the Act.
 
-*Part [13](#DLM221289)* deals with certain matters relating to Customs Appeal Authorities.
+*[Part 13](#DLM221289)* deals with certain matters relating to Customs Appeal Authorities.
 
-*Part [14](#DLM221298)* contains miscellaneous matters.
+*[Part 14](#DLM221298)* contains miscellaneous matters.
 
-*Schedule [1](#DLM221604)* sets out the amounts of annual licence fees payable in respect of certain Customs controlled areas.
+*[Schedule 1](#DLM221604)* sets out the amounts of annual licence fees payable in respect of certain Customs controlled areas.
 
-*Schedule [2](#DLM221607)* prescribes forms for use under the Act and the regulations.
+*[Schedule 2](#DLM221607)* prescribes forms for use under the Act and the regulations.
 
-Other matters required to be prescribed under the Act are contained in rules made by the Chief Executive of the New Zealand Customs Service under section [288(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+Other matters required to be prescribed under the Act are contained in rules made by the Chief Executive of the New Zealand Customs Service under [section 288(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -7860,13 +8611,15 @@ Date of notification in *Gazette*: 22 August 1996.
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Regulations 1996. It incorporates all the amendments to the Customs and Excise Regulations 1996 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Customs and Excise Regulations 1996. It incorporates all the amendments to the regulations as at 22 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Customs and Excise (Rules of Origin) Amendment Regulations 2009](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337536) (SR 2009/264)
 
 Customs and Excise Amendment Act (No 3) 2008 (2008 No 68): [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md)
 
