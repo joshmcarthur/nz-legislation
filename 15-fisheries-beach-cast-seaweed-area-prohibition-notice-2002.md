@@ -10,9 +10,9 @@ gazetted: "2002-02-14"
 
 # Fisheries (Beach Cast Seaweed Area Prohibition) Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/15-fisheries-beach-cast-seaweed-area-prohibition-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/15-fisheries-beach-cast-seaweed-area-prohibition-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/15-fisheries-beach-cast-seaweed-area-prohibition-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/15/en/2006-01-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/15-fisheries-beach-cast-seaweed-area-prohibition-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/15-fisheries-beach-cast-seaweed-area-prohibition-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/15-fisheries-beach-cast-seaweed-area-prohibition-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/15/en/2009-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 January 2006
+**Version as at:** 26 October 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -52,26 +52,29 @@ No commercial fisher may take beach cast seaweed from the following areas:
 
 | **FMA** | **Area prohibited** | **Exceptions** |  |
 | --- | --- | --- | --- |
-| 1 | All areas except— | (1) | the coastal area between Blackney Point, Rangaunu Bay (approximately 34°52.8′S and 173°17.7′E) and the eastern end of Coopers Beach, Doubtless Bay (approximately 34°59.2′S and 173°31.0′E): |
-|  |  | (2) | the coastal area between Marsden Point (approximately 35°50.8′S and 174°29′.8′E) and Pakiri River, north of Leigh (approximately 36°15.6′S and 174°43.3′E): |
-|  |  | (3) | the coastal area between Orere Point (approximately 36°57.7′S and 175°15′.0′E) and Kaiaua (approximately 37°06.8′S and 175°18.1′E), on the western side of the Firth of Thames: |
-|  |  | (4) | the coastal area between Tararu (approximately 37°06.8′S and 175°30.9′E) and Cape Runaway (approximately 37°32.3′S and 177°59.0′E), excluding Colville Bay, Coromandel Harbour, Manaia Harbour, Te Kouma Harbour, Ohiwa Harbour, Maketu Estuary, Waihi Estuary, and also excluding any areas within 1 km of the Whakatane River, the Waiotahi River, or the Waioeka River. |
-| 2 | All areas except— | (1) | the coastal area between Cape Runaway (approximately 37°32.3′S and 177°59.0′E) and Tuaheni Point (approximately 38°42.5′S and 178°04.15′E: |
-|  |  | (2) | the coastal area between Mataikona River (approximately 40°47.1′S and 176°16.1′E) and Turakirae Head (approximately 41°26.27′S and 174°55.09′E), excluding the area within 1 km of Onoke Spit, Cape Palliser, Castle Point, and Te Aro Huruhuru. |
-| 3 | All areas except— | (1) | the coastal area between Haumuri Bluffs (approximately 42°33.9′S and 173°30.3′E) and the Waipara River (approximately 43°09.2′S and 172°48.1′E): |
-|  |  | (2) | the coastal area between Akaroa Head (approximately 43°53.52′S and 172°53.52′E) and the Waitaki River (approximately 44°56.3′S and 171°08.9′E, excluding the area within 1 km of Ashburton River, Rangitata River, Washdyke Lagoon, and Wainono Lagoon: |
-|  |  | (3) | the coastal area between Cape Wanbrow (approximately 45°07.7′S and 170°58.8′E) and Shag Point (approximately 45°27.9′S and 170°49.2′E). |
+| 1 | All areas except— | (1) | the coastal area between Houhora Heads (western end of East Beach) (at 34°49.37′S and 173°08.77′E) and Cape Wiwiki (Bay of Islands) (at 35°09.33′S and 174°07.41′E), excluding Rangaunu Harbour, Mangonui Harbour, Whangaroa Harbour, and any area within 1 km of Takou River: |
+|  |  | (2) | the coastal area between Cape Brett (at 35°10.33′S and 174°19.87′E) and Pakiri River (at 36°14.51′S and 174°43.54′E), excluding Whangaruru Harbour, Whananaki Estuary, Matapouri Bay, Whangarei Harbour, and any areas within 1 km of Ngunguru River, Horahora River, Pataua River, or Taiharuru River: |
+|  |  | (3) | the coastal area between Toroa (Gull) Point (at 36°41.72′S and 174°45.69′E) and Cockle Bay (at 36°53.98′S and 174°57.02′E): |
+|  |  | (4) | the coastal area around Great Barrier Island, excluding Whangapoua Harbour, Kiwiriki Bay, and any areas within 1 km of Awana Stream or Kaitoke Stream: |
+|  |  | (5) | the coastal area between Orere Point (at 36°57.47′S and 175°14.95′E) and Kaiaua, on the western side of the Firth of Thames (at 37°06.67′S and 175°17.74′E): |
+|  |  | (6) | the coastal area between Tararu (at 37°06.79′S and 175°31.13′E) and Cape Runaway (at 37°32.30′S and 177°59.00′E), excluding Colville Bay, Coromandel Harbour, Manaia Harbour, Te Kouma Harbour, Ohiwa Harbour, Maketu Estuary, Waihi Estuary, and also excluding any areas within 1 km of Whakatane River, Waiotahi River, or Waioeka River. |
+| 2 | All areas except— | (1) | the coastal area between Cape Runaway (at 37°32.30′S and 177°59.00′E) and Tuaheni Point (at 38°42.48′S and 178°04.16′E): |
+|  |  | (2) | the coastal area between the western end of the Wairoa Estuary (at 39°03.85′S and 177°24.96′E) and Turakirae Head (at 41°26.27′S and 174°55.10′E), excluding the coastal area between Blackhead and Blackhead Point, and the areas within 1 km of Mohaka Estuary, Ahuriri Estuary, Waitangi Estuary, Onoke Spit, Cape Palliser, Castlepoint, or Te Aro Huruhuru. |
+| 3 | All areas except— | (1) | the coastal area between Haumuri Bluffs (at 42°33.67′S and 173°30.50′E) and Waipara River (at 43°09.23′S and 172°47.82′E): |
+|  |  | (2) | the coastal area between Akaroa Head (at 43°53.52′S and 172°53.52′E) and Waitaki River (at 44°56.41′S and 171°08.75′E), excluding the areas within 1 km of Ashburton River, Rangitata River, Washdyke Lagoon, or Wainono Lagoon: |
+|  |  | (3) | the coastal area between Cape Wanbrow (at 45°07.31′S and 170°58.86′E) and Shag Point (at 45°27.90′S and 170°49.20′E). |
 | 4 | All areas |  |  |
-| 5 | All areas except— | (1) | the coastal area between Waimatuku Stream, east of Riverton (approximately 46°22.1′S and 168°09.8′E) and the Waiau River, Te Waewae Bay (approximately 46°11.8′S and 167°37.3′E): |
-|  |  | (2) | the coastal area between Ackers Point, Stewart Island/Rakiura (approximately 46°53.8′S and 168°09.8′E) and Lee Bay, Stewart Island/Rakiura (approximately 46°51.3′S and 168°07.7′E). |
+| 5 | All areas except— | (1) | the coastal area between Waimatuku Stream, east of Riverton (at 46°21.47′S and 168°09.02′E) and Waiau River, Te Waewae Bay (at 46°11.80′S and 167°37.30′E): |
+|  |  | (2) | the coastal area between Ackers Point, Stewart Island/Rakiura (at 46°53.80′S and 168°09.80′E) and Lee Bay, Stewart Island/Rakiura (at 46°51.33′S and 168°07.61′E). |
 | 6 | All areas |  |  |
-| 7 | All areas except— |  | the coastal area between French Pass (approximately 40°55.71′S and 173°50.60′E) and the Clarence River (approximately 42°10.0′S and 173°56.5′E). |
-| 8 | All areas |  |  |
-| 9 | All areas except— |  | the coastal area between a point located at the northern end of Kahokawa Beach (at 34°31.6′S and 172°43.5′E) and Tirua Point (approximately 38°23.2′S and 174°37.9′E), excluding Whangape Harbour, Herekino Harbour, Hokianga Harbour, Kaipara Harbour, Raglan Harbour, Aotea Harbour, Kawhia Harbour, and the area within 1 km of Waikato River. |
+| 7 | All areas except— |  | the coastal area between French Pass (approximately 40°55.71′S and 173°50.60′E) and the Clarence River (approximately 42°10.00′S and 173°56.50′E). |
+| 8 | All areas except— |  | the coastal area between Tirua Point (at 38°23.22′S and 174°38.04′E) and Patea River (at 39°46.37′S and 174°29.23′E), excluding any areas within 1 km of Mokau River, Mohakatino Estuary, Tongaporutu River, Mimi Estuary, Urenui Estuary, Waitara Estuary, Waiwhakaiho Estuary, Komene Road Beach, or Oaonui Beach. |
+| 9 | All areas except— |  | the coastal area between a point located at the northern end of Kahokawa Beach (at 34°31.59′S and 172°43.49′E) and Tirua Point (approximately 38°23.22′S and 174°38.04′E), excluding Whangape Harbour, Herekino Harbour, Hokianga Harbour, Kaipara Harbour, Raglan Harbour, Aotea Harbour, Kawhia Harbour, and the area within 1 km of Waikato River. |
 | 10 | All areas |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Clause 4 table: amended, on 26 October 2009, by [clause 4](../2009/275-fisheries-beach-cast-seaweed-area-prohibition-amendment-notice-2009.md#DLM2379903) of the Fisheries (Beach Cast Seaweed Area Prohibition) Amendment Notice 2009 (SR 2009/275).
 - Clause 4 table: amended, on 12 January 2006, by [clause 3](../2005/329-fisheries-beach-cast-seaweed-area-prohibition-amendment-notice-2005.md#DLM361482) of the Fisheries (Beach Cast Seaweed Area Prohibition) Amendment Notice 2005 (SR 2005/329).
 - Clause 4 table: amended, on 1 October 2004, by [clause 3](../2004/339-fisheries-beach-cast-seaweed-area-prohibition-amendment-notice-2004.md#DLM291616) of the Fisheries (Beach Cast Seaweed Area Prohibition) Amendment Notice 2004 (SR 2004/339).
 
@@ -89,7 +92,7 @@ Date of notification in *Gazette*: 14 February 2002.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Beach Cast Seaweed Area Prohibition) Notice 2002. The reprint incorporates all the amendments to the notice as at 12 January 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Beach Cast Seaweed Area Prohibition) Notice 2002. The reprint incorporates all the amendments to the notice as at 26 October 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -129,6 +132,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Beach Cast Seaweed Area Prohibition) Amendment Notice 2009](../2009/275-fisheries-beach-cast-seaweed-area-prohibition-amendment-notice-2009.md#DLM2379496) (SR 2009/275)
 
 [Fisheries (Beach Cast Seaweed Area Prohibition) Amendment Notice 2005](../2005/329-fisheries-beach-cast-seaweed-area-prohibition-amendment-notice-2005.md#DLM361475) (SR 2005/329)
 
