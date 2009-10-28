@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2009-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 28 October 2009
 
 **Assent:** 24 October 1957
 
@@ -8187,7 +8187,7 @@ Section [6](#DLM311147)
 | The Distillation Act 1971 | 86 | Stealing spirits from distillery, etc |
 | The [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) | 116A | False statement of service of documents |
 |  |  |  |
-| The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) | 49(3) | Contravening protection order. |
+| The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) | 49(2) | Contravening protection order. |
 | The [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) | 215 | Personation |
 |  | 216 | Bribery |
 |  | 217 | Treating |
@@ -8402,6 +8402,7 @@ Section [6](#DLM311147)
 - The reference to section 86 Distillation Act 1971 was substituted for a reference to section 126 of the repealed Distillation Act 1908. A reference to sections 127 and 128 of the Distillation Act 1908 has been omitted as there are no corresponding provisions in the 1971 Act.
 - The reference to the District Courts Act 1947 was amended by section [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125) by substituting the word “District” for the word “Magistrates'”.
 - The reference to the Domestic Violence Act 1995 was inserted, as from 1 July 1996, by section 6 Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87). *See* clause [2](../../../secondary-legislation/pco-drafted/1996/147-summary-proceedings-amendment-act-commencement-order-no-2-1996.md#DLM212166) [Summary Proceedings Amendment Act Commencement Order (No 2) 1996](../../../secondary-legislation/pco-drafted/1996/147-summary-proceedings-amendment-act-commencement-order-no-2-1996.md#DLM212161) (SR 1996/147).
+- Schedule 1 Part 2 Domestic Violence Act 1995: amended, on 28 October 2009, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 - The reference to the Electoral Act 1956 was substituted, as from 15 November 2000, by section [81](../2000/48-referenda-postal-voting-act-2000.md#DLM74677) Referenda (Postal Voting) Act 2000 (2000 No 48) for the reference to the Electoral Act 1993.
 - Schedule 1 Part 2 Electoral Act 1993: items inserted, on 1 March 2009, by [section 16](../2009/1-electoral-amendment-act-2009.md#DLM1833700) of the Electoral Amendment Act 2009 (2009 No 1).
 - Schedule 1 Part 2 Electoral Act 1993: items repealed, on 20 December 2007, by [section 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 (2007 No 111).
@@ -8922,13 +8923,15 @@ This Act is the Summary Proceedings Amendment Act (No 2) 2008.
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 28 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Domestic Violence Amendment Act 2009 (2009 No 43): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md)
 
 Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19): [section 11](../2009/19-climate-change-response-emissions-trading-forestry-sector-amendment-act-2009.md#DLM2155120)
 
