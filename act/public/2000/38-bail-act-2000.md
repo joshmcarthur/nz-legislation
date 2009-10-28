@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2009-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2009
+**Version as at:** 28 October 2009
 
 **Assent:** 10 October 2000
 
@@ -41,7 +41,7 @@ This Act comes into force on 1 January 2001.
 
 In this Act, unless the context otherwise requires,—
 
-**committal for trial** means committal to the High Court or a District Court under section 184N or 184O of the Summary Proceedings Act 1957
+**committal for trial** means committal to the High Court or a District Court under [section 184N](../1957/87-summary-proceedings-act-1957.md#DLM2185868) or [184O](../1957/87-summary-proceedings-act-1957.md#DLM2185869) of the Summary Proceedings Act 1957
 
 **conviction** includes an order; and **convicted** has a corresponding meaning
 
@@ -92,7 +92,7 @@ Unless expressly stated otherwise in this or in any other enactment, any decisio
 
 (1) A defendant is bailable as of right who is charged with an offence that is not punishable by imprisonment.
 
-(2) A defendant is bailable as of right who is charged with an offence for which the maximum punishment is less than 3 years' imprisonment, unless the offence is one against [section 194](../1961/43-crimes-act-1961.md#DLM329383) of the Crimes Act 1961 (which relates to assault on a child, or by a male on a female) or against [section 49(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section 49(1)(b) of the Domestic Violence Act 1995 (which relate to contravention of a protection order).
+(2) A defendant is bailable as of right who is charged with an offence for which the maximum punishment is less than 3 years' imprisonment, unless the offence is one against [section 194](../1961/43-crimes-act-1961.md#DLM329383) of the Crimes Act 1961 (which relates to assault on a child, or by a male on a female) or against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (which relate to contravention of a protection order).
 
 (3) A defendant is bailable as of right who is charged with an offence against any of the following provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), namely:
 
@@ -113,6 +113,12 @@ Unless expressly stated otherwise in this or in any other enactment, any decisio
 (5) Subject to [sections 9 to 17](#DLM68906), a defendant who is charged with an offence and is not bailable as of right must be released by a court on reasonable terms and conditions unless the court is satisfied that there is just cause for continued detention.
 
 1961 No 43 [s 319](../1961/43-crimes-act-1961.md#DLM331258)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): amended, on 28 October 2009, by [section 4](../2009/45-bail-amendment-act-2009.md#DLM2473207) of the Bail Amendment Act 2009 (2009 No 45).
+
+</details>
 
 <a id="DLM68904"></a>
 
@@ -141,13 +147,14 @@ Unless expressly stated otherwise in this or in any other enactment, any decisio
 
 (4) When considering an application for bail, the court must take into account any views of a victim of an offence of a kind referred to in [section 29](../2002/39-victims-rights-act-2002.md#DLM157893) of the Victims' Rights Act 2002, or of a parent or legal guardian of a victim of that kind, conveyed in accordance with [section 30](../2002/39-victims-rights-act-2002.md#DLM157895) of that Act.
 
-(5) In deciding, in relation to a defendant charged with an offence against [section 49(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, whether or not to grant bail to the defendant or allow the defendant to go at large, the court's paramount consideration is the need to protect the victim of the alleged offence.
+(5) In deciding, in relation to a defendant charged with an offence against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, whether or not to grant bail to the defendant or allow the defendant to go at large, the court's paramount consideration is the need to protect the victim of the alleged offence.
 
 <details><summary>Amendment history</summary>
 
 - Section 8: substituted, on 1 October 2007, by [section 4](../2007/26-bail-amendment-act-2007.md#DLM410221) of the Bail Amendment Act 2007 (2007 No 26).
 - Section 8(1)(a): amended, on 17 December 2008, by [section 4(1)](../2008/107-bail-amendment-act-2008.md#DLM1764008) of the Bail Amendment Act 2008 (2008 No 107).
 - Section 8(3): repealed, on 17 December 2008, by [section 4(2)](../2008/107-bail-amendment-act-2008.md#DLM1764008) of the Bail Amendment Act 2008 (2008 No 107).
+- Section 8(5): amended, on 28 October 2009, by [section 5](../2009/45-bail-amendment-act-2009.md#DLM2473208) of the Bail Amendment Act 2009 (2009 No 45).
 
 </details>
 
@@ -377,7 +384,7 @@ A court may make an order prohibiting the publication of any report or descripti
 - (b) has been arrested without warrant; and
 - (c) cannot practicably be brought immediately before a court.
 
-(2) In determining whether it is prudent to grant bail under subsection (1) to any person charged with an offence against [section 49(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section 49(1)(b) of the Domestic Violence Act 1995, the need to protect the victim of the alleged offence is the paramount consideration.
+(2) In determining whether it is prudent to grant bail under subsection (1) to any person charged with an offence against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, the need to protect the victim of the alleged offence is the paramount consideration.
 
 (2A) Despite [section 7](#DLM68903), no defendant is entitled to be granted bail under this section as of right.
 
@@ -389,6 +396,21 @@ A court may make an order prohibiting the publication of any report or descripti
 
 (4) If a person is granted bail under this section, the Police employee who takes the bail bond of the person may, in addition to the conditions that may be imposed under subsection (3), also impose any condition that might be imposed by a District Court or Registrar under subsection (2) or subsection (3) of [section 31](#DLM68947).
 
+(4A) If a person charged with a domestic violence offence is granted bail under this section, the Police employee who takes the bail bond of that person may impose—
+
+- (a) any condition that he or she considers reasonably necessary to protect—
+  - (i) the victim of the alleged offence; and
+  - (ii) any particular person residing with the victim:
+- (b) any condition that may otherwise be imposed under subsections (3) and (4).
+
+(4B) In this subsection and subsection (4A),—
+
+**domestic relationship** has the meaning given to it by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+
+**domestic violence offence** means an offence against any enactment involving the use of violence against a person with whom the offender is, or has been, in a domestic relationship
+
+**violence** has the meaning given to it by [section 3(2), (4), and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+
 (5) A bail bond taken under this section has the same effect as if it had been taken before a Justice.
 
 1957 No 87 [s 51](../1957/87-summary-proceedings-act-1957.md#DLM311724)
@@ -397,10 +419,13 @@ A court may make an order prohibiting the publication of any report or descripti
 
 - Section 21 heading: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 21(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 21(2): amended, on 28 October 2009, by [section 6(1)](../2009/45-bail-amendment-act-2009.md#DLM2473209) of the Bail Amendment Act 2009 (2009 No 45).
 - Section 21(2A): inserted, on 19 December 2002, by [section 4](../2002/57-bail-amendment-act-2002.md#DLM167838) of the Bail Amendment Act 2002 (2002 No 57).
 - Section 21(3)(a): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 21(3)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 21(4): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 21(4A): inserted, on 28 October 2009, by [section 6(2)](../2009/45-bail-amendment-act-2009.md#DLM2473209) of the Bail Amendment Act 2009 (2009 No 45).
+- Section 21(4B): inserted, on 28 October 2009, by [section 6(2)](../2009/45-bail-amendment-act-2009.md#DLM2473209) of the Bail Amendment Act 2009 (2009 No 45).
 
 </details>
 
@@ -447,7 +472,7 @@ A court may make an order prohibiting the publication of any report or descripti
 
 (3) If a person to whom subsection (1) applies is not brought before a court during the 24 hours immediately following the arrest, the person may, at the expiry of that period, be released on bail by a Police employee under [section 21](#DLM68931).
 
-(4) If a person to whom subsection (1) applies has also been charged with 1 or more other offences arising out of the same incident, the person must not be released on bail by a Police employee under [section 21](#DLM68931) in respect of any of those offences during the 24 hours immediately following the arrest for an offence against subsection (1)(a) or subsection (1)(b) of [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+(4) If a person to whom subsection (1) applies has also been charged with 1 or more other offences arising out of the same incident, the person must not be released on bail by a Police employee under [section 21](#DLM68931) in respect of any of those offences during the 24 hours immediately following the arrest for an offence against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
 
 1995 No 86 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
@@ -455,6 +480,7 @@ A court may make an order prohibiting the publication of any report or descripti
 
 - Section 23(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 23(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 23(4): amended, on 28 October 2009, by [section 7](../2009/45-bail-amendment-act-2009.md#DLM2473216) of the Bail Amendment Act 2009 (2009 No 45).
 - Section 23(4): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -469,7 +495,7 @@ A defendant commits an offence and is liable on summary conviction to a fine not
 
 <details><summary>Amendment history</summary>
 
-- Section 35(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 24: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1094,8 +1120,8 @@ This Part applies to any proceeding where a defendant is proceeded against by wa
 
 <details><summary>Amendment history</summary>
 
-- Section 52(3): added, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 52(4): added, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 52(5): added, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
 
@@ -1714,7 +1740,7 @@ Insert, after the word “Justice” wherever it occurs, the words “or Communi
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 **section 45** second item: amended, on 19 December 2002, by [section 6](../2002/57-bail-amendment-act-2002.md#DLM167840) of the Bail Amendment Act 2002 (2002 No 57).
+- Schedule 1: amended, on 19 December 2002, by [section 6](../2002/57-bail-amendment-act-2002.md#DLM167840) of the Bail Amendment Act 2002 (2002 No 57).
 
 </details>
 
@@ -1878,9 +1904,9 @@ Insert, after the word “Justice” wherever it occurs, the words “or Communi
 
 ### 1 General
 
-This is a reprint of the Bail Act 2000. The reprint incorporates all the amendments to the Act as at 29 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Bail Act 2000. The reprint incorporates all the amendments to the Act as at 28 October 2009, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1890,7 +1916,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1918,6 +1944,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Bail Amendment Act 2009](../2009/45-bail-amendment-act-2009.md#DLM2473202) (2009 No 45)
 
 [Bail Amendment Act 2008](../2008/107-bail-amendment-act-2008.md#DLM1764000) (2008 No 107)
 
