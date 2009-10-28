@@ -10,15 +10,23 @@ gazetted: "1996-06-13"
 
 # Domestic Violence Rules 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/148/en/2009-08-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/148/en/2009-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 August 2009
+**Version as at:** 28 October 2009
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Michael Hardie Boys, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These rules are administered in the Ministry of Justice.
+At Wellington this 10th day of June 1996
+
+Present: <br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These rules are administered by the Ministry of Justice.
 
 Pursuant to [section 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following rules.
 
@@ -34,7 +42,7 @@ Pursuant to [section 126](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 (1) These rules may be cited as the Domestic Violence Rules 1996.
 
-(2) These rules shall come into force on the 1st day of July 1996.
+(2) These rules shall come into force on 1 July 1996.
 
 <a id="DLM212175"></a>
 
@@ -50,13 +58,13 @@ Pursuant to [section 126](https://github.com/joshmcarthur/nz-legislation/blob/gu
   - (ii) proceedings in a District Court acting under [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Courts Act 1980; or
 - (b) proceedings that are transferred to the High Court under [section 14](../../../act/public/1980/161-family-courts-act-1980.md#DLM42291) of the Family Courts Act 1980.
 
-(3) If in any proceedings any question arises as to the application of any provision of these rules, the Court may, either on the application of any party or of its own motion, determine that question and give such directions as it considers appropriate.
+(3) If in any proceedings any question arises as to the application of any provision of these rules, the court may, either on the application of any party or of its own motion, determine that question and give such directions as it considers appropriate.
 
-SR 1983/31, r 2
+SR 1983/31 r 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(aa) was inserted, as from 21 October 2002, by [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/260-domestic-violence-amendment-rules-no-2-2002.md) Domestic Violence Amendment Rules (No 2) 2002 (SR 2002/260).
+- Rule 2(2)(aa): inserted, on 21 October 2002, by [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/260-domestic-violence-amendment-rules-no-2-2002.md) of the Domestic Violence Amendment Rules (No 2) 2002 (SR 2002/260).
 
 </details>
 
@@ -66,31 +74,31 @@ SR 1983/31, r 2
 
 (1) In these rules, unless the context otherwise requires,—
 
-**the Act**means the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+**the Act** means the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 **address for service**, in relation to any party, means the address of a place in New Zealand at which any document may be left for, or sent to, that party in accordance with these rules
 
-**associated respondent**includes a person against whom a direction pursuant to [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act is sought
+**associated respondent** includes a person against whom a direction pursuant to [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act is sought
 
-**District Courts Rules**means the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (SR 1992/109)
+**District Courts Rules** means the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (SR 1992/109)
 
-**Family Proceedings Records**means records kept in accordance with [rule 7(1)(a)](../1981/261-family-proceedings-rules-1981.md#DLM76033) of the Family Proceedings Rules 1981 (SR 1981/261)
+**Family Proceedings Records** means records kept in accordance with [rule 7(1)(a)](../1981/261-family-proceedings-rules-1981.md#DLM76033) of the Family Proceedings Rules 1981 (SR 1981/261)
 
-**form FP 7**means the form so numbered in [Schedule 1](../1981/261-family-proceedings-rules-1981.md#DLM76545) to the Family Proceedings Rules 1981
+**form FP 7** means the form so numbered in [Schedule 1](../1981/261-family-proceedings-rules-1981.md#DLM76545) of the Family Proceedings Rules 1981
 
-**information sheet**means an information sheet in [form FP 7](../1981/261-family-proceedings-rules-1981.md#DLM76564)
+**information sheet** means an information sheet in [form FP 7](../1981/261-family-proceedings-rules-1981.md#DLM76564)
 
-**interlocutory application**means an application to which [rule 64](#DLM213403) applies
+**interlocutory application** means an application to which [rule 64](#DLM213403) applies
 
-**nearest**, in relation to any Court, means the Court whose place of sitting is nearest by the most practicable route
+**nearest**, in relation to any court, means the court whose place of sitting is nearest by the most practicable route
 
-**objector**means a respondent or associated respondent who objects, pursuant to [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, to a direction to attend a programme
+**objector** means a respondent or associated respondent who objects, pursuant to [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, to a direction to attend a programme
 
 **party**, in relation to any proceedings, includes an associated respondent
 
-**prescribed form**means a form set out in [Schedule 1](#DLM213456)
+**prescribed form** means a form set out in [Schedule 1](#DLM213456)
 
-**property order**means—
+**property order** means—
 
 - (a) an occupation order:
 - (b) a tenancy order:
@@ -99,25 +107,25 @@ SR 1983/31, r 2
 
 whether a temporary order or a final order
 
-**Registrar**means the Registrar of a Court; and includes a Deputy Registrar of a Court
+**Registrar** means the Registrar of a court; and includes a Deputy Registrar of a court
 
-**represented person**means a person in relation to whom a representative has been appointed pursuant to the Act or these rules
+**represented person** means a person in relation to whom a representative has been appointed pursuant to the Act or these rules
 
-**working day**means any day of the week other than—
+**working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
-- (b) a day in the period commencing with the 25th day of December in any year and ending with the 2nd day of January in the following year.
+- (b) a day in the period commencing with 25 December in any year and ending with 2 January in the following year.
 
 (2) In these rules, unless the context otherwise requires,—
 
-- (a) a reference to a Part or rule or Schedule is a reference to a Part or rule of, or a Schedule to, these rules:
+- (a) a reference to a Part or rule or schedule is a reference to a Part or rule of, or a schedule of, these rules:
 - (b) a reference in a rule to a subclause is a reference to a subclause of that rule:
 - (c) a reference in a rule to a paragraph is a reference to a paragraph of that rule:
 - (d) a reference to a numbered form (other than to [form FP 7](../1981/261-family-proceedings-rules-1981.md#DLM76564)) is a reference to the form so numbered in [Schedule 1](#DLM213456).
 
 (3) Where any expression used in these rules is not defined in these rules but is defined in the Act, then unless the context otherwise requires, that expression has, in these rules, the meaning given to it in the Act.
 
-SR 1983/31, r 3
+SR 1983/31 r 3
 
 <a id="DLM212912"></a>
 
@@ -128,17 +136,17 @@ These rules must be so construed as—
 - (a) to ensure that the object of the Act (as set out in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act) is attained; and
 - (b) to secure the just, speedy, simple, and inexpensive determination of any proceedings.
 
-SR 1983/31, r 4
+SR 1983/31 r 4
 
 <a id="DLM212913"></a>
 
 #### 5 Procedure and practice
 
-(1) No practice that is inconsistent with these rules may prevail in any Court.
+(1) No practice that is inconsistent with these rules may prevail in any court.
 
-(2) Every Judge may from time to time give such directions, not inconsistent with any enactment or these rules, as the Judge thinks proper for regulating the business of the Court over which he or she presides.
+(2) Every Judge may from time to time give such directions, not inconsistent with any enactment or these rules, as the Judge thinks proper for regulating the business of the court over which he or she presides.
 
-SR 1983/31, r 5(1), (6)
+SR 1983/31 r 5(1), (6)
 
 <a id="DLM212914"></a>
 
@@ -149,22 +157,22 @@ SR 1983/31, r 5(1), (6)
 - (a) the District Courts Rules apply, so far as they are applicable and with any necessary modifications; and
 - (b) the general practice of District Courts applies.
 
-(2) Notwithstanding subclause (1), a Court must dispose of any case to which that subclause applies in such manner and subject to such modifications as the Court thinks best calculated—
+(2) Notwithstanding subclause (1), a court must dispose of any case to which that subclause applies in such manner and subject to such modifications as the court thinks best calculated—
 
 - (a) to ensure that the object of the Act (as set out in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act) is attained; and
 - (b) to promote the ends of justice.
 
-(3) Where a Court is satisfied, in the circumstances of any particular case,—
+(3) Where a court is satisfied, in the circumstances of any particular case,—
 
-- (a) that the provisions of the Act, of these rules, or of the District Courts Rules, or the practice of the Court, do not make adequate provision for procedure or practice; or
+- (a) that the provisions of the Act, of these rules, or of the District Courts Rules, or the practice of the court, do not make adequate provision for procedure or practice; or
 - (b) that difficulties arise or doubts exist as to the appropriate procedure or practice,—
 
-the Court may give such directions with respect to the procedure and practice to be followed in the case as the Court considers necessary—
+the court may give such directions with respect to the procedure and practice to be followed in the case as the court considers necessary—
 
 - (c) to ensure that the object of the Act (as set out in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act) is attained; and
 - (d) to promote the ends of justice.
 
-SR 1983/31, r 5(2), (3), (5)
+SR 1983/31 r 5(2), (3), (5)
 
 <a id="DLM212915"></a>
 
@@ -172,19 +180,19 @@ SR 1983/31, r 5(2), (3), (5)
 
 Those provisions of the District Courts Rules that are set out in [Schedule 2](#DLM213777) do not apply to proceedings under the Act.
 
-SR 1983/31, r 5(4)
+SR 1983/31 r 5(4)
 
 <a id="DLM212916"></a>
 
 #### 8 Non-compliance with rules
 
-Non-compliance with any of these rules does not render void the proceedings in which the non-compliance has occurred, but the Court may, of its own motion or on application made with respect to the non-compliance,—
+Non-compliance with any of these rules does not render void the proceedings in which the non-compliance has occurred, but the court may, of its own motion or on application made with respect to the non-compliance,—
 
 - (a) set aside, either in whole or in part, those proceedings or any step taken in those proceedings; or
 - (b) allow the proceedings to be amended; or
-- (c) deal with the proceedings in such other manner or on such terms as the Court considers appropriate.
+- (c) deal with the proceedings in such other manner or on such terms as the court considers appropriate.
 
-SR 1983/31, r 6
+SR 1983/31 r 6
 
 <a id="DLM212917"></a>
 
@@ -207,9 +215,9 @@ SR 1983/31, r 6
 
 (4) Strict compliance with prescribed forms is not necessary, and substantial compliance, or such compliance as the particular circumstances of the case allow, is sufficient.
 
-(5) Where there is no prescribed form, the parties or the Court may devise an appropriate form, using as guides the forms prescribed by these rules and the District Courts Rules.
+(5) Where there is no prescribed form, the parties or the court may devise an appropriate form, using as guides the forms prescribed by these rules and the District Courts Rules.
 
-SR 1983/31, r 9(1)-(4)
+SR 1983/31 r 9(1)–(4)
 
 <a id="DLM212920"></a>
 
@@ -229,7 +237,7 @@ SR 1983/31, r 9(1)-(4)
 - (a) legible; and
 - (b) typewritten, printed, handwritten, or produced in permanent form by photocopying.
 
-SR 1983/31, r 9(5)-(7); [SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [rr 22-24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1983/31 r 9(5)–(7); SR 1992/109 [rr 22–24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM212921"></a>
 
@@ -238,9 +246,9 @@ SR 1983/31, r 9(5)-(7); [SR 1992/109](https://github.com/joshmcarthur/nz-legisla
 All notices required to be given or served by the Act or by these rules must be in writing unless—
 
 - (a) the Act or these rules otherwise provide; or
-- (b) the Court in a particular case otherwise directs.
+- (b) the court in a particular case otherwise directs.
 
-SR 1983/31, r 10
+SR 1983/31 r 10
 
 <a id="DLM212922"></a>
 
@@ -248,16 +256,16 @@ SR 1983/31, r 10
 
 (1) Unless any prescribed form otherwise requires, every application, notice, order, summons, or warrant must have, on the first page, a general heading (which may be in [form DV 1](#DLM213457)) that shows,—
 
-- (a) The office of the Court in which the application or other matter is proceeding; and
-- (b) The distinguishing number of the application or other matter; and
-- (c) Subject to subclause (2) and to [rules 22](#DLM212934) and [45](#DLM212977), the full name, address, and occupation of each party, so far as they are known to the party presenting the document for filing.
+- (a) the office of the court in which the application or other matter is proceeding; and
+- (b) the distinguishing number of the application or other matter; and
+- (c) subject to subclause (2) and to [rules 22](#DLM212934) and [45](#DLM212977), the full name, address, and occupation of each party, so far as they are known to the party presenting the document for filing.
 
-(2) Unless any prescribed form otherwise requires, and subject to [rules 22](#DLM212934) and [45](#DLM212977), all other documents that are filed, issued, or served in proceedings under the Act must have on the first page a general heading that complies with subclause (1), except that, where it is not necessary to distinguish between two or more persons,—
+(2) Unless any prescribed form otherwise requires, and subject to [rules 22](#DLM212934) and [45](#DLM212977), all other documents that are filed, issued, or served in proceedings under the Act must have on the first page a general heading that complies with subclause (1), except that, where it is not necessary to distinguish between 2 or more persons,—
 
 - (a) given names may be indicated by initials only:
 - (b) addresses and occupations may be omitted.
 
-SR 1983/31, r 11
+SR 1983/31 r 11
 
 ### Applications
 
@@ -276,14 +284,14 @@ SR 1983/31, r 11
 (1) Subject to the Act and to subclauses (2) and (3), an application may be made without notice to the persons against whom the application is made if—
 
 - (a) the application is made under a provision of the Act or of these rules that provides that the application may be made without notice; or
-- (b) the Court is satisfied that the delay that would be caused by proceeding on notice would or might entail a risk of harm or undue hardship to the applicant or any child of the applicant's family, or both; or
-- (c) the Court is satisfied that the application affects only the party applying, or is in respect of a routine matter, or is of so unimportant a nature that the interest of any other party cannot be affected by it.
+- (b) the court is satisfied that the delay that would be caused by proceeding on notice would or might entail a risk of harm or undue hardship to the applicant or any child of the applicant's family, or both; or
+- (c) the court is satisfied that the application affects only the party applying, or is in respect of a routine matter, or is of so unimportant a nature that the interest of any other party cannot be affected by it.
 
 (2) The following applications made in relation to a protection order must be made on notice, if the application is made by the respondent or an associated respondent:
 
-- (a) an application under [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relate to the imposition, discharge, and modification of the standard condition relating to weapons):
-- (b) an application under [section 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 46(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relate to the variation of a protection order), other than an application that seeks only the making of a direction under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act:
-- (c) an application under [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 47(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relate to the discharge of a protection order).
+- (a) an application under [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section 22(3) of the Act (which relate to the imposition, discharge, and modification of the standard condition relating to weapons):
+- (b) an application under [section 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section 46(2) of the Act (which relate to the variation of a protection order), other than an application that seeks only the making of a direction under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act:
+- (c) an application under [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section 47(4) of the Act (which relate to the discharge of a protection order).
 
 (3) The following applications made in relation to a property order must be made on notice, if the application is made by the respondent:
 
@@ -296,13 +304,13 @@ SR 1983/31, r 11
 
 (5) Nothing in subclause (2) or subclause (3) limits [rule 59](#DLM212995).
 
-SR 1983/31, r 37
+SR 1983/31 r 37
 
 <a id="DLM212926"></a>
 
 #### 15 Form of applications for protection and property orders
 
-(1) An application whether on notice or without notice) for any of the following orders, or for any 2 or more of those orders, must be in [form DV 2](#DLM213459):
+(1) An application (whether on notice or without notice) for any of the following orders, or for any 2 or more of those orders, must be in [form DV 2](#DLM213459):
 
 - (a) a protection order:
 - (b) an occupation order:
@@ -312,7 +320,7 @@ SR 1983/31, r 37
 
 (2) Every application to which this rule applies must be filed together with such number of copies of the application and the information sheet as the Register directs as being required for service.
 
-SR 1983/31, r 12(1)-(2)
+SR 1983/31 r 12(1)–(2)
 
 <a id="DLM212927"></a>
 
@@ -327,12 +335,12 @@ SR 1983/31, r 12(1)-(2)
 
 - (a) state the order or orders applied for; and
 - (b) either—
-  - (i) contain sufficient particulars to show the grounds on which the applicant claims to be entitled to the order or orders, and sufficient information to inform the Court of the facts relied on in support of the application; or
-  - (ii) be accompanied by an affidavit that contains sufficient particulars to show the grounds on which the applicant claims to be entitled to the order or orders, and sufficient information to inform the Court of the facts relied on in support of the application; and
+  - (i) contain sufficient particulars to show the grounds on which the applicant claims to be entitled to the order or orders, and sufficient information to inform the court of the facts relied on in support of the application; or
+  - (ii) be accompanied by an affidavit that contains sufficient particulars to show the grounds on which the applicant claims to be entitled to the order or orders, and sufficient information to inform the court of the facts relied on in support of the application; and
 - (c) where applicable, state the names and addresses of the other party or persons intended to be served; and
 - (d) state the applicant's address for service.
 
-SR 1983/31, r 12(3)-(6)
+SR 1983/31 r 12(3)–(6)
 
 <a id="DLM212928"></a>
 
@@ -344,33 +352,33 @@ SR 1983/31, r 12(3)-(6)
 
 - (a) state the order or orders applied for; and
 - (b) either—
-  - (i) contain sufficient particulars to show the grounds on which the applicant claims to be entitled to the order or orders, and sufficient information to inform the Court of the facts relied on in support of the application; or
-  - (ii) be accompanied by an affidavit that contains sufficient particulars to show the grounds on which the applicant claims to be entitled to the order or orders, and sufficient information to inform the Court of the facts relied on in support of the application; and
+  - (i) contain sufficient particulars to show the grounds on which the applicant claims to be entitled to the order or orders, and sufficient information to inform the court of the facts relied on in support of the application; or
+  - (ii) be accompanied by an affidavit that contains sufficient particulars to show the grounds on which the applicant claims to be entitled to the order or orders, and sufficient information to inform the court of the facts relied on in support of the application; and
 - (c) where applicable, state the names and addresses of the other party or persons intended to be served; and
 - (d) state the applicant's address for service.
 
-SR 1983/31, r 12(4), (6)
+SR 1983/31 r 12(4), (6)
 
 <a id="DLM212929"></a>
 
 #### 18 Form of application to vary protection order with respect to standard condition relating to weapons
 
-An application under [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relate to the standard condition relating to weapons) must be in [form DV 9](#DLM213492).
+An application under [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section 22(3) of the Act (which relate to the standard condition relating to weapons) must be in [form DV 9](#DLM213492).
 
 <a id="DLM212930"></a>
 
 #### 19 Multiple applications
 
-(1) Without limiting [rule 15](#DLM212926), multiple applications for orders (other than any order to which [rule 15](#DLM212926) applies) may be made in a single document.
+(1) Without limiting [rule 15](#DLM212926), multiple applications for orders (other than any order to which rule 15 applies) may be made in a single document.
 
 (2) Where multiple applications are made in a single document,—
 
-- (a) one signature by the applicant is sufficient for all the applications in that document:
-- (b) one general heading on the first page is sufficient, if a general heading is required:
+- (a) 1 signature by the applicant is sufficient for all the applications in that document:
+- (b) 1 general heading on the first page is sufficient, if a general heading is required:
 - (c) each separate application must be clearly identified in the document by an appropriate heading:
 - (d) any explanatory notes that are part of any applicable prescribed form may be combined and amended if necessary to avoid duplication.
 
-[SR 1981/261](../1981/261-family-proceedings-rules-1981.md#DLM75493) , [r 14](../1981/261-family-proceedings-rules-1981.md#DLM76049)
+SR 1981/261 [r 14](../1981/261-family-proceedings-rules-1981.md#DLM76049)
 
 ### Documents to accompany applications
 
@@ -382,7 +390,7 @@ An application under [section 22(2)](https://github.com/joshmcarthur/nz-legislat
 
 (2) Where the application is to be served, a copy of the information sheet must be served with the application.
 
-SR 1983/31, r 14
+SR 1983/31 r 14
 
 <a id="DLM212933"></a>
 
@@ -413,7 +421,7 @@ A notice in [form DV 5](#DLM213476) must be filed with every application for a p
 
 Where any protection order or property order is to be used in support of an application, then, unless the Registrar otherwise directs, a copy of the order, or a copy of a copy of the order, must be filed with the application.
 
-SR 1983/31, r 12(5)
+SR 1983/31 r 12(5)
 
 ### Documents relating to earlier proceedings
 
@@ -426,18 +434,18 @@ SR 1983/31, r 12(5)
 - (a) the parties to an application (other than an interlocutory application) were the parties, or some of the parties, to any previous application—
   - (i) under the Act or any corresponding previous enactment; or
   - (ii) to which the [Family Proceedings Rules 1981](../1981/261-family-proceedings-rules-1981.md#DLM75493) apply; and
-- (b) any such previous application was filed in a Court other than that in which the latest application is filed.
+- (b) any such previous application was filed in a court other than that in which the latest application is filed.
 
 (2) Where this rule applies, the latest application must contain a statement showing—
 
 - (a) the file number of each previous application of the kind referred to in subclause (1), if the file number is known, or if not known, any other information that the applicant considers may assist in identifying that file; and
-- (b) the Court in which each such previous application was filed, if known.
+- (b) the court in which each such previous application was filed, if known.
 
-(3) Any party to an application may request in writing the transfer to the Court in which the latest application is filed of all documents relating to the previous application.
+(3) Any party to an application may request in writing the transfer to the court in which the latest application is filed of all documents relating to the previous application.
 
 (4) The Registrar may, and must on receipt of a request under subclause (3) or if directed to do so by a Judge, take all necessary steps to have the documents relating to the previous application transferred.
 
-SR 1983/31, r 17
+SR 1983/31 r 17
 
 ### Certificate of lawyer
 
@@ -463,15 +471,15 @@ SR 1983/31, r 17
 - (a) must, before giving a certificate in accordance with subclause (1), personally satisfy himself or herself—
   - (i) that the application and every affidavit filed in support of it comply with the requirements of the Act and these rules; and
   - (ii) that the order sought is one that ought to be made; and
-- (b) is responsible to the Court in respect of these matters.
+- (b) is responsible to the court in respect of these matters.
 
 (4) Nothing in this rule applies to an application made, on behalf of any person, by a representative, where the application is intended to be made by the representative applying in person.
 
-[High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [r 237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1991/132, r 13; [SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [r 260](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+1908 No 89 Schedule 2 [r 237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1991/132 r 13; SR 1992/109 [r 260](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b) was substituted, as from 1 March 1997, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/10-domestic-violence-amendment-rules-1997.md) Domestic Violence Amendment Rules 1997 (SR 1997/10).
+- Rule 26(1)(b): substituted, on 1 March 1997, by [rule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/10-domestic-violence-amendment-rules-1997.md) of the Domestic Violence Amendment Rules 1997 (SR 1997/10).
 
 </details>
 
@@ -479,37 +487,37 @@ SR 1983/31, r 17
 
 <a id="DLM212943"></a>
 
-#### 27 Proper Court for filing applications
+#### 27 Proper court for filing applications
 
 (1) Subject to subclause (3), an application must be filed,—
 
-- (a) in the Court nearest to the place where the applicant or one of the applicants resides; or
-- (b) in the Court nearest to the place specified by the applicant or one of the applicants as his or her address for service; or
-- (c) in the Court nearest to the place where the respondent or any associated respondent resides; or
-- (d) with the written consent of every respondent and every associated respondent, in any other Court.
+- (a) in the court nearest to the place where the applicant or one of the applicants resides; or
+- (b) in the court nearest to the place specified by the applicant or one of the applicants as his or her address for service; or
+- (c) in the court nearest to the place where the respondent or any associated respondent resides; or
+- (d) with the written consent of every respondent and every associated respondent, in any other court.
 
 (2) Written consent given pursuant to subclause (1)(d) must be filed with the application.
 
-(3) An interlocutory application must be filed in the Court in which the proceedings were commenced, or to which they have been transferred in accordance with [rule 78](#DLM213421), or transferred for hearing in accordance with [rule 79](#DLM213422), as the case requires.
+(3) An interlocutory application must be filed in the court in which the proceedings were commenced, or to which they have been transferred in accordance with [rule 78](#DLM213421), or transferred for hearing in accordance with [rule 79](#DLM213422), as the case requires.
 
-[SR 1981/261](../1981/261-family-proceedings-rules-1981.md#DLM75493), [r 20](../1981/261-family-proceedings-rules-1981.md#DLM76086); SR 1983/31, r 21
+SR 1981/261 [r 20](../1981/261-family-proceedings-rules-1981.md#DLM76086); SR 1983/31 r 21
 
 <a id="DLM212944"></a>
 
-#### 28 Proceedings commenced in wrong Court
+#### 28 Proceedings commenced in wrong court
 
-(1) The Registrar may refuse to file any proceedings which, in the Registrar's opinion, are tendered for filing in the wrong Court.
+(1) The Registrar may refuse to file any proceedings which, in the Registrar's opinion, are tendered for filing in the wrong court.
 
-(2) If the Registrar so refuses, the applicant may apply to a Judge for a direction that the applicant is entitled to file the proceedings in that Court.
+(2) If the Registrar so refuses, the applicant may apply to a Judge for a direction that the applicant is entitled to file the proceedings in that court.
 
-(3) Where proceedings are commenced in the wrong Court, a Judge, on such terms and conditions as the Judge considers appropriate, may—
+(3) Where proceedings are commenced in the wrong court, a Judge, on such terms and conditions as the Judge considers appropriate, may—
 
-- (a) transfer the proceedings to the Court in which they ought to have been commenced; or
-- (b) order that the proceedings continue in the Court in which they were commenced.
+- (a) transfer the proceedings to the court in which they ought to have been commenced; or
+- (b) order that the proceedings continue in the court in which they were commenced.
 
-(4) Subject to subclause (3), no objection may be taken at the hearing or at any subsequent proceedings on the ground that the proceedings were filed in the wrong Court.
+(4) Subject to subclause (3), no objection may be taken at the hearing or at any subsequent proceedings on the ground that the proceedings were filed in the wrong court.
 
-SR 1983/31, r 18
+SR 1983/31 r 18
 
 <a id="DLM212945"></a>
 
@@ -517,14 +525,14 @@ SR 1983/31, r 18
 
 (1) Where an application is filed, the Registrar must,—
 
-- (a) enter the application in the records of the Court; and
+- (a) enter the application in the records of the court; and
 - (b) if a hearing is required, fix a date and time for the hearing of the application, which must be as soon as practicable; and
 - (c) where applicable, inform the applicant of the date and time fixed for the hearing; and
 - (d) subject to [rule 30](#DLM212946), where the application is on notice, issue a copy of the application for service on the other party.
 
 (2) Nothing in this rule limits any provision of the Act that requires that, unless there are special circumstances, the hearing date assigned must be no later than a specified period after an application is made.
 
-SR 1983/31, r 15(2)-(3)
+SR 1983/31 r 15(2)–(3)
 
 <a id="DLM212946"></a>
 
@@ -536,7 +544,7 @@ On the filing of an application on notice for a protection order or a property o
 - (b) a notice to the respondent or associated respondent in [form DV 10](#DLM213495); and
 - (c) a copy of the information sheet accompanying the application.
 
-SR 1983/31, r 15(3)
+SR 1983/31 r 15(3)
 
 ### Notices of defence and notices of intention to appear
 
@@ -544,10 +552,10 @@ SR 1983/31, r 15(3)
 
 #### 31 Notice of defence where application on notice
 
-(1) Where an application is made on notice, any person who intends to defend the application may, at least 5 clear days before the date of the hearing, file in the Court and serve on the applicant,—
+(1) Where an application is made on notice, any person who intends to defend the application may, at least 5 clear days before the date of the hearing, file in the court and serve on the applicant,—
 
 - (a) a notice of defence in [form DV 11](#DLM213498); and
-- (b) in the case of an application for a protection order or a property order, or both, an affidavit setting out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the Court of the facts relied on in support of the defence.
+- (b) in the case of an application for a protection order or a property order, or both, an affidavit setting out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the court of the facts relied on in support of the defence.
 
 (2) *\[Revoked\]*
 
@@ -573,14 +581,14 @@ SR 1983/31, r 19
 
 - (a) is served with an application; and
 - (b) fails to file and serve a notice of defence within the time specified in or under [rule 31](#DLM212948); and
-- (c) in the case of an application for a protection order or a property order, fails to file an affidavit in accordance with [rule 31(1)(b)](#DLM212948).
+- (c) in the case of an application for a protection order or a property order, fails to file an affidavit in accordance with rule 31(1)(b).
 
 (2) If the person appears on the day of the hearing of the application to oppose or support the application, the Judge must decide whether it is in the interests of justice to allow the person to be heard.
 
 (3) In deciding, for the purpose of subclause (2), whether to allow the person to be heard in relation to the application, the Judge must take into account the following matters:
 
 - (a) any reason given by the person for failing to comply with [rule 31](#DLM212948); and
-- (b) the effect of the person's failure to comply with [rule 31](#DLM212948) on—
+- (b) the effect of the person's failure to comply with rule 31 on—
   - (i) the other parties to the proceeding:
   - (ii) the management of the proceeding.
 
@@ -616,9 +624,9 @@ SR 1983/31, r 19
 
 #### 32 Notice of intention to appear in relation to temporary protection order or temporary property order
 
-(1) Where a temporary protection order or a temporary property order is made, any person (being the respondent or an associated respondent or any other person who is entitled to do so under [section 79(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act) may, at any time before the day on which the order, in so far as it relates to that person, becomes final in accordance with [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, file in the Court and serve on the other party a notice of intention to appear in [form DV 12](#DLM213701).
+(1) Where a temporary protection order or a temporary property order is made, any person (being the respondent or an associated respondent or any other person who is entitled to do so under [section 79(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act) may, at any time before the day on which the order, in so far as it relates to that person, becomes final in accordance with [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, file in the court and serve on the other party a notice of intention to appear in [form DV 12](#DLM213701).
 
-(2) An affidavit setting out sufficient particulars to indicate the reasons for giving notice, and sufficient information to inform the Court of the facts relied on, must be filed with the notice of intention to appear.
+(2) An affidavit setting out sufficient particulars to indicate the reasons for giving notice, and sufficient information to inform the court of the facts relied on, must be filed with the notice of intention to appear.
 
 (3) On the filing of a notice of intention to appear in accordance with subclause (1), the Registrar must—
 
@@ -627,7 +635,7 @@ SR 1983/31, r 19
 
 (4) Nothing in this rule limits [section 60(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
 
-SR 1983/31, r 19
+SR 1983/31 r 19
 
 <a id="DLM212950"></a>
 
@@ -636,7 +644,7 @@ SR 1983/31, r 19
 (1) Where—
 
 - (a) an occupation order or a tenancy order or a furniture order is made on an application without notice; and
-- (b) the Court at the same time makes a temporary protection order; and
+- (b) the court at the same time makes a temporary protection order; and
 - (c) a notice of intention to appear is filed in accordance with [rule 32](#DLM212949) in respect of both orders,—
 
 the hearing date assigned under [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act in respect of the temporary property order must be the same as the hearing date assigned under that section in respect of the temporary protection order.
@@ -644,12 +652,12 @@ the hearing date assigned under [section 76](https://github.com/joshmcarthur/nz-
 (2) Where—
 
 - (a) an occupation order or a tenancy order is made on an application without notice while the applicant and respondent are living in the same dwellinghouse; and
-- (b) the Court does not at the same time make a temporary protection order; and
+- (b) the court does not at the same time make a temporary protection order; and
 - (c) a notice of intention to appear is filed in accordance with [rule 32](#DLM212949) in respect of the occupation order or, as the case requires, the tenancy order before the order expires in accordance with [section 60(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act,—
 
-the hearing date assigned under [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act in respect of the order must be a date not later than the 7th day after the date of the making of the order.
+the hearing date assigned under [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act in respect of the order must be a date not later than the seventh day after the date of the making of the order.
 
-SR 1983/31, r 20
+SR 1983/31 r 20
 
 ### Issue of order where temporary order becomes final or is confirmed
 
@@ -659,17 +667,17 @@ SR 1983/31, r 20
 
 (1) Subject to subclause (3), where a temporary order becomes final (in whole or in part) by operation of law in accordance with [section 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the Registrar must, without delay, issue a final order in the appropriate prescribed form confirming that the temporary order has become final (in whole or in part) and setting out the terms and conditions of the final order.
 
-(2) Where, pursuant to [section 80(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the Court confirms a temporary order (whether with or without variation), the Registrar must, without delay, issue a final order in the appropriate prescribed form setting out the terms and conditions of the order as confirmed (including the terms and conditions of the order to the extent that it has already become final).
+(2) Where, pursuant to [section 80(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the court confirms a temporary order (whether with or without variation), the Registrar must, without delay, issue a final order in the appropriate prescribed form setting out the terms and conditions of the order as confirmed (including the terms and conditions of the order to the extent that it has already become final).
 
-(3) Where, in relation to a property order that is a temporary order, the Court is satisfied that—
+(3) Where, in relation to a property order that is a temporary order, the court is satisfied that—
 
 - (a) notice has been given to any person having an interest in the property affected by the order; and
 - (b) the person so notified has taken no steps in the proceedings; and
 - (c) the order has become final (in whole or in part) by operation of law in accordance with [section 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act,—
 
-the Court must direct the Registrar to issue, without delay, a final order in the appropriate prescribed form confirming that the order has become final (in whole or in part) and setting out the terms and conditions of the final order, and the Registrar must comply with that direction.
+the court must direct the Registrar to issue, without delay, a final order in the appropriate prescribed form confirming that the order has become final (in whole or in part) and setting out the terms and conditions of the final order, and the Registrar must comply with that direction.
 
-(4) A Registrar may exercise the power of the Court under subclause (3).
+(4) A Registrar may exercise the power of the court under subclause (3).
 
 <a id="DLM212953"></a>
 
@@ -679,14 +687,14 @@ the Court must direct the Registrar to issue, without delay, a final order in th
 
 #### 35 Appointment of representative of minor under age of 17
 
-(1) A next friend to a minor under the age of 17 years is deemed to have been duly appointed upon filing in the Court—
+(1) A next friend to a minor under the age of 17 years is deemed to have been duly appointed upon filing in the court—
 
 - (a) an affidavit showing—
   - (i) that he or she is not under disability; and
   - (ii) that there is unlikely to be any conflict between his or her interests and the interests of the minor; and
 - (b) an undertaking to be responsible for costs awarded against the minor.
 
-(2) The Court or the Registrar may appoint any person—
+(2) The court or the Registrar may appoint any person—
 
 - (a) who consents in writing; and
 - (b) who is not under disability; and
@@ -698,20 +706,21 @@ to be guardian *ad litem* of the minor under the age of 17 years for the purpose
 
 - (a) the proposed guardian; or
 - (b) any party to the proceeding; or
-- (c) with the leave of the Court, any other person;—
+- (c) with the leave of the court, any other person;—
 
 but no such appointment may be made at any time during which the minor is represented in the proceeding by a next friend appointed pursuant to subclause (1).
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) , [rr 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [85](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [rr 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [85](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
-- The heading to rule 35 was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “minor under age of 17” for the word “child”.
-- Subclause (1) was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “minor under the age of 17 years” for the word “child” where it first appeared.
-- Subclause (1)(a)(ii) and (b) was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the word “minor” for the word “child”.
-- Subclause (2) was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the word “minor” for the word “child” where it was used for the first and third times.
-- Subclause (2) was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “minor under the age of 17 years” for the word “child” where it was used for the second time.
-- Subclause (3) was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the word “minor” for the word “child”.
+- Rule 35 heading: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 35(1): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 35(1)(a)(ii): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 35(1)(b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 35(2): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 35(2)(c): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 35(3): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -719,7 +728,7 @@ but no such appointment may be made at any time during which the minor is repres
 
 #### 36 Appointment of representative of persons lacking capacity
 
-(1) The Court or the Registrar may, in relation to a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act applies (including a person to whom that section applies by virtue of [section 22(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act), appoint any person—
+(1) The court or the Registrar may, in relation to a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act applies (including a person to whom that section applies by virtue of [section 22(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act), appoint any person—
 
 - (a) who consents in writing; and
 - (b) who is not under disability; and
@@ -731,27 +740,27 @@ to be guardian *ad litem* of that person for the purpose of taking proceedings u
 
 - (a) the proposed guardian; or
 - (b) any party to the proceeding; or
-- (c) with the leave of the Court, any other person.
+- (c) with the leave of the court, any other person.
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) , [rr 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [85](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [94](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109  [rr 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [85](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [94](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM212962"></a>
 
 #### 37 Responsibility of guardian *ad litem* for costs
 
-A guardian *ad litem* appointed pursuant to [rule 35(2)](#DLM212954) or [rule 36](#DLM212961) or pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act is responsible for any costs awarded in the proceeding against the represented person unless the Court or the Registrar, when appointing the guardian *ad litem* or on application made at any later time, orders that, having regard to the circumstances necessitating the appointment, the guardian *ad litem* is not to be responsible for such costs.
+A guardian *ad litem* appointed pursuant to [rule 35(2)](#DLM212954) or [rule 36](#DLM212961) or pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act is responsible for any costs awarded in the proceeding against the represented person unless the court or the Registrar, when appointing the guardian *ad litem* or on application made at any later time, orders that, having regard to the circumstances necessitating the appointment, the guardian *ad litem* is not to be responsible for such costs.
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) , [r 85(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 85(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM212963"></a>
 
 #### 38 Recovery of costs by representative
 
-(1) On the application of a representative, the Court may order that any costs paid or incurred by the representative while acting as such (including solicitor and client costs) may be recovered by the representative from the represented person or from the represented person's estate.
+(1) On the application of a representative, the court may order that any costs paid or incurred by the representative while acting as such (including solicitor and client costs) may be recovered by the representative from the represented person or from the represented person's estate.
 
-(2) In any application under this rule, the represented person may be separately represented by a lawyer appointed for the purpose by the Court.
+(2) In any application under this rule, the represented person may be separately represented by a lawyer appointed for the purpose by the court.
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) , [r 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM212964"></a>
 
@@ -759,7 +768,7 @@ A guardian *ad litem* appointed pursuant to [rule 35(2)](#DLM212954) or [rule 36
 
 Subject to the Act, where a proceeding is served upon a person who is not authorised by law to defend the proceeding in his or her own name, no further step may be taken in the proceeding until a representative or, as the case requires, a guardian *ad litem* has been appointed or other order made for the representation of the person.
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) , [rr 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [95](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [rr 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [95](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM212965"></a>
 
@@ -767,16 +776,16 @@ Subject to the Act, where a proceeding is served upon a person who is not author
 
 (1) A representative may not retire,—
 
-- (a) without leave of the Court; and
-- (b) unless the Court otherwise orders, without giving security for the costs already incurred or any part of those costs, if such security is required by the opposite party.
+- (a) without leave of the court; and
+- (b) unless the court otherwise orders, without giving security for the costs already incurred or any part of those costs, if such security is required by the opposite party.
 
-(2) A representative may be removed by the Court upon sufficient cause being shown.
+(2) A representative may be removed by the court upon sufficient cause being shown.
 
-(3) Where a representative is removed by the Court, he or she may be ordered by the Court to give security to the represented person or any opposite party for the costs (including the represented person's own costs) already incurred or any part of those costs.
+(3) Where a representative is removed by the court, he or she may be ordered by the court to give security to the represented person or any opposite party for the costs (including the represented person's own costs) already incurred or any part of those costs.
 
 (4) Subject to [section 12(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act and to [rules 41](#DLM212966) and [42](#DLM212971), in case of the death, retirement, or removal of a representative, no further step may be taken in the proceeding until another person has been appointed as representative.
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) , [rr 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [98](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [rr 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [98](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM212966"></a>
 
@@ -786,14 +795,13 @@ Subject to the Act, where a proceeding is served upon a person who is not author
 
 (2) If the minor continues to prosecute or defend the proceeding, he or she is liable for all costs of the proceeding (including solicitor and client costs) in the same manner as if he or she had commenced it or had become a party to it at a time when he or she was not a minor.
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) , [r 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
-- The heading to rule 41 was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the word “minor attaining age of 17 years” for the word “person ceasing to be child”.
-- Rule 41 was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the word “minor” for the word “child” wherever it appears.
-- Subclause (1) was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the words “or sooner marries”.
-- Subclause (1) was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the word “minor's” for the word “child's”.
+- Rule 41 heading: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 41(1): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 41(2): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -806,11 +814,11 @@ Subject to the Act, where a proceeding is served upon a person who is not author
 - (a) a representative has been appointed in relation to a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act applies, and the represented person subsequently ceases to be a person to whom that section applies; or
 - (b) a representative has been appointed in relation to a person to whom [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act applies, and the represented person subsequently ceases to be a person to whom that section applies,—
 
-then, subject to [section 12(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, all subsequent steps in the proceeding must be carried on in the represented person's own name.
+then, subject to section 12(5) of the Act, all subsequent steps in the proceeding must be carried on in the represented person's own name.
 
 (2) If the represented person continues to prosecute or defend the proceeding, he or she is liable for all the costs of the proceeding (including solicitor and client costs) in the same manner as if he or she had commenced it or had become a party to it when he or she was not a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or, as the case requires, [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act applied.
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) , [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM212972"></a>
 
@@ -843,7 +851,7 @@ then, subject to [section 12(5)](https://github.com/joshmcarthur/nz-legislation/
 
 to serve any application to which subclause (1) applies.
 
-SR 1983/31, r 26
+SR 1983/31 r 26
 
 ### Address for service
 
@@ -853,13 +861,13 @@ SR 1983/31, r 26
 
 (1) Subject to subclause (2) and to [rule 45](#DLM212977), each party must give an address for service in the first document filed by him or her, unless he or she has sooner given an address for service in accordance with that subclause.
 
-(2) A party (other than the applicant) may give an address for service by filing in Court a notice of that address and serving a copy on each other party to the proceedings.
+(2) A party (other than the applicant) may give an address for service by filing in court a notice of that address and serving a copy on each other party to the proceedings.
 
 (3) Any address for service may be changed by notifying the Registrar and each other party to the proceedings.
 
 (4) The provisions of this rule, so far as they are applicable and with any necessary modifications, apply to every person who is given or served with any notice or other document in the proceedings, in the same manner as they apply to a party to the proceedings.
 
-SR 1983/31, r 27(1)-(3), (5)
+SR 1983/31 r 27(1)–(3), (5)
 
 <a id="DLM212977"></a>
 
@@ -868,10 +876,10 @@ SR 1983/31, r 27(1)-(3), (5)
 Subject to [rule 22](#DLM212934), a person—
 
 - (a) who is a party to any proceedings relating, wholly or partly, to an application made, by or on behalf of that person, for a protection order or an order under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, or both; or
-- (b) who is a party to an appeal against any determination of any Court in any proceedings to which paragraph (a) applies; or
-- (c) who is a party to proceedings relating to, or arising out of, any proceedings in which a protection order, or an order under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, or both, are made in that person's favour—
+- (b) who is a party to an appeal against any determination of any court in any proceedings to which paragraph (a) applies; or
+- (c) who is a party to proceedings relating to, or arising out of, any proceedings in which a protection order, or an order under Part 3 of the Act, or both, are made in that person's favour—
 
-need not give his or her residential address on any document presented for filing in Court in relation to those proceedings, but must provide an address for service in accordance with [rule 44](#DLM212976).
+need not give his or her residential address on any document presented for filing in court in relation to those proceedings, but must provide an address for service in accordance with [rule 44](#DLM212976).
 
 ### Modes of service
 
@@ -883,20 +891,20 @@ Except where the Act or these rules prescribe a particular or exclusive mode of 
 
 - (a) personal service:
 - (b) service at an address for service given in accordance with these rules:
-- (c) where an address for service of a party is the office of a lawyer, and that lawyer has a Post Office box address, a document exchange box number, or a facsimile number,—
-  - (i) by posting the document to the Post Office box address; or
+- (c) where an address for service of a party is the office of a lawyer, and that lawyer has a post office box address, a document exchange box number, or a facsimile number,—
+  - (i) by posting the document to the post office box address; or
   - (ii) by leaving the document at a document exchange for direction to that document exchange box number; or
   - (iii) by transmitting the document to that facsimile number.
 
-SR 1983/31, r 27(4); [SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [r 214](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1983/31 r 27(4); SR 1992/109 [r 214](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM212980"></a>
 
-#### 47 Service by means of Post Office box, document exchange, or facsimile transmission
+#### 47 Service by means of post office box, document exchange, or facsimile transmission
 
 (1) Where a document is served on a party or person in accordance with [rule 46(c)](#DLM212979), that document,—
 
-- (a) if posted to a Post Office box address, is deemed to have been duly served on the earlier of—
+- (a) if posted to a post office box address, is deemed to have been duly served on the earlier of—
   - (i) the fifth working day after the day on which it was so posted; or
   - (ii) the day on which it was received; and
 - (b) if left at a document exchange, is deemed to have been duly served on the earlier of—
@@ -904,7 +912,7 @@ SR 1983/31, r 27(4); [SR 1992/109](https://github.com/joshmcarthur/nz-legislatio
   - (ii) the day on which it was received; and
 - (c) if transmitted to a facsimile number, is deemed, subject to subclauses (2) and (3), to have been duly served on the day on which it was so transmitted.
 
-(2) Where a document is transmitted to a facsimile number after 5 p.m. on any day, then, subject to subclause (3), that document is deemed to have been duly served on the first working day after the day on which the document was received in a complete and legible condition.
+(2) Where a document is transmitted to a facsimile number after 5 pm on any day, then, subject to subclause (3), that document is deemed to have been duly served on the first working day after the day on which the document was received in a complete and legible condition.
 
 (3) A document transmitted to a facsimile number is deemed to have been received in a complete and legible condition unless,—
 
@@ -913,7 +921,7 @@ SR 1983/31, r 27(4); [SR 1992/109](https://github.com/joshmcarthur/nz-legislatio
 
 (4) Where a document is served under [rule 46(c)](#DLM212979), the lawyer to whom the document was sent or transmitted must, on receiving the document, immediately give to the person by whom the document was served an acknowledgment, in writing or by facsimile transmission, that the document has been received and must include in that acknowledgment a statement of the date of service.
 
-[High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [r 206A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1991/132, r 12; [SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [r 233](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+1908 No 89 Schedule 2 [r 206A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1991/132 r 12; SR 1992/109 [r 233](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM212981"></a>
 
@@ -921,15 +929,15 @@ SR 1983/31, r 27(4); [SR 1992/109](https://github.com/joshmcarthur/nz-legislatio
 
 Where the Act or these rules require a document, notice, or copy to be given to any person but does not prescribe the manner in which that is to be done, the document, notice, or copy may be given in any manner set out in [rule 46](#DLM212979), and the provisions of this Part apply with all necessary modifications.
 
-SR 1983/31, r 27(4)
+SR 1983/31 r 27(4)
 
 <a id="DLM212982"></a>
 
 #### 49 Cases not provided for
 
-In any case not provided for by these rules, service may be effected or notice given in such manner and at such place as the Court or the Registrar directs.
+In any case not provided for by these rules, service may be effected or notice given in such manner and at such place as the court or the Registrar directs.
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) , [r 214(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 214(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 ### Personal service
 
@@ -939,7 +947,7 @@ In any case not provided for by these rules, service may be effected or notice g
 
 Personal service of a document may be effected by leaving the document with the person to be served, or, if that person does not accept it, by putting it down in that person's presence and bringing it to his or her notice.
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) , [r 219](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 219](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM212985"></a>
 
@@ -948,14 +956,21 @@ Personal service of a document may be effected by leaving the document with the 
 (1) Every document required to be served personally may be served—
 
 - (a) by a bailiff; or
-- (b) by a member of the Police, where—
+- (b) by a constable, where—
   - (i) no bailiff is available to serve the document; or
-  - (ii) the Court or the Registrar considers it appropriate in the circumstances for the document to be served by a member of the Police; or
+  - (ii) the court or the Registrar considers it appropriate in the circumstances for the document to be served by a constable; or
 - (c) by a lawyer for a party or a lawyer acting as agent for that lawyer, or by some person employed or engaged by the party or by either lawyer.
 
 (2) Personal service may not be effected by a party to the proceedings, or by a representative, but the party or, where applicable, the representative may be present when service is effected.
 
-SR 1983/31, r 28(2), (4)
+SR 1983/31 r 28(2), (4)
+
+<details><summary>Amendment history</summary>
+
+- Rule 51(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Rule 51(1)(b)(ii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM212986"></a>
 
@@ -975,7 +990,7 @@ required by the Act or these rules to be served on any person, must be served by
 - (a) not less than 10 clear days before the day of hearing of the application, if service is effected in New Zealand; or
 - (b) not less than 21 clear days before the day of hearing of the application, if service is effected out of New Zealand.
 
-SR 1983/31, r 28(1), (3)
+SR 1983/31 r 28(1), (3)
 
 <a id="DLM212987"></a>
 
@@ -995,7 +1010,7 @@ the Registrar must, without delay, take all reasonable steps to serve a copy of 
   - (i) a copy of the application for the order; and
   - (ii) a copy of any accompanying affidavit.
 
-(3) Where subclause (2) requires service of a temporary order on a party, a Judge may direct that one or more of the documents to which subclause (2)(b) applies must not be served with the temporary order, and that service of the document or documents on that party—
+(3) Where subclause (2) requires service of a temporary order on a party, a Judge may direct that 1 or more of the documents to which subclause (2)(b) applies must not be served with the temporary order, and that service of the document or documents on that party—
 
 - (a) be delayed for such period (not exceeding 5 days) after service of the temporary order as the Judge directs; or
 - (b) be served on that party in such manner as the Judge directs, including (without limitation) by making the document or documents available for collection by that party from a specified place,—
@@ -1010,7 +1025,7 @@ or both.
 - (b) if the party is not represented by a lawyer, by sending a copy of the order by ordinary post addressed to that person at his or her address for service (if given), or otherwise to that person's last known or usual place of abode or business in New Zealand, and [rule 47(1)(a)](#DLM212980) applies accordingly with all necessary modifications; or
 - (c) by substituted service in accordance with [rule 59](#DLM212995).
 
-SR 1983/31, r 31
+SR 1983/31 r 31
 
 <a id="DLM212988"></a>
 
@@ -1018,12 +1033,12 @@ SR 1983/31, r 31
 
 (1) Where—
 
-- (a) the Court makes a temporary order; and
-- (b) the respondent or associated respondent has not been served with a copy of the order within the 3 month period specified in [section 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act,—
+- (a) the court makes a temporary order; and
+- (b) the respondent or associated respondent has not been served with a copy of the order within the 3-month period specified in [section 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act,—
 
-the Court may, on its own motion or on application by a party, extend the period within which the order may be served in accordance with [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+the court may, on its own motion or on application by a party, extend the period within which the order may be served in accordance with section 77(3) of the Act.
 
-(2) A Registrar may exercise the power of the Court to extend the period of service pursuant to [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+(2) A Registrar may exercise the power of the court to extend the period of service pursuant to [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
 
 <a id="DLM212989"></a>
 
@@ -1034,7 +1049,7 @@ Personal service on a child in proceedings under the Act must be effected by ser
 - (a) on the child's representative appointed under these rules; or
 - (b) if there is no such representative for the time being, on any adult person with whom the child resides and under whose care the child is.
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) , [r 228](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 228](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM212990"></a>
 
@@ -1045,7 +1060,7 @@ Personal service on a person on whose behalf proceedings have been brought by a 
 - (a) on that person's representative appointed under these rules; or
 - (b) if there is no such representative for the time being, on any adult person with whom the party resides or in whose care he or she is.
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) , [r 228](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 228](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM212991"></a>
 
@@ -1061,7 +1076,7 @@ Personal service on a person in relation to whom a representative is appointed u
 
 Where a lawyer represents that he or she is authorised to accept service of any document on behalf of any party, the document is deemed to have been served if the lawyer signs a note that he or she accepts service on behalf of that party.
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) , [r 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [r 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 ### Substituted service
 
@@ -1069,7 +1084,7 @@ Where a lawyer represents that he or she is authorised to accept service of any 
 
 #### 59 Substituted service
 
-(1) Where for any sufficient reason service of any document, including any order, cannot be effected in the manner specified in relation to that document by these rules, the Court may, on its own motion or on application, and on such terms and conditions as it considers appropriate, make an order—
+(1) Where for any sufficient reason service of any document, including any order, cannot be effected in the manner specified in relation to that document by these rules, the court may, on its own motion or on application, and on such terms and conditions as it considers appropriate, make an order—
 
 - (a) giving leave for steps to be taken to bring the document to the knowledge of the person to be served by advertisement or in some other manner; or
 - (b) dispensing altogether with service.
@@ -1078,9 +1093,9 @@ Where a lawyer represents that he or she is authorised to accept service of any 
 
 (3) Where leave is given under this rule to bring the document to the knowledge of the person to be served by advertisement, the advertisement must be in [form DV 13](#DLM213704).
 
-(4) A Registrar may exercise the powers of the Court under this rule.
+(4) A Registrar may exercise the powers of the court under this rule.
 
-SR 1983/31, r 29
+SR 1983/31 r 29
 
 ### Proof of service
 
@@ -1088,15 +1103,15 @@ SR 1983/31, r 29
 
 #### 60 Proof of service
 
-(1) Where any bailiff or other officer of a Court or any member of the Police serves any document, service may be proved by showing the fact and the date and mode of service—
+(1) Where any bailiff or other officer of a court or any constable serves any document, service may be proved by showing the fact and the date and mode of service—
 
 - (a) in an endorsement on the original document or a copy of it, which endorsement must be signed by the person who served the document; or
 - (b) in a certificate attached to the original document or a copy of it, which certificate must be signed by the person who served the document.
 
 (2) Without limiting subclause (1), where a document has been personally served, service may be proved—
 
-- (a) On oath before the Court; or
-- (b) By an affidavit of service in [form DV 14](#DLM213706).
+- (a) on oath before the court; or
+- (b) by an affidavit of service in [form DV 14](#DLM213706).
 
 (3) Where service of a temporary protection order or a final protection order is sought to be proved in a manner specified in subclause (1) or subclause (2)(b), the endorsement, or as the case may be, the certificate or affidavit must also state the time that service took place.
 
@@ -1105,9 +1120,15 @@ SR 1983/31, r 29
 - (a) show the names of the newspapers in which the advertisement is published and the respective dates of publication; and
 - (b) have attached to it, as exhibits, extracts taken from those newspapers and showing those advertisements.
 
-SR 1983/31, rr 29(3), 30
+SR 1983/31 rr 29(3), 30
 
-### Notifications to police
+<details><summary>Amendment history</summary>
+
+- Rule 60(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
+### Notifications to Police
 
 <a id="DLM212999"></a>
 
@@ -1119,15 +1140,21 @@ SR 1983/31, rr 29(3), 30
 
 (3) In addition to the ways specified in paragraphs (a), (b), and (d) of section 88(3) of the Act, a Registrar may make a copy of an order available by sending the copy by ordinary post addressed to the District Commander at the appropriate Police District Headquarters.
 
-SR 1983/31, r 31(4)
+SR 1983/31 r 31(4)
 
 <a id="DLM213400"></a>
 
 #### 62 Information on service of certain orders to be communicated to Police
 
-(1) Any person who is required by [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act to notify the officer in charge of a Police station of the service of a copy of a protection order, or a copy of any order varying a protection order, may give that notification orally in the first instance, but must confirm that notification in writing without delay.
+(1) Any person who is required by [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act to notify the constable in charge of a Police station of the service of a copy of a protection order, or a copy of any order varying a protection order, may give that notification orally in the first instance, but must confirm that notification in writing without delay.
 
-(2) Where the person required to give such notice is an officer of the Court, such notice may be communicated to the officer in charge in any of the ways set out in [section 88(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+(2) Where the person required to give such notice is an officer of the court, such notice may be communicated to the officer in charge in any of the ways set out in [section 88(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 62(1): amended, on 1 October 2008, pursuant to [section 116(a)(v)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM213401"></a>
 
@@ -1145,35 +1172,35 @@ SR 1983/31, r 31(4)
 
 #### 64 General procedure
 
-(1) Where the Act or these rules expressly or impliedly authorise any application in the course of proceedings, or any application relating to any intended proceedings, to be made to the Court, a Judge, or a Registrar, then, subject to the provisions of the particular section of the Act or the particular rule applicable to the application, the following provisions apply:
+(1) Where the Act or these rules expressly or impliedly authorise any application in the course of proceedings, or any application relating to any intended proceedings, to be made to the court, a Judge, or a Registrar, then, subject to the provisions of the particular section of the Act or the particular rule applicable to the application, the following provisions apply:
 
-- (a) the application may be made either in Court or in Chambers and either on an application without notice or on notice:
+- (a) the application may be made either in court or in chambers and either on an application without notice or on notice:
 - (b) if the application is made without notice, it must be in [form DV 8](#DLM213489):
-- (c) if the application is made on notice, it must be filed in Court and served on the opposite party not later than 3 clear days before the time appointed for the hearing of the application, unless the Judge or Registrar dispenses with notice or gives leave for shorter notice:
+- (c) if the application is made on notice, it must be filed in court and served on the opposite party not later than 3 clear days before the time appointed for the hearing of the application, unless the Judge or Registrar dispenses with notice or gives leave for shorter notice:
 - (d) no affidavit need be filed with the application in the first instance, but the Judge or Registrar may direct evidence to be given in such manner as the Judge or Registrar thinks fit:
 - (e) on the hearing of the application, the Judge or Registrar may make such order as he or she considers appropriate:
 - (f) if the Registrar has power to hear and determine the application, the applicant must, unless a Judge otherwise orders, make the application to the Registrar in the first instance:
 - (g) where the application is made to the Registrar, he or she may, if in doubt as to the proper order to be made, refer the application to a Judge immediately or at the next convenient opportunity, and the Judge may hear the application and make such order as the Judge considers appropriate:
 - (h) the costs of any interlocutory application—
-  - (i) are in the discretion of the Court; and
+  - (i) are in the discretion of the court; and
   - (ii) if allowed, are costs in the proceedings, unless the Judge or Registrar otherwise orders:
 - (i) where the Registrar has made an order to which this rule applies,—
   - (i) any party who is dissatisfied with the order may apply to a Judge on notice to vary or rescind the order; and
   - (ii) on hearing the application, the Judge may vary or rescind the order and may make such order as he or she considers appropriate:
 - (j) the application need not be heard by the Judge before whom other applications in the same proceedings are pending:
-- (k) if the Registrar is satisfied that, by reason of the absence of a Judge, any application can be more expeditiously heard and determined in some other Court, the Registrar may, of his or her own motion or on the request of either party, order that the application be transferred for hearing to that Court, and the provisions of [rule 82](#DLM213426) apply to the transfer.
+- (k) if the Registrar is satisfied that, by reason of the absence of a Judge, any application can be more expeditiously heard and determined in some other court, the Registrar may, of his or her own motion or on the request of either party, order that the application be transferred for hearing to that court, and the provisions of [rule 82](#DLM213426) apply to the transfer.
 
-(2) The jurisdiction of the Court to hear any interlocutory application may be exercised by the Registrar, unless there is provision to the contrary in the Act or these rules.
+(2) The jurisdiction of the court to hear any interlocutory application may be exercised by the Registrar, unless there is provision to the contrary in the Act or these rules.
 
-SR 1983/31, r 36
+SR 1983/31 r 36
 
 <a id="DLM213404"></a>
 
 #### 65 Interlocutory applications without notice
 
-An order may be made under [rule 64](#DLM213403) on an application without notice where the Court is satisfied that one of the grounds set out in [rule 14(1)](#DLM212925) for making an application without notice is established.
+An order may be made under [rule 64](#DLM213403) on an application without notice where the court is satisfied that one of the grounds set out in [rule 14(1)](#DLM212925) for making an application without notice is established.
 
-SR 1983/31, r 37
+SR 1983/31 r 37
 
 <a id="DLM213405"></a>
 
@@ -1185,15 +1212,15 @@ SR 1983/31, r 37
 - (b) filing any document; or
 - (c) giving or serving any notice—
 
-may be enlarged or abridged by consent of both parties or by the Court on the application of either party.
+may be enlarged or abridged by consent of both parties or by the court on the application of either party.
 
 (2) An order enlarging time may be made even though the application for the order is not made until after the expiration of time allowed or appointed.
 
-(3) An order enlarging or abridging time may be varied by the Court on the application of either party.
+(3) An order enlarging or abridging time may be varied by the court on the application of either party.
 
 (4) No order enlarging time may be made where it appears that the application for the order was made with the principal object of delaying the proceedings to the detriment of the other party.
 
-SR 1983/31, r 38
+SR 1983/31 r 38
 
 <a id="DLM213406"></a>
 
@@ -1207,13 +1234,13 @@ SR 1983/31, r 38
 
 (2) The Registrar may, on the written request of the objector at any time before service of the objection, amend any objection made pursuant to [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
 
-SR 1983/31, r 32
+SR 1983/31 r 32
 
 <a id="DLM213408"></a>
 
 #### 68 Amending proceedings
 
-The Court may, either on or without the application of either party and at any stage of the proceedings,—
+The court may, either on or without the application of either party and at any stage of the proceedings,—
 
 - (a) amend any defect or error in any proceedings, whether the defect or error is that of the party applying to amend or not:
 - (b) amend the name, address, or occupation of either of the parties as set out in any document in the proceedings:
@@ -1221,7 +1248,7 @@ The Court may, either on or without the application of either party and at any s
 
 and the proceedings continue in all respects as if they had been commenced in the form in which they appear after the amendment has been made.
 
-SR 1983/31, r 33
+SR 1983/31 r 33
 
 <a id="DLM213409"></a>
 
@@ -1229,25 +1256,25 @@ SR 1983/31, r 33
 
 (1) An applicant may file and serve an amended application, and a respondent or an associated respondent may file and serve an amended notice of defence,—
 
-- (a) without the leave of the Court, at any time before the application has been set down for hearing; or
-- (b) with the leave of the Court, at any time after the application has been set down for hearing or where no hearing is required.
+- (a) without the leave of the court, at any time before the application has been set down for hearing; or
+- (b) with the leave of the court, at any time after the application has been set down for hearing or where no hearing is required.
 
-(2) When an application or a notice of defence is amended, the Court may, at the hearing, adjourn the hearing for such time and on such terms as may be just.
+(2) When an application or a notice of defence is amended, the court may, at the hearing, adjourn the hearing for such time and on such terms as may be just.
 
 (3) This rule, so far as applicable and with all necessary modifications, applies in relation to a notice of intention to appear.
 
-SR 1983/31, r 34
+SR 1983/31 r 34
 
 <a id="DLM213410"></a>
 
 #### 70 Clerical mistakes and slips
 
-The Court or a Registrar may at any time correct—
+The court or a Registrar may at any time correct—
 
 - (a) clerical mistakes in judgments or orders:
 - (b) errors in judgments or orders, where the errors arise from any accidental slip or omission.
 
-SR 1983/31, r 35
+SR 1983/31 r 35
 
 <a id="DLM213411"></a>
 
@@ -1268,7 +1295,7 @@ SR 1983/31, r 35
 
 (4) Where the conference is held pursuant to subclause (1)(b), any party who is not represented by a lawyer may attend the conference.
 
-SR 1988/46, r 11
+SR 1988/46 r 11
 
 <a id="DLM213413"></a>
 
@@ -1289,7 +1316,7 @@ SR 1988/46, r 11
 - (f) fix a time and place for the hearing of the proceedings:
 - (g) give such consequential directions as may be necessary.
 
-SR 1988/46, r 12
+SR 1988/46 r 12
 
 <a id="DLM213414"></a>
 
@@ -1297,11 +1324,11 @@ SR 1988/46, r 12
 
 If any party fails to comply with an order made under [rule 72](#DLM213413), the following provisions apply:
 
-- (a) if the party failing to comply with the order is the applicant, the Court may order the proceedings to be dismissed or stayed until the order is complied with:
-- (b) if the party failing to comply with the order is not the applicant, the Court may order that the party be allowed to defend or to appear at the hearing only on such terms as the Court considers appropriate:
-- (c) the failure may be taken into account by the Court in exercising its power to make an order as to costs.
+- (a) if the party failing to comply with the order is the applicant, the court may order the proceedings to be dismissed or stayed until the order is complied with:
+- (b) if the party failing to comply with the order is not the applicant, the court may order that the party be allowed to defend or to appear at the hearing only on such terms as the court considers appropriate:
+- (c) the failure may be taken into account by the court in exercising its power to make an order as to costs.
 
-SR 1988/46, r 13
+SR 1988/46 r 13
 
 <a id="DLM213415"></a>
 
@@ -1311,22 +1338,22 @@ SR 1988/46, r 13
 
 #### 74 Order for production of documents
 
-(1) The Court may at any stage of the proceedings order the production by any party of any documents in his or her possession, custody, or power relating to any question in the proceedings, and the Court may deal with the documents when produced in such manner as may be just.
+(1) The court may at any stage of the proceedings order the production by any party of any documents in his or her possession, custody, or power relating to any question in the proceedings, and the court may deal with the documents when produced in such manner as may be just.
 
 (2) If any party fails to comply with an order made under subclause (1), the following provisions apply:
 
-- (a) if the party failing to comply with the order is the applicant, the Court may order the proceedings to be dismissed or stayed until the order is complied with:
-- (b) if the party failing to comply with the order is not the applicant, the Court may order that the party be allowed to defend or to appear at the hearing only on such terms as the Court considers appropriate.
+- (a) if the party failing to comply with the order is the applicant, the court may order the proceedings to be dismissed or stayed until the order is complied with:
+- (b) if the party failing to comply with the order is not the applicant, the court may order that the party be allowed to defend or to appear at the hearing only on such terms as the court considers appropriate.
 
-SR 1983/31, r 39
+SR 1983/31 r 39
 
 <a id="DLM213417"></a>
 
-#### 75 Powers of Judge or Registrar not suspended by examination of witnesses out of Court
+#### 75 Powers of Judge or Registrar not suspended by examination of witnesses out of court
 
 The fact that any examination is pending under [rule 378](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules, as applied to proceedings to which these rules apply, does not suspend or prevent the exercise by any Judge or Registrar of any power or jurisdiction that he or she would otherwise possess in respect of the application.
 
-SR 1983/31, r 40
+SR 1983/31 r 40
 
 <a id="DLM213418"></a>
 
@@ -1334,11 +1361,11 @@ SR 1983/31, r 40
 
 Where in any proceedings under the Act, the evidence of any person is to be taken outside New Zealand, that evidence may be taken in accordance with the rules of the High Court for the time being governing the examination of witnesses out of New Zealand.
 
-SR 1983/31, r 41
+SR 1983/31 r 41
 
 <a id="DLM213419"></a>
 
-#### 77 Summons to attend before Court
+#### 77 Summons to attend before court
 
 Any summons issued pursuant to [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act must be in [form DV 15](#DLM213708).
 
@@ -1350,35 +1377,35 @@ Any summons issued pursuant to [section 82](https://github.com/joshmcarthur/nz-l
 
 #### 78 Transfer of proceedings
 
-A Court or Registrar may order that any proceedings in that Court be transferred to another Court if the Court or, as the case requires, the Registrar is satisfied that the proceedings can be more conveniently or fairly dealt with in that other Court.
+A court or Registrar may order that any proceedings in that court be transferred to another court if the court or, as the case requires, the Registrar is satisfied that the proceedings can be more conveniently or fairly dealt with in that other court.
 
-SR 1983/31, r 22
+SR 1983/31 r 22
 
 <a id="DLM213422"></a>
 
 #### 79 Transfer of hearing
 
-A Court or Registrar may order that the hearing of any application filed in that Court be transferred to another Court if the Court or, as the case requires, the Registrar is satisfied that the application can be more conveniently or fairly heard in that other Court.
+A court or Registrar may order that the hearing of any application filed in that court be transferred to another court if the court or, as the case requires, the Registrar is satisfied that the application can be more conveniently or fairly heard in that other court.
 
-SR 1983/31, r 23
+SR 1983/31 r 23
 
 <a id="DLM213423"></a>
 
 #### 80 Transfer with or without application
 
-(1) A Court or Registrar may order a transfer pursuant to [rule 78](#DLM213421) or [rule 79](#DLM213422)—
+(1) A court or Registrar may order a transfer pursuant to [rule 78](#DLM213421) or [rule 79](#DLM213422)—
 
-- (a) on the Court's or, as the case requires, the Registrar's own motion; or
+- (a) on the court's or, as the case requires, the Registrar's own motion; or
 - (b) on the application of any party on not less than 3 days' notice.
 
-(2) Where a Registrar declines an application to transfer any proceedings or hearing, the applicant may ask the Court to review that decision; and in that case the Court may make such decision on the application as it thinks fit.
+(2) Where a Registrar declines an application to transfer any proceedings or hearing, the applicant may ask the court to review that decision; and in that case the court may make such decision on the application as it thinks fit.
 
 (3) Where an order is made for transfer of any proceedings or hearing,—
 
 - (a) the order must be endorsed on the application; and
 - (b) the Registrar must cause notice of the transfer to be given to all parties.
 
-SR 1983/31, r 24
+SR 1983/31 r 24
 
 <a id="DLM213424"></a>
 
@@ -1386,18 +1413,18 @@ SR 1983/31, r 24
 
 (1) Where an order is made under [rule 78](#DLM213421) for the transfer of any proceedings,—
 
-- (a) the Registrar of the Court in which the order is made must send to the Registrar of the other Court all the documents in his or her custody relating to the proceedings; and
-- (b) the Registrar of the Court to which the proceedings are transferred must enter the proceedings in the records of that Court.
+- (a) the Registrar of the court in which the order is made must send to the Registrar of the other court all the documents in his or her custody relating to the proceedings; and
+- (b) the Registrar of the court to which the proceedings are transferred must enter the proceedings in the records of that court.
 
-(2) On transfer, the proceedings continue as if they were originally filed in the Court to which they have been transferred.
+(2) On transfer, the proceedings continue as if they were originally filed in the court to which they have been transferred.
 
 (3) *\[Revoked\]*
 
-[SR 1981/261](../1981/261-family-proceedings-rules-1981.md#DLM75493), [r 37](../1981/261-family-proceedings-rules-1981.md#DLM76343); SR 1983/31, r 25
+SR 1981/261 [r 37](../1981/261-family-proceedings-rules-1981.md#DLM76343); SR 1983/31 r 25
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3) was revoked, as from 21 October 2002, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/260-domestic-violence-amendment-rules-no-2-2002.md) Domestic Violence Amendment Rules (No 2) 2002 (SR 2002/260).
+- Rule 81(3): revoked, on 21 October 2002, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/260-domestic-violence-amendment-rules-no-2-2002.md) of the Domestic Violence Amendment Rules (No 2) 2002 (SR 2002/260).
 
 </details>
 
@@ -1407,21 +1434,21 @@ SR 1983/31, r 24
 
 (1) Where an order is made under [rule 79](#DLM213422) for the transfer of a hearing,—
 
-- (a) the Registrar of the Court in which the application is pending must—
-  - (i) send to the Registrar of the other Court all the documents in his or her custody relating to the proceedings; and
-  - (ii) note the records of the Court accordingly; and
-- (b) the Registrar of the Court in which the proceedings are to be heard must make an appropriate entry in the records of the Court.
+- (a) the Registrar of the court in which the application is pending must—
+  - (i) send to the Registrar of the other court all the documents in his or her custody relating to the proceedings; and
+  - (ii) note the records of the court accordingly; and
+- (b) the Registrar of the court in which the proceedings are to be heard must make an appropriate entry in the records of the court.
 
-(2) For the purposes of the hearing, the application must be dealt with as if it had been filed in the Court of hearing.
+(2) For the purposes of the hearing, the application must be dealt with as if it had been filed in the court of hearing.
 
 (3) When the hearing is concluded,—
 
-- (a) the Registrar of the Court of hearing must return all the documents relating to the proceedings, including every order that has been made in those proceedings, to the Registrar of the Court from which the documents were sent; and
+- (a) the Registrar of the court of hearing must return all the documents relating to the proceedings, including every order that has been made in those proceedings, to the Registrar of the court from which the documents were sent; and
 - (b) the Registrar to whom the documents are returned must—
-  - (i) record every order made in the proceedings in the records of the Court; and
+  - (i) record every order made in the proceedings in the records of the court; and
   - (ii) take such steps (if any) required by [rule 53](#DLM212987) to serve a copy of every order on the parties.
 
-[SR 1981/261](../1981/261-family-proceedings-rules-1981.md#DLM75493), [r 37](../1981/261-family-proceedings-rules-1981.md#DLM76343); SR 1983/31, r 25
+SR 1981/261 [r 37](../1981/261-family-proceedings-rules-1981.md#DLM76343); SR 1983/31 r 25
 
 <a id="DLM213427"></a>
 
@@ -1443,7 +1470,7 @@ SR 1983/31, r 24
 
 #### 84 How notice of objection to be dealt with
 
-(1) A Registrar may exercise the powers of the Court under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, except that a Registrar may not discharge a direction.
+(1) A Registrar may exercise the powers of the court under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, except that a Registrar may not discharge a direction.
 
 (2) Where the objector seeks the discharge of the direction, or in any case where the Registrar considers that the discharge of a direction may be appropriate, the Registrar must refer the objection to a Judge at the next convenient opportunity.
 
@@ -1452,7 +1479,7 @@ SR 1983/31, r 24
 (4) Where—
 
 - (a) the objector wishes to be heard; or
-- (b) the Court or a Registrar considers that a hearing is necessary,—
+- (b) the court or a Registrar considers that a hearing is necessary,—
 
 the Registrar must assign a hearing date in accordance with [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
 
@@ -1478,15 +1505,15 @@ A request made under [section 41](https://github.com/joshmcarthur/nz-legislation
 
 <a id="DLM213432"></a>
 
-#### 87 Decision of Court under section 42
+#### 87 Decision of court under section 42
 
-[Rule 85](#DLM213430) applies, with any necessary modifications, in relation to a decision of the Court pursuant to [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+[Rule 85](#DLM213430) applies, with any necessary modifications, in relation to a decision of the court pursuant to [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
 
 <a id="DLM213433"></a>
 
-#### 88 Summons to attend before Court
+#### 88 Summons to attend before court
 
-Where, pursuant to [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the Court calls the respondent or the associated respondent before the Court, the summons must be in [form DV 15](#DLM213708).
+Where, pursuant to [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the court calls the respondent or the associated respondent before the court, the summons must be in [form DV 15](#DLM213708).
 
 <a id="DLM213434"></a>
 
@@ -1496,13 +1523,13 @@ Where, pursuant to [section 42](https://github.com/joshmcarthur/nz-legislation/b
 
 #### 89 Enforcement of occupation and tenancy orders
 
-[Rules 626](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)and [627](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rulesapply in relation to the enforcement of an occupation order or a tenancy order.
+[Rules 626](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)and [627](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules apply in relation to the enforcement of an occupation order or a tenancy order.
 
 <a id="DLM213436"></a>
 
 #### 90 Enforcement of ancillary furniture orders and furniture orders
 
-[Rule 622](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)of the District Courts Rulesapplies in relation to the enforcement of an ancillary furniture order or a furniture order.
+[Rule 622](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules applies in relation to the enforcement of an ancillary furniture order or a furniture order.
 
 <a id="DLM213437"></a>
 
@@ -1515,13 +1542,13 @@ Where, pursuant to [section 42](https://github.com/joshmcarthur/nz-legislation/b
 Where a certified copy of a foreign protection order is registered pursuant to [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the Registrar must—
 
 - (a) enter the particulars of the order in the Family Proceedings Records in the same manner as if the order had been made by the District Court in which the order is registered; and
-- (b) add to that entry and on all copies of the order the words “Registered in the District Court at \[*Place of registration*\] on \[*Date of registration*\] pursuant to section 97 of the Domestic Violence Act 1995”.
+- (b) add to that entry and on all copies of the order the words “Registered in the District Court at \[*place of registration*\] on \[*date of registration*\] pursuant to section 97 of the Domestic Violence Act 1995”.
 
-[SR 1981/261](../1981/261-family-proceedings-rules-1981.md#DLM75493) , [r 60](../1981/261-family-proceedings-rules-1981.md#DLM76395)
+SR 1981/261 [r 60](../1981/261-family-proceedings-rules-1981.md#DLM76395)
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended, as from 21 October 2002, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/260-domestic-violence-amendment-rules-no-2-2002.md) Domestic Violence Amendment Rules (No 2) 2002 (SR 2002/260) by omitting the words “the Family Court which is a division of”.
+- Rule 91(a): amended, on 21 October 2002, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/260-domestic-violence-amendment-rules-no-2-2002.md) of the Domestic Violence Amendment Rules (No 2) 2002 (SR 2002/260).
 
 </details>
 
@@ -1529,11 +1556,11 @@ Where a certified copy of a foreign protection order is registered pursuant to [
 
 #### 92 Notice of registration of foreign protection orders
 
-(1) The Registrar of the Court in which an order is registered pursuant to [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act must cause notice of the registration in [form DV 29](#DLM213775) to be served on the respondent.
+(1) The Registrar of the court in which an order is registered pursuant to [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act must cause notice of the registration in [form DV 29](#DLM213775) to be served on the respondent.
 
 (2) Failure to serve such a notice does not affect the validity of the registration or any proceedings relating to the order.
 
-[SR 1981/261](../1981/261-family-proceedings-rules-1981.md#DLM75493) , [r 61](../1981/261-family-proceedings-rules-1981.md#DLM76396)
+SR 1981/261 [r 61](../1981/261-family-proceedings-rules-1981.md#DLM76396)
 
 <a id="DLM213441"></a>
 
@@ -1541,7 +1568,7 @@ Where a certified copy of a foreign protection order is registered pursuant to [
 
 (1) Where a foreign protection order is registered pursuant to [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the Registrar must cause a copy of the notice of registration to be sent as soon as practicable to the court or the appropriate authority in the country in which the order was made.
 
-(2) Where, pursuant to [section 99(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, a Court makes an order varying a foreign protection order, the Registrar must cause a copy of the order varying the foreign protection order to be sent as soon as practicable to the court or the appropriate authority in the country in which the foreign protection order was made.
+(2) Where, pursuant to [section 99(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, a court makes an order varying a foreign protection order, the Registrar must cause a copy of the order varying the foreign protection order to be sent as soon as practicable to the court or the appropriate authority in the country in which the foreign protection order was made.
 
 (3) Where, pursuant to [section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the registration of a foreign protection order is cancelled, the Registrar must cause notice of the cancellation to be sent as soon as practicable to the court or the appropriate authority in the country in which the order was made.
 
@@ -1562,7 +1589,7 @@ Where a certified copy of a foreign protection order is registered pursuant to [
 
 (2) A minute of the decision on each application must be endorsed on that application, and must be signed and dated by the Judge or Registrar making the order.
 
-SR 1983/31, r 7
+SR 1983/31 r 7
 
 <a id="DLM213444"></a>
 
@@ -1570,9 +1597,9 @@ SR 1983/31, r 7
 
 (1) Subject to subclause (2), [rule 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules applies to the search of the records of and the documents filed in the District Court in relation to any proceedings under the Act.
 
-(2) Where, pursuant to [rule 22](#DLM212934), an applicant has advised the Court that he or she wishes his or her residential address to be kept confidential, no document that discloses that address may be searched, inspected, or copied pursuant to [rule 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules unless the Court otherwise directs.
+(2) Where, pursuant to [rule 22](#DLM212934), an applicant has advised the court that he or she wishes his or her residential address to be kept confidential, no document that discloses that address may be searched, inspected, or copied pursuant to [rule 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules unless the court otherwise directs.
 
-SR 1983/31, r 8
+SR 1983/31 r 8
 
 <a id="DLM213445"></a>
 
@@ -1590,16 +1617,16 @@ SR 1983/31, r 8
 - (a) in any criminal proceedings for a domestic violence offence, there is reason to believe that the defendant in those proceedings is or has been a party to any proceedings under the Act (in this rule referred to as the civil proceedings) for a protection order or a property order, or both; and
 - (b) information relating to the civil proceedings may be relevant for the purposes of those criminal proceedings, including (without limitation) for the purposes of assisting in the preparation of a probation officer's report under [section 26](../../../act/public/2002/9-sentencing-act-2002.md#DLM135581) of the Sentencing Act 2002.
 
-(3) Where this rule applies, the Court dealing with the criminal proceedings, or a Registrar of that Court, may request the Registrar of the Court in which the civil proceedings are being, or have been, dealt with to supply,—
+(3) Where this rule applies, the court dealing with the criminal proceedings, or a Registrar of that court, may request the Registrar of the court in which the civil proceedings are being, or have been, dealt with to supply,—
 
 - (a) information about the current status of the civil proceedings:
 - (b) a copy of any order made in the civil proceedings.
 
-(4) A Registrar to whom a request is made pursuant to subclause (3) must, without delay, provide to the requesting Court or Registrar as much of the information requested as the requested Registrar has available to him or her.
+(4) A Registrar to whom a request is made pursuant to subclause (3) must, without delay, provide to the requesting court or Registrar as much of the information requested as the requested Registrar has available to him or her.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(b) was amended, as from 30 June 2002, by [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/185-domestic-violence-amendment-rules-2002.md) Domestic Violence Amendment Rules 2002 (SR 2002/185) by substituting the words “section 26 of the Sentencing Act 2002” for the words “section 15 of the Criminal Justice Act 1985”.
+- Rule 96(2)(b): amended, on 30 June 2002, by [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/185-domestic-violence-amendment-rules-2002.md) of the Domestic Violence Amendment Rules 2002 (SR 2002/185).
 
 </details>
 
@@ -1609,16 +1636,16 @@ SR 1983/31, r 8
 
 <a id="DLM213449"></a>
 
-#### 97 Court and Chambers
+#### 97 Court and chambers
 
-(1) The Court may, for the purpose of doing justice between the parties and any other persons likely to be affected by the proceedings, from time to time adjourn the hearing of any proceedings from Court to Chambers and from Chambers to Court.
+(1) The court may, for the purpose of doing justice between the parties and any other persons likely to be affected by the proceedings, from time to time adjourn the hearing of any proceedings from court to chambers and from chambers to court.
 
-(2) In any proceedings in which the Court is required, or desires, to ascertain the wishes of any child, it may—
+(2) In any proceedings in which the court is required, or desires, to ascertain the wishes of any child, it may—
 
 - (a) order that any party to the proceedings and the persons representing any party or the child be excluded from the hearing for so long as may be necessary to ascertain the wishes of the child; or
-- (b) direct when and where the Court will ascertain the child's wishes.
+- (b) direct when and where the court will ascertain the child's wishes.
 
-[SR 1981/261](../1981/261-family-proceedings-rules-1981.md#DLM75493) , [r 71(2)](../1981/261-family-proceedings-rules-1981.md#DLM76512); SR 1983/31, r 42
+SR 1981/261 [r 71(2)](../1981/261-family-proceedings-rules-1981.md#DLM76512); SR 1983/31 r 42
 
 <a id="DLM213450"></a>
 
@@ -1632,11 +1659,11 @@ SR 1983/31, r 8
 
 (4) Any order made by a Judge may be signed by the Registrar in his or her own name and description.
 
-SR 1983/31, r 43
+SR 1983/31 r 43
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3) was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* [clause 2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Rule 98(3): amended, on 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -1646,18 +1673,18 @@ SR 1983/31, r 43
 
 (1) Subject to subclauses (2) and (3),—
 
-- (a) every witness attending a Court upon a witness summons; and
+- (a) every witness attending a court upon a witness summons; and
 - (b) every other person giving evidence in the course of the proceedings—
 
-is entitled as against the party calling him or her to a sum for fees, allowances, and travelling expenses in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md)(SR 1974/124.
+is entitled as against the party calling him or her to a sum for fees, allowances, and travelling expenses in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) (SR 1974/124).
 
-(2) The Court may, on application, disallow the whole or any part of that sum.
+(2) The court may, on application, disallow the whole or any part of that sum.
 
-(3) Nothing in this rule applies in relation to a person attending a Court upon a summons issued under [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (including persons to whom that section applies by virtue of [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 78(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act).
+(3) Nothing in this rule applies in relation to a person attending a court upon a summons issued under [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (including persons to whom that section applies by virtue of [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 78(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act).
 
 (4) Nothing in subclause (3) limits [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) of the Domestic Violence (General) Regulations 1996.
 
-SR 1983/31, r 44
+SR 1983/31 r 44
 
 <a id="DLM213454"></a>
 
@@ -1671,13 +1698,13 @@ The Domestic Protection Rules 1983 (SR 1983/31) are hereby revoked.
 
 (1) Subject to [section 133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act and to subclauses (2) to (4), all officers, appointments, records, accounts, books, seals, certificates, requests, applications, summonses, notices, documents, warrants, judgments, orders, decisions, directions, appeals, and generally all acts of authority that originated under any of the provisions of the Domestic Protection Rules 1983 and are subsisting or in force at the commencement of these rules enure for the purposes of these rules as if they had originated under the corresponding provisions of these rules, and accordingly are, where necessary, regarded as having so originated.
 
-(2) Subject to [section 133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, all proceedings in any Court under or pursuant to any of the provisions of the Domestic Protection Act 1982 and that have not been determined or completed before the commencement of these rules may be continued, completed, and enforced under these rules, and accordingly these rules, so far as practicable, apply to those proceedings.
+(2) Subject to [section 133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, all proceedings in any court under or pursuant to any of the provisions of the Domestic Protection Act 1982 and that have not been determined or completed before the commencement of these rules may be continued, completed, and enforced under these rules, and accordingly these rules, so far as practicable, apply to those proceedings.
 
 (3) Where it is not practicable for any provision of these rules to be applied to any proceedings to which subclause (2) applies, the Domestic Protection Rules 1983, to such extent as may be necessary, continue to apply to those proceedings.
 
-(4) If, in any proceedings to which subclause (2) applies, any question arises as to the application of any provision of these rules or of the Domestic Protection Rules 1983, the Court or the Registrar may, upon or without an application of any party to the proceedings, determine the question and make such order as the Court or Registrar considers appropriate.
+(4) If, in any proceedings to which subclause (2) applies, any question arises as to the application of any provision of these rules or of the Domestic Protection Rules 1983, the court or the Registrar may, upon or without an application of any party to the proceedings, determine the question and make such order as the court or Registrar considers appropriate.
 
-SR 1983/31, r 47
+SR 1983/31 r 47
 
 <a id="DLM213456"></a>
 
@@ -1687,27 +1714,29 @@ SR 1983/31, r 47
 
 <a id="DLM213457"></a>
 
-### DV 1 General hearing *(Where not otherwise provided in these rules)*
+### DV 1 General heading
 
 [r 12(1)](#DLM212922)
 
-|  |  |
-| --- | --- |
-| In the District Court at | No: |
+###### (*Where not otherwise provided in these rules*)
 
-Applicant \[*give full name, \*address, and occupation*\]
+No:
 
-Respondent \[*give full name, address, and occupation*\]
+In the District Court at \[*place*\]
 
-\*Associated respondent \[*give full name, address, and occupation*\]
+Applicant: \[*give full name, \*address, and occupation*\]
+
+Respondent: \[*give full name, address, and occupation*\]
+
+\*Associated respondent: \[*give full name, address, and occupation*\]
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Note
 
-[Rules 22](#DLM212934) and [45](#DLM212977) of the Domestic Violence Rules 1996 permit the applicant's residential address to be omitted from this heading; if he/she wants the address to be kept confidential from the respondent or associated respondent.
+[Rules 22](#DLM212934) and [45](#DLM212977) of the Domestic Violence Rules 1996 permit the applicant's residential address to be omitted from this heading if he/she wants the address to be kept confidential from the respondent or associated respondent.
 
 <a id="DLM213459"></a>
 
@@ -1715,13 +1744,13 @@ Respondent \[*give full name, address, and occupation*\]
 
 [r 15(1)](#DLM212913)
 
-Section 7 (or Section 52 or Section 56 or Section 62 or Section 66), Domestic Violence Act 1995
+[Section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (or [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)), Domestic Violence Act 1995
 
-Applicant \[*full name*\]
+Applicant: \[*full name*\]
 
-Respondent \[*full name*\]
+Respondent: \[*full name*\]
 
-\*Associated respondent \[*full name*\]
+\*Associated respondent: \[*full name*\]
 
 ###### \*Application for protection order
 
@@ -1729,7 +1758,7 @@ I, \[*full name*\], apply (\*without notice) for a protection order against \[*f
 
 ###### \*Request for direction to protect specified persons
 
-*Note: a protection order automatically protects children of the applicant's family.*
+**Note**: A protection order automatically protects children of the applicant's family.
 
 I also seek a direction that the protection order apply for the benefit of \[*full name*\].
 
@@ -1739,11 +1768,13 @@ I also seek a direction that the protection order apply against \[*full name*\],
 
 ###### \*Request for special conditions
 
-I request that the following special conditions be part of the protection order: \[*set out in sufficient detail the nature of the special conditions sought, e.g. a condition specifying a person who, for the purposes of [sections 19(2)](#DLM212930), [20](#DLM212932), and [28](#DLM212944), is entitled to consent on behalf of a protected person*\].
+I request that the following special conditions be part of the protection order: \[*set out in sufficient detail the nature of the special conditions sought, eg a condition specifying a person who, for the purposes of [sections 19(2)](#DLM212930), [20](#DLM212932), and [28](#DLM212944), is entitled to consent on behalf of a protected person*\].
 
 ###### \*Request for direction relating to standard condition relating to weapons
 
-*This request may be made only where the application is on notice I seek—*
+*This request may be made only where the application is on notice*
+
+I seek—
 
 - (\*(a) a direction that the standard condition relating to weapons not be a condition of the protection order; or
 - (\*(b) modification of the terms of the standard condition relating to weapons, as follows: \[*specify the modifications sought*\].
@@ -1773,12 +1804,14 @@ I apply for an ancillary furniture order granting me the possession and use of�
 
 ###### \*Application for furniture order
 
-I apply (\*without notice) for a furniture order granting me the possession an use of—
+I apply (\*without notice) for a furniture order granting me the possession and use of—
 
-- (\*(a) all of the furniture, household appliances and household effects in the dwellinghouse situated at \[*full address*\]; or
+- (\*(a) all of the furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]; or
 - (\*(b) the following furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]: \[*specify the items. It is not necessary to specify every item as long as the items in respect of which the application is made are readily ascertainable*\]—
 
 \*for a period of  \_\_\_\_  \[*state if order sought for a specific period*\].
+
+\*I request that the furniture order be made on the following terms and conditions: \[*specify any terms and conditions sought*\].
 
 ###### Affidavit in support
 
@@ -1789,20 +1822,20 @@ I rely on the content of the affidavit dated \[*specify date*\] filed in support
 The parties to this application were (\*the parties) (\*some of the parties) to a previous application—
 
 - (\*(a) under the Domestic Violence Act 1995; or
-- (\*(b) under (Specify previous enactment corresponding to Domestic Violence Act 1995); or
-- (\*(c) to which the Family Proceedings Rules 1981 apply,—
+- (\*(b) under \[*specify previous enactment corresponding to [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)*\]; or
+- (\*(c) to which the [Family Proceedings Rules 1981](../1981/261-family-proceedings-rules-1981.md#DLM75493) apply,—
 
-and that previous application was filed in a Court other than the Court in which this application is filed.
+and that previous application was filed in a court other than the court in which this application is filed.
 
 \*The file number of that previous application is \[*specify*\].
 
-###### or
+***or***
 
 \*\[*State other information that may assist in identifying the file*\].
 
-\*The previous application was filed in the  \_\_\_\_  Court at  \_\_\_\_
+\*The previous application was filed in the \[*name of court*\] Court at \[*place*\]
 
-\*I request that all documents relating to the previous application be transferred to the Court in which this application is filed.
+\*I request that all documents relating to the previous application be transferred to the court in which this application is filed.
 
 Signature of applicant:
 
@@ -1817,7 +1850,7 @@ I certify—
 - (a) that I have advised the applicant that every affidavit that accompanies this application must fully and frankly disclose all relevant circumstances, whether or not they are advantageous to the applicant and any other person for whose benefit the order is sought; and
 - (b) that I have made reasonable enquiries of the applicant to establish whether the relevant circumstances have been disclosed, and to the best of my knowledge every affidavit filed in support of this application discloses all such circumstances; and
 - (c) that I am satisfied—
-  - (i) that the application and every such affidavit comply with the requirements of the Domestic Violence Act 1995 and the Domestic Violence Rules 1996; and
+  - (i) that the application and every such affidavit comply with the requirements of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) and the Domestic Violence Rules 1996; and
   - (ii) that (\*the order sought is one that ought to be made) (\*that the orders sought are orders that ought to be made).
 
 Lawyer for applicant:
@@ -1831,7 +1864,7 @@ Date:
 - (a) *if the application is made on notice; or*
 - (b) *if, in the case of an application without notice, an appearance is necessary or required.*
 
-I appoint \[*date*\] at  \_\_\_\_  a.m. (p.m.) at the District Court at  \_\_\_\_  for the hearing of \*this application/\*these applications.
+I appoint \[*date*\] at  \_\_\_\_  am (pm) at the District Court at \[*place*\] for the hearing of \*this application/\*these applications.
 
 Registrar:
 
@@ -1839,7 +1872,7 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Notes
 
@@ -1849,11 +1882,11 @@ If you need help, consult a lawyer or contact a District Court office immediatel
 
 ###### Office hours
 
-The office of the District Court is open from  \_\_\_\_ to  \_\_\_\_  on Mondays to Fridays inclusive.
+The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Mondays to Fridays inclusive.
 
 ###### Information sheet
 
-A completed information sheet (Form FP 7) must accompany this application. An applicant may request that his/her residential address be kept confidential. See [rule 22](#DLM212934) of the Domestic Violence Rules 1996.
+A completed information sheet (form FP 7) must accompany this application. An applicant may request that his/her residential address be kept confidential. See [rule 22](#DLM212934) of the Domestic Violence Rules 1996.
 
 ###### Affidavit in support
 
@@ -1865,12 +1898,12 @@ If applying for a protection order, a notice in form DV 5 must be filed with thi
 
 ###### Application may be made on behalf of another person
 
-A person may be appointed by the Court to make this application on behalf of another person (including a \[minor under the age of 17 years\]). See sections 9, 11, 12, and 73 of the Domestic Violence Act 1995.
+A person may be appointed by the court to make this application on behalf of another person (including a minor under the age of 17 years). See [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
 
 <details><summary>Amendment history</summary>
 
-- FORM DV 2 CERTIFICATE OF LAWYER paragraph (b) was substituted, as from 1 March 1997, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/10-domestic-violence-amendment-rules-1997.md) Domestic Violence Amendment Rules 1997 (SR 1997/10).
-- Form DV 2 was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting from the last note the words “minor under the age of 17 years” for the word “child”.
+- Schedule 1 form DV 2: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 1 form DV 2: amended, on 1 March 1997, by [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/10-domestic-violence-amendment-rules-1997.md) of the Domestic Violence Amendment Rules 1997 (SR 1997/10).
 
 </details>
 
@@ -1880,23 +1913,23 @@ A person may be appointed by the Court to make this application on behalf of ano
 
 [r 21](#DLM212175)
 
-Domestic Violence Act 1995
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-Applicant \[*full name*\]
+Applicant: \[*full name*\]
 
-Respondent \[*full name*\]
+Respondent: \[*full name*\]
 
-\*Associated respondent \[*full name*\]
+\*Associated respondent: \[*full name*\]
 
 I, \[*full name*\], of \*\[*place of residence*\], \[*occupation*\], \*swear/\*affirm:
 
 - (1) I am the applicant in these proceedings.
 - (2) I (\*am) (\*have been) in a domestic relationship with \[*full name*\], the respondent.
-- (3) The nature of my domestic relationship with the respondent is as follows: \[*state sufficient facts to indicate the nature of the domestic relationship with the respondent (i.e. whether a present or former \[spouse or\] partner, family or household member, a close personal relationship), and its duration (if applicable)*\].
+- (3) The nature of my domestic relationship with the respondent is as follows: \[*state sufficient facts to indicate the nature of the domestic relationship with the respondent (ie, whether a present or former spouse or partner, family or household member, a close personal relationship), and its duration (if applicable)*\].
 
 ###### \*Facts in support of application for protection order
 
-*Complete paragraphs 4-16 (where applicable) if applying for protection order*
+*Complete paragraphs 4–16 (where applicable) if applying for protection order*
 
 ###### \*Facts relating to the respondent
 
@@ -1906,21 +1939,21 @@ I, \[*full name*\], of \*\[*place of residence*\], \[*occupation*\], \*swear/\*a
   - (c) *details of any contact with Police, visits to a doctor or hospital*\].
 - (\*5) The respondent—
   - (\*(a) holds a firearms licence:
-  - (\*(b) possess, or have under his/her control, weapons (as defined in the Domestic Violence Act 1995).
+  - (\*(b) possesses, or has under his/her control, weapons (as defined in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)).
 
-###### or
+***or***
 
 - (\*5) The respondent does not—
   - (\*(a) hold a firearms licence:
-  - (\*(b) possess, or have under his/her control, weapons (as defined in the Domestic Violence Act 1995).
+  - (\*(b) possess, or have under his/her control, weapons (as defined in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)).
 
-###### or
+***or***
 
 - (\*5) I do not know whether the respondent—
   - (\*(a) holds a firearms licence:
-  - (\*(b) possesses, or has under his/her control, weapons (as defined in the Domestic Violence Act 1995).
+  - (\*(b) possesses, or has under his/her control, weapons (as defined in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)).
 
-*Note: The Domestic Violence Act 1995 defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the Arms Act 1983.*
+**Note**: The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) defines a **weapon** as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
 
 ###### \*Facts relating to special conditions
 
@@ -1930,22 +1963,22 @@ I, \[*full name*\], of \*\[*place of residence*\], \[*occupation*\], \*swear/\*a
 
 ###### \*Facts relating to other person to be protected by protection order
 
-*Complete paragraphs 7-12 if seeking a direction that the order protect another person. The order will automatically protect children of the applicant's family.*
+*Complete paragraphs 7–12 if seeking a direction that the order protect another person. The order will automatically protect children of the applicant's family.*
 
 - (\*7) I have a domestic relationship with \[*full name of other person for whom protection from domestic violence is sought*\].
-- (\*8) The nature of my domestic relationship with \[*full name*\] is as follows: \[*state sufficient facts to indicate the nature of the domestic relationship (i.e. whether a \[spouse or\] partner, family or household member, a close personal relationship)*\]).
+- (\*8) The nature of my domestic relationship with \[*full name*\] is as follows: \[*state sufficient facts to indicate the nature of the domestic relationship (ie, whether a spouse or partner, family or household member, a close personal relationship)*\]).
 - (\*9) The respondent \*is engaging/\*has engaged in behaviour against \[*full name*\] that would amount to domestic violence against \*him/\*her if the respondent and \*he/\*she were in a domestic relationship, as follows: \[*state sufficient facts to indicate the nature and history of the respondent's behaviour towards the person*\].
 - (\*10) The respondent's behaviour is due, in whole or in part, to my relationship with \[*full name*\]: \[*state sufficient facts to indicate the reasons for this belief*\].
 - (\*11) It is necessary for the protection of \[*full name*\] that a direction be made that the protection order apply to \*him/\*her: \[*state sufficient facts to indicate the reasons for this belief*\].
 - (\*12) \[*Full name*\] consents to the direction being made: \[*attach written consent if available, or indicate reasons for believing that the person consents*\].
 
-###### or
+***or***
 
 - (\*12) It is not practicable for \[*full name*\] to consent to the direction being made, for the following reasons: \[*state why consent has not been obtained*\].
 
 ###### \*Facts relating to associated respondent
 
-*Complete paragraphs 13-15 if seeking direction that order apply to associated respondent*
+*Complete paragraphs 13–15 if seeking direction that order apply to associated respondent*
 
 - (\*13) The respondent \*is encouraging/\*has encouraged \[*full name*\], the associated respondent, to engage in behaviour against (\*me) (\*a child of my family) (\*the person referred to in paragraph 7) that would amount to domestic violence if engaged in by the respondent: \[*state sufficient facts to indicate the way in which the respondent is encouraging/has encouraged the associated respondent's behaviour*\].
 - (\*14) The associated respondent has engaged in the behaviour set out in paragraph 13, as follows: \[*state sufficient facts to indicate the nature and history of the associated respondent's behaviour, including*—
@@ -1954,21 +1987,21 @@ I, \[*full name*\], of \*\[*place of residence*\], \[*occupation*\], \*swear/\*a
   - (c) *details of any contact with Police, visits to a doctor or hospital*\].
 - (\*15) The associated respondent—
   - (\*(a) holds a firearms licence:
-  - (\*(b) possess, or have under his/her control, weapons (as defined in the Domestic Violence Act 1995).
+  - (\*(b) possesses, or has under his/her control, weapons (as defined in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)).
 
-###### or
+***or***
 
 - (\*15) The associated respondent does not—
   - (\*(a) hold a firearms licence:
-  - (\*(b) possess, or have under his/her control, weapons (as defined in the Domestic Violence Act 1995).
+  - (\*(b) possess, or have under his/her control, weapons (as defined in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)).
 
-###### or
+***or***
 
 - (\*15) I do not know whether the associated respondent—
   - (\*(a) holds a firearms licence:
-  - (\*(b) possesses, or has under his/her control, weapons (as defined in the Domestic Violence Act 1995).
+  - (\*(b) possesses, or has under his/her control, weapons (as defined in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)).
 
-*Note: The Domestic Violence Act 1995 defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the Arms Act 1983.*
+**Note**: The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) defines a **weapon** as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
 
 ###### \*Facts in support of application for protection order without notice
 
@@ -1982,7 +2015,7 @@ to (\*me) (\*a child of my family) (\*both me and a child of my family), as foll
 
 ###### \*Facts in support of application for occupation order
 
-*Complete paragraphs 17-19 (where applicable) if applying for occupation order*
+*Complete paragraphs 17–19 (where applicable) if applying for occupation order*
 
 - (\*17) (\*I (\*own) (\*have a legal interest in)) (\*The respondent (\*owns) (\*has a legal interest in)) the dwellinghouse at \[*full address*\]. \[*State nature of legal interest if the property is not owned by either party*\].
 - (\*18) The making of an occupation order is (\*necessary for my protection) (\*in the best interests of a child/children of my family) for the following reasons: \[*state reasons for belief. If seeking particular terms and conditions, indicate reasons for doing so*\].
@@ -1990,7 +2023,7 @@ to (\*me) (\*a child of my family) (\*both me and a child of my family), as foll
 
 ###### \*Facts in support of application for tenancy order
 
-*Complete paragraphs 20-22 (where applicable) if applying for tenancy order*
+*Complete paragraphs 20–22 (where applicable) if applying for tenancy order*
 
 - (\*20) The respondent is a (\*sole tenant) (\*a tenant holding jointly, or in common, with me) of the dwellinghouse at \[*full address*\].
 - (\*21) The making of a tenancy order is (\*necessary for my protection) (\*in the best interests of a child/children of my family) for the following reasons: \[*state reasons for belief*\].
@@ -1998,7 +2031,7 @@ to (\*me) (\*a child of my family) (\*both me and a child of my family), as foll
 
 ###### \*Facts in support of application for ancillary furniture order
 
-*Complete paragraphs 23-25 (where applicable) if applying for ancillary furniture order*
+*Complete paragraphs 23–25 (where applicable) if applying for ancillary furniture order*
 
 - (\*23) I (\*am applying for (\*an occupation order) (\*a tenancy order)) (\*have a current (\*occupation order) (\*tenancy order)) in respect of the dwellinghouse situated at \[*full address*\].
 - (\*24) The respondent and I have lived in the same dwellinghouse at the same time for \[*state period that you and the respondent lived in same house at same time*\] and (\*I am) (\*I will be) living in the dwellinghouse specified in paragraph 23. \[*If not currently living in the dwellinghouse, give sufficient information to indicate intention to return. If seeking particular terms or conditions, indicate the reasons for doing so*\].
@@ -2006,13 +2039,13 @@ to (\*me) (\*a child of my family) (\*both me and a child of my family), as foll
 
 ###### \*Facts in support of application for furniture order
 
-*Complete paragraphs 26-31 (where applicable) if applying for furniture order*
+*Complete paragraphs 26–31 (where applicable) if applying for furniture order*
 
 - (\*26) I (\*am applying for) (\*have been granted) a protection order against the respondent.
 - (\*27) The respondent and I (\*live in the same dwellinghouse at \[*full address*\]) (\*have lived in the same dwellinghouse at \[*full address*\] at the same time).
 - (\*28) I (\*am not applying for) (\*did not apply for) an occupation order or a tenancy order in respect of that dwellinghouse.
 - (\*29) A child/children of my family (\*is/are living) (\*has/have lived) in that dwellinghouse.
-- (\*30) \*The furniture, household appliances, and household effects in respect of which I am seeking a furniture order are reasonably required to equip another dwellinghouse in which (\*I am living/will live) (\*a child of my family lives/will live) (\*both I and a child of my family are living/will live): \[*state sufficient facts to indicate the reasons for these statements. If seeking particular terms or conditions, indicate the reasons for doing so*\].
+- (\*30) The furniture, household appliances, and household effects in respect of which I am seeking a furniture order are reasonably required to equip another dwellinghouse in which (\*I am living/will live) (\*a child of my family lives/will live) (\*both I and a child of my family are living/will live): \[*state sufficient facts to indicate the reasons for these statements. If seeking particular terms or conditions, indicate the reasons for doing so*\].
 - (\*31) The following people have an interest in the furniture, household appliances, and household effects that would be affected by the making of a furniture order: \[*list names of people, their addresses, and state the nature of their interests*\].
 
 ###### \*Facts in support of application for property order without notice
@@ -2027,13 +2060,13 @@ to (\*me) (\*a child of my family) (\*both me and a child of my family), as foll
 
 ###### \*Other facts in support of application
 
-\[*Set out sufficient information to inform the Court of any other facts relied on in support of each application*\].
+\[*Set out sufficient information to inform the court of any other facts relied on in support of each application*\].
 
 Signature of deponent:
 
-Date:
+###### \*Sworn \*affirmed at \[*place, date*\], before me—
 
-###### \*Sworn \*affirmed at \_\_\_\_ , this \_\_\_\_ day of \_\_\_\_ 19 \_\_\_\_ , before me—
+Signature:
 
 \*(Deputy) Registrar
 
@@ -2043,7 +2076,7 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Notes
 
@@ -2052,11 +2085,11 @@ Date:
 - (3) It is not necessary to repeat the full name of a person referred to more than once in the affidavit so long as the identity of the person being referred to in a particular paragraph is clear.
 - (4) If the facts that support particular applications have been referred to in earlier paragraphs, it is sufficient to refer back to those paragraphs by number rather than repeating the facts.
 - (5) A separate affidavit by the person referred to in paragraph 7 and giving details of the respondent's behaviour may be necessary.
-- (6) [Rules 22](#DLM212934)and [45](#DLM212977)of the Domestic Violence Rules 1996 permit the applicant to omit his/her residential address from this affidavit if he/she wants the address to be kept confidential from the respondent or the associated respondent.
+- (6) [Rules 22](#DLM212934) and [45](#DLM212977) of the Domestic Violence Rules 1996 permit the applicant to omit his/her residential address from this affidavit if he/she wants the address to be kept confidential from the respondent or the associated respondent.
 
 <details><summary>Amendment history</summary>
 
-- Form DV 3 was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting in points 3 and 8 the words “spouse or” immediately before the word “partner”.
+- Schedule 1 form DV 3: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -2066,19 +2099,21 @@ Date:
 
 [r 22](#DLM212934)
 
-Domestic Violence Act 1995
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 ###### (General heading—Form DV 1)
 
-###### To the Registrar
+**To** the Registrar
 
 District Court
+
+\[*Place*\]
 
 I, \[*full name*\], am applying for a protection order against \[*full name*\], the respondent.
 
 My residential address is \[*address*\].
 
-My contact telephone number(s) is/are:  \_\_\_\_ . home  \_\_\_\_ . work.
+My contact telephone number(s) is/are: \[*home, work*\]
 
 I request that my residential address and telephone numbers be kept confidential from the respondent (\*and the associated respondent).
 
@@ -2090,15 +2125,15 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 <a id="DLM213476"></a>
 
-### DV 5 Information for police where application made for protection order
+### DV 5 Information for Police where application made for protection order
 
 [r 23](#DLM212935)
 
-Domestic Violence Act 1995
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 ###### Applicant
 
@@ -2106,7 +2141,7 @@ Full name:
 
 \*Residential address:
 
-\*Contact telephone number(s):  \_\_\_\_ . home  \_\_\_\_ . work.
+\*Contact telephone number(s): \[*home, work*\]
 
 \**These details must not be disclosed to the respondent or associated respondent*.
 
@@ -2120,9 +2155,9 @@ Occupation:
 
 Name and address of employer:
 
-\*Contact telephone number(s):  \_\_\_\_ . home  \_\_\_\_ . work.
+\*Contact telephone number(s): \[*home, work*\]
 
-Date of birth:  \_\_\_\_ / \_\_\_\_ / \_\_\_\_
+Date of birth:
 
 Age in years:
 
@@ -2136,9 +2171,9 @@ Occupation:
 
 Name and address of employer:
 
-\*Contact telephone number(s):  \_\_\_\_ . home  \_\_\_\_ . work.
+\*Contact telephone number(s): \[*home, work*\]
 
-Date of birth:  \_\_\_\_ / \_\_\_\_ / \_\_\_\_
+Date of birth:
 
 Age in years:
 
@@ -2152,21 +2187,21 @@ Age in years:
 | \*2 | Does the associated respondent have a firearms licence? | yes | no | unknown |
 | 3 | Does the respondent have access to a weapon? |  |  |  |
 |  | At home | yes | no | unknown |
-|  | At work (e.g. sporting goods shop) | yes | no | unknown |
-|  | Part time work (e.g. territorial soldier) | yes | no | unknown |
-|  | Through sporting interests (e.g. gun club) | yes | no | unknown |
+|  | At work (eg sporting goods shop) | yes | no | unknown |
+|  | Part time work (eg territorial soldier) | yes | no | unknown |
+|  | Through sporting interests (eg gun club) | yes | no | unknown |
 |  | Through a relative or friend | yes | no | unknown |
 | \*4 | Does the associated respondent have access to a weapon? |  |  |  |
 |  | At home | yes | no | unknown |
-|  | At work (e.g. sporting goods shop) | yes | no | unknown |
-|  | Part time work (e.g. territorial soldier) | yes | no | unknown |
-|  | Through sporting interests (e.g. gun club) | yes | no | unknown |
+|  | At work (eg sporting goods shop) | yes | no | unknown |
+|  | Part time work (eg territorial soldier) | yes | no | unknown |
+|  | Through sporting interests (eg gun club) | yes | no | unknown |
 |  | Through a relative or friend | yes | no | unknown |
 | *If you answered “yes” to any part of question 3 or question 4, please answer questions 5 to 8. Write “unknown” if you do not know the answer.* |  |  |  |  |
-| 5 | How many weapons does (\*the respondent) (\*the associated respondent) have access to? |  |  |  |
-| 6 | What types of weapons does (\*the respondent) (\*the associated respondent) have access to? |  |  |  |
-| 7 | Where are the weapons kept or stored? (*Please be as precise as possible*) |  |  |  |
-| 8 | If (\*the respondent) (\*the associated respondent) has access to a relative's or friend's weapons, please give the name and address of each of those people: |  |  |  |
+| 5 | How many weapons does (\*the respondent) (\*the associated respondent) have access to? \_\_\_\_ |  |  |  |
+| 6 | What types of weapons does (\*the respondent) (\*the associated respondent) have access to? \_\_\_\_ |  |  |  |
+| 7 | Where are the weapons kept or stored? (*Please be as precise as possible*) \_\_\_\_ |  |  |  |
+| 8 | If (\*the respondent) (\*the associated respondent) has access to a relative's or friend's weapons, please give the name and address of each of those people: \_\_\_\_ |  |  |  |
 
 Signature of applicant:
 
@@ -2174,13 +2209,13 @@ Date:
 
 ###### Note
 
-**Meaning of “weapon”**
+**Meaning of weapon**
 
-The Domestic Violence Act 1995 defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the Arms Act 1983.
+The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 <a id="DLM213479"></a>
 
@@ -2188,70 +2223,70 @@ The Domestic Violence Act 1995 defines a weapon as any firearm, airgun, pistol, 
 
 [rr 35](#DLM212954), [36](#DLM212961)
 
-Section 9 (or Section 11 or Section 12), Domestic Violence Act 1995
+[Section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (or [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
-###### \*Application to be appointed representative of \[*minor*\]
+###### \*Application to be appointed representative of minor
 
-**I**, \[*full name*\], apply (\*without notice) for an order appointing me as representative of \[*full name of* \[*minor*\] *to be represented*\], the \[*minor*\], on the following grounds:
+I, \[*full name*\], apply (\*without notice) for an order appointing me as representative of \[*full name of minor to be represented*\], the minor, on the following grounds:
 
-- (a) the \[*minor*\] is eligible to apply for a protection order:
-- (b) I am an adult, I am not under disability, and there is unlikely to be any conflict between my interests and the interests of the \[*minor*\].
+- (a) the minor is eligible to apply for a protection order:
+- (b) I am an adult, I am not under disability, and there is unlikely to be any conflict between my interests and the interests of the minor.
 
 ###### Affidavit/statement in support
 
 *You must—*
 
-- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application (including the age of the \[minor\] and your relationship to the \[minor\]); or*
+- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application (including the age of the minor and your relationship to the minor); or*
 - (b) *complete a statement in support as set out below.*
 
 ###### \*Affidavit in support
 
 I rely on the content of the affidavit dated \[*specify date*\] filed in support of this application.
 
-###### or
+***or***
 
 ###### \*Statement in support
 
-I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application (including the age of the \[minor\] and your relationship to \[minor\]\]*).
+I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application (including the age of the minor and your relationship to minor*)\].
 
 ###### \*Application to be appointed representative of person lacking capacity
 
-**I**, \[*full name*\], apply (\*without notice) for an order appointing me as representative of \[*full name of person to be represented*\], the specified person, on the following grounds:
+I, \[*full name*\], apply (\*without notice) for an order appointing me as representative of \[*full name of person to be represented*\], the specified person, on the following grounds:
 
 - (a) the specified person is eligible to apply for a (\*protection order) (\*property order):
 - (\*(b) the specified person lacks, wholly or partly, the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to (\*his) (\*her) personal care and welfare:
 
-###### or
+***or***
 
 - (\*(b) the specified person has the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to (\*his) (\*her) personal care and welfare, but wholly lacks the capacity to communicate decisions in respect of such matters:
 - (c) an application for a (\*protection order) (\*property order) must be made, on the specified person's behalf, by a representative because—
-  - (\*(i) no one has power, under an appointment made under the Protection of Personal and Property Rights Act 1988, to make the application on the specified person's behalf; or
+  - (\*(i) no one has power, under an appointment made under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), to make the application on the specified person's behalf; or
   - (\*(ii) although a person has power, under an appointment made under the Protection of Personal and Property Rights Act 1988, to make the application on the specified person's behalf, that person has refused or failed to do so; or
-  - (\*(iii) the specified person is a minor who is \[*under the age of 16 years*\]:
+  - (\*(iii) the specified person is a minor who is under the age of 16 years:
 - (d) I am an adult, I am not under disability, and there is unlikely to be any conflict between my interests and the interests of the specified person.
 
 ###### Affidavit/statement in support
 
 *You must—*
 
-- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application (including the reasons for believing that the specified person lacks capacity); or*
+- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application (including the reasons for believing that the specified person lacks capacity); or*
 - (b) *complete a statement in support as set out below.*
 
 ###### \*Affidavit in support
 
 I rely on the content of the affidavit dated \[*specify date*\] filed in support of this application.
 
-###### or
+***or***
 
 ###### \*Statement in support
 
-I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application (including the reasons for believing that the specified person lacks capacity*\]).
+I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application (including the reasons for believing that the specified person lacks capacity*)\].
 
 ###### \*Application to be appointed representative of person unable to make application personally
 
-**I**, \[*full name*\], apply without notice for an order appointing me as representative of \[*full name of person to be represented*\], the specified person, on the following grounds:
+I, \[*full name*\], apply without notice for an order appointing me as representative of \[*full name of person to be represented*\], the specified person, on the following grounds:
 
 - (a) the specified person is eligible to apply for a (\*protection order) (\*property order):
 - (b) the specified person is unable to make the application personally:
@@ -2267,28 +2302,28 @@ I say: \[*set out sufficient particulars to show the grounds on which you claim 
 
 *You must—*
 
-- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application (including the reasons for believing that the specified person is unable to make the application personally); or*
+- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application (including the reasons for believing that the specified person is unable to make the application personally); or*
 - (b) *complete a statement in support as set out below.*
 
 ###### \*Affidavit in support
 
 I rely on the content of the affidavit dated \[*specify date*\] filed in support of this application.
 
-###### or
+***or***
 
 ###### \*Statement in support
 
-I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application (including the reasons for believing that the specified person is unable to make the application personally*\]).
+I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application (including the reasons for believing that the specified person is unable to make the application personally*)\].
 
 Signature of applicant:
 
 Date:
 
-###### This application is filed by \_\_\_\_ , whose address for service is at \_\_\_\_
+This application is filed by  \_\_\_\_ , whose address for service is at \[*address*\].
 
-Date of hearing:
+###### Date of hearing
 
-I appoint \[*date*\] at  \_\_\_\_  a.m. (p.m.) at the District Court at  \_\_\_\_  for the hearing of this application.
+I appoint \[*date*\] at  \_\_\_\_  am (pm) at the District Court at \[*place*\] for the hearing of this application.
 
 Registrar:
 
@@ -2296,7 +2331,7 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Notes
 
@@ -2310,8 +2345,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 <details><summary>Amendment history</summary>
 
-- Form DV 6 was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the word “minor” for the word “child” wherever it appears (except in paragraph (c)(iii) in the part of the form relating to an application to be appointed representative of a person lacking capacity).
-- Form DV 6 was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “under the age of 16 years” for the words “not a child” from paragraph (c)(iii) in the part of the form relating to an application to be appointed representative of a person lacking capacity.
+- Schedule 1 form DV 6: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -2321,7 +2355,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [rr 13](#DLM212924), [16](#DLM212927)
 
-Domestic Violence Act 1995
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 ###### (General heading—Form DV 1)
 
@@ -2333,40 +2367,40 @@ I, \[*full name*\], apply for an order \[*state precisely the nature of the orde
 
 *You must—*
 
-- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application; or*
+- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application; or*
 - (b) *complete a statement in support as set out below.*
 
 ###### \*Affidavit in support
 
 I rely on the content of the affidavit dated \[*specify date*\] filed in support of this application.
 
-###### or
+***or***
 
 ###### \*Statement in support
 
-I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application*\]).
+I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application*\].
 
 ###### \*Previous proceedings
 
-The parties to this application were (\*the parties) (\*some of the parties) to a previous application
+The parties to this application were (\*the parties) (\*some of the parties) to a previous application—
 
-- (\*(a) under the Domestic Violence Act 1995; or
+- (\*(a) under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); or
 - (\*(b) under \[*specify previous enactment corresponding to Domestic Violence Act 1995*\]; or
-- (\*(c) to which the Family Proceedings Rules 1981 apply,—
+- (\*(c) to which the [Family Proceedings Rules 1981](../1981/261-family-proceedings-rules-1981.md#DLM75493) apply,—
 
-and that previous application was filed in a Court other than the Court in which this application is filed.
+and that previous application was filed in a court other than the court in which this application is filed.
 
 \*The file number of that previous application is \[*specify*\].
 
-###### or
+***or***
 
 \**\[State other information that may assist in identifying the file\]*.
 
-\*The previous application was filed in the  \_\_\_\_  Court at  \_\_\_\_
+\*The previous application was filed in the \[*name of court*\] Court at \[*place*\].
 
-\*I request that all documents relating to the previous application be transferred to the Court in which this application is filed.
+\*I request that all documents relating to the previous application be transferred to the court in which this application is filed.
 
-Signature of applicant
+Signature of applicant:
 
 Date:
 
@@ -2374,15 +2408,17 @@ Date:
 
 District Court
 
+\[*Place*\]
+
 and
 
-To the respondent
+**To** the respondent
 
-This application is filed by  \_\_\_\_ , whose address for service is at  \_\_\_\_
+This application is filed by  \_\_\_\_ , whose address for service is at \[*address*\].
 
 ###### Date of hearing
 
-I appoint \[*date*\] at  \_\_\_\_  a.m. (p.m.) at the District Court at  \_\_\_\_  for the hearing of this application.
+I appoint \[*date*\] at  \_\_\_\_  am (pm) at the District Court at \[*place*\] for the hearing of this application.
 
 Registrar:
 
@@ -2390,7 +2426,7 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Notes
 
@@ -2408,7 +2444,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [r 17](#DLM212928)
 
-Domestic Violence Act 1995
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 ###### (General heading—Form DV 1)
 
@@ -2420,40 +2456,40 @@ I, \[*full name*\], apply without notice for an order \[*state precisely the nat
 
 *You must—*
 
-- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application; or*
+- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application; or*
 - (b) *complete a statement in support as set out below.*
 
-###### \*Affidavit in Support
+###### \*Affidavit in support
 
 I rely on the content of the affidavit dated \[*specify date*\] filed in support of this application.
 
-###### or
+***or***
 
-###### \*Statement in Support
+###### \*Statement in support
 
-I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application*\]).
+I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application*\].
 
 ###### \*Previous proceedings
 
-The parties to this application were (\*the parties) (\*some of the parties) to a previous application
+The parties to this application were (\*the parties) (\*some of the parties) to a previous application—
 
-- (\*(a) under the Domestic Violence Act 1995; or
-- (\*(b) under \[*specify previous enactment corresponding to Domestic Violence Act 1995*\]; or
-- (\*(c) to which the Family Proceedings Rules 1981 apply,—
+- (\*(a) under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); or
+- (\*(b) under \[*specify previous enactment corresponding to [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)*\]; or
+- (\*(c) to which the [Family Proceedings Rules 1981](../1981/261-family-proceedings-rules-1981.md#DLM75493) apply,—
 
-and that previous application was filed in a Court other than the Court in which this application is filed.
+and that previous application was filed in a court other than the court in which this application is filed.
 
 \*The file number of that previous application is \[*specify*\].
 
-###### or
+***or***
 
 \*\[*State other information that may assist in identifying the file*\].
 
-\*The previous application was filed in the  \_\_\_\_  Court at  \_\_\_\_
+\*The previous application was filed in the \[*name of court*\] Court at \[*place*\].
 
-\*I request that all documents relating to the previous application be transferred to the Court in which this application is filed.
+\*I request that all documents relating to the previous application be transferred to the court in which this application is filed.
 
-Signature of applicant
+Signature of applicant:
 
 Date:
 
@@ -2461,13 +2497,15 @@ Date:
 
 District Court
 
-This application is filed by  \_\_\_\_ , whose address for service is at  \_\_\_\_
+\[*Place*\]
+
+This application is filed by  \_\_\_\_ , whose address for service is at \[*address*\].
 
 ###### \*Date of hearing
 
 *The Registrar is to complete the following appointment for hearing if an appearance is necessary or required.*
 
-I appoint \[*date*\] at  \_\_\_\_  a.m. (p.m.) at the District Court at  \_\_\_\_  for the hearing of this application.
+I appoint \[*date*\] at  \_\_\_\_  am (pm) at the District Court at \[*place*\] for the hearing of this application.
 
 Registrar:
 
@@ -2475,7 +2513,7 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 <a id="DLM213492"></a>
 
@@ -2483,11 +2521,11 @@ Date:
 
 [r 18](#DLM212929)
 
-Section 22, Domestic Violence Act 1995
+[Section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 I, \[*full name*\], apply (\*without notice) for a variation of the (\*temporary) protection order made on \[*date*\] in favour of \[*full name of applicant for protection order*\] against \[*full name of respondent*\].
 
-I apply for the Court to vary the order (\*, in so far as it relates to the associated respondent,) by—
+I apply for the court to vary the order (\*, in so far as it relates to the associated respondent,) by—
 
 - (\*(a) directing that the standard condition relating to weapons is to be a condition of the order (\*without modification) (\*with the following modifications: \[*specify modifications sought*\]); or
 - (\*(b) discharging the standard condition relating to weapons; or
@@ -2497,20 +2535,20 @@ I apply for the Court to vary the order (\*, in so far as it relates to the asso
 
 *You must—*
 
-- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application; or*
+- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application; or*
 - (b) *complete a statement in support as set out below.*
 
-###### \*Affidavit in Support
+###### \*Affidavit in support
 
 I rely on the content of the affidavit dated \[*specify date*\] filed in support of this application.
 
-###### or
+***or***
 
-###### \*Statement in Support
+###### \*Statement in support
 
-I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application*\]).
+I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application*\].
 
-Signature of applicant
+Signature of applicant:
 
 Date:
 
@@ -2518,19 +2556,21 @@ Date:
 
 District Court
 
+\[*Place*\]
+
 and
 
-To: (\*the protected person(s))
+**To** (\*the protected person(s))
 
 (\*The respondent) (\*the associated respondent)
 
-This application is filed by  \_\_\_\_ , whose address for service is at  \_\_\_\_
+This application is filed by  \_\_\_\_ , whose address for service is at \[*address*\].
 
 ###### \*Date of hearing
 
 *The Registrar is to complete the following appointment for hearing if an appearance is necessary or required.*
 
-I appoint \[*date*\] at  \_\_\_\_  a.m. (p.m.) at the District Court at  \_\_\_\_  for the hearing of this application.
+I appoint \[*date*\] at  \_\_\_\_  am (pm) at the District Court at \[*place*\] for the hearing of this application.
 
 Registrar:
 
@@ -2538,7 +2578,7 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Notes
 
@@ -2556,17 +2596,17 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [r 30(b)](#DLM213423)
 
-Domestic Violence Act 1995
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-|  |  |
-| --- | --- |
-| In the District Court at | No: |
+No:
 
-To:
+In the District Court at:
+
+###### To:
 
 ###### Notification of application for order
 
-\[*Full name*\], the applicant, has filed an application in this Court.
+\[*Full name*\], the applicant, has filed an application in this court.
 
 A copy of the application is attached. The order or orders sought are specified in the application.
 
@@ -2574,7 +2614,7 @@ The applicant's address for service is \[*address*\].
 
 ###### Notice of defence
 
-If you wish to defend the application, you may file a notice of defence in this office of the Court at least 5 clear days before the date of the hearing. In some cases, an affidavit must be filed with the notice of defence.
+If you wish to defend the application, you may file a notice of defence in this office of the court at least 5 clear days before the date of the hearing. In some cases, an affidavit must be filed with the notice of defence.
 
 If you file a notice of defence, you must serve a copy of the notice of defence on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
 
@@ -2589,7 +2629,7 @@ You should also note that the Judge may make an order against you for costs prop
 
 If you do not wish to defend the application but you do wish to know what is happening, you should—
 
-- (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents can be left for you; and
+- (a) file in this office of the court a notice giving the address of a place in New Zealand at which documents can be left for you; and
 - (b) serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
 
 ###### Assistance
@@ -2614,7 +2654,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form DV 10: amended, on 3 August 2009, by [rule 6](#DLM212914) of the Domestic Violence Amendment Rules 2009 (SR 2009 /189).
+- Schedule 1 form DV 10: amended, on 3 August 2009, by [rule 6](#DLM212914) of the Domestic Violence Amendment Rules 2009 (SR 2009/189).
 
 </details>
 
@@ -2624,7 +2664,7 @@ Date:
 
 [r 31](#DLM212948)
 
-Domestic Violence Act 1995
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 ###### (General heading—Form DV 1)
 
@@ -2632,28 +2672,30 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], the (\*respondent) (\*as
 
 ###### Affidavit/statement in support
 
-*If this notice is filed in respect of an application for a protection order or a property order, you must file with the notice an affidavit setting out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the Court of the facts relied on in support of the defence. The affidavit should cover the matters set out below in relation to a statement in support.*
+*If this notice is filed in respect of an application for a protection order or a property order, you must file with the notice an affidavit setting out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the court of the facts relied on in support of the defence. The affidavit should cover the matters set out below in relation to a statement in support.*
 
 *If this notice relates to another kind of application, you must—*
 
-- (a) *file an affidavit setting out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the Court of the facts relied on in support of the defence. The affidavit should cover the matters set out below in relation to a statement in support; or*
+- (a) *file an affidavit setting out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the court of the facts relied on in support of the defence. The affidavit should cover the matters set out below in relation to a statement in support; or*
 - (b) *complete a statement in support as set out below.*
 
 ###### \*Affidavit in support
 
 I rely on the content of the affidavit dated \[*specify date*\] filed in support of this application.
 
-###### or
+***or***
 
 ###### \*Statement in support
 
 I say, in answer to the applicant:
 
 - (1) \[*State whether the facts given in the application are accepted or rejected. If any facts are rejected, state reasons*\].
-- (2) \[*Set out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the Court of the facts relied on in support of the defence*\].
-- (3) \[*Set out any other facts relating to the application or to the circumstances that have existed or are existing between the parties that the Court should be told about*\].
+- (2) \[*Set out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the court of the facts relied on in support of the defence*\].
+- (3) \[*Set out any other facts relating to the application or to the circumstances that have existed or are existing between the parties that the court should be told about*\].
 
-(\*Respondent) (\*associated respondent):
+Signature:
+
+(\*Respondent) (\*associated respondent)
 
 Date:
 
@@ -2661,19 +2703,19 @@ Date:
 
 District Court
 
+\[*Place*\]
+
 and
 
-To the applicant
+**To** the applicant
 
 (\*The respondent) (\*the associated respondent)
 
-This notice is filed by  \_\_\_\_ , whose address for service is at  \_\_\_\_
-
-To the Registrar
+This notice is filed by  \_\_\_\_ , whose address for service is at \[*address*\].
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 <a id="DLM213701"></a>
 
@@ -2681,7 +2723,7 @@ To the Registrar
 
 [r 32](#DLM212949)
 
-Section 76, Domestic Violence Act 1995
+[Section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General Heading—Form DV 1)
 
@@ -2703,9 +2745,11 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], the (\*respondent) (\*as
 
 - (a) *set out sufficient particulars to indicate the reasons for giving notice; and*
 - (b) *state whether the facts given in the affidavit in support of the application are accepted or rejected. If any facts are rejected, state reasons; and*
-- (c) *set out any other facts relating to the application or to the circumstances that have existed or are existing between the parties that the Court should be told about.*
+- (c) *set out any other facts relating to the application or to the circumstances that have existed or are existing between the parties that the court should be told about.*
 
 I rely on the content of the affidavit dated \[*specify date*\] filed in support of this notice.
+
+Signature:
 
 (\*Respondent) (\*associated respondent)
 
@@ -2715,21 +2759,23 @@ Date:
 
 District Court
 
+\[*Place*\]
+
 and
 
-To the applicant
+**To** the applicant
 
 (\*The respondent) (\*the associated respondent)
 
-This notice is filed by  \_\_\_\_ , whose address for service is at  \_\_\_\_
+This notice is filed by  \_\_\_\_ , whose address for service is at \[*address*\].
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Date of hearing
 
-I appoint \[*date*\] at  \_\_\_\_  a.m. (p.m.) at the District Court at  \_\_\_\_  for the hearing of this application.
+I appoint \[*date*\] at  \_\_\_\_  am (pm) at the District Court at \[*place*\] for the hearing.
 
 Registrar:
 
@@ -2741,11 +2787,11 @@ Date:
 
 [r 59(3)](#DLM212995)
 
-Domestic Violence Act 1995
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 In the District Court
 
-at
+at \[*place*\]
 
 To \[*full name of respondent or associated respondent*\], \[*occupation*\], formerly of \[*address*\].
 
@@ -2767,7 +2813,7 @@ Any person knowing the whereabouts of \[*full name*\] is asked to bring this not
 
 [r 60](#DLM212997)
 
-Domestic Violence Act 1995
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 ###### (General heading—Form DV 1)
 
@@ -2775,19 +2821,21 @@ I \[*full name*\], of \[*address*\], \[*occupation*\], \*swear \*affirm:
 
 - (1) On \[*date*\] I served on \[*full name*\], (\*the respondent) (\*the associated respondent), a copy of \[*specify document*\] annexed to this affidavit and marked with the letter “A” by delivering it to \*him/\*her personally at \[*address*\].
 
-###### or
+***or***
 
-- (1) On \[*date*\] at \[*time—see rule 60(3)*\] I served on (full name), (\*the respondent) (\*the associated respondent), a copy of the (\*temporary protection order) (\*final protection order) annexed to this affidavit and marked with the letter “A” by delivering it to (\*the respondent) (\*the associated respondent) personally at \[*address*\].
-- (2) At the same time I served on (\*the respondent) (\*associated respondent) a copy of (Specify document) annexed to this affidavit and marked with the letter “B” by delivering it to \*him/\*her personally at \[*address*\].
-- (3) (\*The respondent) (\*the associated respondent) is personally known to me by reason of the following facts: (state the facts establishing personal knowledge).
+- (1) On \[*date*\] at \[*time—see rule 60(3)*\] I served on \[*full name*\], (\*the respondent) (\*the associated respondent), a copy of the (\*temporary protection order) (\*final protection order) annexed to this affidavit and marked with the letter “A” by delivering it to (\*the respondent) (\*the associated respondent) personally at \[*address*\].
+- (2) At the same time I served on (\*the respondent) (\*associated respondent) a copy of \[*specify document*\] annexed to this affidavit and marked with the letter “B” by delivering it to \*him/\*her personally at \[*address*\].
+- (3) (\*The respondent) (\*the associated respondent) is personally known to me by reason of the following facts: \[*state the facts establishing personal knowledge*\].
 
-###### or
+***or***
 
 - (3) (\*The respondent) (\*the associated respondent) is not personally known to me, but I believe that the person served by me is (\*the respondent) (\*the associated respondent) by reason of the following facts: \[*state the facts on which the deponent relies*\].
 
-Signature of deponent
+Signature of deponent:
 
-###### \*Sworn \*affirmed at \_\_\_\_ , this \_\_\_\_ day of \_\_\_\_ 19 \_\_\_\_ , before me—
+###### \*Sworn \*affirmed at \[*place, date*\], before me—
+
+Signature:
 
 \*(Deputy) Registrar
 
@@ -2797,7 +2845,7 @@ Signature of deponent
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 <a id="DLM213708"></a>
 
@@ -2805,7 +2853,7 @@ Signature of deponent
 
 [rr 77](#DLM213419), [88](#DLM213433)
 
-Section 82, Domestic Violence Act 1995
+[Section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
@@ -2815,7 +2863,7 @@ To: \[*full name*\], of \[*address*\], \[*occupation*\].
 
 (\*An application has been made by \[*full name*\], the applicant, against \[*full name*\], the respondent, for the following order(s): \[*specify nature of order(s) sought*\].)
 
-(\*On application by \[*full name*\], the applicant, against \[*full name*\], the respondent, the Court has made the following temporary order: \[*specify order made*\].)
+(\*On application by \[*full name*\], the applicant, against \[*full name*\], the respondent, the court has made the following temporary order: \[*specify order made*\].)
 
 (\*A hearing is to be held to decide—
 
@@ -2823,11 +2871,11 @@ To: \[*full name*\], of \[*address*\], \[*occupation*\].
 - (\*(b) whether a final order should be substituted for the temporary order; or
 - (\*(c) whether specified parts of the order made or sought should be part of a final order.)
 
-I believe that you are capable of giving evidence that may assist the Court.
+I believe that you are capable of giving evidence that may assist the court.
 
-\**Summons to appear before Court*
+\**Summons to appear before court*
 
-\*On \[*date*\] the Court directed you to attend a programme.
+\*On \[*date*\] the court directed you to attend a programme.
 
 The programme provider of that programme—
 
@@ -2836,7 +2884,7 @@ The programme provider of that programme—
   - (\*(i) the programme is not appropriate for you; or
   - (\*(ii) you are not participating fully in the programme, and this is significantly affecting your ability to benefit fully from the programme.
 
-You are summoned to appear (\*as a witness) at the hearing at  \_\_\_\_ a.m. (p.m.) on  \_\_\_\_  at the District Court at  \_\_\_\_
+**You are summoned** to appear (\*as a witness) at the hearing at  \_\_\_\_ am (pm) on \[*date*\] at the District Court at \[*place*\].
 
 Registrar:
 
@@ -2846,7 +2894,9 @@ Date:
 
 ###### Failure to appear
 
-If (\*, having been tendered or paid allowances and travelling expenses at the appropriate rate,) you fail to attend, the Court may issue a warrant to arrest you and bring you before the Court. If, without sufficient cause, you refuse or fail to attend, you may be prosecuted and fined.
+If (\*, having been tendered or paid allowances and travelling expenses at the appropriate rate,) you fail to attend, the court may issue a warrant to arrest you and bring you before the court.
+
+If, without sufficient cause, you refuse or fail to attend, you may be prosecuted and fined.
 
 ###### Advice
 
@@ -2858,7 +2908,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 <a id="DLM213711"></a>
 
@@ -2866,17 +2916,17 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [r 9](#DLM212919)
 
-Section 14, Domestic Violence Act 1995
+[Section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
-Upon application without notice the Court makes a temporary protection order against \[*full name*\], the respondent.
+Upon application without notice the court makes a temporary protection order against \[*full name*\], the respondent.
 
 \***Order to apply against other person(s) (associated respondent(s))**
 
-\*The Court also directs that the order applies against the following person(s):
+\*The court also directs that the order applies against the following person(s):
 
-\[*Full name of each person in respect of whom the Court makes a direction under section 17(1)*\] of the Act).
+\[*Full name of each person in respect of whom the court makes a direction under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)* of the Act\].
 
 **Person(s) protected by the order (protected person(s))**
 
@@ -2886,266 +2936,9 @@ This order protects the following person(s):
 
 \*\[*Full name of each child of the applicant's family*\]:
 
-\*The Court also directs that the order applies for the benefit of the following person(s):
+\*The court also directs that the order applies for the benefit of the following person(s):
 
-\[*Full name of each person in respect of whom the Court makes a direction under section 16(2) of the Act*\].
-
-###### Conditions of order
-
-- (a) **Standard conditions prohibiting domestic violence and contact**
-
-It is a condition of this order that—
-
-- (1) the respondent, and any associated respondent, must not—
-  - (a) physically or sexually abuse any protected person; or
-  - (b) threaten to physically or sexually abuse any protected person; or
-  - (c) damage, or threaten to damage, property of any protected person; or
-  - (d) engage, or threaten to engage, in other behaviour, including intimidation or harassment, which amounts to psychological abuse of any protected person; or
-  - (e) encourage any person to engage in behaviour against any protected person, where the behaviour, if engaged in by the respondent or any associated respondent, would be prohibited by the order:
-- (2) Unless the protected person and the respondent or associated respondent are living in the same dwellinghouse with the express consent\*\* of the protected person (which may be withdrawn at any time), the respondent or associated respondent must not—
-  - (a) watch, loiter near, or prevent or hinder access to or from, any protected person's place of residence, business, employment, educational institution, or any other place that any protected person visits often; or
-  - (b) follow any protected person about or stop or accost any protected person in any place; or
-  - (c) without the protected person's express consent\*\*, enter or remain on any land or building occupied by any protected person; or
-  - (d) where any protected person is present on any land or building, enter or remain on that land or building in circumstances that constitute a trespass; or
-  - (e) make any other contact with any protected person (whether by telephone, correspondence, or otherwise), except such contact—
-    - (i) as is reasonably necessary in any emergency; or
-    - (ii) as is permitted under any order or written agreement relating to custody of, or access to, any minor; or
-    - (iii) as is permitted under any special condition of this protection order; or
-    - (iv) as is necessary for the purposes of attending a family group conference under the Children, Young Persons and Their Families Act 1989.
-
-\*\**The Court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf*
-
-- (b) **Standard conditions relating to weapons**
-
-It is also a condition of this order that the respondent, and any associated respondent,—
-
-- must not possess, or have under his or her control, any weapon; and
-- must not hold a firearms licence; and
-- must,—
-  - as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after such service; and
-  - on demand made, at any time, by any member of the Police,—
-
-    surrender to a member of the Police—
-
-  - any weapon in his or her possession, or under his or her control, whether or not the weapon is lawfully in his or her possession or under his or her control; and
-  - any firearms licence held by him or her.
-
-*Note: “Weapon” means any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the Arms Act 1983.*
-
-- (\*(c) **Special conditions**
-
-The Court also imposes the following special conditions: (Set out any special conditions imposed).
-
-Unless otherwise stated, these conditions last for the duration of this order.
-
-- (\*(d) **Attendance at programme**
-
-The Court directs \[*full name of respondent and/or associated respondent\] to attend the following programme: \[specify name of programme and programme provider*\].
-
-The (\*respondent) (\*associated respondent) must attend the programme—
-
-- (\*(a) for \[*number*\] of sessions per month: or
-- (\*(b) for 1 session per month and for such other session or sessions per month as the programme provider from time to time specifies; or
-- (\*(c) for such number of sessions per month as the programme provider from time to time specifies).
-
-The (\*respondent) (\*associated respondent) must attend the programme for the first time—
-
-- (\*(a) on \[*date*\] at  \_\_\_\_  a.m./p.m. at \[*place*\]; or
-- (\*(b) on a date and at a time and place to be advised by the programme provider as soon as practicable.
-
-Registrar:
-
-Date:
-
-###### \*Direction that hearing be held
-
-The Court directs that there be a hearing in relation to (\*the whole of this order) (\*the following parts of this order: \[*specify parts*\]).
-
-###### \*Date of hearing
-
-I appoint \[*date*\] at  \_\_\_\_  a.m. (p.m.) at the District Court at  \_\_\_\_  for this hearing.
-
-Registrar:
-
-Date:
-
-|  |
-| --- |
-| \**Delete or omit if inapplicable* |
-
-###### Important information for respondent/associated respondent
-
-###### Effect of temporary protection order
-
-The applicant has made an application to the Court for a protection order, and this order has been made without notice first being given to you. A copy of the application and related papers—
-
-- (\*(a) accompany this order; or
-- (\*(b) will be served on you shortly; or
-- (\*(c) may be obtained from (\*the Court that made the order) (\*\[*specify place*\]).
-
-This order is a temporary order.
-
-(\*If you do nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. **If you wish to dispute this order, you must notify the Court as soon as possible**.)
-
-(\*The Court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
-
-This hearing will take place whether or not you wish to appear. **If you wish to dispute any part of the order, you must notify the Court as soon as possible**.
-
-If you do nothing, (\*the Court may make a final order in your absence) (\*the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing.))
-
-###### Effect of standard condition relating to weapons
-
-The effect of this condition is that any firearms licence held by you is automatically suspended as soon as this order is made. If the order becomes final, the licence is automatically revoked. However, you can apply to the Court to modify or discharge this condition (see below).
-
-If you do not surrender to the Police all weapons in your possession or under your control, and your firearms licence, within 24 hours after being served with this order, or on demand made by a member of the Police, the Police can use their powers under the Arms Act 1983 to enter your property without warrant and search for and seize the weapons. You may also be prosecuted for failing to comply with this order (see below).
-
-###### Objection to direction to attend a programme
-
-The Court has directed you to attend a programme. You have 5 days after you have been served with this order to notify the Court if you object to that direction.
-
-If you do not make an objection within the 5 day period, and then fail to attend programme sessions, you may be prosecuted for failing to comply with this order (see below).
-
-###### Prohibition on contact with a protected person
-
-The effect of this order is to prohibit you from having contact with any protected person in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and a protected person. You should read the terms of the order very carefully to find out what contact you may or may not have with any protected person.
-
-If the protected person has expressly consented to living in the same dwellinghouse with you, the prohibition on contact, and any special condition that is inconsistent with living in the same dwellinghouse, are suspended.
-
-The protected person may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), you must comply with all the standard conditions and special conditions of the order.
-
-Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
-
-###### Modification or discharge of this order
-
-You (or any other party) can apply to the Court at any time—
-
-- (a) for the modification or discharge of the standard condition relating to weapons. (The Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
-- (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) for the variation or discharge of a direction to attend a programme, or for such a direction to be made:
-- (d) for this order to be discharged.
-
-###### Consequences of a breach of this order
-
-If, without reasonable excuse, you—
-
-- (a) contravene this order; or
-- (b) fail to comply with any condition of this order; or
-- (c) fail to comply with a direction to attend a programme,—
-
-you commit an offence. The maximum penalty for this offence is 6 months' imprisonment or a $5,000 fine, or both. However, in the case of certain repeat offences, the maximum penalty for this offence is 2 years' imprisonment.
-
-If a member of the Police has good reason to suspect that you have committed a breach of this order (other than failing to comply with a direction to attend a programme), you may be arrested without warrant. Police bail would not be available during the 24 hours immediately following an arrest. During that period, any bail application would have to be made to a Judge.
-
-###### Advice
-
-If you need help, consult a lawyer or contact a District Court office immediately.
-
-###### Office hours
-
-The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Mondays to Fridays inclusive.
-
-|  |
-| --- |
-| \**Delete or omit if inapplicable* |
-
-###### Important information for protected persons
-
-###### Effect of temporary protection order
-
-This order has been made without notice first being given to the respondent.
-
-This order is a temporary order.
-
-(\*If the respondent or associated respondent does nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. You will then be sent a copy of the final order. The respondent or associated respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held and you will be notified of the hearing date.)
-
-(\*The Court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
-
-You are entitled to appear or be represented at the hearing to present your case to satisfy the Court that (\*the order should be made final) (the parts of the order in relation to which the hearing is required should be part of the final order. If the respondent does nothing, the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing.))
-
-###### Respondent/associated respondent prohibited from contact with you
-
-The effect of this order is to prohibit the respondent or associated respondent from having contact with you in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and the respondent or associated respondent.
-
-If you expressly consent to living in the same dwellinghouse with the respondent or associated respondent, the prohibition on contact, and any special condition that is inconsistent with living in the same dwellinghouse, are suspended.
-
-**You may withdraw that consent at any time.**If that happens (and this order has not in the meantime been discharged or varied), the respondent or associated respondent must comply with all the standard conditions and special conditions of the order.
-
-Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
-
-###### Standard condition relating to weapons
-
-The effect of this condition is that any firearms licence held by the respondent or associated respondent is automatically suspended as soon as this order is made. If the order becomes final, the licence is automatically revoked. However, this condition may be modified or discharged by the Court (see below).
-
-###### Attendance at a programme
-
-If you have requested referral to a programme, you will be advised in the near future of the programme provider and the relevant dates. If you wish to make such a request for yourself or for any child or other person protected by the order, you may do so by contacting the Registrar.
-
-###### Modification or discharge of this order
-
-You (or any other party, including the respondent or associated respondent) can apply to the Court at any time—
-
-- (a) for the modification or discharge of the standard condition relating to weapons. (The Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
-- (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) for the variation or discharge of a direction that the respondent or associated respondent attend a programme, or for such a direction to be made:
-- (d) for this order to be discharged.
-
-If the respondent or associated respondent makes any of these applications, you will be notified and have an opportunity to dispute the application.
-
-###### Consequences of a breach of this order
-
-If, without reasonable excuse, the respondent or associated respondent—
-
-- (a) contravenes this order; or
-- (b) fails to comply with any condition of this order; or
-- (c) fails to comply with a direction to attend a programme,—
-
-he or she commits an offence. The maximum penalty for this offence is 6 months' imprisonment or a $5,000 fine, or both. However, in the case of certain repeat offences, the maximum penalty for this offence is 2 years' imprisonment.
-
-If a member of the Police has good reason to suspect that the respondent or associated respondent has committed a breach of this order (other than failing to comply with a direction to attend a programme), he or she may be arrested without warrant. Police bail would not be available during the 24 hours immediately following an arrest. During that period, any bail application would have to be made to a Judge.
-
-###### Advice
-
-If you need help, consult a lawyer or contact a District Court office immediately.
-
-###### Office hours
-
-The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Mondays to Fridays inclusive.
-
-|  |
-| --- |
-| \**Delete or omit if inapplicable* |
-
-<a id="DLM213720"></a>
-
-### DV 17 Protection order
-
-[r 9](#DLM212919)
-
-Section 14, Domestic Violence Act 1995
-
-###### (General heading—Form DV 1)
-
-\*Upon application the Court makes a protection order against \[*full name*\], the respondent.
-
-\*Upon application without notice the Court made a temporary protection order against \[*full name*\], the respondent on \[*date*\], which order is now final (\*in whole) (\*in part) (\*with modifications) (\*without modification).
-
-###### \*Order to apply against other person(s) (associated respondent(s))
-
-\*The Court also directs that the order applies against the following person(s):
-
-\[*Full name of each person in respect of whom the Court makes a direction under section 17(1) of the Act*\].
-
-###### Person(s) protected by the order (protected person(s))
-
-This order protects the following person(s):
-
-\[*Full name of applicant*\]:
-
-\*\[*Full name of each child of the applicant's family*\]:
-
-\*The Court also directs that the order applies for the benefit of the following person(s):
-
-\[*Full name of each person in respect of whom the Court makes a direction under section 16(2) of the Act*\].
+\[*Full name of each person in respect of whom the court makes a direction under [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act*\].
 
 ###### Conditions of order
 
@@ -3164,13 +2957,292 @@ It is a condition of this order that—
   - (b) follow any protected person about or stop or accost any protected person in any place; or
   - (c) without the protected person's express consent\*\*, enter or remain on any land or building occupied by any protected person; or
   - (d) where any protected person is present on any land or building, enter or remain on that land or building in circumstances that constitute a trespass; or
-  - (e) make any other contact with any protected person (whether by telephone, correspondence, or otherwise), except such contact—
+  - (e) make any other contact with any protected person (whether by telephone, electronic message, correspondence, or otherwise), except such contact—
     - (i) as is reasonably necessary in any emergency; or
     - (ii) as is permitted under any order or written agreement relating to custody of, or access to, any minor; or
     - (iii) as is permitted under any special condition of this protection order; or
-    - (iv) as is necessary for the purposes of attending a family group conference under the Children, Young Persons and Their Families Act 1989.
+    - (iv) as is necessary for the purposes of attending a family group conference under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
-*\*\*The Court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf*
+\*\**The court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf*
+
+- (b) **Standard conditions relating to weapons**
+
+It is also a condition of this order that the respondent, and any associated respondent,—
+
+- (a) must not possess, or have under his or her control, any weapon; and
+- (b) must not hold a firearms licence; and
+- (c) must,—
+  - (i) as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after such service; and
+  - (ii) on demand made, at any time, by any member of the Police,—
+  - surrender to a member of the Police—
+  - (iii) any weapon in his or her possession, or under his or her control, whether or not the weapon is lawfully in his or her possession or under his or her control; and
+  - (iv) any firearms licence held by him or her.
+
+**Note**: **Weapon** means any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+
+- (\*(c) **Special conditions**
+
+The court also imposes the following special conditions: \[*set out any special conditions imposed*\].
+
+Unless otherwise stated, these conditions last for the duration of this order.
+
+- (\*(d) **Attendance at programme**
+
+The court directs \[*full name of respondent and/or associated respondent*\] to attend the following programme: \[*specify name of programme and programme provider*\].
+
+The (\*respondent) (\*associated respondent) must attend the programme—
+
+- (\*(a) for \[*number*\] of sessions per month; or
+- (\*(b) for 1 session per month and for such other session or sessions per month as the programme provider from time to time specifies; or
+- (\*(c) for such number of sessions per month as the programme provider from time to time specifies.
+
+The (\*respondent) (\*associated respondent) must attend the programme for the first time—
+
+- (\*(a) on \[*date*\] at  \_\_\_\_  am/pm at \[*place*\]; or
+- (\*(b) on a date and at a time and place to be advised by the programme provider as soon as practicable.
+
+Registrar:
+
+Date:
+
+###### \*Direction that hearing be held
+
+The court directs that there be a hearing in relation to (\*the whole of this order) (\*the following parts of this order: \[*specify parts*\]).
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at  \_\_\_\_  am (pm) at the District Court at \[*place*\] for this hearing.
+
+Registrar:
+
+Date:
+
+|  |
+| --- |
+| \*Delete or omit if inapplicable. |
+
+###### Important information for respondent/associated respondent
+
+###### Effect of temporary protection order
+
+The applicant has made an application to the court for a protection order, and this order has been made without notice first being given to you. A copy of the application and related papers—
+
+- (\*(a) accompany this order; or
+- (\*(b) will be served on you shortly; or
+- (\*(c) may be obtained from (\*the court that made the order) (\*\[*specify place*\]).
+
+This order is a temporary order.
+
+(\*If you do nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. **If you wish to dispute this order, you must notify the court as soon as possible**.)
+
+(\*The court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
+
+This hearing will take place whether or not you wish to appear. **If you wish to dispute any part of the order, you must notify the court as soon as possible**.
+
+If you do nothing, (\*the court may make a final order in your absence) (\*the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the court may confirm the other parts of the order at the hearing.))
+
+###### Effect of standard condition relating to weapons
+
+The effect of this condition is that any firearms licence held by you is automatically suspended as soon as this order is made. If the order becomes final, the licence is automatically revoked. However, you can apply to the court to modify or discharge this condition (see below).
+
+If you do not surrender to the Police all weapons in your possession or under your control, and your firearms licence, within 24 hours after being served with this order, or on demand made by a member of the Police, the Police can use their powers under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) to enter your property without warrant and search for and seize the weapons. You may also be prosecuted for failing to comply with this order (see below).
+
+###### Objection to direction to attend a programme
+
+The court has directed you to attend a programme. You have 5 days after you have been served with this order to notify the court if you object to that direction.
+
+If you do not make an objection within the 5 day period, and then fail to attend programme sessions, you may be prosecuted for failing to comply with this order (see below).
+
+###### Prohibition on contact with a protected person
+
+The effect of this order is to prohibit you from having contact with any protected person in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and a protected person. You should read the terms of the order very carefully to find out what contact you may or may not have with any protected person.
+
+If the protected person has expressly consented to living in the same dwellinghouse with you, the prohibition on contact, and any special condition that is inconsistent with living in the same dwellinghouse, are suspended.
+
+**The protected person may withdraw that consent at any time.** If that happens (and this order has not in the meantime been discharged or varied), you must comply with all the standard conditions and special conditions of the order.
+
+Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
+
+###### Modification or discharge of this order
+
+You (or any other party) can apply to the court at any time—
+
+- (a) for the modification or discharge of the standard condition relating to weapons. (The court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
+- (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
+- (c) for the variation or discharge of a direction to attend a programme, or for such a direction to be made:
+- (d) for this order to be discharged.
+
+###### Consequences of a breach of this order
+
+You commit an offence if you breach the order by—
+
+- (a) doing an act in contravention of this order; or
+- (b) failing to comply with any condition in this order.
+
+You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order.
+
+The maximum penalty for this offence is 2 years' imprisonment.
+
+If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
+
+<a id="DLM2471205"></a>
+
+###### Consequences of failing to comply with direction
+
+You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to attend a programme.
+
+The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a District Court office immediately.
+
+###### Office hours
+
+The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Mondays to Fridays inclusive.
+
+|  |
+| --- |
+| \*Delete or omit if inapplicable. |
+
+###### Important information for protected persons
+
+###### Effect of temporary protection order
+
+This order has been made without notice first being given to the respondent.
+
+This order is a temporary order.
+
+(\*If the respondent or associated respondent does nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. You will then be sent a copy of the final order. The respondent or associated respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held and you will be notified of the hearing date.)
+
+(\*The court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
+
+You are entitled to appear or be represented at the hearing to present your case to satisfy the court that (\*the order should be made final) (\*the parts of the order in relation to which the hearing is required should be part of the final order. If the respondent does nothing, the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the court may confirm the other parts of the order at the hearing.))
+
+###### Respondent/associated respondent prohibited from contact with you
+
+The effect of this order is to prohibit the respondent or associated respondent from having contact with you in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and the respondent or associated respondent.
+
+If you expressly consent to living in the same dwellinghouse with the respondent or associated respondent, the prohibition on contact, and any special condition that is inconsistent with living in the same dwellinghouse, are suspended.
+
+**You may withdraw that consent at any time.** If that happens (and this order has not in the meantime been discharged or varied), the respondent or associated respondent must comply with all the standard conditions and special conditions of the order.
+
+Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
+
+###### Standard condition relating to weapons
+
+The effect of this condition is that any firearms licence held by the respondent or associated respondent is automatically suspended as soon as this order is made. If the order becomes final, the licence is automatically revoked. However, this condition may be modified or discharged by the court (see below).
+
+###### Attendance at a programme
+
+If you have requested referral to a programme, you will be advised in the near future of the programme provider and the relevant dates. If you wish to make such a request for yourself or for any child or other person protected by the order, you may do so by contacting the Registrar.
+
+###### Modification or discharge of this order
+
+You (or any other party, including the respondent or associated respondent) can apply to the court at any time—
+
+- (a) for the modification or discharge of the standard condition relating to weapons. (The court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
+- (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
+- (c) for the variation or discharge of a direction that the respondent or associated respondent attend a programme, or for such a direction to be made:
+- (d) for this order to be discharged.
+
+If the respondent or associated respondent makes any of these applications, you will be notified and have an opportunity to dispute the application.
+
+###### Consequences of a breach of this order
+
+The respondent or associated respondent commits an offence if he or she—
+
+- (a) does any act in contravention of this order; or
+- (b) fails to comply with any condition in this order.
+
+The respondent or associated respondent will have a defence to proceedings for this offence if it can be proved that he or she had a reasonable excuse for breaching the order.
+
+The maximum penalty for this offence is 2 years' imprisonment.
+
+If a constable has good cause to suspect that the respondent or associated respondent has breached the order, the respondent or associated respondent may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
+
+<a id="DLM2471206"></a>
+
+###### Consequences of failing to comply with direction
+
+The respondent or associated respondent commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to attend a programme.
+
+The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a District Court office immediately.
+
+###### Office hours
+
+The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Mondays to Fridays inclusive.
+
+|  |
+| --- |
+| \*Delete or omit if inapplicable. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form DV 16: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+
+</details>
+
+<a id="DLM213720"></a>
+
+### DV 17 Protection order
+
+[r 9](#DLM212919)
+
+[Section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+
+###### (General heading—Form DV 1)
+
+\*Upon application the court makes a protection order against \[*full name*\], the respondent.
+
+\*Upon application without notice the court made a temporary protection order against \[*full name*\], the respondent on \[*date*\], which order is now final (\*in whole) (\*in part) (\*with modifications) (\*without modification).
+
+###### \*Order to apply against other person(s) (associated respondent(s))
+
+\*The court also directs that the order applies against the following person(s):
+
+\[*Full name of each person in respect of whom the court makes a direction under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act*\].
+
+###### Person(s) protected by the order (protected person(s))
+
+This order protects the following person(s):
+
+\[*Full name of applicant*\]:
+
+\*\[*Full name of each child of the applicant's family*\]:
+
+\*The court also directs that the order applies for the benefit of the following person(s):
+
+\[*Full name of each person in respect of whom the court makes a direction under [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act*\].
+
+###### Conditions of order
+
+- (a) **Standard conditions prohibiting domestic violence and contact**
+
+It is a condition of this order that—
+
+- (1) The respondent, and any associated respondent, must not—
+  - (a) physically or sexually abuse any protected person; or
+  - (b) threaten to physically or sexually abuse any protected person; or
+  - (c) damage, or threaten to damage, property of any protected person; or
+  - (d) engage, or threaten to engage, in other behaviour, including intimidation or harassment, which amounts to psychological abuse of any protected person; or
+  - (e) encourage any person to engage in behaviour against any protected person, where the behaviour, if engaged in by the respondent or any associated respondent, would be prohibited by the order:
+- (2) Unless the protected person and the respondent or associated respondent are living in the same dwellinghouse with the express consent\*\* of the protected person (which may be withdrawn at any time), the respondent or associated respondent must not—
+  - (a) watch, loiter near, or prevent or hinder access to or from, any protected person's place of residence, business, employment, educational institution, or any other place that any protected person visits often; or
+  - (b) follow any protected person about or stop or accost any protected person in any place; or
+  - (c) without the protected person's express consent\*\*, enter or remain on any land or building occupied by any protected person; or
+  - (d) where any protected person is present on any land or building, enter or remain on that land or building in circumstances that constitute a trespass; or
+  - (e) make any other contact with any protected person (whether by telephone, electronic message, correspondence, or otherwise), except such contact—
+    - (i) as is reasonably necessary in any emergency; or
+    - (ii) as is permitted under any order or written agreement relating to custody of, or access to, any minor; or
+    - (iii) as is permitted under any special condition of this protection order; or
+    - (iv) as is necessary for the purposes of attending a family group conference under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+
+*\*\*The court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf*
 
 - (\*(b) **Standard conditions relating to weapons**
 
@@ -3185,17 +3257,19 @@ It is also a condition of this order that the respondent, and any associated res
   - (iii) any weapon in his or her possession, or under his or her control, whether or not the weapon is lawfully in his or her possession or under his or her control; and
   - (iv) any firearms licence held by him or her.
 
-*Note: Weapon means any firearm, airgun, pistol, restricted weapon, ammunition or explosive, as those terms are defined in the Arms Act 1983. Where the Court has modified the terms of the standard condition relating to weapons, or directed that the standard condition relating to weapons not be a condition of the order (whether absolutely or only in so far as the order relates to the respondent or associated respondent), set out the terms of the Court's decision.*
+**Note**: **Weapon** means any firearm, airgun, pistol, restricted weapon, ammunition or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+
+Where the court has modified the terms of the standard condition relating to weapons, or directed that the standard condition relating to weapons not be a condition of the order (whether absolutely or only in so far as the order relates to the respondent or associated respondent), set out the terms of the court's decision.
 
 - (\*(c) **Special conditions**
 
-The Court also imposes the following special conditions: \[*set out any special conditions imposed*\].
+The court also imposes the following special conditions: \[*set out any special conditions imposed*\].
 
 Unless otherwise stated, these conditions last for the duration of this order.
 
 - (\*(d) **Attendance at programme**
 
-The Court (\*directs) (\*has directed) \[f*ull name of respondent and/or associated respondent*\] to attend the following programme: (Specify name of programme and programme provider).
+The court (\*directs) (\*has directed) \[*full name of respondent and/or associated respondent*\] to attend the following programme: \[*specify name of programme and programme provider*\].
 
 The (\*respondent) (\*associated respondent) must attend the programme—
 
@@ -3205,7 +3279,7 @@ The (\*respondent) (\*associated respondent) must attend the programme—
 
 The (\*respondent) (\*associated respondent) must attend the programme for the first time—
 
-- (\*(a) on \[*date*\] at  \_\_\_\_  a.m./p.m. at \[*place*\]; or
+- (\*(a) on \[*date*\] at  \_\_\_\_  am/pm at \[*place*\]; or
 - (\*(b) on a date and at a time and place to be advised by the programme provider as soon as practicable.
 
 Registrar:
@@ -3214,7 +3288,7 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for respondent/associated respondent
 
@@ -3226,42 +3300,51 @@ This order is a final protection order that lasts indefinitely. Certain conditio
 
 \*The effect of this condition is that any firearms licence held by you is automatically revoked.
 
-\*If you have not already done so, you must surrender to the Police all weapons in your possession or under your control, and your firearms licence, within 24 hours after being served with this order or on demand made by a member of the Police. If you do not, the Police can use their powers under the Arms Act 1983 to enter your property without warrant and search for and seize the weapons. You may also be prosecuted for failing to comply with this order (see below).
+\*If you have not already done so, you must surrender to the Police all weapons in your possession or under your control, and your firearms licence, within 24 hours after being served with this order or on demand made by a member of the Police. If you do not, the Police can use their powers under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) to enter your property without warrant and search for and seize the weapons. You may also be prosecuted for failing to comply with this order (see below).
 
 \*This order may permit you to have in your possession, or under your control, a specified weapon, or weapons of a specified class, either unconditionally or subject to certain conditions. You may also be permitted to hold a firearms licence. You are in breach of this order if you possess weapons, or have weapons under your control, other than as permitted by this order.
 
 ###### \*Objection to direction to attend a programme
 
-The Court has directed you to attend a programme. If you fail to attend programme sessions, you may be prosecuted for failing to comply with this order (see below).
+The court has directed you to attend a programme. If you fail to attend programme sessions, you may be prosecuted for failing to comply with this order (see below).
 
 ###### Prohibition on contact with a protected person
 
 The effect of this order is to prohibit you from having contact with any protected person in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and a protected person. You should read the terms of the order very carefully to find out what contact you may or may not have with any protected person. If the protected person has expressly consented to living in the same dwellinghouse with you, the prohibition on contact, and any special condition that is inconsistent with living in the same dwellinghouse, are suspended.
 
-**The protected person may withdraw that consent at any time.**If that happens (and this order has not in the meantime been discharged or varied), you must comply with all the standard conditions and special conditions of the order.
+**The protected person may withdraw that consent at any time.** If that happens (and this order has not in the meantime been discharged or varied), you must comply with all the standard conditions and special conditions of the order.
 
 Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
 
 ###### Modification or discharge of this order
 
-You (or any other party) can apply to the Court at any time—
+You (or any other party) can apply to the court at any time—
 
-- (a) for the modification or discharge of the standard condition relating to weapons. (The Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
+- (a) for the modification or discharge of the standard condition relating to weapons. (The court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
 - (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
 - (c) for the variation or discharge of a direction to attend a programme, or for such a direction to be made:
 - (d) for this order to be discharged.
 
 ###### Consequences of a breach of this order
 
-If, without reasonable excuse, you—
+You commit an offence if you breach the order by—
 
-- (a) contravene this order; or
-- (b) fail to comply with any condition of this order; or
-- (c) fail to comply with a direction to attend a programme,—
+- (a) doing an act in contravention of this order; or
+- (b) failing to comply with any condition in this order.
 
-you commit an offence. The maximum penalty for this offence is 6 months' imprisonment or a $5,000 fine, or both. However, in the case of certain repeat offences, the maximum penalty for this offence is 2 years' imprisonment.
+You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order.
 
-If a member of the Police has good reason to suspect that you have committed a breach of this order (other than failing to comply with a direction to attend a programme), you may be arrested without warrant. Police bail would not be available during the 24 hours immediately following an arrest. During that period, any bail application would have to be made to a Judge.
+The maximum penalty for this offence is 2 years' imprisonment.
+
+If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
+
+<a id="DLM2471207"></a>
+
+###### Consequences of failing to comply with direction
+
+You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to attend a programme.
+
+The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
 
 ###### Advice
 
@@ -3273,7 +3356,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for protected persons
 
@@ -3287,7 +3370,7 @@ The effect of this order is to prohibit the respondent or associated respondent 
 
 If you expressly consent to living in the same dwellinghouse with the respondent or associated respondent, the prohibition on contact, and any special condition that is inconsistent with living in the same dwellinghouse, are suspended.
 
-You may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), the respondent or associated respondent must comply with all the standard conditions and special conditions of the order.
+**You may withdraw that consent at any time.** If that happens (and this order has not in the meantime been discharged or varied), the respondent or associated respondent must comply with all the standard conditions and special conditions of the order.
 
 Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
 
@@ -3297,9 +3380,9 @@ If you have requested referral to a programme, you will be advised in the near f
 
 ###### Modification or discharge of this order
 
-You (or any other party, including the respondent or associated respondent) can apply to the Court at any time—
+You (or any other party, including the respondent or associated respondent) can apply to the court at any time—
 
-- (a) for the modification or discharge of the standard condition relating to weapons. (The Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
+- (a) for the modification or discharge of the standard condition relating to weapons. (The court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
 - (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
 - (c) for the variation or discharge of a direction that the respondent or associated respondent attend a programme, or for such a direction to be made:
 - (d) for this order to be discharged.
@@ -3308,15 +3391,24 @@ If the respondent or associated respondent makes any of these applications, you 
 
 ###### Consequences of a breach of this order
 
-If, without reasonable excuse, the respondent or associated respondent—
+The respondent or associated respondent commits an offence if he or she—
 
-- (a) contravenes this order; or
-- (b) fails to comply with any condition of this order; or
-- (c) fails to comply with a direction to attend a programme,—
+- (a) does any act in contravention of this order; or
+- (b) fails to comply with any condition in this order.
 
-he or she commits an offence. The maximum penalty for this offence is 6 months' imprisonment or a $5,000 fine, or both. However, in the case of certain repeat offences, the maximum penalty for this offence is 2 years' imprisonment.
+The respondent or associated respondent will have a defence to proceedings for this offence if it can be proved that he or she had a reasonable excuse for breaching the order.
 
-If a member of the Police has good reason to suspect that the respondent or associated respondent has committed a breach of this order (other than failing to comply with a direction to attend a programme), he or she may be arrested without warrant. Police bail would not be available during the 24 hours immediately following an arrest. During that period, any bail application would have to be made to a Judge.
+The maximum penalty for this offence is 2 years' imprisonment.
+
+If a constable has good cause to suspect that the respondent or associated respondent has breached the order, the respondent or associated respondent may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
+
+<a id="DLM2471208"></a>
+
+###### Consequences of failing to comply with direction
+
+The respondent or associated respondent commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to attend a programme.
+
+The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
 
 ###### Advice
 
@@ -3328,7 +3420,13 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form DV 17: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+
+</details>
 
 <a id="DLM213728"></a>
 
@@ -3336,17 +3434,17 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [r 9](#DLM212919)
 
-Section 53, Domestic Violence Act 1995
+[Section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
-Upon application without notice the Court makes a temporary occupation order against \[*full name*\], the respondent.
+Upon application without notice the court makes a temporary occupation order against \[*full name*\], the respondent.
 
-The Court orders that \[*full name*\], the applicant, is entitled, to the exclusion of the respondent, to personally occupy the dwellinghouse at \[*full address*\], together with any land, buildings, or improvements appurtenant to the dwellinghouse which are used, or ordinarily would be used, for the purposes of a household.
+The court orders that \[*full name*\], the applicant, is entitled, to the exclusion of the respondent, to personally occupy the dwellinghouse at \[*full address*\], together with any land, buildings, or improvements appurtenant to the dwellinghouse which are used, or ordinarily would be used, for the purposes of a household.
 
-\*The Court directs that the applicant is entitled to occupy the dwellinghouse for the period from  \_\_\_\_  to  \_\_\_\_
+\*The court directs that the applicant is entitled to occupy the dwellinghouse for the period from  \_\_\_\_  to  \_\_\_\_
 
-\*The Court also imposes the following terms and conditions relating to the occupation of the dwellinghouse: \[*set out any terms and conditions imposed*\].
+\*The court also imposes the following terms and conditions relating to the occupation of the dwellinghouse: \[*set out any terms and conditions imposed*\].
 
 Registrar:
 
@@ -3354,11 +3452,11 @@ Date:
 
 ###### \*Direction that hearing be held
 
-The Court directs that there be a hearing in relation to (\*the whole of this order) (\*the following parts of this order: \[*specify parts*\]).
+The court directs that there be a hearing in relation to (\*the whole of this order) (\*the following parts of this order: \[*specify parts*\]).
 
-Date of hearing
+###### Date of hearing
 
-I appoint \[*date*\] at  \_\_\_\_  a.m. (p.m.) at the District Court at  \_\_\_\_  for this hearing.
+I appoint \[*date*\] at  \_\_\_\_  am (pm) at the District Court at \[*place*\] for this hearing.
 
 Registrar:
 
@@ -3366,47 +3464,47 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for respondent
 
 ###### Effect of temporary occupation order
 
-The applicant has made an application to the Court, and this order has been made without notice first being given to you. A copy of the application and related papers—
+The applicant has made an application to the court, and this order has been made without notice first being given to you. A copy of the application and related papers—
 
 - (\*(a) accompany this order; or
 - (\*(b) will be served on you shortly; or
-- (\*(c) may be obtained from (\*the Court that made the order) (\*\[*specify place*\]).
+- (\*(c) may be obtained from (\*the court that made the order) (\*\[*specify place*\]).
 
 This order is a temporary order.
 
-(\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. **If you wish to dispute this order, you must notify the Court as soon as possible.**)
+(\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. **If you wish to dispute this order, you must notify the court as soon as possible.**)
 
-(\*The Court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
+(\*The court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
 
-This hearing will take place whether or not you wish to appear. **If you wish to dispute any part of the order, you must notify the Court as soon as possible.**
+This hearing will take place whether or not you wish to appear. **If you wish to dispute any part of the order, you must notify the court as soon as possible.**
 
-If you do nothing (\*the Court may make a final order in your absence) (\*the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing.))
+If you do nothing (\*the court may make a final order in your absence) (\*the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the court may confirm the other parts of the order at the hearing.))
 
 (\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required even if you do not wish to be heard. In that case, you will be notified of the hearing date.)
 
 (\*If this order is made while you and the applicant are living in the same dwellinghouse, this order will expire—
 
-- (a) on its discharge by the Court (although the order may still become final, or be confirmed by the Court, as set out above); or
-- (b) on the discharge of a temporary protection order made in conjunction with thus order; or
+- (a) on its discharge by the court (although the order may still become final, or be confirmed by the court, as set out above); or
+- (b) on the discharge of a temporary protection order made in conjunction with this order; or
 - (c) if no protection order has been made, and this order is not sooner discharged, 7 days after this order is made.)
 
 ###### Variation or discharge of this order
 
-You (or any other party) can apply to the Court at any time—
+You (or any other party) can apply to the court at any time—
 
 - (a) to extend or reduce the period for which this order is in force; or
-- (b) to vary or discharge any terms and conditions imposed by the Court; or
+- (b) to vary or discharge any terms and conditions imposed by the court; or
 - (c) to discharge this order.
 
 ###### Consequences of breach of this order
 
-If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the Police to remove you from the property.
+If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove you from the property.
 
 If you stay or go on to the property in breach of this order, you may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
 
@@ -3420,7 +3518,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for applicant
 
@@ -3434,29 +3532,29 @@ This order is a temporary order.
 
 The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.)
 
-(\*The Court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
+(\*The court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
 
-You are entitled to appear or be represented at the hearing to present your case to satisfy the Court that (\*the order should be made final) (\*the parts of the order in relation to which the hearing is required should be part of the final order. If the respondent does nothing, then (subject to action being taken by another person with an interest in the property) the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing.))
+You are entitled to appear or be represented at the hearing to present your case to satisfy the court that (\*the order should be made final) (\*the parts of the order in relation to which the hearing is required should be part of the final order. If the respondent does nothing, then (subject to action being taken by another person with an interest in the property) the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the court may confirm the other parts of the order at the hearing.))
 
 (\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required, even if the respondent does not wish to be heard. In that case, you will be notified of the hearing date.)
 
 (\*If this order is made while you and the respondent are living in the same dwellinghouse, this order will expire—
 
-- (a) on its discharge by the Court (although the order may still become final, or be confirmed by the Court, as set out above); or
+- (a) on its discharge by the court (although the order may still become final, or be confirmed by the court, as set out above); or
 - (b) on the discharge of a temporary protection order made in conjunction with this order; or
 - (c) if no protection order has been made, and this order is not sooner discharged, 7 days after this order is made.)
 
 ###### Variation or discharge of this order
 
-You (or any other party) can apply to the Court at any time—
+You (or any other party) can apply to the court at any time—
 
 - (a) to extend or reduce the period for which this order is in force; or
-- (b) to vary or discharge any terms and conditions imposed by the Court; or
+- (b) to vary or discharge any terms and conditions imposed by the court; or
 - (c) to discharge this order.
 
 ###### Consequences of breach of this order
 
-If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the Police to remove the respondent from the property.
+If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove the respondent from the property.
 
 If the respondent stays or goes on to the property in breach of this order, the respondent may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
 
@@ -3466,11 +3564,17 @@ If you need help, consult a lawyer or contact a District Court office immediatel
 
 ###### Office hours
 
-The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_ on Mondays to Fridays inclusive.
+The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Mondays to Fridays inclusive.
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form DV 18: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM213734"></a>
 
@@ -3478,19 +3582,19 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_ on Mondays
 
 [r 9](#DLM212919)
 
-Section 53, Domestic Violence Act 1995
+[Section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
-\*Upon application the Court makes an occupation order against \[*full name*\], the respondent.
+\*Upon application the court makes an occupation order against \[*full name*\], the respondent.
 
-\*Upon application without notice the Court made a temporary occupation order against \[*full name*\], the respondent, on \[*date*\], which order is now final (\*in whole) (\*in part) (\*with modifications) (\*without modifications).
+\*Upon application without notice the court made a temporary occupation order against \[*full name*\], the respondent, on \[*date*\], which order is now final (\*in whole) (\*in part) (\*with modifications) (\*without modifications).
 
-The Court orders that \[Full name\], the applicant, is entitled, to the exclusion of the respondent, to personally occupy the dwellinghouse at \[*full address*\], together with any land, buildings, or improvements appurtenant to the dwellinghouse which are used, or ordinarily would be used, for the purposes of a household.
+The court orders that \[*full name*\], the applicant, is entitled, to the exclusion of the respondent, to personally occupy the dwellinghouse at \[*full address*\], together with any land, buildings, or improvements appurtenant to the dwellinghouse which are used, or ordinarily would be used, for the purposes of a household.
 
-\*The Court directs that the applicant is entitled to occupy the dwellinghouse for the period from  \_\_\_\_  to  \_\_\_\_
+\*The court directs that the applicant is entitled to occupy the dwellinghouse for the period from  \_\_\_\_  to  \_\_\_\_
 
-\*The Court also imposes the following terms and conditions relating to the occupation of the dwellinghouse: \[*set out any terms and conditions imposed*\].
+\*The court also imposes the following terms and conditions relating to the occupation of the dwellinghouse: \[*set out any terms and conditions imposed*\].
 
 Registrar:
 
@@ -3498,7 +3602,7 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for respondent
 
@@ -3508,15 +3612,15 @@ This order is a final occupation order that lasts for the period specified in th
 
 ###### Variation or discharge of this order
 
-You (or any other party) can apply to the Court at any time—
+You (or any other party) can apply to the court at any time—
 
 - (a) to extend or reduce the period for which this order is in force; or
-- (b) to vary or discharge any terms and conditions imposed by the Court; or
+- (b) to vary or discharge any terms and conditions imposed by the court; or
 - (c) to discharge this order.
 
 ###### Consequences of breach of this order
 
-If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the Police to remove you from the property.
+If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove you from the property.
 
 If you stay or go on to the property in breach of this order, you may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
 
@@ -3536,15 +3640,15 @@ This order is a final occupation order that lasts for the period specified in th
 
 ###### Variation or discharge of this order
 
-You (or any other party) can apply to the Court at any time—
+You (or any other party) can apply to the court at any time—
 
 - (a) to extend or reduce the period for which this order is in force; or
-- (b) to vary or discharge any terms and conditions imposed by the Court; or
+- (b) to vary or discharge any terms and conditions imposed by the court; or
 - (c) to discharge this order.
 
 ###### Consequences of breach of this order
 
-If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the Police to remove the respondent from the property.
+If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove the respondent from the property.
 
 If the respondent stays or goes on to the property in breach of this order, the respondent may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
 
@@ -3556,19 +3660,25 @@ If you need help, consult a lawyer or contact a District Court office immediatel
 
 The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Mondays to Fridays inclusive.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form DV 19: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
 <a id="DLM213738"></a>
 
 ### DV 20 Temporary tenancy order
 
 [r 9](#DLM212919)
 
-Section 57, Domestic Violence Act 1995
+[Section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
-Upon application without notice the Court makes a temporary tenancy order against \[*full name*\], the respondent.
+Upon application without notice the court makes a temporary tenancy order against \[*full name*\], the respondent.
 
-The Court orders—
+The court orders—
 
 - (a) that the tenancy of the dwellinghouse at \[*full address*\] is vested in \[*full name*\], the applicant, upon and subject to the terms and conditions of the tenancy in force on \[*date on which order is made*\]; and
 - (b) that the respondent ceases to be a tenant.
@@ -3579,11 +3689,11 @@ Date:
 
 ###### \*Direction that hearing be held
 
-The Court directs that there be a hearing in relation to this order.
+The court directs that there be a hearing in relation to this order.
 
 ###### Date of hearing
 
-I appoint \[*date*\] at  \_\_\_\_  a.m. (p.m.) at the District Court at  \_\_\_\_  for this hearing.
+I appoint \[*date*\] at  \_\_\_\_  am (pm) at the District Court at \[*place*\] for this hearing.
 
 Registrar:
 
@@ -3591,41 +3701,41 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for respondent
 
 ###### Effect of temporary tenancy order
 
-The applicant has made an application to the Court, and this order has been made without notice first being given to you. A copy of the application and related papers—
+The applicant has made an application to the court, and this order has been made without notice first being given to you. A copy of the application and related papers—
 
 - (\*(a) accompany this order; or
 - (\*(b) will be served on you shortly; or
-- (\*(c) may be obtained from (\*the Court that made the order) (\*\[*specify place*\]).
+- (\*(c) may be obtained from (\*the court that made the order) (\*\[*specify place*\]).
 
 This order is a temporary order.
 
-(\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. **If you wish to dispute this order, you must notify the Court as soon as possible.**)
+(\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. **If you wish to dispute this order, you must notify the court as soon as possible.**)
 
-(\*The Court has directed that a hearing be held in relation to this order. This hearing will take place whether or not you wish to appear. **If you wish to dispute any part of the order, you must notify the Court as soon as possible.**
+(\*The court has directed that a hearing be held in relation to this order. This hearing will take place whether or not you wish to appear. **If you wish to dispute any part of the order, you must notify the court as soon as possible.**
 
-If you do nothing, the Court may make a final order in your absence.)
+If you do nothing, the court may make a final order in your absence.)
 
 (\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required even if you do not wish to be heard. In that case, you will be notified of the hearing date.)
 
 (\*If this order is made while you and the applicant are living in the same dwellinghouse, this order will expire—
 
-- (a) on its discharge by the Court (although the order may still become final, or be substituted by a final order, as set out above); or
+- (a) on its discharge by the court (although the order may still become final, or be substituted by a final order, as set out above); or
 - (b) on the discharge of a temporary protection order made in conjunction with this order; or
 - (c) if no protection order has been made, and this order is not sooner discharged, 7 days after this order is made.)
 
 ###### Discharge of this order
 
-You (or any other party) can apply to the Court at any time to discharge this order and revest the tenancy. The Court cannot vary the terms and conditions of the tenancy itself.
+You (or any other party) can apply to the court at any time to discharge this order and revest the tenancy. The court cannot vary the terms and conditions of the tenancy itself.
 
 ###### Consequences of breach of this order
 
-If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the Police to remove you from the property.
+If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove you from the property.
 
 If you stay or go on to the property in breach of this order, you may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
 
@@ -3639,7 +3749,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for applicant
 
@@ -3653,23 +3763,23 @@ This order is a temporary order.
 
 The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.)
 
-(\*The Court has directed that a hearing be held in relation to this order. You are entitled to appear or be represented at the hearing to present your case to satisfy the Court that the order should be made final.)
+(\*The court has directed that a hearing be held in relation to this order. You are entitled to appear or be represented at the hearing to present your case to satisfy the court that the order should be made final.)
 
 (\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required, even if the respondent does not wish to be heard. In that case, you will be notified of the hearing date.)
 
 (\*If this order is made while you and the respondent are living in the same dwellinghouse, this order will expire—
 
-- (a) on its discharge by the Court (although the order may still become final, or be substituted by a final order, as set out above); or
+- (a) on its discharge by the court (although the order may still become final, or be substituted by a final order, as set out above); or
 - (b) on the discharge of a temporary protection order made in conjunction with this order; or
 - (c) if no protection order has been made, and this order is not sooner discharged, 7 days after this order is made.)
 
 ###### Discharge of this order
 
-You (or any other party) can apply to the Court at any time to discharge this order and revest the tenancy. The Court cannot vary the terms and conditions of the tenancy itself.
+You (or any other party) can apply to the court at any time to discharge this order and revest the tenancy. The court cannot vary the terms and conditions of the tenancy itself.
 
 ###### Consequences of breach of this order
 
-If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the Police to remove the respondent from the property.
+If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove the respondent from the property.
 
 If the respondent stays or goes on to the property in breach of this order, the respondent may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
 
@@ -3683,7 +3793,13 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form DV 20: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM213744"></a>
 
@@ -3691,15 +3807,15 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [r 9](#DLM212919)
 
-Section 57, Domestic Violence Act 1995
+[Section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
-\*Upon application the Court makes a tenancy order against \[*full name*\], the respondent.
+\*Upon application the court makes a tenancy order against \[*full name*\], the respondent.
 
-\*Upon application without notice the Court made a temporary tenancy order against \[*full name*\], the respondent, on \[*date*\], which order is now final.
+\*Upon application without notice the court made a temporary tenancy order against \[*full name*\], the respondent, on \[*date*\], which order is now final.
 
-The Court orders—
+The court orders—
 
 - (a) that the tenancy of the dwellinghouse at \[*full address*\] is vested in \[*full name*\], the applicant, upon and subject to the terms and conditions of the tenancy in force on \[*date on which order is made*\]; and
 - (b) that the respondent ceases to be a tenant.
@@ -3710,7 +3826,7 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for respondent
 
@@ -3720,11 +3836,11 @@ This order is a final tenancy order that lasts indefinitely. The applicant becom
 
 ###### Discharge of this order
 
-You (or any other party) can apply to the Court at any time to discharge this order and revest the tenancy. The Court cannot vary the terms and conditions of the tenancy itself.
+You (or any other party) can apply to the court at any time to discharge this order and revest the tenancy. The court cannot vary the terms and conditions of the tenancy itself.
 
 ###### Consequences of breach of this order
 
-If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the Police to remove you from the property.
+If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove you from the property.
 
 If you stay or go on to the property in breach of this order, you may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
 
@@ -3744,11 +3860,11 @@ This order is a final tenancy order that lasts indefinitely. You become the tena
 
 ###### Discharge of this order
 
-You (or any other party) can apply to the Court at any time to discharge this order and revest the tenancy. The Court cannot vary the terms and conditions of the tenancy itself.
+You (or any other party) can apply to the court at any time to discharge this order and revest the tenancy. The court cannot vary the terms and conditions of the tenancy itself.
 
 ###### Consequences of breach of this order
 
-If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the Police to remove the respondent from the property.
+If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove the respondent from the property.
 
 If the respondent stays or goes on to the property in breach of this order, the respondent may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
 
@@ -3760,31 +3876,37 @@ If you need help, consult a lawyer or contact a District Court office immediatel
 
 The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Mondays to Fridays inclusive.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form DV 21: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
 <a id="DLM213748"></a>
 
 ### DV 22 Temporary ancillary furniture order
 
 [r 9](#DLM212919)
 
-Section 63, Domestic Violence Act 1995
+[Section 63,](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
 Having made—
 
 - (\*(a) an occupation order; or
-- (\*(b) atenancy order—
+- (\*(b) a tenancy order—
 
-on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the Court, upon application without notice, makes a temporary ancillary furniture order.
+on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the court, upon application without notice, makes a temporary ancillary furniture order.
 
-The Court orders that the applicant is entitled, to the exclusion of the respondent, to the possession of—
+The court orders that the applicant is entitled, to the exclusion of the respondent, to the possession of—
 
 - (\*(a) all of the furniture, household appliances, and household effects in the dwellinghouse to which the (\*occupation order) (\*tenancy order) relates, which is situated at \[*full address*\]; or
 - (\*(b) the following furniture, household appliances, and household effects in the dwellinghouse to which the (\*occupation order) (\*tenancy order) relates, which is situated at \[*full address*\]: \[*specify the items. It is not necessary to specify every item as long as the items to which the order relates are readily ascertainable from the terms of this order*\].
 
-\*The Court directs that this order continues in force for  \_\_\_\_  \[*specify duration if order made for specific period*\].
+\*The court directs that this order continues in force for  \_\_\_\_  \[*specify duration if order made for specific period*\].
 
-The Court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
+The court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
 
 Registrar:
 
@@ -3792,9 +3914,11 @@ Date:
 
 ###### \*Direction that hearing be held
 
-The Court directs that there be a hearing in relation to (\*the whole of this order) (\*the following parts of this order: \[*specify parts*\]).
+The court directs that there be a hearing in relation to (\*the whole of this order) (\*the following parts of this order: \[*specify parts*\]).
 
-I appoint \[*date*\] at  \_\_\_\_  a.m. (p.m.) at the District Court at  \_\_\_\_  for this hearing.
+###### Date of hearing
+
+I appoint \[*date*\] at  \_\_\_\_  am (pm) at the District Court at \[*place*\] for this hearing.
 
 Registrar:
 
@@ -3802,27 +3926,27 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for respondent
 
 ###### Effect of temporary ancillary furniture order
 
-The applicant has made an application to the Court, and this order has been made without notice first being given to you. A copy of the application and related papers—
+The applicant has made an application to the court, and this order has been made without notice first being given to you. A copy of the application and related papers—
 
 - (\*(a) accompany this order; or
 - (\*(b) will be served on you shortly; or
-- (\*(c) may be obtained from (\*the Court that made the order) (\*\[*specify place*\]).
+- (\*(c) may be obtained from (\*the court that made the order) (\*\[*specify place*\]).
 
 This order is a temporary order.
 
-(\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. **If you wish to dispute this order, you must notify the Court as soon as possible**.)
+(\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. **If you wish to dispute this order, you must notify the court as soon as possible**.)
 
-(\*The Court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
+(\*The court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
 
-This hearing will take place whether or not you wish to appear. I**f you wish to dispute any part of the order, you must notify the Court as soon as possible.**
+This hearing will take place whether or not you wish to appear. I**f you wish to dispute any part of the order, you must notify the court as soon as possible.**
 
-If you do nothing (\*the Court may make a final order in your absence) (\*the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing.))
+If you do nothing (\*the court may make a final order in your absence) (\*the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the court may confirm the other parts of the order at the hearing.))
 
 (\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required even if you do not wish to be heard. In that case, you will be notified of the hearing date.)
 
@@ -3830,28 +3954,28 @@ If you do nothing (\*the Court may make a final order in your absence) (\*the pa
 
 This order continues in force for—
 
-- (\*(a) six months from the date on which it is made; or
-- (\*(b) \[*as directed by the Court*\].
+- (\*(a) 6 months from the date on which it is made; or
+- (\*(b) \[*as directed by the court*\].
 
 This order expires if the (\*occupation order) (\*tenancy order) to which this order relates expires or is discharged.
 
 (\*If this order is made while you and the applicant are living in the same dwellinghouse, this order will expire—
 
-- (a) on its discharge by the Court (although the order may still become final, or be confirmed by the Court, as set out above); or
+- (a) on its discharge by the court (although the order may still become final, or be confirmed by the court, as set out above); or
 - (b) on the discharge of the (\*occupation order) (\*tenancy order) to which this order relates.)
 
 ###### Variation or discharge of this order
 
-You (or any other party) can apply to the Court at any time—
+You (or any other party) can apply to the court at any time—
 
-- (a) to extend or reduce any period specified by the Court as the period for which this order is to be in force; or
+- (a) to extend or reduce any period specified by the court as the period for which this order is to be in force; or
 - (b) to vary the furniture, household appliances, and household effects to which this order relates; or
-- (c) to vary or discharge any terms and conditions imposed by the Court; or
+- (c) to vary or discharge any terms and conditions imposed by the court; or
 - (d) to discharge this order.
 
-Consequences of breach of this order
+###### Consequences of breach of this order
 
-This order may be enforced as if it were an order of the Court for delivery of chattels made in the applicant's favour. The Court can make further orders to ensure compliance with this order.
+This order may be enforced as if it were an order of the court for delivery of chattels made in the applicant's favour. The court can make further orders to ensure compliance with this order.
 
 ###### Advice
 
@@ -3863,7 +3987,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for applicant
 
@@ -3877,9 +4001,9 @@ This order is a temporary order.
 
 The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.)
 
-(\*The Court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
+(\*The court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
 
-You are entitled to appear or be represented at the hearing to present your case to satisfy the Court that (\*the order should be made final) (\*the parts of the order in relation to which the hearing is required should be part of the final order. If the respondent does nothing, then (subject to action being taken by another person with an interest in the property) the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing.))
+You are entitled to appear or be represented at the hearing to present your case to satisfy the court that (\*the order should be made final) (\*the parts of the order in relation to which the hearing is required should be part of the final order. If the respondent does nothing, then (subject to action being taken by another person with an interest in the property) the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the court may confirm the other parts of the order at the hearing.))
 
 (\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required, even if the respondent does not wish to be heard. In that case, you will be notified of the hearing date.)
 
@@ -3887,28 +4011,28 @@ You are entitled to appear or be represented at the hearing to present your case
 
 This order continues in force for—
 
-- (\*(a) six months from the date on which it is made; or
-- (\*(b) \[*as directed by the Court*\].
+- (\*(a) 6 months from the date on which it is made; or
+- (\*(b) \[*as directed by the court*\].
 
 This order expires if the (\*occupation order) (\*tenancy order) to which this order relates expires or is discharged.
 
 (\*If this order is made while you and the respondent are living in the same dwellinghouse, this order will expire—
 
-- (a) on its discharge by the Court (although the order may still become final, or be confirmed by the Court, as set out above); or
+- (a) on its discharge by the court (although the order may still become final, or be confirmed by the court, as set out above); or
 - (b) on the discharge of the (\*occupation order) (\*tenancy order) to which this order relates.)
 
 ###### Variation or discharge of this order
 
-You (or any other party) can apply to the Court at any time—
+You (or any other party) can apply to the court at any time—
 
-- (a) to extend or reduce any period specified by the Court as the period for which this order is to be in force; or
+- (a) to extend or reduce any period specified by the court as the period for which this order is to be in force; or
 - (b) to vary the furniture, household appliances, and household effects to which this order relates; or
-- (c) to vary or discharge any terms and conditions imposed by the Court; or
+- (c) to vary or discharge any terms and conditions imposed by the court; or
 - (d) to discharge this order.
 
 ###### Consequences of breach of this order
 
-This order may be enforced as if it were an order of the Court for delivery of chattels made in your favour. The Court can make further orders to ensure compliance with this order.
+This order may be enforced as if it were an order of the court for delivery of chattels made in your favour. The court can make further orders to ensure compliance with this order.
 
 ###### Advice
 
@@ -3920,7 +4044,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 <a id="DLM213754"></a>
 
@@ -3928,7 +4052,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [r 9](#DLM212919)
 
-Section 63, Domestic Violence Act 1995
+[Section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
@@ -3937,18 +4061,18 @@ Section 63, Domestic Violence Act 1995
 - (\*(a) an occupation order; or
 - (\*(b) a tenancy order—
 
-on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the Court upon application makes an ancillary furniture order.
+on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the court upon application makes an ancillary furniture order.
 
-\*Upon application without notice the Court made a temporary ancillary furniture order in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, on \[*date*\], which order is now final (\*in whole) (\*in part) (\*with modifications) (\*without modification).
+\*Upon application without notice the court made a temporary ancillary furniture order in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, on \[*date*\], which order is now final (\*in whole) (\*in part) (\*with modifications) (\*without modification).
 
-The Court orders that the applicant is entitled, to the exclusion of the respondent, to the possession of—
+The court orders that the applicant is entitled, to the exclusion of the respondent, to the possession of—
 
 - (\*(a) all of the furniture, household appliances, and household effects in (\*the dwellinghouse to which the (\*occupation order) (\*tenancy order) relates, which is situated at \[*full address*\]) (\*the dwellinghouse situated at \[*full address*\]); or
 - (\*(b) the following furniture, household appliances, and household effects in (\*the dwellinghouse to which the (\*occupation order) (\*tenancy order) relates, which is situated at \[*full address*\]) (\*the dwellinghouse situated at \[*full address*\]): \[*specify the items. It is not necessary to specify every item as long as the items to which the order relates are readily ascertainable from the terms of this order*\].
 
-\*The Court directs that this order continues in force for  \_\_\_\_  \[*specify duration if order made for specific period*\].
+\*The court directs that this order continues in force for:  \_\_\_\_  \[*specify duration if order made for specific period*\].
 
-\*The Court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
+\*The court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
 
 Registrar:
 
@@ -3956,35 +4080,35 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for respondent
 
 ###### Effect of ancillary furniture order
 
-This is a final order that gives the applicant possession of the furniture household appliances, and household effects to which it relates. While this order remains in force, you are not entitled to possession of these items.
+This is a final order that gives the applicant possession of the furniture, household appliances, and household effects to which it relates. While this order remains in force, you are not entitled to possession of these items.
 
 ###### Duration of order
 
 This order continues in force for—
 
-- (\*(a) six months from the date on which it is made; or
-- (\*(b) \[*as directed by the Court*\].
+- (\*(a) 6 months from the date on which it is made; or
+- (\*(b) \[*as directed by the court*\].
 
 This order expires if the (\*occupation order) (\*tenancy order) to which this order relates expires or is discharged.
 
 ###### Variation or discharge of this order
 
-You (or any other party) can apply to the Court at any time—
+You (or any other party) can apply to the court at any time—
 
-- (a) to extend or reduce any period specified by the Court as the period for which this order is to be in force; or
+- (a) to extend or reduce any period specified by the court as the period for which this order is to be in force; or
 - (b) to vary the furniture, household appliances, and household effects to which this order relates; or
-- (c) to vary or discharge any terms and conditions imposed by the Court; or
+- (c) to vary or discharge any terms and conditions imposed by the court; or
 - (d) to discharge this order.
 
 ###### Consequences of breach of this order
 
-This order may be enforced as if it were an order of the Court for delivery of chattels made in the applicant's favour. The Court can make further orders to ensure compliance with this order.
+This order may be enforced as if it were an order of the court for delivery of chattels made in the applicant's favour. The court can make further orders to ensure compliance with this order.
 
 ###### Advice
 
@@ -3996,7 +4120,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for applicant
 
@@ -4008,23 +4132,23 @@ This is a final order that gives you possession of the furniture, household appl
 
 This order continues in force for—
 
-- (\*(a) six months from the date on which it is made; or
-- (\*(b) \[*as directed by the Court*\].
+- (\*(a) 6 months from the date on which it is made; or
+- (\*(b) \[*as directed by the court*\].
 
 This order expires if the (\*occupation order) (\*tenancy order) to which this order relates expires or is discharged.
 
 ###### Variation or discharge of this order
 
-You (or any other party) can apply to the Court at any time—
+You (or any other party) can apply to the court at any time—
 
-- (a) to extend or reduce any period specified by the Court as the period for which this order is to be in force; or
+- (a) to extend or reduce any period specified by the court as the period for which this order is to be in force; or
 - (b) to vary the furniture, household appliances, and household effects to which this order relates; or
-- (c) to vary or discharge any terms and conditions imposed by the Court; or
+- (c) to vary or discharge any terms and conditions imposed by the court; or
 - (d) to discharge this order.
 
 ###### Consequences of breach of this order
 
-This order may be enforced as if it were an order of the Court for delivery of chattels made in your favour. The Court can make further orders to ensure compliance with this order.
+This order may be enforced as if it were an order of the court for delivery of chattels made in your favour. The court can make further orders to ensure compliance with this order.
 
 ###### Advice
 
@@ -4036,7 +4160,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 <a id="DLM213758"></a>
 
@@ -4044,20 +4168,20 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [r 9](#DLM212919)
 
-Section 67, Domestic Violence Act 1995
+[Section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
-Having made a protection order on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the Court, upon application without notice, makes a temporary furniture order.
+Having made a protection order on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the court, upon application without notice, makes a temporary furniture order.
 
-The Court orders that the applicant is entitled, to the exclusion of the respondent, to the possession of—
+The court orders that the applicant is entitled, to the exclusion of the respondent, to the possession of—
 
 - (\*(a) all of the furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]; or
 - (\*(b) the following furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]: \[*specify the items. It is not necessary to specify every item as long as the items to which the order relates are readily ascertainable from the terms of this order*\].
 
-\*The Court directs that this order continues in force for  \_\_\_\_  \[*specify duration if order made for specific period*\].
+\*The court directs that this order continues in force for  \_\_\_\_  \[*specify duration if order made for specific period*\].
 
-\*The Court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
+\*The court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
 
 Registrar:
 
@@ -4065,11 +4189,11 @@ Date:
 
 ###### \*Direction that hearing be held
 
-The Court directs that there be a hearing in relation to (\*the whole of this order) (\*the following parts of this order: \[*specify parts*\]).
+The court directs that there be a hearing in relation to (\*the whole of this order) (\*the following parts of this order: \[*specify parts*\]).
 
 ###### Date of hearing
 
-I appoint \[*date*\] at  \_\_\_\_  a.m. (p.m.) at the District Court at  \_\_\_\_  for this hearing.
+I appoint \[*date*\] at  \_\_\_\_  am (pm) at the District Court at \[*place*\] for this hearing.
 
 Registrar:
 
@@ -4077,27 +4201,27 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for respondent
 
 ###### Effect of temporary furniture order
 
-The applicant has made an application to the Court, and this order has been made without notice first being given to you. A copy of the application and related papers—
+The applicant has made an application to the court, and this order has been made without notice first being given to you. A copy of the application and related papers—
 
 - (\*(a) accompany this order; or
 - (\*(b) will be served on you shortly; or
-- (\*(c) may be obtained from (\*the Court that made the order) (\*\[*specify place*\]).
+- (\*(c) may be obtained from (\*the court that made the order) (\*\[*specify place*\]).
 
 This order is a temporary order.
 
-(\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. **If you wish to dispute this order, you must notify the Court as soon as possible**.)
+(\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. **If you wish to dispute this order, you must notify the court as soon as possible**.)
 
-(\*The Court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
+(\*The court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
 
-This hearing will take place whether or not you wish to appear. **If you wish to dispute any part of the order, you must notify the Court as soon as possible**.
+This hearing will take place whether or not you wish to appear. **If you wish to dispute any part of the order, you must notify the court as soon as possible**.
 
-If you do nothing (\*the Court may make a final order in your absence) (\*the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing.))
+If you do nothing (\*the court may make a final order in your absence) (\*the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the court may confirm the other parts of the order at the hearing.))
 
 (\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required even if you do not wish to be heard. In that case, you will be notified of the hearing date.)
 
@@ -4105,28 +4229,28 @@ If you do nothing (\*the Court may make a final order in your absence) (\*the pa
 
 This order continues in force for—
 
-- (\*(a) six months from the date on which it is made; or
-- (\*(b) \[*as directed by the Court*\].
+- (\*(a) 6 months from the date on which it is made; or
+- (\*(b) \[*as directed by the court*\].
 
 This order expires if the protection order to which this order relates expires or is discharged.
 
 (\*If this order is made while you and the applicant are living in the same dwellinghouse, this order will expire—
 
-- (a) on its discharge by the Court (although the order may still become final, or be confirmed by the Court, as set out above); or
+- (a) on its discharge by the court (although the order may still become final, or be confirmed by the court, as set out above); or
 - (b) on the discharge of the protection order to which this order relates.)
 
 ###### Variation or discharge of this order
 
-You (or any other party) can apply to the Court at any time—
+You (or any other party) can apply to the court at any time—
 
-- (a) to extend or reduce any period specified by the Court as the period for which this order is to be in force; or
+- (a) to extend or reduce any period specified by the court as the period for which this order is to be in force; or
 - (b) to vary the furniture, household appliances, and household effects to which this order relates; or
-- (c) to vary or discharge any terms and conditions imposed by the Court; or
+- (c) to vary or discharge any terms and conditions imposed by the court; or
 - (d) to discharge this order.
 
 ###### Consequences of breach of this order
 
-This order may be enforced as if it were an order of the Court for delivery of chattels made in the applicant's favour. The Court can make further orders to ensure compliance with this order.
+This order may be enforced as if it were an order of the court for delivery of chattels made in the applicant's favour. The court can make further orders to ensure compliance with this order.
 
 ###### Advice
 
@@ -4138,7 +4262,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for applicant
 
@@ -4152,9 +4276,9 @@ This order is a temporary order.
 
 The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.)
 
-(\*The Court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
+(\*The court has directed that a hearing be held in relation to (\*the whole of this order) (\*specified parts of this order).
 
-You are entitled to appear or be represented at the hearing to present your case to satisfy the Court that (\*the order should be made final) (\*the parts of the order in relation to which the hearing is required should be part of the final order. If the respondent does nothing, then (subject to action being taken by another person with an interest in the property) the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing.))
+You are entitled to appear or be represented at the hearing to present your case to satisfy the court that (\*the order should be made final) (\*the parts of the order in relation to which the hearing is required should be part of the final order. If the respondent does nothing, then (subject to action being taken by another person with an interest in the property) the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the court may confirm the other parts of the order at the hearing.))
 
 (\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required, even if the respondent does not wish to be heard. In that case, you will be notified of the hearing date.)
 
@@ -4162,28 +4286,28 @@ You are entitled to appear or be represented at the hearing to present your case
 
 This order continues in force for—
 
-- (\*(a) six months from the date on which it is made; or
-- (\*(b) \[*as directed by the Court*\].
+- (\*(a) 6 months from the date on which it is made; or
+- (\*(b) \[*as directed by the court*\].
 
 This order expires if the protection order to which this order relates expires or is discharged.
 
 (\*If this order is made while you and the respondent are living in the same dwellinghouse, this order will expire—
 
-- (a) on its discharge by the Court (although the order may still become final, or be confirmed by the Court, as set out above); or
+- (a) on its discharge by the court (although the order may still become final, or be confirmed by the court, as set out above); or
 - (b) on the discharge of the protection order to which this order relates.)
 
 ###### Variation or discharge of this order
 
-You (or any other party) can apply to the Court at any time—
+You (or any other party) can apply to the court at any time—
 
-- (a) to extend or reduce any period specified by the Court as the period for which this order is to be in force; or
+- (a) to extend or reduce any period specified by the court as the period for which this order is to be in force; or
 - (b) to vary the furniture, household appliances, and household effects to which this order relates; or
-- (c) to vary or discharge any terms and conditions imposed by the Court; or
+- (c) to vary or discharge any terms and conditions imposed by the court; or
 - (d) to discharge this order.
 
 ###### Consequences of breach of this order
 
-This order may be enforced as if it were an order of the Court for delivery of chattels made in your favour. The Court can make further orders to ensure compliance with this order.
+This order may be enforced as if it were an order of the court for delivery of chattels made in your favour. The court can make further orders to ensure compliance with this order.
 
 ###### Advice
 
@@ -4195,7 +4319,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 <a id="DLM213764"></a>
 
@@ -4203,22 +4327,22 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [r 9](#DLM212919)
 
-Section 67, Domestic Violence Act 1995
+[Section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
-\*Having made a protection order on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the Court upon application makes a furniture order.
+\*Having made a protection order on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the court upon application makes a furniture order.
 
-\*Upon application without notice the Court made a temporary furniture order in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, on \[*date*\], which order is now final (\*in whole) (\*in part) (\*with modifications) (\*without modification).
+\*Upon application without notice the court made a temporary furniture order in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, on \[*date*\], which order is now final (\*in whole) (\*in part) (\*with modifications) (\*without modification).
 
-The Court orders that the applicant is entitled, to the exclusion of the respondent, to the possession of—
+The court orders that the applicant is entitled, to the exclusion of the respondent, to the possession of—
 
 - (a) all of the furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]); or
 - (b) the following furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]: \[*specify the items. It is not necessary to specify every item as long as the items to which the order relates are readily ascertainable from the terms of this order*\].
 
-\*The Court directs that this order continues in force for  \_\_\_\_  \[*specify duration if order made for specific period*\].
+\*The court directs that this order continues in force for  \_\_\_\_  \[*specify duration if order made for specific period*\].
 
-\*The Court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
+\*The court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
 
 Registrar:
 
@@ -4226,35 +4350,35 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for respondent
 
 ###### Effect of furniture order
 
-This is a final order that gives the applicant possession of the furniture household appliances, and household effects to which it relates. While this order remains in force, you are not entitled to possession of these items.
+This is a final order that gives the applicant possession of the furniture, household appliances, and household effects to which it relates. While this order remains in force, you are not entitled to possession of these items.
 
 ###### Duration of order
 
 This order continues in force for—
 
-- (a) six months from the date on which it is made; or
-- (b) \[*as directed by the Court*\].
+- (a) 6 months from the date on which it is made; or
+- (b) \[*as directed by the court*\].
 
 This order expires if the protection order to which this order relates expires or is discharged.
 
 ###### Variation or discharge of this order
 
-You (or any other party) can apply to the Court at any time—
+You (or any other party) can apply to the court at any time—
 
-- (a) to extend or reduce any period specified by the Court as the period for which this order is to be in force; or
+- (a) to extend or reduce any period specified by the court as the period for which this order is to be in force; or
 - (b) to vary the furniture, household appliances, and household effects to which this order relates; or
-- (c) to vary or discharge any terms and conditions imposed by the Court; or
+- (c) to vary or discharge any terms and conditions imposed by the court; or
 - (d) to discharge this order.
 
 ###### Consequences of breach of this order
 
-This order may be enforced as if it were an order of the Court for delivery of chattels made in your favour. The Court can make further orders to ensure compliance with this order.
+This order may be enforced as if it were an order of the court for delivery of chattels made in the applicant's favour. The court can make further orders to ensure compliance with this order.
 
 ###### Advice
 
@@ -4266,7 +4390,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for applicant
 
@@ -4278,23 +4402,23 @@ This is a final order that gives you possession of the furniture, household appl
 
 This order continues in force for—
 
-- (\*(a) six months from the date on which it is made; or
-- (\*(b) \[*as directed by the Court*\].
+- (\*(a) 6 months from the date on which it is made; or
+- (\*(b) \[*as directed by the court*\].
 
 This order expires if the protection order to which this order relates expires or is discharged.
 
 ###### Variation or discharge of this order
 
-You (or any other party) can apply to the Court at any time—
+You (or any other party) can apply to the court at any time—
 
-- (a) to extend or reduce any period specified by the Court as the period for which this order is to be in force; or
+- (a) to extend or reduce any period specified by the court as the period for which this order is to be in force; or
 - (b) to vary the furniture, household appliances, and household effects to which this order relates; or
-- (c) to vary or discharge any terms and conditions imposed by the Court; or
+- (c) to vary or discharge any terms and conditions imposed by the court; or
 - (d) to discharge this order.
 
 ###### Consequences of breach of this order
 
-This order may be enforced as if it were an order of the Court for delivery of chattels made in your favour. The Court can make further orders to ensure compliance with this order.
+This order may be enforced as if it were an order of the court for delivery of chattels made in your favour. The court can make further orders to ensure compliance with this order.
 
 ###### Advice
 
@@ -4306,7 +4430,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 <a id="DLM213768"></a>
 
@@ -4314,7 +4438,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [r 83(1)](#DLM213428)
 
-Section 36, Domestic Violence Act 1995
+[Section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
@@ -4327,15 +4451,15 @@ I request—
 
 ###### Statement in support
 
-I say: \[*set out sufficient information to inform the Court of the reasons for seeking the discharge or variation*\].
+I say: \[*set out sufficient information to inform the court of the reasons for seeking the discharge or variation*\].
 
 I wish to be heard at a hearing.
 
-###### or
+***or***
 
 I do not wish to be heard at a hearing.
 
-*Include any other relevant information that may assist the Court.*
+*Include any other relevant information that may assist the court.*
 
 Signature of objector:
 
@@ -4345,17 +4469,19 @@ Date:
 
 District Court
 
+\[*Place*\]
+
 and
 
-To the applicant
+**To** the applicant
 
-This objection is filed by  \_\_\_\_  whose address for service is at  \_\_\_\_
+This objection is filed by  \_\_\_\_  whose address for service is at \[*address*\].
 
 ###### \*Date of hearing
 
 *The Registrar is to complete the following appointment for hearing if an appearance is necessary or required.*
 
-I appoint \[*date*\] at  \_\_\_\_  a.m. (p.m.) at the District Court at  \_\_\_\_  for this hearing of this objection.
+I appoint \[*date*\] at  \_\_\_\_  am (pm) at the District Court at \[*place*\] for this hearing of this objection.
 
 Registrar:
 
@@ -4363,7 +4489,7 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Notes
 
@@ -4381,11 +4507,11 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [r 85](#DLM213430)
 
-Section 37, Domestic Violence Act 1995
+[Section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
-###### (General heading—Form D.V. 1)
+###### (General heading—Form DV 1)
 
-After considering the objection of \[*full name*\], (\*the respondent) (\*the associated respondent) under the temporary protection order made on \[*date*\] in favour of \[*full name*\], the applicant, against (\*the objector) (\*\[*full name of respondent if objection made by associated respondent*\], the respondent), that the objector attend a programme, the Court—
+After considering the objection of \[*full name*\], (\*the respondent) (\*the associated respondent) under the temporary protection order made on \[*date*\] in favour of \[*full name*\], the applicant, against (\*the objector) (\*\[*full name of respondent if objection made by associated respondent*\], the respondent), that the objector attend a programme, the court—
 
 - (\*(a) confirms the direction. The terms of the direction are as follows: \[*set out terms of the direction confirmed*\]; or
 - (\*(b) confirms the direction but varies the terms of the direction as follows: \[*set out terms of the variation*\]. The terms of the direction, as varied, are as follows: \[*set out terms of the direction, as varied*\]; or
@@ -4397,7 +4523,7 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 ###### Important information for respondent or associated respondent where direction confirmed or varied
 
@@ -4415,7 +4541,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 <a id="DLM213773"></a>
 
@@ -4423,7 +4549,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [r 86](#DLM213431)
 
-Section 41, Domestic Violence Act 1995
+[Section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
@@ -4431,9 +4557,11 @@ Section 41, Domestic Violence Act 1995
 
 District Court
 
-This request relates to the protection order made on \[*date*\] in favour of \[full name\], the applicant, against \[*full name*\], the respondent (\*and \[*full name*\], the associated respondent).
+\[*Place*\]
 
-The Court has directed that (\*the respondent) (\*the associated respondent) attend a programme.
+This request relates to the protection order made on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent (\*and \[*full name*\], the associated respondent).
+
+The court has directed that (\*the respondent) (\*the associated respondent) attend a programme.
 
 I, \[*name of programme provider*\], the provider of that programme, request that the direction be varied by substituting a different programme. \[*Set out any recommendation as to the alternative programme*.\]
 
@@ -4443,7 +4571,7 @@ I, \[*name of programme provider*\], the provider of that programme, request tha
 
 ###### Statement in support
 
-I say: \[*set out sufficient information to inform the Court of the facts relied on in support of the request, including grounds for the belief that the programme is inappropriate or, where applicable, details of the failure to participate*\].
+I say: \[*set out sufficient information to inform the court of the facts relied on in support of the request, including grounds for the belief that the programme is inappropriate or, where applicable, details of the failure to participate*\].
 
 Signature of programme provider:
 
@@ -4451,7 +4579,7 @@ Date:
 
 |  |
 | --- |
-| \**Delete or omit if inapplicable* |
+| \*Delete or omit if inapplicable. |
 
 <a id="DLM213775"></a>
 
@@ -4459,7 +4587,7 @@ Date:
 
 [r 92](#DLM213440)
 
-Section 97, Domestic Violence Act 1995
+[Section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
@@ -4467,15 +4595,17 @@ To \[*name of respondent*\]
 
 \[*Address*\]
 
-I have today registered in this Court an order made on the application of \[*full name of applicant*\] at \[*place where foreign order made*\] on \[*date*\].
+I have today registered in this court an order made on the application of \[*full name of applicant*\] at \[*place where foreign order made*\] on \[*date*\].
 
-Now that this order has been registered in New Zealand, it will be treated like a protection order made by a Court here. A copy of a New Zealand protection order is attached to this notice. While you are in New Zealand, you must comply with the conditions set out in that order.
+The order protects the following people: \[*full names of protected persons*\].
+
+Now that this order has been registered in New Zealand, it will be treated like a protection order made by a court here. A copy of a New Zealand protection order is attached to this notice. While you are in New Zealand, you must comply with the conditions set out in that order.
 
 Registrar:
 
 Date:
 
-###### Copy of New Zealand protection order to be attached, including Important Information for Respondent.
+###### Copy of New Zealand protection order to be attached, including Important information for respondent.
 
 ###### Notes
 
@@ -4493,17 +4623,9 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [r 7](#DLM212915)
 
-[Rules 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [30-32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [103](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [113](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [126](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [130-132](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [151-167](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [208](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [210](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [214](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [219](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [228](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [236](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [239](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [251-253](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [255-257](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [260](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [261](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [263](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [266-272](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [332](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [426-430](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [439-451](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [483](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [496(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [531](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [610](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), and [631-648](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
+[Rules 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [30–32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [103](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [113](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [126](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [130–132](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [151–167](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [208](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [210](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [214](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [219](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [228](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [236](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [239](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [251–253](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [255–257](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [260](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [261](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [263](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [266–272](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [332](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [426–430](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [439–451](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [483](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [496(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [531](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [610](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), and [631–648](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
 
 Marie Shroff,<br>Clerk of the Executive Council.
-
-<a id="DLM213779"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 July 1996, prescribe the procedure to be followed in respect of proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -4513,14 +4635,59 @@ Date of notification in *Gazette*: 13 June 1996.
 
 ### 1 General
 
-This is an eprint of the Domestic Violence Rules 1996. It incorporates all the amendments to the rules as at 3 August 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Domestic Violence Rules 1996. The reprint incorporates all the amendments to the rules as at 28 October 2009, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-[Domestic Violence Amendment Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/189-domestic-violence-amendment-rules-2009.md)(SR 2009/189)
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Domestic Violence Amendment Act 2009 (2009 No 43): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md)
+
+[Domestic Violence Amendment Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/189-domestic-violence-amendment-rules-2009.md) (SR 2009/189)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii), (v)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004)
+
+Corrections Act 2004 (2004 No 50): [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137)
+
+[Domestic Violence Amendment Rules (No 2) 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/260-domestic-violence-amendment-rules-no-2-2002.md) (SR 2002/260)
+
+[Domestic Violence Amendment Rules 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/185-domestic-violence-amendment-rules-2002.md) (SR 2002/185)
+
+[Domestic Violence Amendment Rules 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/10-domestic-violence-amendment-rules-1997.md) (SR 1997/10)
