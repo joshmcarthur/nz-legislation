@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2009-08-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2009-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 August 2009
+**Version as at:** 28 October 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -444,7 +444,7 @@ For the purposes of these rules, proceedings are commenced when a person makes a
 (1) An application is made by filing the following documents:
 
 - (a) the application form (set out in [Schedules 2 to 9](#DLM150820)) for the particular order or declaration sought or, if there is no application form for that order or declaration, the general application form (set out in [Schedule 1](#DLM150160)), which form must, if practicable, list the names and addresses of the persons on whom the application is required or intended to be served (*see* [rule 36](#DLM144700)):
-- (b) an information sheet (which contains particulars about the parties) on yellow paper and in [form G 7](#DLM150174) (set out in Schedule 1) or (as the case requires) in [form CYPF 4](#DLM151269) (in Schedule 4) or in [form PPPR 14](#DLM153064) (in Schedule 9):
+- (b) an information sheet (which contains particulars about the parties) on yellow paper and in [form G 7](#DLM150160) (set out in Schedule 1) or (as the case requires) in [form CYPF 4](#DLM151262) (in Schedule 4) or in [form PPPR 14](#DLM152589) (in Schedule 9):
 - (c) any affidavit required or permitted by special rules in [Part 5](#DLM147518) to be filed with the documents to be filed to make the application (*see* [rule 21](#DLM144175)):
 - (d) any other documents required or permitted by a family law Act or these rules to be filed with the documents to be filed to make the application (for examples, *see* [rule 22](#DLM144178)):
 - (e) if the applicant is acting in a representative capacity, a statement setting out the capacity in which the applicant is acting, as required by [rule 94](#DLM144790):
@@ -578,7 +578,7 @@ An application must be made on notice unless [rule 24(1)](#DLM144181) or [(2)](#
 
 Every document or form to be filed must comply with applicable requirements stated or referred to in [rules 63 to 74](#DLM144750) (shape, etc, of documents to be filed), for example,—
 
-- (a) if the document is not a document referred to in [rule 72(4)](#DLM144760), it must have a front page in [form G 1](#DLM150161) (in Schedule 1) stating an address for service; and
+- (a) if the document is not a document referred to in [rule 72(4)](#DLM144760), it must have a front page in [form G 1](#DLM150160) (in Schedule 1) stating an address for service; and
 - (b) if the document is the first document filed by, or on behalf of, a party, it must have on that front page the memorandum required by [rule 82](#DLM144775) (memorandum to be on front page with first document filed).
 
 ### Where applications to be made
@@ -684,7 +684,7 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 - (a) an affidavit filed with an application under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
 - (b) a document filed to make an application for a separation order, under [section 21](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40245) of the Family Proceedings Act 1980:
-- (c) an affidavit in [form FP 14](#DLM152200) to accompany a joint application for an order dissolving a marriage or civil union, under [section 39](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40403) of the Family Proceedings Act 1980.
+- (c) an affidavit in [form FP 14](#DLM151819) to accompany a joint application for an order dissolving a marriage or civil union, under [section 39](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40403) of the Family Proceedings Act 1980.
 
 (5) A Judge may, on his or her own initiative or on an interlocutory application for the purpose, order that a copy of an affidavit issued for service under subclause (2)(c)—
 
@@ -799,8 +799,8 @@ If an application is made under 1 of the following family law Acts, [rule 36](#D
 
 A person served under [rule 35](#DLM144199) with an application may, if permitted to do so by the family law Act under which the proceedings are brought or by special rules in [Part 5](#DLM147518) that apply to them, file in Court and serve on every other party to the proceedings—
 
-- (a) a notice of defence to the application in [form G 12](#DLM150196):
-- (b) a notice of intention to appear and be heard in relation to the application in [form G 13](#DLM150198).
+- (a) a notice of defence to the application in [form G 12](#DLM150160):
+- (b) a notice of intention to appear and be heard in relation to the application in [form G 13](#DLM150160).
 
 <a id="DLM144708"></a>
 
@@ -970,7 +970,7 @@ The following rules apply in respect of affidavits:
 
 #### 50 Witness summons
 
-(1) A party to proceedings may ask a Registrar to issue a witness summons in [form G 18](#DLM150811) for a person if the party wants the person to attend any hearing of the application and—
+(1) A party to proceedings may ask a Registrar to issue a witness summons in [form G 18](#DLM150160) for a person if the party wants the person to attend any hearing of the application and—
 
 - (a) give oral evidence in accordance with a Judge's direction under [rule 48](#DLM144725):
 - (b) produce any document relating to a matter in question in the proceedings in the person's possession or power.
@@ -1284,7 +1284,7 @@ SR 1992/109 [r 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) A document (other than a document specified in subclause (4)) to be filed by a party to proceedings must have a front page—
 
 - (a) in the form prescribed for those particular proceedings, as set out in [Schedules 2 to 9](#DLM150820); or
-- (b) if no form is prescribed for those particular proceedings, in [form G 1](#DLM150161) (as set out in Schedule 1).
+- (b) if no form is prescribed for those particular proceedings, in [form G 1](#DLM150160) (as set out in Schedule 1).
 
 (2) If 1 or more of the parties to the proceedings resides in a country other than New Zealand, the words “New Zealand” must appear on the front page after the location of the Court where the proceedings have been filed.
 
@@ -1293,11 +1293,11 @@ SR 1992/109 [r 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (4) The following documents need not have a front page:
 
 - (a) a document tendered in evidence, a certificate, or a report:
-- (b) [form G 7](#DLM150174) (information sheet to accompany certain applications (including certain applications made without notice)):
-- (c) [form CYPF 4](#DLM151269) (information sheet to accompany applications under [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)):
-- (d) form [DV 6](#DLM151523) (information for police if application made for protection order):
-- (e) form [FP 1](#DLM151823) (request for counselling in respect of marriage, civil union, or de facto relationship):
-- (f) form [PPPR 14](#DLM153064) (information sheet to accompany applications under [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)).
+- (b) [form G 7](#DLM150160) (information sheet to accompany certain applications (including certain applications made without notice)):
+- (c) [form CYPF 4](#DLM151262) (information sheet to accompany applications under [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)):
+- (d) [form DV 6](#DLM151500) (information for police if application made for protection order):
+- (e) [form FP 1](#DLM151819) (request for counselling in respect of marriage, civil union, or de facto relationship):
+- (f) form [PPPR 14](#DLM152589) (information sheet to accompany applications under [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)).
 
 (5) This rule is subject to directions of the Court to the contrary (for example, a direction that the address of an applicant or respondent be omitted).
 
@@ -1316,7 +1316,7 @@ SR 1981/261 [r 13](../1981/261-family-proceedings-rules-1981.md#DLM76046)
 (1) A document (other than a document specified in subclause (4)) to be issued by a Court or Registrar must have a heading—
 
 - (a) in the form prescribed for those particular proceedings, as set out in [Schedules 2 to 9](#DLM150820); or
-- (b) if no form is prescribed for those particular proceedings, in [form G 2](#DLM150163) (as set out in Schedule 1).
+- (b) if no form is prescribed for those particular proceedings, in [form G 2](#DLM150160) (as set out in Schedule 1).
 
 (2) If 1 or more of the parties to the proceedings resides in a country other than New Zealand, the words “New Zealand” must appear on the heading after the location of the Court where the proceedings have been filed.
 
@@ -1327,8 +1327,8 @@ SR 1981/261 [r 13](../1981/261-family-proceedings-rules-1981.md#DLM76046)
 
 (4) The following documents need not have a heading:
 
-- (a) [form FP 2](#DLM151829) (notice to respondent of reference to counselling):
-- (b) [form FP 4](#DLM151844) (report of counsellor).
+- (a) [form FP 2](#DLM151819) (notice to respondent of reference to counselling):
+- (b) [form FP 4](#DLM151819) (report of counsellor).
 
 (5) This rule is subject to directions of the Court to the contrary.
 
@@ -1448,7 +1448,7 @@ SR 1992/109 [r 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 82 Memorandum to be on front page with first document filed
 
-(1) If a document is the first document filed by, or on behalf of, a party, in any particular proceedings or intended proceedings, there must, at the end of any front page required by [rule 72](#DLM144760) to be with the document, be a memorandum in [form G 4](#DLM150167) stating—
+(1) If a document is the first document filed by, or on behalf of, a party, in any particular proceedings or intended proceedings, there must, at the end of any front page required by [rule 72](#DLM144760) to be with the document, be a memorandum in [form G 4](#DLM150160) stating—
 
 - (a) that the document is filed by the party or the party's lawyer; and
 - (b) if the document is filed by the party's lawyer,—
@@ -1526,7 +1526,7 @@ SR 1992/109 [r 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (4) For the purposes of the proceedings, the change of representation takes effect on the filing of an affidavit proving compliance with subclause (1) and exhibiting and verifying a copy of the notice served.
 
-(5) [Form G 3](#DLM150165) may be used for a notice under this rule.
+(5) [Form G 3](#DLM150160) may be used for a notice under this rule.
 
 SR 1992/109 [r 44(1)-(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -1616,7 +1616,7 @@ SR 1992/109 [r 44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) by the proposed litigation guardian; or
 - (b) by the party or intended party to the proceedings.
 
-(2) The Court or a Registrar may appoint a person as a litigation guardian to a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 applies (that is, a person lacking capacity, and includes a person to whom that section applies by virtue of [section 22(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act) if an interlocutory application for the purpose has been made with or without notice, in [form DV 7](#DLM151527),—
+(2) The Court or a Registrar may appoint a person as a litigation guardian to a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 applies (that is, a person lacking capacity, and includes a person to whom that section applies by virtue of [section 22(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act) if an interlocutory application for the purpose has been made with or without notice, in [form DV 7](#DLM151500),—
 
 - (a) by the proposed guardian; or
 - (b) by a party to the proceedings; or
@@ -2142,7 +2142,7 @@ SR 1992/109 [r 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) A change of address for service may be combined with a notice under [rule 87(1)](#DLM144780). A notice of change of address for service need not be filed under subclause (1)(a) if an affidavit is filed under [rule 87(4)](#DLM144780).
 
-(3) [Form G 3](#DLM150165) may be used for giving a notice under this rule.
+(3) [Form G 3](#DLM150160) may be used for giving a notice under this rule.
 
 SR 1992/109 [r 44(5)-(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -2286,10 +2286,10 @@ SR 1992/109 [r 235](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (i) prompt service of the document cannot be effected; or
   - (ii) the document has come to the knowledge of the person to be served.
 
-(2) In response to the application, the Judge may, if satisfied of the matters specified in subclause (1)(a) to (c), make an order in [form G 9](#DLM150188) for substituted service either—
+(2) In response to the application, the Judge may, if satisfied of the matters specified in subclause (1)(a) to (c), make an order in [form G 9](#DLM150160) for substituted service either—
 
 - (a) dispensing altogether with the service required; or
-- (b) changing in any way the service required (for example, an order permitting the document to be brought to the attention of the person to be served by advertisement (for example, in [form G 10](#DLM150190)) or by some other means).
+- (b) changing in any way the service required (for example, an order permitting the document to be brought to the attention of the person to be served by advertisement (for example, in [form G 10](#DLM150160)) or by some other means).
 
 (3) In response to the application, the Registrar may, if satisfied of the matters specified in subclause (1)(a) to (c), make an order of the kind described in subclause (2)(b).
 
@@ -2309,7 +2309,7 @@ SR 1992/109 [r 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (1) Proof that a document has been served personally on a person may be given—
 
 - (a) by oral evidence given on oath before the Court; or
-- (b) by an affidavit of service in [form G 8](#DLM150186).
+- (b) by an affidavit of service in [form G 8](#DLM150160).
 
 (2) If the person on whom the document was served is personally known to the person who makes the affidavit of service, that affidavit must set out the circumstances that enable the deponent to state the deponent's personal knowledge of the person served.
 
@@ -2336,7 +2336,7 @@ SR 1981/261 [r 44(2)](../1981/261-family-proceedings-rules-1981.md#DLM76356), [(
 
 #### 128 Proof of substituted service effected by advertisement
 
-Proof that a document has been served (by substituted service) through publishing an advertisement in 1 or more newspapers may be given by an affidavit in [form G 11](#DLM150194) that—
+Proof that a document has been served (by substituted service) through publishing an advertisement in 1 or more newspapers may be given by an affidavit in [form G 11](#DLM150160) that—
 
 - (a) sets out the name of each newspaper in which the advertisement was published, and the respective dates of publication; and
 - (b) has attached to it, as exhibits, extracts taken from the 1 or more newspapers that include the advertisement.
@@ -2532,7 +2532,7 @@ SR 1992/109 [r 385](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 138 Notice to admit facts
 
-(1) A party who has made an application, or filed a notice of intention to appear or a notice of defence, may serve on another party to the proceedings a notice in [form G 14](#DLM150801) (notice to admit facts) requiring the party on whom the notice is served to admit the facts set out in the notice.
+(1) A party who has made an application, or filed a notice of intention to appear or a notice of defence, may serve on another party to the proceedings a notice in [form G 14](#DLM150160) (notice to admit facts) requiring the party on whom the notice is served to admit the facts set out in the notice.
 
 (2) An admission made in compliance with a notice under this rule—
 
@@ -2557,8 +2557,8 @@ SR 1992/109 [r 313](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (3) Whether or not a notice has been given under subclause (1), a Judge may, at any time, order a party to file and serve—
 
 - (a) a statement of any particulars that may be necessary to ensure that the Judge hearing the proceedings and the parties to the proceedings are fully and fairly informed of the matters relied on by the party who is the subject of the order:
-- (b) if the proceedings include an application for maintenance under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), an affidavit in [form FP 18](#DLM152227) (affidavit of financial means and their sources):
-- (c) if the proceedings are under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150), an affidavit in [form CS 28](#DLM151230) (affidavit of financial means and their sources).
+- (b) if the proceedings include an application for maintenance under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), an affidavit in [form FP 18](#DLM151819) (affidavit of financial means and their sources):
+- (c) if the proceedings are under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150), an affidavit in [form CS 28](#DLM150850) (affidavit of financial means and their sources).
 
 (4) If the applicant in the proceedings fails to comply with a notice given under subclause (1) or an order made under subclause (3), the Court may order that the proceedings—
 
@@ -2612,12 +2612,12 @@ SR 1992/58 [r 38](../1992/58-child-support-rules-1992.md#DLM153266)
 
 (3) An order for discovery—
 
-- (a) must be in [form G 15](#DLM150803) (order for discovery of documents); and
+- (a) must be in [form G 15](#DLM150160) (order for discovery of documents); and
 - (b) must be served by the applicant on the party to whom it is issued.
 
 (4) A party against whom an order for discovery has been issued must, within 10 working days after the service of the order or any further time the Court may allow on an interlocutory application for the purpose,—
 
-- (a) file an affidavit of documents in [form G 16](#DLM150805) (affidavit of documents); and
+- (a) file an affidavit of documents in [form G 16](#DLM150160) (affidavit of documents); and
 - (b) serve a copy of the affidavit of documents on every other party to the proceeding who has filed an address for service.
 
 (5) If the proceedings are under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150), nothing in this rule limits the application of the secrecy provisions of that Act or the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342).
@@ -2630,7 +2630,7 @@ SR 1992/58 [r 39](../1992/58-child-support-rules-1992.md#DLM153267)
 
 (1) Unless the Court orders otherwise, an affidavit of documents must—
 
-- (a) be in [form G 16](#DLM150805) (affidavit of documents):
+- (a) be in [form G 16](#DLM150160) (affidavit of documents):
 - (b) list, in a convenient sequence, and as briefly as possible, all documents relating to the proceedings that are, or have been, in the possession, custody, or power of the party or person making the affidavit:
 - (c) describe each document, or group of documents of the same nature, to enable the document or group to be identified:
 - (d) distinguish those documents that are in the possession, custody, or power of the party or person making the affidavit from those that have been, but are no longer, in the party's or person's possession, custody, or
@@ -3883,9 +3883,9 @@ An application must be made to a Judge if—
 
 #### 223 Form of applications
 
-(1) An application made on notice must be in [form G 20](#DLM150815).
+(1) An application made on notice must be in [form G 20](#DLM150160).
 
-(2) An application made without notice must be in [form G 21](#DLM150818) unless, on a request by, or on behalf of, the applicant, the Judge or Registrar permits the application to be made in another form (for example, orally at a hearing).
+(2) An application made without notice must be in [form G 21](#DLM150160) unless, on a request by, or on behalf of, the applicant, the Judge or Registrar permits the application to be made in another form (for example, orally at a hearing).
 
 SR 1992/109 [r 257](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -4195,9 +4195,9 @@ SR 1959/109 [rr 8(2)](../1959/109-adoption-regulations-1959.md#DLM13668), [13(2)
 
 #### 246 Form of consent to adoption
 
-(1) Every consent to the adoption of a child given by a parent or guardian of the child must be in [form A 4](#DLM150827) (consent to adoption order) or form A 5 (consent to adoption order \[ *if identity of applicants is not known* \]).
+(1) Every consent to the adoption of a child given by a parent or guardian of the child must be in [form A 4](#DLM150820) (consent to adoption order) or form A 5 (consent to adoption order \[ *if identity of applicants is not known* \]).
 
-(2) However, a consent to the adoption of a child given by the chief executive, under [section 7(4)](../../../act/public/1955/93-adoption-act-1955.md#DLM293138) or [(5)](../../../act/public/1955/93-adoption-act-1955.md#DLM293138) of the Act, need not be in [form A 4](#DLM150827) or [form A 5](#DLM150832).
+(2) However, a consent to the adoption of a child given by the chief executive, under [section 7(4)](../../../act/public/1955/93-adoption-act-1955.md#DLM293138) or [(5)](../../../act/public/1955/93-adoption-act-1955.md#DLM293138) of the Act, need not be in [form A 4](#DLM150820) or [form A 5](#DLM150820).
 
 SR 1959/109 [r 9(1)](../1959/109-adoption-regulations-1959.md#DLM13669)
 
@@ -4205,7 +4205,7 @@ SR 1959/109 [r 9(1)](../1959/109-adoption-regulations-1959.md#DLM13669)
 
 #### 247 If applicants' identity not disclosed, Social Worker to give evidence that consent to adoption relates to applicants
 
-If a person's consent to an adoption order in respect of a child is in [form A 5](#DLM150832) (consent to adoption order \[ *if identity of applicants is not known* \]) and does not give the file number of the application for the order, evidence identifying the applicants for the order as the people to whose adoption of the child the person consented must be furnished at or before the hearing of the application.
+If a person's consent to an adoption order in respect of a child is in [form A 5](#DLM150820) (consent to adoption order \[ *if identity of applicants is not known* \]) and does not give the file number of the application for the order, evidence identifying the applicants for the order as the people to whose adoption of the child the person consented must be furnished at or before the hearing of the application.
 
 SR 1959/109 [r 9(1)](../1959/109-adoption-regulations-1959.md#DLM13669)
 
@@ -4231,7 +4231,7 @@ SR 1959/109 [r 10](../1959/109-adoption-regulations-1959.md#DLM13670)
 
 If, on an application for an adoption order, the Court makes an interim order in favour of the applicants, then, promptly after the making of the order, the Registrar must—
 
-- (a) send the applicants a notice of the making of the order in [form A 6](#DLM150837) (notice of interim order); and
+- (a) send the applicants a notice of the making of the order in [form A 6](#DLM150820) (notice of interim order); and
 - (b) give the Social Worker a written notice setting out the particulars of the order.
 
 SR 1959/109 [r 11](../1959/109-adoption-regulations-1959.md#DLM13671)
@@ -4240,7 +4240,7 @@ SR 1959/109 [r 11](../1959/109-adoption-regulations-1959.md#DLM13671)
 
 #### 251 Form of application for issue of adoption order
 
-An application for the issue of an adoption order must be in [form A 7](#DLM150841) (application for issue of adoption order after interim order has been made).
+An application for the issue of an adoption order must be in [form A 7](#DLM150820) (application for issue of adoption order after interim order has been made).
 
 SR 1959/109 [r 12](../1959/109-adoption-regulations-1959.md#DLM13672)
 
@@ -4248,12 +4248,12 @@ SR 1959/109 [r 12](../1959/109-adoption-regulations-1959.md#DLM13672)
 
 #### 252 Adoption order
 
-(1) If an adoption order is issued or made, then, promptly after the issue or making of the order, the Registrar must send notice in [form A 8](#DLM150843) of the issue or making of the order to—
+(1) If an adoption order is issued or made, then, promptly after the issue or making of the order, the Registrar must send notice in [form A 8](#DLM150820) of the issue or making of the order to—
 
 - (a) the applicants or the lawyer acting for them:
 - (b) the Social Worker.
 
-(2) An adoption order in [form A 9](#DLM150845) (adoption order \[ *if issued by Registrar* \]) or form A 10 (adoption order \[ *if dealt with finally by the Court* \]) must be drawn up and filed in the Court, but no copy of an adoption order may issue out of the Court except—
+(2) An adoption order in [form A 9](#DLM150820) (adoption order \[ *if issued by Registrar* \]) or form A 10 (adoption order \[ *if dealt with finally by the Court* \]) must be drawn up and filed in the Court, but no copy of an adoption order may issue out of the Court except—
 
 - (a) by order of the Court made on special grounds; or
 - (b) by order of the High Court made on special grounds.
@@ -4342,7 +4342,7 @@ SR 1992/58 [r 13(2)](../1992/58-child-support-rules-1992.md#DLM152698)
 
 #### 260 Affidavit of financial means and their sources to be filed to make application under section 116 of Act
 
-Applicants for an urgent maintenance order must file with the other documents to be filed to make the application (*see* [rule 20(1)(c)](#DLM144174)) an affidavit in [form CS 28](#DLM151230) (affidavit of financial means and their sources).
+Applicants for an urgent maintenance order must file with the other documents to be filed to make the application (*see* [rule 20(1)(c)](#DLM144174)) an affidavit in [form CS 28](#DLM150850) (affidavit of financial means and their sources).
 
 SR 1992/58 [r 19](../1992/58-child-support-rules-1992.md#DLM153242)
 
@@ -4379,9 +4379,9 @@ SR 1992/58 [r 18(2)](../1992/58-child-support-rules-1992.md#DLM152698)
 
 #### 263 Notice by advertisement by order under section 224 of Act
 
-(1) If the Court makes an order under [section 224](../../../act/public/1991/142-child-support-act-1991.md#DLM257336) of the Act to bring the proceedings to the knowledge of the person to be served by advertisement, the advertisement must be in form [G 10](#DLM150190) (which applies with all necessary modifications).
+(1) If the Court makes an order under [section 224](../../../act/public/1991/142-child-support-act-1991.md#DLM257336) of the Act to bring the proceedings to the knowledge of the person to be served by advertisement, the advertisement must be in [form G 10](#DLM150160) (which applies with all necessary modifications).
 
-(2) In a case of that kind, the names of the newspapers in which the advertisement is published and the respective dates of publication must be shown in an affidavit in [form G 11](#DLM150194) (which applies with all necessary modifications).
+(2) In a case of that kind, the names of the newspapers in which the advertisement is published and the respective dates of publication must be shown in an affidavit in [form G 11](#DLM150160) (which applies with all necessary modifications).
 
 (3) The affidavit must be filed in proof of the due publication of the advertisement, and extracts showing those advertisements and taken from those newspapers must be attached to the affidavit as exhibits.
 
@@ -4415,7 +4415,7 @@ SR 1992/58 [r 23](../1992/58-child-support-rules-1992.md#DLM153246)
 
 (1) All parties to proceedings under the Act (other than the Commissioner) must, at least 10 working days before the hearing of the application,—
 
-- (a) file in the Court an affidavit in [form CS 28](#DLM151230) (affidavit of financial means and their sources); and
+- (a) file in the Court an affidavit in [form CS 28](#DLM150850) (affidavit of financial means and their sources); and
 - (b) serve a copy of the affidavit on all other parties.
 
 (2) A liable person who is a party to the proceedings must, at least 10 working days before the hearing of the application, file in the Court, and serve on all other parties to the proceedings, the latest notice of assessment given by the Commissioner to the liable person.
@@ -4426,7 +4426,7 @@ SR 1992/58 [r 23](../1992/58-child-support-rules-1992.md#DLM153246)
 
 (1) Unless a Judge in a particular case orders otherwise, no date and time may be fixed for the hearing of an application under the Act before the time for filing a notice of defence, specified in or under [rule 41](#DLM144708), has expired.
 
-(2) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the Court an application for a fixture for the hearing in [form G 17](#DLM150808) signed by, or on behalf of, all parties to the proceedings.
+(2) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the Court an application for a fixture for the hearing in [form G 17](#DLM150160) signed by, or on behalf of, all parties to the proceedings.
 
 (3) However, the Registrar may fix a date and time for the hearing,—
 
@@ -4453,7 +4453,7 @@ SR 1992/58 [r 25](../1992/58-child-support-rules-1992.md#DLM153248)
 
 (1) If a party is added as a respondent to proceedings under the Act, under [rule 133(1)(b)](#DLM145661), the Court may adjourn the hearing for a period and on any terms that the Court considers appropriate to enable the party added to be served with—
 
-- (a) a notice in [form CS 25](#DLM151222) (notice of application to respondent); and
+- (a) a notice in [form CS 25](#DLM150850) (notice of application to respondent); and
 - (b) a copy of the documents issued for service in relation to the application concerned.
 
 (2) However, service of the documents referred to in subclause (1) may be dispensed with if—
@@ -4469,7 +4469,7 @@ SR 1992/58 [r 45](../1992/58-child-support-rules-1992.md#DLM153274)
 
 A person who wishes, under [section 125](../../../act/public/1991/142-child-support-act-1991.md#DLM256006) of the Act, to intervene in, and contest and argue any question arising in, proceedings under the Act to which he or she is not otherwise a party must—
 
-- (a) file a notice of intervention in [form CS 27](#DLM151228) (notice of intervention); and
+- (a) file a notice of intervention in [form CS 27](#DLM150850) (notice of intervention); and
 - (b) serve a copy of the notice on every party to the proceedings.
 
 SR 1992/58 [r 44](../1992/58-child-support-rules-1992.md#DLM153273)
@@ -4623,7 +4623,7 @@ SR 1989/295 [rr 55A(3)](../1989/295-children-young-persons-and-their-families-ru
 
 (1) For every application for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act, the documents required to be filed to make the application (*see* [rule 20(1)(d)](#DLM144174)) include—
 
-- (a) a duly completed certificate in [form CYPF 3](#DLM151267) (certificate as to holding of family group conference), certifying that a family group conference has been held; and
+- (a) a duly completed certificate in [form CYPF 3](#DLM151262) (certificate as to holding of family group conference), certifying that a family group conference has been held; and
 - (b) if a family group conference has been held in relation to the matter that forms the ground on which the application is made, a copy of the written record made under [section 29(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149489) of the Act in relation to that conference.
 
 (2) However, subclause (1) does not apply if, under [section 70(2)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150054) or [(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150054) or [(ba)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150054) of the Act, the application may be made without a family group conference having been held.
@@ -4777,7 +4777,7 @@ SR 1989/295 [r 73](../1989/295-children-young-persons-and-their-families-rules-1
 
 If a family group conference was held in respect of a child or young person who is the subject of proceedings in a Court under the Act, the following documents must be filed in the Court (*see* [rule 20(1)(d)](#DLM144174)):
 
-- (a) a duly completed certificate in [form CYPF 3](#DLM151267), certifying that the family group conference has been held; and
+- (a) a duly completed certificate in [form CYPF 3](#DLM151262), certifying that the family group conference has been held; and
 - (b) a copy of the written record made under [section 29(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149489) of the Act in relation to the conference.
 
 SR 1989/295 [r 15(3)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM131873)
@@ -4893,7 +4893,7 @@ SR 1989/295 [r 26(3)](../1989/295-children-young-persons-and-their-families-rule
 
 (2) However, subclause (1)(a) is subject to [section 200](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151656) of the Act (which requires a Court to ensure that an application for a declaration that a child or young person is in need of care or protection is dealt with promptly), and [rule 295](#DLM148200).
 
-(3) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the Court an application for a fixture for the hearing in [form G 17](#DLM150808) signed by, or on behalf of,—
+(3) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the Court an application for a fixture for the hearing in [form G 17](#DLM150160) signed by, or on behalf of,—
 
 - (a) the applicant; and
 - (b) the lawyer representing the child or young person in respect of whom the application is made; and
@@ -4942,9 +4942,9 @@ SR 1989/295 [r 56](../1989/295-children-young-persons-and-their-families-rules-1
 (1) An application under the Act (not being an interlocutory application) may not be heard unless, in respect of each party on whom service is not altogether dispensed with, either—
 
 - (a) the Court is satisfied that the party has taken some steps in the proceedings; or
-- (b) an affidavit in [form G 8](#DLM150186) has been filed showing that the party has been personally served with the documents issued for service in relation to the application (*see* [rule 127](#DLM145648)), or an affidavit has been filed showing that the party has been otherwise duly served in accordance with the directions of the Court or a Judge.
+- (b) an affidavit in [form G 8](#DLM150160) has been filed showing that the party has been personally served with the documents issued for service in relation to the application (*see* [rule 127](#DLM145648)), or an affidavit has been filed showing that the party has been otherwise duly served in accordance with the directions of the Court or a Judge.
 
-(2) If an order in [form G 9](#DLM150188) is made under [rule 126](#DLM145646) for substituted service by advertisement (for example, in [form G 10](#DLM150190)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM150194).
+(2) If an order in [form G 9](#DLM150160) is made under [rule 126](#DLM145646) for substituted service by advertisement (for example, in [form G 10](#DLM150160)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM150160).
 
 SR 1989/295 [r 43(1)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM131869), [(4)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132459)
 
@@ -4960,7 +4960,7 @@ SR 1989/295 [r 43(1)](../1989/295-children-young-persons-and-their-families-rule
 
 - (a) an order made under [rule 170](#DLM146704) (pre-hearing rulings on evidence):
 - (b) [rule 171](#DLM146705) (evidence by deposition: [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) apply):
-- (c) rule [172](#DLM146706) (taking evidence outside New Zealand: [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) apply).
+- (c) [rule 172](#DLM146706) (taking evidence outside New Zealand: [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) apply).
 
 SR 1989/295 [r 58](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132495)
 
@@ -4973,7 +4973,7 @@ SR 1989/295 [r 58](../1989/295-children-young-persons-and-their-families-rules-1
 - (a) the making of an order, or the imposing of a condition, under [Part II](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) or [Part III](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151052) of the Act requires the consent of any person or organisation; or
 - (b) in proceedings under [Part II](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Act, the Court is empowered to make an order by the consent of all the parties to the proceedings.
 
-(2) When this subclause applies, a statement of consent, in [form CYPF 6](#DLM151277), duly completed and filed in the Court is sufficient evidence that the person by whom, or the organisation by which, that statement is signed or executed consents to the making of the order or, as the case requires, the imposing of the condition.
+(2) When this subclause applies, a statement of consent, in [form CYPF 6](#DLM151262), duly completed and filed in the Court is sufficient evidence that the person by whom, or the organisation by which, that statement is signed or executed consents to the making of the order or, as the case requires, the imposing of the condition.
 
 (3) Subclause (4) applies when—
 
@@ -4983,7 +4983,7 @@ SR 1989/295 [r 58](../1989/295-children-young-persons-and-their-families-rules-1
   - (ii) that order may not be made unless a particular person or organisation has been informed of the proposal or intention to make the order and has been given an opportunity to make representations to the Court or to appear and be heard by the Court; and
 - (c) that person or organisation has not consented to the making of the order.
 
-(4) When this subclause applies, the Registrar must give notice in [form CYPF 7](#DLM151279) to the person or organisation specifying the order that the Court proposes to make and the time and place at which the person or organisation may make representations to the Court.
+(4) When this subclause applies, the Registrar must give notice in [form CYPF 7](#DLM151262) to the person or organisation specifying the order that the Court proposes to make and the time and place at which the person or organisation may make representations to the Court.
 
 SR 1989/295 [r 29](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132435)
 
@@ -5131,8 +5131,8 @@ SR 1996/148 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) The documents required to be filed to make an application for a protection order or a property order under the Act (*see* [rule 20(1)(c)](#DLM144174) and [(d)](#DLM144174)) include—
 
-- (a) an affidavit in [form DV 4](#DLM151511) (affidavit in support of application for protection order/property orders) deposing to the matters on which the application is based; and
-- (b) if the application is one for a protection order a notice in [form DV 6](#DLM151523) (information for police if application made for protection order) setting out information about firearms licences and weapons.
+- (a) an affidavit in [form DV 4](#DLM151500) (affidavit in support of application for protection order/property orders) deposing to the matters on which the application is based; and
+- (b) if the application is one for a protection order a notice in [form DV 6](#DLM151500) (information for police if application made for protection order) setting out information about firearms licences and weapons.
 
 (2) If a protection order or property order is to be used in support of an application, then, unless the Registrar directs otherwise, the documents to be filed to make the application (*see* [rule 20(1)(f)](#DLM144174)) include either a copy of the order, or a copy of a copy of the order.
 
@@ -5160,7 +5160,7 @@ SR 1996/148 [r 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 311 Applicant for protection order may request that residential address be kept confidential
 
-(1) An applicant for a protection order who wants his or her residential address not to be disclosed to a respondent or associated respondent must include, in the documents required to be filed to make the application, a notice in [form DV 5](#DLM151521) (notice of residential address and request for confidentiality)—
+(1) An applicant for a protection order who wants his or her residential address not to be disclosed to a respondent or associated respondent must include, in the documents required to be filed to make the application, a notice in [form DV 5](#DLM151500) (notice of residential address and request for confidentiality)—
 
 - (a) stating the applicant's residential address; and
 - (b) requesting that the address be kept confidential.
@@ -5202,7 +5202,7 @@ SR 1996/148 [r 29(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 (1) A person served with documents relating to an application under the Act and who intends to defend the application may file in the Court and serve on the applicant, under [rule 40](#DLM144707),—
 
-- (a) a notice of defence in [form DV 10](#DLM151539) (notice of defence); and
+- (a) a notice of defence in [form DV 10](#DLM151500) (notice of defence); and
 - (b) if the application is for a protection order, property order, or both, an affidavit—
   - (i) setting out sufficient particulars to indicate the grounds on which the defence is based; and
   - (ii) containing sufficient information to inform the Court of the facts relied on in support of the defence.
@@ -5227,7 +5227,7 @@ SR 1996/148 [r 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) an associated respondent in proceedings under the Act:
 - (c) a person of the kind referred to in [section 79(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
 
-(2) A person to whom this rule applies may file in Court and serve on the other party to the proceedings, under [rule 40](#DLM144707), a notice of intention to appear in [form DV 11](#DLM151542) (notice of intention to appear).
+(2) A person to whom this rule applies may file in Court and serve on the other party to the proceedings, under [rule 40](#DLM144707), a notice of intention to appear in [form DV 11](#DLM151500) (notice of intention to appear).
 
 (3) For the purposes of [rule 41(a)](#DLM144708), the notice of intention to appear must be filed and served before the day on which the temporary protection order or temporary property order relating to that person becomes final under [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
 
@@ -5305,7 +5305,7 @@ SR 1996/148 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 319 Notice of objection to direction to attend programme
 
-(1) A notice of objection, under [section 36(2)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, must be in [form DV 24](#DLM151810).
+(1) A notice of objection, under [section 36(2)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, must be in [form DV 24](#DLM151500).
 
 (2) If a notice of objection is filed, a Registrar must—
 
@@ -5342,7 +5342,7 @@ SR 1996/148 [r 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 As soon as practicable after a decision is made on an objection under [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, a Registrar must—
 
-- (a) cause the decision to be drawn up in [form DV 25](#DLM151813) (notice of result of objection to direction to attend programme); and
+- (a) cause the decision to be drawn up in [form DV 25](#DLM151500) (notice of result of objection to direction to attend programme); and
 - (b) arrange for a copy of the decision to be served on the parties.
 
 SR 1996/148 [r 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
@@ -5351,7 +5351,7 @@ SR 1996/148 [r 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 322 Request by provider for variation of programme
 
-A request by a programme provider, under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, for variation of a direction must be in [form DV 26](#DLM151815) (request by programme provider for variation of direction to attend programme).
+A request by a programme provider, under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, for variation of a direction must be in [form DV 26](#DLM151500) (request by programme provider for variation of direction to attend programme).
 
 SR 1996/148 [r 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
@@ -5359,7 +5359,7 @@ SR 1996/148 [r 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 323 Witness summons calling respondent or associated respondent before Court
 
-(1) If a Registrar under [section 41A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, or a Judge under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, calls the respondent or an associated respondent to appear before the Court, the summons must be in [form DV 13](#DLM151547).
+(1) If a Registrar under [section 41A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, or a Judge under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, calls the respondent or an associated respondent to appear before the Court, the summons must be in [form DV 13](#DLM151500).
 
 (2) [Rule 321](#DLM148234) applies, as far as applicable and with all necessary modifications, to a decision of the Court made under [section 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
 
@@ -5428,7 +5428,7 @@ SR 1996/148 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (2) On the making of the order, a Registrar must immediately send to the District Commander at the appropriate police district headquarters—
 
 - (a) a copy of the order; and
-- (b) in the case of a protection order made available to the District Commander under section [88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, a copy of the notice in [form DV 6](#DLM151523) (information for police if application made for protection order) filed with the application.
+- (b) in the case of a protection order made available to the District Commander under [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, a copy of the notice in [form DV 6](#DLM151500) (information for police if application made for protection order) filed with the application.
 
 (3) A copy of the order may be made available by ordinary post or in 1 of the ways specified in [section 88(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), or [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
 
@@ -5465,7 +5465,7 @@ SR 1996/148 [r 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 331 Notice of registration of foreign protection orders
 
-(1) If an order is registered in a Court under [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the Registrar of the Court must cause to be served on the respondent notice of the registration in [form DV 27](#DLM151817) (notice of registration of foreign protection order).
+(1) If an order is registered in a Court under [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the Registrar of the Court must cause to be served on the respondent notice of the registration in [form DV 27](#DLM151500) (notice of registration of foreign protection order).
 
 (2) Failure to serve a notice of that kind does not affect the validity of the registration or any proceedings relating to the order.
 
@@ -5534,7 +5534,7 @@ In this rule and [rules 334 to 376](#DLM148261), unless the context otherwise re
 
 (1) The forms set out in [Schedule 6](#DLM151819) must be used in proceedings under the Acts.
 
-(2) [Form FP 15A](#DLM152210) in [Schedule 6](#DLM151819) must be used for an application to the Court for a declaration of paternity under [section 10(2)](../../../act/public/1969/18-status-of-children-act-1969.md#DLM391022) of the Status of Children Act 1969.
+(2) [Form FP 15A](#DLM151819) in [Schedule 6](#DLM151819) must be used for an application to the Court for a declaration of paternity under [section 10(2)](../../../act/public/1969/18-status-of-children-act-1969.md#DLM391022) of the Status of Children Act 1969.
 
 <details><summary>Amendment history</summary>
 
@@ -5609,7 +5609,7 @@ SR: 1981/261 [r 16(5)](../1981/261-family-proceedings-rules-1981.md#DLM76030)
 
 (2) A parent to whom this rule applies must—
 
-- (a) use [form FP 36B](#DLM152502) in [Schedule 6](#DLM151819) to give notice of his or her intention to appear in relation to the interim parenting order; and
+- (a) use [form FP 36B](#DLM151819) in [Schedule 6](#DLM151819) to give notice of his or her intention to appear in relation to the interim parenting order; and
 - (b) file with the form an affidavit that sets out—
   - (i) sufficient particulars to indicate the reasons for giving notice; and
   - (ii) sufficient information to inform the Court of the facts being relied on.
@@ -5632,7 +5632,7 @@ SR: 1981/261 [r 16(5)](../1981/261-family-proceedings-rules-1981.md#DLM76030)
 
 (2) A person to whom this rule applies must—
 
-- (a) use [form FP 36B](#DLM152502) in [Schedule 6](#DLM151819) to give notice of his or her intention to appear in relation to the interim order; and
+- (a) use [form FP 36B](#DLM151819) in [Schedule 6](#DLM151819) to give notice of his or her intention to appear in relation to the interim order; and
 - (b) file with the form an affidavit that sets out—
   - (i) sufficient particulars to indicate the reasons for giving notice; and
   - (ii) sufficient information to inform the Court of the facts being relied on.
@@ -5651,8 +5651,8 @@ SR: 1981/261 [r 16(5)](../1981/261-family-proceedings-rules-1981.md#DLM76030)
 
 (2) That affidavit must be—
 
-- (a) in [form FP 12](#DLM151883), if the application is in [form FP 11](#DLM151874) (application by one party for order dissolving marriage or civil union):
-- (b) in [form FP 14](#DLM152200), if the application is in [form FP 13](#DLM151892) (joint application for order dissolving marriage or civil union).
+- (a) in [form FP 12](#DLM151819), if the application is in [form FP 11](#DLM151819) (application by one party for order dissolving marriage or civil union):
+- (b) in [form FP 14](#DLM151819), if the application is in [form FP 13](#DLM151819) (joint application for order dissolving marriage or civil union).
 
 SR: 1981/261 [r 15(3A)](../1981/261-family-proceedings-rules-1981.md#DLM76051)
 
@@ -5669,7 +5669,7 @@ SR: 1981/261 [r 15(3A)](../1981/261-family-proceedings-rules-1981.md#DLM76051)
 
 If a copy of a separation order or separation agreement is to be used in support of an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act for an order dissolving a marriage or civil union, a copy of that order or agreement must,—
 
-- (a) if the application is accompanied by an affidavit in [form FP 12](#DLM151883) or [form FP 14](#DLM152200), as the case may require, be annexed to that affidavit; or
+- (a) if the application is accompanied by an affidavit in [form FP 12](#DLM151819) or [form FP 14](#DLM151819), as the case may require, be annexed to that affidavit; or
 - (b) in any other case, be lodged in the office of the Court—
   - (i) at the time of the filing of the documents to be filed to make the application (*see* [rule 20(1)(f)](#DLM144174)); or
   - (ii) at another time the Registrar may direct.
@@ -5688,7 +5688,7 @@ SR: 1981/261 [r 15(4)](../1981/261-family-proceedings-rules-1981.md#DLM76029)
 
 (1) The original or a certified copy of the certificate of a marriage or civil union to which an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act relates must,—
 
-- (a) if the application is accompanied by an affidavit in [form FP 12](#DLM151883) (affidavit to accompany application by one party for order dissolving marriage or civil union) or [form FP 14](#DLM152200) (affidavit to accompany joint application for order dissolving marriage or civil union), as the case may require, be annexed to that affidavit; or
+- (a) if the application is accompanied by an affidavit in [form FP 12](#DLM151819) (affidavit to accompany application by one party for order dissolving marriage or civil union) or [form FP 14](#DLM151819) (affidavit to accompany joint application for order dissolving marriage or civil union), as the case may require, be annexed to that affidavit; or
 - (b) in any other case, be lodged in the office of the Court—
   - (i) at the time of the filing of the documents required to be filed to make the application (*see* [rule 20(1)(d)](#DLM144174)); or
   - (ii) at another time the Registrar may direct.
@@ -5740,12 +5740,12 @@ SR 1981/261 [r 20(2)-(4)](../1981/261-family-proceedings-rules-1981.md#DLM75499)
 (1) If, on the filing of an application for a separation order, neither subclause (2) nor subclause (3) applies, a Registrar must—
 
 - (a) arrange for the application to be referred to a counsellor; and
-- (b) send the respondent a notice in [form FP 2](#DLM151829).
+- (b) send the respondent a notice in [form FP 2](#DLM151819).
 
-(2) If, on the applicant filing in a Court a request in [form FP 3](#DLM151839) to dispense with reference to counselling and claiming that, by virtue of [section 10(2)(a)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act, the matter should not be referred to a counsellor, the Registrar is satisfied as to the facts on which that claim is based, he or she must (under [rule 32(2)(c)](#DLM144194)) issue for service on the respondent—
+(2) If, on the applicant filing in a Court a request in [form FP 3](#DLM151819) to dispense with reference to counselling and claiming that, by virtue of [section 10(2)(a)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act, the matter should not be referred to a counsellor, the Registrar is satisfied as to the facts on which that claim is based, he or she must (under [rule 32(2)(c)](#DLM144194)) issue for service on the respondent—
 
 - (a) the documents relating to the application; and
-- (b) a notice to respondent in [form FP 16](#DLM152213) or, if the respondent resides outside New Zealand, in [form FP 17](#DLM152219).
+- (b) a notice to respondent in [form FP 16](#DLM151819) or, if the respondent resides outside New Zealand, in [form FP 17](#DLM151819).
 
 (3) If the applicant applies for a direction under [section 10(2)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act that the matter be not referred to a counsellor, the Registrar must submit that application to a Judge unless the Registrar, under [section 10(2)(a)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089) of the Family Proceedings Act, dispenses with the reference to a counsellor of the application for a separation order.
 
@@ -5754,7 +5754,7 @@ SR 1981/261 [r 20(2)-(4)](../1981/261-family-proceedings-rules-1981.md#DLM75499)
 (5) The Registrar must refer every application of that kind (for a direction that the reference of a Registrar be revoked) to a Judge and, if the Judge gives a direction of that kind, the Registrar must (under [rule 32(2)(c)](#DLM144194)) issue for service on the respondent—
 
 - (a) the documents relating to the application for a separation order; and
-- (b) a notice to respondent in [form FP 16](#DLM152213) or, if the respondent resides outside New Zealand, in [form FP 17](#DLM152219).
+- (b) a notice to respondent in [form FP 16](#DLM151819) or, if the respondent resides outside New Zealand, in [form FP 17](#DLM151819).
 
 SR 1981/261 [r 23](../1981/261-family-proceedings-rules-1981.md#DLM76090)
 
@@ -5768,7 +5768,7 @@ SR 1981/261 [r 23](../1981/261-family-proceedings-rules-1981.md#DLM76090)
 
 - (a) issue for service on the respondent (under [rule 32(2)(c)](#DLM144194))—
   - (i) the documents relating to the application; and
-  - (ii) a notice in [form FP 5](#DLM151852) (notice to respondent of resumption of proceedings); and
+  - (ii) a notice in [form FP 5](#DLM151819) (notice to respondent of resumption of proceedings); and
 - (b) issue for service on the respondent, or on the respondent's lawyer, as the case may require, a copy of the counsellor's report.
 
 SR 1981/261 [r 24](../1981/261-family-proceedings-rules-1981.md#DLM76092)
@@ -5804,7 +5804,7 @@ SR 1981/261 [r 25](../1981/261-family-proceedings-rules-1981.md#DLM76094)
 
 (1) If an application for a maintenance order is made under any provision (except [Part VIII](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41415)) of the [Family Proceedings Act](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), both the applicant and the respondent must, before the hearing of the application,—
 
-- (a) file an affidavit in [form FP 18](#DLM152227) (affidavit of financial means and their sources), setting out his or her financial means and their sources; and
+- (a) file an affidavit in [form FP 18](#DLM151819) (affidavit of financial means and their sources), setting out his or her financial means and their sources; and
 - (b) serve a copy of the affidavit on the other party.
 
 (2) If a party fails to comply with subclause (1), the Court may treat the failure as a failure to comply with an order under [rule 139(3)](#DLM145670) (further particulars).
@@ -5829,9 +5829,9 @@ SR 1981/261 [r 27](../1981/261-family-proceedings-rules-1981.md#DLM76098)
 
 #### 346 Request by respondent for appearance on application for dissolution of marriage or civil union
 
-If a respondent to an application for a dissolution of marriage or civil union requests an appearance, under [section 38(2)(c)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, the request must be in [form FP 19](#DLM152233) (request for an appearance) and must be filed and served on the applicant, or on the applicant's lawyer,—
+If a respondent to an application for a dissolution of marriage or civil union requests an appearance, under [section 38(2)(c)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, the request must be in [form FP 19](#DLM151819) (request for an appearance) and must be filed and served on the applicant, or on the applicant's lawyer,—
 
-- (a) within 21 days after the service on the respondent of the documents relating to the application (including the notice to respondent in [form FP 16](#DLM152213)); or
+- (a) within 21 days after the service on the respondent of the documents relating to the application (including the notice to respondent in [form FP 16](#DLM151819)); or
 - (b) if the respondent resides outside New Zealand, or is the subject of an order for substituted service, within the time that the Court or Registrar must fix on an interlocutory application made by the applicant for the purpose.
 
 SR 1981/261 [r 27C](../1981/261-family-proceedings-rules-1981.md#DLM76305)
@@ -5847,7 +5847,7 @@ SR 1981/261 [r 27C](../1981/261-family-proceedings-rules-1981.md#DLM76305)
 
 #### 347 Request for hearing before order dissolving marriage or civil union made
 
-A party who, after the filing of an application for an order dissolving the marriage or civil union but before the order is made, seeks a hearing, under [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, must file in Court a request for a hearing in [form FP 20](#DLM152236).
+A party who, after the filing of an application for an order dissolving the marriage or civil union but before the order is made, seeks a hearing, under [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, must file in Court a request for a hearing in [form FP 20](#DLM151819).
 
 SR 1981/261 [r 27D](../1981/261-family-proceedings-rules-1981.md#DLM76308)
 
@@ -5864,9 +5864,9 @@ SR 1981/261 [r 27D](../1981/261-family-proceedings-rules-1981.md#DLM76308)
 
 (1) Subclause (2) applies to a respondent who is served with—
 
-- (a) an application for an order dissolving a marriage or civil union made by one party to the marriage or civil union in [form FP 11](#DLM151874), in which the applicant has indicated the applicant's consent to the order being made in his or her absence; and
-- (b) an affidavit to accompany the application, in [form FP 12](#DLM151883); and
-- (c) a notice to the respondent in [form FP 16](#DLM152213) or, if the respondent resides outside New Zealand, in [form FP 17](#DLM152219).
+- (a) an application for an order dissolving a marriage or civil union made by one party to the marriage or civil union in [form FP 11](#DLM151819), in which the applicant has indicated the applicant's consent to the order being made in his or her absence; and
+- (b) an affidavit to accompany the application, in [form FP 12](#DLM151819); and
+- (c) a notice to the respondent in [form FP 16](#DLM151819) or, if the respondent resides outside New Zealand, in [form FP 17](#DLM151819).
 
 (2) The respondent—
 
@@ -5923,7 +5923,7 @@ If an application (other than one under [section 32](../../../act/public/1980/94
 
 - (a) unless a Judge in a particular case orders otherwise, no date and time may be fixed by the Registrar for the hearing of the application—
   - (i) before any request for a mediation conference made in respect of the application has been disposed of; or
-  - (ii) before the time for filing a notice of defence, as specified in rule [41](#DLM144708), has expired; or
+  - (ii) before the time for filing a notice of defence, as specified in [rule 41](#DLM144708), has expired; or
   - (iii) where notice must be given under [section 138](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317969) of the Care of Children Act, before the expiry of the period specified in the notice; and
 - (b) all parties must give the Registrar, without delay, all available information affecting any estimated length of the hearing.
 
@@ -5940,7 +5940,7 @@ SR 1981/261 [r 32](../1981/261-family-proceedings-rules-1981.md#DLM76321)
 
 #### 352 Fixing date and time for hearing: notice of defence filed
 
-(1) If a respondent has filed a notice of defence to an application (other than one under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act) under either of the Acts, no date and time may be fixed for the hearing of the application except on the filing in the Court of an application for a fixture in [form G 17](#DLM150808).
+(1) If a respondent has filed a notice of defence to an application (other than one under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act) under either of the Acts, no date and time may be fixed for the hearing of the application except on the filing in the Court of an application for a fixture in [form G 17](#DLM150160).
 
 (2) However, the Registrar may fix a date and time for the hearing of the application even though the application for the fixture is signed by one party alone if the Registrar is satisfied that the other party or parties have refused to sign the application and that the refusal is, in the circumstances, unreasonable.
 
@@ -6021,22 +6021,22 @@ SR 1981/261 [r 32C](../1981/261-family-proceedings-rules-1981.md#DLM76328)
 
 - (a) in the case of a joint application,—
   - (i) both applicants consent to the order being made in their absence; and
-  - (ii) the application is accompanied by the affidavit required by [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, namely an affidavit in [form FP 14](#DLM152200) (affidavit to accompany joint application for order dissolving marriage or civil union); or
+  - (ii) the application is accompanied by the affidavit required by [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, namely an affidavit in [form FP 14](#DLM151819) (affidavit to accompany joint application for order dissolving marriage or civil union); or
 - (b) in the case of an application other than a joint application,—
   - (i) the applicant consents to the order being made in his or her absence; and
-  - (ii) the application is accompanied by the affidavit required by [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, namely an affidavit in [form FP 12](#DLM151883) (affidavit to accompany application by one party for order dissolving marriage or civil union).
+  - (ii) the application is accompanied by the affidavit required by [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, namely an affidavit in [form FP 12](#DLM151819) (affidavit to accompany application by one party for order dissolving marriage or civil union).
 
 (2) The Registrar may make an order dissolving a marriage or civil union to which an application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications relates if—
 
 - (a) the respondent does not file a notice of defence to the application within the time specified in or under [rule 41](#DLM144708); and
 - (b) the respondent does not file a request for an appearance in relation to the application within the time specified by or under [rule 346](#DLM148289); and
-- (c) by the time at which the Registrar processes the list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications on which the application appears, the Registrar has not received a request for a hearing in [form FP 20](#DLM152236).
+- (c) by the time at which the Registrar processes the list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications on which the application appears, the Registrar has not received a request for a hearing in form FP 20.
 
 (3) The Registrar must not make an order dissolving a marriage or civil union to which an application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications relates if—
 
 - (a) the respondent files a notice of defence to the application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications within the time specified in or under [rule 41](#DLM144708); or
 - (b) the respondent files a request for an appearance in relation to the application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications within the time specified by or under [rule 346](#DLM148289); or
-- (c) by the time at which the Registrar processes the list on which the application appears, the Registrar has received a request for a hearing in [form FP 20](#DLM152236).
+- (c) by the time at which the Registrar processes the list on which the application appears, the Registrar has received a request for a hearing in [form FP 20](#DLM151819).
 
 (4) If subclause (3) applies, the Registrar must—
 
@@ -6058,7 +6058,7 @@ SR 1981/261 [r 32D](../1981/261-family-proceedings-rules-1981.md#DLM76331)
 
 #### 356 Request for hearing after order dissolving marriage or civil union made and before it takes effect as final order
 
-(1) A party who, after an order dissolving a marriage or civil union is made and before the order takes effect as a final order, seeks a hearing under [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act must file in the Court a request for a hearing in [form FP 20](#DLM152236).
+(1) A party who, after an order dissolving a marriage or civil union is made and before the order takes effect as a final order, seeks a hearing under [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act must file in the Court a request for a hearing in [form FP 20](#DLM151819).
 
 (2) If subclause (1) applies, the Registrar must—
 
@@ -6094,10 +6094,10 @@ SR 1981/261 [r 32E](../1981/261-family-proceedings-rules-1981.md#DLM76334)
 - (a) the application is a joint application for an order dissolving the marriage or civil union; or
 - (b) service on the respondent has been altogether dispensed with; or
 - (c) the respondent has taken some step in the proceedings; or
-- (d) an affidavit in [form G 8](#DLM150186) (*see* [rule 127](#DLM145648)) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application; or
+- (d) an affidavit in [form G 8](#DLM150160) (*see* [rule 127](#DLM145648)) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application; or
 - (e) an affidavit has been filed showing that the respondent has been otherwise duly served in accordance with the directions of the Court.
 
-(3) If an order in [form G 9](#DLM150188) is made under [rule 126](#DLM145646) for substituted service of the application by advertisement (for example, in [form G 10](#DLM150190)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM150194).
+(3) If an order in [form G 9](#DLM150160) is made under [rule 126](#DLM145646) for substituted service of the application by advertisement (for example, in [form G 10](#DLM150160)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM150160).
 
 SR 1981/261 [r 44](../1981/261-family-proceedings-rules-1981.md#DLM76356)
 
@@ -6117,7 +6117,7 @@ A Registrar must not make an order dissolving a marriage or civil union to which
 - (a) the application is a joint application; or
 - (b) service on the respondent has been altogether dispensed with; or
 - (c) the respondent has taken some step in the proceedings; or
-- (d) an affidavit in [form G 8](#DLM150186) (*see* [rule 127](#DLM145648)) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application; or
+- (d) an affidavit in [form G 8](#DLM150160) (*see* [rule 127](#DLM145648)) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application; or
 - (e) an affidavit has been filed showing that the respondent has been otherwise duly served in accordance with the directions of the Court or Judge.
 
 SR 1981/261 [r 44A](../1981/261-family-proceedings-rules-1981.md#DLM76359)
@@ -6244,7 +6244,7 @@ SR 1981/261 [r 60](../1981/261-family-proceedings-rules-1981.md#DLM76395)
 
 #### 364 Notice of registration of orders made in Commonwealth or designated countries
 
-(1) The Registrar of the Court in which an order is registered under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act must cause notice of the registration in [form FP 21](#DLM152239) to be served on the respondent.
+(1) The Registrar of the Court in which an order is registered under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act must cause notice of the registration in [form FP 21](#DLM151819) to be served on the respondent.
 
 (2) However, a failure to serve a notice of the registration does not affect—
 
@@ -6286,7 +6286,7 @@ SR 1981/261 [r 67](../1981/261-family-proceedings-rules-1981.md#DLM76504)
 
 (1) If, on the application of one parent or on the Court's own initiative, another parent is joined as a respondent under [section 145H](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41487) of the Family Proceedings Act (which relates to maintenance orders in respect of children in Convention countries), the Court may adjourn the hearing for a time, and on any terms, the Court considers appropriate to enable the party who has been joined to be served with—
 
-- (a) a notice to respondent in [form FP 16](#DLM152213), which applies with all necessary modifications; and
+- (a) a notice to respondent in [form FP 16](#DLM151819), which applies with all necessary modifications; and
 - (b) a copy of the application under [section 145E](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41477) of the Family Proceedings Act (that is, for a maintenance order in respect of a child in a Convention country).
 
 (2) However, the Court may dispense with service of the notice and of a copy of the application if—
@@ -6301,7 +6301,7 @@ SR 1981/261 [r 54](../1981/261-family-proceedings-rules-1981.md#DLM76376)
 
 #### 368 Provisional orders for confirmation overseas
 
-(1) A provisional maintenance order under [section 147](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act must be in [form FP 22](#DLM152241).
+(1) A provisional maintenance order under [section 147](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act must be in [form FP 22](#DLM151819).
 
 (2) Subclause (3) applies to a statement under [section 147(6)(c)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act of the grounds on which the making of the provisional maintenance order might have been opposed if the respondent had been duly served with notice of the application for the order and had appeared at the hearing.
 
@@ -6327,11 +6327,11 @@ SR 1981/261 [r 62](../1981/261-family-proceedings-rules-1981.md#DLM76397)
 
 (3) Any such adjournment, bail, or remand may be extended or renewed from time to time by the Court until the proceedings in respect of which the warrant was issued are finally disposed of by the Court.
 
-(4) If a respondent is remanded in custody without bail being granted, or if the respondent is granted bail but the bond is not entered into immediately, the Registrar must issue a warrant in [form FP 29](#DLM152260). If bail has been granted, the Registrar must certify on a warrant of that kind the terms of the bail.
+(4) If a respondent is remanded in custody without bail being granted, or if the respondent is granted bail but the bond is not entered into immediately, the Registrar must issue a warrant in [form FP 29](#DLM151819). If bail has been granted, the Registrar must certify on a warrant of that kind the terms of the bail.
 
-(5) A bond to be taken under subclause (2) must be in [form FP 30](#DLM152265) and may be entered into before a Judge or Registrar. It is not necessary for all parties to be present at the same time or at the same place, and more than 1 form of bond may be signed. The Registrar of the Court must give the parties entering into a bond of that kind notice of its terms.
+(5) A bond to be taken under subclause (2) must be in [form FP 30](#DLM151819) and may be entered into before a Judge or Registrar. It is not necessary for all parties to be present at the same time or at the same place, and more than 1 form of bond may be signed. The Registrar of the Court must give the parties entering into a bond of that kind notice of its terms.
 
-(6) If all the parties to a bond have entered into it, then, if a warrant has been issued under subclause (4), a warrant of deliverance in [form FP 31](#DLM152267) may be issued by a Judge or Registrar who knows that all the parties to the bond have entered into it and the warrant may be sent to the manager of the prison in which the respondent is detained.
+(6) If all the parties to a bond have entered into it, then, if a warrant has been issued under subclause (4), a warrant of deliverance in [form FP 31](#DLM151819) may be issued by a Judge or Registrar who knows that all the parties to the bond have entered into it and the warrant may be sent to the manager of the prison in which the respondent is detained.
 
 (7) A Judge may issue a warrant to arrest the respondent and bring the respondent before a Court if—
 
@@ -6393,7 +6393,7 @@ SR 1981/261 [r 81](../1981/261-family-proceedings-rules-1981.md#DLM76535)
 - (d) [section 121](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41287) (receiving order, where a copy of the charging order has been served on the respondent):
 - (e) [section 134](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41413) (arrest of absconding respondent).
 
-(2) An application without notice under [section 134](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41413) of the Family Proceedings Act must be in [form FP 41](#DLM152519).
+(2) An application without notice under [section 134](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41413) of the Family Proceedings Act must be in [form FP 41](#DLM151819).
 
 (3) [Rule 335(4)](#DLM148263) (which relates to applications to vary or rescind an order made on an application without notice) applies to an order made on an application referred to in subclause (1).
 
@@ -6783,12 +6783,12 @@ SR 2001/380 r 13
 
 (1) If this rule applies to an application, the applicant must, within 20 working days of filing the application or any longer time that a Judge may allow on an interlocutory application for the purpose,—
 
-- (a) file an affidavit of assets and liabilities in [form P(R) 1](#DLM152564) in the Court in which the application was filed; and
+- (a) file an affidavit of assets and liabilities in [form P(R) 1](#DLM152563) in the Court in which the application was filed; and
 - (b) effect personal service of a copy of the affidavit on the respondent to the application.
 
 (2) The respondent to an application to which this rule applies must, within 20 working days of service on the respondent of the copy of the affidavit referred to in subclause (1)(b) or any shorter or longer time that a Judge may specify on an interlocutory application for the purpose,—
 
-- (a) file an affidavit of assets and liabilities in [form P(R) 1](#DLM152564) in the Court in which the applicant's affidavit was filed under subclause (1)(a); and
+- (a) file an affidavit of assets and liabilities in [form P(R) 1](#DLM152563) in the Court in which the applicant's affidavit was filed under subclause (1)(a); and
 - (b) serve a copy of the affidavit on the applicant.
 
 (3) If the respondent to an application to which this rule applies has not, at the time the respondent files an affidavit of assets and liabilities, already filed an address for service, that affidavit must state an address for service, in accordance with [rule 39(2)](#DLM144706).
@@ -6827,9 +6827,9 @@ SR 2001/380 r 15
 
 (3) On an application made under subclause (2)(a) in the circumstances referred to in subclause (1)(a), a Judge or Registrar may make an order for the attendance and examination by the Court of the respondent and for the production of any books or documents relating to the respondent's property.
 
-(4) An order under subclause (3) must be in [form P(R) 3](#DLM152580), and must be served personally on the respondent.
+(4) An order under subclause (3) must be in [form P(R) 3](#DLM152563), and must be served personally on the respondent.
 
-(5) If the respondent fails to attend for examination at the time and place appointed, a Judge may issue a warrant in [form P(R) 4](#DLM152583) to arrest the respondent and bring the respondent before the Court as soon as possible.
+(5) If the respondent fails to attend for examination at the time and place appointed, a Judge may issue a warrant in [form P(R) 4](#DLM152563) to arrest the respondent and bring the respondent before the Court as soon as possible.
 
 (6) If the applicant fails to file an affidavit of assets and liabilities or, as the case requires, a sufficient affidavit of assets and liabilities, a Judge may order that the application be—
 
@@ -6863,7 +6863,7 @@ SR 2001/380 r 17
 
 #### 402 Power to summon witness
 
-(1) A Judge or Registrar may issue a summons in [form P(R) 5](#DLM152585), requiring a person (other than the respondent) to appear before the Court as a witness at the time and place appointed in the summons, if the Judge or Registrar believes, in relation to an examination to be held under [rule 400](#DLM150103), that the person—
+(1) A Judge or Registrar may issue a summons in [form P(R) 5](#DLM152563), requiring a person (other than the respondent) to appear before the Court as a witness at the time and place appointed in the summons, if the Judge or Registrar believes, in relation to an examination to be held under [rule 400](#DLM150103), that the person—
 
 - (a) has possession of a book, paper, or document relating to the affairs or property of the respondent; or
 - (b) is capable of giving information concerning the respondent's property, or liabilities, or both.
@@ -6872,7 +6872,7 @@ SR 2001/380 r 17
 
 (3) A person who is required by a summons issued under subclause (1) to travel more than 20 kilometres to attend the examination is not bound to attend unless expenses in accordance with the scale prescribed by regulations made under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742) are tendered to that person.
 
-(4) On the failure of a person to appear before the Court in answer to a summons under subclause (1), a Judge may issue a warrant in [form P(R) 6](#DLM152587) to arrest the person and bring the person before the Court as soon as possible.
+(4) On the failure of a person to appear before the Court in answer to a summons under subclause (1), a Judge may issue a warrant in [form P(R) 6](#DLM152563) to arrest the person and bring the person before the Court as soon as possible.
 
 SR 2001/380 r 18
 
@@ -6961,9 +6961,9 @@ SR 1988/213 r 17
 
 #### 410 Consent to appointment as welfare guardian or as manager
 
-(1) The filing in the Court of a duly completed statement of consent in [form PPPR 16](#DLM153072) is sufficient evidence that the person who signed the statement consents to that person's appointment as a welfare guardian under [section 12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) of the Act.
+(1) The filing in the Court of a duly completed statement of consent in [form PPPR 16](#DLM152589) is sufficient evidence that the person who signed the statement consents to that person's appointment as a welfare guardian under [section 12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) of the Act.
 
-(2) The filing in the Court of a duly completed statement of consent in [form PPPR 17](#DLM153074) is sufficient evidence that the person who signed the statement consents to that person's appointment as a manager under [section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Act.
+(2) The filing in the Court of a duly completed statement of consent in [form PPPR 17](#DLM152589) is sufficient evidence that the person who signed the statement consents to that person's appointment as a manager under [section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Act.
 
 SR 1988/213 r 24
 
@@ -7018,7 +7018,7 @@ SR 1988/213 r 20
 - (a) before a request for the convening of a pre-hearing conference in respect of the application has been disposed of; or
 - (b) before the time for the filing of a notice of intention to appear has expired.
 
-(2) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the Court an application for a fixture in [form G 17](#DLM150808) signed by, or on behalf of,—
+(2) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the Court an application for a fixture in [form G 17](#DLM150160) signed by, or on behalf of,—
 
 - (a) the applicant; and
 - (b) the lawyer representing the person in respect of whom the application is made; and
@@ -7044,9 +7044,9 @@ SR 1988/213 r 22
 (1) An application under the Act (not being an interlocutory application) may not be heard unless, in respect of each respondent on whom service is not altogether dispensed with, either—
 
 - (a) the Court is satisfied that the respondent has taken some steps in the proceedings; or
-- (b) an affidavit in [form G 8](#DLM150186) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application (*see* [rule 127](#DLM145648)), or an affidavit has been filed showing that the respondent has been otherwise duly served in accordance with the directions of the Court or a Judge.
+- (b) an affidavit in [form G 8](#DLM150160) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application (*see* [rule 127](#DLM145648)), or an affidavit has been filed showing that the respondent has been otherwise duly served in accordance with the directions of the Court or a Judge.
 
-(2) If an order in [form G 9](#DLM150188) is made under [rule 126](#DLM145646) for substituted service by advertisement (for example, in [form G 10](#DLM150190)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM150194).
+(2) If an order in [form G 9](#DLM150160) is made under [rule 126](#DLM145646) for substituted service by advertisement (for example, in [form G 10](#DLM150160)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM150160).
 
 SR 1988/213 r 34(1), (4)
 
@@ -7370,71 +7370,205 @@ SR 1992/109 [r 677](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 r [62(1)](#DLM144748)
 
-<a id="DLM150161"></a>
+<a id="DLM2512079"></a>
 
 ### G 1 Front page for documents filed in Court
 
-r [72(1)(b)](#DLM144760)
+[r 72(1)(b)](#DLM144760)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_201_v1.jpg) In the Family Court at \[place\]No: \[full name, address, and occupation of applicant\] Applicant \[full name, address, and occupation of respondent(s)\] Respondent(s) \[Set out full description of document (including whether it is made without notice or on notice), its date, the Act under which the document is filed, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed.\] This document is filed by \[name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer\].
+In the Family Court at \[*place*\]
 
-<a id="DLM150163"></a>
+No:
+
+\[*full name, address, and occupation of applicant*\]
+
+Applicant
+
+\[*full name, address, and occupation of respondent(s)*\]
+
+Respondent(s)
+
+\[*Set out full description of document (including whether it is made without notice or on notice), its date, the Act under which the document is filed, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed*.\]
+
+This document is filed by (name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer).
+
+<a id="DLM2512080"></a>
 
 ### G 2 General heading of documents issued by Court or Registrar
 
-r [73(1)(b)](#DLM144762)
+[r 73(1)(b)](#DLM144762)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_202_v1.jpg) In the Family Court at \[place\]No: \[full name, address, and occupation of applicant\] Applicant \[full name, address, and occupation of respondent(s)\] Respondent(s)
+In the Family Court at \[*place*\]
 
-<a id="DLM150165"></a>
+No:
+
+\[*full name, address, and occupation of applicant*\]
+
+Applicant
+
+\[*full name, address, and occupation of respondent(s)*\]
+
+Respondent(s)
+
+<a id="DLM2512081"></a>
 
 ### G 3 Notice of change of representation or address for service
 
-rr [87(5)](#DLM144780), [117(3)](#DLM145632)
+[rr 87(5)](#DLM144780)[117(3)](#DLM145632)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_203_v1.jpg) (Front page—Form G 1) Take notice that— \* Delete if inapplicable. the lawyer for the applicant (or respondent or third party) is now \[name and address of lawyer and the lawyer's firm, if any\]. the applicant (or respondent or third party) now acts in person in place of \[name and address of previous lawyer and the lawyer's firm, if any\]. the address for service of the applicant (or respondent or third party) is now \[address complying with the definition of the term address for service in rule 8 of the Family Courts Rules 2002\]. Dated \[date\]. Applicant (or Respondent or Third party) \[If this document notifies a change of lawyer, it must be signed by the party personally or by the party's attorney.\] To the Family Court at \[place\] and To \[name of other party to proceeding\]
+###### (General heading—Form G 1)
 
-<a id="DLM150167"></a>
+**Take notice** that—
+
+\*the lawyer for the applicant (*or* respondent *or* third party) is now \[*name and address of lawyer and the lawyer's firm, if any*\].
+
+\*the applicant (*or* respondent *or* third party) now acts in person in place of \[*name and address of previous lawyer and the lawyer's firm, if any*\].
+
+\*the address for service of the applicant (*or* respondent *or* third party) is now \[*address complying with the definition of the term address for service in rule 8 of the Family Courts Rules 2002*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Dated \[*date*\].
+
+Applicant (*or* Respondent *or* Third party) \[*If this document notifies a change of lawyer, it must be signed by the party personally or by the party's attorney*.\]
+
+###### **To** the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** \[*name of other party to proceeding*\]
+
+<a id="DLM2512082"></a>
 
 ### G 4 Memorandum on first document filed by party
 
-r [82(1)](#DLM144775)
+[r 82(1)](#DLM144775)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_204_v1.jpg) This document is filed by the above-named applicant (or respondent, etc) in person. The address for service of the above-named applicant (or respondent, etc) is \[address\]. or This document is filed by \[name\], lawyer for the above-named applicant (or respondent, etc), of the firm of \[name\]. The address for service of the above-named applicant (or respondent, etc) is \[address\]. Documents for service on the above-named applicant (or respondent, etc) may be left at that address for service or may be— a posted to the lawyer at \[Post Office box address\]; or b left for the lawyer at a document exchange for direction to \[document exchange box number\]; or c transmitted to the lawyer by fax to \[fax number\]. or This document is filed by \[name\], lawyer for the above-named applicant (or respondent, etc), of the firm of \[name\], whose postal address is \[address\]. The lawyer's agent in the proceeding is \[address\]. The address for service of the above-named applicant (or respondent, etc) is \[address\]. Documents for service on the above-named applicant (or respondent, etc) may be left at that address for service or may be— a posted to the lawyer at \[Post Office box address\]; or b left for the lawyer at a document exchange for direction to \[document exchange box number\]; or c transmitted to the lawyer by fax to \[fax number\].
+This document is filed by the above-named applicant (or respondent, etc) in person. The address for service of the above-named applicant (*or* respondent, etc) is \[*address*\].
 
-<a id="DLM150169"></a>
+*or*
+
+This document is filed by \[*name*\], lawyer for the above-named applicant (*or* respondent, etc), of the firm of \[*name*\]. The address for service of the above-named applicant (*or* respondent, etc) is \[*address*\].
+
+Documents for service on the above-named applicant (*or* respondent, etc) may be left at that address for service or may be—
+
+- (a) posted to the lawyer at \[*Post Office box address*\]; or
+- (b) left for the lawyer at a document exchange for direction to \[*document exchange box number*\]; or
+- (c) transmitted to the lawyer by fax to \[*fax number*\].
+
+*or*
+
+This document is filed by \[*name*\], lawyer for the above-named applicant (*or* respondent, etc), of the firm of \[*name*\], whose postal address is \[*address*\].
+
+The lawyer's agent in the proceeding is \[*address*\].
+
+The address for service of the above-named applicant \[*or* respondent, etc) is \[*address*\].
+
+Documents for service on the above-named applicant (*or* respondent, etc) may be left at that address for service or may be—
+
+- (a) posted to the lawyer at \[*Post Office box address*\]; or
+- (b) left for the lawyer at a document exchange for direction to \[*document exchange box number*\]; or
+- (c) transmitted to the lawyer by fax to \[*fax number*\].
+
+<a id="DLM2512083"></a>
 
 ### G 5 Application form for order (*or* declaration) on notice
 
-r [20(1)(a)](#DLM144174)
+[r 20(1)(a)](#DLM144174)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_205_v1.jpg) (Front page—Form G 1) \[If the application form is not otherwise provided in these rules.\] I, \[full name of applicant\], apply for \[state precisely the nature of the order(s) or declaration(s) sought\]. This application is made on the grounds that \[specify the grounds on which the application is made, following the wording of the Act as closely as may be, and referring to any authority relied on.\] Signature of applicant Date To the Registrar Family Court at \[place\] and To \[set out the names and addresses of the persons intended to be served with the application\] This application is filed by \[full name\], whose address for service is \[address\]. \[The Registrar must complete the following appointment for hearing if an appearance is necessary or required.\] Date of hearing I appoint \[date\] at \[time\] at the Family Court at \[place\] for the hearing of this application. Registrar Date
+###### (General heading—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_206_v1.jpg) Notes Advice If you need help, consult a lawyer or contact a Family Court office immediately. Office hours The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+\[*If the application form is not otherwise provided in these rules.*\]
 
-<a id="DLM150172"></a>
+I, \[*full name of applicant*\], apply for \[*state precisely the nature of the order(s) or declaration(s) sought*\].
+
+This application is made on the grounds that \[*specify the grounds on which the application is made, following the wording of the Act as closely as may be, and referring to any authority relied on.*\]
+
+Date
+
+Signature of applicant
+
+###### **To** the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** \[*set out the names and addresses of the persons intended to be served with the application*\]
+
+This application is filed by \[*full name*\], whose address for service is \[*address*\].
+
+\[*The Registrar must complete the following appointment for hearing if an appearance is necessary or required.*\]
+
+###### Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512084"></a>
 
 ### G 6 Application form for order (*or* declaration) without notice
 
-r [20(1)(a)](#DLM144174)
+[r 20(1)(a)](#DLM144174)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_207_v1.jpg) (Front page—Form G 1) I, \[full name of applicant\], apply for \[state precisely the nature of the order(s) or declaration(s) sought\]. This application is made without notice because \[state reason(s) why the application is made without notice\]. This application is made on the grounds that \[specify the grounds on which the application is made, following the wording of the Act as closely as maybe, and referring to any authority relied on.\] Signature of applicant Date To the Registrar Family Court at \[place\] This application is filed by \[full name\], whose address for service is \[address\]. \[The Registrar must complete the following appointment for hearing if an appearance is necessary or required.\] Date of hearing I appoint \[date\] at \[time\] at the Family Court at \[place\] for the hearing of this application. Registrar Date
+###### (General heading—Form G 1)
 
-<a id="DLM150174"></a>
+I, \[*full name of applicant*\], apply for \[*state precisely the nature of the order(s) or declaration(s) sought*\].
 
-### G 7 Information sheet to accompany certain applications(including certain applications made without notice)
+This application is made without notice because \[*state reason(s) why the application is made without notice*\].
 
-r [20(1)(b)](#DLM144174)
+This application is made on the grounds that \[*specify the grounds on which the application is made, following the wording of the Act as closely as maybe, and referring to any authority relied on.*\]
 
-In the Family Court
+Date
 
-at \[*place*\]
+Signature of applicant
 
-No: FAM-
+###### **To** the Registrar
+
+Family Court at \[*place*\]
+
+This application is filed by \[*full name*\], whose address for service is \[*address*\].
+
+\[*The Registrar must complete the following appointment for hearing if an appearance is necessary or required.*\]
+
+###### Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
+
+Date
+
+Registrar
+
+<a id="DLM2512085"></a>
+
+### G 7 Information sheet to accompany certain applications (including certain applications made without notice)
+
+[r 20(1)(b)](#DLM144174)
+
+In the Family Court at \[*place*\]
+
+No: FAM—
 
 This information sheet accompanies applications for the following order(s): \[*list orders*\]
 
-###### Applicant's full name:
+Applicant's full name:
 
 \*Home address:
 
@@ -7462,7 +7596,7 @@ Ethnic origin: \[*select from the following list*\]
 - Indian
 - Other: \[*specify*\]
 
-\* Country of residence:
+\*Country of residence:
 
 Interpreter required: Yes/No
 
@@ -7472,7 +7606,7 @@ Language: \[*specify*\]
 | --- |
 | \*The applicant may delete these items from copies to be served. |
 
-###### Full name of other party (*or* other applicant (in the case of a joint application)):
+Full name of other party (*or* other applicant \[*in the case of a joint application*\]):
 
 Relationship to applicant:
 
@@ -7508,13 +7642,13 @@ Interpreter required: Yes/No
 
 Language: \[*specify*\]
 
-###### Date of marriage or civil union:
+Date of marriage or civil union:
 
 Place of marriage or civil union:
 
 Date by which de facto relationship had begun:
 
-###### Children affected by the application:
+Children affected by the application:
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7534,7 +7668,6 @@ Date by which de facto relationship had begun:
 | 8 | Indian |
 | 9 | Other: \[*specify*\] |
 |  |  |
-|  |  |
 
 Previous applications: \[*give the file number of any previous applications between the parties, and the court where they were filed*\]
 
@@ -7549,273 +7682,850 @@ Email address:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form G 7: substituted, on 7 August 2008, by [rule 23](../2008/207-family-courts-amendment-rules-2008.md#DLM1425834) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Form G 7 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form G 7 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “civil union or” after the words “married to, or in a” where they first appear.
-- Form G 7 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “, or the joint applicants, are married to or in a civil union or de facto relationship with each other” for the words “are married to each other or in a de facto relationship, or if joint applicants are married to each other or in a de facto relationship”.
-- Form G 7 was amended, as from 1 July 2005, by rule [31(1)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326647) Family Courts Amendment Rules 2005 (SR 2005/101) by reversing the order of the consecutive items “Age (in years at date of application)” and “Date of birth”.
-- Form G 7 was amended, as from 1 July 2005, by rule [31(1)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326647) Family Courts Amendment Rules 2005 (SR 2005/101) by omitting the words “(in years at date of application)” from the item “Age (in years at date of application)”.
-- Form G 7 was amended, as from 1 July 2005, by rule [31(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326647) Family Courts Amendment Rules 2005 (SR 2005/101) by inserting the item “Relationship of applicant to any children affected by the application” after the item “\*Country of residence”.
-- Form G 7 was amended, as from 1 July 2005, by rule [31(3)](../2005/101-family-courts-amendment-rules-2005.md#DLM326647) Family Courts Amendment Rules 2005 (SR 2005/101) by inserting the item “Relationship of respondent to any children affected by the application” after the item “Country of residence”.
-- Form G 7 was amended, as from 1 July 2005, by rule [31(4)](../2005/101-family-courts-amendment-rules-2005.md#DLM326647) Family Courts Amendment Rules 2005 (SR 2005/101) by omitting the column headed “Age at application” from the table in item “Children affected by the application”.
+- Form G 7 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form G 7 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “civil union or” after the words “married to, or in a” where they first appear.
+- Form G 7 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “, or the joint applicants, are married to or in a civil union or de facto relationship with each other” for the words “are married to each other or in a de facto relationship, or if joint applicants are married to each other or in a de facto relationship”.
+- Form G 7 was amended, as from 1 July 2005, by [rule 31(1)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326647) Family Courts Amendment Rules 2005 (SR 2005/101) by reversing the order of the consecutive items “Age (in years at date of application)” and “Date of birth”.
+- Form G 7 was amended, as from 1 July 2005, by [rule 31(1)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326647) Family Courts Amendment Rules 2005 (SR 2005/101) by omitting the words “(in years at date of application)” from the item “Age (in years at date of application)”.
+- Form G 7 was amended, as from 1 July 2005, by [rule 31(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326647) Family Courts Amendment Rules 2005 (SR 2005/101) by inserting the item “Relationship of applicant to any children affected by the application” after the item “\*Country of residence”.
+- Form G 7 was amended, as from 1 July 2005, by [rule 31(3)](../2005/101-family-courts-amendment-rules-2005.md#DLM326647) Family Courts Amendment Rules 2005 (SR 2005/101) by inserting the item “Relationship of respondent to any children affected by the application” after the item “Country of residence”.
+- Form G 7 was amended, as from 1 July 2005, by [rule 31(4)](../2005/101-family-courts-amendment-rules-2005.md#DLM326647) Family Courts Amendment Rules 2005 (SR 2005/101) by omitting the column headed “Age at application” from the table in item “Children affected by the application”.
 
 </details>
 
-<a id="DLM150186"></a>
+<a id="DLM2512086"></a>
 
 ### G 8 Affidavit of service
 
-rr [127(1)(b)](#DLM145648), [298(1)(b)](#DLM148203), [358(d)](#DLM149122), [416(1)(b)](#DLM150121)
+[r 127(1)(b)](#DLM145648), [r 298(1)(b)](#DLM148203), [r 358(d)](#DLM149122), [r 416(1)(b)](#DLM150121)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_211_v1.jpg) (Front page—Form G 1) I, \[full name\], of \[address\], \[occupation\], swear (or affirm): 1 On \[date\], I duly served on \[full name\], party to these proceedings, a copy of: \[specify each document served, giving its date and a sufficient description to enable it to be identified\] by delivering them to that party personally at \[address\]. 2 The party is personally known to me by reasons of the following facts: \[state the facts establishing personal knowledge\]. or 2 The party is not personally known to me, but I believe that the person served by me is that party by reason of the following facts: \[state the facts on which the deponent relies\]. Signature of deponent Sworn (or Affirmed) at \[place\], \[date\], before me: Registrar (or Justice of the Peace or Solicitor of the High Court)
+###### (General heading—Form G 1)
 
-<a id="DLM150188"></a>
+I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm**):
+
+- 1 On \[*date*\], I duly served on \[*full name*\], party to these proceedings, a copy of: \[*specify each document served, giving its date and a sufficient description to enable it to be identified*\] by delivering them to that party personally at \[*address*\].
+- 2 The party is personally known to me by reasons of the following facts: \[*state the facts establishing personal knowledge*\].
+
+*or*
+
+- 2 The party is not personally known to me, but I believe that the person served by me is that party by reason of the following facts: \[*state the facts on which the deponent relies*\].
+
+Signature of deponent
+
+**Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
+
+Registrar/Justice of the Peace or Solicitor of the High Court/Solicitor of the High Court
+
+<a id="DLM2512087"></a>
 
 ### G 9 Order for substituted service
 
-r [126(2)](#DLM145646)
+[r 126(2)](#DLM145646)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_212_v1.jpg) (General heading—Form G 2) On application made to it, the Court orders— a that personal service on the respondent of the application for \[specify order(s) or declarations(s) applied for\] be dispensed with; and b that service on the respondent be effected by \[specify instructions as to advertising or otherwise\]; and c that the time within which the respondent may file a notice of defence to the application (or request for an appearance) be fixed at \[specify number\] days from \[date of publication of the advertisement or as otherwise ordered\]. Registrar Date
+###### (General heading—Form G 2)
 
-<a id="DLM150190"></a>
+On application made to it, the Court orders—
+
+- (a) that personal service on the respondent of the application for \[*specify order(s) or declarations(s) applied for*\] be dispensed with; and
+- (b) that service on the respondent be effected by \[*specify instructions as to advertising or otherwise*\]; and
+- (c) that the time within which the respondent may file a notice of defence to the application (*or* request for an appearance) be fixed at \[*specify number*\] days from \[*date of publication of the advertisement or as otherwise ordered*\].
+
+Date
+
+Registrar
+
+<a id="DLM2512088"></a>
 
 ### G 10 Notice by advertisement
 
-rr [126(2)(b)](#DLM145646), [263(1)](#DLM147559)
+[rr 126(2)(b)](#DLM145646)[263(1)](#DLM147559)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_213_v1.jpg) (General heading—Form G 2) To \[full name\], \[occupation\], formerly of \[address\] \[Full name of applicant\] has filed an application against you for the following order(s) (or declaration(s)): \[specify order(s) or declaration(s) applied for\]. or \[If the application is made under the Protection of Personal and Property Rights Act 1988 or the Children, Young Persons, and Their Families Act 1989.\] \[Full name\] has filed an application in respect of \[name of the person the application is about\] for the following order(s) (or declaration(s)): \[specify order(s) or declaration(s) applied for\]. A copy of the application, with a notice containing information for you, may be obtained from my office. or \[If the application is made under the Domestic Violence Act 1995.\] \[Full name\] has filed an application in respect of \[name of the person the application is about\] for the following order(s) (or declaration(s)): \[specify order(s) or declaration(s) applied for\]. A copy of the application, with a notice containing information for you, may be obtained from my office. The application has been set down for hearing on \[date\]. If you do not file a notice of defence to the application (or a notice of intention to appear in respect of the application) on or before \[date\], the application may be dealt with in your absence.
+###### (General heading—Form G 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_214_v2.jpg) or \[If the application is for an order dissolving a marriage.\] If you do not file at least 1 of the following documents, the case may proceed without you being heard: • a notice of defence, on or before \[date\]: • a request for an appearance, on or before \[date\]: • a request for a hearing, on or before \[date\] Registrar Date Any person knowing the whereabouts of \[full name\] is asked to bring this notice to his (or her) attention.
+**To** \[*full name*\], \[*occupation*\], formerly of \[*address*\]
+
+\[*Full name of applicant*\] has filed an application against you for the following order(s) (*or* declaration(s)):
+
+\[*specify order(s) or declaration(s) applied for*\].
+
+**or**
+
+\[*If the application is made under the Protection of Personal and Property Rights Act 1988 or the Children, Young Persons, and Their Families Act 1989.*\]
+
+\[*Full name*\] has filed an application in respect of \[*name of the person the application is about*\] for the following order(s) (*or* declaration(s)): \[*specify order(s) or declaration(s) applied for*\].
+
+A copy of the application, with a notice containing information for you, may be obtained from my office.
+
+**or**
+
+\[*If the application is made under the Domestic Violence Act 1995.*\]
+
+\[*Full name*\] has filed an application in respect of \[*name of the person the application is about*\] for the following order(s) (*or* declaration(s)): \[*specify order(s) or declaration(s) applied for*\].
+
+A copy of the application, with a notice containing information for you, may be obtained from my office.
+
+The application has been set down for hearing on \[*date*\].
+
+If you do not file a notice of defence to the application (*or* a notice of intention to appear in respect of the application) on or before \[*date*\], the application may be dealt with in your absence.
+
+**or**
+
+\[*If the application is for an order dissolving a marriage or civil union*\].)
+
+If you do not file at least 1 of the following documents, the case may proceed without you being heard:
+
+- a notice of defence, on or before \[*date*\]:
+- a request for an appearance, on or before \[*date*\]:
+- a request for a hearing, on or before \[*date*\].
+
+Date
+
+Registrar
+
+Any person knowing the whereabouts of \[*full name*\]is asked to bring this notice to his (*or* her) attention.
 
 <details><summary>Amendment history</summary>
 
-- Form G10 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form G10 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 
 </details>
 
-<a id="DLM150194"></a>
+<a id="DLM2512089"></a>
 
 ### G 11 Affidavit of advertising
 
-rr [128](#DLM145649), [263(2)](#DLM147559), [298(2)](#DLM148203)
+[r 128](#DLM145649)[r 263(2)](#DLM147559)[r 298(2)](#DLM148203)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_215_v1.jpg) I, \[full name\], of \[address\], \[occupation\], swear (or affirm): 1 Notice to \[name of party whose whereabouts are unknown\] of the application for \[specify the order(s) or declaration(s) sought\] \* Insert if application is made under the Protection of Personal and Property Rights Act 1988 or the Children, Young Persons, and Their Families Act 1989. in respect of \[full name of the person in respect of whom the application is made\] (a copy of which notice is annexed to this affidavit and marked with the letter A) was advertised as follows: • \[state the name of each newspaper, and the place and date of publication\]. 2 Extracts that are taken from the above newspapers and that contain the advertisements are annexed to this affidavit and marked with the letters B, C, etc. Signature of deponent Sworn (or Affirmed) at \[place\], \[date\], before me: Registrar (or Justice of the Peace or Solicitor of the High Court)
+###### (General heading—Form G 1)
 
-<a id="DLM150196"></a>
+I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm**):
+
+- (1) Notice to \[*name of party whose whereabouts are unknown*\] of the application for \[*specify the order(s) or declaration(s) sought*\] \*in respect of \[*full name of the person in respect of whom the application is made*\] (a copy of which notice is annexed to this affidavit and marked with the letter A) was advertised as follows:
+
+  \[*state the name of each newspaper, and the place and date of publication*\].
+
+|  |
+| --- |
+| \*Insert if application is made under the Protection of Personal and Property Rights Act 1988 or the Children, Young Persons, and Their Families Act 1989. |
+
+- (2) Extracts that are taken from the above newspapers and that contain the advertisements are annexed to this affidavit and marked with the letters B, C, etc.
+
+Signature:
+
+**Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
+
+Registrar/Justice of the Peace/Solicitor of the High Court
+
+<a id="DLM2512090"></a>
 
 ### G 12 Notice of defence
 
-r [40(a)](#DLM144707)
+[r 40(a)](#DLM144707)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_216_v1.jpg) (Front page—Form G 1) I, \[full name\], of \[address\], \[occupation\], give notice that I intend to defend the application for \[specify the order(s) or declaration(s) opposed\]. I say in answer to the applicant,— 1 \[State whether the facts given in the application are accepted or rejected. If any facts are rejected, state reasons.\] 2 \[Set out sufficient information to inform the Court of the facts relied on by the defence.\] 3 \[Set out any facts relating to the application or to the circumstances that have existed or exist between the parties that the Court should be told about.\] \* Delete if inapplicable. I claim, in reply to the application, the following relief: \[specify order(s) or other relief sought\]. I request the Registrar of the Court to arrange a mediation conference (or settlement conference) to discuss this matter. Signature of respondent Date To the Registrar Family Court at \[place\] and To the applicant This notice is filed by \[full name\], whose address for service is at \[address\].
+###### (General heading—Form G 1)
 
-<a id="DLM150198"></a>
+I, \[*full name*\], of \[*address*\], \[*occupation*\], give notice that I intend to defend the application for \[*specify the order(s) or declaration(s) opposed*\].
+
+I say in answer to the applicant,—
+
+- 1 \[*State whether the facts given in the application are accepted or rejected. If any facts are rejected, state reasons.*\]
+- 2 \[*Set out sufficient information to inform the Court of the facts relied on by the defence.*\]
+- 3 \[*Set out any facts relating to the application or to the circumstances that have existed or exist between the parties that the Court should be told about.*\]
+
+\*I claim, in reply to the application, the following relief: \[*specify order(s) or other relief sought*\].
+
+\*I request the Registrar of the Court to arrange a mediation conference (*or* settlement conference) to discuss this matter.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Signature of respondent
+
+###### **To** the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** the applicant
+
+This notice is filed by \[*full name*\], whose address for service is at \[*address*\].
+
+<a id="DLM2512091"></a>
 
 ### G 13 Notice of intention to appear
 
-r [40(b)](#DLM144707)
+[r 40(b)](#DLM144707)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_217_v1.jpg) (Front page—Form G 1) I, \[full name\], of \[address\], \[occupation\], give notice that I intend to appear at the hearing of the application of \[name of applicant\]. I intend to support the application for the following order(s) (or declaration(s)): \[specify each order or declaration sought by the applicant in respect of which you wish to support the application\]. I intend to oppose the application for the following order(s) (or declaration(s)): \[specify each order or declaration sought by the applicant in respect of which you wish to oppose the application\]. I say: 1 A copy of the application was served on me. 2 \[State whether you agree or disagree with the information stated in the application. If you disagree with any of the information, give your reasons for doing so.\] 3 \[State why you support or oppose the application.\] 4 \[State any other information relating to the application, or the circumstances of the matter, that you think the Court should know about.\] \[If the application is made under the Children, Young Persons, and Their Families Act 1989.\] My relationship or status in relation to the child (or young person) the application is about is as follows: \[specify\]. This notice is given in my capacity as: \[specify capacity\]. Signature Date
+###### (General heading—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_218_v1.jpg) To the Registrar Family Court at \[place\] and To the applicant \[If the application is made under the Children, Young Persons, and Their Families Act 1989.\] and To the barrister or solicitor representing the child (or young person) the application is about. This notice is filed by \[full name\], whose address for service is at \[address\].
+I, \[*full name*\], of \[*address*\], \[*occupation*\], give notice that I intend to appear at the hearing of the application of \[*name of applicant*\].
 
-<a id="DLM150801"></a>
+I intend to support the application for the following order(s) (or declaration(s)): \[*specify each order or declaration sought by the applicant in respect of which you wish to support the application*\].
+
+I intend to oppose the application for the following order(s) (*or* declaration(s)): \[*specify each order or declaration sought by the applicant in respect of which you wish to oppose the application*\].
+
+I say:
+
+- (1) A copy of the application was served on me.
+- (2) \[*State whether you agree or disagree with the information stated in the application. If you disagree with any of the information, give your reasons for doing so.*\]
+- (3) \[*State why you support or oppose the application.*\]
+- (4) \[*State any other information relating to the application, or the circumstances of the matter, that you think the Court should know about.*\]
+
+\[*If the application is made under the Children, Young Persons, and Their Families Act 1989.*\]
+
+My relationship or status in relation to the child (*or* young person) the application is about is as follows: \[*specify*\].
+
+This notice is given in my capacity as: \[*specify capacity*\].
+
+Date
+
+Signature
+
+###### **To** the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** the applicant
+
+\[*If the application is made under the Children, Young Persons, and Their Families Act 1989.*\]
+
+**and**
+
+**To** the barrister or solicitor representing the child (*or* young person) the application is about.
+
+This notice is filed by \[*full name*\], whose address for service is at \[*address*\].
+
+<a id="DLM2512092"></a>
 
 ### G 14 Notice to admit facts
 
-r [138(1)](#DLM145669)
+[r 138(1)](#DLM145669)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_219_v1.jpg) (Front page—Form G 1) To \[party served\] This notice requires you, within 7 working days after the date on which this notice is served on you, to admit, for the purpose of this proceeding only, the following facts: \[set out, and number, the facts required to be admitted\] (Lawyer for) \[party giving notice\] Date
+###### (General heading—Form G 1)
 
-<a id="DLM150803"></a>
+**To** \[*party served*\]
+
+This notice requires you, within 7 working days after the date on which this notice is served on you, to admit, for the purpose of this proceeding only, the following facts:
+
+\[*set out, and number, the facts required to be admitted*\].
+
+Date
+
+(Lawyer for) \[*party giving notice*\]
+
+<a id="DLM2512093"></a>
 
 ### G 15 Order for discovery of documents
 
-r [141(3)(a)](#DLM145673)
+[r 141(3)(a)](#DLM145673)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_220_v1.jpg) (General heading—Form G 2) To the applicant (or respondent) You are ordered to file an affidavit stating whether certain documents are in your possession or power, or whether they have been in your possession or power. The specific matters in relation to which discovery of documents is required are as follows: \[specify 1 2 3 etc\]. The affidavit must be filed within 10 working days of service of this order on you. You must serve a copy of the affidavit on \[full name\], the party who applied for this order Registrar Date
+###### (General heading—Form G 2)
 
-<a id="DLM150805"></a>
+**To** the applicant (*or* respondent)
+
+You are ordered to file an affidavit stating whether certain documents are in your possession or power, or whether they have been in your possession or power.
+
+The specific matters in relation to which discovery of documents is required are as follows:
+
+\[*specify*
+
+- 1 \_\_\_\_
+- 2 \_\_\_\_
+- 3 \_\_\_\_ *etc*\].
+
+The affidavit must be filed within 10 working days of service of this order on you.
+
+You must serve a copy of the affidavit on \[*full name*\], the party who applied for this order.
+
+Date
+
+Registrar
+
+<a id="DLM2512094"></a>
 
 ### G 16 Affidavit of documents
 
-rr [141(4)(a)](#DLM145673), [142(1)(a)](#DLM145674)
+[rr 141(4)(a)](#DLM145673)[142(1)(a)](#DLM145674)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_221_v2.jpg) (Front page—Form G 1) I, \[full name\], of \[address\], \[occupation\], swear (or affirm): 1 I have in my possession or power the documents specified in the first and second parts of Schedule 1 of this affidavit. 2 I object to producing the documents specified in the second part of Schedule 1 of this affidavit on the following grounds: \[state on what grounds the objection is made and verify the facts as far as possible\]. 3 I have had, but have not now, in my possession or power the documents specified in Schedule 2 of this affidavit. 4 To the best of my knowledge and belief, the documents specified in Schedule 2 of this affidavit are in the possession of the persons specified in that schedule in relation to those documents. 5 To the best of my knowledge, information, and belief, I have not now and have never had in my possession or power, or in the possession or power of my lawyer or of my agent or of any other person on my behalf, any document relating to the matters specified in the order for discovery, or any of them, except the documents specified in Schedules 1 and 2 of this affidavit. Schedule 1 Part 1 \[List documents to be produced\] Part 2 \[List documents the production of which is the subject of objection\].
+###### (General heading—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_222_v1.jpg) Schedule 2 \[List documents formerly in possession or power of deponent but now in possession of another person.\] DocumentsName of person in possession Signature of deponent Sworn (or Affirmed) at \[place\], \[date\], before me: Registrar (or Justice of the Peace or Solicitor of the High Court)
+I, \[*full name*\], of \[*address*\], \[*occupation*\], swear (*or* affirm):
 
-<a id="DLM150808"></a>
+- (1) I have in my possession or power the documents specified in the first and second parts of Schedule 1 of this affidavit.
+- (2) I object to producing the documents specified in the second part of Schedule 1 of this affidavit on the following grounds: \[*state on what grounds the objection is made and verify the facts as far as possible*\].
+- (3) I have had, but have not now, in my possession or power the documents specified in Schedule 2 of this affidavit.
+- (4) To the best of my knowledge and belief, the documents specified in Schedule 2 of this affidavit are in the possession of the persons specified in that schedule in relation to those documents.
+- (5) To the best of my knowledge, information, and belief, I have not now and have never had in my possession or power, or in the possession or power of my lawyer or of my agent or of any other person on my behalf, any document relating to the matters specified in the order for discovery, or any of them, except the documents specified in Schedules 1 and 2 of this affidavit.
+
+###### **Schedule 1**
+
+###### Part 1
+
+\[*List documents to be produced.*\]
+
+###### Part 2
+
+\[*List documents the production of which is the subject of objection.*\]
+
+###### **Schedule 2**
+
+\[*List documents formerly in possession or power of deponent but now in possession of another person.*\]
+
+|  |  |
+| --- | --- |
+| *Documents* | *Name of person in possession* |
+|  |  |
+|  |  |
+|  |  |
+
+Signature of deponent
+
+Sworn (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
+
+Registrar
+
+(Justice of the Peace/Solicitor of the High Court)
+
+<a id="DLM2512095"></a>
 
 ### G 17 Application for fixture
 
-rr [267(2)](#DLM147563), [296(3)](#DLM148201), [352(1)](#DLM149105), [415(2)](#DLM150120)
+[r 267(2)](#DLM147563), [r 296(3)](#DLM148201), [r 352(1)](#DLM149105), [r 415(2)](#DLM150120)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_223_v1.jpg) (Front page—Form G 1) We (or I) apply for a fixture for the hearing of the application. \* Delete if inapplicable. We are parties to the application. I am a party to the application. We (or I) say: 1 A notice of defence has been filed. 1 The time for filing a notice of defence has expired. 1 A notice of intention to appear has been filed by each party. 1 The time for filing a notice of intention to appear has expired. 2 No request has been made for the convening of a mediation (or pre-hearing) conference. 2 The request for the convening of a mediation (or pre-hearing) conference has been disposed of. † Delete if this application is not signed by, or on behalf of, all parties to the proceeding. 3 All interlocutory matters have been completed. 4 We (or I) believe that the application is in all respects ready for hearing. 5 The estimated duration of the hearing is \[state duration\]. 6 We (or I) certify that we (or I) have carried out our (or my) responsibilities under section 8(1) of the Family Proceedings Act 1980.
+###### (General heading—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_224_v1.jpg) (Lawyer for) applicant Date \* Delete if inapplicable. Barrister or solicitor for the child (or young person) in respect of whom the application is made Date † Repeat if more than 1 other party. (Lawyer for) other party To the Registrar Family Court at \[place\] Date and time of fixture: Registrar Date
+We (or I) apply for a fixture for the hearing of the application.
 
-<a id="DLM150811"></a>
+\*We are parties to the application.
+
+\*I am a party to the application.
+
+We (or I) say:
+
+- (\*1) A notice of defence has been filed.
+- (\*1) The time for filing a notice of defence has expired.
+- (\*1) A notice of intention to appear has been filed by each party.
+- (\*1) The time for filing a notice of intention to appear has expired.
+- (\*2) No request has been made for the convening of a mediation (*or* pre-hearing) conference.
+- (\*2) The request for the convening of a mediation (*or* pre-hearing) conference has been disposed of.
+- (†3) All interlocutory matters have been completed.
+- (4) We (*or* I) believe that the application is in all respects ready for hearing.
+- (5) The estimated duration of the hearing is \[*state duration*\].
+- (\*6) We (*or* I) certify that we (*or* I) have carried out our (*or* my) responsibilities under section 8(1) of the Family Proceedings Act 1980.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+| †Delete if this application is not signed by, or on behalf of, all parties to the proceeding. |
+
+Date
+
+(Lawyer for) applicant
+
+\*Barrister or solicitor for the child (*or* young person) in respect of whom the application is made
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+\*\*(Lawyer for) other party
+
+Date
+
+\*\*Repeat if more than 1 other party.
+
+###### **To** the Registrar
+
+Family Court at \[*place*\]
+
+Date and time of fixture:
+
+Registrar
+
+Date
+
+<a id="DLM2512096"></a>
 
 ### G 18 Witness summons
 
-r [50(1)](#DLM144727)
+[r 50(1)](#DLM144727)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_225_v1.jpg) (General heading—Form G 2) To \[name, address, occupation\] You are ordered to attend at the Family Court at \[place\] on \[date and time\], and then from day to day until you are discharged from attendance, to give evidence on behalf of \[state party\] in the above-named proceeding. \* Delete if inapplicable. And you are ordered to bring with you and produce at the same time and place the following documents: \[set out details of the documents to be produced\]. This summons is issued by \[full name\], (lawyer for) the \[state party\]. Registrar Date
+###### (General heading—Form G 2)
 
-<a id="DLM150813"></a>
+**To** \[*name, address, occupation*\]
+
+You are ordered to attend at the Family Court at \[*place*\] on \[*date and time*\], and then from day to day until you are discharged from attendance, to give evidence on behalf of \[*state party*\] in the above-named proceeding.
+
+\*And you are ordered to bring with you and produce at the same time and place the following documents: \[*set out details of the documents to be produced*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+This summons is issued by \[*full name*\], (lawyer for) the \[*state party*\].
+
+Date
+
+Registrar
+
+<a id="DLM2512097"></a>
 
 ### G 19 Order (*or* declaration)
 
-r [62(1)](#DLM144748)
+[r 62(1)](#DLM144748)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_226_v1.jpg) (General heading—Form G 2) On application made to it, the Court makes the following order (or declaration): \[state the order or declaration made\]. This order (or declaration) is made under \[specify the section and Act under which the order or declaration is made\]. \* Delete if inapplicable. This order (or declaration) is made with the consent of each party to the proceedings. Registrar Date
+###### (General heading—Form G 2)
 
-<a id="DLM150815"></a>
+On application made to it, the Court makes the following order (or declaration):
+
+\[*state the order or declaration made*\].
+
+This order (or declaration) is made under (specify the section and Act under which the order or declaration is made).
+
+\*This order (or declaration) is made with the consent of each party to the proceedings.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+<a id="DLM2512098"></a>
 
 ### G 20 Interlocutory application on notice
 
-r [223(1)](#DLM146794)
+[r 223(1)](#DLM146794)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_227_v1.jpg) (Front page—Form G 1) I, \[full name of applicant\], apply for \[specify the order(s) or declaration(s) sought, numbering them if more than 1 is sought\] on the grounds that \[state concisely the grounds in respect of each order sought\]. This application is made in reliance on \[state any statutory provision, regulation, rule, or principle of law relied on\]. Signature of \[full name\], \[lawyer for\] \[party applying\] Date To the Registrar Family Court at \[place\] and To \[list, if practicable, the names and addresses of the persons required or intended to be served with the application\] \* Delete if inapplicable. Date of hearing I appoint \[date\] at \[time\] at the Family Court at \[place\] for the hearing of this application Registrar Date
+###### (Front page—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_228_v1.jpg) Notes Advice If you need help, consult a lawyer or contact a Family Court office immediately. Office hours The office of the Family Court is open from 8.30 am to 5 pm Mondays to Fridays inclusive.
+I, \[*full name of applicant*\], apply for \[*specify the order(s) or declaration(s) sought, numbering them if more than 1 is sought*\] on the grounds that \[*state concisely the grounds in respect of each order sought*\].
 
-<a id="DLM150818"></a>
+This application is made in reliance on \[*state any statutory provision, regulation, rule, or principle of law relied on*\].
+
+Date
+
+Signature of \[*full name*\], \[*lawyer for*\] \[*party applying*\]
+
+###### To the Registrar
+
+Family Court
+
+at \[*place*\]
+
+###### and
+
+**To** \[*list, if practicable, the names and addresses of the persons required or intended to be served with the application*\]
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
+
+Date
+
+Registrar
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Notes
+
+*Advice*
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+*Office hours*
+
+The office of the Family Court is open from 8.30 am to 5 pm Mondays to Fridays inclusive.
+
+<a id="DLM2512099"></a>
 
 ### G 21 Interlocutory application without notice
 
-r [223(2)](#DLM146794)
+[r 223(2)](#DLM146794)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_229_v1.jpg) (Front page—Form G 1) I, \[full name of applicant\], apply for \[specify the order(s) or declaration(s) sought, numbering them if more than 1 is sought\] on the grounds that \[state concisely the grounds in respect of each order sought\]. This application is made in reliance on \[state any statutory provision, regulation, rule, or principle of law relied on\]. Certified under the rules of Court to be correct. Signature of \[full name\], \[lawyer for\] \[party applying\] Date To the Registrar Family Court at \[place\] \* Delete if inapplicable. Date of hearing I appoint \[date\] at \[time\] at the Family Court at \[place\] for the hearing of this application. Registrar Date
+###### (Front page—Form G 1)
+
+I, \[*full name of applicant*\], apply for \[*specify the order(s) or declaration(s) sought, numbering them if more than 1 is sought*\] on the grounds that \[*state concisely the grounds in respect of each order sought*\].
+
+This application is made in reliance on \[*state any statutory provision, regulation, rule, or principle of law relied on*\].
+
+Certified under the rules of Court to be correct.
+
+Date
+
+Signature of \[*full name*\], \[*lawyer for*\] \[*party applying*\]
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
+
+Date
+
+Registrar
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
 <a id="DLM150820"></a>
 
 ## Schedule 2 Forms for Proceedings under Adoption Act 1955
 
-<a id="DLM150821"></a>
+<a id="DLM2512500"></a>
 
 ### A 1 Front page for documents filed in Court under Adoption Act 1955
 
-[r 72(1)(a)](#DLM144760), [241(1)](#DLM147527)
+[rr 72(1)(a)](#DLM144760)[241(1)](#DLM147527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_231_v2.jpg)
+In the Family Court at \[*place*\]
 
-<a id="DLM150823"></a>
+Adoption no:
+
+In the matter of the Adoption Act 1955
+
+and
+
+In the matter of an application by \[*full name(s)*\] to adopt a child.
+
+\[*Set out full description of document (including whether it is made with or without notice), its date, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed.*\]
+
+This document is filed by \[*name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer*\].
+
+<a id="DLM2512501"></a>
 
 ### A 2 Heading of documents issued by Court or Registrar under Adoption Act 1955
 
-[r 73(1)(a)](#DLM144762), [241(1)](#DLM147527)
+[rr 73(1)(a)](#DLM144762), [241(1)](#DLM147527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_232_v1.jpg)
+In the Family Court at \[*place*\]
 
-<a id="DLM150825"></a>
+Adoption no:
+
+In the matter of the Adoption Act 1955
+
+and
+
+In the matter of an application by \[*full name(s)*\] to adopt a child.
+
+<a id="DLM2512502"></a>
 
 ### A 3 Application for adoption order
 
-r [241(1)](#DLM147527)
+[r 241(1)](#DLM147527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_233_v1.jpg) (Front page—Form A 1) We (or I), \[full name(s)\], of \[address\], \[occupation\], will apply to the Family Court at \[place\] on \[to be filled in by the Registrar\] \[date\], \[time\], to adopt \[\* Name may be omitted if applicants so wish. full name\] a \[sex\] child, born at \[place\] on \[date\]. We desire that on the making of the adoption order the names of the child will be \[full name\]. The following information is submitted for the purposes of re-registration of the birth: Age of male applicant at date of child's birth: Birthplace of male applicant: Age of female applicant at date of child's birth: Birthplace of female applicant: Maiden surname of female applicant: \* Delete if inapplicable. We (do not) desire that the words adoptive parent(s) appear on the face of any certified copy of the entry of birth of the child after the birth has been re-registered. Dated at \[place\], \[date\] Signature Signature
+###### (Front page—Form A 1)
 
-<a id="DLM150827"></a>
+We (*or* I), \[*full name(s)*\], of \[*address*\], \[*occupation*\], will apply to the Family Court at \[*place*\] on \[*to be filled in by the Registrar*\] \[*date*\], \[*time*\], to adopt \[\**full name*\] a \[*sex*\]child, born at \[*place*\] on \[*date*\].
+
+|  |
+| --- |
+| \*Name may be omitted if applicants so wish. |
+
+We desire that on the making of the adoption order the names of the child will be \[*full name*\].
+
+The following information is submitted for the purposes of re-registration of the birth:
+
+|  |
+| --- |
+| Age of male applicant at date of child's birth: |
+| Birthplace of male applicant: |
+| Age of female applicant at date of child's birth: |
+| Birthplace of female applicant: |
+| Maiden surname of female applicant: |
+
+\*We (\*do not) desire that the words 'adoptive parent(s)' appear on the face of any certified copy of the entry of birth of the child after the birth has been re-registered.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Dated at \[*place*, \[*date*\]
+
+Signature
+
+Signature
+
+<a id="DLM2512503"></a>
 
 ### A 4 Consent to adoption order
 
-r [246(1)](#DLM147533)
+[r 246(1)](#DLM147533)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_234_v4.jpg) \[General form\] (Front page—Form A 1) We (or I), \[full name(s)\], of \[address\], \[occupation\], the parents (or the mother or the father or the guardian) of \[full name\], a \[sex\] child, born at \[place\] on \[date\], consent to an order being made for the adoption of that child by \[full name\], of \[address\], \[occupation\], \* Delete if inapplicable. and \[full name\], \[address\], \[occupation\], his (or her) spouse. \[If required under rule 245(1)(a),\] a copy of the entry in the register of births relating to the said child is annexed.\] We (or I) have read the explanation of the effect of an order set out below. Signed by \[full name\] on \[date\], in the prescence of † Witness must be 1 of the persons specified in section 7(8) of the Adoption Act 1955, but not the lawyer acting for the applicants. — ) ) A B \[occupation and address\]. Signed by \[full name\] on \[date\], in the prescence of— ) ) C D \[occupation and address\]. Effect of adoption order On the making of an adoption order,— a the child is deemed for all purposes and as regards all relationships to become a child of the adoptive parents: b rights of guardianship and existing relationships in respect of the child cease except for the very special purpose of determining forbidden relationships in connection with marriage and with the crime of incest: c rights in respect of property and succession to property are determined according to the relationships created by the adoption, but property rights acquired before the adoption are not affected:
+###### \[*General form*\] (Front page—Form A 1
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_235_v2.jpg) d any paternity order or maintenance order or agreement that provides for maintenance of the child, if made before the adoption order, ceases to have any effect except as to arrears owing and except if the child is adopted by the mother or by the mother and her husband. However, if the child is adopted by the mother or by the mother and her husband, the adoption does not prevent the making of any paternity order or main- tenance order that could previously have been made or prevent the mother from making an application for a paternity order or a maintenance order: e the domicile of the child is changed to that of the adoptive parents, but the child's race and nationality are not affected: f the child must be treated as a New Zealand citizen by birth if at least 1 of the adoptive parents is a New Zealand citizen. Certificate by witness I certify that, before \[full name(s)\] signed the consent set out above, I fully explained to him (or her or them) the effect of the making of an adoption order as set out in the Adoption Act 1955, and that he (or she or they) appeared to fully understand that effect. Signature Date
+We (*or* I), \[*full name(s)*\], of \[*address*\], \[*occupation*\], the parents (*or* the mother *or* the father *or* the guardian) of \[*full name*\], a \[*sex*\] child, born at \[*place*\] on \[*date*\], consent to an order being made for the adoption of that child by \[*full name*\], of \[*address*\], \[*occupation*\], \*and \[*full name*\], \[*address*\], \[*occupation*\], his (*or* her) spouse.
+
+\*\[*If required under rule 245(1)(a),*\] a copy of the entry in the register of births relating to the said child is annexed.\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+We (*or* I) have read the explanation of the effect of an order set out below.
+
+Signed by \[*full name*\] on \[*date*\]
+
+in the \[presence\] of\*\*
+
+A B \[*occupation and address*\]
+
+Signed by \[*full name*\] on \[*date*\]
+
+in the \[presence\] of
+
+C D \[*occupation and address*\]
+
+|  |
+| --- |
+| \*Witness must be 1 of the persons specified in section 7(8) of the Adoption Act 1955, but not the lawyer acting for the applicants. |
+
+###### Effect of adoption order
+
+On the making of an adoption order,—
+
+- (a) the child is deemed for all purposes and as regards all relationships to become a child of the adoptive parents:
+- (b) rights of guardianship and existing relationships in respect of the child cease except for the very special purpose of determining forbidden relationships in connection with marriage \[*or* civil union\] and with the crime of incest:
+- (c) rights in respect of property and succession to property are determined according to the relationships created by the adoption, but property rights acquired before the adoption are not affected:
+- (d) any paternity order or maintenance order or agreement that provides for maintenance of the child, if made before the adoption order, ceases to have any effect except as to arrears owing and except if the child is adopted by the mother or by the mother and her husband. However, if the child is adopted by the mother or by the mother and her husband, the adoption does not prevent the making of any paternity order or maintenance order that could previously have been made or prevent the mother from making an application for a paternity order or a maintenance order:
+- (e) the domicile of the child is changed to that of the adoptive parents, but the child's race and nationality are not affected:
+- (f) the child must be treated as a New Zealand citizen by birth if at least 1 of the adoptive parents is a New Zealand citizen.
+
+###### Certificate by witness
+
+I certify that, before \[*full name(s)*\] signed the consent set out above, I fully explained to him (or her or them) the effect of the making of an adoption order as set out in the Adoption Act 1955, and that he (*or* she *or* they) appeared to fully understand that effect.
+
+Date
+
+Signature
 
 <details><summary>Amendment history</summary>
 
-- Form A 4 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form A 4 was amended, as from 1 July 2005, by rule [32(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326650) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the word “presence” for the word “prescence” in both places where it occurs.
+- Form A 4 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form A 4 was amended, as from 1 July 2005, by [rule 32(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326650) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the word “presence” for the word “prescence” in both places where it occurs.
 
 </details>
 
-<a id="DLM150832"></a>
+<a id="DLM2512504"></a>
 
 ### A 5 Consent to adoption order
 
-r [246(1)](#DLM147533)
+[r 246(1)](#DLM147533)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_236_v2.jpg) \[If identity of applicants is not known\] (Front page—Form A 1) We (or I), \[full name(s)\], of \[address\], \[occupation\], the parents (or the mother or the father or the guardian) of \[full name\], a \[sex\] child, born at \[place\] on \[date\], consent to an order being made for the adoption of that child by the applicant or applicants named in Application No \[specify number\] (or the person(s) who are (or is) entitled to receive that child for adoption in accordance with an approval that was given on \[date\] by \[full name\], a social worker), \* Delete if inapplicable. subject to the following conditions in relation to the religious denominations and practice of the applicants or any applicant or as to the religious denominations in which the applicant or applicants intend to bring up the child: \[set out conditions\]. \[If required under rule 245(1)(a),\] a copy of the entry in the register of births relating to the said child is annexed. We (or I) have read the explanation set out below of the effect of an order. Signed by \[full name\] on \[date\], in the presence of † Witness must be 1 of the persons specified in section 7(8) of the Adoption Act 1955, but not the lawyer acting for the applicants. — ) ) A B \[occupation and address\]. Signed by \[full name\] on \[date\], in the presence of— ) ) C D \[occupation and address\]. Effect of adoption order On the making of an adoption order,— a the child is deemed for all purposes and as regards all relationships to become a child of the adoptive parents:
+###### \[If identity of applicants is not known\] (Front page—Form A 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_237_v2.jpg) b rights of guardianship and existing relationships in respect of the child cease except for the very special purpose of determining forbidden relationships in connection with marriage and with the crime of incest: c rights in respect of property and succession to property are determined according to the relationships created by the adoption, but property rights acquired before the adoption are not affected: d any paternity order or maintenance order or agreement that provides for maintenance of the child, if made before the adoption order, ceases to have any effect except as to arrears owing and except if the child is adopted by the mother or by the mother and her husband. However, if the child is adopted by the mother or by the mother and her husband, the adoption does not prevent the making of any paternity order or main- tenance order that could previously have been made or prevent the mother from making an application for a paternity order or a maintenance order: e the domicile of the child is changed to that of the adoptive parents, but the child's race and nationality are not affected: f the child must be treated as a New Zealand citizen by birth if at least 1 of the adoptive parents is a New Zealand citizen. I certify that, before \[full name(s)\] signed the consent set out above, I fully explained to him (or her or them) the effect of the making of an adoption order as set out in the Adoption Act 1955, and that he (or she or they) appeared to fully understand that effect. Signature Date
+We (*or* I), \[*full name(s)*\], of \[*address*\], \[*occupation*\], the parents (*or* the mother *or* the father *or* the guardian) of \[*full name*\], a \[*sex*\] child, born at \[*place*\] on \[*date*\], consent to an order being made for the adoption of that child by the applicant or applicants named in Application No \[*specify number*\] (*or* the person(s) who are (*or* is) entitled to receive that child for adoption in accordance with an approval that was given on \[*date*\] by \[*full name*\], a social worker), \*subject to the following conditions in relation to the religious denominations and practice of the applicants or any applicant or as to the religious denominations in which the applicant or applicants intend to bring up the child: \[*set out conditions*\].
+
+\*\[*If required under rule 245(1)(a)*,\] a copy of the entry in the register of births relating to the said child is annexed.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+We (*or* I) have read the explanation set out below of the effect of an order.
+
+Signed by \[*full name*\] on \[*date*\]
+
+in the \[presence\] of\*\*
+
+A B \[*occupation and address*\]
+
+Signed by \[*full name*\] on \[*date*\]
+
+in the \[presence\] of
+
+C D \[*occupation and address*\]
+
+|  |
+| --- |
+| \*Witness must be 1 of the persons specified in section 7(8) of the Adoption Act 1955, but not the lawyer acting for the applicants. |
+
+###### Effect of adoption order
+
+On the making of an adoption order,—
+
+- (a) the child is deemed for all purposes and as regards all relationships to become a child of the adoptive parents:
+- (b) rights of guardianship and existing relationships in respect of the child cease except for the very special purpose of determining forbidden relationships in connection with marriage \[*or* civil union\] and with the crime of incest:
+- (c) rights in respect of property and succession to property are determined according to the relationships created by the adoption, but property rights acquired before the adoption are not affected:
+- (d) any paternity order or maintenance order or agreement that provides for maintenance of the child, if made before the adoption order, ceases to have any effect except as to arrears owing and except if the child is adopted by the mother or by the mother and her husband. However, if the child is adopted by the mother or by the mother and her husband, the adoption does not prevent the making of any paternity order or maintenance order that could previously have been made or prevent the mother from making an application for a paternity order or a maintenance order:
+- (e) the domicile of the child is changed to that of the adoptive parents, but the child's race and nationality are not affected:
+- (f) the child must be treated as a New Zealand citizen by birth if at least 1 of the adoptive parents is a New Zealand citizen.
+
+###### Certificate by witness
+
+I certify that, before \[*full name(s)*\] signed the consent set out above, I fully explained to him (*or* her *or* them) the effect of the making of an adoption order as set out in the Adoption Act 1955, and that he (*or* she *or* they) appeared to fully understand that effect.
+
+Date
+
+Signature
 
 <details><summary>Amendment history</summary>
 
-- Form A 5 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form A 5 was amended, as from 1 July 2005, by rule [32(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326650) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the word “presence” for the word “prescence” in both places where it occurs.
+- Form A 5 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form A 5 was amended, as from 1 July 2005, by [rule 32(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326650) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the word “presence” for the word “prescence” in both places where it occurs.
 
 </details>
 
-<a id="DLM150837"></a>
+<a id="DLM2512505"></a>
 
 ### A 6 Notice of interim order
 
-r [250(a)](#DLM147537)
+[r 250(a)](#DLM147537)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_238_v3.jpg) (Heading—Form A 2) To \[full name\], of \[address\], \* Delete if inapplicable. and \[full name\], his (or her) spouse. On \[date\], the Court made an order in relation to your application to adopt a child. The order was an interim order only, as required by the Adoption Act 1955, and while it remains in force the following conditions apply: a you are entitled to the custody of the child \* Delete if inapplicable. on the following terms: b any social worker may, at all reasonable times, visit and enter the residence in which the child is living: c the child must not be taken out of New Zealand without leave of the Court: d you must give to a social worker at least 7 days' notice before changing your residence. However, if an emergency makes any immediate change necessary, it will be sufficient if you give notice within 48 hours after leaving your previous residence. The interim order is not an adoption order. An adoption order cannot be obtained until a further application has been made to the Court after an interval of \[specify period\]. The application to the Court for the issue of the adoption order may be made after \[date\] if the child has then been continuously in your care for not less than \[specify period\] since the date on which the interim order was made or since the earlier date (if any) when the placing or receiving or keeping of the child in your home for the purpose of adoption was approved by a social worker. The application to the Court for the adoption order must be made before \[specify date\]. The interim order will lapse on that date. If you do not apply in time, you may lose the custody of the child. Registrar Date
+###### (Heading—Form A 2)
+
+**To** \[*full name*\], of \[*address*\], \*and \[*full name*\], his (or her) spouse.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+On \[*date*\], the Court made an order in relation to your application to adopt a child. The order was an interim order only, as required by the Adoption Act 1955, and while it remains in force the following conditions apply:
+
+- (a) you \[have the role of providing day-to-day care for\] \*on the following terms:
+- (b) any social worker may, at all reasonable times, visit and enter the residence in which the child is living:
+- (c) the child must not be taken out of New Zealand without leave of the Court:
+- (d) you must give to a social worker at least 7 days' notice before changing your residence. However, if an emergency makes any immediate change necessary, it will be sufficient if you give notice within 48 hours after leaving your previous residence.
+
+The interim order is not an adoption order. An adoption order cannot be obtained until a further application has been made to the Court after an interval of \[*specify period*\]. The application to the Court for the issue of the adoption order may be made after \[*date*\] \*if the child has then been continuously in your care for not less than \[*specify period*\] since the date on which the interim order was made or since the earlier date (if any) when the placing or receiving or keeping of the child in your home for the purpose of adoption was approved by a social worker.
+
+The application to the Court for the adoption order must be made before \[*specify date*\]. The interim order will lapse on that date. If you do not apply in time, you may \[lose the role of providing day-to-day care for\] the child.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
 
 <details><summary>Amendment history</summary>
 
-- Form A 6 was amended, as from 1 July 2005, by rule [32(3)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326650) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “have the role of providing day-to-day care for” for the words “are entitled to the custody of”.
-- Form A 6 was amended, as from 1 July 2005, by rule [32(3)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326650) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “lose the role of providing day-to-day care for” for the words “lose the custody of”.
+- Form A 6 was amended, as from 1 July 2005, by [rule 32(3)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326650) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “have the role of providing day-to-day care for” for the words “are entitled to the custody of”.
+- Form A 6 was amended, as from 1 July 2005, by [rule 32(3)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326650) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “lose the role of providing day-to-day care for” for the words “lose the custody of”.
 
 </details>
 
-<a id="DLM150841"></a>
+<a id="DLM2512506"></a>
 
 ### A 7 Application for issue of adoption order after interim order has been made
 
-r [251](#DLM147538)
+[r 251](#DLM147538)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_239_v1.jpg) (Front page—Form A 1) The applicant(s) apply for the issue of an adoption order and state as follows: 1 The interim order is in force and has continued in force for accordance with, section 13 of the Adoption Act 1955\]. 2 \[If the child is under the age of 15 years, state facts to show that section 13(1)(b) of the Adoption Act 1955 has been complied with.\] Dated at \[place\], \[date\]. Signature(s) Date To the Registrar Family Court at \[place\]
+###### (Front page—Form A 1)
 
-<a id="DLM150843"></a>
+The applicant(s) apply for the issue of an adoption order and state as follows:
+
+- (1) The interim order is in force and has continued in force for not less than \[*set out the prescribed period fixed by, or in accordance with, section 13 of the Adoption Act 1955*\].
+- (2) \[*If the child is under the age of 15 years, state facts to show that section 13(1)(b) of the Adoption Act 1955 has been complied with.*\].
+
+Dated at \[*place*\], \[*date*\].
+
+Date
+
+Signature(s)
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+<a id="DLM2512507"></a>
 
 ### A 8 Notice of adoption order
 
-r [252(1)](#DLM147539)
+[r 252(1)](#DLM147539)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_240_v1.jpg) (Heading—Form A 2) To \[name\] An adoption order was issued (or made) in respect of \[name of child following adoption\] on \[date\]. Registrar Date
+###### (Heading—Form A 2)
 
-<a id="DLM150845"></a>
+**To** \[*name*\]
+
+An adoption order was issued (*or* made) in respect of \[*name of child following adoption*\] on \[*date*\].
+
+Date
+
+Registrar
+
+<a id="DLM2512508"></a>
 
 ### A 9 Adoption order
 
-r [252(2)](#DLM147539)
+[r 252(2)](#DLM147539)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_241_v3.jpg) \[If issued by Registrar\] (Heading—Form A 2) On the application of \[name, address, and occupation\], \* Delete if inapplicable. and \[name, address, and occupation\], his (or her) spouse, an interim order was made by \[full name\], Family Court Judge, for the adoption of \[full name\], a \[sex\] child, born at \[place\] on \[date\], and the order specified that after the adoption order the child's name would be \[full name\]. Now it is ordered that the \[sex\] child be adopted by \[full name(s)\] and that he (or she) from this date has the name of \[full name\]. Dated at \[place\], \[date\]. \[Seal\] Registrar
+###### \[*If issued by Registrar*\] (Heading—Form A 2)
+
+On the application of \[*name, address, and occupation*\], \*and \[*name, address, and occupation*\], his (*or* her) spouse, an \[interim\] order was made by \[*full name*\], Family Court Judge, for the adoption of \[*full name*\], a \[*sex*\] child, born at \[*place*\] on \[*date*\], and the order specified that after the adoption order the child's name would be \[*full name*\]. Now it is ordered that the \[*sex*\] child be adopted by \[*full name(s)*\] and that he (*or* she) from this date has the name of \[*full name*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Dated at \[*place*\], \[*date*\].
+
+\[*Seal*\]
+
+Registrar
 
 <details><summary>Amendment history</summary>
 
-- Form A 9 was amended, as from 1 July 2005, by rule [32(4)](../2005/101-family-courts-amendment-rules-2005.md#DLM326650) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the word “interim” for the word “interm”.
+- Form A 9 was amended, as from 1 July 2005, by [rule 32(4)](../2005/101-family-courts-amendment-rules-2005.md#DLM326650) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the word “interim” for the word “interm”.
 
 </details>
 
-<a id="DLM150848"></a>
+<a id="DLM2512509"></a>
 
 ### A 10 Adoption order
 
-r [252(2)](#DLM147539)
+[r 252(2)](#DLM147539)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_242_v1.jpg)
+###### \[*If dealt with finally by the Court*\] (Heading—Form A 2)
+
+On the application of \[*name, address, and occupation*\], \*and \[*name, address, and occupation*\], it is ordered by \[*full name*\], Family Court Judge, that \[*full name*\], a \[*sex*\] child, born at \[*place*\] on \[*date*\], be adopted, and he \[*or she*\] is adopted by \[*full name*\] and from this date has the name of \[*full name*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+(Seal)
+
+Registrar
 
 <a id="DLM150850"></a>
 
-## Schedule 3 Forms for proceedings under [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+## Schedule 3 Forms for proceedings under Child Support Act 1991
 
-rr [62(2)](#DLM144748), [255](#DLM147551)
+[rr 62(2)](#DLM144748), [255](#DLM147551)
 
-<a id="DLM150851"></a>
+<a id="DLM2512510"></a>
 
-### CS 1 Front page for certain documents filed in Court under [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+### CS 1 Front page for certain documents filed in Court under Child Support Act 1991
 
-rr [72(1)(a)](#DLM144760), [225](#DLM146798)
+[rr 72(1)(a)](#DLM144760)[225](#DLM146798)
 
-![Form CS1 Front page for certain documents filed in Court under Child Support Act 1991](261-family-courts-rules-2002/familysch3formcs1.jpg) In the Family Court at \[place\] CS no: ............ Appellant \[full name, address, and occupation of objector\] Respondent \[full name, address, and occupation of respondent(s)\] \[Set out full description of document (including whether it is made with or without notice), its date, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed.\] This document is filed by \[name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer\].
+In the Family Court at \[*place*\]
+
+CS no:
+
+Appellant \[*full name, address, and occupation of objector*\]
+
+Respondent \[*full name, address, and occupation of respondent(s)*\]
+
+(*Set out full description of document (including whether it is made with or without notice), its date, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed.*)
+
+This document is filed by \[*name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer*\].
 
 <details><summary>Amendment history</summary>
 
@@ -7823,13 +8533,19 @@ rr [72(1)(a)](#DLM144760), [225](#DLM146798)
 
 </details>
 
-<a id="DLM150853"></a>
+<a id="DLM2512511"></a>
 
-### CS 2 Heading for certain documents issued by Court or Registrar under [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+### CS 2 Heading of certain documents issued by Court or Registrar under Child Support Act 1991
 
-rr [73(1)(a)](#DLM144760), [225](#DLM146798)
+[rr 73(1)(a)](#DLM144760)[225](#DLM146798)
 
-![Form CS2 Heading for certain documents issued by Court or Registrar under Child Support Act 1991](261-family-courts-rules-2002/familysch3formcs2.jpg) In the Family Court at \[place\] CS no: . Appellant \[full name, address, and occupation of objector\] Respondent \[full name, address, and occupation of respondent(s)\]
+In the Family Court at \[*place*\]
+
+CS no:
+
+Appellant \[*full name, address, and occupation of objector*\]
+
+Respondent \[*full name, address, and occupation of respondent(s)*\]
 
 <details><summary>Amendment history</summary>
 
@@ -7837,329 +8553,1047 @@ rr [73(1)(a)](#DLM144760), [225](#DLM146798)
 
 </details>
 
-<a id="DLM150855"></a>
+<a id="DLM2512512"></a>
 
 ### CS 3 Application for declaration that another person is step-parent of child
 
-r [262(2)(a)](#DLM147558)
+[r 262(2)(a)](#DLM147558)
 
-###### Section [99(1)](../../../act/public/1991/142-child-support-act-1991.md#DLM255325), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 99(1)](../../../act/public/1991/142-child-support-act-1991.md#DLM255325), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_247_v2.jpg)
+###### (Front page—Form G 1)
 
-<a id="DLM150857"></a>
+I, \[*full name*\], declare that I am an eligible custodian of \[*full name of child*\].
+
+I apply for a declaration that \[*full name of respondent*\] is a step-parent of the child for the purposes of the Act.
+
+This application is made on the following ground(s):
+
+\[*state the ground(s) on which the application is made, referring to any relevant circumstances set out in section 99(4) of the Act to which the Court must have regard*\].
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the application*\]
+
+Date
+
+Signature of applicant
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+and
+
+**To** the respondent
+
+This application is filed by \[*full name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512513"></a>
 
 ### CS 4 Application for declaration that applicant is step-parent of child
 
-r [262(2)(a)](#DLM147558)
+[r 262(2)(a)](#DLM147558)
 
-###### Section [99(2)](../../../act/public/1991/142-child-support-act-1991.md#DLM255325), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 99(2)](../../../act/public/1991/142-child-support-act-1991.md#DLM255325), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_248_v2.jpg)
+###### (Front page—Form G 1)
 
-<a id="DLM150859"></a>
+I, \[*full name*\], wish to be declared to be a step-parent of \[*full name of child*\] for the purposes of the Act.
+
+I apply for a declaration to that effect.
+
+This application is made on the following ground(s):
+
+\[*state the ground(s) on which the application is made, referring to any relevant circumstances set out in section 99(4) of the Act to which the Court must have regard*\].
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the application*\].
+
+Date
+
+Signature of applicant
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** the respondent
+
+This application is filed by \[*full name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512514"></a>
 
 ### CS 5 Notice of appeal against Commissioner's decision to accept application for formula assessment of child support
 
-r [259](#DLM147555)
+[r 259](#DLM147555)
 
-###### Section [100](../../../act/public/1991/142-child-support-act-1991.md#DLM255328), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 100](../../../act/public/1991/142-child-support-act-1991.md#DLM255328), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_249_v1.jpg)
+###### (Front page—Form CS 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_250_v1.jpg)
+I, \[*full name*\], object to the Commissioner's decision under section 17(1) of the Act to accept an application for formula assessment of child support.
 
-<a id="DLM150862"></a>
+Attached is a copy of the Commissioner's notification that the application has been accepted.
 
-### CS 6 Order upholding or disallowing appeal made under section [100](../../../act/public/1991/142-child-support-act-1991.md#DLM255328) of Act
+The name of each child in respect of whom the application sought payment of child support, and the name(s) of the eligible custodian(s) of that child (or those children), are as follows:
 
-r [255](#DLM147551)
+|  |  |
+| --- | --- |
+| *Full name of child* | *Full name of custodian* |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
-###### Section [100](../../../act/public/1991/142-child-support-act-1991.md#DLM255328), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+I objected to the Commissioner on \[*date*\] against the Commissioner's decision to accept the application for formula assessment of child support.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_251_v2.jpg)
+The Commissioner disallowed the objection on \[*date*\].
 
-<a id="DLM150864"></a>
+**Take notice** that I intend to appeal to the Family Court against the Commissioner's decision to accept the application for formula assessment of child support in respect of \[*full name(s) of child(ren)*\] and \[*full name(s) of custodian(s)*\] on the ground(s) that—
+
+\*the application was not made in respect of a qualifying child.
+
+\*the application was not made by an eligible applicant.
+
+\*the application required the payment of child support by a person who was not liable to pay child support under the Act in respect of the child.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the application*\].
+
+Date
+
+Signature of appellant
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** the respondent
+
+This notice of appeal is filed by \[*full name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512515"></a>
+
+### CS 6 Order upholding or disallowing appeal made under section 100 of Act
+
+[r 255](#DLM147551)
+
+[Section 100](../../../act/public/1991/142-child-support-act-1991.md#DLM255328), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+
+###### (Heading—Form CS 2)
+
+On appeal to it, the Court upholds (*or* dismisses) the appellant's appeal against the Commissioner's decision to accept an application for formula assessment of child support in respect of the following child(ren) and the following custodian(s):
+
+|  |  |
+| --- | --- |
+| *Full name of child* | *Full name of custodian* |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+Date
+
+Registrar
+
+<a id="DLM2512516"></a>
 
 ### CS 7 Notice of appeal against Commissioner's decision to refuse to accept application for formula assessment of child support
 
-r [259](#DLM147555)
+[r 259](#DLM147555)
 
-###### Section [101](../../../act/public/1991/142-child-support-act-1991.md#DLM255329), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 101](../../../act/public/1991/142-child-support-act-1991.md#DLM255329), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_252_v3.jpg)
+###### (Front page—CS 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_253_v1.jpg)
+I, \[*full name*\], object to the Commissioner's decision under section 17(2) of the Act to refuse to accept an application for formula assessment of child support.
 
-<a id="DLM150867"></a>
+Attached is a copy of the Commissioner's notification that the application has been refused.
 
-### CS 8 Order upholding or disallowing appeal made under section [101](../../../act/public/1991/142-child-support-act-1991.md#DLM255329) of Act
+The name of each child in respect of whom the application sought payment of child support, and the name(s) of the eligible custodian(s) of that child (or those children), are as follows:
 
-r [255](#DLM147551)
+|  |  |
+| --- | --- |
+| *Full name of child* | *Full name of custodian* |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
-###### Section [101](../../../act/public/1991/142-child-support-act-1991.md#DLM255329), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+I objected to the Commissioner on \[*date*\] against the Commissioner's decision to refuse to accept the application for formula assessment of child support.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_254_v1.jpg)
+The Commissioner disallowed the objection on \[*date*\].
 
-<a id="DLM150869"></a>
+**Take notice** that I intend to appeal to the Family Court against the Commissioner's decision to refuse to accept the application for formula assessment of child support in respect of \[*full name(s) of child(ren)*\] and \[*full name(s) of custodian(s)*\] on the ground(s) that—
+
+\*the application was made in respect of a qualifying child.
+
+\*the application was made by an eligible applicant.
+
+\*the application required the payment of child support by a person who was liable to pay child support under the Act in respect of the child.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the application*\].
+
+Date
+
+Signature of appellant
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** the respondent
+
+This notice of appeal is filed by \[*full name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512517"></a>
+
+### CS 8 Order upholding or disallowing appeal made under section 101 of Act
+
+[r 255](#DLM147551)
+
+[Section 101](../../../act/public/1991/142-child-support-act-1991.md#DLM255329), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+
+###### (Heading—Form CS 2)
+
+On appeal to it, the Court upholds (*or* dismisses) the appellant's appeal against the Commissioner's decision to refuse to accept an application for formula assessment of child support in respect of the following child(ren) and the following custodian(s):
+
+|  |  |
+| --- | --- |
+| *Full name of child* | *Full name of custodian* |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+Date
+
+Registrar
+
+<a id="DLM2512518"></a>
 
 ### CS 9 Notice of appeal against other administrative decisions of Commissioner
 
-r [259](#DLM147555)
+[r 259](#DLM147555)
 
-###### Section [102](../../../act/public/1991/142-child-support-act-1991.md#DLM255330), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 102](../../../act/public/1991/142-child-support-act-1991.md#DLM255330), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_255_v1.jpg)
+###### (Front page—Form CS 1)
 
-<a id="DLM150871"></a>
+Take notice that I, \[*full name*\], intend to appeal to the Family Court against the Commissioner's decision dated (date) to \[*give particulars of the decision appealed against*\].
 
-### CS 10 Order upholding or disallowing appeal made under section [102](../../../act/public/1991/142-child-support-act-1991.md#DLM255330) of Act
+I objected to the Commissioner on \[*date*\] against that decision.
 
-r [255](#DLM147551)
+The Commissioner disallowed the objection on \[*date*\].
 
-###### Section [102](../../../act/public/1991/142-child-support-act-1991.md#DLM255330), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+The grounds of the appeal are as follows: \[*state the grounds on which the application is made*\].
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_256_v1.jpg)
+I say:
 
-<a id="DLM150873"></a>
+\[*set out sufficient information to inform the Court of the facts relied on in support of the application*\]
+
+Date
+
+Signature of appellant
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+To the respondent
+
+This notice of appeal is filed by \[*full name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512519"></a>
+
+### CS 10 Order upholding or disallowing appeal made under section 102 of Act
+
+[r 255](#DLM147551)
+
+[Section 102](../../../act/public/1991/142-child-support-act-1991.md#DLM255330), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+
+###### (Heading—Form CS 2)
+
+On appeal to it, the Court upholds (*or* dismisses) the appellant's appeal against the Commissioner's decision dated \[*date*\] to \[*state decision appealed against*\].
+
+\*The Court makes the following order: \[*specify any order made*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+<a id="DLM2512520"></a>
 
 ### CS 11 Notice of appeal against assessment
 
-r [259](#DLM147555)
+[r 259](#DLM147555)
 
-###### Section [103](../../../act/public/1991/142-child-support-act-1991.md#DLM255331), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 103](../../../act/public/1991/142-child-support-act-1991.md#DLM255331), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_257_v1.jpg)
+###### (Front page—Form CS 1)
 
-<a id="DLM150875"></a>
+**Take notice** that I, \[*full name*\], intend to appeal to the Family Court against the Commissioner's assessment of child support. Attached is a copy of the assessment.
+
+I objected to the Commissioner on \[*date*\] against that assessment.
+
+The Commissioner disallowed the objection on \[*date*\].
+
+The grounds of the appeal are as follows: \[*state the grounds on which the application is made*\].
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the application*\].
+
+Date
+
+Signature of appellant
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** the respondent
+
+This notice of appeal is filed by \[*full name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512521"></a>
 
 ### CS 12 Order upholding or disallowing appeal against assessment
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [103](../../../act/public/1991/142-child-support-act-1991.md#DLM255331), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 103](../../../act/public/1991/142-child-support-act-1991.md#DLM255331), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_258_v1.jpg)
+On appeal to it, the Court upholds (*or* dismisses) the appellant's appeal against the Commissioner's assessment of child support in respect of \[*state assessment appealed against*\].
 
-<a id="DLM150877"></a>
+\*The assessment must be corrected as follows:
 
-### CS 12A Notice of appeal against Commissioner's determination or decision under subpart [3](../../../act/public/1991/142-child-support-act-1991.md#DLM254766) of Part 5A of Act
+\_\_\_\_
 
-r [255](#DLM147551)
+\_\_\_\_
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2006_325_end_sch_frm.cs_12a_gph.7_v1.jpg)
+\_\_\_\_
 
-<details><summary>Amendment history</summary>
+\_\_\_\_
 
-- Forms CS 12A to CS 12F were inserted, as from 23 October 2006, by rule [4(2)](../2006/325-family-courts-amendment-rules-2006.md#DLM413838) Family Courts Amendment Rules 2006 (SR 2006/325).
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
-</details>
+Date
 
-<a id="DLM150880"></a>
+Registrar
 
-### CS 12B Order upholding or disallowing appeal made under section [103A](../../../act/public/1991/142-child-support-act-1991.md#DLM255334) of Act
+<a id="DLM2512522"></a>
 
-r [255](#DLM147551)
+### CS 12A Notice of appeal against Commissioner's determination or decision under subpart 3 of Part 5A of Act
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2006_325_end_sch_frm.cs_12b_gph.8_v1.jpg)
+[r 255](#DLM147551)
 
-<details><summary>Amendment history</summary>
+Section 103A, Child Support Act 1991
 
-- Forms CS 12A to CS 12F were inserted, as from 23 October 2006, by rule [4(2)](../2006/325-family-courts-amendment-rules-2006.md#DLM413838) Family Courts Amendment Rules 2006 (SR 2006/325).
+###### (Front page—Form CS 1)
 
-</details>
+**Take notice** that I, \[*full name*\], intend to appeal to the Family Court against—
 
-<a id="DLM150883"></a>
+\*a determination of the Commissioner under subpart 3 of Part 5A of the Act.
 
-### CS 12C Notice of appeal by respondent against Commissioner's determination under Part [6A](../../../act/public/1991/142-child-support-act-1991.md#DLM255138) of Act
+\*a decision of the Commissioner to refuse to make a determination made under subpart 3 of Part 5A of the Act.
 
-r [255](#DLM147551)
+Attached is a copy of the Commissioner's \*determination/\*decision made on \[*date*\].
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2006_325_end_sch_frm.cs_12c_gph.9_v1.jpg)
+The grounds of the appeal are as follows: \[*state the grounds on which the appeal is made*\].
 
-<details><summary>Amendment history</summary>
+I say:
 
-- Forms CS 12A to CS 12F were inserted, as from 23 October 2006, by rule [4(2)](../2006/325-family-courts-amendment-rules-2006.md#DLM413838) Family Courts Amendment Rules 2006 (SR 2006/325).
+\[*set out sufficient information to inform the Court of the facts relied on in support of the appeal*\].
 
-</details>
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
-<a id="DLM150886"></a>
+Date
 
-### CS 12D Order upholding or disallowing appeal made under section [103B](../../../act/public/1991/142-child-support-act-1991.md#DLM255336) of Act
+Signature of appellant
 
-r [255](#DLM147551)
+###### To the Registrar
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2006_325_end_sch_frm.cs_12d_gph.10_v1.jpg)
+Family Court at \[*place*\]
 
-<details><summary>Amendment history</summary>
+**and**
 
-- Forms CS 12A to CS 12F were inserted, as from 23 October 2006, by rule [4(2)](../2006/325-family-courts-amendment-rules-2006.md#DLM413838) Family Courts Amendment Rules 2006 (SR 2006/325).
+**To** \[*set out the names and addresses of the persons intended to be served with the notice of appeal*\]
 
-</details>
-
-<a id="DLM150889"></a>
-
-### CS 12E Notice of appeal against Commissioner's determination under Part [6B](../../../act/public/1991/142-child-support-act-1991.md#DLM255179) of Act
-
-r [255](#DLM147551)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2006_325_end_sch_frm.cs_12e_gph.11_v1.jpg)
+This notice of appeal is filed by \[*full name*\], whose address for service is \[*address*\].
 
 <details><summary>Amendment history</summary>
 
-- Forms CS 12A to CS 12F were inserted, as from 23 October 2006, by rule [4(2)](../2006/325-family-courts-amendment-rules-2006.md#DLM413838) Family Courts Amendment Rules 2006 (SR 2006/325).
+- Forms CS 12A to CS 12F were inserted, as from 23 October 2006, by [rule 4(2)](../2006/325-family-courts-amendment-rules-2006.md#DLM413838) Family Courts Amendment Rules 2006 (SR 2006/325).
 
 </details>
 
-<a id="DLM150892"></a>
+<a id="DLM2512523"></a>
 
-### CS 12F Order upholding or disallowing appeal made under section [103C](../../../act/public/1991/142-child-support-act-1991.md#DLM255338) of Act
+### CS 12B Order upholding or disallowing appeal made under section 103A of Act
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2006_325_end_sch_frm.cs_12f_gph.12_v1.jpg)
+Section 103A, Child Support Act 1991
+
+###### (Heading—Form CS 2)
+
+On appeal to it, the Court upholds (*or* dismisses) the appellant's appeal against the Commissioner's \*determination/\*decision dated \[*date*\].
+
+\*The Court makes the following order: \[*specify any order made*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
 
 <details><summary>Amendment history</summary>
 
-- Forms CS 12A to CS 12F were inserted, as from 23 October 2006, by rule [4(2)](../2006/325-family-courts-amendment-rules-2006.md#DLM413838) Family Courts Amendment Rules 2006 (SR 2006/325).
+- Forms CS 12A to CS 12F were inserted, as from 23 October 2006, by [rule 4(2)](../2006/325-family-courts-amendment-rules-2006.md#DLM413838) Family Courts Amendment Rules 2006 (SR 2006/325).
 
 </details>
 
-<a id="DLM150895"></a>
+<a id="DLM2512524"></a>
+
+### CS 12C Notice of appeal by respondent against Commissioner's determination under Part 6A of Act
+
+[r 255](#DLM147551)
+
+Section 103B, Child Support Act 1991
+
+###### (Front page—CS 1)
+
+**Take notice** that I, \[*full name*\], intend to appeal to the Family Court against a determination of the Commissioner under Part 6A of the Act.
+
+I am—
+
+\*a qualifying custodian and did not apply for the determination under Part 6A of the Act.
+
+\*a liable parent and did not apply for the determination under Part 6A of the Act.
+
+Attached is a copy of the Commissioner's determination made on \[*date*\].
+
+The grounds of the appeal are as follows: \[*state the grounds on which the application is made*\].
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the appeal*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Signature of appellant
+
+###### To the Registrar
+
+Family Court at \[*place*\] and
+
+**To** \[*set out the names and addresses of the persons intended to be served with the notice of appeal*\]
+
+This notice of appeal is filed by \[*full name*\], whose address for service is \[*address*\].\]
+
+<details><summary>Amendment history</summary>
+
+- Forms CS 12A to CS 12F were inserted, as from 23 October 2006, by [rule 4(2)](../2006/325-family-courts-amendment-rules-2006.md#DLM413838) Family Courts Amendment Rules 2006 (SR 2006/325).
+
+</details>
+
+<a id="DLM2512525"></a>
+
+### CS 12D Order upholding or disallowing appeal made under section 103B of Act
+
+[r 255](#DLM147551)
+
+Section 103B, Child Support Act 1991
+
+###### (Heading—Form CS 2)
+
+On appeal to it, the Court upholds (*or* dismisses) the appellant's appeal against the Commissioner's determination dated \[*date*\].
+
+\*The Court makes the following order: \[*specify any order made*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+<details><summary>Amendment history</summary>
+
+- Forms CS 12A to CS 12F were inserted, as from 23 October 2006, by [rule 4(2)](../2006/325-family-courts-amendment-rules-2006.md#DLM413838) Family Courts Amendment Rules 2006 (SR 2006/325).
+
+</details>
+
+<a id="DLM2512526"></a>
+
+### CS 12E Notice of appeal against Commissioner's determination under Part 6B of Act
+
+[r 255](#DLM147551)
+
+Section 103C, Child Support Act 1991
+
+###### (Front page—Form CS 1)
+
+**Take notice** that I, \[*full name*\], intend to appeal to the Family Court against a determination of the Commissioner under Part 6B of the Act.
+
+Attached is a copy of the Commissioner's determination made on \[*date*\].
+
+The grounds of the appeal are as follows: \[*state the grounds on which the application is made*\].
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the appeal*\].
+
+Date
+
+Signature of appellant
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** \[*set out the names and addresses of the persons intended to be served with the application*\]
+
+This notice of appeal is filed by \[*full name*\], whose address for service is \[*address*\].\]
+
+<details><summary>Amendment history</summary>
+
+- Forms CS 12A to CS 12F were inserted, as from 23 October 2006, by [rule 4(2)](../2006/325-family-courts-amendment-rules-2006.md#DLM413838) Family Courts Amendment Rules 2006 (SR 2006/325).
+
+</details>
+
+<a id="DLM2512527"></a>
+
+### CS 12F Order upholding or disallowing appeal made under section 103C of Act
+
+[r 255](#DLM147551)
+
+Section 103C, Child Support Act 1991
+
+###### (Heading—Form CS 2)
+
+On appeal to it, the Court upholds (or dismisses) the appellant's appeal against the Commissioner's determination dated \[*date*\].
+
+\*The Court makes the following order: \[*specify any order made*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+<details><summary>Amendment history</summary>
+
+- Forms CS 12A to CS 12F were inserted, as from 23 October 2006, by [rule 4(2)](../2006/325-family-courts-amendment-rules-2006.md#DLM413838) Family Courts Amendment Rules 2006 (SR 2006/325).
+
+</details>
+
+<a id="DLM2512528"></a>
 
 ### CS 13 Application for departure from formula assessment in special circumstances
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [104](../../../act/public/1991/142-child-support-act-1991.md#DLM255345), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 104](../../../act/public/1991/142-child-support-act-1991.md#DLM255345), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_259_v2.jpg)
+I, (*full name*), declare that I am—
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_260_v2.jpg)
+\*a qualifying custodian of \[*full name(s) of child(ren)*\].
 
-<a id="DLM150898"></a>
+\*a liable parent in relation to \[*full name(s) of child(ren)*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+A formula assessment of child support is in force in relation to the child(ren), the applicant, and the respondent. Attached is a copy of the assessment.
+
+**Take notice** that I intend to apply to the Family Court for an order that all or some of the provisions of the Act relating to formula assessment of child support be departed from in relation to \[*full name(s) of child(ren)*\]. I apply for an order \[*state precisely the nature of the order sought, referring to the relevant provision of section 106 of the Act*\].
+
+This application is made on the ground(s) that—
+
+\[*state the ground(s) on which the application is made, referring to*—
+
+- (a) *any relevant grounds for departure set out in section 105(2) of the Act that exist; and*
+- (b) *the reasons why it would be*—
+  - (i) *just and equitable as regards the child(ren), the applicant, and the respondent; and*
+  - (ii) *otherwise proper*,—
+
+*to make a particular order of the type specified in section 106 of the Act*\].
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the application*\].
+
+Date
+
+Signature of appellant
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+and
+
+**To** the respondent
+
+This notice of appeal is filed by \[*full name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512529"></a>
 
 ### CS 14 Order for departure from formula assessment
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [106](../../../act/public/1991/142-child-support-act-1991.md#DLM255352), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 106](../../../act/public/1991/142-child-support-act-1991.md#DLM255352), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_261_v1.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM151200"></a>
+On application made to it under section 104 of the Act, the Court orders that the provisions of the Act relating to formula assessment of child support be departed from in relation to \[*full name of child(ren)*\].
+
+The order(s) made is (or are) as follows:
+
+\_\_\_\_
+
+\_\_\_\_
+
+\_\_\_\_
+
+The order—
+
+\*applies for the period of time beginning on \[*date*\] and ending with \[*date*\].
+
+\*terminates when \[*specify the event that will cause the order to terminate*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+<a id="DLM2512530"></a>
 
 ### CS 15 Application for order for provision of child support in form of lump sum
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [108](../../../act/public/1991/142-child-support-act-1991.md#DLM255359), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 108](../../../act/public/1991/142-child-support-act-1991.md#DLM255359), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_262_v1.jpg)
+###### (Front page—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_263_v1.jpg)
+I, \[*full name*\], declare that I am—
 
-<a id="DLM151203"></a>
+\*a qualifying custodian of \[*full name(s) of child(ren)*\].
+
+\*a liable parent in relation to \[*full name(s) of child(ren)*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+A formula assessment of child support is in force in relation to the child(ren), the applicant, and the respondent. Attached is a copy of the assessment.
+
+**Take notice** that I intend to apply to the Family Court for an order that the respondent (*or* applicant) provide child support for the child(ren) otherwise than in the form of periodic amounts paid to the applicant (*or* respondent). I apply for an order \[*state precisely the nature of the order sought*\].
+
+This application is made on the ground(s) that—
+
+\[*state the ground(s) on which the application is made, referring to the reasons why it would be*—
+
+- (a) *just and equitable as regards the child(ren), the applicant, and the respondent; and*
+- (b) *otherwise proper,*—
+
+*to make a particular order of the type specified in section 109(2) of the Act*\].
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the application*\].
+
+\*There is (*or* There is not) a pending application made to the Court under section 104 of the Act in relation to the child(ren), the applicant, and the respondent to be heard and determined.
+
+**or**
+
+\*Attached is a copy of an order in force under section 106 of the Act in relation to the child(ren), the appellant, and the respondent.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Signature of applicant
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** the respondent
+
+This notice of appeal is filed by \[*full name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512531"></a>
 
 ### CS 16 Order for provision of child support in form of lump sum
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [109(2)](../../../act/public/1991/142-child-support-act-1991.md#DLM255362), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 109(2)](../../../act/public/1991/142-child-support-act-1991.md#DLM255362), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_264_v1.jpg)
+On application made to it under section 108 of the Act, the Court orders that the respondent (*or* applicant) provide child support for \[*full name(s) of child(ren)*\] otherwise than in the form of periodic amounts paid to the applicant (*or* respondent).
 
-<a id="DLM151205"></a>
+The order(s) made is (*or* are) as follows:
 
-### CS 17 Application for order to discharge (*or* suspend *or* revive *or* vary) order made under section [106](../../../act/public/1991/142-child-support-act-1991.md#DLM255352) or section [109](../../../act/public/1991/142-child-support-act-1991.md#DLM255362) of Act
+\_\_\_\_
 
-r [255](#DLM147551)
+\_\_\_\_
 
-###### Section [112](../../../act/public/1991/142-child-support-act-1991.md#DLM255369), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+\_\_\_\_
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_265_v1.jpg)
+\*The child support ordered to be paid under this order must be credited against the respondent's (*or* applicant's) liability to pay child support under the formula assessment for any period for which this order relates, and, for that purpose,—
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_266_v1.jpg)
+- (\*(a) the child support ordered to be paid under this order has a annual value of $\[*specify*\], and the annual rate of child support payable under any relevant formula assessment must be reduced by that amount (but not in a child support year below the minimum annual rate for that year under section 72(1)(a) of the Act).
+- (\*(b) the child support ordered to be paid under this order must count for (*specify*) % of the annual rate of child support payable under any relevant formula assessment.
 
-<a id="DLM151208"></a>
+**or**
 
-### CS 18 Order to discharge (*or* suspend *or* revive *or* vary) order made under section [106](../../../act/public/1991/142-child-support-act-1991.md#DLM255352) or section [109](../../../act/public/1991/142-child-support-act-1991.md#DLM255362) of Act
+\*The child support ordered to be paid under this order must not be credited against the respondent's (*or* applicant's) liability to pay child support under the formula assessment.
 
-r [255](#DLM147551)
+|  |
+| --- |
+| \*Delete if inapplicable. |
 
-###### Section [112](../../../act/public/1991/142-child-support-act-1991.md#DLM255369), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+The period to which this order relates begins on \[*date*\]and ends with \[*date*\].
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_267_v2.jpg)
+Date
 
-<a id="DLM151210"></a>
+Registrar
+
+<a id="DLM2512532"></a>
+
+### CS 17 Application for order to discharge (*or* suspend *or* revive *or* vary) order made under section 106 or section 109 of Act
+
+[r 255](#DLM147551)
+
+[Section 112](../../../act/public/1991/142-child-support-act-1991.md#DLM255369), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+
+I, \[*full name*\], declare that I am—
+
+\*a qualifying custodian of \[*full name(s) of child(ren)*\].
+
+\*a liable parent in relation to \[*full name(s) of child(ren)*\].
+
+\*the Commissioner of Inland Revenue (or an employee of the Crown appearing for the Commissioner of Inland Revenue).
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+An order dated \[*date*\] made under section 106 (or section 109) of the Act is in force in relation to \[*full name(s) of child(ren)*\]. Attached is a copy of the order.
+
+**Take notice** that I intend to apply to the Family Court for an order to discharge (*or* suspend *or* revive *or* vary) the order. This application is made on the ground(s) that—
+
+\[*state the ground(s) on which the application is made, referring to*—
+
+- (a) *the reasons why it would be*—
+  - (i) *just and equitable as regards the child(ren), the qualifying custodian, and the liable parent concerned; and*
+  - (ii) *otherwise proper,*—
+
+    to make the order; and
+
+- (b) *in the case of an application for variation, the matters as to which the Court must be satisfied under section 112(4) of the Act*\].
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the application*\].
+
+Date
+
+Signature of applicant
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** the respondent
+
+This notice of appeal is filed by \[*full name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512533"></a>
+
+### CS 18 Order to discharge (*or* suspend *or* revive or vary) order made under section 106 or section 109 of Act
+
+[r 255](#DLM147551)
+
+Section 112, Child Support Act 1991
+
+###### General heading—Form G 2
+
+On application made to it under section 112 of the Act, the Court orders that the order of the Court dated (date), made under section 106 (or section 109) of the Act in relation to \[*full name(s) of child(ren)*\],—
+
+- (\*(a) be discharged.
+- (\*(b) be suspended wholly (*or* in part) until a further order (*or* until \[*specify date*\] or until \[*specify the happening of a future event*\]).
+- (\*(c) be revived wholly (*or* in part).
+- (\*(d) be varied in the following way:
+
+\_\_\_\_
+
+\_\_\_\_
+
+\_\_\_\_
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+<a id="DLM2512534"></a>
 
 ### CS 19 Application for order to set aside voluntary agreement
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [113](../../../act/public/1991/142-child-support-act-1991.md#DLM255374), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 113](../../../act/public/1991/142-child-support-act-1991.md#DLM255374), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_268_v1.jpg)
+###### (Front page—Form G 1)
 
-<a id="DLM151212"></a>
+I, \[*full name*\], declare that I am a party to an agreement dated \[*date*\].
+
+Attached is a copy of the agreement.
+
+###### Take notice that I intend to apply to the Family Court for an order to set aside the agreement on the ground that—
+
+- (\*(a) my concurrence was obtained by fraud (*or* undue influence).
+- (\*(b) I was influenced in my decision to enter into the agreement by a mistake that was material to me.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the application*\].
+
+\*I also apply for an order \[*state precisely the nature of any order sought that the Court is empowered to make under section 113(3) of the Act*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Signature of applicant
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+and
+
+**To** the respondent
+
+This notice of appeal is filed by \[*full name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512535"></a>
 
 ### CS 20 Order to set aside voluntary agreement
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [113](../../../act/public/1991/142-child-support-act-1991.md#DLM255374), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 113](../../../act/public/1991/142-child-support-act-1991.md#DLM255374), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_269_v1.jpg)
+On application made to it under section 113 of the Act, the Court orders that the agreement dated \[*date*\], made between the applicant and the respondent, be set aside.
 
-<a id="DLM151214"></a>
+\*The Court makes the following order: \[*specify any order made under section 113(3) of the Act*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+<a id="DLM2512536"></a>
 
 ### CS 21 Application for urgent maintenance order
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_270_v1.jpg)
+###### (Front page—Form G 1)
 
-<a id="DLM151216"></a>
+I applied to the Commissioner on \[*date*\] for formula assessment of child support in respect of \[*full name(s) of child(ren)*\]. The respondent is the person from whom the application sought payment of child support. Attached is a copy of that application.
+
+I am not a social security beneficiary.
+
+**Take notice** that I intend to apply to the Family Court for an order that the respondent pay periodic or other amounts towards the maintenance of \[*full name(s) of child(ren)*\]. I apply for an order \[*state precisely the nature of the order sought*\]. \[*Full name(s) of child(ren)*\] is (*or* are) in urgent need of financial assistance because—
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the application*\].
+
+Date
+
+Signature of applicant
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+and
+
+**To** the respondent
+
+This notice of appeal is filed by \[*full name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512537"></a>
 
 ### CS 22 Urgent maintenance order
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_271_v1.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM151218"></a>
+On application to it, the Court orders that the respondent pay $\[*specify*\] per week (*or* per month) (*or* \[*specify the amount(s) to be paid)*\] towards the maintenance of \[*full name(s) of child(ren)*\].
+
+The order applies for the period of time beginning on \[*date*\] and ending with \[*date*\]—
+
+**except** that the order does not apply after—
+
+- (a) a final determination under the Act that child support is not payable for the child; or
+- (b) if a determination is made under the Act that child support is payable for the child, the receipt by the applicant of, or on account of, the first payment of that child support.
+
+Date
+
+Registrar
+
+<a id="DLM2512538"></a>
 
 ### CS 23 Application for suspension order
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [117](../../../act/public/1991/142-child-support-act-1991.md#DLM255382), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 117](../../../act/public/1991/142-child-support-act-1991.md#DLM255382), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_272_v2.jpg)
+A proceeding for \[*specify order sought*\] was instituted in the Family Court on \[*date*\] (or an objection was made by \[*full name of objector*\] under Part 6 of the Act on \[*date*\]).
 
-<a id="DLM151220"></a>
+**Take notice** that I intend to apply to the Family Court for an order suspending (*or* altering) the liability of \[*full name*\] to make payments under the Act pending the hearing and final determination of the proceeding.
+
+This application is made on the ground(s) that—
+
+\[*state the ground(s) on which the application is made*\].
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the application*\].
+
+Date
+
+Signature of applicant
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** the respondent
+
+This notice of appeal is filed by \[*full name*\], whose address for service is \[*address*\].
+
+###### Note
+
+If the application may, in accordance with section 117(5) of the Act, be made and dealt with without notice, amend the form accordingly.
+
+<a id="DLM2512539"></a>
 
 ### CS 24 Suspension order
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [117](../../../act/public/1991/142-child-support-act-1991.md#DLM255382), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 117](../../../act/public/1991/142-child-support-act-1991.md#DLM255382), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_273_v1.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM151222"></a>
+On application to it, the Court orders that the liability of \[*full name*\] to make payments under the Act be suspended (*or* be varied as follows: \[*state variation*\]) pending the hearing and final determination of the proceeding for \[*specify order sought*\] instituted in the Family Court on \[*date*\] (*or* of the objection by \[*full name of objector*\] made under Part 6 of the Act on \[*date*\]).
+
+This order is subject to the following terms and conditions:
+
+\[*specify any terms and conditions*\].
+
+\*This order operates for the period beginning on \[*date*\] and ending with \[*date*\].
+
+\*This order operates until the decision of the Court determining the proceeding becomes final.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+<a id="DLM2512540"></a>
 
 ### CS 25 Notice of application to respondent
 
-r [32(2)(b)](#DLM144194), [268(1)(a)](#DLM147564)
+[rr 32(2)(b)](#DLM144194), [268(1)(a)](#DLM147564)
 
-###### (General heading—[Form G 2](#DLM150163))
+###### (General heading—Form G 2)
 
-**To:**
+**To**
 
 ###### Notification of application for order
 
@@ -8172,12 +9606,12 @@ The order (*or* orders) sought by the applicant are specified in the application
 If you wish to defend the application, you must, within 21 days after the date on which you receive this notice,—
 
 - (a) file a notice of defence and an accompanying affidavit in this office of the Court; and
-- (b) serve a copy of the notice of defence and a copy of the accompanying affidavit on the other party (*or* parties) to the proceedings. Those copies may be delivered to the address for service given by the applicant (*or* by other parties).
+- (b) serve a copy of the notice on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* by other parties).
 
 You should note that if you do not file and serve a notice of defence and accompanying affidavit within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
 
-- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
-- (b) decline to allow you to take part.
+- allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- decline to allow you to take part.
 
 You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and accompanying affidavit within time.
 
@@ -8210,25 +9644,19 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
-..............................................<br>Registrar
+Date
 
-..............................................<br>Date
+Registrar
 
-<details><summary>Amendment history</summary>
-
-- Schedule 3 form CS 25: amended, on 3 August 2009, by [rule 12(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167029) of the Family Courts Amendment Rules 2009 (SR 2009/185).
-
-</details>
-
-<a id="DLM151225"></a>
+<a id="DLM2512541"></a>
 
 ### CS 26 Notice of application to respondent residing outside New Zealand
 
-r [32(2)(b)](#DLM144194)
+[r 32(2)(b)](#DLM144194)
 
-###### (General heading—[Form G 2](#DLM150163))
+###### (General heading—Form G 2)
 
-**To:**
+**To**
 
 ###### Notification of application for order
 
@@ -8245,23 +9673,16 @@ The Court may make an order for \[*set out order*\] if \[*set out bases for juri
 If you wish to defend the application or be heard on it, you must, either directly or through a lawyer in the place where you are, send authority to a lawyer in New Zealand, by air mail, instructing that lawyer to act for you. If you wish to defend the application, you must, within \[*specify number*\] days of receiving this notice,—
 
 - (a) file a notice of defence and an accompanying affidavit in this office of the Court; and
-- (b) serve a copy of the notice of defence and a copy of the accompanying affidavit on the other party (*or* parties) to the proceedings. Those copies may be delivered to the address for service given by the applicant (*or* by other parties).
+- (b) serve a copy of the notice of defence and a copy of the accompanying affidavit on the other party (*or* parties) to the proceedings. Those copies may be delivered to the address for service given by the applicant (*or* other parties).
 
-You should note that if you do not file and serve a notice of defence and accompanying affidavit within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
-
-- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
-- (b) decline to allow you to take part.
-
-You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and accompanying affidavit within time.
-
-If you do not file and serve a notice of defence and accompanying affidavit, the case may proceed without further notice to you.
+If your notice of defence is not filed within that time, the case may proceed without further notice to you.
 
 ###### Address for service
 
 If you do not wish to defend the application but you do wish to know what is happening, you must—
 
 - (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
-- (b) serve a copy of the notice on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* by other parties).
+- (b) serve a copy of the notice on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
 
 ###### Copies of orders
 
@@ -8273,9 +9694,9 @@ If you need help, consult a lawyer in the place where you are immediately.
 
 If you intend to employ a lawyer in New Zealand, you should ask about your eligibility for legal aid in this country.
 
-..............................................<br>Registrar
+Date
 
-.............................................<br>Date.
+Registrar
 
 <details><summary>Amendment history</summary>
 
@@ -8283,245 +9704,829 @@ If you intend to employ a lawyer in New Zealand, you should ask about your eligi
 
 </details>
 
-<a id="DLM151228"></a>
+<a id="DLM2512542"></a>
 
 ### CS 27 Notice of intervention
 
-r [269(a)](#DLM147565)
+[r 269(a)](#DLM147565)
 
-###### Section [125](../../../act/public/1991/142-child-support-act-1991.md#DLM256006), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 125](../../../act/public/1991/142-child-support-act-1991.md#DLM256006), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_278_v1.jpg)
+###### (Front page—Form G 1)
 
-<a id="DLM151230"></a>
+I, \[*full name*\], of \[*address*\], \[*occupation*\], intervene in the above proceedings.
+
+I am—
+
+\*the Commissioner of Inland Revenue.
+
+\*the custodian of \[*full name(s) of child(ren*\]) who is (*or* are) the child(ren) in respect of whom child support is sought.
+
+\*a person by whom (*or* from whom) financial support is sought.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Signature of person intervening
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** the applicant
+
+**and**
+
+**To** the respondent
+
+This notice is filed by \[*full name*\], whose address for service is \[*address*\].
+
+###### Note
+
+The person intervening now becomes a party to the proceedings.
+
+<a id="DLM2512543"></a>
 
 ### CS 28 Affidavit of financial means and their sources
 
-r [260](#DLM147556)
+[r 260](#DLM147556)
 
-###### Section [234(2)(d)](../../../act/public/1991/142-child-support-act-1991.md#DLM257348)[Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 234(2)(d)](../../../act/public/1991/142-child-support-act-1991.md#DLM257348)[Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_279_v2.jpg)
+###### (Front page—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_280_v3.jpg)
+I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm**) that my financial means and their sources are set out below.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_281_v1.jpg)
+- (1) My income for the 52 weeks immediately preceding the date of this \[*affidavit*\] was as follows: \[*use* “Nil” *if applicable*\].
+
+|  |  |  |
+| --- | --- | --- |
+| *Item* | *Particulars* | *$* |
+| (a) | salary, wages, or other personal earnings from \[*state employer*\]: |  |
+| (b) | gross income from business: |  |
+| (c) | amount received from boarders (including children over 16 years of age): |  |
+| (d) | rents from property (including rooms let): |  |
+| (e) | compensation or damages received: |  |
+| (f) | superannuation, pension, or benefit (including any from overseas): |  |
+| (g) | dividends and interest: |  |
+| (h) | all other sources of income \[*specify*\]: |  |
+|  | Total income in the 52 weeks: |  |
+
+- (2) My assets (both in New Zealand and elsewhere) are as follows:
+
+|  |  |  |
+| --- | --- | --- |
+| *Item* | *Particulars* | *$* |
+| (a) | land and buildings \[*state address and capital value*\]: |  |
+| (b) | money in bank accounts \[*specify banks*\]: |  |
+| (c) | money not in bank or invested: |  |
+| (d) | money lent or in hands of any person \[*name and address*\]: |  |
+| (e) | Government stock, shares, debentures, or bonds \[*state details*\]: |  |
+| (f) | plant and machinery \[*state details*\]: |  |
+| (g) | livestock \[*state details*\]: |  |
+| (h) | interest in business, stock in trade, or venture of any kind \[*state details*\]: |  |
+| (i) | motor vehicles \[*state details*\]: |  |
+| (j) | any other property or assets not specified above, including interest in any estate \[*state details*\]: |  |
+|  | Total assets: |  |
+
+- (3) The property specified in items \[*specify*\] of clause 2 of this declaration is mortgaged, or otherwise secured to \[*full name*\] of \[*address*\], for the sum of: $
+- (4) My expenses for the 52 weeks specified in clause 1 of this \[affidavit\] were as follows:
+
+|  |  |  |
+| --- | --- | --- |
+| *Item* | *Particulars* | *$* |
+| (a) | income tax: |  |
+| (b) | insurance and superannuation: |  |
+| (c) | medical and hospital benefits: |  |
+| (d) | rent: |  |
+| (e) | rates: |  |
+| (f) | mortgage payments: |  |
+| (g) | repairs on home: |  |
+| (h) | food and household supplies: |  |
+| (i) | electricity, gas, and fuel: |  |
+| (j) | telephone: |  |
+| (k) | laundry and cleaning: |  |
+| (l) | clothing: |  |
+| (m) | child maintenance, care, and education: |  |
+| (n) | maintenance for former spouse or former de facto partner: |  |
+| (o) | entertainment: |  |
+| (p) | fares: |  |
+| (q) | car maintenance, running, and registration: |  |
+| (r) | hire purchase payments: |  |
+| (s) | other expenses \[*specify*\]: |  |
+|  | Total expenses in the 52 weeks: |  |
+
+- (5) Separate income for the 52 weeks of members of household whose expenses are included:
+  - (a) \[*list full names, ages, and relationship of all members of household*\]:
+  - (b) \[*list details of separate income of any member of household*\]:
+
+Signature of deponent
+
+**Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
+
+Registrar (*or* Justice of the Peace *or* Solicitor of the High Court)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1, 3 and 4 were amended, as from 1 July 2004, by rule [7(1)](../2004/165-family-courts-amendment-rules-2004.md#DLM264706) Family Court Amendment Rules 2004 (SR 2004/165) by substituting the word “affidavit” for the word “declaration”.
+- Clauses 1, 3 and 4 were amended, as from 1 July 2004, by [rule 7(1)](../2004/165-family-courts-amendment-rules-2004.md#DLM264706) Family Court Amendment Rules 2004 (SR 2004/165) by substituting the word “affidavit” for the word “declaration”.
 
 </details>
 
-<a id="DLM151235"></a>
+<a id="DLM2512544"></a>
 
 ### CS 29 Request for issue of warrant of distress
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_282_v1.jpg)
+###### (Front page—Form G 1)
 
-<a id="DLM151237"></a>
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+I, \[*full name*\], of \[*address*\], \[*occupation*\], request the issue of a warrant of distress under section 183 of the Act against the respondent.
+
+\[*Set out details of the financial support that is payable by the person under the Act.*\]
+
+I certify—
+
+- (a) that payments of financial support are in arrears and unpaid for not less than 14 days; and
+- (b) that there is now due and owing by way of financial support the sum of \[*state amount*\] up to \[*date*\].
+
+Date
+
+Signature
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  | *Date* | *Time* | *Initials* |
+| Request filed: |  |  |  |
+| Warrant issued: |  |  |  |
+
+<a id="DLM2512545"></a>
 
 ### CS 30 Warrant of distress
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_283_v1.jpg)
+###### (General heading—Form G 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_284_v1.jpg)
+**To** every bailiff and constable
 
-<a id="DLM151240"></a>
+Financial support due by the respondent, \[*full name*\], under the Act is, at the time of the issue of this warrant, in arrears and unpaid for not less than 14 days.
+
+I direct you to immediately levy or cause to be levied the sum of \[*specify amount*\], and the costs of the execution of this warrant, by seizure and sale of any of the respondent's goods and chattels, except the respondent's necessary tools of trade, to a value not exceeding $500 and the respondent's necessary household furniture and effects, including the wearing apparel of the respondent and any members of the respondent's family, to a value not exceeding $2,000.
+
+In pursuance of that direction, you are also authorised to seize and take away, and deliver to the Registrar of this Court, any money, bank notes, bills of exchange, promissory notes, bonds, specialities, or other securities for money belonging to the respondent.
+
+You are directed to pay what you levy to the Registrar of this Court (*or* to the Registrar of the Court at \[*place*\]) and to make return of what you do by virtue of this warrant immediately on its execution.
+
+If no sufficient goods or money can be found or if the respondent cannot be found, you are required to report back to this Court and to state what your inquiries have shown.
+
+Date
+
+Judge
+
+###### Notes
+
+*Sale by auction*
+
+Goods seized in execution under this warrant must be sold by public auction unless a Court otherwise orders.
+
+###### Restriction on sale
+
+Goods seized in execution under this warrant must not be sold until the expiration of a period of at least 5 days following the day on which the goods were seized unless—
+
+- (a) the goods are of a perishable nature; or
+- (b) the person whose goods have been seized so requests in writing.
+
+###### Power of entry
+
+For the purpose of executing this warrant, you may, at any time, enter on any premises, by force if necessary, if you have reasonable cause to believe that the property in respect of which this warrant is issued is on those premises. If any person in actual occupation of the premises requires you to produce evidence of your authority, you must produce this warrant before entering on the premises.
+
+###### Endorsements
+
+A request was made to the Court for the issue of this warrant at \[*specify minutes*\] minutes past the hour of \[*specify hour*\] on \[*date*\] by \[*full name*\].
+
+Registrar
+
+This warrant was received by me on \[*date*\] at \[*time*\].
+
+Bailiff (*or* Constable)
+
+\[*Form 74 in the District Courts Rules 1992 must be endorsed on this form if necessary.*\]
+
+<a id="DLM2512546"></a>
 
 ### CS 31 Charging order
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [184](../../../act/public/1991/142-child-support-act-1991.md#DLM257033), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 184](../../../act/public/1991/142-child-support-act-1991.md#DLM257033), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_285_v2.jpg)
+###### (General heading—Form G 2)
+
+The Court is satisfied that the respondent, \[*full name*\], has a liability to pay financial support under the Act.
+
+The Court is satisfied that the respondent is entitled to the following property: \[*describe property to be charged and, if the order is to bind the Crown, the particulars required by section 186 of the Act*\].
+
+The Court orders that the money payable or to become payable by the respondent by way of financial support must be a charge on the property described above and, subject in the case of any real property to registration of a duplicate or copy of this order under the seal of the Court against the appropriate title to the land (*or as the case may require*), the property is charged in favour of \[*full name*\] to whom for the time being and from time to time the money is or becomes payable.
+
+Date
+
+Registrar
 
 <details><summary>Amendment history</summary>
 
-- Form CS 31 was amended, as from 1 July 2004, by rule [7(2)](../2004/165-family-courts-amendment-rules-2004.md#DLM264706) Family Court Amendment Rules 2004 (SR 2004/165) by omitting the words “\*Delete if inapplicable”.
+- Form CS 31 was amended, as from 1 July 2004, by [rule 7(2)](../2004/165-family-courts-amendment-rules-2004.md#DLM264706) Family Court Amendment Rules 2004 (SR 2004/165) by omitting the words “\*Delete if inapplicable”.
 
 </details>
 
-<a id="DLM151243"></a>
+<a id="DLM2512547"></a>
 
 ### CS 32 Receiving order
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [187](../../../act/public/1991/142-child-support-act-1991.md#DLM257040), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 187](../../../act/public/1991/142-child-support-act-1991.md#DLM257040), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_286_v1.jpg)
+###### (General heading—Form G 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_287_v1.jpg)
+On \[*date*\], an order was made that money payable or to become payable by the respondent by way of financial support must be a charge on the following property to which the respondent is entitled: \[*describe the property charged*\].
 
-<a id="DLM151246"></a>
+That charge is in favour of \[*full name*\], being the person to whom, for the time being and from time to time, the money is or becomes payable.
+
+The Court is satisfied that payments of financial support under the Act that are due by the respondent are in arrears and unpaid and that there is due and payable the sum of $\[*specify*\]—
+
+\*and is satisfied that a copy of the charging order has been registered against the appropriate title to the land described above \[*or as the case may be*\].
+
+\*\*and is satisfied that a copy of the charging order has been served on the respondent.
+
+\*\*\*and that the proposed receiver has entered into and filed a bond to the satisfaction of the Registrar for the due administration of his or her receivership.
+
+The Court orders that \[*full name and description of receiver*\] be the receiver of \[*describe terms of order*\].
+
+Subject to the provisions of the Act, all money received by the receiver in the exercise of his or her powers must, after payment of all expenses incurred by him or her and of the remuneration (if any) that may be allowed by the Court (or where Public Trust is the receiver, as provided by under the Public Trust Act 2001), be held by the receiver in trust—
+
+- (a) to pay and satisfy all money from time to time accruing due, by way of financial support:
+- (b) to hold the residue of the money so received until the charging order or this receiving order is discharged, or the Court sooner directs, and then to pay it to the person who would be entitled to the money if no such charging or receiving order was in force.
+
+Date
+
+Registrar
+
+|  |
+| --- |
+| \*Delete if charging order does not include a charge over any real property. |
+| \*\*Delete if order is not made on an application. |
+| \*\*\*Delete if the receiver is Public Trust, the Maori Trustee, or a trustee company within the meaning of the Trustee Companies Act 1967. |
+
+###### Note
+
+The receiving order will expire on the payment of all arrears due under the Act, together with the payment in advance of all money that will become payable under the Act during the following 6-month period.
+
+<a id="DLM2512548"></a>
 
 ### CS 33 Summons to attend examination as to means and default
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [190](../../../act/public/1991/142-child-support-act-1991.md#DLM257048), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 190](../../../act/public/1991/142-child-support-act-1991.md#DLM257048), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_288_v1.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM151248"></a>
+**To**
+
+You are liable to pay financial support under the Act.
+
+The amount of $\[*specify*\] was in arrears and unpaid on \[*date*\].
+
+**You are summoned** to appear at \[*time*\] on \[*date*\] at the Family Court at \[*place*\] to be examined orally as to your means and as to the reasons for your failure to pay the financial support in arrears. If you pay the above amount before the above date, you need not appear for examination.
+
+You must bring to the hearing any books, papers, and documents relating to your debts and to your failure to pay.
+
+Date
+
+Registrar
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Notes
+
+###### Representation by a lawyer
+
+You may be represented at the examination by a lawyer if you wish.
+
+###### Failure to appear
+
+If you fail to appear in answer to this summons, a warrant may be issued for your arrest.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+<a id="DLM2512549"></a>
 
 ### CS 34 Warrant to arrest respondent for examination as to means and default
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [190(4)](../../../act/public/1991/142-child-support-act-1991.md#DLM257048), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 190(4)](../../../act/public/1991/142-child-support-act-1991.md#DLM257048), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_289_v1.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM151250"></a>
+**To** every constable
+
+A summons was issued requiring the respondent, \[*full name*\], to appear on \[*date*\] at the Family Court at \[*place*\] to be examined as to the respondent's means and as to the reasons for the respondent's failure to pay financial support due under the Act.
+
+\*The examination was adjourned to \[*place*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+The summons could not be served (*or* The respondent did not appear).
+
+I direct you to arrest the respondent and bring the respondent before the Court as soon as possible.
+
+If you believe that the respondent cannot be brought before the Court within 72 hours after the arrest of the respondent, you need not execute the warrant immediately.
+
+Date
+
+Judge
+
+<a id="DLM2512550"></a>
 
 ### CS 35 Summons to witness to attend examination
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [192(1)](../../../act/public/1991/142-child-support-act-1991.md#DLM257050), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 192(1)](../../../act/public/1991/142-child-support-act-1991.md#DLM257050), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_290_v1.jpg)
+###### (General heading—Form G 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_291_v1.jpg)
+**To**
 
-<a id="DLM151253"></a>
+\[*Full name*\] has been summoned to appear to be examined orally as to his (*or* her) means and as to his (*or* her) reasons for failure to pay financial support due under the Act.
+
+I believe—
+
+\*that you have possession of books, papers, or documents relating to the affairs or property of the respondent.
+
+\*that you are capable of giving information concerning the respondent's income from any sources or concerning the respondent's expenditure.
+
+**You are summoned** to appear as a witness at the examination at \[*time*\] on \[*date*\] at the Family Court at \[*place*\].
+
+\*You are required to bring with you and produce \[*set out details of the book, paper, or document*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Travelling expenses
+
+If you are required to travel more than 20 kilometres to attend the examination, you are entitled to a sum for expenses.
+
+###### Failure to appear
+
+If you fail to appear in answer to this summons, a warrant may be issued for your arrest.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+<a id="DLM2512551"></a>
 
 ### CS 36 Warrant to arrest witness for attendance at examination of respondent
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [192(4)](../../../act/public/1991/142-child-support-act-1991.md#DLM257050), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 192(4)](../../../act/public/1991/142-child-support-act-1991.md#DLM257050), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_292_v1.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM151255"></a>
+**To** every constable
+
+\[*Full name*\], of \[*address*\], \[*occupation*\], was summoned to appear on \[*date*\] at \[*place*\] as a witness at an examination as to the means of the respondent, \[*full name*\], and as to the reasons for the respondent's failure to pay financial support due under the Act.
+
+The witness failed to appear.
+
+I am satisfied—
+
+- that the summons was duly served on the witness; and
+- that the witness was not required to travel more than 20 kilometres to attend the examination (*or* that expenses in accordance with the prescribed scale were tendered to the witness).
+
+I direct you to arrest the witness, \[*full name*\], and bring him (*or* her) before the Court as soon as possible.
+
+If you believe that the witness cannot be brought before the Court within 72 hours after the arrest of the witness, you need not execute the warrant immediately.
+
+Date
+
+Judge
+
+<a id="DLM2512552"></a>
 
 ### CS 37 Warrant to arrest respondent for attendance at contempt proceedings
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [196(5)](../../../act/public/1991/142-child-support-act-1991.md#DLM257054), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 196(5)](../../../act/public/1991/142-child-support-act-1991.md#DLM257054), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_293_v1.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM151257"></a>
+**To** every constable
+
+It is alleged that—
+
+- the respondent has or has had sufficient means to pay money payable under the Act but has refused or failed to do so; and
+- other methods of enforcing payment have been considered or tried and that they are inappropriate or have been unsuccessful.
+
+As a result, an application has been made under section 196(2) of the Act.
+
+\*The application (with its supporting affidavit) was served on the respondent, but the respondent did not attend the hearing of the application on \[*date*\] at \[*place*\].
+
+**or**
+
+\*The application (with its supporting affidavit) could not be served on the respondent.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+I direct you to arrest the respondent and bring the respondent before the Court as soon as possible.
+
+If you believe that the respondent cannot be brought before the Court within 72 hours after the respondent's arrest, you need not execute the warrant immediately.
+
+Date
+
+Judge
+
+###### Note
+
+The warrant will cease to have effect if the amount due under the Act is paid.
+
+<a id="DLM2512553"></a>
 
 ### CS 38 Application without notice for issue of warrant for arrest of respondent
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [199](../../../act/public/1991/142-child-support-act-1991.md#DLM257063), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 199](../../../act/public/1991/142-child-support-act-1991.md#DLM257063), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_294_v1.jpg)
+In the Family Court
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_295_v1.jpg)
+CS no:
 
-<a id="DLM151260"></a>
+at \[*place*\]
+
+Applicant
+
+The Commissioner of Inland Revenue
+
+Respondent
+
+\[*full name, address, and occupation*\]
+
+I—
+
+\*am the Commissioner of Inland Revenue.
+
+\*\[*full name*\], am an employee of the Crown and am appearing for the Commissioner of Inland Revenue.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+I make oath and say that—
+
+- (1) the respondent has a liability to pay financial support under the Act.
+- (2) I have reasonable cause to believe that the respondent is about to leave New Zealand with intent to avoid payment of that liability.
+
+I apply for the issue of a warrant for the arrest of the respondent.
+
+Signature of applicant
+
+**Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
+
+Registrar (*or* Justice of the Peace *or* Solicitor)
+
+**To** the Registrar
+
+District Court at \[*place*\]
+
+This application is filed by \[*full name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512554"></a>
 
 ### CS 39 Warrant for arrest of absconding respondent
 
-r [255](#DLM147551)
+[r 255](#DLM147551)
 
-###### Section [199](../../../act/public/1991/142-child-support-act-1991.md#DLM257063), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 199](../../../act/public/1991/142-child-support-act-1991.md#DLM257063), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_296_v1.jpg)
+In the Family Court
+
+CS no:
+
+at \[*place*\]
+
+Applicant
+
+The Commissioner of Inland Revenue
+
+Respondent
+
+\[*full name, address, and occupation*\]
+
+**To** every constable
+
+I am satisfied that—
+
+- (1) the respondent has a liability to pay financial support under the Act.
+- (2) the respondent is about to leave New Zealand with intent to avoid payment of that liability.
+
+(\*There being no District Court Judge available and the case appearing to be one of urgency,) I direct you to arrest the respondent and bring the respondent before a District Court as soon as possible.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Judge (*or* Registrar (not being a constable))
 
 <a id="DLM151262"></a>
 
 ## Schedule 4 Forms for proceedings under Children, Young Persons and Their Families Act 1989
 
-rr [62(2)](#DLM144748), [275](#DLM147578)
+[rr 62(2)](#DLM144748), [275](#DLM147578)
 
-<a id="DLM151263"></a>
+<a id="DLM2512555"></a>
 
-### CYPF 1 Front page for documents filed in Court under [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+### CYPF 1 Front page for documents filed in Court under Children, Young Persons, and Their Families Act 1989
 
-r [72(1)(a)](#DLM144760), [275](#DLM147578)
+[rr 72(1)(a)](#DLM144760)[275](#DLM147578)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_298_v1.jpg)
+In the Family Court
 
-<a id="DLM151265"></a>
+CYPF no:
 
-### CYPF 2 Heading of documents issued by Court or Registrar under [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+at \[*place*\]
 
-r [73(1)(a)](#DLM144762), [275](#DLM147578)
+###### Child or young person the application is about
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_299_v1.jpg)
+\[*Full name of child or young person the application is about*\], born on \[*date of birth*\].
 
-<a id="DLM151267"></a>
+\[*Set out full description of document (including whether it is made with or without notice), its date, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed.*\]
+
+This document is filed by \[*name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer*\].
+
+<a id="DLM2512556"></a>
+
+### CYPF 2 Heading of documents issued by Court or Registrar under Children, Young Persons, and Their Families Act 1989
+
+[rr 73(1)(a)](#DLM144762)[275](#DLM147578)
+
+In the Family Court
+
+CYPF no:
+
+at \[*place*\]
+
+###### Child or young person the application is about
+
+\[*Full name of child or young person the application is about*\], born on \[*date of birth*\].
+
+<a id="DLM2512557"></a>
 
 ### CYPF 3 Certificate as to holding of family group conference
 
-r [279(1)(a)](#DLM147583)
-
-###### [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_300_v1.jpg)
-
-<a id="DLM151269"></a>
-
-### CYPF 4 Information sheet to accompany applications under [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
-
-r [20(1)(b)](#DLM144174)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_301_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_302_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_303_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_304_v1.jpg)
-
-<a id="DLM151274"></a>
-
-### CYPF 5 Notice of application
-
-r [32(2)(b)](#DLM144194)
+[r 279(1)(a)](#DLM147583)
 
 [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-###### (Heading—[Form CYPF 2](#DLM151265))
+###### (Heading—Form CYPF 2)
 
-**To:**
+\*I certify that—
+
+- (\*(a) a family group conference has been held in relation to \[*full name of child or young person*\]; and
+- (\*(b) the members of the conference were unable to agree on what decisions, recommendations, or plans should be made or formulated in relation to that child (*or* young person); or
+- (\*(c) agreement on the decisions, recommendations, and plans made or formulated by that conference has been secured under section 30 of the Children, Young Persons, and Their Families Act 1989; or
+- (\*(d) the members of the conference agreed on what decisions, recommendations, and plans should be made or formulated in relation to the child (*or* young person), but \[*full name*\], acting in his (*or* her) capacity as \[*state capacity*\], did not agree to those decisions, recommendations, and plans.
+
+\*I certify that reasonable enquiries have been made to ascertain the whereabouts of a member of the family, whanau, or family group of \[*full name of child or young person*\], and that it has not been possible to ascertain the whereabouts of any such person.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Care and Protection Co-ordinator (*or* Youth Justice Co-ordinator)
+
+<a id="DLM2512558"></a>
+
+### CYPF 4 Information sheet to accompany applications under Children, Young Persons, and Their Families Act 1989
+
+[r 20(1)(b)](#DLM144174)
+
+In the Family Court
+
+CYPF no:
+
+at \[*place*\]
+
+###### Particulars of child or young person that the application is about
+
+This information sheet accompanies application(s) about \[*full name of child or young person that the application is about*\].
+
+\*Home address:
+
+\*Work address:
+
+\*Contact telephone number(s):
+
+\_\_\_\_ \[*home*\]  \_\_\_\_ \[*work*\]
+
+Age:  \_\_\_\_ Date of birth:  \_\_\_\_ Gender:  \_\_\_\_
+
+Gender:  \_\_\_\_
+
+Ethnic group: \[*please mark the space or spaces which apply*\]
+
+New Zealand European
+
+□ Maori
+
+□ Samoan
+
+□ Cook Island Maori
+
+□ Tongan
+
+□ Niuean
+
+□ Chinese
+
+□ Indian
+
+□ Other \[*Dutch, Japanese, Tokelauan, etc*\]
+
+Please state:
+
+Interpreter required: Yes/No
+
+If yes, specify language:
+
+The child (*or* young person) that the application is about is living with the following person(s):
+
+Full name:
+
+\*Home address:
+
+\*Work address:
+
+\*Contact telephone number(s):
+
+\_\_\_\_ \[*home*\]  \_\_\_\_  \[*work*\]
+
+Relationship or status in relation to the child (*or* young person):
+
+The child (*or* young person) has lived with that person for \[*state period*\].
+
+The living parent(s) of the child (*or* young person) are as follows:
+
+Full name:
+
+\*Home address:
+
+\*Work address:
+
+\*Contact telephone number(s):
+
+\_\_\_\_  \[*home*\]  \_\_\_\_ \[*work*\]
+
+The guardians of the child (*or* young person) are as follows:
+
+Full name:
+
+\*Home address:
+
+\*Work address:
+
+\*Contact telephone number(s):
+
+\_\_\_\_  \[*home*\]  \_\_\_\_ \[*work*\]
+
+|  |
+| --- |
+| \*These details may be omitted from the copy to be served with the application. |
+
+The child (*or* young person) is in the legal custody of \[*if the child or young person is in the legal custody of the Director-General or an Iwi Authority or a Cultural Authority or the Director of a Child and Family Support Service or the controlling authority of a home registered under the Disabled Persons Community Welfare Act 1975, state the name and address of the person or organisation that has legal custody*\].
+
+The child (*or* young person) is in that custody by reason of \[*state the legal authority for that custody, eg, place of safety warrant under section 39 of the Act, and give details of that legal authority, including the date of commencement and, if that authority was granted by a Court, the location of that court and the file number of the proceedings (if known)*\].
+
+The following court orders are in force in respect of the child (*or* young person): \[*state the nature of the order, the date on which it was made, the Court that made the order, the location of that court, and the file number of the proceedings (if known)*\].
+
+\*The barrister or solicitor representing the child (*or* young person) in these proceedings is \[*full name*\], of \[*address*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Previous applications: \[*give the file number of, or sufficient information to identify, any previous applications relating to the child or young person that the application is about, and the Courts where those applications were filed*\].
+
+###### Nature of applications
+
+The applications are:
+
+- 1 \_\_\_\_
+- 2 \_\_\_\_
+
+A family group conference has (*or* has not) been held in respect of the matter that forms the ground of the application(s).
+
+A medical examination of the child or young person has (or has not) been carried out under section 50 or section 53 of the Act.
+
+###### Particulars of applicant
+
+The applicant is \[*full name*\], of \[*address*\], \[*occupation*\].
+
+Home address:  \_\_\_\_
+
+Work address:  \_\_\_\_
+
+Contact telephone number(s):
+
+\_\_\_\_ \[*home*\]  \_\_\_\_ \[*work*\]
+
+Relationship or status in relation to the child (*or* young person):
+
+Capacity in which the application is made:
+
+###### Address for service
+
+The accompanying applications are filed by \[*full name*\], whose address for service<sub>1</sub> is \[*address*\].
+
+|  |
+| --- |
+| <sub>1</sub>This address must be a place in New Zealand where any document may be left for the applicant. It may not be the address of a Post Office box, document exchange, or rural delivery. |
+
+For Court use:
+
+Date stamp:
+
+<a id="DLM2512559"></a>
+
+### CYPF 5 Notice of application
+
+[r 32(2)(b)](#DLM144194)
+
+[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+
+###### (Heading—Form CYPF 2)
+
+To
 
 \[*Repeat if more than 1 respondent.*\]
 
 ###### Notification of application for order
 
-\[*Full name*\], the applicant, has filed an application at this Court.
-
-A copy of the application is attached. The order(s) or declaration(s) sought by the applicant is (*or* are) specified in the application.
+\[*Full name*\], the applicant, has filed an application at this Court. A copy of the application is attached. The order(s) or declaration(s) sought by the applicant is (*or* are) specified in the application.
 
 ###### Notice of intention to appear
 
 If you wish to appear at the hearing of the application, either to support or to oppose the application, you must, within 7 days after the service of this notice on you, file a notice of intention to appear in this office of the Court.
 
-If you file a notice of intention to appear, you must serve a copy of the notice on the applicant or the applicant’s solicitor. The copy may be delivered to the address for service given by the applicant. You must also serve a copy of the notice on the barrister or solicitor representing the child (or young person) that the application is about, who is \[*full name*\], of \[*address*\]
+If you file a notice of intention to appear, you must serve a copy of the notice on the applicant or the applicant's solicitor. The copy may be delivered to the address for service given by the applicant. You must also serve a copy of the notice on the barrister or solicitor representing the child (*or* young person) that the application is about, who is \[*full name*\], of \[*address*\].
 
-You should note that if you do not file and serve a notice of intention to appear within 7 days after receiving service of this notice you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+\[You should note that if you do not file and serve a notice of intention to appear within 7 days after receiving service of this notice you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
 
-- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
-- (b) decline to allow you to take part.
+- allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- decline to allow you to take part.
 
 You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of intention to appear within time.
 
-If you do not file and serve a notice of intention to appear, the case may proceed without further notice to you.
+If you do not file and serve a notice of intention to appear, the case may proceed without further notice to you.\]
 
 If you do not wish to appear either to support or to oppose the application, but you do wish to be kept informed of what is happening in respect of the application, you must—
 
-- (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
-- (b) serve a copy of the notice on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the other party (*or* parties).
+- file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- serve a copy of the notice on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the other party (*or* parties).
 
 If you do not appear at the hearing of the application, and the Court considers that your presence is necessary to enable the Court to hear and determine the application, a summons may be issued requiring you to attend. If you do not obey the summons, you may be arrested and brought before the Court.
 
@@ -8543,9 +10548,9 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
-..............................................<br>Registrar
+Date
 
-..............................................<br>Date
+Registrar
 
 <details><summary>Amendment history</summary>
 
@@ -8553,251 +10558,1116 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 </details>
 
-<a id="DLM151277"></a>
+<a id="DLM2512560"></a>
 
 ### CYPF 6 Statement of consent
 
-r [300(2)](#DLM148205)
+[r 300(2)](#DLM148205)
 
-###### [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_307_v1.jpg)
+###### (Front page—CYPF 1)
 
-<a id="DLM151279"></a>
+I, \[*full name*\], of \[*address*\], \[*occupation*\], consent to the making of the following order (*or* the imposing of the following condition) under the Children, Young Persons, and Their Families Act 1989: \[*state order or condition consented to*\].
+
+This consent is given subject to the following conditions: \[*state any conditions on which this consent is given*\].
+
+My relationship or status in relation to the child (*or* young person) that the application is about is  \_\_\_\_
+
+Dated \[*date*\]
+
+Signed by the above-named,
+
+\[*full name of person giving the consent*\],
+
+in the presence of—
+
+Signature of witness:
+
+Address:
+
+Occupation:
+
+<a id="DLM2512561"></a>
 
 ### CYPF 7 Notice of proposal to make order
 
-r [300(4)](#DLM148205)
+[r 300(4)](#DLM148205)
 
-###### [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_308_v1.jpg)
+###### (Heading—Form CYPF 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_309_v1.jpg)
+**To**
 
-<a id="DLM151282"></a>
+The Court proposes to make the following order under the Children, Young Persons, and Their Families Act 1989: \[*state order proposed to be made*\].
+
+\*The order may not be made without your consent.
+
+\*The order may not be made unless you have been given the opportunity to make representations to the Court.
+
+\*The order may not be made unless you have been given the opportunity to appear and be heard.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+The Court will consider making the order at the time and place stated below. You may make representations to the Court about the order then. If you wish to consent to the making of the order, you may file in the Court a statement of consent in form CYPF 6.
+
+###### Time and place of hearing
+
+Date of hearing:  \_\_\_\_
+
+Time:  \_\_\_\_ am/pm
+
+Place of hearing:  \_\_\_\_
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512562"></a>
 
 ### CYPF 8 Summons to attend mediation conference (or hearing)
 
-r [275](#DLM147578)
+[r 275](#DLM147578)
 
-###### Section [156](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151071) (or Section [175](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151610)) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Section 156](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151071) (or [Section 175](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151610)) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_310_v1.jpg)
+###### (Heading—Form CYPF 2)
 
-<a id="DLM151284"></a>
+**To** \[*full name*\], of \[*address*\]
+
+**either**
+
+\[*In the case of a summons to attend a mediation conference*\]
+
+You have failed to comply with a letter sent to you by post requesting you to attend a mediation conference at \[*time*\] on \[*date*\] at \[*place*\].
+
+**You are summoned** to attend a mediation conference at \[*time*\] on \[*date*\] at \[*place*\].
+
+\*You are required to bring with you and produce \[*specify what must be produced*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+If, without sufficient cause, you refuse or neglect to attend or to produce anything that you are required to produce, you may be prosecuted and fined.
+
+**or**
+
+\[*In the case of a summons to attend a hearing*\]
+
+**You are summoned** to appear before the Family Court at \[*time*\] on \[*date*\] at \[*place*\].
+
+Your presence is required to enable the Court to hear and determine an application by \[*full name of applicant*\] in respect of \[*full name of child or young person to whom the proceedings relate*\]. If, without sufficient cause, you refuse or neglect to attend, you may be prosecuted and fined.
+
+Date
+
+Judge (*or* Registrar)
+
+<a id="DLM2512563"></a>
 
 ### CYPF 9 Summons for attendance of child or young person at hearing
 
-r [275](#DLM147578)
+[r 275](#DLM147578)
 
-###### Section [157](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151074) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Section 157](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151074) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_311_v1.jpg)
+###### (Heading—Form CYPF 2)
 
-<a id="DLM151286"></a>
+**To** \[*full name*\], of \[*address*\]
+
+**You are required** to ensure that \[*full name of child or young person*\] is present at the Family Court at \[*time*\] on \[*date*\] at \[*place*\].
+
+The presence of that child (*or* young person) is necessary to enable the Court to hear and determine an application made in respect of him (*or* her) under the Children, Young Persons, and Their Families Act 1989.
+
+If you fail to take all reasonable steps to ensure that the child (or young person) appears before the Court, you may be prosecuted and fined.
+
+Date
+
+Registrar
+
+<a id="DLM2512564"></a>
 
 ### CYPF 10 Warrant to arrest party for attendance at hearing
 
-r [275](#DLM147578)
+[r 275](#DLM147578)
 
-###### Section [156(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151071) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Section 156(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151071) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_312_v1.jpg)
+###### (Heading—Form CYPF 2)
 
-<a id="DLM151288"></a>
+**To** every member of the police
+
+\[*Full name*\], of \[*address*\], was summoned to appear before the Family Court at \[*place*\] on \[*date*\]. The presence of that person is necessary to enable the Court to hear and determine an application under the Children, Young Persons, and Their Families Act 1989.
+
+That person failed to appear.
+
+The Court is satisfied that the summons was duly served on that person.
+
+I direct you to arrest \[*full name*\] and bring him (*or* her) before the Family Court at \[*time*\] on \[*date*\] at \[*place*\].
+
+Date
+
+Registrar
+
+<a id="DLM2512565"></a>
 
 ### CYPF 11 Warrant to bring child or young person before Court
 
-r [275](#DLM147578)
+[r 275](#DLM147578)
 
-###### Section [157(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151074) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Section 157(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151074) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_313_v1.jpg)
+###### (Heading—Form CYPF 2)
 
-<a id="DLM151290"></a>
+**To** every member of the police and every social worker
+
+**and**
+
+**To** \[*full name*\], \[*occupation*\]
+
+On \[*date*\], a summons was served on \[*full name*\], of \[*address*\], requiring that person to ensure that \[*full name of child or young person*\] appeared at the hearing of an application under the Children, Young Persons, and Their Families Act 1989. The presence of that child (*or* young person) is necessary to enable the Court to hear and determine that application.
+
+That child (*or* young person) failed to appear.
+
+I am satisfied that the summons was duly served.
+
+I authorise you to take possession of \[*full name of child or young person*\] and bring him (*or* her) before the Family Court at \[*time*\] on \[*date*\] at \[*place*\].
+
+For the purpose of executing this warrant, you are authorised by section 123 of the Children, Young Persons, and Their Families Act 1989 to enter and search any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
+
+Date
+
+Judge
+
+<a id="DLM2512566"></a>
 
 ### CYPF 12 Warrant to deliver child or young person to person entitled to access
 
-r [275](#DLM147578)
+[r 275](#DLM147578)
 
-###### Section [122](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150481) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Section 122](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150481) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_314_v1.jpg)
+###### (Heading—Form CYPF 2)
 
-<a id="DLM151292"></a>
+**To** every member of the police and every social worker
+
+**and**
+
+To \[*full name*\], \[*occupation*\]
+
+I am satisfied on the application of \[*full name*\], of \[*address*\], \[*occupation*\], that he (*or* she) is entitled to access to \[*full name of child or young person*\], aged \[*specify*\] years, under an order made under section 121 of the Children, Young Persons, and Their Families Act 1989.
+
+The child (*or* young person) is in the care of \[*full name*\], of \[*address*\].
+
+I authorise you to take possession of \[*full name of child or young person*\] and deliver him (*or* her) to \[*full name*\].
+
+For the purpose of executing this warrant, you are authorised by section 123 of the Children, Young Persons, and Their Families Act 1989 to enter and search any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
+
+Date
+
+Judge
+
+<a id="DLM2512567"></a>
 
 ### CYPF 13 Summons, by way of recall, to appear before Family Court
 
-r [275](#DLM147578)
+[r 275](#DLM147578)
 
-###### Section [85](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150086) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Section 85](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150086) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_315_v1.jpg)
+###### (Heading—Form CYPF 2)
 
-<a id="DLM151294"></a>
+**To** \[*full name*\], of \[*address*\], \[*occupation*\]
+
+By order of the Family Court at \[*place*\] made on \[*date*\], you were ordered to come before that court if called on within 2 years after that order was made.
+
+That Court has now directed, on the application of a social worker (*or* a member of the police or \[*full name*\], the applicant in the proceedings in which the order was made), that this summons recalling you before that court be issued. That application was made on the grounds that \[*specify grounds*\].
+
+**You are summoned** to appear at \[*time*\] on \[*date*\] at the Family Court at \[*place*\].
+
+The Court will then inquire into the circumstances of the case and your conduct since the order was made for the purpose of deciding whether it should exercise any of its powers.
+
+Dated at \[*place*\], \[*date*\].
+
+Judge
+
+(*or* Justice of the Peace *or* Registrar (not being a member of the police))
+
+###### Notice to person summoned
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512568"></a>
 
 ### CYPF 14 Application relating to secure care
 
-r [275](#DLM147578)
+[r 275](#DLM147578)
 
-###### Section [371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or Section [172(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151607) or Section [377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or Section [379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) or Section [380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359)) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [Section 172(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151607) or [Section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [Section 379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) or [Section 380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359)) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_316_v1.jpg)
+###### (Front page—Form CYPF 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_317_v1.jpg)
+I, \[*full name*\], apply—
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_318_v1.jpg)
+- (\*(a) under section 371 of the Children, Young Persons, and Their Families Act 1989 for an approval authorising the continued detention of \[*full name*\] in secure care.
+- (\*(b) without notice under section 372(1) of the Children, Young Persons, and Their Families Act 1989 for an order authorising the continued detention of \[*full name*\] in secure care.
+- (\*(c) under section 377 of the Children, Young Persons, and Their Families Act 1989 for the renewal of an approval granted under section 376(1) of that Act authorising the continued detention of \[*full name*\] in secure care.
+- (\*(d) under section 379 of the Children, Young Persons, and Their Families Act 1989 for a review of the decision of the Family Court (*or* Youth Court or District Court)—
+  - (\*(i) to grant an approval under section 376 of that Act authorising the continued detention of \[*full name*\] in secure care.
+  - (\*(ii) to grant a renewal of an approval under section 376 of that Act authorising the continued detention of \[*full name*\] in secure care.
+  - (\*(iii) to impose conditions under section 376 (*or* section 377) of that Act relating to the continued detention of \[*full name*\] in secure care.
+- (\*(e) on notice (*or* without notice) under section 380 of the Children, Young Persons, and Their Families Act 1989 for a review of the decision of the Director-General to place \[*full name*\] in secure care.
 
-<a id="DLM151298"></a>
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+I am making this application because \[*state the reasons for the application*\].
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on to support the application*\].
+
+Date
+
+Signature of applicant
+
+###### To the Registrar, Family Court at \[*place*\]
+
+**and**
+
+To **the other parties**
+
+This application is filed by \[*full name*\], whose address for service is \[*address*\].
+
+###### Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family (*or* Youth *or* District) Court (*or* the \[*name of Social Welfare Department residence*\]) at \[*place*\] for the hearing of this application.
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+If this is an application under section 371 of the Act, a duly completed information sheet (in form CYPF 4) must accompany this application.
+
+<a id="DLM2512569"></a>
 
 ### CYPF 15 Notice of application relating to detention in secure care
 
-r [275](#DLM147578)
+[r 275](#DLM147578)
 
-###### Section [371(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or Section [377(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or Section [381](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154360)) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Section 371(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [Section 377(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [Section 381](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154360)) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_319_v1.jpg)
+###### (Heading—Form CYPF 2)
 
-<a id="DLM151500"></a>
-
-## Schedule 5 Forms for proceedings under [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
-rr [62(2)](#DLM144748), [305](#DLM148218)
-
-<a id="DLM151501"></a>
-
-### DV 1 Front page for documents filed in Court under [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
-r [72(1)(a)](#DLM144760), [305](#DLM148218)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_321_v1.jpg)
-
-<a id="DLM151503"></a>
-
-### DV 2 Heading of documents issued by Court or Registrar under [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
-r [73(1)(a)](#DLM144762), [305](#DLM148218)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_322_v1.jpg)
-
-<a id="DLM151505"></a>
-
-### DV 3 Application for protection order/property orders
-
-r [305](#DLM148218)
-
-###### Section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (or Section [52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or Section [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or Section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or Section [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_323_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_324_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_325_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_326_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_327_v1.jpg)
-
-<a id="DLM151511"></a>
-
-### DV 4 Affidavit in support of application for protection order/property orders
-
-r [309(1)(a)](#DLM148222)
-
-###### [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_328_v3.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_329_v2.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_330_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_331_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_332_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_333_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_334_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_335_v1.jpg)
-
-<details><summary>Amendment history</summary>
-
-- Form DV 4 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse or partner” for the word “partner” in both places where they appear.
-
-</details>
-
-<a id="DLM151521"></a>
-
-### DV 5 Notice of residential address and request for confidentiality
-
-r [311](#DLM148224)
-
-###### [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_336_v1.jpg)
-
-<a id="DLM151523"></a>
-
-### DV 6 Information for police if application made for protection order
-
-r [309(1)(b)](#DLM148222)
-
-###### [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_337_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_338_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_339_v1.jpg)
-
-<a id="DLM151527"></a>
-
-### DV 7 Application for appointment as representative
-
-r [90(2)](#DLM144786)
-
-###### Section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (or Section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or Section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_340_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_341_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_342_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_343_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_344_v1.jpg)
-
-<a id="DLM151533"></a>
-
-### DV 8 Application for modification, discharge, or imposition of standard condition relating to weapons
-
-r [305](#DLM148218)
-
-###### Section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_345_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_346_v1.jpg)
-
-<a id="DLM151536"></a>
-
-### DV 9 Notice to respondent or associated respondent
-
-r [32(2)(b)](#DLM144194)
-
-[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
-###### (Heading—[Form DV 2](#DLM151503))
-
-**To:**
+To
 
 ###### Notification of application for order
 
-\[*Full name* \], the applicant, has filed an application in this Court.
+\[*Full name*\], the applicant, has filed an application in this Court.
+
+A copy of the application is attached. The order(s) or approval(s) sought by the applicant is (*or* are) specified in the application.
+
+###### Notice of intention to appear
+
+If you wish to appear at the hearing of the application, either to support or to oppose the application, you must appear when the application is to be heard. The date, time, and place of the hearing is stated in the application.
+
+At any hearing of the matter, you are entitled to appear and be heard as a party to the application, and you may have a barrister or solicitor acting for you. You may be entitled to legal aid in the proceedings. You must contact a lawyer as soon as possible if you wish to have legal representation.
+
+Date
+
+Registrar
+
+<a id="DLM151500"></a>
+
+## Schedule 5 Forms for proceedings under Domestic Violence Act 1995
+
+[rr 62(2)](#DLM144748), [305](#DLM148218)
+
+<a id="DLM2512570"></a>
+
+### DV 1 Front page for documents filed in Court under Domestic Violence Act 1995
+
+[rr 72(1)(a)](#DLM144760), [305](#DLM148218)
+
+In the Family Court at \[*place*\]
+
+DV no:
+
+\[*full name, address, and occupation of applicant*\]
+
+Applicant
+
+\[*full name, address, and occupation of respondent*\]
+
+Respondent
+
+\*\[*full name, address, and occupation of associated respondent*\]
+
+Associated Respondent
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+\[*Set out full description of document (including whether it is made with or without notice), its date, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed.*\]
+
+This document is filed by \[*name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer*\].
+
+###### Note
+
+Rules 310 and 311 of the Family Courts Rules 2002 permit the applicant's address to be omitted from the front page.
+
+<a id="DLM2512571"></a>
+
+### DV 2 Heading of documents issued by Court or Registrar under Domestic Violence Act 1995
+
+[rr 73(1)(a)](#DLM144762), [305](#DLM148218)
+
+In the Family Court at \[*place*\]
+
+DV no:
+
+\[*full name, address, and occupation of applicant*\]
+
+Applicant
+
+\[*full name, address, and occupation of respondent*\]
+
+Respondent
+
+\*\[*full name, address, and occupation of associated respondent*\]
+
+Associated Respondent
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Note
+
+Rule 311 of the Family Courts Rules 2002 permits the applicant's address to be omitted from the heading.
+
+<a id="DLM2512572"></a>
+
+### DV 3 Application for protection order/property orders
+
+[r 305](#DLM148218)
+
+[Section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (or [Section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [Section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [Section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [Section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+###### (Front page—Form DV 1)
+
+###### \*Application for protection order
+
+I, \[*full name*\], apply (\*without notice) for a protection order against \[*full name*\], the respondent.
+
+###### \*Request for direction to protect specified persons
+
+\[Note: *A protection order automatically protects children of the applicant's family.*\]
+
+I also seek a direction that the protection order apply for the benefit of \[*full name*\].
+
+###### \*Request for protection from respondent's associates
+
+I also seek a direction that the protection order apply against \[*full name*\], the associated respondent.
+
+###### \*Request for special conditions
+
+I request that the following special conditions be part of the protection order: \[*set out in sufficient detail the nature of the special conditions sought, eg, a condition specifying a person who, for the purposes of sections 19(2), 20, and 28 of the Domestic Violence Act 1995, is entitled to consent on behalf of a protected person*\].
+
+###### \*Request for direction relating to standard condition relating to weapons
+
+\[Note: *This request may be made only if the application is on notice.*\]
+
+I seek—
+
+- (\*(a) a direction that the standard condition relating to weapons not be a condition of the protection order.
+- (\*(b) modification of the terms of the standard condition relating to weapons, as follows: \[*specify the modifications sought*\].
+
+###### \*Request for provision of programme
+
+I request the Registrar to authorise the provision of a programme to the following person(s): \[*full name(s)*\].
+
+###### \*Application for occupation order (*or* tenancy order)
+
+\*I apply (\*without notice) for an occupation order granting me the right to personally occupy the dwellinghouse situated at \[*full address*\] (\*for a period of \[*state if order sought for specific period*\]).
+
+\*I request that the occupation order be made on the following terms and conditions: \[*specify any terms and conditions sought*\].
+
+\*I apply (\*without notice) for a tenancy order vesting in me the tenancy of the dwellinghouse situated at \[*full address*\].
+
+###### \*Application for ancillary furniture order
+
+I apply for an ancillary furniture order granting me the possession and use of—
+
+- (\*(a) all of the furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]:
+- (\*(b) the following furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]: \[*specify the items. It is not necessary to specify every item as long as the items in respect of which the application is made are readily ascertainable*\]—
+
+\*for a period of \[*state if order sought for a specific period*\].
+
+\*I request that the ancillary furniture order be made on the following terms and conditions: \[*specify any terms and conditions sought*\].
+
+###### \*Application for furniture order
+
+I apply (\*without notice) for a furniture order granting me the possession and use of—
+
+- (\*(a) all of the furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]:
+- (\*(b) the following furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]: \[*specify the items. It is not necessary to specify every item as long as the items in respect of which the application is made are readily ascertainable*\]—
+
+\*for a period of \[*state if order sought for a specific period*\].
+
+\*I request that the furniture order be made on the following terms and conditions: \[*specify any terms and conditions sought*\].
+
+###### Affidavit in support
+
+I rely on the content of the affidavit dated \[*date*\] filed in support of this application (*or* these applications).
+
+###### \*Previous proceedings
+
+\*The parties to this application were the parties (*or* some of the parties) to a previous application—
+
+- (\*(a) under the Domestic Violence Act 1995:
+- (\*(b) under \[*specify previous enactment corresponding to Domestic Violence Act 1995*\]:
+- (\*(c) to which the Family Courts Rules 2002 apply,—
+
+and that previous application was filed in a Court other than the Court in which this application is filed.
+
+\*The file number of that previous application is \[*specify*\].
+
+**or**
+
+\*\[*State other information that may assist in identifying the file.*\]
+
+\*The previous application was filed in the \[*specify*\] Court at \[*place*\].
+
+\*I request that all documents relating to the previous application be transferred to the Court in which this application is filed.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Signature of applicant
+
+###### \*Certificate of lawyer
+
+\[ Note:*Complete if applying without notice for a protection order or a property order, or both, and the application is not intended to be made by the applicant in person.*\]
+
+I certify that—
+
+- (\*(a) I have advised the applicant that every affidavit that accompanies this application must fully and frankly disclose all relevant circumstances, whether or not they are advantageous to the applicant and any other person for whose benefit the order is sought; and
+- (\*(b) I have made reasonable enquiries of the applicant to establish whether the relevant circumstances have been disclosed, and to the best of my knowledge every affidavit filed in support of this application discloses all said circumstances; and
+- (\*(c) I am satisfied—
+  - that the application and every affidavit comply with the requirements of the Domestic Violence Act 1995 and the Family Courts Rules 2002; and
+  - that the order sought ought to be made (or that the orders sought are orders that ought to be made).
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Lawyer for applicant
+
+###### \*Date of hearing
+
+\[Note: *The Registrar must complete the following appointment for a hearing*—
+
+- *if the application is made on notice; or*
+- *if, in the case of an application without notice, an appearance is necessary or required.*\]
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application (*or* these applications).
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A completed information sheet (Form G 7) must accompany this application. An applicant may request that his or her residential address be kept confidential. *See* rule 311 of the Family Courts Rules 2002.
+
+###### Affidavit in support
+
+An affidavit in form DV 4 must be filed with this application.
+
+###### Notice to police
+
+If applying for a protection order, a notice in form DV 6 must be filed with this application.
+
+###### Application may be made on behalf of another person
+
+A person may be appointed by the Court to make this application on behalf of another person (including a child). *See* sections 9, 11, 12, and 73 of the Domestic Violence Act 1995.
+
+<a id="DLM2512573"></a>
+
+### DV 4 Affidavit in support of application for protection order/property orders
+
+[r 309(1)(a)](#DLM148222)
+
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+###### (Front page—Form DV 1)
+
+I, \[*full name*\], of \*\[*address*\], \[*occupation*\], **swear** (*or* **affirm**):
+
+- (1) I am the applicant in these proceedings.
+- (2) I am (*or* have been) in a domestic relationship with \[*full name*\], the respondent.
+- (3) The nature of my domestic relationship with the respondent is as follows: \[*state sufficient facts to indicate the nature of the domestic relationship with the respondent (ie, whether a present or former (spouse or partner), family or household member, or a close personal relationship) and its duration (if applicable)*\].
+
+###### \*Facts in support of application for protection order
+
+\[Note: *Complete paragraphs 4 to 16 (where applicable) if applying for protection order.*\]
+
+###### \*Facts relating to respondent
+
+- (\*4) The respondent has used domestic violence against me (*or* a child of my family) as follows: \[*state sufficient facts to indicate the nature and history of the domestic violence, including*—
+  - (a) *an outline of the current situation or most recent incident:*
+  - (b) *an outline of any behaviour that forms part of a pattern of behaviour from which protection is needed:*
+  - (c) *details of any contact with police or visits to a doctor or hospital*\].
+- (\*5) The respondent—
+  - (\*(a) holds a firearms licence:
+  - (\*(b) possesses, or has under his (*or* her) control, weapons (as defined in the Domestic Violence Act 1995).
+
+**or**
+
+- (\*(5) The respondent does not—
+  - (\*(a) hold a firearms licence:
+  - (\*(b) possess, or have under his (*or* her) control, weapons (as defined in the Domestic Violence Act 1995).
+
+**or**
+
+- (\*(5) I do not know whether the respondent—
+  - (\*(a) holds a firearms licence:
+  - (\*(b) possesses, or has under his (*or* her) control, weapons (as defined in the Domestic Violence Act 1995).
+
+(Note: *The Domestic Violence Act 1995 defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the Arms Act 1983.*\]
+
+###### \*Facts relating to special conditions
+
+(Note: *Complete paragraph 6 if applying for special conditions.*)
+
+- (\*6) The special conditions that I have requested be part of the protection order are necessary to protect me (*or* to protect \[*state the names of the persons who would be protected by the protection order sought*\]) from further domestic violence for the following reasons: \[*state sufficient facts to show why the special conditions are necessary for the protection of the applicant or others who will be covered by the protection order*\].
+
+###### \*Facts relating to other person to be protected by protection order
+
+\[Note: *Complete paragraphs 7 to 12 if seeking a direction that the order protect another person. The order will automatically protect children of the applicant's family.*\]
+
+- (\*7) I have a domestic relationship with \[*full name of other person for whom protection from domestic violence is sought*\].
+- (\*8) The nature of my domestic relationship with \[*full name*\] is as follows: \[*state sufficient facts to indicate the nature of the domestic relationship (ie, whether a \[spouse or partner\], a family or household member, or a close personal relationship)*\].
+- (\*9) The respondent is engaging (*or* has engaged) in behaviour against \[*full name*\] that would amount to domestic violence against him (*or* her) if the respondent and he (*or* she) were in a domestic relationship as follows: \[*state sufficient facts to indicate the nature and history of the respondent's behaviour towards the person*\].
+- (\*10) The respondent's behaviour is due, in whole or in part, to my relationship with \[*full name*\]: \[*state sufficient facts to indicate the reasons for this belief*\].
+- (\*11) It is necessary for the protection of \[*full name*\] that a direction be made that the protection order apply to him (*or* her): \[*state sufficient facts to indicate the reasons for this belief*\].
+- (\*12) \[*Full name*\] consents to the direction being made: \[*attach written consent if available, or indicate reasons for believing that the person consents*\].
+
+**or**
+
+- (\*12) It is not practicable for \[*full name*\] to consent to the direction being made for the following reasons: \[*state why consent has not been obtained*\].
+
+###### \*Facts relating to associated respondent
+
+\[Note: *Complete paragraphs 13 to 15 if seeking a direction that the order apply to the associated respondent.*\]
+
+- (\*13) The respondent is encouraging (*or* has encouraged) \[*full name*), the associated respondent, to engage in behaviour against me (*or* a child of my family or the person referred to in paragraph 7) that would amount to domestic violence if it were engaged in by the respondent: \[*state sufficient facts to indicate the way in which the respondent is encouraging or has encouraged the associated respondent's behaviour*\].
+- (\*14) The associated respondent has engaged in the behaviour set out in paragraph 13 as follows: \[*state sufficient facts to indicate the nature and history of the associated respondent's behaviour, including—*
+  - (a) *an outline of the current situation or most recent incident:*
+  - (b) *an outline of any behaviour that forms part of a pattern of behaviour from which protection is needed:*
+  - (c) *details of any contact with police or visits to a doctor or hospital*\].
+- (\*15) The associated respondent—
+  - (\*(a) holds a firearms licence:
+  - (\*(b) possesses, or has under his (*or* her) control, weapons (as defined in the Domestic Violence Act 1995).
+
+**or**
+
+- (\*15) The associated respondent does not—
+  - (\*(a) hold a firearms licence:
+  - (\*(b) possess, or have under his (*or* her) control, weapons (as defined in the Domestic Violence Act 1995).
+
+**or**
+
+- (\*15) I do not know whether the associated respondent—
+  - (\*(a) holds a firearms licence:
+  - (\*(b) possesses, or has under his (*or* her) control, weapons (as defined in the Domestic Violence Act 1995).
+
+\[Note: *The Domestic Violence Act 1995 defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the Arms Act 1983.*\]
+
+###### \*Facts in support of application for protection order without notice
+
+\[Note: *Complete paragraph 16 if applying for a protection order without notice to the respondent.*\]
+
+- (\*16) The application for a protection order is being made without notice to the respondent (\*and associated respondent) because the delay that would be caused by proceeding on notice would or might entail—
+  - (\*(a) a risk of harm:
+  - (\*(b) undue hardship—
+  - to me (*or* a child of my family *or* both me and a child of my family) as follows: \[*state sufficient facts to indicate the reasons for these statements*\].
+
+###### \*Facts in support of application for occupation order
+
+\[Note: *Complete paragraphs 17 to 19 (where applicable) if applying for occupation order.*\]
+
+- (\*17) I own (*or* have a legal interest in) (*or* The respondent owns (*or* has a legal interest in)) the dwellinghouse at \[*full address*\]. \[*State nature of legal interest if the property is not owned by either party*\].
+- (\*18) The making of an occupation order is necessary for my protection (*or* in the best interests of a child (*or* children) of my family) for the following reasons: \[*state reasons for belief. If seeking particular terms and conditions, indicate reasons for doing so*\].
+- (\*19) The following people have an interest in the dwellinghouse that would be affected by the making of an occupation order: \[*list names of people and their addresses, and state the nature of their interests*\].
+
+###### \*Facts in support of application for tenancy order
+
+\[Note: *Complete paragraphs 20 to 22 (where applicable) if applying for tenancy order.*\]
+
+- (\*20) The respondent is a sole tenant (*or* a tenant holding jointly, or in common, with me) of the dwellinghouse at \[*full address*\].
+- (\*21) The making of a tenancy order is necessary for my protection (*or* in the best interests of a child (*or* children) of my family) for the following reasons: \[*state reasons for belief*\].
+- (\*22) The following people have an interest in the dwellinghouse that would be affected by the making of a tenancy order: \[*list names of people and their addresses, and state the nature of their interests*\].
+
+###### \*Facts in support of application for ancillary furniture order
+
+\[Note: *Complete paragraphs 23 to 25 (where applicable) if applying for ancillary furniture order*.\]
+
+- (\*23) I am applying for an occupation order (*or* a tenancy order) (*or* have a current occupation order (*or* tenancy order)) in respect of the dwellinghouse situated at \[*full address*\].
+- (\*24) The respondent and I have lived in the same dwellinghouse at the same time for \[*state period during which you and the respondent lived in same house at same time*\] and I am (*or* I will be) living in the dwellinghouse specified in paragraph 23. \[*If not currently living in the dwellinghouse, give sufficient information to indicate intention to return. If seeking particular terms or conditions, indicate the reasons for doing so*.\]
+- (\*25) The following people have an interest in the furniture, household appliances, and household effects that would be affected by the making of an ancillary furniture order: \[*list names of people and their addresses, and state the nature of their interests*\].
+
+###### \*Facts in support of application for furniture order
+
+\[Note: *Complete paragraphs 26 to 31 (where applicable) if applying for furniture order*.\]
+
+- (\*26) I am applying for (*or* have been granted) a protection order against the respondent.
+- (\*27) The respondent and I live in the same dwellinghouse at \[*full address*\]) (*or* have lived in the same dwellinghouse at \[*full address*\] at the same time).
+- (\*28) I am not applying for (*or* did not apply for) an occupation order or a tenancy order in respect of that dwellinghouse.
+- (\*29) A child (*or* Children) of my family is (*or* are) living (*or* has (*or* have) lived) in that dwellinghouse.
+- (\*30) The furniture, household appliances, and household effects in respect of which I am seeking a furniture order are reasonably required to equip another dwellinghouse in which I am living (*or* will live) (*or* a child of my family lives (*or* will live) or both I and a child of my family are living (*or* will live)): \[*state sufficient facts to indicate the reasons for these statements. If seeking particular terms or conditions, indicate the reasons for doing so*\].
+- (\*31) The following people have an interest in the furniture, household appliances, and household effects that would be affected by the making of a furniture order: \[*list names of people and their addresses, and state the nature of their interests*\].
+
+###### \*Facts in support of application for property order without notice
+
+\[Note: *Complete paragraph 32 if applying for a property order without notice to the respondent*.\]
+
+- (\*32) The application for an occupation order (*or* a tenancy order or an ancillary furniture order or a furniture order) is made without notice to the respondent because—
+  - (\*(a) the respondent has physically abused (*or* sexually abused) me (*or* a child of my family).
+  - (\*(b) the delay that would be caused by proceeding on notice would or might expose me (*or* a child of my family) to physical or sexual abuse.
+
+\[*State sufficient facts to indicate the reasons for these statements*.\]
+
+###### \*Other facts in support of application
+
+\[*Set out sufficient information to inform the Court of any other facts relied on in support of each application*.\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Signature of deponent
+
+**Sworn** (*or* **Affirmed**) at \[*place*\], this \[*date*\], before me:
+
+Registrar (*or* Solicitor of the High Court *or* Justice of the Peace)
+
+###### Notes
+
+- (1) Rule 62(4) of the Family Courts Rules 2002 permits this form to be varied if the circumstances of a particular case require.
+- (2) Material referred to in this affidavit may be attached as an exhibit, endorsed with the appropriate exhibit note.
+- (3) It is not necessary to repeat the full name of a person referred to more than once in the affidavit if the identity of the person being referred to in a particular paragraph is clear.
+- (4) If the facts that support particular applications have been referred to in earlier paragraphs, it is sufficient to refer back to those paragraphs by number rather than repeating the facts.
+- (5) A separate affidavit by the person referred to in paragraph 7 and giving details of the respondent's behaviour may be necessary.
+- (6) Rules 310 and 311 of the Family Courts Rules 2002 permit the applicant to omit his or her residential address from this affidavit if he or she wants the address to be kept confidential from the respondent or the associated respondent.
+
+<details><summary>Amendment history</summary>
+
+- Form DV 4 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse or partner” for the word “partner” in both places where they appear.
+
+</details>
+
+<a id="DLM2512574"></a>
+
+### DV 5 Notice of residential address and request for confidentiality
+
+[r 311](#DLM148224)
+
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+###### (Front page—Form DV 1)
+
+**To** the Registrar
+
+Family Court at \[*place*\]
+
+I, \[*full name*\], am applying for a protection order against \[*full name*\], the respondent.
+
+My residential address is \[*address*\].
+
+My contact telephone number(s) is (*or* are):
+
+\_\_\_\_ \[*home*\]  \_\_\_\_ \[*work*\]
+
+I request that my residential address and telephone numbers be kept confidential from the respondent (\*and the associated respondent).
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+I have provided an address for service on the information sheet accompanying the application.
+
+Date
+
+Signature of applicant
+
+<a id="DLM2512575"></a>
+
+### DV 6 Information for police if application made for protection order
+
+[r 309(1)(b)](#DLM148222)
+
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+###### Applicant
+
+Full name:
+
+\*Residential address:
+
+\*Contact telephone number(s):
+
+\_\_\_\_ \*\[*home*\]  \_\_\_\_ \*\[*work*\]
+
+\*These details must not be disclosed to the respondent or associated respondent.
+
+###### Respondent
+
+Full name:
+
+Residential address:
+
+Occupation:
+
+Name and address of employer:
+
+Contact telephone number(s):
+
+\_\_\_\_ \[*home*\]  \_\_\_\_ \[*work*\]
+
+Date of birth:
+
+Age in years:
+
+###### \*Associated respondent
+
+Full name:
+
+Residential address:
+
+Occupation:
+
+Name and address of employer:
+
+Contact telephone number(s):
+
+\_\_\_\_ \[*home*\]  \_\_\_\_ \[*work*\]
+
+Date of birth:
+
+Age in years:
+
+###### Information about firearms licence and weapons
+
+\[Note: *Circle the appropriate answer. Please see the note at the end of this form about what is a weapon*.\]
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| 1 | Does the respondent have a firearms licence? | yes | no | unknown |
+| \*2 | Does the associated respondent have a firearms licence? | yes | no | unknown |
+| 3 | Does the respondent have access to a weapon? |  |  |  |
+|  | at home | yes | no | unknown |
+|  | at work (eg, sporting goods shop) | yes | no | unknown |
+|  | through part-time work (eg, territorial soldier) | yes | no | unknown |
+|  | through sporting interests (eg, gun club) | yes | no | unknown |
+|  | through a relative or friend | yes | no | unknown |
+| \*4 | Does the associated respondent have access to a weapon? |  |  |  |
+|  | at home | yes | no | unknown |
+|  | at work (eg, sporting goods shop) | yes | no | unknown |
+|  | through part-time work (eg, territorial soldier) | yes | no | unknown |
+|  | through sporting interests (eg, gun club) | yes | no | unknown |
+|  | through a relative or friend | yes | no | unknown |
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+\[Note: *If you answered yes to any part of question 3 or question 4, please answer questions 5 to 8. Circle unknown if you do not know the answer*.\]
+
+- (5) How many weapons does the respondent (*or* the associated respondent) have access to?
+- (6) What types of weapons does the respondent (*or* the associated respondent) have access to?
+- (7) Where are the weapons kept or stored? \[*Please be as precise as possible*.\]
+- (8) If the respondent (*or* the associated respondent) has access to a relative's or friend's weapons, please give the name and address of each of those people:
+
+Date
+
+Signature of applicant
+
+\[Note: *The Domestic Violence Act 1995 defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the Arms Act 1983*.\]
+
+<a id="DLM2512576"></a>
+
+### DV 7 Application for appointment as representative
+
+[r 90(2)](#DLM144786)
+
+[Section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)(or [Section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)or [Section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)),[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+###### (Front page—Form DV 1)
+
+###### \*Application to be appointed representative of child
+
+I, \[*full name*\], apply (\*without notice) for an order appointing me as representative of \[*full name of child to be represented*\], the child, on the grounds that—
+
+- the child is eligible to apply for a protection order:
+- I am an adult, I am not under disability, and there is unlikely to be any conflict between my interests and the interests of the child.
+
+###### Affidavit (*or* Statement) in support
+
+\[Note: *You must*—
+
+- *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application (including the age of the child and your relationship to the child); or*
+- *complete a statement in support as set out below.)*
+
+###### \*Affidavit in support
+
+I rely on the content of the affidavit dated \[*date*\] filed in support of this application.
+
+**or**
+
+###### \*Statement in support
+
+I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application (including the age of the child and your relationship to the child)*\].
+
+###### \*Application to be appointed representative of person lacking capacity
+
+I, \[*full name*\], apply (\*without notice) for an order appointing me as representative of \[*full name of person to be represented*\], the specified person, on the grounds that—
+
+- (a) the specified person is eligible to apply for a protection order (*or* property order):
+- (\*(b) the specified person lacks, wholly or partly, the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to his (*or* her) personal care and welfare:
+
+**or**
+
+- (\*(b) the specified person has the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to his (*or* her) personal care and welfare, but wholly lacks the capacity to communicate decisions in respect of those matters:
+- (c) an application for a protection order (or property order) must be made, on the specified person's behalf, by a representative because—
+  - (\*(i) no one has power, under an appointment made under the Protection of Personal and Property Rights Act 1988, to make the application on the specified person's behalf:
+  - (\*(ii) although a person has power, under an appointment made under the Protection of Personal and Property Rights Act 1988, to make the application on the specified person's behalf, that person has refused or failed to do so:
+  - (\*(iii) the specified person is a minor who is not a child:
+- (d) I am an adult, I am not under disability, and there is unlikely to be any conflict between my interests and the interests of the specified person.
+
+###### Affidavit (*or* Statement) in support
+
+\[Note: *You must*—
+
+- *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application (including the reasons for believing that the specified person lacks capacity); or*
+- *complete a statement in support as set out below.*\]
+
+###### \*Affidavit in support
+
+I rely on the content of the affidavit dated \[*date*\] filed in support of this application.
+
+**or**
+
+###### \*Statement in support
+
+I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application (including the reasons for believing that the specified person lacks capacity)*\].
+
+###### \*Application to be appointed representative of person unable to make application personally
+
+I, \[*full name*\], apply without notice for an order appointing me as representative of \[*full name of person to be represented*\], the specified person, on the grounds that—
+
+- the specified person is eligible to apply for a protection order (*or* property order):
+- the specified person is unable to make the application personally:
+- it is desirable that the protection order (*or* the property order) be sought on an application without notice:
+- reasonable steps have been taken to ascertain the wishes of the specified person in relation to this application, and those wishes have been ascertained (*or* but those wishes have not been able to be ascertained):
+- (\*(e) the specified person—
+  - (\*(i) does not object to my appointment:
+  - (\*(ii) objects to my appointment, but that objection is not freely made:
+- (f) it is in the best interests of the specified person to make this appointment:
+- (g) I am an adult, I am not under disability, and there is unlikely to be any conflict between my interests and the interests of the specified person.
+
+###### Affidavit (or Statement) in support
+
+\[Note: *You must*—
+
+- *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application (including the reasons for believing that the specified person is unable to make the application personally); or*
+- *complete a statement in support as set out below.*\]
+
+###### \*Affidavit in support
+
+I rely on the content of the affidavit dated \[*date*\] filed in support of this application.
+
+**or**
+
+###### \*Statement in support
+
+I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application (including the reasons for believing that the specified person is unable to make the application personally)*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Signature of applicant
+
+**To** the Registrar
+
+Family Court at \[*place*\]
+
+This application is filed by \[*full name*\], whose address for service is \[*address*\].
+
+###### Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512577"></a>
+
+### DV 8 Application for modification, discharge, or imposition of standard condition relating to weapons
+
+[r 305](#DLM148218)
+
+[Section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+###### (Front page—Form DV 1)
+
+I, \[*full name*\], apply (\*without notice) for a variation of the (\*temporary) protection order made on \[*date*\] in favour of \[*full name of applicant for protection order*\] against \[*full name of respondent*\].
+
+I apply for the Court to vary the order (\*, in so far as it relates to the associated respondent,) by—
+
+- (\*(a) directing that the standard condition relating to weapons be a condition of the order without modification (*or* with the following modifications: \[*specify modifications sought*\]).
+- (\*(b) discharging the standard condition relating to weapons.
+- (\*(c) modifying the terms of the standard condition relating to weapons as follows: \[*specify modifications sought*\].
+
+###### Affidavit (*or* Statement) in support
+
+\[Note: *You must*—
+
+- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application; or*
+- (b) *complete a statement in support as set out below.*\]
+
+###### \*Affidavit in support
+
+I rely on the content of the affidavit dated \[*date*\] filed in support of this application.
+
+*or*
+
+###### \*Statement in support
+
+I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the Court of the facts relied on in support of the application*\].
+
+Date
+
+Signature of applicant
+
+**To** the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** the protected person(s)
+
+(*or* the respondent) (*or* the associated respondent)
+
+This application is filed by \[*full name*\], whose address for service is \[*address*\].
+
+###### \*Date of hearing
+
+\[Note: *The Registrar must complete the following appointment for hearing if an appearance is necessary or required*.\]
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512578"></a>
+
+### DV 9 Notice to respondent or associated respondent
+
+[r 32(2)(b)](#DLM144194)
+
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+###### (Heading—Form DV 2)
+
+To
+
+###### Notification of application for order
+
+\[*Full name*\], the applicant, has filed an application in this Court.
 
 A copy of the application is attached. The order (*or* orders) sought is (*or* are) specified in the application.
 
@@ -8811,23 +11681,23 @@ If you file a notice of defence, you must serve a copy of the notice of defence 
 
 You should note that if you do not file and serve a notice of defence and an affidavit (if required) at least 5 clear days before the date of the hearing you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
 
-- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
-- (b) decline to allow you to take part.
+- allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- decline to allow you to take part.
 
-You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and an affidavit (if required) within time.
+You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and an affidavit (if required) within time.\]
 
 ###### Address for service
 
 If you do not wish to defend the application but you do wish to know what is happening, you should—
 
-- (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
-- (b) serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
+- file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
 
 ###### Assistance
 
 If you wish, a lawyer will prepare a notice of defence for you. If you want a lawyer but think you cannot afford one, contact an office of the Family Court immediately. You may also see an example of the form of the notice of defence at any office of the Family Court.
 
-###### Copies of orders
+###### Copies of order
 
 You will get copies of any orders made against you. However, any order will probably be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
 
@@ -8839,9 +11709,9 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
-..............................................<br>Registrar
+Date
 
-..............................................<br>Date
+Registrar
 
 <details><summary>Amendment history</summary>
 
@@ -8849,60 +11719,173 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 </details>
 
-<a id="DLM151539"></a>
+<a id="DLM2512579"></a>
 
 ### DV 10 Notice of defence
 
-r [314(1)(a)](#DLM148227)
+[r 314(1)(a)](#DLM148227)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_349_v1.jpg)
+###### (Front page—Form DV 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_350_v1.jpg)
+I, \[*full name*\], of \[*address*\], \[*occupation*\], the respondent (*or* associated respondent), give notice that I intend to defend the application for \[*specify the order(s)*\].
 
-<a id="DLM151542"></a>
+###### Affidavit (or Statement) in support
+
+\[*If this notice is filed in respect of an application for a protection order or a property order, you must file with the notice an affidavit setting out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the Court of the facts relied on in support of the defence. The affidavit should cover the matters set out below in relation to a statement in support*.
+
+*If this notice relates to another kind of application, you must*—
+
+- *file an affidavit setting out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the Court of the facts relied on in support of the defence. The affidavit should cover the matters set out below in relation to a statement in support; or*
+- *complete a statement of support as set out below.*\]
+
+###### \*Affidavit in support
+
+I rely on the content of the affidavit dated \[*date*\] filed in support of this application.
+
+**or**
+
+###### \*Statement in support
+
+I say, in answer to the applicant,—
+
+- (1) \[*state whether the facts given in the application are accepted or rejected and, if any facts are rejected, state reasons*\].
+- (2) \[*set out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the Court of the facts relied on in support of the defence*\].
+- (3) \[*set out any other facts relating to the application or the circumstances that have existed or are existing between the parties that the Court should be told about*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Respondent
+
+(*or* Associated respondent)
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** the applicant
+
+(*or* the respondent or the associated respondent)
+
+This notice is filed by \[*full name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512580"></a>
 
 ### DV 11 Notice of intention to appear
 
-r [315(2)](#DLM148228)
+[r 315(2)](#DLM148228)
 
-###### Section [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_351_v1.jpg)
+###### (Front page—Form DV 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_352_v1.jpg)
+I, \[*full name*\], of \[*address*\], \[*occupation*\], the respondent (*or* associated respondent), give notice that I wish to be heard on whether a final order should be substituted for the following temporary order(s) made on \[*date*\]:
 
-<a id="DLM151545"></a>
+- \* protection order
+- \* occupation order
+- \* tenancy order
+- \* ancillary furniture order
+- \* furniture order
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Affidavit in support
+
+\[Note: *You must file an affidavit with this notice. The affidavit must*—
+
+- (a) *set out sufficient particulars to indicate the reasons for giving notice; and*
+- (b) *state whether the facts given in the affidavit in support of the application are accepted or rejected. If any facts are rejected, state reasons; and*
+- (c) *set out any other facts relating to the application or to the circumstances that have existed or exist between the parties that the Court should be told about.*\]
+
+I rely on the content of the affidavit dated \[*date* filed in support of this notice.
+
+Date
+
+Respondent (*or* Associated respondent)
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+**To** the applicant
+
+(*or* the respondent or the associated respondent)
+
+This notice is filed by \[*full name*\], whose address for service is \[*address*\].
+
+###### Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing.
+
+Date
+
+Registrar
+
+<a id="DLM2512581"></a>
 
 ### DV 12 Affidavit of service
 
-r [305](#DLM148218)
+[r 305](#DLM148218)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_353_v1.jpg)
+###### (Front page—Form DV 1)
 
-<a id="DLM151547"></a>
+I, \[*full name*\], of \[*address*\], \[*occupation*\], swear (*or* affirm):
 
-### DV 13 Summons to appear as witness (or appear before Court)
+- (1) On \[*date*\] I served on \[*full name*\], the respondent (*or* the associated respondent), a copy of \[*specify document*\] annexed to this affidavit and marked with the letter A by delivering it to him (*or* her) personally at \[*address*\].
 
-r [305](#DLM148218), [323(1)](#DLM148236)
+  **or**
+
+- (1) On \[*date*\] at \[*time*\], I served on \[*full name*\], the respondent (*or* the associated respondent), a copy of a temporary protection order (*or* final protection order) annexed to this affidavit and marked with the letter A by delivering it to the respondent (or the associated respondent) personally at \[*address*\].
+- (2) At the same time, I served on the respondent (*or* the associated respondent) a copy of \[*specify document*\] annexed to this affidavit and marked with the letter B by delivering it to him (*or* her) personally at \[*address*\].
+- (\*3) The respondent (*or* associated respondent) is personally known to me by reason of the following facts: \[*state facts establishing personal knowledge*\].
+
+  **or**
+
+- (\*3) The respondent (*or* associated respondent) is not personally known to me, but I believe that the person I served was the respondent (*or* associated respondent) by reason of the following facts: \[*state facts on which the respondent relies*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Signature of deponent
+
+**Sworn** (*or* **Affirmed**) at \[*place*\], this \[*date*\], before me:
+
+Registrar
+
+(*or* Solicitor of the High Court *or* Justice of the Peace)
+
+<a id="DLM2512582"></a>
+
+### DV 13 Summons to appear as witness (*or* appear before Court)
+
+[rr 305](#DLM148218)[323(1)](#DLM148236)
 
 [Section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
-###### Heading––[Form DV 2](#DLM151503)
+###### (Heading—Form DV 2)
 
-**To** \[*full name*\], of \[*address*\], \[*occupation*\]
+To \[*full name*\], of \[*address*\], \[*occupation*\]
 
 ###### \*Summons to appear as witness
 
-\*An application has been made by \[*full name*\], the applicant, against \[*full name* \], the respondent, for the following order(s): \[*specify nature of order(s) sought*\].
+\*An application has been made by \[*full name*\], the applicant, against \[*full name*\], the respondent, for the following order(s): \[*specify nature of order(s) sought*\].
 
-###### ***or***
+*or*
 
-\*On application by \[*full name*\], the applicant, against \[*full name*\] the respondent, the Court has made the following temporary order: \[*specify order made*\].
+\*On application by \[*full name*\], the applicant, against \[*full name*\], the respondent, the Court has made the following temporary order: \[*specify order made*\].
 
 \*A hearing is to be held to decide—
 
 - (\*(a) whether the order(s) sought should be made.
-- (\*(b) whether a final order should be substituted for the temporary
+- (\*(b) whether a final order should be substituted for the temporary order.
 - (\*(c) whether specified parts of the order made or sought should be part of a final order.
 
 I believe that you are capable of giving evidence that may assist the Court.
@@ -8922,11 +11905,11 @@ The programme provider of that programme—
 
 |  |
 | --- |
-| \**Delete if inapplicable.* |
+| \*Delete if inapplicable. |
 
-..............................................<br>Judge (*or* Registrar)
+Date
 
-..............................................<br>Date
+\[Judge (*or* Registrar\]
 
 ###### Notes
 
@@ -8938,7 +11921,7 @@ If, without sufficient cause, you refuse or fail to attend, you may be prosecute
 
 |  |
 | --- |
-| \**Delete if inapplicable.* |
+| \*Delete if inapplicable. |
 
 ###### Advice
 
@@ -8954,551 +11937,2806 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 </details>
 
-<a id="DLM151550"></a>
+<a id="DLM2512583"></a>
 
 ### DV 14 Temporary protection order
 
-r [305](#DLM148218)
+[r 305](#DLM148218)
 
-###### Section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_356_v1.jpg)
+###### (Heading—Form DV 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_357_v2.jpg)
+On application without notice, the Court makes a temporary protection order against \[*full name*\], the respondent.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_358_v1.jpg)
+###### \*Order to apply against other person(s) (or associated respondent(s))
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_359_v1.jpg)
+\*The Court also directs that the order applies against the following person(s):
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_360_v1.jpg)
+\[*full name of each person in respect of whom the Court makes a direction under section 17(1) of the Act*\].
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_361_v1.jpg)
+###### Person(s) protected by the order
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_362_v1.jpg)
+This order protects the following person(s):
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_363_v1.jpg)
+\[*full name of applicant*\]:
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_364_v1.jpg)
+\*\[*full name of each child of the applicant's family*\].
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_365_v1.jpg)
+\*The Court also directs that the order applies for the benefit of the following person(s):
+
+\[*full name of each person in respect of whom the Court makes a direction under section 16(2) of the Act*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Conditions of order
+
+- (1) Standard conditions prohibiting domestic violence and contact
+- Standard conditions prohibiting domestic violence and contact
+- It is a condition of this order that—
+  - (a) the respondent, and any associated respondent, must not—
+    - (i) physically or sexually abuse any protected person; or
+    - (ii) threaten to physically or sexually abuse any protected person; or
+    - (iii) damage, or threaten to damage, property of any protected person; or
+    - (iv) engage, or threaten to engage, in other behaviour, including intimidation or harassment, that amounts to psychological abuse of any protected person; or
+    - (v) encourage any person to engage in behaviour against any protected person if that behaviour, if engaged in by the respondent or any associated respondent, would be prohibited by the order; and
+  - (b) unless the protected person and the respondent or associated respondent are living in the same dwellinghouse with the express consent (footnote: The Court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf.) of the protected person (which may be withdrawn at any time), the respondent or associated respondent must not—
+    - (i) watch, loiter near, or prevent or hinder access to or from, any protected person's place of residence, business, employment, educational institution, or any other place that any protected person visits often; or
+    - (ii) follow any protected person about, or stop or accost any protected person in any place; or
+    - (iii) without the protected person's express consent<sub>1</sub>, enter or remain on any land or building occupied by any protected person; or
+    - (iv) if any protected person is present on any land or building, enter or remain on that land or building in circumstances that constitute a trespass; or
+    - (v) make any other contact with any protected person (whether by telephone, electronic message, correspondence, or otherwise), except contact—
+      - that is reasonably necessary in any emergency; or
+      - that is permitted under any order or written agreement relating to \[the role of providing day-to-day care for, or access to, or contact with, or custody of,\] any minor; or
+      - that is permitted under any special condition of this protection order; or
+      - that is necessary for the purposes of attending a family group conference under the Children, Young Persons, and Their Families Act 1989.
+- (1) The Court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf.
+- (2) Standard conditions relating to weapons
+- It is also a condition of this order that the respondent, and any associated respondent,—
+  - (a) must not possess, or have under his or her control, any weapon; and
+  - (b) must not hold a firearms licence; and
+  - (c) must,—
+    - (i) as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after that service; and
+    - (ii) on demand made, at any time, by any member of the police,—
+
+  surrender to a member of the police—
+
+    - (iii) any weapon in his or her possession, or under his or her control, whether or not the weapon is lawfully in his or her possession or under his or her control; and
+    - (iv) any firearms licence held by him or her.
+
+\[Note: *The Domestic Violence Act 1995 defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the Arms Act 1983.*\]
+
+- (\*3) The Court also imposes the following special conditions: (set out any special conditions imposed). Unless otherwise stated, these conditions last for the duration of this order.
+- (\*4) Attendance at programme
+- The Court directs \[*full name of respondent and/or associated respondent*\] to attend the following programme: \[*specify name of programme and programme provider*\]. The respondent (*or* associated respondent) must attend the programme—
+  - (\*(a) for \[*number*\] sessions per month.
+  - (\*(b) for 1 session per month and for any other session or sessions per month that the programme provider from time to time specifies.
+  - (\*(c) for the number of sessions per month that the programme provider from time to time specifies.
+
+  The respondent (*or* associated respondent) must attend the programme for the first time—
+
+  - (\*(a) on \[*date*\] at \[*time*\] at \[*place*\].
+  - (\*(b) on a date and at a time and place to be advised by the programme provider as soon as practicable.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### \*Direction that hearing be held
+
+The Court directs that there be a hearing in relation to the whole of this order (*or* the following parts of this order: \[*specify parts*\]).
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this hearing.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Important information for respondent (*or* associated respondent)
+
+**Effect of temporary protection order**
+
+The applicant has made an application to the Court for a protection order, and this order has been made without notice first being given to you. A copy of the application and related papers—
+
+- (\*(a) accompany this order.
+- (\*(b) will be served on you shortly.
+- (\*(c) may be obtained from the Court that made the order (\[*specify place*\]).
+
+This order is a temporary order.
+
+\*If you do nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. If you wish to dispute this order, you must notify the Court as soon as possible.
+
+\*The Court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
+
+This hearing will take place whether or not you wish to appear. If you wish to dispute any part of the order, you must notify the Court as soon as possible.
+
+If you do nothing, the Court may make a final order in your absence (*or* the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing).
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Effect of standard condition relating to weapons
+
+The effect of this condition is that any firearms licence held by you is automatically suspended as soon as this order is made. If the order becomes final, the licence is automatically revoked. However, you may apply to the Court to modify or discharge this condition (*see* below).
+
+If you do not surrender to the police all weapons in your possession or under your control, and your firearms licence, within 24 hours after being served with this order, or on demand made by a member of the police, the police may use their powers under the Arms Act 1983 to enter your property without warrant and search for and seize the weapons. You may also be prosecuted for failing to comply with this order (*see* below).
+
+###### Objection to direction to attend programme
+
+The Court has directed you to attend a programme. You have 5 days after you have been served with this order to notify the Court if you object to that direction.
+
+If you do not make an objection within the 5-day period, and then fail to attend programme sessions, you may be prosecuted for failing to comply with this order (*see* below).
+
+###### Prohibition on contact with protected person
+
+The effect of this order is to prohibit you from having contact with any protected person in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and a protected person. You must read the terms of the order very carefully to find out what contact you may or may not have with any protected person.
+
+If the protected person has expressly consented to living in the same dwellinghouse with you, the prohibition on contact and any special condition that is inconsistent with living in the same dwellinghouse are suspended.
+
+The protected person may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), you must comply with all the standard conditions and special conditions of the order.
+
+Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
+
+###### Modification or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- for the modification or discharge of the standard condition relating to weapons. (The Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
+- for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
+- for the variation or discharge of a direction to attend a programme, or for that direction to be made:
+- for this order to be discharged.
+
+###### Consequences of breach of this order
+
+You commit an offence if you breach the order by—
+
+- (a) doing an act in contravention of this order; or
+- (b) failing to comply with any condition in this order.
+
+You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order.
+
+The maximum penalty for this offence is 2 years' imprisonment.
+
+If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
+
+###### Consequences of failing to comply with direction
+
+You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to attend a programme.
+
+The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Important information for protected persons
+
+**Effect of temporary protection order**
+
+This order has been made without notice first being given to the respondent.
+
+This order is a temporary order.
+
+\*If the respondent or associated respondent does nothing after being served, this order will automatically become a final order 3 months after the date on which it was made. You will then be sent a copy of the final order. The respondent or associated respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held and you will be notified of the hearing date.
+
+\*The Court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
+
+You are entitled to appear or be represented at the hearing to present your case to satisfy the Court that the order must be made final (*or* the parts of the order in relation to which the hearing is required must be part of the final order. If the respondent does nothing, the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing).
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Respondent or associated respondent prohibited from contact with you
+
+The effect of this order is to prohibit the respondent or associated respondent from having contact with you in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and the respondent or associated respondent.
+
+If you expressly consent to living in the same dwellinghouse with the respondent or associated respondent, the prohibition on contact and any special condition that is inconsistent with living in the same dwellinghouse are suspended.
+
+You may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), the respondent or associated respondent must comply with all the standard conditions and special conditions of the order.
+
+Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
+
+###### Standard condition relating to weapons
+
+The effect of this condition is that any firearms licence held by the respondent or associated respondent is automatically suspended as soon as this order is made. If the order becomes final, the licence is automatically revoked. However, this condition may be modified or discharged by the Court (*see* below).
+
+###### Attendance at programme
+
+If you have requested referral to a programme, you will be advised in the near future of the programme provider and the relevant dates. If you wish to make that request for yourself or for any child or other person protected by the order, you may do so by contacting the Registrar.
+
+###### Modification or discharge of this order
+
+You (or any other party, including the respondent or associated respondent) may apply to the Court at any time—
+
+- for the modification or discharge of the standard condition relating to weapons. (The Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
+- for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
+- for the variation or discharge of a direction that the respondent or associated respondent attend a programme, or for that direction to be made:
+- for this order to be discharged.
+
+If the respondent or associated respondent makes any of these applications, you will be notified and have an opportunity to dispute the application.
+
+###### Consequences of breach of this order
+
+The respondent or associated respondent commits an offence if he or she—
+
+- (a) does any act in contravention of this order; or
+- (b) fails to comply with any condition in this order.
+
+The respondent or associated respondent will have a defence to proceedings for this offence if it can be proved that he or she had a reasonable excuse for breaching the order.
+
+The maximum penalty for this offence is 2 years' imprisonment.
+
+If a constable has good cause to suspect that the respondent or associated respondent has breached the order, the respondent or associated respondent may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
+
+###### Consequences of failing to comply with direction
+
+The respondent or associated respondent commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to attend a programme.
+
+The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
 <details><summary>Amendment history</summary>
 
-- Form DV 14 condition 1(b)(v)(B) was amended, as from 1 July 2005, by rule [33(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326651) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “the role of providing day-to-day care for, or access to, or contact with, or custody of,” for the words “custody of, or access to,”.
+- Schedule 5 form DV 14: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Form DV 14 condition 1(b)(v)(B) was amended, as from 1 July 2005, by [rule 33(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326651) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “the role of providing day-to-day care for, or access to, or contact with, or custody of,” for the words “custody of, or access to,”.
 
 </details>
 
-<a id="DLM151562"></a>
+<a id="DLM2512585"></a>
 
 ### DV 15 Protection order
 
-r [305](#DLM148218)
+[r 305](#DLM148218)
 
-###### Section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_366_v1.jpg)
+###### (Heading—Form DV 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_367_v2.jpg)
+\*On application, the Court makes a protection order against \[*full name*\], the respondent.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_368_v1.jpg)
+\*On application without notice, the Court made a temporary protection order against \[*full name*\], the respondent, on \[*date*\], which order is now final in whole (*or* in part or with modifications or without modification).
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_369_v1.jpg)
+###### \*Order to apply against other person(s) (or associated respondent(s))
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_370_v1.jpg)
+\*The Court also directs that the order applies against the following person(s):
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_371_v1.jpg)
+\[*full name of each person in respect of whom the Court makes a direction under section 17(1) of the Act*\].
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_372_v1.jpg)
+###### Person(s) protected by the order
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_373_v1.jpg)
+This order protects the following person(s):
+
+\[*full name of applicant*\].
+
+\*\[*full name of each child of the applicant's family*\].
+
+\*The Court also directs that the order applies for the benefit of the following person(s):
+
+\[*full name of each person in respect of whom the Court makes a direction under section 16(2) of the Act*\].
+
+###### Conditions of order
+
+- (1) Standard conditions prohibiting domestic violence and contact
+- It is a condition of this order that—
+  - (a) the respondent, and any associated respondent, must not—
+    - (i) physically or sexually abuse any protected person; or
+    - (ii) threaten to physically or sexually abuse any protected person; or
+    - (iii) damage, or threaten to damage, property of any protected person; or
+    - (iv) engage, or threaten to engage, in other behaviour, including intimidation or harassment, that amounts to psychological abuse of any protected person; or
+    - (v) encourage any person to engage in behaviour against any protected person if that behaviour, if engaged in by the respondent or any associated respondent, would be prohibited by the order; and
+  - (b) unless the protected person and the respondent or associated respondent are living in the same dwellinghouse with the express consent (footnote: The Court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf) of the protected person (which may be withdrawn at any time), the respondent or associated respondent must not—
+    - (i) watch, loiter near, or prevent or hinder access to or from, any protected person's place of residence, business, employment, educational institution, or any other place that any protected person visits often; or
+    - (ii) follow any protected person about, or stop or accost any protected person in any place; or
+    - (iii) without the protected person's express consent<sub>2</sub>, enter or remain on any land or building occupied by any protected person; or
+    - (iv) if any protected person is present on any land or building, enter or remain on that land or building in circumstances that constitute a trespass; or
+    - (v) make any other contact with any protected person (whether by telephone, electronic message, correspondence, or otherwise), except contact—
+      - that is reasonably necessary in any emergency; or
+      - that is permitted under any order or written agreement relating to \[the role of providing day-to-day care for, or access to, or contact with, or custody of,\] any minor; or
+      - that is permitted under any special condition of this protection order; or
+      - that is necessary for the purposes of attending a family group conference under the Children, Young Persons, and Their Families Act 1989.
+- (1) The Court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf.
+- (\*2) Standard conditions relating to weapons
+- It is also a condition of this order that the respondent, and any associated respondent,—
+  - (a) must not possess, or have under his or her control, any weapon; and
+  - (b) must not hold a firearms licence; and
+  - (c) must,—
+    - (i) as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after that service; and
+    - (ii) on demand made, at any time, by any member of the police,—
+
+    surrender to a member of the police—
+
+    - (iii) any weapon in his or her possession, or under his or her control, whether or not the weapon is lawfully in his or her possession or under his or her control; and
+    - (iv) any firearms licence held by him or her.
+
+\[Note: *The Domestic Violence Act 1995 defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the Arms Act 1983.*\]
+
+\[Note: *If the Court has modified the terms of the standard condition relating to weapons, or directed that the standard condition relating to weapons is not a condition of the order (whether absolutely or only in so far as the order relates to the respondent or associated respondent), set out the terms of the Court's decision.*\]
+
+- (\*3) Special conditions
+- The Court also imposes the following special conditions: \[*set out any special conditions imposed*\]. Unless otherwise stated, these conditions last for the duration of this order.
+- (\*4) Attendance at programme
+- The Court directs (*or* has directed) \[*full name of respondent and/or associated respondent*\] to attend the following programme: \[*specify name of programme and programme provider*\].
+- The respondent (*or* associated respondent) must attend the programme—
+  - (\*(a) for \[*number*\] sessions per month.
+  - (\*(b) for 1 session per month and for any other session or sessions per month that the programme provider from time to time specifies.
+  - (\*(c) for the number of sessions per month that the programme provider from time to time specifies.
+
+  The respondent (*or* associated respondent) must attend the programme for the first time—
+
+  - (\*(a) on \[*date*\] at \[*time*\] at \[*place*\].
+  - (\*(b) on a date and at a time and place to be advised by the programme provider as soon as practicable.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Important information for respondent (*or* associated respondent)
+
+**Effect of protection order**
+
+This order is a final protection order that lasts indefinitely. Certain conditions of this order may have a limited duration.
+
+**\*Effect of standard condition relating to weapons**
+
+\*The effect of this condition is that any firearms licence held by you is automatically revoked.
+
+\*If you have not already done so, you must surrender to the police all weapons in your possession or under your control, and your firearms licence, within 24 hours after being served with this order or on demand made by a member of the police. If you do not, the police may use their powers under the Arms Act 1983 to enter your property without warrant and search for and seize the weapons. You may also be prosecuted for failing to comply with this order (*see* below).
+
+\*This order may permit you to have in your possession, or under your control, a specified weapon, or weapons of a specified class, either unconditionally or subject to certain conditions. You may also be permitted to hold a firearms licence. You are in breach of this order if you possess weapons, or have weapons under your control, other than as permitted by this order.
+
+###### \*Objection to direction to attend programme
+
+\*The Court has directed you to attend a programme. If you fail to attend programme sessions, you may be prosecuted for failing to comply with this order (*see* below).
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Prohibition on contact with protected person
+
+The effect of this order is to prohibit you from having contact with any protected person in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and a protected person. You should read the terms of the order very carefully to find out what contact you may or may not have with any protected person. If the protected person has expressly consented to living in the same dwellinghouse with you, the prohibition on contact and any special condition that is inconsistent with living in the same dwellinghouse are suspended.
+
+The protected person may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), you must comply with all the standard conditions and special conditions of the order.
+
+Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
+
+###### Modification or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- for the modification or discharge of the standard condition relating to weapons. (The Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence.):
+- for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
+- for the variation or discharge of a direction to attend a programme, or for that direction to be made:
+- for this order to be discharged.
+
+###### Consequences of breach of this order
+
+You commit an offence if you breach the order by—
+
+- (a) doing an act in contravention of this order; or
+- (b) failing to comply with any condition in this order.
+
+You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order.
+
+The maximum penalty for this offence is 2 years' imprisonment.
+
+If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
+
+###### Consequences of failing to comply with direction
+
+You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to attend a programme.
+
+The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Important information for protected persons
+
+**Effect of protection order**
+
+This order is a final protection order that lasts indefinitely. Certain conditions of this order may have a limited duration.
+
+###### Respondent or associated respondent prohibited from contact with you
+
+The effect of this order is to prohibit the respondent or associated respondent from having contact with you in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and the respondent or associated respondent.
+
+If you expressly consent to living in the same dwellinghouse with the respondent or associated respondent, the prohibition on contact and any special condition that is inconsistent with living in the same dwellinghouse are suspended.
+
+You may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), the respondent or associated respondent must comply with all the standard conditions and special conditions of the order.
+
+Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
+
+###### Attendance at programme
+
+If you have requested referral to a programme, you will be advised in the near future of the programme provider and the relevant dates. If you wish to make a request for yourself or for any child or other person protected by the order, you may do so by contacting the Registrar.
+
+###### Modification or discharge of this order
+
+You (or any other party, including the respondent or associated respondent) may apply to the Court at any time—
+
+- or the modification or discharge of the standard condition relating to weapons. (The Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence.):
+- for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
+- for the variation or discharge of a direction that the respondent or associated respondent attend a programme, or for that direction to be made:
+- for this order to be discharged.
+
+If the respondent or associated respondent makes any of these applications, you will be notified and have an opportunity to dispute the application.
+
+###### Consequences of breach of this order
+
+The respondent or associated respondent commits an offence if he or she—
+
+- (a) does any act in contravention of this order; or
+- (b) fails to comply with any condition in this order.
+
+The respondent or associated respondent will have a defence to proceedings for this offence if it can be proved that he or she had a reasonable excuse for breaching the order.
+
+The maximum penalty for this offence is 2 years' imprisonment.
+
+If a constable has good cause to suspect that the respondent or associated respondent has breached the order, the respondent or associated respondent may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
+
+###### Consequences of failing to comply with direction
+
+The respondent or associated respondent commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to attend a programme.
+
+The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
 <details><summary>Amendment history</summary>
 
-- Form DV 15 condition 1(b)(v)(B) was amended, as from 1 July 2005, by rule [33(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326651) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “the role of providing day-to-day care for, or access to, or contact with, or custody of,” for the words “custody of, or access to,”.
+- Schedule 5 form DV 15: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Form DV 15 condition 1(b)(v)(B) was amended, as from 1 July 2005, by [rule 33(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326651) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “the role of providing day-to-day care for, or access to, or contact with, or custody of,” for the words “custody of, or access to,”.
 
 </details>
 
-<a id="DLM151572"></a>
+<a id="DLM2512587"></a>
 
 ### DV 16 Temporary occupation order
 
-r [305](#DLM148218)
+[r 305](#DLM148218)
 
-###### Section [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_374_v1.jpg)
+###### (General heading—Form G 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_375_v1.jpg)
+On application without notice, the Court makes a temporary occupation order against \[*full name*\], the respondent.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_376_v1.jpg)
+The Court orders that \[*full name*\], the applicant, be entitled, to the exclusion of the respondent, to personally occupy the dwellinghouse at \[*full address*\], together with any land, buildings, or improvements appurtenant to the dwellinghouse that are used, or ordinarily would be used, for the purposes of a household.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_377_v1.jpg)
+\*The Court directs that the applicant be entitled to occupy the dwellinghouse for the period from \[*date*\] to \[*date*\].
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_378_v1.jpg)
+\*The Court also imposes the following terms and conditions relating to the occupation of the dwellinghouse: \[*set out any terms and conditions imposed*\].
 
-<a id="DLM151578"></a>
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### \*Direction that hearing be held
+
+The Court directs that there be a hearing in relation to the whole of this order (*or* the following parts of this order: \[*specify parts*\]).
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this hearing.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Important information for respondent
+
+**Effect of temporary occupation order**
+
+The applicant has made an application to the Court, and this order has been made without notice first being given to you. A copy of the application and related papers—
+
+- (\*(a) accompany this order.
+- (\*(b) will be served on you shortly.
+- (\*(c) may be obtained from the Court that made the order (*or* from \[*specify place*\]).
+
+This order is a temporary order.
+
+\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. If you wish to dispute this order, you must notify the Court as soon as possible.
+
+\*The Court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
+
+This hearing will take place whether or not you wish to appear. If you wish to dispute any part of the order, you must notify the Court as soon as possible.
+
+If you do nothing, the Court may make a final order in your absence (*or* the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing).
+
+\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required even if you do not wish to be heard. In that case, you will be notified of the hearing date.
+
+\*If this order is made while you and the applicant are living in the same dwellinghouse, this order will expire—
+
+- on its discharge by the Court (although the order may still become final, or be confirmed by the Court, as set out above); or
+- on the discharge of a temporary protection order made in conjunction with this order; or
+- if no protection order has been made, and this order is not sooner discharged, 7 days after this order is made.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Variation or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- to extend or reduce the period for which this order is in force; or
+- to vary or discharge any terms and conditions imposed by the Court; or
+- to discharge this order.
+
+###### Consequences of breach of this order
+
+If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the police to remove you from the property.
+
+If you stay or go on to the property in breach of this order, you may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Important information for applicant
+
+**Effect of temporary occupation order**
+
+This order has been made without notice first being given to the respondent.
+
+This order is a temporary order.
+
+\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. You will then be sent a copy of the final order.
+
+\*The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.
+
+\*The Court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
+
+You are entitled to appear or be represented at the hearing to present your case to satisfy the Court that the order should be made final (or the parts of the order in relation to which the hearing is required should be part of the final order. If the respondent does nothing, then (subject to action being taken by another person with an interest in the property) the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing).
+
+\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required, even if the respondent does not wish to be heard. In that case, you will be notified of the hearing date.
+
+\*If this order is made while you and the respondent are living in the same dwellinghouse, this order will expire—
+
+- on its discharge by the Court (although the order may still become final, or be confirmed by the Court, as set out above); or
+- on the discharge of a temporary protection order made in conjunction with this order; or
+- if no protection order has been made, and this order is not sooner discharged, 7 days after this order is made.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Variation or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- to extend or reduce the period for which this order is in force; or
+- to vary or discharge any terms and conditions imposed by the Court; or
+- to discharge this order.
+
+###### Consequences of breach of this order
+
+If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the police to remove the respondent from the property.
+
+If the respondent stays or goes on to the property in breach of this order, the respondent may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512588"></a>
 
 ### DV 17 Occupation order
 
-r [305](#DLM148218)
+[r 305](#DLM148218)
 
-###### Section [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_379_v1.jpg)
+###### (Heading—Form DV 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_380_v1.jpg)
+\*On application, the Court makes an occupation order against \[*full name*\], the respondent.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_381_v1.jpg)
+\*On application without notice, the Court made a temporary occupation order against \[*full name*\], the respondent, on \[*date*\], which order is now final in whole (*or* in part or with modifications or without modifications).
 
-<a id="DLM151582"></a>
+The Court orders that \[*full name*\], the applicant, is entitled, to the exclusion of the respondent, to personally occupy the dwellinghouse at \[*full address*\], together with any land, buildings, or improvements appurtenant to the dwellinghouse that are used, or ordinarily would be used, for the purposes of a household.
+
+\*The Court directs that the applicant is entitled to occupy the dwellinghouse for the period from \[*date*\] to \[*date*\].
+
+\*The Court also imposes the following terms and conditions relating to the occupation of the dwellinghouse: \[*set out any terms and conditions imposed*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Important information for respondent
+
+**Effect of occupation order**
+
+This order is a final occupation order that lasts for the period specified in the order or, if no period is specified, indefinitely.
+
+###### Variation or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- to extend or reduce the period for which this order is in force; or
+- to vary or discharge any terms and conditions imposed by the Court; or
+- to discharge this order.
+
+###### Consequences of breach of this order
+
+If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the police to remove you from the property.
+
+If you stay or go on to the property in breach of this order, you may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Important information for applicant
+
+**Effect of occupation order**
+
+This order is a final occupation order that lasts for the period specified in the order or, if no period is specified, indefinitely.
+
+###### Variation or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- to extend or reduce the period for which this order is in force; or
+- to vary or discharge any terms and conditions imposed by the Court; or
+- to discharge this order.
+
+###### Consequences of breach of this order
+
+If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the police to remove the respondent from the property.
+
+If the respondent stays or goes on to the property in breach of this order, the respondent may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512589"></a>
 
 ### DV 18 Temporary tenancy order
 
-r [305](#DLM148218)
+[r 305](#DLM148218)
 
-###### Section [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_382_v1.jpg)
+###### (Heading—Form DV 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_383_v1.jpg)
+On application without notice, the Court makes a temporary tenancy order against \[*full name*\], the respondent.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_384_v1.jpg)
+The Court orders—
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_385_v1.jpg)
+- that the tenancy of the dwellinghouse at \[*full address*\] be vested in \[*full name*\], the applicant, on and subject to the terms and conditions of the tenancy in force on \[*date on which order is made*\]; and
+- that the respondent cease to be a tenant.
 
-<a id="DLM151587"></a>
+Date
+
+Registrar
+
+###### \*Direction that hearing be held
+
+The Court directs that there be a hearing in relation to this order.
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this hearing.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Important information for respondent
+
+**Effect of temporary tenancy order**
+
+The applicant has made an application to the Court, and this order has been made without notice first being given to you. A copy of the application and related papers—
+
+- (\*(a) accompany this order.
+- (\*(b) will be served on you shortly.
+- (\*(c) may be obtained from the Court that made the order (or \[*specify place*\]).
+
+This order is a temporary order.
+
+\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. If you wish to dispute this order, you must notify the Court as soon as possible.
+
+\*The Court has directed that a hearing be held in relation to this order.
+
+This hearing will take place whether or not you wish to appear. If you wish to dispute any part of the order, you must notify the Court as soon as possible.
+
+If you do nothing, the Court may make a final order in your absence.
+
+\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required even if you do not wish to be heard. In that case, you will be notified of the hearing date.
+
+\*If this order is made while you and the applicant are living in the same dwellinghouse, this order will expire—
+
+- on its discharge by the Court (although the order may still become final, or be substituted by a final order, as set out above); or
+- on the discharge of a temporary protection order made in conjunction with this order; or
+- if no protection order has been made, and this order is not sooner discharged, 7 days after this order is made.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Discharge of this order
+
+You (or any other party) may apply to the Court at any time to discharge this order and revest the tenancy. The Court cannot vary the terms and conditions of the tenancy itself.
+
+###### Consequences of breach of this order
+
+If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the police to remove you from the property.
+
+If you stay or go on to the property in breach of this order, you may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Important information for applicant
+
+**Effect of temporary tenancy order**
+
+This order has been made without notice first being given to the respondent.
+
+This order is a temporary order.
+
+\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. You will then be sent a copy of the final order.
+
+The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.
+
+\*The Court has directed that a hearing be held in relation to this order.
+
+You are entitled to appear or be represented at the hearing to present your case to satisfy the Court that the order must be made final.
+
+\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required even if the respondent does not wish to be heard. In that case, you will be notified of the hearing date.
+
+\*If this order is made while you and the respondent are living in the same dwellinghouse, this order will expire—
+
+- on its discharge by the Court (although the order may still become final, or be substituted by a final order, as set out above); or
+- on the discharge of a temporary protection order made in conjunction with this order; or
+- if no protection order has been made, and this order is not sooner discharged, 7 days after this order is made.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Discharge of this order
+
+You (or any other party) may apply to the Court at any time to discharge this order and revest the tenancy. The Court cannot vary the terms and conditions of the tenancy itself.
+
+###### Consequences of breach of this order
+
+If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the police to remove the respondent from the property.
+
+If the respondent stays or goes on to the property in breach of this order, the respondent may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512590"></a>
 
 ### DV 19 Tenancy order
 
-r [305](#DLM148218)
+[r 305](#DLM148218)
 
-###### Section [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_386_v1.jpg)
+###### (Heading—Form DV 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_387_v1.jpg)
+\*On application, the Court makes a tenancy order against \[*full name*\], the respondent.
 
-<a id="DLM151590"></a>
+\*On application without notice, the Court made a temporary tenancy order against \[*full name*\], the respondent, on \[*date*\], which order is now final.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+The Court orders—
+
+- that the tenancy of the dwellinghouse at \[*full address*\] be vested in \[*full name*\], the applicant, on and subject to the terms and conditions of the tenancy in force on \[*date on which order is made*\]; and
+- that the respondent cease to be a tenant.
+
+Date
+
+Registrar
+
+###### Important information for respondent
+
+**Effect of tenancy order**
+
+This order is a final tenancy order that lasts indefinitely. The applicant becomes the tenant of the dwellinghouse to which this order relates, subject to the terms and conditions of the tenancy in force at the time this order is made. You cease to be a tenant.
+
+###### Discharge of this order
+
+You (or any other party) may apply to the Court at any time to discharge this order and revest the tenancy. The Court cannot vary the terms and conditions of the tenancy itself.
+
+###### Consequences of breach of this order
+
+If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the police to remove you from the property.
+
+If you stay or go on to the property in breach of this order, you may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Important information for applicant
+
+**Effect of tenancy order**
+
+This order is a final tenancy order that lasts indefinitely. You become the tenant of the dwellinghouse to which this order relates, subject to the terms and conditions of the tenancy in force at the time this order is made. The respondent ceases to be a tenant.
+
+###### Discharge of this order
+
+You (or any other party) may apply to the Court at any time to discharge this order and revest the tenancy. The Court cannot vary the terms and conditions of the tenancy itself.
+
+###### Consequences of breach of this order
+
+If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or member of the police to remove the respondent from the property.
+
+If the respondent stays or goes on to the property in breach of this order, the respondent may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512591"></a>
 
 ### DV 20 Temporary ancillary furniture order
 
-r [305](#DLM148218)
+[r 305](#DLM148218)
 
-###### Section [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_388_v1.jpg)
+###### (Heading—Form DV 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_389_v1.jpg)
+Having made—
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_390_v1.jpg)
+- (\*(a) an occupation order:
+- (\*(b) a tenancy order—
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_391_v1.jpg)
+on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the Court, on application without notice, makes a temporary ancillary furniture order.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_392_v1.jpg)
+The Court orders that the applicant be entitled, to the exclusion of the respondent, to the possession of—
 
-<a id="DLM151596"></a>
+- (\*(a) all the furniture, household appliances, and household effects in the dwellinghouse to which the occupation order (*or* tenancy order) relates, which is situated at \[*full address*\].
+- (\*(b) the following furniture, household appliances, and household effects in the dwellinghouse to which the occupation order (*or* tenancy order) relates, which is situated at \[*full address*\]: \[*specify the items. It is not necessary to specify every item as long as the items to which the order relates are readily ascertainable from the terms of this order*\].
+
+\*The Court directs that this order continue in force for \[*specify duration if order made for specific period*\].
+
+\*The Court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### \*Direction that hearing be held
+
+The Court directs that there be a hearing in relation to the whole of this order (*or* the following parts of this order: \[*specify parts*\]).
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this hearing.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Important information for respondent
+
+**Effect of temporary ancillary furniture order**
+
+The applicant has made an application to the Court, and this order has been made without notice first being given to you. A copy of the application and related papers—
+
+- (\*(a) accompany this order.
+- (\*(b) will be served on you shortly.
+- (\*(c) may be obtained from the Court that made the order (*or* from \[*specify place*\]).
+
+This order is a temporary order.
+
+\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. If you wish to dispute this order, you must notify the Court as soon as possible.
+
+\*The Court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
+
+This hearing will take place whether or not you wish to appear. If you wish to dispute any part of the order, you must notify the Court as soon as possible.
+
+If you do nothing, the Court may make a final order in your absence (or the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing).
+
+\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required even if you do not wish to be heard. In that case, you will be notified of the hearing date.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Duration of order
+
+This order continues in force for—
+
+- (\*(a) 6 months from the date on which it is made.
+- (\*(b) \[*as directed by the Court*\].
+
+This order expires if the occupation order (*or* tenancy order) to which this order relates expires or is discharged.
+
+\*If this order is made while you and the applicant are living in the same dwellinghouse, this order will expire—
+
+- on its discharge by the Court (although the order may still become final, or be confirmed by the Court, as set out above); or
+- on the discharge of the occupation order (or tenancy order) to which this order relates.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Variation or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- to extend or reduce any period specified by the Court as the period for which this order is in force; or
+- to vary the furniture, household appliances, and household effects to which this order relates; or
+- to vary or discharge any terms and conditions imposed by the Court; or
+- to discharge this order.
+
+###### Consequences of breach of this order
+
+This order may be enforced as if it were an order of the Court for delivery of chattels made in the applicant's favour. The Court may make further orders to ensure compliance with this order.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Important information for applicant
+
+**Effect of temporary ancillary furniture order**
+
+This order has been made without notice first being given to the respondent.
+
+This order is a temporary order.
+
+\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. You will then be sent a copy of the final order.
+
+The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.
+
+\*The Court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
+
+You are entitled to appear or be represented at the hearing to present your case to satisfy the Court that the order must be made final (*or* the parts of the order in relation to which the hearing is required must be part of the final order. If the respondent does nothing, then (subject to action being taken by another person with an interest in the property) the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing).
+
+\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required even if the respondent does not wish to be heard. In that case, you will be notified of the hearing date.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Duration of order
+
+This order continues in force for—
+
+- (\*(a) 6 months from the date on which it is made.
+- (\*(b) \[*as directed by the Court*\].
+
+This order expires if the occupation order (*or* tenancy order) to which this order relates expires or is discharged.
+
+\*If this order is made while you and the respondent are living in the same dwellinghouse, this order will expire—
+
+- on its discharge by the Court (although the order may still become final, or be confirmed by the Court, as set out above); or
+- on the discharge of the occupation order (*or* tenancy order) to which this order relates.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Variation or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- to extend or reduce any period specified by the Court as the period for which this order is in force; or
+- to vary the furniture, household appliances, and household effects to which this order relates; or
+- to vary or discharge any terms and conditions imposed by the Court; or
+- to discharge this order.
+
+###### Consequences of breach of this order
+
+This order may be enforced as if it were an order of the Court for delivery of chattels made in your favour. The Court may make further orders to ensure compliance with this order.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512592"></a>
 
 ### DV 21 Ancillary furniture order
 
-r [305](#DLM148218)
+[r 305](#DLM148218)
 
-###### Section [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_393_v1.jpg)
+###### (Heading—Form DV 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_394_v1.jpg)
+\*Having made—
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_395_v1.jpg)
+- (\*(a) an occupation order:
+- (\*(b) a tenancy order—
 
-<a id="DLM151800"></a>
+on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the Court, on application, makes an ancillary furniture order.
+
+\*On application without notice, the Court made a temporary ancillary furniture order in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, on \[*date*\], which order is now final in whole (*or* in part *or* with modifications or without modification).
+
+The Court orders that the applicant be entitled, to the exclusion of the respondent, to the possession of—
+
+- (\*(a) all the furniture, household appliances, and household effects in the dwellinghouse to which the occupation order (*or* tenancy order) relates, which is situated at \[*full address*\] (*or* the dwellinghouse situated at \[*full address*\]).
+- (\*(b) the following furniture, household appliances, and household effects in the dwellinghouse to which the occupation order (*or* tenancy order) relates, which is situated at \[*full address*\] (*or* the dwellinghouse situated at \[*full address*\]): \[*specify the items. It is not necessary to specify every item as long as the items to which the order relates are readily ascertainable from the terms of this order*\].
+
+\*The Court directs that this order continue in force for \[*specify duration if order made for specific period*\].
+
+\*The Court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Important information for respondent
+
+**Effect of ancillary furniture order**
+
+This is a final order that gives the applicant possession of the furniture, household appliances, and household effects to which it relates. While this order remains in force, you are not entitled to possession of these items.
+
+###### Duration of order
+
+This order continues in force for—
+
+- (\*(a) 6 months from the date on which it is made.
+- (\*(b) (*as directed by the Court*).
+
+This order expires if the occupation order (*or* tenancy order) to which this order relates expires or is discharged.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Variation or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- to extend or reduce any period specified by the Court as the period for which this order is in force; or
+- to vary the furniture, household appliances, and household effects to which this order relates; or
+- to vary or discharge any terms and conditions imposed by the Court; or
+- to discharge this order.
+
+###### Consequences of breach of this order
+
+This order may be enforced as if it were an order of the Court for delivery of chattels made in the applicant's favour. The Court may make further orders to ensure compliance with this order.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Important information for applicant
+
+**Effect of ancillary furniture order**
+
+This is a final order that gives you possession of the furniture, household appliances, and household effects to which it relates. While this order remains in force, the respondent is not entitled to possession of these items.
+
+###### Duration of order
+
+This order continues in force for—
+
+- (\*(a) 6 months from the date on which it is made.
+- (\*(b) (*as directed by the Court*).
+
+This order expires if the occupation order (*or* tenancy order) to which this order relates expires or is discharged.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Variation or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- to extend or reduce any period specified by the Court as the period for which this order is in force; or
+- to vary the furniture, household appliances, and household effects to which this order relates; or
+- to vary or discharge any terms and conditions imposed by the Court; or
+- to discharge this order.
+
+###### Consequences of breach of this order
+
+This order may be enforced as if it were an order of the Court for delivery of chattels made in your favour. The Court may make further orders to ensure compliance with this order.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512593"></a>
 
 ### DV 22 Temporary furniture order
 
-r [305](#DLM148218)
+[r 305](#DLM148218)
 
-###### Section [67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_396_v1.jpg)
+###### (Heading—Form DV 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_397_v1.jpg)
+Having made a protection order on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the Court, on application without notice, makes a temporary furniture order.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_398_v1.jpg)
+The Court orders that the applicant be entitled, to the exclusion of the respondent, to the possession of—
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_399_v1.jpg)
+- (\*(a) all the furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\].
+- (\*(b) the following furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]: \[*specify the items. It is not necessary to specify every item as long as the items to which the order relates are readily ascertainable from the terms of this order*\].
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_400_v1.jpg)
+\*The Court directs that this order continue in force for \[*specify duration if order made for specific period*\].
 
-<a id="DLM151806"></a>
+\*The Court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
+
+Date
+
+Registrar
+
+###### \*Direction that hearing be held
+
+The Court directs that there be a hearing in relation to the whole of this order (*or* the following parts of this order: \[*specify parts*\]).
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this hearing.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Important information for respondent
+
+**Effect of temporary furniture order**
+
+The applicant has made an application to the Court, and this order has been made without notice first being given to you. A copy of the application and related papers—
+
+- (\*(a) accompany this order.
+- (\*(b) will be served on you shortly.
+- (\*(c) may be obtained from the Court that made the order (*or* \[*specify place*\]).
+
+This order is a temporary order.
+
+(\*If you do nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. If you wish to dispute this order, you must notify the Court as soon as possible.
+
+\*The Court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
+
+This hearing will take place whether or not you wish to appear. If you wish to dispute any part of the order, you must notify the Court as soon as possible.
+
+If you do nothing, the Court may make a final order in your absence (*or* the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing).
+
+\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required even if you do not wish to be heard. In that case, you will be notified of the hearing date.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Duration of order
+
+This order continues in force for—
+
+- (\*(a) 6 months from the date on which it is made.
+- (\*(b) \[*as directed by the Court*\].
+
+This order expires if the protection order to which this order relates expires or is discharged.
+
+\*If this order is made while you and the applicant are living in the same dwellinghouse, this order will expire—
+
+- on its discharge by the Court (although the order may still become final, or be confirmed by the Court, as set out above); or
+- on the discharge of the protection order to which this order relates.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Variation or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- to extend or reduce any period specified by the Court as the period for which this order is in force; or
+- to vary the furniture, household appliances, and household effects to which this order relates; or
+- to vary or discharge any terms and conditions imposed by the Court; or
+- to discharge this order.
+
+###### Consequences of breach of this order
+
+This order may be enforced as if it were an order of the Court for delivery of chattels made in the applicant's favour. The Court may make further orders to ensure compliance with this order.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Important information for applicant
+
+**Effect of temporary furniture order**
+
+This order has been made without notice first being given to the respondent.
+
+This order is a temporary order.
+
+(\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made. You will then be sent a copy of the final order.
+
+The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.)
+
+\*The Court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
+
+You are entitled to appear on or be represented at the hearing to present your case to satisfy the Court that the order should be made final (*or* the parts of the order in relation to which the hearing is required should be part of the final order. If the respondent does nothing, then (subject to action being taken by another person with an interest in the property) the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the Court may confirm the other parts of the order at the hearing).
+
+\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required, even if the respondent does not wish to be heard. In that case, you will be notified of the hearing date.
+
+###### Duration of order
+
+This order continues in force for—
+
+- (\*(a) 6 months from the date on which it is made; or
+- (\*(b) \[*as directed by the Court*\].
+
+This order expires if the protection order to which this order relates expires or is discharged.
+
+\*If this order is made while you and the respondent are living in the same dwellinghouse, this order will expire—
+
+- on its discharge by the Court (although the order may still become final, or be confirmed by the Court, as set out above); or
+- on the discharge of the protection order to which this order relates.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Variation or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- to extend or reduce any period specified by the Court as the period for which this order is in force; or
+- to vary the furniture, household appliances, and household effects to which this order relates; or
+- to vary or discharge any terms and conditions imposed by the Court; or
+- to discharge this order.
+
+###### Consequences of breach of this order
+
+This order may be enforced as if it were an order of the Court for delivery of chattels made in your favour. The Court may make further orders to ensure compliance with this order.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512594"></a>
 
 ### DV 23 Furniture order
 
-r [305](#DLM148218)
+[r 305](#DLM148218)
 
-###### Section [67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_401_v1.jpg)
+###### (Heading—Form DV 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_402_v1.jpg)
+\*Having made a protection order on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the Court, on application, makes a furniture order.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_403_v1.jpg)
+\*On application without notice, the Court made a temporary furniture order in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, on \[*date*\], which order is now final in whole (*or* in part or with modifications or without modification).
 
-<a id="DLM151810"></a>
+The Court orders that the applicant be entitled, to the exclusion of the respondent, to the possession of—
+
+- all the furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\].
+- the following furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]: \[*specify the items. It is not necessary to specify every item as long as the items to which the order relates are readily ascertainable from the terms of this order*\].
+
+\*The Court directs that this order continue in force for \[*specify duration if order made for specific period*\].
+
+\*The Court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Important information for respondent
+
+**Effect of furniture order**
+
+This is a final order that gives the applicant possession of the furniture, household appliances, and household effects to which it relates. While this order remains in force, you are not entitled to possession of these items.
+
+###### Duration of order
+
+This order continues in force for—
+
+- (\*(a) 6 months from the date on which it is made.
+- (\*(b) (*as directed by the Court*).
+
+This order expires if the protection order to which this order relates expires or is discharged.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Variation or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- to extend or reduce any period specified by the Court as the period for which this order is in force; or
+- to vary the furniture, household appliances, and household effects to which this order relates; or
+- to vary or discharge any terms and conditions imposed by the Court; or
+- to discharge this order.
+
+###### Consequences of breach of this order
+
+This order may be enforced as if it were an order of the Court for delivery of chattels made in the applicant's favour. The Court may make further orders to ensure compliance with this order.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Important information for applicant
+
+**Effect of furniture order**
+
+This is a final order that gives you possession of the furniture, household appliances, and household effects to which it relates. While this order remains in force, the respondent is not entitled to possession of these items.
+
+###### Duration of order
+
+This order continues in force for—
+
+- (\*(a) 6 months from the date on which it is made.
+- (\*(b) (*as directed by the Court*).
+
+This order expires if the protection order to which this order relates expires or is discharged.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Variation or discharge of this order
+
+You (or any other party) may apply to the Court at any time—
+
+- to extend or reduce any period specified by the Court as the period for which this order is in force; or
+- to vary the furniture, household appliances, and household effects to which this order relates; or
+- to vary or discharge any terms and conditions imposed by the Court; or
+- to discharge this order.
+
+###### Consequences of breach of this order
+
+This order may be enforced as if it were an order of the Court for delivery of chattels made in your favour. The Court may make further orders to ensure compliance with this order.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512595"></a>
 
 ### DV 24 Objection to direction to attend programme
 
-r [319(1)](#DLM148232)
+[r 319(1)](#DLM148232)
 
-###### Section [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_404_v1.jpg)
+###### (Front page—Form DV 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_405_v1.jpg)
+I, \[*full name*\], the respondent (*or* the associated respondent) under the temporary protection order made on \[*date*\] in favour of \[*full name*\], the applicant, against me (*or* \[*full name of respondent if objection made by associated respondent*\], the respondent), object to the direction that I attend a programme.
 
-<a id="DLM151813"></a>
+I request—
+
+- (\*(a) that the direction be discharged.
+- (\*(b) that the terms of the direction be varied as follows: (*give details of variation sought*).
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Statement in support
+
+I say: \[*set out sufficient information to inform the Court of the reasons for seeking the discharge or variation*\].
+
+I wish to be heard at a hearing.
+
+**or**
+
+I do not wish to be heard at a hearing.
+
+\[*Include any other relevant information that may assist the Court.*\]
+
+Date
+
+Signature of objector
+
+###### To the Registrar
+
+Family Court at \[*place*\]
+
+**and**
+
+To the applicant
+
+This objection is filed by \[*full name*\], whose address for service is \[*address*\].
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this objection.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Notes
+
+*Advice*
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512596"></a>
 
 ### DV 25 Notice of result of objection to direction to attend programme
 
-r [321(a)](#DLM148234)
+[r 321(a)](#DLM148234)
 
-###### Section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_406_v1.jpg)
+###### (Heading—Form DV 2)
 
-<a id="DLM151815"></a>
+After considering the objection of \[*full name*\], the respondent (*or* the associated respondent) under the temporary protection order made on \[*date*\] in favour of \[*full name*\], the applicant, against the objector (*or* \[*full name of respondent if objection made by associated respondent*\], the respondent), that the objector attend a programme, the Court—
+
+- (\*(a) confirms the direction. The terms of the direction are as follows: \[*set out terms of the direction confirmed*\].
+- (\*(b) confirms the direction but varies the terms of the direction as follows: \[*set out terms of the variation*\]. The terms of the direction, as varied, are as follows: \[*set out terms of the direction, as varied*\].
+- (\*(c) discharges the direction.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Important information for respondent (or associated respondent) if direction confirmed or varied
+
+**Consequences of failure to comply with direction**
+
+If, without reasonable excuse, you fail to comply with a direction to attend a programme, you commit an offence. The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000, or both.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+**Office hours**
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512597"></a>
 
 ### DV 26 Request by programme provider for variation of direction to attend programme
 
-r [322](#DLM148235)
+[r 322](#DLM148235)
 
-###### Section [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_407_v1.jpg)
+###### (Heading—Form DV 2)
 
-<a id="DLM151817"></a>
+To the Registrar
+
+Family Court at \[*place*\]
+
+This request relates to the protection order made on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent (\*and \[*full name*\], the associated respondent).
+
+The Court has directed that the respondent (or the associated respondent) attend a programme.
+
+I, \[*name of programme provider*\], the provider of that programme, request that the direction be varied by substituting a different programme. \[*Set out any recommendation as to the alternative programme*.\]
+
+\*I believe that the programme is not appropriate for the respondent (*or* the associated respondent), having regard to his (*or* her) character and personal history (\*and to other relevant circumstances).
+
+\*I consider that the respondent (*or* the associated respondent) is not participating fully in the programme, and that this is significantly affecting his (*or* her) ability to benefit fully from the programme.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Statement in support
+
+I say: \[*set out sufficient information to inform the Court of the facts relied on in support of the request, including grounds for the belief that the programme is inappropriate or, if applicable, details of the failure to participate*\].
+
+Date
+
+Signature of programme provider
+
+<a id="DLM2512598"></a>
 
 ### DV 27 Notice of registration of foreign protection order
 
-r [331(1)](#DLM148245)
+[r 331(1)](#DLM148245)
 
-###### Section [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_408_v1.jpg)
+###### (Heading—Form DV 2)
+
+To \[*name of respondent*\]
+
+\[*address*\]
+
+I have today registered in this Court an order made on the application of \[*full name of applicant*\] at \[*place where foreign order made*\] on \[*date*\].
+
+The order protects the following people: \[*full names of protected persons*\].
+
+Now that this order has been registered in New Zealand, it will be treated like a protection order made by a Court here. A copy of a New Zealand protection order is attached to this notice. While you are in New Zealand, you must comply with the conditions set out in that order.
+
+Date
+
+Registrar
+
+\[*Attach copy of New Zealand protection order, including important information for respondent*.\]
+
+###### Notes
+
+*Advice*
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
 <a id="DLM151819"></a>
 
-## Schedule 6 Forms for proceedings under [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232)
+## Schedule 6 Forms for proceedings under Family Proceedings Act 1980 and Care of Children Act 2004
 
-rr [62(2)](#DLM144748), [334](#DLM148261)
+[rr 62(2)](#DLM144748), [334](#DLM148261)
 
 <details><summary>Amendment history</summary>
 
-- This list of contents was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- This list of contents was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting from the title of form 35 the words “spouse or civil union partner, former spouse or civil union partner” for the words “spouse, former spouse”.
-- The heading and this list of contents were substituted, as from 1 July 2005, by rule [34](../2005/101-family-courts-amendment-rules-2005.md#DLM326652) Family Courts Amendment Rules 2005 (SR 2005/101).
+- This list of contents was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- This list of contents was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting from the title of form 35 the words “spouse or civil union partner, former spouse or civil union partner” for the words “spouse, former spouse”.
+- The heading and this list of contents were substituted, as from 1 July 2005, by [rule 34](../2005/101-family-courts-amendment-rules-2005.md#DLM326652) Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
-<a id="DLM151823"></a>
+<a id="DLM2512599"></a>
 
 ### FP 1 Request for counselling
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.2_gph.33_v1.jpg)
+Section 9, Family Proceedings Act 1980, Section 65 and 66, Care of Children Act 2004
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.2_gph.34_v1.jpg)
+**To** the Registrar
+
+Family Court at \[*place*\]
+
+Tick applicable type of request
+
+This request relates to—
+
+- \*a marriage
+- \*a civil union
+- \*a de facto relationship
+
+between—
+
+\[*full name*\]
+
+\[*full residential address*\]
+
+Contact telephone numbers: \[*home, work*\]
+
+and
+
+\[*full name*\]
+
+\[*full residential address*\]
+
+Contact telephone numbers: \[*home, work*\]
+
+I (*or* We) request you to arrange counselling in respect of my (*or* our) \*marriage \**or* civil union \**or* defacto relationship.
+
+**or**
+
+This request relates to a dispute with another party to—
+
+- \*a parenting order of \[*date*\] at \[*place*\] in \[*Court*\]
+- \*an agreement between parents or guardians of a child about a child's day-to-day care, or a child's upbringing, or about contact with a child
+
+\[*full name of other party*\]
+
+\[*full residential address of other party*\]
+
+Contact telephone numbers: \[*home, work*\]
+
+Child:
+
+\[*full name of child*\], aged \[*specify age in years*\]
+
+I request you to arrange counselling in respect of a dispute arising from another party to—
+
+- \*the order; or
+- \*the agreement
+
+contravening or appearing to contravene it.
+
+\[*full name of applicant*\] \[*full residential address of applicant*\]
+
+Contact telephone numbers: \[*home, work*\]
+
+**or**
+
+This request relates to exercise of guardianship between 2 or more guardians of a child.
+
+\[*full name of other guardian*\]
+
+\[*full residential address of other guardian*\]
+
+Contact telephone numbers: \[*home, work*\]
+
+Child:
+
+\[*full name of child*\], aged \[*specify age in years*\]
+
+I request you to arrange counselling in respect of a dispute arising from 2 or more guardians of the child being unable to agree on a matter concerning the exercise of our guardianship.
+
+\[*full name of applicant*\]
+
+\[*full residential address of applicant*\]
+
+Contact telephone numbers: \[*home, work*\]
+
+Complete the following for all requests:
+
+\[*tick if applicable*\]
+
+A protection order under the Domestic Violence Act 1995 applies to me and to another person who is the subject of this request.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Signature(s)
 
 <details><summary>Amendment history</summary>
 
-- Form FP 1 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the heading “Note” and the paragraph that followed it.
-- Form FP 1 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form FP 1 was substituted, as from 1 July 2005, by rule [35(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) Family Courts Amendment Rules 2005 (SR 2005/101).
+- Form FP 1 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the heading “Note” and the paragraph that followed it.
+- Form FP 1 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 1 was substituted, as from 1 July 2005, by [rule 35(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
-<a id="DLM151829"></a>
+<a id="DLM2512600"></a>
 
 ### FP 2 Notice to respondent of reference to counselling
 
-r [341(1)(b)](#DLM148282)
+[r 341(1)(b)](#DLM148282)
 
-###### Section [10](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 10](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_412_v3.jpg)
+In the Family Court
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_413_v6.jpg)
+at \[*place*\]
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_414_v1.jpg)
+**To**
+
+Your \[*spouse or partner*\] has applied to this Court for a separation order \[*if the reference is made under section 10(1) of the Family Proceedings Act 1980*\].
+
+**or**
+
+Your \[*spouse or partner*\] has applied to this Court for a maintenance order (*or* an order with respect to the \[role of providing day-to-day care for a child\] of your marriage \[*or* civil union\]) (*if a Judge has given a direction under section 10(4) of the Family Proceedings Act 1980*).
+
+The matter has been referred to a counsellor, who will arrange to meet you shortly (unless, and in the case only of an application for a separation order, this reference is revoked under section 10(2)(b) of the Family Proceedings Act 1980).
+
+Please co-operate with the counsellor, who may well be able to help. What you say to the counsellor will not be used in Court (if the application is heard in Court). Please read carefully the information given below.
+
+Date
+
+Registrar
+
+###### Note omitted.
+
+###### Information
+
+- The counsellor's first job is to find out whether you and your \[spouse or partner\] wish to—
+  - resume or continue the marriage \[*or* civil union\]; or
+  - resolve the question of maintenance; or
+  - resolve the question of the \[role of providing day-to-day care for the\] child.
+- If you and your \[spouse or partner\] do not wish to \[resume or continue the marriage \[*or* civil union\],\] the counsellor's job is to help you both to reach understandings on matters that might otherwise be in dispute between you.
+- Even if you are sure that you and your \[spouse or partner\] do not wish to—
+  - resume or continue the marriage \[*or* civil union\]; or
+  - resolve the question of maintenance; or
+  - resolve the question of the \[role of providing day-to-day care for the\] child,—
+- it is important that you see the counsellor with a view to attempting to reach understandings and avoiding unnecessary proceedings in Court.
+- The counsellor will file a report.
+- The Registrar of the Court will then give a copy of the report to you or, if a lawyer is acting for you, to your lawyer.
+- You have the right to ask for the Court hearing of the application to be commenced or resumed. This right is available if more than 28 days have passed since the date on which the Registrar arranged for the matter to be referred to a counsellor.
+- You also have the right to apply to the Court, before the end of the period of 28 days, for a direction that the hearing of the application be commenced or resumed.
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 2 was amended, as from 1 July 2004, by rule [8(1)](../2004/165-family-courts-amendment-rules-2004.md#DLM264707) Family Court Amendment Rules 2004 (SR 2004/165) by substituting the words “resume or continue the marriage,” for the words “do so,” in the second main bullet point under the section headed “Information”.
-- Form FP 2 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the heading “Note” and the paragraph that followed it.
-- Form FP 2 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse or partner” for the words “husband or wife” wherever they appear.
-- Form FP 2 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form FP 2 was amended, as from 1 July 2005, by rule [37(1)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “role of providing day-to-day care for a child” for the words “custody of a child”.
-- Form FP 2 was amended, as from 1 July 2005, by rule [37(1)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting, from the section headed “Information”, the words “role of providing day-to-day care for the” for the words “custody of the” in both places where they occur.
+- Form FP 2 was amended, as from 1 July 2004, by [rule 8(1)](../2004/165-family-courts-amendment-rules-2004.md#DLM264707) Family Court Amendment Rules 2004 (SR 2004/165) by substituting the words “resume or continue the marriage,” for the words “do so,” in the second main bullet point under the section headed “Information”.
+- Form FP 2 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the heading “Note” and the paragraph that followed it.
+- Form FP 2 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse or partner” for the words “husband or wife” wherever they appear.
+- Form FP 2 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 2 was amended, as from 1 July 2005, by [rule 37(1)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “role of providing day-to-day care for a child” for the words “custody of a child”.
+- Form FP 2 was amended, as from 1 July 2005, by [rule 37(1)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting, from the section headed “Information”, the words “role of providing day-to-day care for the” for the words “custody of the” in both places where they occur.
 
 </details>
 
-<a id="DLM151839"></a>
+<a id="DLM2512601"></a>
 
 ### FP 3 Request (and application without notice) to dispense with reference to counselling
 
-r [341(2)](#DLM148282)
+[r 341(2)](#DLM148282)
 
-###### Section [10](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 10](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40089), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_415_v2.jpg)
+###### (Front page—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_416_v1.jpg)
+**To** the Registrar
+
+Family Court at \[*place*\]
+
+I, \[*full name*\], am a party to the marriage \[*or* civil union\] to which the application for a separation order dated \[*date*\] relates.
+
+###### Request
+
+I request that the application for a separation order not be referred to a counsellor.
+
+This request is made on the ground that,—
+
+- (\*(a) on \[*date*\], I (*or* my \[*spouse or partner*\]) asked the Registrar of the Family Court at \[*place*\] to arrange counselling under section 9 of the Family Proceedings Act 1980.
+- (\*(b) on \[*date(s)*\] at \[*place*\], my \[*spouse or partner*\] and I attended counselling before a counsellor \[*if possible, give name*\] from \[*if possible, give name of organisation*\], although no request under section 9 of the Family Proceedings Act 1980 had been made.
+
+###### Application without notice
+
+I apply for a direction under section 10(2)(b) of the Family Proceedings Act 1980 that the application for a separation order not be referred to a counsellor.
+
+This application is made on the ground that—
+
+- (\*(a) on or about (*date(s)*), my \[*spouse or partner*\] used violence (within the meaning of section 3(2) of the Domestic Violence Act 1995) against me or a child of the marriage \[*or* civil union\].
+- (\*(b) a delay in hearing the application for a separation order would be undesirable or unlikely to serve a useful purpose because \[*give reasons*\].
+- (\*(c) reasonable cause for dispensing with counselling exists, namely \[*describe the reasonable cause*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Signature of applicant
+
+###### Notes
+
+Both the request and the application may be completed.
+
+If both are completed and counselling is dispensed with as a result of the request, the application will not be placed before a Judge.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 3 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse or partner” for the words “marriage partner” wherever they appear.
-- Form FP 3 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears (except in the phrase “marriage partner”).
+- Form FP 3 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse or partner” for the words “marriage partner” wherever they appear.
+- Form FP 3 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears (except in the phrase “marriage partner”).
 
 </details>
 
-<a id="DLM151844"></a>
+<a id="DLM2512602"></a>
 
 ### FP 4 Report of counsellor
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.2_gph.5_v2.jpg)
+Section 11(2), Family Proceedings Act 1980, Section 66, Care of Children Act 2004
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.2_gph.6_v1.jpg)
+**To** the Registrar
+
+Family Court at \[*place*\]
+
+I, \[*name of counsellor*\], report that—
+
+\[*name of first party*\]
+
+and \[*name of second party*\]
+
+\*and \[*name of other party*\]
+
+\*and \[*name of additional parties, if necessary*\]
+
+were referred to me for counselling on \[*date*\].
+
+I met the following parties—
+
+- separately—
+- \[*name of first party*\] on \[*date*\]
+- \[*name of second party*\] on \[*date*\]
+- \*\[*name of other party*\] on \[*date*\]
+- \*and \[*name of additional parties and date, if necessary*\]:
+- together—
+- \[*list names of parties and date or dates on which they attended joint or multi-party counselling sessions*\].
+
+Other people who attended counselling:
+
+\[*Give name, full residential address, and contact telephone numbers (home and work) of persons (other than the parties listed above) who attended counselling as a result of this referral.*\]
+
+The following people did not attend counselling:
+
+\[*List names of parties who did not attend counselling despite this referral.*\]
+
+\[*Complete A or B below, as appropriate.*\]
+
+- (A) (If the referral was made in relation to a marriage, civil union, or de facto relationship.)
+
+The first party (*or* the second party or both parties) wish (*or* do not wish) to—
+
+- resume or continue the marriage, civil union, or partnership; or
+- resolve the question of maintenance; or
+- resolve the question of the role of providing day-to-day care for the child.
+
+\[**Note**: *Complete this section only if the parties do not wish to resume or continue the marriage or civil union or de facto relationship or resolve the question of maintenance or resolve the question of the role of providing day-to-day care for the child*.\]
+
+\*In respect of matters in issue,—
+
+the parties reached the following understandings:
+
+1  \_\_\_\_
+
+2  \_\_\_\_
+
+3  \_\_\_\_
+
+**or**
+
+\*the parties reached no understandings.
+
+- (\*B) (If the referral was made in relation to a dispute about a parenting order or agreement, or about the exercise of guardianship.)
+
+\*the parties have resolved the dispute
+
+**or**
+
+\*the parties have not resolved the dispute.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Signature of counsellor
 
 <details><summary>Amendment history</summary>
 
-- Form FP 4 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “first party” for the word “husband” wherever it appears.
-- Form FP 4 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “second party” for the word “wife” wherever it appears.
-- Form FP 4 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, civil union, or de facto relationship” after the word “marriage” in both places where it appears.
-- Form FP 4 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the note (including the heading) from the end of the form.
-- Form FP 4 was substituted, as from 1 July 2005, by rule [35(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) Family Courts Amendment Rules 2005 (SR 2005/101).
+- Form FP 4 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “first party” for the word “husband” wherever it appears.
+- Form FP 4 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “second party” for the word “wife” wherever it appears.
+- Form FP 4 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, civil union, or de facto relationship” after the word “marriage” in both places where it appears.
+- Form FP 4 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the note (including the heading) from the end of the form.
+- Form FP 4 was substituted, as from 1 July 2005, by [rule 35(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
-<a id="DLM151852"></a>
+<a id="DLM2512603"></a>
 
 ### FP 5 Notice to respondent of resumption of proceedings
 
-r [342(2)(a)(ii)](#DLM148283)
+[r 342(2)(a)(ii)](#DLM148283)
 
-###### [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_419_v1.jpg)
+###### (General heading—Form G 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_420_v2.jpg)
+**To**
 
-<a id="DLM151855"></a>
+The application, a copy of which is attached, will now proceed.
+
+###### Notice of defence
+
+If you wish to defend the application, you must, within 21 days after the date on which you receive this notice,—
+
+- file a notice of defence in this office of the Court; and
+- serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address given at the bottom of the information sheet that accompanies the application.
+
+If you do not file and serve a notice of defence, the case may proceed without further notice to you.
+
+###### Address for service
+
+If you do not wish to defend the application but you do wish to know what is happening, you should—
+
+- file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address given at the bottom of the information sheet that accompanies the application.
+
+###### Assistance
+
+A lawyer will prepare a notice of defence for you. If you want a lawyer but think you cannot afford one, contact an office of the Family Court immediately. You may also see a specimen form of notice of defence at any office of the Family Court.
+
+###### Liability as witness
+
+Even if you take no action, the Court may summon you as a witness to help it deal with the application.
+
+###### Copies of orders
+
+You will get a copy of any orders made against you. However, any order will probably be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+Date
+
+Registrar
+
+<a id="DLM2512604"></a>
 
 ### FP 6 Summons to party to attend counselling or mediation conference
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [17](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40223), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) *Section [69(1)(a)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317652), [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232)*
+[Section 17](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40223), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)[Section 69(1)(a)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317652), [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_421_v2.jpg)
+###### (General heading—Form G 2)
+
+**To** \[*full name*\], of \[*address, occupation*\]
+
+The counsellor to whom you were referred has reported that you have failed to comply with a letter sent to you by post requesting you to attend before the counsellor at \[*time*\] on \[*date*\] at \[*place*\] \[*in the case of a request under section 11(1)(b) of the Family Proceedings Act 1980* \[*(including as applied by section 66(b) of the Care of Children Act 2004)*\] *to attend before a counsellor*\].
+
+**or**
+
+You have failed to comply with a letter sent to you by post requesting you to attend a mediation conference at \[*time*\] on \[*date*\] at \[*place*\] \[*in the case of a request made under section 13(2)(b) of the Family Proceedings Act 1980 to attend a mediation conference*\].
+
+You are summoned to attend before the counsellor at \[*time*\] on \[*date*\] at \[*place*\] (*or* to attend a mediation conference at \[*time*\] on \[*date*\] at \[*place*\]).
+
+\*You are required to bring with you and produce \[*specify what must be produced*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+If, without sufficient cause, you refuse or neglect to attend or to produce anything that you are required to produce, you may be prosecuted and fined.
+
+Date
+
+Judge
 
 <details><summary>Amendment history</summary>
 
-- Form FP 6 heading was amended, as from 1 July 2005, by rule [37(2)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by adding the words “*Section 69(1)(a), Care of Children Act 2004*”.
-- Form FP 6 was amended, as from 1 July 2005, by rule [37(2)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by inserting, in the first paragraph, the words “*(including as applied by section 66(b) of the Care of Children Act 2004)*” after the expression “*Family Proceedings Act 1980*”.
+- Form FP 6 heading was amended, as from 1 July 2005, by [rule 37(2)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by adding the words “*Section 69(1)(a), Care of Children Act 2004*”.
+- Form FP 6 was amended, as from 1 July 2005, by [rule 37(2)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by inserting, in the first paragraph, the words “*(including as applied by section 66(b) of the Care of Children Act 2004)*” after the expression “*Family Proceedings Act 1980*”.
 
 </details>
 
-<a id="DLM151859"></a>
+<a id="DLM2512605"></a>
 
 ### FP 7 Application for separation order
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [20](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40243), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 20](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40243), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_422_v1.jpg)
+###### (Front page—Form G 1)
 
-<a id="DLM151861"></a>
+I, \[*full name*\], apply for a separation order.
 
-### FP 8 Application for declaration as to validity of marriage or civil union
+This application is made on the ground that there is a state of disharmony between my husband (*or* wife) and me of a nature that it makes it unreasonable to require us to live together.
 
-r [334](#DLM148261)
+I say—
 
-###### Section [27](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40263), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+- (1) The state of disharmony arose between my husband (*or* wife) and me about \[*year*\].
+- (2) The general nature of the disharmony is \[*describe in broad terms. Do not give details*\].
+- (3) My husband (*or* wife) and I are living together at the time of making this application.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_423_v2.jpg)
+**or**
+
+- (3) My husband (*or* wife) and I are not living together at the time of making this application.
+  - (a) We stopped living together on or about \[*date*\].
+  - (b) We agreed to separate by a written (*or* oral) agreement.
+
+**or**
+
+- (b) We did not agree to separate.
+
+Date
+
+Signature of applicant
+
+###### Notes
+
+###### Information sheet
+
+A duly completed information sheet (form G 7) must accompany this application.
+
+###### \*Counselling
+
+As a result of this application, you and your husband (*or* wife) will be referred for counselling. Counselling may be dispensed with only for some good reason. *See* section 10 of the Family Proceedings Act 1980 and form FP 3.
+
+|  |
+| --- |
+| \*Delete if counselling has been dispensed with. |
+
+<a id="DLM2512606"></a>
+
+### FP 8 Application for declaration as to validity of marriage \[*or* civil union\]
+
+[r 334](#DLM148261)
+
+[Section 27](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40263), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+
+###### (Front page—Form G 1)
+
+I, \[*full name*\], apply to the Court for a declaration whether, according to the law of New Zealand, the marriage \[*or* civil union\] between \[*full name*\] and \[*full name*\] is valid (*or* has been validly dissolved).
+
+I say:
+
+\[*set out sufficient information to inform the Court of the facts relied on in support of the application*\].
+
+Date
+
+Signature of applicant
+
+###### Notes
+
+###### Information sheet
+
+A duly completed information sheet (form G 7) must accompany this application.
+
+###### Marriage (or civil union) certificate
+
+A marriage \[*or* civil union\] certificate must, at the time of filing this application, be lodged in the office of the Court unless the Registrar otherwise directs.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 8 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 8 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 
 </details>
 
-<a id="DLM151864"></a>
+<a id="DLM2512607"></a>
 
-### FP 9 Application for order declaring marriage or civil union to be void *ab initio*
+### FP 9 Application for order declaring marriage \[*or* civil union\] to be void *ab initio*
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_424_v2.jpg)
+###### (Front page—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_425_v2.jpg)
+I, \[*full name*\], apply for an order declaring the purported marriage \[*or* civil union\] between the respondent and me to be void *ab initio*.
+
+This application is made on the following ground: \[*state the ground on which the application is made, following closely the wording of section 31 of the Family Proceedings Act 1980, and referring to the part of section 31(1) relied on*\].
+
+I say—
+
+- (\*1) I am domiciled in New Zealand.
+
+**or**
+
+- (\*1) The respondent is domiciled in New Zealand.
+
+**or**
+
+- (\*1) The respondent and I are both domiciled in New Zealand.
+- (\*2) The purported marriage \[or civil union\] was solemnised in New Zealand.
+- (3) I went through a form of ceremony of marriage \[*or* civil union\] with the respondent on \[*date*\] at \[*place*\].
+- (4) \[*Set out sufficient information to inform the Court of the facts relied on in support of the application.*\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Signature of applicant
+
+###### Notes
+
+###### Information sheet
+
+A duly completed information sheet (form G 7) must accompany this application.
+
+###### Marriage \[or civil union\] certificate
+
+A marriage \[*or* civil union\] certificate must, at the time of filing this application, be lodged in the office of the Court unless the Registrar otherwise directs.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 9 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 9 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 
 </details>
 
-<a id="DLM151868"></a>
+<a id="DLM2512608"></a>
 
 ### FP 10 Application for declaration of presumption of death and order dissolving marriage or civil union
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_426_v4.jpg)
+###### (Front page—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_427_v3.jpg)
+I, \[*full name*\], apply for an order declaring that my \[spouse (*or* partner)\] is presumed to be dead and that the marriage \[or civil union\] between us is dissolved.
+
+This application is made on the ground that reasonable grounds exist for believing that my \[spouse (*or* partner)\] is dead.
+
+I say—
+
+- (1) I am domiciled in New Zealand.
+- (2) \[*Set out sufficient information to inform the Court of the facts relied on in support of the application.*\]
+- (3) There are no children of the marriage \[or civil union\].
+
+  **or**
+
+- (3) If the order dissolving the marriage \[or civil union\] is made, I propose to make the following arrangements for the \[day-to-day care\], maintenance, and welfare of the children of the marriage \[*or* civil union\]: \[*give details*\].
+
+  **or**
+
+- It is impracticable for me to make any arrangements for the \[day-to-day care\], maintenance, and welfare of the children of the marriage \[or civil union\] because \[*give reasons*\].
+
+Date
+
+Signature of applicant
+
+###### Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
+
+###### Notes
+
+###### Information sheet
+
+A duly completed information sheet (form G 7) must accompany this application.
+
+###### Marriage \[or civil union\] certificate
+
+A marriage \[or civil union\] certificate must, at the time of filing this application, be lodged in the office of the Court unless the Registrar otherwise directs.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 10 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form FP 10 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse (or partner)” for the words “husband (or wife)” in both places where they appear.
-- Form FP 10 was amended, as from 1 July 2005, by rule [37(3)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “day-to-day care” for the word “custody” in both places where it occurs.
+- Form FP 10 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 10 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse (or partner)” for the words “husband (or wife)” in both places where they appear.
+- Form FP 10 was amended, as from 1 July 2005, by [rule 37(3)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “day-to-day care” for the word “custody” in both places where it occurs.
 
 </details>
 
-<a id="DLM151874"></a>
+<a id="DLM2512609"></a>
 
 ### FP 11 Application by one party for order dissolving marriage or civil union
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_428_v3.jpg)
+###### (Front page—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_429_v3.jpg)
+I, \[*full name*\], apply for an order dissolving the marriage \[*or* civil union\] between my \[spouse (*or* partner)\] and me.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_430_v2.jpg)
+This application is made on the ground that the marriage \[*or* civil union\] has broken down irreconcilably.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_431_v2.jpg)
+I say:
+
+- (1) I consent to the order dissolving the marriage \[*or* civil union\] being made in my absence.
+- (*If you choose this option, you do not have to complete paragraphs 2 to 7 of this application, but you must file an affidavit in form FP 12 with this application.*)
+
+**or**
+
+- (1) I do not consent to the order dissolving the marriage \[*or* civil union\] being made in my absence.
+- (2) I am domiciled in New Zealand.
+
+**or**
+
+- (2) My \[spouse (*or* partner)\] is domiciled in New Zealand.
+
+**or**
+
+- (2) My \[spouse (*or* partner)\] and I are both domiciled in New Zealand.
+- (3) My \[spouse (*or* partner)\] and I are living apart.
+- (4) We will, at the filing of this application, have been living apart for the period of 2 years immediately preceding the filing of this application.
+- (5) We ceased living together on \[*date*\].
+- (6) A separation order was made on \[*date*\].
+
+**or**
+
+- (6) A written separation agreement was made on \[*date*\].
+
+**or**
+
+- (6) We made an oral agreement to separate on \[*date*\].
+
+**or**
+
+- (6) No separation order was made and we did not agree to separate.
+- (7) There are no children of the marriage \[or civil union\].
+
+**or**
+
+- (7) If an order dissolving the marriage \[or civil union\] is made, I propose to make the following arrangements for the \[day-to-day care\], maintenance, and welfare of the children of the marriage \[or civil union\]:
+- \[Day-to-day care:\] \[*give details*\]:
+- Maintenance: \[*give details*\]:
+- Other aspects of welfare, such as schooling or any special needs: \[*give details*\].
+
+**or**
+
+- (7) It is impracticable for me to make any arrangements for the \[day-to-day care\], maintenance, and welfare of the children of the marriage \[or civil union\] because \[*give reasons*\].
+
+Date
+
+Signature of applicant
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
+
+###### \*Registrar's list of section 37 applications
+
+I have entered this application on the Registrar's list of section 37 applications. I will make an order dissolving the marriage \[*or* civil union\] on \[*date*\] if the requirements of the Family Proceedings Act 1980 and these rules are satisfied on that date.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Information sheet
+
+A duly completed information sheet (form G 7) must accompany this application.
+
+###### Consent to order being made in absence
+
+If you consent to the order being made in your absence (*see* paragraph 1), you must file an affidavit in form FP 12 with your application. Your application is then entered on the Registrar's list of section 37 applications. This allows the Registrar to make an order dissolving the marriage \[or civil union\], if the requirements of the Family Proceedings Act 1980 and these rules are satisfied, without your having to appear before the Family Court.
+
+###### Documents to be lodged
+
+If you do not consent to the order being made in your absence (*see* paragraph 1), you must, at the time of filing this application, lodge in the office of the Court, unless the Registrar otherwise directs,—
+
+- the original or a certified copy of your marriage \[*or* civil union\] certificate; and
+- a copy of any separation order or separation agreement to be used as evidence of living apart.
+
+###### When order takes effect as final order
+
+If an order dissolving a marriage \[or civil union\] is made by the Family Court in undefended proceedings, it takes effect as a final order on being made.
+
+If an order dissolving a marriage \[or civil union\] is made by the Family Court in defended proceedings, it takes effect as a final order at the expiration of 1 month from the date on which it is made.
+
+However, one party may appeal to the High Court against the making of the order. If that happens, the order does not take effect while the appeal is pending. If, before the expiration of 1 month from the date on which the order is made, the appeal is withdrawn, abandoned, or dismissed, or the order is confirmed by the High Court, the order takes effect as a final order at the expiration of 1 month from the date on which it is made. If, after the expiration of 1 month from the date on which the order is made, the appeal is withdrawn, abandoned, or dismissed, or the order is confirmed by the High Court, the order takes effect as a final order on the withdrawal, abandonment, or dismissal of the appeal, or on the confirmation of the order of the High Court. If the order is set aside or quashed by the High Court, the order does not take effect as a final order.
+
+If an order dissolving a marriage \[or civil union\] is made by the Family Court in defended proceedings and one party dies within 1 month of the order being made, the order does not take effect as a final order.
+
+If an order dissolving a marriage \[or civil union\] is made by the Registrar, it takes effect as a final order at the expiration of 1 month from the date on which it is made.
+
+However, if there is a change of circumstances between the time of the filing of the application and the date on which the order takes effect, either party may seek a hearing at any time before the order takes effect as a final order. If that happens, the order does not take effect as a final order.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 11 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form FP 11 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse (or partner)” for the words “husband (or wife)” wherever they appear.
-- Form FP 11 was amended, as from 1 July 2005, by rule [37(4)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “day-to-day care” for the word “custody” in both places where it occurs.
-- Form FP 11 was amended, as from 1 July 2005, by rule [37(4)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “Day-to-day care:” for the word “Custody:”.
+- Form FP 11 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 11 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse (or partner)” for the words “husband (or wife)” wherever they appear.
+- Form FP 11 was amended, as from 1 July 2005, by [rule 37(4)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “day-to-day care” for the word “custody” in both places where it occurs.
+- Form FP 11 was amended, as from 1 July 2005, by [rule 37(4)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “Day-to-day care:” for the word “Custody:”.
 
 </details>
 
-<a id="DLM151883"></a>
+<a id="DLM2512610"></a>
 
-### FP 12 Affidavit to accompany application by one party for order dissolving marriage or civil union
+### FP 12 Affidavit to accompany application by one party for order dissolving marriage \[*or* civil union\]
 
-r [337(2)(a)](#DLM148272), [355(1)(b)(ii)](#DLM149113)
+[rr 337(2)(a)](#DLM148272), [355(1)(b)(ii)](#DLM149113)
 
-###### Section [38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_432_v2.jpg)
+###### (Front page—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_433_v6.jpg)
+I, \[*full name*\], of \[*address, occupation*\], **swear** (*or* **affirm**) that:
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_434_v2.jpg)
+- (1) I am the applicant for an order dissolving a marriage \[*or* civil union\].
+- (2) I am domiciled in New Zealand.
+
+**or**
+
+- (2) My \[spouse (*or* partner)\] is domiciled in New Zealand.
+
+**or**
+
+- (2) My \[spouse (*or* partner)\] and I are both domiciled in New Zealand.
+- (3) My \[spouse (*or* partner)\] and I were married on \[*date*\] at \[*place*\], (*name of city or town, etc*).
+- (4) A copy of our marriage \[*or* civil union\] certificate is annexed to this affidavit and marked with the letter A.
+- (5) We are living apart.
+- (6) We will, at the filing of the application, have been living apart for the period of 2 years immediately preceding the filing of this application.
+- (7) We ceased living together on \[*date*\].
+
+|  |  |  |
+| --- | --- | --- |
+| 8 | (a) | A separation order was made on \[*date*\]. |
+|  | (b) | A copy of the separation order is annexed to this affidavit and marked with the letter B. |
+
+**or**
+
+|  |  |  |
+| --- | --- | --- |
+| 8 | (a) | A written separation agreement was made on \[*date*\]. |
+|  | (b) | A copy of the written separation agreement is annexed to this affidavit and marked with the letter B. |
+
+**or**
+
+- (8) We made an oral agreement to separate on \[*date*\].
+
+**or**
+
+- (8) No separation order was made and we did not agree to separate.
+- (9) Our marriage \[*or* civil union\] has broken down irreconcilably.
+- (\*10) Satisfactory arrangements, or arrangements that are the best that can be devised in the circumstances, have been made for the \[day-to-day care\], maintenance, and other aspects of the welfare of every child of the marriage \[or civil union\]. The arrangements relate to every child who is under 16 years. They also relate to every child who is 16 years or over and, because of special circumstances, requires arrangements to be made.
+- (\*11) The arrangements referred to in paragraph 10 of this affidavit are as follows:
+- \[Day-to-day care:\] (*give details*):
+- Maintenance: (*give details*):
+- Other aspects of welfare, such as schooling or any special needs (*give details*).
+
+|  |
+| --- |
+| \*Include if there are children of the marriage \[*or* civil union\]. |
+
+Signature of deponent
+
+\***Sworn** (*or* **Affirmed**) at (place, date), before me:
+
+Registrar (*or* Justice of the Peace or Solicitor of the High Court)
+
+###### Notes
+
+###### Living apart
+
+Section 40 of the Family Proceedings Act 1980 allows you to say that you have lived apart for 2 years even if you have come together as husband and wife \[, or as civil union partners,\] for some periods within that 2 years. This section applies if you have come together as husband and wife \[, or as civil union partners,\] for up to 3 months in total and if your purpose in coming together was to try to resume your marriage \[*or* civil union\].
+
+###### Documents
+
+When you have completed this affidavit, these are the documents you must file:
+
+- an application by one party for an order dissolving a marriage \[or civil union\] (form FP 11):
+- an information sheet (form G 7):
+- this affidavit (form FP 12):
+- your marriage \[or civil union\] certificate (the original or a certified copy), annexed to this affidavit and marked with the letter A:
+- your separation order, if any, annexed to this affidavit and marked with the letter B:
+
+**or**
+
+- your written separation agreement, if any, annexed to this affidavit and marked with letter B.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 12 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form FP 12 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse (or partner)” for the words “husband (or wife)” wherever it appears.
-- Form FP 12 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, or as civil union partners,” after the words “husband and wife” in both places where they appear.
-- Form FP 12 was amended, as from 1 July 2005, by rule [37(5)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “day-to-day care” for the word “custody” in both places where it occurs.
-- Form FP 12 was amended, as from 1 July 2005, by rule [37(5)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “Day-to-day care:” for the word “Custody:”.
+- Form FP 12 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 12 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse (or partner)” for the words “husband (or wife)” wherever it appears.
+- Form FP 12 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, or as civil union partners,” after the words “husband and wife” in both places where they appear.
+- Form FP 12 was amended, as from 1 July 2005, by [rule 37(5)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “day-to-day care” for the word “custody” in both places where it occurs.
+- Form FP 12 was amended, as from 1 July 2005, by [rule 37(5)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “Day-to-day care:” for the word “Custody:”.
 
 </details>
 
-<a id="DLM151892"></a>
+<a id="DLM2512611"></a>
 
-### FP 13 Joint application for order dissolving marriage or civil union
+### FP 13 Joint application for order dissolving marriage \[*or* civil union\]
 
-r [337(2)(b)](#DLM148272)
+[r 337(2)(b)](#DLM148272)
 
-###### Section [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_435_v4.jpg)
+###### (Front page—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_436_v4.jpg)
+We, \[*full name*\] and \[*full name*\], jointly apply for an order dissolving our marriage \[*or* civil union\].
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_437_v3.jpg)
+This application is made on the ground that the marriage \[*or* civil union\] has broken down irreconcilably.
+
+We say:
+
+- (1) We consent to the order dissolving the marriage \[*or* civil union\] being made in our absence.
+
+\[Note: *If you choose this option, you do not have to complete paragraphs 2 to 7 of this application, but you must file an affidavit in form FP 14 with this application*.\]
+
+**or**
+
+- (1) We do not consent to the order dissolving the marriage \[*or* civil union\] being made in our absence.
+- (2) \[*Full name of one of the applicants*\] is domiciled in New Zealand.
+
+**or**
+
+- (2) We are both domiciled in New Zealand.
+- (3) We are living \[apart\].
+- (4) We will, at the filing of this application, have been living apart for the period of 2 years immediately preceding the filing of this application.
+- (5) We ceased living together on \[*date*\].
+- (6) A separation order was made on \[*date*\].
+
+**or**
+
+- (6) A written separation agreement was made on \[*date*\].
+
+**or**
+
+- (6) We made an oral agreement to separate on \[*date*\].
+
+**or**
+
+- (6) No separation order was made and we did not agree to separate.
+- (7) There are no children of the marriage \[or civil union\].
+
+**or**
+
+- (7) If an order dissolving the marriage \[or civil union\] is made, we propose to make the following arrangements for the \[day-to-day care\], maintenance, and welfare of the children of the marriage \[or civil union\]:
+
+  \[Day-to-day care:\] \[*give details*\]:
+
+  Maintenance: \[*give details*\]:
+
+  Other aspects of welfare, such as schooling or any special needs: \[*give details*\].
+
+**or**
+
+- (7) It is impracticable for us to make any arrangements for the \[*day-to-day care*\], maintenance, and welfare of the children of the marriage \[or civil union\] because \[*give reasons*\].
+
+Date
+
+Signatures of applicants
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
+
+###### \*Registrar's list of section 37 applications
+
+I have entered this application on the Registrar's list of section 37 applications. I will make an order dissolving the marriage \[or civil union\] on \[*date*\] if the requirements of the Family Proceedings Act 1980 and these rules are satisfied on that date.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Information sheet
+
+A duly completed information sheet (form G 7) must accompany this application.
+
+###### Consent to order being made in absence
+
+If you consent to the order being made in your absence (*see* paragraph 1), you must file an affidavit in form FP 14 with your application. Your application is then entered on the Registrar's list of section 37 applications. This allows the Registrar to make an order dissolving the marriage \[or civil union\], if the requirements of the Family Proceedings Act 1980 and these rules are satisfied, without your having to appear before the Family Court.
+
+###### Documents to be lodged
+
+If you do not consent to the order being made in your absence (*see* paragraph 1), you must, at the time of filing this application, lodge in the office of the Court, unless the Registrar otherwise directs,—
+
+- the original or a certified copy of your marriage \[or civil union\] certificate; and
+- a copy of any separation order or separation agreement to be used as evidence of living apart.
+
+###### When order takes effect as final order
+
+If an order dissolving a marriage \[or civil union\] is made by the Family Court on this application, it takes effect as a final order on being made.
+
+If an order dissolving a marriage \[or civil union\] is made by the Registrar on this application, it takes effect as a final order at the expiration of 1 month from the date on which it is made.
+
+However, if there is a change of circumstances between the time of the filing of the application and the date on which the order takes effect, either party may seek a hearing at any time before the order takes effect as a final order. If that happens, the order does not take effect while the hearing is pending. If the order is then confirmed by the Family Court, the order takes effect as a final order on the confirmation of the order by the Family Court. If the order is quashed or set aside by the Family Court, the order does not take effect as a final order.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 13 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form FP 13 was amended, as from 1 July 2005, by rule [37(6)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting, in paragraph 3, the word “apart” for the word “part”.
-- Form FP 13 was amended, as from 1 July 2005, by rule [37(6)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “day-to-day care” for the word “custody” in both places where it occurs.
-- Form FP 13 was amended, as from 1 July 2005, by rule [37(6)(c)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “Day-to-day care:” for the word “Custody:”.
+- Form FP 13 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 13 was amended, as from 1 July 2005, by [rule 37(6)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting, in paragraph 3, the word “apart” for the word “part”.
+- Form FP 13 was amended, as from 1 July 2005, by [rule 37(6)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “day-to-day care” for the word “custody” in both places where it occurs.
+- Form FP 13 was amended, as from 1 July 2005, by [rule 37(6)(c)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “Day-to-day care:” for the word “Custody:”.
 
 </details>
 
-<a id="DLM152200"></a>
+<a id="DLM2512612"></a>
 
-### FP 14 Affidavit to accompany joint application for order dissolving marriage or civil union
+### FP 14 Affidavit to accompany joint application for order dissolving marriage \[or civil union\]
 
-r [337(2)(b)](#DLM148272), [355(1)(a)(ii)](#DLM149113)
+[rr 337(2)(b)](#DLM148272), [355(1)(a)(ii)](#DLM149113)
 
-###### Section [38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_438_v3.jpg)
+###### (Front page—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_439_v3.jpg)
+I, \[*full name*\], of \[*address*\], \[*occupation*\], and I, \[*full name*\], of \[*address*\], \[*occupation*\], swear (*or* affirm) that:
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_440_v2.jpg)
+- (1) We are the applicants for an order dissolving a marriage \[or civil union\].
+- (2) \[*Full name of one of the marriage* \[or civil union\] *partners*\] is domiciled in New Zealand.
+
+**or**
+
+- (2) We are both domiciled in New Zealand.
+- (3) We were married on \[*date*\] at \[*place*\], \[*name of city or town etc*\].
+- (4) A copy of our marriage \[or civil union\] certificate is annexed to this affidavit and marked with the letter A.
+- (5) We are living apart.
+- (6) We will, at the filing of the application, have been living apart for the period of 2 years immediately preceding the filing of this application.
+- (7) We ceased living together on \[*date*\].
+
+|  |  |  |
+| --- | --- | --- |
+| 8 | (a) | A separation order was made on \[*date*\]. |
+|  | (b) | A copy of the separation order is annexed to this affidavit and marked with the letter B. |
+
+**or**
+
+|  |  |  |
+| --- | --- | --- |
+| 8 | (a) | A written separation agreement was made on \[*date*\]. |
+|  | (b) | A copy of the written separation agreement is annexed to this affidavit and marked with the letter B. |
+
+**or**
+
+- (8) We made an oral agreement to separate on \[*date*\].
+
+**or**
+
+- (8) No separation order was made and we did not agree to separate.
+- (9) Our marriage \[or civil union\] has broken down irreconcilably.
+- (\*10) Satisfactory arrangements, or arrangements that are the best that may be devised in the circumstances, have been made for the \[*day-to-day care*\], maintenance, and other aspects of the welfare of every child of the marriage \[or civil union\]. The arrangements relate to every child who is under 16 years. They also relate to every child who is 16 years or over and who, because of special circumstances, requires arrangements to be made.
+- (\*11) The arrangements referred to in paragraph 10 of this affidavit are as follows:
+
+  \[Day-to-day care:\] \[*give details*\]:
+
+  Maintenance: \[*give details*\]:
+
+  Other aspects of welfare, such as schooling or any special needs: \[*give details*\].
+
+|  |
+| --- |
+| \*Include if there are children of the marriage \[or civil union. |
+
+Signatures of deponents
+
+Severally **sworn** (*or* **affirmed**) at \[*place*\] by both the above-named deponents this \[*date*\] before me:
+
+Registrar (*or* Justice of the Peace *or* Solicitor of the High Court)
+
+###### Notes
+
+###### Living apart
+
+Section 40 of the Family Proceedings Act 1980 allows you to say that you have lived apart for 2 years even if you have come together as husband and wife\[, or as civil union partners,\] for some periods within that 2 years. This section applies if you have come together as husband and wife\[, or as civil union partners,\] for up to 3 months in total and if your purpose in coming together was to try to resume your marriage \[or civil union\].
+
+###### Documents
+
+When you have completed this affidavit, these are the documents you must file:
+
+- a joint application for an order dissolving a marriage \[*or* civil union\] (form FP 13)
+- an information sheet (form G 7)
+- this affidavit (form FP 14)
+- your marriage \[*or* civil union\] certificate (the original or a certified copy), annexed to this affidavit and marked with the letter A.
+- your separation order, if any, annexed to this affidavit and marked with the letter B.
+
+**or**
+
+- your written separation agreement, if any, annexed to this affidavit and marked with the letter B.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 14 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form FP 14 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, or as civil union partners,” after the words “husband and wife” in both places where they appear.
-- Form FP 14 was amended, as from 1 July 2005, by rule [37(7)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “day-to-day care” for the word “custody”.
-- Form FP 14 was amended, as from 1 July 2005, by rule [37(7)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “Day-to-day care:” for the word “Custody:”.
+- Form FP 14 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 14 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, or as civil union partners,” after the words “husband and wife” in both places where they appear.
+- Form FP 14 was amended, as from 1 July 2005, by [rule 37(7)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “day-to-day care” for the word “custody”.
+- Form FP 14 was amended, as from 1 July 2005, by [rule 37(7)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “Day-to-day care:” for the word “Custody:”.
 
 </details>
 
-<a id="DLM152208"></a>
+<a id="DLM2512613"></a>
 
 ### FP 15 Application for paternity order
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [47](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40439), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 47](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40439), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_441_v1.jpg)
+###### (Front page—Form G 1)
 
-<a id="DLM152210"></a>
+I, \[*full name*\], apply for a paternity order against \[*full name*\] on the ground that he is the father of a child called \[*full name of child*\] born on \[*date of birth of child*\] (or is the father of a child expected to be born on \[*expected date of birth of child*\]).
+
+I say:
+
+- (1) \[*If the application is made by a person other than the mother of the child, that person must state in what capacity and for what reason he or she is making the application. See section 47(1)(b) to (d) of the Family Proceedings Act 1980*.\]
+- (2) (*If section 49(2) of the Family Proceedings Act 1980 is relied on to bring the application within the period of limitation, the facts must be stated here*.)
+- (3) \[*Set out sufficient information to inform the Court of the facts relied on in support of the application*.\]
+
+Date
+
+Signature of applicant
+
+###### Note
+
+###### Information sheet
+
+A duly completed information sheet (form G 7) must accompany this application.
+
+<a id="DLM2512614"></a>
 
 ### FP 15A Application for declaration of paternity
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.3_gph.8_v1.jpg)
+Family Proceedings Act 1980, Section 10(5)(a), Status of Children Act 1969
+
+###### (Front page—Form G 1)
+
+I, \[*full name*\], apply in relation to \[*full name of child or alleged child*\], \[*date of birth*\], for—
+
+- a declaration of paternity:
+- a declaration of non-paternity.
+
+|  |
+| --- |
+| \*Delete whichever is inapplicable. |
+
+I am—
+
+\[*tick whichever applies*\]
+
+- the mother of the child and I allege that \[*full name*\] of \[*address, if known*\] is the father of the child:
+- a person who alleges that the relationship of father and child exists between me and \[*full name*\] of \[*address, if known*\]:
+- a person who wishes to have it determined whether the relationship of father and child exists between the child or alleged child and \[*full name*\] of \[*address, if known*\] and I have a proper interest in the result \[*specify the nature of the interest*\].
+
+Date
+
+Signature of applicant
+
+###### Note
+
+###### Information sheet
+
+A completed information sheet (form G 7) must accompany this application.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 15A was inserted, as from 1 July 2005, by rule [36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) Family Courts Amendment Rules 2005 (SR 2005/101).
+- Form FP 15A was inserted, as from 1 July 2005, by [rule 36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
-<a id="DLM152213"></a>
+<a id="DLM2512615"></a>
 
-### FP 16 Notice to respondent of application under Family Proceedings Act 1980 or Care of Children Act 2004
+### FP 16 Notice to respondent of application under Family Proceedings Act 1980 or \[Care of Children Act 2004\]
 
-r [32(2)(b)](#DLM144194), [341(2)(b)](#DLM148282), [367(1)(a)](#DLM149143)
+[rr 32(2)(b)](#DLM144194), [341(2)(b)](#DLM148282), [367(1)(a)](#DLM149143)
 
-###### General heading––[Form G 2](#DLM150163)
+###### (General heading—Form G 2)
 
 **To:**
 
@@ -9518,15 +14756,15 @@ An application (*see* the attached copy) has been filed in this Court by \[*full
 
 If you wish to defend the application, you must, within 21 days after the date on which you receive this notice,—
 
-- (a) file a notice of defence in this office of the Court; and
-- (b) serve a copy of the notice of defence on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
+- file a notice of defence in this office of the Court; and
+- serve a copy of the notice of defence on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
 
-You should note that if you do not file and serve a notice of defence within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+\[You should note that if you do not file and serve a notice of defence within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
 
-- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
-- (b) decline to allow you to take part.
+- allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- decline to allow you to take part.
 
-You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence within time.
+You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence within time.\]
 
 If you do not file and serve a notice of defence, the case may proceed without further notice to you.
 
@@ -9536,8 +14774,8 @@ A lawyer will prepare a notice of defence for you. If you want a lawyer but thin
 
 This note applies if—
 
-- (a) the application is for an order dissolving the marriage or civil union; and
-- (b) the applicant has indicated in the application that the applicant consents to the order being made in his or her absence.
+- the application is for an order dissolving the marriage \[*or* civil union\]; and
+- the applicant has indicated in the application that the applicant consents to the order being made in his or her absence.
 
 If you do not consent to the order being made in your absence, you may file, in this office of the Court, a request for an appearance.
 
@@ -9545,9 +14783,9 @@ You may file a request for an appearance instead of, or in addition to, a notice
 
 If you file a request for an appearance, you must serve a copy on the applicant. That copy may be delivered to the address for service given by the applicant.
 
-If there is a change of circumstances after the application is filed and before the order takes effect as a final order, so that you want to appear before the Family Court, you may seek a hearing by filing, in this office of the Court, a request for a hearing in [form FP 20](#DLM152236).
+If there is a change of circumstances after the application is filed and before the order takes effect as a final order, so that you want to appear before the Family Court, you may seek a hearing by filing, in this office of the Court, a request for a hearing in form FP 20.
 
-If you do not file and serve a notice of defence or a request for an appearance or a request for a hearing, an order dissolving the marriage or civil union may be made by the Registrar in your absence.
+If you do not file and serve a notice of defence or a request for an appearance or a request for a hearing, an order dissolving the marriage \[or civil union\] may be made by the Registrar in your absence.
 
 A lawyer will prepare a request for an appearance or a request for a hearing for you. If you want a lawyer but think you cannot afford one, you should contact an office of the Family Court immediately. You may also see a specimen form of the request for an appearance and request for a hearing at any office of the Family Court.
 
@@ -9555,12 +14793,12 @@ A lawyer will prepare a request for an appearance or a request for a hearing for
 
 If you do not wish to defend the application (\*or appear before the Family Court at the hearing of the application) but you do wish to know what is happening, you must—
 
-- (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
-- (b) serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
+- file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
 
 |  |
 | --- |
-| \*Include only if an order dissolving a marriage or civil union is applied for. |
+| \*Include only if an order dissolving a marriage \[or civil union\] is applied for. |
 
 ###### Liability as witness
 
@@ -9578,27 +14816,27 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
-..............................................<br>Registrar
+Date
 
-..............................................<br>Date
+Registrar
 
 <details><summary>Amendment history</summary>
 
-- The heading was amended, as from 1 July 2005, by rule [37(8)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the expression “Care of Children Act 2004” for the expression “Guardianship Act 1968”.
+- The heading was amended, as from 1 July 2005, by [rule 37(8)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the expression “Care of Children Act 2004” for the expression “Guardianship Act 1968”.
 - Schedule 6 form FP 16: amended, on 3 August 2009, by [rule 15(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167032) of the Family Courts Amendment Rules 2009 (SR 2009/185).
-- Form FP 16 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 16 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 
 </details>
 
-<a id="DLM152219"></a>
+<a id="DLM2512616"></a>
 
 ### FP 17 Notice to respondent residing outside New Zealand of application under Family Proceedings Act 1980 or Care of Children Act 2004
 
-r [32(2)(b)](#DLM144194), [341(2)(b)](#DLM148282)
+[rr 32(2)(b)](#DLM144194), [341(2)(b)](#DLM148282)
 
-###### (General heading—[Form G 2](#DLM150163))
+###### (General heading—Form G 2)
 
-**To:**
+**To**
 
 An application (*see* the attached copy) has been filed in this Court by \[*full name*\]. The order or orders sought by the applicant are described in the application.
 
@@ -9612,24 +14850,24 @@ If you wish to defend the application or be heard on it, you must, either direct
 
 If you wish to defend the application, you must, within \[*number*\] days after the date on which you received this notice,—
 
-- (a) file a notice of defence in this office of the Court; and
-- (b) serve a copy of the notice of defence on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
+- file a notice of defence in this office of the Court; and
+- serve a copy of the notice of defence on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
 
-You should note that if you do not file and serve a notice of defence within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+\[You should note that if you do not file and serve a notice of defence within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
 
-- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
-- (b) decline to allow you to take part.
+- allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- decline to allow you to take part.
 
 You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence within time.
 
-If you do not file and serve a notice of defence, the case may proceed without further notice to you.
+If you do not file and serve a notice of defence, the case may proceed without further notice to you.\]
 
 ###### \*Request for appearance or request for hearing
 
 This note applies if—
 
-- (a) the application is for an order dissolving the marriage; and
-- (b) the applicant has indicated in the application that the applicant consents to the order being made in his or her absence.
+- the application is for an order dissolving the marriage \[or civil union\]; and
+- the applicant has indicated in the application that the applicant consents to the order being made in his or her absence.
 
 If you do not consent to the order being made in your absence, you may, within \[*number*\] days of receiving this notice, file in this office of the Court a request for an appearance.
 
@@ -9637,20 +14875,20 @@ You may file a request for an appearance instead of, or in addition to, a notice
 
 If you file a request for an appearance, you must serve a copy on the applicant. That copy may be delivered to the address for service given by the applicant.
 
-If there is a change of circumstances after the application is filed and before the order takes effect as a final order, so that you want to appear before the Family Court, you may seek a hearing by filing, in this office of the Court, a request for a hearing in [form FP 20](#DLM152236).
+If there is a change of circumstances after the application is filed and before the order takes effect as a final order, so that you want to appear before the Family Court, you may seek a hearing by filing, in this office of the Court, a request for a hearing in form FP 20.
 
-If you do not file and serve a notice of defence or a request for an appearance or a request for a hearing, an order dissolving the marriage may be made by the Registrar in your absence.
+If you do not file and serve a notice of defence or a request for an appearance or a request for a hearing, an order dissolving the marriage \[or civil union\] may be made by the Registrar in your absence.
 
 ###### Address for service
 
 If you do not wish to defend the application (\*or appear before the Family Court at the hearing of the application) but you do wish to know what is happening, you must—
 
-- (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
-- (b) serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
+- file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
 
 |  |
 | --- |
-| \*Include only if an order dissolving a marriage or civil union is applied for. |
+| \*Include only if an order dissolving a marriage \[or civil union\] is applied for. |
 
 ###### Copies of orders
 
@@ -9658,682 +14896,2461 @@ You will get a copy of any orders made against you. However, any order will prob
 
 ###### \*Warning
 
-If you are not domiciled in New Zealand, you are warned that a dissolution of marriage granted on the application of your marriage or civil union partner may not be recognised as valid outside New Zealand. The dissolution will be valid for all purposes within New Zealand.
+If you are not domiciled in New Zealand, you are warned that a dissolution of marriage \[or civil union\] granted on the application of your marriage \[or civil union\] partner may not be recognised as valid outside New Zealand. The dissolution will be valid for all purposes within New Zealand.
 
-If you wish to marry or enter into a civil union in a country outside New Zealand, you should take legal advice on whether you are legally free to do so.
+If you wish to marry \[or enter into a civil union\] in a country outside New Zealand, you should take legal advice on whether you are legally free to do so.
 
 |  |
 | --- |
-| \*Include if an order dissolving a marriage or civil union is applied for. |
+| \*Include only if an order dissolving a marriage \[or civil union\] is applied for. |
 
 ###### Advice
 
 If you need help, consult a lawyer in the place where you are immediately. If you intend to employ a lawyer in New Zealand, you should ask about your eligibility for legal aid in this country.
 
-..............................................<br>Registrar
+Date
 
-..............................................<br>Date
+Registrar
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 17: amended, on 3 August 2009, by [rule 15(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167032) of the Family Courts Amendment Rules 2009 (SR 2009/185).
-- Form FP 17 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form FP 17 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting, in the paragraph following the heading “Warning”, the words “or enter into a civil union” for the word “again”.
-- The heading was amended, as from 1 July 2005, by rule [37(9)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the expression “Care of Children Act 2004” for the expression “Guardianship Act 1968”.
-- Form FP 17 was amended, as from 1 July 2005, by rule [37(9)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the expression “Care of Children Act 2004” for the expression “Guardianship Act 1968” in the section headed “Jurisdiction of Court”.
+- Form FP 17 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 17 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting, in the paragraph following the heading “Warning”, the words “or enter into a civil union” for the word “again”.
+- The heading was amended, as from 1 July 2005, by [rule 37(9)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the expression “Care of Children Act 2004” for the expression “Guardianship Act 1968”.
+- Form FP 17 was amended, as from 1 July 2005, by [rule 37(9)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the expression “Care of Children Act 2004” for the expression “Guardianship Act 1968” in the section headed “Jurisdiction of Court”.
 
 </details>
 
-<a id="DLM152227"></a>
+<a id="DLM2512617"></a>
 
 ### FP 18 Affidavit of financial means and their sources
 
-r [344(1)(a)](#DLM148287)
+[r 344(1)(a)](#DLM148287)
 
-###### Section [188(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42209), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 188(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42209), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_448_v2.jpg)
+###### (Front page—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_449_v3.jpg)
+I, \[*full name*\], of \[*address*\], \[*occupation*\], swear (*or* affirm) that my financial means and their sources are as set out below.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_450_v1.jpg)
+- (1) My income for the 52 weeks immediately preceding the date of this \[*affidavit*\] was as follows: \[*use Nil if applicable*\]
+
+  |  |  |  |
+  | --- | --- | --- |
+  | *Item* | *Particulars* | $ |
+  | (a) | salary, wages, or other personal earnings from \[*state employer*\]: |  |
+  | (b) | gross income from business: |  |
+  | (c) | amount received from boarders (including children over 16 years of age): |  |
+  | (d) | rents from property (including rooms let): |  |
+  | (e) | compensation or damages received: |  |
+  | (f) | superannuation, pension, or benefit (including any from overseas): |  |
+  | (g) | dividends and interest: |  |
+  | (h) | all other sources of income \[*specify*\]: |  |
+  |  | Total income in the 52 weeks: |  |
+
+- (2) My assets (both in New Zealand and elsewhere) are as follows:
+
+  |  |  |  |
+  | --- | --- | --- |
+  | *Item* | *Particulars* | $ |
+  | (a) | land and buildings \[*state address and capital value*\]: |  |
+  | (b) | money in bank accounts \[*specify banks*\]: |  |
+  | (c) | money not in bank or invested: |  |
+  | (d) | money lent or in hands of any person \[*name and address*\]: |  |
+  | (e) | government stock, shares, debentures, or bonds \[*state details*\]: |  |
+  | (f) | plant and machinery \[*state details*\]: |  |
+  | (g) | livestock \[*state details*\]: |  |
+  | (h) | interest in business, stock in trade, or venture of any kind \[*state details*\]: |  |
+  | (i) | motor vehicles \[*state details*\]: |  |
+  | (j) | any other property or assets not specified above, including interest in any estate \[*state details*\]: |  |
+  |  | Total assets: |  |
+
+- (3) The property specified in items \[*specify*\] of clause 2 of this \[*affidavit*\] is mortgaged, or otherwise secured to \[*full name*\], of \[*address*\], for the sum of $.
+- (4) My expenses for the 52 weeks specified in clause 1 of this \[*affidavit*\] were as follows:
+
+  |  |  |  |
+  | --- | --- | --- |
+  | *Item* | *Particulars* | $ |
+  | (a) | income tax: |  |
+  | (b) | insurance and superannuation: |  |
+  | (c) | medical and hospital benefits: |  |
+  | (d) | rent: |  |
+  | (e) | rates: |  |
+  | (f) | mortgage payments: |  |
+  | (g) | repairs on home: |  |
+  | (h) | food and household supplies: |  |
+  | (i) | electricity, gas, and fuel: |  |
+  | (j) | telephone: |  |
+  | (k) | laundry and cleaning: |  |
+  | (l) | clothing: |  |
+  | (m) | child maintenance, care, and education: |  |
+  | (n) | maintenance for former spouse or \[ \] partner: |  |
+  | (o) | entertainment: |  |
+  | (p) | fares: |  |
+  | (q) | car maintenance, running, and registration: |  |
+  | (r) | hire purchase payments: |  |
+  | (s) | other expenses \[*specify*\]: |  |
+  |  | Total expenses in the 52 weeks: |  |
+
+- (5) Separate income for the 52 weeks of members of household whose expenses are included:
+  - (a) \[*list full names, ages, and relationship of all members of household*\]:
+  - (b) \[*list details of separate income of any member of household*\].
+
+Signature of deponent
+
+**Sworn** (*or* **Affirmed**) at \[*place, date*\], before me:
+
+Registrar (*or* Justice of the Peace *or* Solicitor of the High Court)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1, 3 and 4 were amended, as from 1 July 2004, by rule [8(2)](../2004/165-family-courts-amendment-rules-2004.md#DLM264707) Family Court Amendment Rules 2004 (SR 2004/165) by substituting the word “affidavit” for the word “declaration”.
-- Form FP 18 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the words “former de facto”.
+- Clauses 1, 3 and 4 were amended, as from 1 July 2004, by [rule 8(2)](../2004/165-family-courts-amendment-rules-2004.md#DLM264707) Family Court Amendment Rules 2004 (SR 2004/165) by substituting the word “affidavit” for the word “declaration”.
+- Form FP 18 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the words “former de facto”.
 
 </details>
 
-<a id="DLM152233"></a>
+<a id="DLM2512618"></a>
 
 ### FP 19 Request for appearance
 
-r [346](#DLM148289)
+[r 346](#DLM148289)
 
-###### Section [38(2)(c)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 38(2)(c)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_451_v2.jpg)
+###### (Front page—Form G 1)
+
+To the Registrar
+
+Family Court at \[*place*\]
+
+I, \[*full name*\], am the respondent to the application for an order dissolving a marriage \[or civil union\] made by \[*name of applicant*\] on \[*date*\].
+
+I request an appearance when the application is heard by a Family Court.
+
+Date
+
+Signature of respondent
 
 <details><summary>Amendment history</summary>
 
-- Form FP 19 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 19 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 
 </details>
 
-<a id="DLM152236"></a>
+<a id="DLM2512619"></a>
 
 ### FP 20 Request for hearing
 
-r [347](#DLM148292), [356(1)](#DLM149116)
+[rr 347](#DLM148292), [356(1)](#DLM149116)
 
-###### Section [38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_452_v2.jpg)
+###### (Front page—Form G 1)
+
+To the Registrar
+
+Family Court at \[*place*\]
+
+- (1) I, \[*full name*\], am a party to a marriage \[or civil union\] in relation to which an application for an order dissolving a marriage \[or civil union\] was filed on \[*date*\]. The order has not been made.
+
+**or**
+
+- (1) I, \[*full name*\], am a party to a marriage \[or civil union\] that was dissolved by an order made by the Registrar on \[*date*\]. The order will take effect on \[*date*\].
+- (2) I request a hearing.
+- (3) This request is made on the ground that there has been the following change of circumstances since the time of the filing of the application for the order: \[*set out sufficient information to inform the Court of the facts relied on in support of the request*\].
+- (4) I estimate that the duration of the hearing will be \[*specify period*\] because \[*set out all available information affecting the estimated length of the hearing*\].
+
+Date
+
+Signature of party
+
+###### Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 20 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 20 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 
 </details>
 
-<a id="DLM152239"></a>
+<a id="DLM2512620"></a>
 
 ### FP 21 Notice of registration of order from commonwealth or designated country
 
-r [364(1)](#DLM149140)
+[r 364(1)](#DLM149140)
 
-###### Section [136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_453_v2.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM152241"></a>
+**To**
+
+I have today registered in this Court an order for maintenance made between the above-named parties at \[*place*\] on \[*date*\]. The order provides for the payment of maintenance by you in the following terms: \[*set out the terms of the order*\].
+
+Now that this order has been registered in New Zealand, it will be treated like a maintenance order made by a Court here. According to a certificate given by (full name) and filed in the Court, you owe, under the order, the sum of \[*specify*\] up to \[*specify*\].
+
+Unless you are notified to the contrary by the Commissioner of Inland Revenue, all payments under the order must be paid to the Commissioner of Inland Revenue in accordance with the Child Support Act 1991. It is the Commissioner's duty to enforce the order.
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office or an office of the \[Ministry of Social Development\] immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512621"></a>
 
 ### FP 22 Provisional order for confirmation overseas
 
-r [368(1)](#DLM149144)
+[r 368(1)](#DLM149144)
 
-###### Section [147](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 147](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_454_v3.jpg)
+###### (General heading—Form G 2)
+
+On application made to it for the making against the respondent of—
+
+- a maintenance order in respect of a spouse \[or civil union partner\] or a former spouse \[*or* civil union partner\],—
+- a provisional maintenance order in respect of a child,—
+
+this Court makes a provisional maintenance order (*or* provisional maintenance orders) against the respondent.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+By this provisional maintenance order (*or* these provisional maintenance orders), this Court orders that the respondent—
+
+- pay towards the future maintenance of the applicant the sum of $\[*specify*\] per \[*specify*\] until \[*specify period*\] (*or* during the joint lives of \[*full name*\] and \[*full name*\] \[*or as the case may be*\]):
+- pay towards the future maintenance of \[*full name*\], a child born on \[*date of birth*\], the sum of $\[*specify*\] per \[*specify*\] until the child reaches the age of 16 years \[*or as the Court otherwise directs*\].
+
+This order is (*or* These orders are) provisional only and have no effect unless and until confirmed by a competent Court in a place outside New Zealand.
+
+Date
+
+Registrar
+
+###### Note
+
+###### Accompanying documents
+
+When transmitted by the \[*Secretary for Justice*\] to the country in which the respondent resides, this order must be accompanied by the documents specified in section 147(6) of the Family Proceedings Act 1980. The statement of the grounds on which the making of the order might have been opposed may be in the form of a certificate signed by the Judge hearing the application.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 22 was amended, as from 1 July 2004, by rule [8(3)](../2004/165-family-courts-amendment-rules-2004.md#DLM264707) Family Court Amendment Rules 2004 (SR 2004/165) by substituting the words “Secretary for Justice” for the words “\[chief executive of the Department for Courts\]”.
-- Form FP 22 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union partner” after the word “spouse” in both places where it appears.
+- Form FP 22 was amended, as from 1 July 2004, by [rule 8(3)](../2004/165-family-courts-amendment-rules-2004.md#DLM264707) Family Court Amendment Rules 2004 (SR 2004/165) by substituting the words “Secretary for Justice” for the words “\[chief executive of the Department for Courts\]”.
+- Form FP 22 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union partner” after the word “spouse” in both places where it appears.
 
 </details>
 
-<a id="DLM152245"></a>
+<a id="DLM2512622"></a>
 
 ### FP 23 Summons for hearing of proceedings for confirmation of overseas maintenance order
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [138(3)(a)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) (or Section [139(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425)), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 138(3)(a)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) (or [Section 139(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425)), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_455_v1.jpg)
+###### (General heading—Form G 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_456_v2.jpg)
+**To**
 
-<a id="DLM152248"></a>
+On the application of \[*full name*\], a provisional order was made against you in the \[*specify court*\] Court at \[*place*\] on \[*date*\] under \[*state the Act or other authority of the country where the order was made*\].
+
+The provisional order provides \[*set out the relevant terms of the provisional order*\]. Proceedings for the confirmation of the provisional order are now to be heard in New Zealand in Court. In connection with those proceedings, this Court has received, in relation to the provisional order, the following documents:
+
+- a certified copy of that order:
+- the depositions of the witnesses:
+- a statement of the grounds on which the order might have been opposed \[*delete if the provisional order, being an order to which section 139 or section 139A of the Family Proceedings Act 1980 applies, affects a New Zealand maintenance order or a New Zealand maintenance agreement*\].
+
+Copies of these documents may be obtained from this office of this Court.
+
+**You are summoned** to appear at \[*time*\] on \[*date*\] in the District Court at \[*place*\] to show reasons why the provisional order (or orders) should not be confirmed.
+
+At the hearing, it will be open to you to raise any defence that you might have raised in the original proceedings had you been present but no other defence (except \[*if the provisional order is made in or consequent on an affiliation order*\] the defence—
+
+- that you are not the father of the child; and
+- that the proceedings in which the affiliation order was made were not brought to your notice (either by the service of a summons on you or by any other method permitted by the law of the country in which the affiliation order was made)).
+
+If you do not appear at the hearing, or if on appearing you do not satisfy the Court that the order ought not to be confirmed, the Court may confirm the order either with or without modifications.
+
+\*If the Court confirms the order, it may also, if it is satisfied that you are of sufficient ability, order you to pay a sum for maintenance between the date of the making of the order and its confirmation.
+
+|  |
+| --- |
+| \*Include only if section 138(1)(a) of the Family Proceedings Act 1980 applies. |
+
+\*If the Court confirms the order, it will become a maintenance order for the purposes of the Family Proceedings Act 1980 and may be enforced in New Zealand under the Child Support Act 1991.
+
+|  |
+| --- |
+| \*Include only if section 138(1)(a) of the Family Proceedings Act 1980 applies. |
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512623"></a>
 
 ### FP 24 Warrant to arrest respondent for hearing of proceedings for confirmation of maintenance order
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [138(3)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 138(3)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_457_v1.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM152250"></a>
+**To** every constable
+
+On the application of \[*full name*\], a provisional order was made against the respondent in the \[*specify court*\] Court at \[*place*\] on \[*date*\] under \[*state the Act or other authority of the country where the order was made*\].
+
+The provisional order provides \[*set out the terms of the provisional order*\].
+
+A certified copy of that order, together with the other necessary documents, has now been sent to this Court for the hearing of proceedings for the confirmation of the order.
+
+I am satisfied that the address of the respondent is unknown (*or* a summons has been issued for the attendance of the respondent at this Court, but has not been served because the respondent cannot be found).
+
+I direct you to arrest the respondent and bring the respondent before a Court as soon as possible.
+
+Date
+
+Judge (*or* Registrar)
+
+<a id="DLM2512624"></a>
 
 ### FP 25 Summons for hearing of overseas maintenance application
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [145J(1)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41492), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 145J(1)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41492), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_458_v1.jpg)
+###### (General heading—Form G 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_459_v1.jpg)
+**To**
 
-<a id="DLM152253"></a>
+An application by \[*full name*\] of \[*address*\] for an order against you has been received by this Court.
+
+The applicant seeks \[*set out the terms of the order(s) sought*\].
+
+Copies of the application and of the accompanying documents sent by the applicant are attached to this summons.
+
+**You are summoned** to appear at \[*time*\] on \[*date*\] in the District Court at \[*place*\] for the hearing of the application.
+
+###### Notice of defence
+
+If you wish to defend the application, you must, within 21 days after the date on which you receive this notice, file a notice of defence in this office of the Court. If you do not file and serve a notice of defence, the case may proceed without further notice to you.
+
+###### Address for service
+
+If you do not wish to defend the application but you do wish to know what is happening, you must file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you.
+
+###### Assistance
+
+A lawyer will prepare a notice of defence for you. If you want a lawyer but think you cannot afford one, contact an office of the Family Court immediately. You may also see a specimen form of the notice of defence at any office of the Family Court.
+
+###### Liability as a witness
+
+Even if you take no action, the Court may summon you as a witness to help it deal with the application.
+
+###### Copies of orders
+
+You will get a copy of any orders made against you. However, any order will probably be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
+
+###### Enforcement
+
+If the Court makes an order, the order will be enforced under the Child Support Act 1991.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+Date
+
+Registrar
+
+<a id="DLM2512625"></a>
 
 ### FP 26 Warrant to arrest respondent for hearing of application for maintenance made by applicant residing overseas
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [145J(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41492), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 145J(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41492), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_460_v2.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM152255"></a>
+**To** every constable
+
+An application by \[*full name*\] of \[*address*\] for an order has been received by this Court.
+
+The applicant seeks \[*set out the terms of the order(s) sought*\].
+
+The application, together with the other necessary documents, has now been sent to the Court to be dealt with.
+
+I am satisfied that the address of the respondent is unknown (*or* a summons has been issued for the attendance of the respondent at this Court, but has not been served because the respondent cannot be found).
+
+I direct you to arrest the respondent and bring the respondent before a Court as soon as possible.
+
+Date
+
+Judge
+
+<a id="DLM2512626"></a>
 
 ### FP 27 Order confirming provisional order for maintenance
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [138](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) (or Section [139](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425) or Section [139A](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41429)), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 138](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) (or [Section 139](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425) or [Section 139A](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41429)), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_461_v2.jpg)
+###### (General heading—Form G 2)
+
+On \[*date*\], a provisional order was made by the \[*specify court*\] Court at \[*place and country*\] under \[*set out the Act or other authority*\].
+
+The provisional order provides \[*set out the relevant terms of the provisional order*\].
+
+A summons was duly served on the respondent to appear on \[*date*\] at the District Court at \[*place*\] (*or* The respondent was arrested and brought before the District Court at \[*place*\]) to show reasons why the provisional order should not be confirmed.
+
+On appearing, the respondent failed to satisfy the Court that the order should not be confirmed (*or* did not appear).
+
+This Court orders that the order be confirmed without modification (*or* with the following modifications: \[*specify*\]).
+
+\*Unless you are notified to the contrary by the Commissioner of Inland Revenue, all payments under the order must be paid to the Commissioner of Inland Revenue in accordance with the Child Support Act 1991. It is the Commissioner's duty to enforce the order.
+
+\*The first payment must be made on \[*date*\].
+
+|  |  |
+| --- | --- |
+| \*Delete— |  |
+| (a) | if the order does not require payments, as in the case of the cancellation or suspension of a maintenance order; or |
+| (b) | if the person ordered to pay maintenance under the order is outside New Zealand |
+
+Date
+
+Registrar
+
+###### Note
+
+###### Copies of order
+
+Copies of this order must be forwarded to—
+
+- the Head Office, \[*Ministry of Justice*\]; and
+- the Court making the provisional order; and
+- if the order was made under section 138 of the Family Proceedings Act 1980, the Commissioner of Inland Revenue.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 27 was amended, as from 1 July 2004, by rule [8(4)](../2004/165-family-courts-amendment-rules-2004.md#DLM264707) Family Court Amendment Rules 2004 (SR 2004/165) by substituting the words “Ministry for Justice” for the words “Department for Courts”.
+- Form FP 27 was amended, as from 1 July 2004, by [rule 8(4)](../2004/165-family-courts-amendment-rules-2004.md#DLM264707) Family Court Amendment Rules 2004 (SR 2004/165) by substituting the words “Ministry for Justice” for the words “Department for Courts”.
 
 </details>
 
-<a id="DLM152258"></a>
+<a id="DLM2512627"></a>
 
 ### FP 28 Maintenance order (child in convention country)
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [145G](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41481), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 145G](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41481), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_462_v1.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM152260"></a>
+On application made to it, the Court orders that the respondent pay, in respect of the maintenance of \[*full name*\], a child born on \[*date*\],—
+
+- the sum of $\[*specify*\] per (specify period) towards the future maintenance of the child until the child reaches the age of \[*specify*\] years \[*or as the Court otherwise directs*\]. The first payment is to be made on \[*date*\]:
+- the sum of $\[*specify*\] towards the future maintenance of the child. The sum is payable \[*specify arrangements for payment and any conditions*\]:
+- the sum of $\[*specify*\] towards the past maintenance of the child. The sum is payable \[*specify arrangements for payment and any conditions*\].
+
+Date
+
+Registrar
+
+###### Note
+
+###### Payments
+
+Unless you are notified to the contrary by the Commissioner of Inland Revenue, all payments under the order must be paid to the Commissioner of Inland Revenue in accordance with the Child Support Act 1991. It is the Commissioner's duty to enforce the order.
+
+<a id="DLM2512628"></a>
 
 ### FP 29 Warrant of commitment on adjournment where respondent remanded in custody or does not immediately enter into bond
 
-r [369(4)](#DLM149145)
+[r 369(4)](#DLM149145)
 
-###### [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_463_v2.jpg)
+###### (General heading—Form G 2)
+
+**To** every constable
+
+**and**
+
+**To** the \[Manager of \[*name of prison*\]\]
+
+The respondent was arrested on a warrant issued under section 138(3)(b) (or section 145J(2)) of the Family Proceedings Act 1980 \[*or as the case may be*\]).
+
+The further hearing of the application between the above-named parties has been adjourned, and the respondent has been remanded in custody for the period of the adjournment (*or* granted bail in terms certified on the back of this warrant) but has not yet entered into a bail bond.
+
+You, the constables, are directed to deliver the respondent to the \[*prison*\] at \[*place*\] and you, the \[*Manager*\], to receive the respondent into your custody and to detain the respondent until \[*date*\], when you are required to bring the respondent to the Family Court at \[*place*\] at \[*time*\] for the further hearing of the application.
+
+Date
+
+Registrar
+
+###### Certificate of consent to bail
+
+I certify that the respondent named in this warrant may be released on bail bond being entered into on the following terms: \[*specify terms*\].
+
+Date
+
+Registrar
 
 <details><summary>Amendment history</summary>
 
-- Form FP 29 was amended, as from 1 July 2005, by rule [37(10)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “Manager of \[*name of prison*\]” for the words “Superintendent of \[*name of penal institution*\]”.
-- Form FP 29 was amended, as from 1 July 2005, by rule [37(10)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the word “prison” for the words “penal institution”.
-- Form FP 29 was amended, as from 1 July 2005, by rule [37(10)(c)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the word “Manager,” for the word “Superintendent,”.
+- Form FP 29 was amended, as from 1 July 2005, by [rule 37(10)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “Manager of \[*name of prison*\]” for the words “Superintendent of \[*name of penal institution*\]”.
+- Form FP 29 was amended, as from 1 July 2005, by [rule 37(10)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the word “prison” for the words “penal institution”.
+- Form FP 29 was amended, as from 1 July 2005, by [rule 37(10)(c)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the word “Manager,” for the word “Superintendent,”.
 
 </details>
 
-<a id="DLM152265"></a>
+<a id="DLM2512629"></a>
 
 ### FP 30 Bail bond
 
-r [369(5)](#DLM149145)
+[r 369(5)](#DLM149145)
 
-###### [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_464_v1.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM152267"></a>
+The respondent was arrested on a warrant issued under section 138(3)(b) (or section 145J(2)) of the Family Proceedings Act 1980 \[*or as the case may be*\]).
+
+The further hearing of the application between the above-named parties has been adjourned, and the Court has directed that the respondent be released on bail during the period of the adjournment.
+
+I, \[*full name*\], bind myself to attend personally at the Family Court at \[*place*\] at \[*time*\] on \[*date*\], which is the date to which the hearing of the application between the parties has been adjourned.
+
+I acknowledge myself bound to forfeit to the Crown the sum of $\[*specify*\] and I (*or* we) \[*full name, address, and occupation of each surety*\] acknowledge myself (*or* ourselves) bound to forfeit to the Crown the sum of $\[*specify*\] (each) if the respondent fails to attend at the time and place to which the hearing has been adjourned.
+
+Respondent
+
+Surety (*or* Sureties)
+
+Taken before me at \[*place*\] on \[*date*\]:
+
+Judge (*or* Registrar
+
+<a id="DLM2512630"></a>
 
 ### FP 31 Warrant of deliverance on execution of bail bond
 
-r [369(6)](#DLM149145)
+[r 369(6)](#DLM149145)
 
-###### [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_465_v2.jpg)
+###### (General heading—Form G 2)
+
+**To** the \[Manager of \[*name of prison*\]\]
+
+The respondent, who was remanded into your custody after the respondent's arrest and on the adjournment of an application between the above-named parties, was granted bail on the following terms: \[*specify terms*\].
+
+The respondent has now entered into a bail bond with (*or* without) surety (*or* sureties) in the required amount(s), and you are now directed, if the respondent is detained on the warrant and no other, to release the respondent immediately.
+
+Date
+
+Judge (*or* Registrar)
 
 <details><summary>Amendment history</summary>
 
-- Form FP 31 was amended, as from 1 July 2005, by rule [37(11)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “Manager of \[*name of prison*\]” for the words “Superintendent of \[*name of penal institution*\]”.
+- Form FP 31 was amended, as from 1 July 2005, by [rule 37(11)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the words “Manager of \[*name of prison*\]” for the words “Superintendent of \[*name of penal institution*\]”.
 
 </details>
 
-<a id="DLM152270"></a>
+<a id="DLM2512631"></a>
 
 ### FP 32 Warrant to enforce role of providing day-to-day care for, or order for contact with, child
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.2_gph.16_v1.jpg)
+Sections 72 and 73, Care of Children Act 2004
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.2_gph.17_v1.jpg)
+###### (General heading—Form G 2)
+
+**To** every constable (*or* social worker) (or \[*full name*\])
+
+I am satisfied on the application of \[*full name*\], of \[*address*\], \[*occupation*\], that he (*or* she)—
+
+- has the role of providing day-to-day care for
+- is entitled under a parenting order or other order specified in section 73(1) of the Care of Children Act 2004 to have direct contact with \[*full name*\], a child aged \[*specify*\] years.
+
+I direct you to take the child (using reasonable force if necessary) and to deliver the child to \[*full name of applicant or of other person or authority to whom child is to be delivered on behalf of applicant*\], and to report to this Court when you have done so.
+
+For the purpose of executing this warrant, you are authorised by section 75(1) of the Care of Children Act 2004 to enter and search any building, aircraft, ship, vehicle, premises, or place, with or without assistance, and by force if necessary.
+
+You are required to have this warrant with you when executing it and to produce it on initial entry and, if requested, at any later time.
+
+You must also comply with any other applicable requirements of section 75(2) of the Care of Children Act 2004.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Judge
+
+###### Notes
+
+###### Arrest of person resisting execution of warrant
+
+Under section 79 of the Care of Children Act 2004, you commit an offence for which you may be sentenced to imprisonment if you knowingly resist or obstruct a person executing this warrant, or knowingly fail or refuse to afford a person of that kind immediate entrance to (all or a part of) any premises. Under section 315(2) of the Crimes Act 1961, a constable (and persons the constable calls to his or her assistance) may arrest and take into custody without a warrant a person whom the constable finds committing, or has good cause to suspect of having committed, an offence punishable by imprisonment.
+
+###### Use of a faxed copy of warrant
+
+If use of a faxed copy of this warrant is authorised by an authority to prevent delay in execution of the warrant, the authority must, under section 76 of the Care of Children Act 2004, write and sign a note on the front of the warrant stating—
+
+- the fact that a faxed copy of the warrant may be used for the purposes of executing the warrant; and
+- the date and time at which the authorisation expires, which must be the close of the third day after the day on which the authorisation is granted.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 32 was substituted, as from 1 July 2005, by rule [35(c)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) Family Courts Amendment Rules 2005 (SR 2005/101).
+- Form FP 32 was substituted, as from 1 July 2005, by [rule 35(c)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
-<a id="DLM152274"></a>
+<a id="DLM2512632"></a>
 
 ### FP 33 Warrant to take child to prevent removal from New Zealand
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.2_gph.18_v1.jpg)
+Sections 77 and 118, Care of Children Act 2004
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.2_gph.19_v1.jpg)
+###### (General heading—Form G 2)
+
+**To** every constable (*or* social worker)
+
+I have reason to believe that \[*full name*\], a child aged \[*specify*\] years, is about to be taken out of New Zealand with intent to, or in circumstances where the taking of the child would be likely to,—
+
+- defeat the claim of \[*full name*\], of \[*address*\], \[*occupation*\], who has applied for (*or* is about to apply for) the role of providing day-to-day care for, or an order for contact with, the child; or
+- prevent an order made in the \[*Court*\] at \[*place*\] on \[*date*\] (or registered under section 81 of the Care of Children Act 2004) about the role of providing day-to-day care for, or about contact with, the child, from being complied with.
+
+The child is said to be in the care of \[*full name*\] of \[*address*\].
+
+(\*There being no High Court Judge or District Court Judge or Family Court Judge available,) I direct you to take the child (using reasonable force if necessary) and place the child in the care of some suitable person pending the order or further order of the Court having jurisdiction in the case.
+
+When you have executed this warrant in accordance with the direction, you must advise this Court immediately of the name and address of the person with whom you have placed the child.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Judge (*or* Registrar (not being a constable))
+
+###### Notes
+
+###### Arrest of person resisting execution of warrant
+
+Under section 79 of the Care of Children Act 2004, you commit an offence for which you may be sentenced to imprisonment if you knowingly resist or obstruct a person executing this warrant, or knowingly fail or refuse to afford a person of that kind immediate entrance to (all or a part of) any premises. Under section 315(2) of the Crimes Act 1961, a constable (and persons the constable calls to his or her assistance) may arrest and take into custody without a warrant a person whom the constable finds committing, or has good cause to suspect of having committed, an offence punishable by imprisonment.
+
+###### Use of a faxed copy of warrant
+
+If use of a faxed copy of this warrant is authorised by an authority to prevent delay in execution of the warrant, the authority must, under section 76 of the Care of Children Act 2004, write and sign a note on the front of the warrant stating—
+
+- the fact that a faxed copy of the warrant may be used for the purposes of executing the warrant; and
+- the date and time at which the authorisation expires, which must be the close of the third day after the day on which the authorisation is granted.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 33 was substituted, as from 1 July 2005, by rule [35(d)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) Family Courts Amendment Rules 2005 (SR 2005/101).
+- Form FP 33 was substituted, as from 1 July 2005, by [rule 35(d)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
-<a id="DLM152278"></a>
+<a id="DLM2512633"></a>
 
 ### FP 34 Separation order
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Part [III](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40242), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Part III](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40242), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_468_v2.jpg)
+###### (General heading—Form G 2)
+
+On application made to it, the Court makes a separation order.
+
+The effect of this order is that, so long as the order remains in force, neither the applicant nor the respondent is under an obligation to cohabit with each other, but, except as provided by the Family Proceedings Act 1980 or any other enactment, the order does not otherwise affect the marriage \[or civil union\] or the status, rights, and obligations of the parties to the marriage \[*or* civil union\].
+
+Date
+
+Registrar
 
 <details><summary>Amendment history</summary>
 
-- Form FP 34 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 34 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 
 </details>
 
-<a id="DLM152281"></a>
+<a id="DLM2512634"></a>
 
 ### FP 35 Maintenance order (spouse or civil union partner, former spouse or civil union partner)
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [69](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40832) (or Section [70](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40835)), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 69](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40832) (or [Section 70](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40835)), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_469_v2.jpg)
+###### (General heading—Form G 2)
+
+On application made to it, the Court orders that the respondent must pay, in respect of the maintenance of the applicant,—
+
+- the sum of $\[*specify*\] per \[*specify*\] towards the future maintenance of the applicant until \[*specify period*\] (*or* during the joint lives of the parties or during the life of the applicant). The first payment must be made on \[*date*\]:
+- the sum of $\[*specify*\] towards the future maintenance of the applicant. The sum is payable \[*specify arrangements for payment, and any conditions*\]:
+- the sum of $\[*specify*\] towards the past maintenance of the applicant. The sum is payable \[*specify arrangements for payment, and any conditions*\].
+
+The Court orders that the respondent pay to the applicant the costs of these proceedings amounting to $\[*specify*\].
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Payments
+
+Unless you are notified to the contrary by the Commissioner of Inland Revenue, all payments under the order must be paid to the Commissioner of Inland Revenue in accordance with the Child Support Act 1991. It is the Commissioner's duty to enforce the order.
+
+###### \*Effect of new marriage \[or civil union\] or de facto relationship
+
+An order for future maintenance ceases to have effect if the party in whose favour it is made marries, or enters into \[a civil union or\] a de facto relationship with, someone other than the party against whom the order is made. See section 70A(2) to (4) of the Family Proceedings Act 1980.
+
+|  |
+| --- |
+| \*Delete if the order makes no provision for future maintenance. |
 
 <details><summary>Amendment history</summary>
 
-- The heading to form FP 35 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse or civil union partner, former spouse or civil union partner” for the words “spouse, former spouse”.
-- Form FP 35 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form FP 35 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting in the last paragraph the words “a civil union or” after the words “or enters into”.
+- The heading to form FP 35 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse or civil union partner, former spouse or civil union partner” for the words “spouse, former spouse”.
+- Form FP 35 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 35 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting in the last paragraph the words “a civil union or” after the words “or enters into”.
 
 </details>
 
-<a id="DLM152286"></a>
+<a id="DLM2512635"></a>
 
 ### FP 35A Application for parenting order
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.3_gph.9_v1.jpg)
+Sections 48 and 49, Care of Children Act 2004
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.3_gph.10_v1.jpg)
+###### (Front page—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.3_gph.11_v1.jpg)
+I/We, \[*full name(s)*\], apply (\*without notice) for a parenting order in respect of the following child(ren):
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.3_gph.12_v1.jpg)
+|  |  |
+| --- | --- |
+| Full name(s) of child(ren) | Date(s) of birth |
+|  |  |
+
+I/We meet the **eligible person** definition in section 47 of the Care of Children Act 2004 (the Act). (*See* Notes at the end of this form for a checklist to determine whether or not you are an eligible person.)
+
+\*The child(ren) is/are the subject of an interim parenting order of \[*date*\] at \[*place*\] in \[*Court*\].
+
+I/We propose that the order provide for me/us to have the role of providing day-to-day care for, and/or contact with, the child(ren) in accordance with the following arrangements: \[*specify arrangements for each child separately*\]
+
+Name of child:  \_\_\_\_
+
+Proposed day-to-day care and contact: \[*specify the proposed times for (each of) you to have the role of providing day-to-day care for, and/or contact with, the child(ren)*\]:  \_\_\_\_
+
+\*Name of child:  \_\_\_\_
+
+Proposed day-to-day care and contact: \[*specify the proposed times for (each of) you to have the role of providing day-to-day care for, and/or contact with, the child(ren)*\]:  \_\_\_\_
+
+###### Statement required by section 49 of the Act
+
+I/We \*do/do not consider that the order should provide for persons other than myself/ourselves to have the role of providing day-to-day care for, and/or contact with, the child(ren):
+
+\*Name of other person(s) and relationship to child(ren) or applicant(s): \_\_\_\_
+
+\*Proposed day-to-day care and contact: \[*specify how you propose that the other person(s) will have the role of providing day-to-day care for, and/or contact with, the child(ren), including proposed times*\]
+
+\_\_\_\_
+
+\*At this stage, I/we do not intend these arrangements to remain in place for more than 12 months.
+
+\*\[*If this application is based on an agreement about arrangements for the day-to-day care for, or contact with, the child(ren), attach a copy of that agreement*.\]
+
+\*\[*If this application is made without notice, set out the reasons why it is made without notice*\]:
+
+\_\_\_\_
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Signature of applicant(s)
+
+To the Registrar
+
+Family Court at \[*place*\]
+
+\***and**
+
+To \[*set out the names and addresses of the persons intended to be served with the application*\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+###### Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Information sheet
+
+A completed information sheet (form G 7) must accompany this application.
+
+###### Further information
+
+If there is not enough space on the form to describe your proposed arrangements, continue your application on a separate piece of paper and attach it to the form.
+
+###### Contact with parent
+
+Section 52 of the Act requires the Court to consider whether and how a parenting order should provide for contact between a child and parent if the order does not give that parent the role of providing day-to-day care for the child.
+
+*Checklist for being an eligible person as defined in section 47 of the Act*
+
+To be an **eligible person** to make this application, either A or B must apply to you.
+
+- (A) You are an **eligible person** because, in relation to the child(ren) named above, you are—
+  - a parent of the child(ren); or
+  - a guardian, but not a parent, of the child(ren); or
+  - a spouse or partner of a parent of the child(ren); or
+  - a member of the child(ren)'s family, whanau, or other culturally recognised family group AND you have been granted leave to apply by the Court; or
+  - not in one of the categories above, but you have been granted leave to apply by the Court.
+  - **or**
+- (B) You are an **eligible person** because—
+- (a) a parent (called **P**) of the child(ren) named above—
+  - has died; or
+  - has been refused contact with the child(ren) by a Court; or
+  - is entitled to have contact with the child(ren), but is making no attempt to have contact.
+
+**and**
+
+- (b) you are—
+  - P's parent; or
+  - P's sibling; or
+  - a sibling of the child(ren).\]
 
 <details><summary>Amendment history</summary>
 
-- Form FP 35A was inserted, as from 1 July 2005, by rule [36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) Family Courts Amendment Rules 2005 (SR 2005/101).
+- Form FP 35A was inserted, as from 1 July 2005, by [rule 36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
-<a id="DLM152292"></a>
+<a id="DLM2512636"></a>
 
 ### FP 36 Parenting order(s)
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.2_gph.20_v1.jpg)
+Sections 40(3), 48, and 55, Care of Children Act 2004
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.2_gph.21_v1.jpg)
+###### (General heading—Form G 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.2_gph.22_v1.jpg)
+On application made to it, the Court orders that—
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.2_gph.23_v2.jpg)
+- the following person(s), during the times stated has (*or* have) the role of providing day-to-day care for \[*full name of child(ren)*\] born on \[*date of birth of child(ren)*\] until the child reaches (*or* children reach) the age of 16 years \[*or until an earlier specified date or event as the case may be*\]:
+  - (i) \[*full name of person*\] \[*times during which person has the role of providing day-to-day care*\]:
+  - (\*(ii) \[*full name of person*\] \[*times during which person has the role of providing day-to-day care*\].
+- While exercising the role of providing day-to-day care for a child, you have exclusive responsibility for the child's day-to-day living arrangements, subject to any conditions stated below and to any Court order. \[*State any conditions imposed under section 48(5), including which party and child(ren) the conditions affect, and any bond imposed, as detailed below in the Bond section of this order.*\]
+- If you are a guardian, unless your role or another guardian's role is modified by a Court order, you must act jointly (eg, consulting whenever practicable with an aim of reaching agreement) when making guardianship decisions for a child.
+- the following person(s) has (*or* have) contact with \[*full name of child(ren)*\] born on \[*date(s) of birth of child(ren)*\] during the following times and in the following ways:
+  - \[*full name of person*\] \[*set out times and nature of contact, eg, face-to-face contact, letters, telephone, email, supervised by a person other than an approved provider*\]:
+  - \[*full name of person*\] \[*set out times and nature of contact, eg, face-to-face contact, letters, telephone, email, supervised by a person other than an approved provider*\]:
+  - \[*full name of person*\] \[*set out times, location, and nature of contact, eg, supervised by an approved provider or person approved by the Court*\].
+
+###### \*Interim order
+
+This order is an interim order.
+
+- (1) \*If the parents are parties to the interim order and each has either the role of providing day-to-day care for, or contact, with the child: This interim order ceases to have effect 1 year after the day on which this order is made, that is, on \[*date and year*\], and you must take all reasonable steps to obtain a final order as soon as practicable.
+- (2) \*If the parents are parties to the interim order and under the order one of them has neither the role of providing day-to-day care for, nor contact with, the child:
+
+  There must be a hearing within 3 months on whether a final order should be substituted for the interim order.
+
+  \*I appoint \[*date within 3 months*\] at \[*time*\] at the Family Court at \[*place*\] for this hearing
+
+  \*(*or*) I will advise you of the date, time, and place of the hearing as soon as practicable.
+
+**or**
+
+- (3) \*If 2 applies and the order was made on an application without notice to you:
+- \*Because this interim order was made without notice to you, you may make an application to the Court to vary or discharge this order.
+- \*If you notify the Court using form FP 36B that you wish to be heard on whether a final order is made, the Registrar must assign a hearing date that is—
+  - (a) as soon as practicable; and
+  - (b) unless there are special circumstances, within 42 days after your notice is received by the Court.
+
+###### \*Monitoring and review
+
+This order is subject to the following monitoring and review requirements:
+
+\[*Include precise details of the effect of the order (for example, of the obligations it creates), any dates or processes by which the order is to be reviewed or monitored, and any requirements for parties to report back to the Court on progress, and how the order can be varied or discharged*\].
+
+See also the information sheet accompanying this order.
+
+###### Variation or discharge of this order
+
+Any person affected by this order or a person acting for a child who is the subject of this order may apply to the Court to vary or discharge this order.
+
+###### Consequences of non-compliance
+
+If you do not comply with this order there are a number of things that may happen, such as requiring you to attend counselling, or enter a bond (see also the information sheet accompanying this order). The Court takes non-compliance very seriously.
+
+\*Because of the history of your case the following actions are likely to be taken in the event of one or other of the parties to the order not complying:
+
+\[*Specify any particular actions (eg, summonses, variation of order, counselling, bond, warrant) that are more likely to be considered because of the parties' previous behaviour in relation to the order*\].
+
+###### \*Bond
+
+This order requires \[*full name of person required to enter into the bond*\] to enter into a bond for the purpose of \[*state purpose of the bond*\].
+
+\[*Full name of person required to enter into the bond*\] is required to deposit the sum of $\[*specify*\] with the Family Court at \[*place*\] by \[*date for payment of bond*\].
+
+The bond may be forfeited to the Crown if \[*full name of person required to enter into the bond*\] does not meet the purpose of the bond or in the following circumstances:
+
+\[*Specify circumstances that may result in forfeiture of the bond.*\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Note
+
+This order may include terms of an agreement between parents or guardians of a child, relating to—
+
+- the role of providing day-to-day care for the child; or
+- contact with the child; or
+- the upbringing of the child; or
+- any combination of (a) to (c).
+
+See section 40 of the Care of Children Act 2004 for the circumstances in which agreement terms may be included.
+
+###### General information to accompany parenting orders (as required by section 55(1)(b) of the Care of Children Act 2004)—
+
+###### Obligations created by a parenting order
+
+This parenting order requires you to conform with its conditions.
+
+If you do not do so, another party may apply to the Court to enforce the order. The Family Court may choose from a variety of tools to remedy the non-compliance. For example, you may be required to pay a bond to ensure you do not contravene the parenting order again, or to meet reasonable costs incurred by another party because of your contravention. The Court might admonish you, or vary the order, for example, by reducing the amount of time you have with the child.
+
+You or another party to the order or a person acting for a child who is the subject of this order may apply to the Court asking for the order to be varied or discharged.
+
+If you and another party or parties to the order are unable to agree about how to exercise guardianship or you are in a dispute arising from one of you contravening, or appearing to contravene, the order, you may request the Court to arrange counselling to assist you in resolving the dispute.
+
+It is also an offence to, without reasonable excuse and with the intention of preventing compliance with a parenting order, contravene a parenting order. The penalty for this offence is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,500.\]
 
 <details><summary>Amendment history</summary>
 
-- Form FP 36 was substituted, as from 1 July 2005, by rule [35(e)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) Family Courts Amendment Rules 2005 (SR 2005/101).
+- Form FP 36 was substituted, as from 1 July 2005, by [rule 35(e)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
-<a id="DLM152298"></a>
+<a id="DLM2512637"></a>
 
-### FP 36A Bond to ensure compliance with parenting order
+### 36A Bond to ensure compliance with parenting order
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.3_gph.13_v1.jpg)
+Section 70, Care of Children Act 2004
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.3_gph.24_v1.jpg)
+###### (General Heading—Form G 2)
+
+The Court orders that \[*full name of person required to pay bond*\] pay a bond as an assurance that he or she will not again contravene the parenting order dated \[*date*\].
+
+\[*Full name of person required to pay bond*\] is required to deposit the sum of $\[*specify*\] with the Family Court at \[*place*\] by \[*date for payment of bond*\] and in the following way (*or* ways) \[*describe method of payment, eg, cheque or cash, etc*\].
+
+This bond may be forfeited to the Crown if \[*full name of person required to pay bond*\] breaches the following conditions of the parenting order:
+
+\[*Specify conditions the breach of which may lead to some or all of the money being forfeited.*\]
+
+After \[*date*\], the deposited bond money will no longer be required, and will be refunded subject to any direction of the Court under section 70(4) of the Act.
+
+Date
+
+Judge
+
+###### Important notes for the person required to pay bond
+
+###### Consequences of contravening parenting order
+
+- (A) If you contravene the parenting order again by breaching the conditions specified above, the Court may direct that some or all of the bond is forfeited to the Crown. The Court will take into account—
+  - (a) the reason the bond was imposed; and
+  - (b) the extent to which the conditions of the bond have been met or breached; and
+  - (c) any explanation given for the breach of the bond conditions; and
+  - (d) all other matters the Court considers relevant.
+- (B) If you have contravened a parenting order the Court may order you to pay all or part of the costs of another party to the parenting order, if the Court is satisfied that—
+  - (a) you contravened the parenting order and had no reasonable excuse for doing so; and
+  - (b) the contravention caused the other party to incur the costs; and
+  - (c) the costs the other party incurred were reasonable in the circumstances.
+
+Any such payment may be required by you or may be forfeited from this bond.
+
+###### Refunds
+
+Any money which is not forfeited by a direction of the Court will be refunded to you on the earlier of the following dates:
+
+- the date on which the parenting order comes to have effect:
+- the date specified above your signature on this bond.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 36A was inserted, as from 1 July 2005, by rule [36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) Family Courts Amendment Rules 2005 (SR 2005/101).
+- Form FP 36A was inserted, as from 1 July 2005, by [rule 36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
-<a id="DLM152502"></a>
+<a id="DLM2512638"></a>
 
 ### FP 36B Notice of intention to appear in relation to interim parenting order or other interim order
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.3_gph.25_v1.jpg)
+Section 57(4), Care of Children Act 2004
+
+###### (General heading—Form G 2)
+
+I, \[*full name*\], of \[*address*\], \[*occupation*\], state that—
+
+- I am a party to an interim parenting order made on \[*date*\], without notice to me, on the application of another party; and
+- under that interim order, I have neither the role of providing day-to-day care for, nor contact with, the child(ren) named in that order.
+
+I give notice that I wish to be heard on whether a final order should be substituted for that interim order.
+
+###### Affidavit in support
+
+\[Note: *You must file an affidavit containing sufficient particulars to indicate the reasons for giving notice, and sufficient information to inform the Court of the facts relied on in support of the application.*\]
+
+I rely on the content of the affidavit dated \[date\] filed in support of this notice.
+
+Date
+
+Signature
+
+This notice is filed by \[*full name*\], whose address for service is \[*address*\].
+
+###### Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing.
+
+Date
+
+Registrar
 
 <details><summary>Amendment history</summary>
 
-- Form FP 36B was inserted, as from 1 July 2005, by rule [36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) Family Courts Amendment Rules 2005 (SR 2005/101).
+- Form FP 36B was inserted, as from 1 July 2005, by [rule 36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
-<a id="DLM152505"></a>
+<a id="DLM2512639"></a>
 
 ### FP 37 Paternity order (and maintenance order)
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [51](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40448) and [78 to 81](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40865), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 51](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40448) and [78 to 81](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40865), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_471_v1.jpg)
+###### (General heading—Form G 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_472_v2.jpg)
+On application made to it, the Court, by this order, declares the respondent to be the father of a child called \[*full name*\] born on \[*date of birth of child*\] (*or* a child expected to be born on \[*expected date of birth of child*\]).
+
+The Court orders that—
+
+- (\*(a) the respondent must pay to the applicant in respect of expenses reasonably incurred by reason of her pregnancy and the birth of the child, and towards her support during and after pregnancy, the sum of $\[*specify*\] (in the following manner: \[*specify*\]).
+- (\*(b) the respondent must pay to the applicant the sum of $\[*specify*\] in respect of the funeral expenses of the child (in the following manner: \[*specify*\]).
+- (\*(c) the respondent must pay towards the future maintenance of the applicant the sum of $\[*specify*\] per \[*specify*\] until \[*date*\], and the first payment must be made on \[*date*\] (*or* the sum of $\[*specify*\]).
+- (\*(d) the respondent must pay towards the past maintenance of the applicant the sum of $\[*specify*\].
+- (\*(e) the respondent must pay to the applicant the costs of these proceedings amounting to $\[*specify*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Payments
+
+Unless you are notified to the contrary by the Commissioner of Inland Revenue, all payments under the order must be paid to the Commissioner of Inland Revenue in accordance with the Child Support Act 1991. It is the Commissioner's duty to enforce the order.
+
+###### \*Effect of applicant marrying or entering \[a civil union or a\] de facto relationship
+
+To the extent that this order relates to the maintenance of the applicant and has not expired earlier, it ceases to have effect if, after it is made, the applicant marries or enters into a de facto relationship. *See* section 81(3) of the Family Proceedings Act 1980.
+
+|  |
+| --- |
+| \*Delete if this order makes no provision for the maintenance of the applicant. |
 
 <details><summary>Amendment history</summary>
 
-- Form FP 37 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting in the heading above the last paragraph the words “*a civil union or a*” after the word “*entering*”.
-- Form FP 37 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting in the heading above the last paragraph the words “a civil union or” after the words “or enters into”.
+- Form FP 37 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting in the heading above the last paragraph the words “*a civil union or a*” after the word “*entering*”.
+- Form FP 37 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting in the heading above the last paragraph the words “a civil union or” after the words “or enters into”.
 
 </details>
 
-<a id="DLM152510"></a>
+<a id="DLM2512640"></a>
 
 ### FP 38 Order dissolving marriage or civil union
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [39](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40403), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 39](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40403), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_473_v2.jpg)
+###### (General heading—Form G 2)
+
+The Family Court (*or* The Registrar of the Family Court), by this order, dissolves the marriage \[*or* civil union\] that took place on \[*date*\] at \[*church, registry office, or other place at which the marriage* \[*or civil union*\] *took place*\] in \[*name of city or town, etc*\] between the applicant and the respondent (*or* the joint applicants).
+
+Registrar
+
+Date order made
+
+Date order sealed
 
 <details><summary>Amendment history</summary>
 
-- Form FP 38 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 38 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 
 </details>
 
-<a id="DLM152513"></a>
+<a id="DLM2512641"></a>
 
 ### FP 39 Order declaring that other party to marriage or civil union is presumed to be dead and that marriage or civil union is dissolved
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [34](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40287), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 34](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40287), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_474_v2.jpg)
+###### (General heading—Form G 2)
+
+On application made to it, the Court, by this order, declares that the respondent is presumed to be dead and that the marriage \[*or* civil union\] that took place on \[*date*\] at \[*church, registry office, or other place at which the marriage* \[*or* civil union\] *took place*\] in \[*name of city or town, etc*\] between the applicant and the respondent is dissolved.
+
+Date
+
+Registrar
 
 <details><summary>Amendment history</summary>
 
-- Form FP 39 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 39 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 
 </details>
 
-<a id="DLM152516"></a>
+<a id="DLM2512642"></a>
 
 ### FP 40 Order declaring marriage or civil union to be void
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-###### Section [30](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40273) and [31](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40275), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
+[Section 30](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40273) and [31](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40275), [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_475_v2.jpg)
+###### (General heading—Form G 2)
+
+On application made to it, the Court, by this order, declares that the purported marriage \[*or* civil union\] that took place between the applicant and the respondent on \[*date*\] at \[*church, registry office, or other place at which the marriage* \[*or civil union*\] *took place*\] in \[*name of city or town, etc*\] to be void *ab initio* on the ground that \[*specify*\]
+
+Date
+
+Registrar
 
 <details><summary>Amendment history</summary>
 
-- Form FP 40 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form FP 40 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 
 </details>
 
-<a id="DLM152519"></a>
+<a id="DLM2512643"></a>
 
 ### FP 41 Application without notice for issue of warrant for arrest of respondent
 
-r [373(2)](#DLM149150)
+[r 373(2)](#DLM149150)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_476_v1.jpg)
+Section 259, Child Support Act 1991, Section 134, Family Proceedings Act 1980
 
-<a id="DLM152521"></a>
+###### (Front page—Form G 1)
+
+I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm**) that—
+
+- (1) a maintenance order was made on \[*date*\] against the respondent (and subsequently varied) in the following terms: \[*set out the terms of the maintenance order together with any variations and date(s)*\].
+
+**or**
+
+- (1) a maintenance agreement between me and the respondent in the following terms (and subsequently varied) was registered on \[*date*\]: \[*set out the terms of agreement together with any registered variations and the date(s) of registration*\].
+- (2) I have reasonable cause to believe that the respondent is about to leave New Zealand with intent to avoid payment of maintenance in that \[*set out facts supporting the application, including the present whereabouts of the respondent, if known*\].
+
+I apply for the issue of a warrant for the arrest of the respondent.
+
+Signature of applicant
+
+**Sworn** (*or* **Affirmed**) before me at \[*place*\], \[*date*\].
+
+Judge (*or* Solicitor *or* Registrar (not being a constable))
+
+**To** the Registrar
+
+District Court at \[*place*\]
+
+This application is filed by \[*name*\], whose address for service is \[*address*\].
+
+<a id="DLM2512644"></a>
 
 ### FP 42 Request for issue of warrant of distress
 
-r [374](#DLM149151)
+[r 374](#DLM149151)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_477_v1.jpg)
+Section 259, Child Support Act 1991, Section 103, Family Proceedings Act 1980
 
-<a id="DLM152523"></a>
+###### (Front page—Form G 1)
+
+**To** the Registrar
+
+District Court at \[*place*\]
+
+I, \[*full name*\], of \[*address*\], the Maintenance Officer at \[*place*\] \[*or as the case may be*\], request the issue of a warrant of distress under section 103 of the Family Proceedings Act 1980 against the respondent.
+
+\[*Set out details of the maintenance order (or maintenance agreement) and any variations*.\]
+
+I certify—
+
+- that payments under the order (*or* agreement) are in arrears and unpaid for not less than 14 days; and
+- that there is now due and owing under the order (*or* agreement) the sum of $\[*specify*\] up to \[*date*\].
+
+Date
+
+Signature
+
+<a id="DLM2512645"></a>
 
 ### FP 43 Warrant of distress
 
-r [374](#DLM149151)
+Section 259, Child Support Act 1991, Section 103, Family Proceedings Act 1980
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_478_v1.jpg)
+###### (General heading—Form G 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_479_v1.jpg)
+**To** every bailiff and constable
 
-<a id="DLM152526"></a>
+Under a maintenance order (*or* maintenance agreement) dated \[*date*\], payments due by the respondent are, at the time of the issue of this warrant, in arrears and unpaid for not less than 14 days.
+
+I direct you to immediately levy or cause to be levied the sum of $\[*specify*\], and the costs of the execution of this warrant, by seizure and sale of any of the respondent's goods and chattels, except the respondent's necessary tools of trade, to a value not exceeding $500 and the respondent's necessary household furniture and effects, including the wearing apparel of the respondent and any members of the respondent's family, to a value not exceeding $2,000.
+
+Under that direction, you are also authorised to seize and take away, and deliver to the Registrar of this Court, any money, bank notes, bills of exchange, promissory notes, bonds, specialities, or other securities for money belonging to the respondent.
+
+You are directed to pay what you levy to the Registrar of this Court (*or* to the Registrar of the Court at \[*place*\]) and to make return of what you do by virtue of this warrant immediately on its execution.
+
+If insufficient goods or money can be found or if the respondent cannot be found, you are required to report back to this Court and to state what your inquiries have shown.
+
+Date
+
+Judge
+
+###### Notes
+
+###### Sale by auction
+
+Goods seized in execution under this warrant may be sold by public auction unless a Court otherwise orders.
+
+###### Restriction on sale
+
+No goods seized in execution under this warrant may be sold until the expiration of a period of at least 5 days next following the day on which the goods were seized unless—
+
+- the goods are of a perishable nature; or
+- the person whose goods have been seized so requests in writing.
+
+###### Power of entry
+
+For the purpose of executing this warrant, you may, at any time, enter on any premises, by force if necessary, if you have reasonable cause to believe that the property in respect of which it is issued is on those premises. If any person in actual occupation of the premises requires you to produce evidence of your authority, you must produce this warrant before entering on the premises.
+
+###### Endorsements
+
+A request was made to the Court for the issue of this warrant at \[*specify minutes*\] minutes past the hour of \[*specify hour*\] on \[*date*\] by \[*full name*\].
+
+Registrar
+
+This warrant was received by me on \[*date*\] at \[*time*\].
+
+Bailiff (*or* Constable)
+
+\[*Form 74 in the District Courts Rules 1992 must be endorsed on this form if necessary*.\]
+
+<a id="DLM2512646"></a>
 
 ### FP 44 Summons to attend examination as to means and default
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_480_v2.jpg)
+Section 259, Child Support Act 1991, Section 124(1), Family Proceedings Act 1980
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_481_v1.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM152529"></a>
+**To**
+
+\*A maintenance order was made against you on \[*date*\].
+
+\*The terms of the order are \[*set out the terms of the maintenance order*\].
+
+\*A maintenance agreement between \[*full name*\] and you was registered on \[*date*\]. The terms of the agreement are \[*set out terms of the agreement*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+The amount of $\[*specify*\] was in arrears and unpaid under the order (*or* agreement) on \[*date*\].
+
+**You are summoned** to appear at \[*time*\] on \[*date*\] at the District Court at \[*place*\] to be examined orally as to your means and as to the reasons for your failure to pay the maintenance in arrears. If you pay the above amount before the above date you need not appear for examination.
+
+You must bring to the hearing any books, papers, and documents relating to your debts and to your failure to pay.
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Representation by a lawyer
+
+You may be represented at the examination by a lawyer if you wish.
+
+###### Failure to appear
+
+If you fail to appear in answer to this summons, a warrant may be issued for your arrest.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512647"></a>
 
 ### FP 45 Warrant to arrest respondent for examination as to means and default
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_482_v1.jpg)
+Section 259, Child Support Act 1991, Section 124(4), Family Proceedings Act 1980
 
-<a id="DLM152531"></a>
+###### (General heading—Form G 2)
+
+**To** every constable
+
+A summons was issued requiring the respondent to appear on \[*date*\] at the District Court at \[*place*\] to be examined as to the respondent's means and as to the reasons for the respondent's failure to pay maintenance under a maintenance order (*or* agreement).
+
+\*The examination was adjourned to \[*place*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+The summons could not be served (*or* The respondent did not appear).
+
+I direct you to arrest the respondent and bring the respondent before the Court as soon as possible.
+
+If you believe the respondent cannot be brought before the Court within 72 hours after the arrest of the respondent, you need not execute the warrant immediately.
+
+Date
+
+Registrar
+
+<a id="DLM2512648"></a>
 
 ### FP 46 Summons to witness to attend examination
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_483_v1.jpg)
+Section 259, Child Support Act 1991, Section 126(1), Family Proceedings Act 1980
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_484_v1.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM152534"></a>
+**To**
+
+\[*Full name*\] has been summoned to appear to be examined orally as to his (*or* her) means and as to his (*or* her) reasons for failure to pay maintenance under a maintenance order (*or* agreement).
+
+I believe—
+
+\*that you have possession of books, papers, or documents relating to the affairs or property of the respondent.
+
+\*that you are capable of giving information concerning the respondent's income from any sources or concerning the respondent's expenditure.
+
+**You are summoned** to appear as a witness at the examination at \[*time*\] on \[*date*\] at the District Court at \[*place*\].
+
+\*You are required to bring with you and produce \[*set out details of the books, papers, or documents*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+###### Notes
+
+###### Travelling expenses
+
+If you are required to travel more than 20 kilometres to attend the examination, you are entitled to a sum for expenses.
+
+###### Failure to appear
+
+If you fail to appear in answer to this summons, a warrant may be issued for your arrest.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+<a id="DLM2512649"></a>
 
 ### FP 47 Warrant to arrest witness for attendance at examination of respondent
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_485_v1.jpg)
+Section 259, Child Support Act 1991, Section 126(4), Family Proceedings Act 1980
 
-<a id="DLM152536"></a>
+###### (General heading—Form G 2)
+
+**To** every constable
+
+\[*Full name*\], of \[*address*\], \[*occupation*\], was summoned to appear on \[*date*\] at \[*place*\] as a witness at an examination as to the means of the respondent and as to the reasons for the respondent's failure to pay maintenance under a maintenance order (*or* agreement).
+
+The witness failed to appear.
+
+I am satisfied—
+
+- that the summons was duly served on the witness; and
+- that the witness was not required to travel more than 20 kilometres to attend the examination (or that expenses in accordance with the prescribed scale were tendered to the witness).
+
+I direct you to arrest the witness, \[*full name*\], and bring him (*or* her) before the Court as soon as possible.
+
+If you believe that the witness cannot be brought before the Court within 72 hours after the arrest of the witness, you need not execute the warrant immediately.
+
+Date
+
+Registrar
+
+<a id="DLM2512650"></a>
 
 ### FP 48 Warrant to arrest respondent for attendance at contempt proceedings
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_486_v1.jpg)
+Section 259, Child Support Act 1991, Section 130(5), Family Proceedings Act 1980
 
-<a id="DLM152538"></a>
+###### (General heading—Form G 2)
+
+**To** every constable
+
+It is alleged that the respondent has wilfully disobeyed a maintenance order (*or* agreement). As a result, an application has been made under section 130(2) of the Family Proceedings Act 1980.
+
+The application (with its supporting affidavit) was served on the respondent but the respondent did not attend the hearing of the application on \[*date*\] at \[*place*\].
+
+**or**
+
+The application (with its supporting affidavit) could not be served on the respondent.
+
+I direct you to arrest the respondent and bring the respondent before the Court as soon as possible.
+
+If you believe that the respondent cannot be brought before the Court within 72 hours after the respondent's arrest, you need not execute the warrant immediately.
+
+Date
+
+Registrar
+
+<a id="DLM2512651"></a>
 
 ### FP 49 Warrant for arrest of absconding respondent
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_487_v1.jpg)
+Section 259, Child Support Act 1991, Section 134, Family Proceedings Act 1980
 
-<a id="DLM152540"></a>
+###### (General heading—Form G 2)
+
+**To** every constable
+
+\*A maintenance order was made on \[*date*\] against the respondent (and subsequently varied) in the following terms: \[*set out the terms of the maintenance order together with any variations and the date(s) thereof*\].
+
+**or**
+
+\*A maintenance agreement between the applicant and the respondent in the following terms (and subsequently varied) was registered on \[*date*\]: (*set out terms of agreement together with any registered variations and the date(s) of registration*).
+
+**or**
+
+\*The applicant has applied (*or* is entitled to apply) for a maintenance order against the respondent in respect of \[*set out*\].
+
+I am satisfied that there is reasonable cause to believe the respondent is about to leave New Zealand with intent to avoid payment of maintenance.
+
+(\*There being no District Court Judge available and the case appearing to be one of urgency,) I direct you to arrest the respondent and bring the respondent before a District Court as soon as possible.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Judge (*or* Registrar (not being a constable))
+
+<a id="DLM2512652"></a>
 
 ### FP 49A Warrant to prevent concealment of whereabouts of child
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.3_gph.26_v1.jpg)
+Section 117, Care of Children Act 2004
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.3_gph.27_v1.jpg)
+###### (General heading—Form G 2)
+
+**To** every constable (*or* social worker).
+
+I am satisfied on the application made on oath of \[*full name*\], of \[*address*\], \[*occupation*\], that with regard to \[*full name*\], a child aged \[*specify*\] years,—
+
+- an application under section 103 of the Care of Children Act 2004 (which relates to a child abducted to New Zealand) has been made to, and received by, the Authority; and
+- there are reasonable grounds for believing that a person will attempt to conceal the whereabouts of the child with intent to, or in circumstances where the concealment would be likely to, defeat the claim of the applicant.
+
+The child is said to be in the care of \[*full name*\] of \[*address*\].
+
+(\*There being no District Court Judge or Family Court Judge available,) I direct you to take possession of the child and place the child in the care of some suitable person pending the order or further order of the Court having jurisdiction in the case.
+
+For the purpose of executing this warrant, you are authorised by section 75(1) of the Care of Children Act 2004 to enter and search any building, aircraft, ship, vehicle, premises, or place, with or without assistance, and by force if necessary.
+
+You are required to have this warrant with you when executing it and to produce it on initial entry and, if requested, at any later time.
+
+You must also comply with any other applicable requirements of section 75(2) of the Care of Children Act 2004.
+
+When you have executed this warrant in accordance with the direction, you must advise this Court immediately of the name and address of the person with whom you have placed the child.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Judge (*or* Registrar of a District Court (not being a constable))
+
+###### Notes
+
+###### Arrest of person resisting execution of warrant
+
+Under section 79 of the Care of Children Act 2004, you commit an offence for which you may be sentenced to imprisonment if you knowingly resist or obstruct a person executing this warrant, or knowingly fail or refuse to afford a person of that kind immediate entrance to (all or a part of) any premises. Under section 315(2) of the Crimes Act 1961, a constable (and persons the constable calls to his or her assistance) may arrest and take into custody without a warrant a person whom the constable finds committing or has good cause to suspect of having committed an offence punishable by imprisonment.
+
+###### Use of a faxed copy of warrant
+
+If use of a faxed copy of this warrant is authorised by an authority to prevent delay in execution of the warrant, the authority must, under section 76 of the Care of Children Act 2004, write and sign a note on the front of the warrant stating—
+
+- the fact that a faxed copy of the warrant may be used for the purpose of executing the warrant; and
+- the date and time at which the authorisation expires, which must be the close of the third day after the day on which the authorisation is granted.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 49A was inserted, as from 1 July 2005, by rule [36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) Family Courts Amendment Rules 2005 (SR 2005/101).
+- Form FP 49A was inserted, as from 1 July 2005, by [rule 36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
-<a id="DLM152544"></a>
+<a id="DLM2512653"></a>
 
-### FP 49B Warrant to enforce order for return of child
+### 49B Warrant to enforce order for return of child
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.3_gph.28_v1.jpg)
+Section 119, Care of Children Act 2004
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2005_101_end_sch.3_gph.29_v1.jpg)
+###### (General heading—Form G 2)
+
+**To** every constable (*or* social worker).
+
+(\*On the application of \[*full name*\], of \[*address*\], \[*occupation*\],) I authorise you to take possession of \[*full name*\], a child aged \[*specify*\] years, and to deliver him (*or* her) to \[*full name*\], of \[*address*\], for the purpose of returning the child in accordance with an order made in the \[*Court*\] at \[*place*\] on \[*date*\] under section 105(2) of the Care of Children Act 2004 (which relates to the return of a child abducted to New Zealand).
+
+The child is said to be in the care of \[*full name*\] of \[*address*\].
+
+For the purpose of executing this warrant, you are authorised by section 75(1) of the Care of Children Act 2004 to enter and search any building, aircraft, ship, vehicle, premises, or place, with or without assistance, and by force if necessary.
+
+You are required to have this warrant with you when executing it and to produce it on initial entry and, if requested, at any later time.
+
+You must also comply with any other applicable requirements of section 75(2) of the Care of Children Act 2004.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Judge
+
+###### Notes
+
+###### Arrest of person resisting execution of warrant
+
+Under section 79 of the Care of Children Act 2004, you commit an offence for which you may be sentenced to imprisonment if you knowingly resist or obstruct a person executing this warrant, or knowingly fail or refuse to afford a person of that kind immediate entrance to (all or a part of) any premises. Under section 315(2) of the Crimes Act 1961, a constable (and persons the constable calls to his or her assistance) may arrest and take into custody without a warrant a person whom the constable finds committing, or has good cause to suspect of having committed, an offence punishable by imprisonment.
+
+###### Use of a faxed copy of warrant
+
+If use of a faxed copy of this warrant is authorised by an authority to prevent delay in execution of the warrant, the authority must, under section 76 of the Care of Children Act 2004, write and sign a note on the front of the warrant stating—
+
+- the fact that a faxed copy of the warrant may be used for the purpose of executing the warrant; and
+- the date and time at which the authorisation expires, which must be the close of the third day after the day on which the authorisation is granted.
 
 <details><summary>Amendment history</summary>
 
-- Form FP 49B was inserted, as from 1 July 2005, by rule [36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) Family Courts Amendment Rules 2005 (SR 2005/101).
+- Form FP 49B was inserted, as from 1 July 2005, by [rule 36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
 
-<a id="DLM152548"></a>
+<a id="DLM2512654"></a>
 
 ### FP 50 Attachment order
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_488_v1.jpg)
+Section 259, Child Support Act 1991, Section 105, Family Proceedings Act 1980
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_489_v1.jpg)
+###### (General heading—Form G 2)
 
-<a id="DLM152551"></a>
+By a maintenance order made (*or* maintenance agreement registered) on \[*date*\] (and subsequently varied), the respondent was ordered (or agreed) to pay towards the future support of \[*set out terms of order or agreement and any variations*\].
+
+The Court is satisfied that \[*full name*\] is the employer of the respondent.
+
+The Court orders that money due and payable, or at any time becoming due and payable, under the maintenance order (*or* agreement) must, by way of weekly payments of $\[*specify*\] per week, be a charge on any salary or wages that from time to time while this attachment order remains in force, become due and payable by the employer to the respondent.
+
+The protected earnings rate, below which the net earnings paid to the respondent shall not be reduced by reason of compliance with the order, is $\[*specify*\] per week.
+
+The charge created attaches to all wages or salary that become due and payable by the employer to the respondent at any time while this attachment order remains in force, whether or not the contract of employment in respect of which the salary became due existed at the date of this order, and provides over and priority to any assignment made or charge created by the respondent, whether before or after the making of this order.
+
+While this order remains in force, the employer must from time to time, whenever any money becomes due and payable by the employer to the respondent by way of wages or salary, deduct from it the sum of $\[*specify*\] per week. In any week, the employer must not deduct an amount that reduces the net earnings paid to the respondent below the protected earnings rate.
+
+The first deduction must be made on the pay day following the date on which a copy of this order is served on the employer. A deduction must be made on every subsequent pay day. The money deducted must be paid to a maintenance officer at any office of the \[Ministry of Social Development\] \[*or as the Court may direct*\] within 14 days.
+
+Date
+
+Registrar
+
+###### Notice to employer
+
+- (1) An employer, in making any deduction or payment under this order, is not required to inquire whether any money is due and payable under the maintenance order (*or* agreement).
+- (2) Every employer commits an offence and is liable to a fine not exceeding $200 who, without reasonable excuse, fails to deduct from any money due and payable to the employee the sum that is sufficient to satisfy the charge on the money so far as the same has accrued before the day on which the salary or wages become due and payable.
+- (3) Every employer commits an offence and is liable to a fine not exceeding $200 who, without reasonable excuse, fails within 14 days after deducting any sum from the wages or salary of an employee to pay the sum deducted to the person specified in the order.
+- (4) Every employer commits an offence and is liable to a fine not exceeding $500 who dismisses any employee or alters any employee's position in the employer's business or undertaking to the employee's prejudice by reason of an attachment order having been served on the employer.
+- (5) If a respondent in respect of whom an attachment order is in force leaves or is dismissed from the respondent's employment, the employer is required, within 7 days from that date, to notify a maintenance officer at any office of the \[Ministry of Social Development\].
+- (6) If you need help, consult a lawyer or contact a Family Court office or an office of the \[Ministry of Social Development\] immediately.
+
+<a id="DLM2512655"></a>
 
 ### FP 51 Charging order
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_490_v1.jpg)
+Section 259, Child Support Act 1991, Section 118, Family Proceedings Act 1980
 
-<a id="DLM152553"></a>
+###### (General heading—Form G 2)
+
+By a maintenance order made (*or* maintenance agreement registered) on \[*date*\] (and subsequently varied), the respondent was ordered (*or* agreed) to pay maintenance as follows: \[*set out terms of order (or agreement) and any variations*\].
+
+The Court is satisfied that the respondent is entitled to the following property: \[*describe property to be charged and, if the order binds the Crown, particulars required by section 120 of the Family Proceedings Act 1980*\].
+
+The Court orders that the money payable or to become payable under the maintenance order (*or* agreement) must be a charge on the property described above and, subject in the case of any real property described above and, subject in the case of any real property to registration of a duplicate or copy of this order under the seal of the Court against the appropriate title to the land \[*or as the case may require*\] the property is charged in favour of \[*full name*\], to whom for the time being and from time to time the money is or becomes payable.
+
+Date
+
+Registrar
+
+<a id="DLM2512656"></a>
 
 ### FP 52 Receiving order
 
-r [334](#DLM148261)
+[r 334](#DLM148261)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_491_v1.jpg)
+Section 259, Child Support Act 1991, Section 121, Family Proceedings Act 1980
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_492_v1.jpg)
+###### (General heading—Form G 2)
+
+By a maintenance order made (*or* maintenance agreement registered) on \[*date*\] (and subsequently varied), the respondent was ordered (*or* agreed) to pay maintenance as follows:
+
+\[*set out terms of order (or agreement) and any variations*\].
+
+On \[*date*\], an order was made that money payable or to become payable under the maintenance order (*or* agreement) must be a charge on the following property to which the respondent is entitled:
+
+\[*describe the property charged*.\]
+
+That charge is in favour of \[*full name*\], being the person to whom for the time being and from time to time the money is or becomes payable.
+
+The Court is satisfied that payments due under the maintenance order (or agreement) are in arrears and unpaid and that there is due and payable the sum of $\[*specify*\]—
+
+\*and is satisfied that a copy of the charging order has been registered against the appropriate title to the land described above \[*or as the case may be*\].
+
+\*\*and is satisfied that a copy of the charging order has been served on the respondent.
+
+\*\*\*and that the proposed receiver has entered into and filed a bond to the satisfaction of the Registrar for the due administration of his or her receivership.
+
+The Court orders that \[*full name and description of receiver*\] are the receivers of \[*describe terms of order*\].
+
+Subject to the provisions of the Family Proceedings Act 1980, all money received by the receiver in the exercise of his or her powers must, after payment of all expenses incurred by him or her and of the remuneration (if any) that may be allowed by the Court (*or* if Public Trust is receiver, as provided by or under the Public Trust Act 2001) be held by the receiver in trust—
+
+- to pay and satisfy all money from time to time accruing due under the maintenance order (*or* agreement):
+- to hold the residue of the money so received until the charging order or this receiving order is discharged, or the Court sooner directs, and when that happens, to pay it to the person who would be entitled to the money if no such charging or receiving order was in force.
+
+Date
+
+Registrar
+
+|  |
+| --- |
+| \*Delete if charging order does not include a charge over any real property. |
+| \*\*Delete if order is not made on ex parte application. |
+| \*\*\*Delete if the receiver is Public Trust, the Maori Trustee, or a trustee company within the meaning of the Trustee Companies Act 1967. |
 
 <a id="DLM152556"></a>
 
 ## Schedule 7 Forms for proceedings under Family Protection Act 1955 and Law Reform (Testamentary Promises) Act 1949
 
-rr [62(2)](#DLM144748), [378](#DLM149162)
+[rr 62(2)](#DLM144748), [378](#DLM149162)
 
-<a id="DLM152557"></a>
+<a id="DLM2512657"></a>
 
 ### FP and TP 1 Notice of application to respondent
 
-r [32(2)(b)](#DLM144194)
+[r 32(2)(b)](#DLM144194)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_494_v1.jpg)
+###### (General heading—Form G 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_495_v1.jpg)
+\***To** \[*name of respondent*\]
 
-<a id="DLM152560"></a>
+|  |
+| --- |
+| \*Repeat if more than 1 respondent. |
+
+###### Notification of application for order
+
+\[*Full name*\], the applicant, has filed an application in this Court.
+
+A copy of the application is attached. The order or orders sought by the applicant are specified in the application.
+
+###### Notice of defence or notice of intention to appear
+
+If you wish to defend the application, you must, within 21 days after the date on which you receive this notice,—
+
+- (a) file a notice of defence in this office of the Court; and
+- (b) serve a copy of the notice of defence on the other party (*or* parties) to the proceedings. The copy may be delivered to the address for service given by the applicant (*or* other parties).
+
+If, instead of filing a notice of defence, you wish to appear at the hearing of the application to either support or oppose the application, you must, within 21 days after the date on which you receive this notice,—
+
+- (a) file a notice of intention to appear in this office of the Court; and
+- (b) serve a copy of the notice of intention to appear on the applicant (*or* other parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
+
+At the same time as serving a copy of the notice of intention to appear, you may also serve affidavits in support of any matters referred to in the notice.
+
+Whether or not you file and serve a notice of defence or a notice of intention to appear, you may attend the Court when the application is heard to defend the application. However, if you have not filed and served a notice of defence or a notice of intention to appear, you may be liable to pay the costs incurred because of that failure.
+
+###### Address for service
+
+If you do not wish to defend the application but you do wish to know what is happening, you must—
+
+- (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (b) serve a copy of the notice on the applicant (*or* other parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
+
+###### Assistance
+
+A lawyer will prepare a notice of defence or notice of intention to appear for you. If you want a lawyer but think you cannot afford one, contact an office of the Family Court immediately. You may also see a specimen form of a notice of defence and notice of intention to appear at any office of the Family Court.
+
+###### Liability as witness
+
+Even if you take no action, the Court may summon you as a witness to help it deal with the application.
+
+###### Copies of orders
+
+You will get a copy of any orders made against you. However, any order will probably be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm Mondays to Fridays inclusive.
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Registrar
+
+<a id="DLM2512658"></a>
 
 ### FP and TP 2 Notice of application to respondent residing outside New Zealand
 
-r [32(2)(b)](#DLM144194)
+[r 32(2)(b)](#DLM144194)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_496_v1.jpg)
+###### (General heading—Form G 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_497_v1.jpg)
+**To** \[*name of respondent*\]
+
+###### Notification of application for order
+
+\[*Full name*\], the applicant, has filed an application in this Court. A copy of the application is attached. The order(s) sought by the applicant is (*or* are) specified in the application.
+
+###### Jurisdiction of Court
+
+The Court may make an order for \[*specify*\] if \[*set out the bases for jurisdiction in respect of the order(s) sought, following closely the relevant provisions in the Law Reform (Testamentary Promises) Act 1949 or the Family Protection Act 1955 or both*\].
+
+###### Notice of defence or notice of intention to appear
+
+If you wish to defend the application or be heard on it, you must, either directly or through a lawyer in the place where you are, send authority to a lawyer in New Zealand instructing him or her to act for you.
+
+If you wish to defend the application, you must, within \[*number*\] days after the date on which you receive this notice,—
+
+- (a) file a notice of defence in this office of the Court; and
+- (b) serve a copy of the notice of defence on the other party (*or* parties) to the proceedings. The copy may be delivered to the address for service given by the applicant (*or* other parties).
+
+If, instead of filing a notice of defence, you wish to appear at the hearing of the application to either support or oppose the application, you must, within \[*number*\] days after the date on which you receive this notice,—
+
+- (a) file a notice of intention to appear in this office of the Court; and
+- (b) serve a copy of the notice of intention to appear on the applicant (*or* other parties) to the proceedings. The copy may be delivered to the address for service by the applicant (*or* other parties).
+
+At the same time as serving a copy of the notice of intention to appear, you may also serve affidavits in support of any matters referred to in the notice.
+
+Whether or not you file and serve a notice of defence or a notice of intention to appear, you may attend the Court when the application is heard to defend the application. However, if you have not filed and served a notice of defence or a notice of intention to appear, you may be liable to pay the costs incurred because of that failure.
+
+###### Address for service
+
+If you do not wish to defend the application or to appear before the Family Court at the hearing of the application but you do wish to know what is happening, you must—
+
+- (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (b) serve a copy of the notice on the applicant (*or* other parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
+
+###### Copies of orders
+
+You will get a copy of any orders made against you. However, any order will probably be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
+
+###### Advice
+
+If you need help, consult a lawyer in the place where you are immediately.
+
+If you intend to employ a lawyer in New Zealand, ask about your eligibility for legal aid in this country.
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Registrar
 
 <a id="DLM152563"></a>
 
 ## Schedule 8 Forms for proceedings under Property (Relationships) Act 1976
 
-rr [62(2)](#DLM144748), [389](#DLM149188)
+[rr 62(2)](#DLM144748), [389](#DLM149188)
 
-<a id="DLM152564"></a>
+<a id="DLM2512659"></a>
 
 ### P(R) 1 Affidavit of assets and liabilities
 
-r [398(1)](#DLM150101), [398(2)](#DLM150101)
+[rr 398(1)](#DLM150101), [398(2)](#DLM150101)
 
 [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_499_v2.jpg)
+###### (Front page—Form G 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_500_v2.jpg)
+I, \[*full name*\] of \[*address*\], \[*occupation*\], **swear** (*or* **affirm**) that:
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_501_v2.jpg)
+- (1) My assets and liabilities are described in paragraphs 3 to 6.
+- (2) The assets described in paragraph 3 include—
+  - (a) all property owned by me either in my sole name or jointly or in common with any other person or persons:
+  - (b) any interest to which I am beneficially entitled in any property:
+  - (c) all property owned by me, whether it is in New Zealand or elsewhere:
+  - (d) all property owned by me, whether I consider it to be relationship property or separate property:
+  - (e) all property owned by me irrespective of the time at which or the manner in which it was acquired.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_502_v2.jpg)
+###### Assets
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_503_v2.jpg)
+- (3) My assets are as follows:
+  - (a) Family home or homestead:
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_504_v2.jpg)
+    Location:
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_505_v2.jpg)
+    Share owned:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (b) Land and buildings:
+
+    Location:
+
+    Share owned:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (c) Household chattels:
+
+    Location:
+
+    Share owned:
+
+    Identify those claimed as relationship property and those claimed as separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (d) Superannuation:
+
+    Name of scheme or schemes:
+
+    Proportion of value claimed as relationship property and proportion of value claimed as separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (e) Money in any bank:
+
+    Bank:
+
+    Account no:
+
+    Share owned:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (f) Money not in bank or invested:
+
+    Location:
+
+    Share owned:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (g) Money lent or in hands of any person:
+
+    Name and address:
+
+    Share owned:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (h) Government stock, debentures, or bonds:
+
+    Details:
+
+    Share owned:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (i) Company shares, debentures, or bonds:
+
+    Details:
+
+    Share owned:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (j) Plant and machinery:
+
+    Description:
+
+    Share owned:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (k) Livestock:
+
+    Description:
+
+    Share owned:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (l) Interest in business, partnership, stock-in-trade, or venture of any kind:
+
+    Description:
+
+    Share owned:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (m) Motor vehicles:
+
+    Description:
+
+    Share owned:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (n) Life insurance policy:
+
+    Life assured:
+
+    Name and number:
+
+    Share owned:
+
+    Proportion of value claimed as relationship property and proportion of value claimed as separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (o) Property insurance:
+
+    Name and number:
+
+    Share owned:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (p) Compensation or damages:
+
+    Description:
+
+    Share owned:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (q) Debt or mortgage owed to me:
+
+    Description:
+
+    Share owed to me:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (r) Interest in trust or estate:
+
+    Description (including whether the interest is a legal or beneficial interest):
+
+    Share:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+  - (s) Any other property or asset not specified above that is, or could be, the subject of an order in the proceedings:
+
+    Description:
+
+    Share owned:
+
+    Claimed as relationship property or separate property:
+
+    Value at end of marriage or civil union (*or* at end of de facto relationship):
+
+    Value at date of affidavit:
+
+- (4) Valuations of items described in paragraphs (a), (b), (c), and (d) of paragraph 3 are attached and marked A, B, C, and D respectively.
+
+###### Liabilities
+
+- (5) My liabilities are as follows:
+  - (a) Mortgages secured over family home:
+
+    Mortgagee:
+
+    Amount owing:
+
+  - (b) Mortgages secured over any other land or buildings:
+
+    Property:
+
+    Mortgagee:
+
+    Amount owing:
+
+  - (c) Bank overdrafts or term loans:
+
+    Bank:
+
+    Amount owing:
+
+  - (d) Loans secured over chattels, plant, machinery, or livestock:
+
+    Property:
+
+    Lender:
+
+    Amount owing:
+
+  - (e) Hire purchase loans:
+
+    Goods:
+
+    Lender:
+
+    Amount owing:
+
+  - (f) Other loans:
+
+    Lender:
+
+    Amount owing:
+
+  - (g) Unsecured debts:
+
+    Lender:
+
+    Amount owing:
+
+  - (h) Any other liabilities not falling within any of the preceding paragraphs:
+
+    Nature of liability:
+
+    Amount owing:
+
+    To Whom owing:
+
+###### Income
+
+- (6) Since the end of the marriage or civil union (*or* end of the de facto relationship), I have earned or received, from an asset described in paragraph 3 or from other sources, the following income:
+
+  Source:
+
+  Amount:
+
+###### Capital payments
+
+- (7) Since the end of the marriage or civil union (*or* end of the de facto relationship), I have made the following capital payments to an asset described in paragraph 3:
+
+  Asset:
+
+  Amount paid:
+
+###### Assets disposed of
+
+- (8) The assets that, since the end of the marriage or civil union (*or* end of the de facto relationship), I have sold or otherwise disposed of, or have agreed to sell or otherwise dispose of, are as follows:
+
+  Asset:
+
+  Date:
+
+  Amount received or to be received:
+
+  Disposition of amount:
+
+###### Assets acquired
+
+- (9) The assets that, since the end of the marriage or civil union (*or* end of the de facto relationship), I have acquired or agreed to acquire are as follows:
+
+  Asset:
+
+  Mode of acquisition:
+
+  Amount paid or to be paid:
+
+  Value at date of affidavit:
+
+**Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
+
+\_\_\_\_
+
+Signature of deponent
+
+\_\_\_\_
+
+Registrar
+
+(*or* Justice of the Peace
+
+*or* Solicitor of the High Court)
+
+###### Note
+
+###### End of marriage or civil union or de facto relationship
+
+As to when a marriage or civil union or de facto relationship ends for the purposes of the Property (Relationships) Act 1976, see sections 2A(2), 2AB(2), and 2D(4) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Form P(R) 1 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form P(R) 1 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting in the note at the end, the expression “, 2AB(2),” after the expression “sections 2A(2)”.
+- Form P(R) 1 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form P(R) 1 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting in the note at the end, the expression “, 2AB(2),” after the expression “sections 2A(2)”.
 
 </details>
 
-<a id="DLM152574"></a>
+<a id="DLM2512660"></a>
 
 ### P(R) 2 Notice to respondent of application
 
-r [32(2)(b)](#DLM144194), [389](#DLM149188)
-
-###### [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_506_v2.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_507_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_508_v1.jpg)
-
-<details><summary>Amendment history</summary>
-
-- Form P(R) 2 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
-- Form P(R) 1 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the words “de facto” wherever they appear.
-
-</details>
-
-<a id="DLM152580"></a>
-
-### P(R) 3 Order to attend for examination
-
-r [400(4)](#DLM150103)
-
-###### [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_509_v1.jpg)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_510_v1.jpg)
-
-<a id="DLM152583"></a>
-
-### P(R) 4 Warrant to arrest respondent for examination
-
-r [400(5)](#DLM150103)
-
-###### [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
-
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_511_v1.jpg)
-
-<a id="DLM152585"></a>
-
-### P(R) 5 Summons to witness to attend examination
-
-r [402(1)](#DLM150105)
+[rr 32(2)(b)](#DLM144194), [389](#DLM149188)
 
 [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
 
-###### (General heading—[Form G 2](#DLM150163))
+###### (General heading—Form G 2)
 
-**To:**
+**To**:
+
+\[*Full name*\], the applicant, has filed an application in this Court. A copy of the application is attached. The order(s) or declaration(s) sought by the applicant is (*or* are) specified in the application.
+
+###### Notice of defence
+
+If you wish to defend the application, you must, within **21 days** after the date on which you receive this notice—
+
+- (a) file a notice of defence in this office of the Family Court; and
+- (b) serve a copy of the notice of defence on the applicant.
+
+###### Affidavit in support
+
+A copy of an affidavit filed by the applicant in support of his (*or* her) application is also attached.
+
+You must, within **20 working days** of the date on which you receive the attached application, file an affidavit in support of the facts you rely on. *See* rule 392(3) of the Family Courts Rules 2002.
+
+Your affidavit in support must have a front page (in form G 1) and include information about any of the following matters that are relevant to your case—
+
+- (a) when the marriage or civil union or  relationship began, and the duration of the marriage or civil union or  relationship:
+- (b) the parties and their property:
+- (c) children of the marriage or civil union or  relationship:
+- (d) proposed arrangements for the division of property:
+- (e) if the application is one that relates to the estate of a deceased spouse or  partner,—
+  - (i) whether the deceased died testate or intestate; and
+  - (ii) whether the survivor of the deceased spouse or  partner has chosen option A or option B:
+- (f) matters in issue between the applicant and you.
+
+Your affidavit in support may have annexed to it a copy of any document you rely on. *See* rule 392(4)(b).
+
+You must, within **20 working days** of the date on which you receive the attached application, serve a copy of your affidavit in support on the applicant.
+
+###### Affidavit disclosing assets and liabilities
+
+\*In the **20 working days** (*or* \[*specify number of days specified by Judge*\]) following \[*specify date on which application was filed*\] the applicant must file an affidavit of assets and liabilities. You must, within 20 working days (*or* \[*specify number of days specified by Judge*\]) of receiving the applicant's affidavit of assets and liabilities, file an affidavit of your assets and liabilities (in form P(R) 1).
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+You must, within **20 working days** of receiving the applicant's affidavit of assets and liabilities, serve a copy of your affidavit of assets and liabilities on the applicant.
+
+###### How case will proceed
+
+The date set out on the foot of the application is the date when a Registrar will monitor compliance with the Family Courts Rules 2002 and make directions about how the case will proceed. It is not necessary for you or your lawyer to attend on that date, but if you oppose the application and have filed a notice of defence, you may advise the Court of any directions that you seek on that date.
+
+###### Address for service
+
+If you have not already filed in this office of the Family Court an address in New Zealand at which documents may be left for you, you must include an address for service in your affidavit of assets and liabilities.
+
+If you do not file an address for service, the case may proceed without further notice to you.
+
+###### Copies of orders
+
+You will receive a copy of any order made against you. However, any order will probably be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Registrar
+
+<details><summary>Amendment history</summary>
+
+- Form P(R) 2 was amended, as from 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
+- Form P(R) 1 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the words “de facto” wherever they appear.
+
+</details>
+
+<a id="DLM2512661"></a>
+
+### P(R) 3 Order to attend for examination
+
+[r 400(4)](#DLM150103)
+
+[Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
+
+###### (General heading—Form G 2)
+
+**To** the respondent
+
+\*You have failed to file an affidavit of assets and liabilities as required by rule 398 of the Family Courts Rules 2002.
+
+\*You have failed to file a sufficient affidavit of assets and liabilities as required by rule 398 of the Family Courts Rules 2002.
+
+You are ordered to attend for examination by the Family Court as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities under the Family Courts Rules 2002.
+
+You are ordered to appear at \[*time*\] on \[*date*\] at the Family Court at \[*place*\].
+
+If you file a sufficient affidavit of assets and liabilities before the above date, you need not appear for examination.
+
+\*You are ordered to bring to the examination any books or documents relating to your property.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Registrar
+
+###### Note
+
+###### Representation by a lawyer
+
+You may, if you wish, be represented at the examination by a lawyer.
+
+###### Failure to appear
+
+If you fail to appear in answer to this order, a warrant may be issued for your arrest.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<a id="DLM2512662"></a>
+
+### P(R) 4 Warrant to arrest respondent for examination
+
+[r 400(5)](#DLM150103)
+
+[Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
+
+###### (General heading—Form G 2)
+
+**To** every constable
+
+An order was made on \[*date*\] requiring the respondent, \[*full name*\], to appear on \[*date*\] at the Family Court at \[*place*\] to be examined as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities under the Family Courts Rules 2002.
+
+\*The examination was adjourned to \[*date*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+The order could not be served (*or* The respondent did not appear).
+
+I direct you to arrest the respondent and bring the respondent before a Family Court as soon as possible.
+
+If you believe the respondent cannot be brought before a Family Court within 72 hours after the arrest of the respondent, you need not execute the warrant immediately.
+
+This warrant ceases to have effect if a sufficient affidavit of assets and liabilities is filed by the respondent.
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Registrar
+
+<a id="DLM2512663"></a>
+
+### P(R) 5 Summons to witness to attend examination
+
+[r 402(1)](#DLM150105)
+
+[Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
+
+###### (General heading—Form G 2)
+
+**To**:
 
 \[*Full name*\] has been ordered to attend for examination as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities under the Family Courts Rules 2002.
 
@@ -10341,19 +17358,21 @@ I believe—
 
 \*that you have possession of books, papers, or documents relating to the affairs or property of the respondent.
 
-\*that you are capable of giving information concerning the respondent's property or the respondent’s liabilities.
+\*that you are capable of giving information concerning the respondent's property or the respondent's liabilities.
 
-You are summoned to appear as a witness at the examination at \[*time*\] on \[*date*\] at the Family Court at \[*place*\]
-
-\*You are required to bring with you and produce \[*set out details of the book, paper, or document*\].
+You are summoned to appear as a witness at the examination at \[*time*\] on \[*date*\] at the Family Court at \[*place*\].
 
 |  |
 | --- |
 | \*Delete if inapplicable. |
 
-..............................................<br>Judge (*or* Registrar)
+\_\_\_\_
 
-..............................................<br>Date
+Date
+
+\_\_\_\_
+
+Judge (*or* Registrar)
 
 ###### Notes
 
@@ -10375,376 +17394,1508 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 </details>
 
-<a id="DLM152587"></a>
+<a id="DLM2512664"></a>
 
 ### P(R) 6 Warrant to arrest witness for attendance at examination
 
-r [402(4)](#DLM150105)
+[r 402(4)](#DLM150105)
 
-###### [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
+[Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_513_v1.jpg)
+###### (General heading—Form G 2)
+
+**To** every constable
+
+\[*Full name*\], of \[*address*\], \[*occupation*\], was summoned to appear on \[*date*\] at \[*place*\] as a witness at an examination of the respondent as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities under the Family Courts Rules 2002.
+
+The witness failed to appear.
+
+I am satisfied—
+
+- (a) that the summons was duly served on the witness; and
+- (b) that the witness was not required to travel more than 20 kilometres to attend the examination (*or* that expenses in accordance with the prescribed scale were tendered to the witness).
+
+I direct you to arrest the witness, \[*full name*\], and bring him (*or* her) before a Family Court as soon as possible.
+
+If you believe that the witness cannot be brought before the Family Court within 72 hours after the arrest of the witness, you need not execute the warrant immediately.
+
+This warrant ceases to have effect if a sufficient affidavit of assets and liabilities is filed by the respondent.
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Judge
 
 <a id="DLM152589"></a>
 
-## Schedule 9 Forms for proceedings under [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+## Schedule 9 Forms for proceedings under Protection of Personal and Property Rights Act 1988
 
-rr [62(2)](#DLM144748), [406](#DLM150111)
+[rr 62(2)](#DLM144748), [406](#DLM150111)
 
-<a id="DLM152590"></a>
+<a id="DLM2512665"></a>
 
-### PPPR 1 Front page for documents filed in Court under [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+### PPPR 1 Front page for documents filed in Court under Protection of Personal and Property Rights Act 1988
 
-r [72(1)(a)](#DLM144760), [406](#DLM150111)
+[rr 72(1)(a)](#DLM144760), [406](#DLM150111)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_515_v1.jpg)
+PPPR no:
 
-<a id="DLM152592"></a>
+In the Family Court at \[*place*\]
 
-### PPPR 2 Heading of documents issued by Court or Registrar under [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+\[*Full name, address, and occupation of applicant*\]
 
-r [73(1)(a)](#DLM144762), [406](#DLM150111)
+###### Applicant
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_516_v1.jpg)
+\[*Full name, address, and occupation of person in respect of whom this application is made*\]
 
-<a id="DLM152594"></a>
+###### Person the application is about
+
+\[*Set out full description of document (including whether it is made with or without notice), its date, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed*\]
+
+\_\_\_\_
+
+**This document is filed by** \[*name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer*\].
+
+<a id="DLM2512666"></a>
+
+### PPPR 2 Heading of documents issued by Court or Registrar under Protection of Personal and Property Rights Act 1988
+
+[rr 73(1)(a)](#DLM144762), [406](#DLM150111)
+
+PPPR no:
+
+In the Family Court at \[*place*\]
+
+\[*Full name, address, and occupation of applicant*\]
+
+###### Applicant
+
+\*\[*Full name, address, and occupation of person in respect of whom this application is made*\]
+
+###### Person the application is about
+
+|  |
+| --- |
+| \*Delete if the person in respect of whom the application is made is the applicant. |
+
+<a id="DLM2512667"></a>
 
 ### PPPR 3 Application for personal order in respect of applicant
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Section [10](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 10](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583), Protection of Personal and Property Rights Act 1988
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_517_v1.jpg)
+\[**Note**: *This form may be used only if the applicant seeks, in respect of himself or herself, a personal order of 1 of the kinds listed below.*\]
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_518_v3.jpg)
+###### (Front page—Form PPPR 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_519_v1.jpg)
+I, \[*full name*\], apply for the following order(s) in respect of myself:
+
+- (\*(a) an order that I receive appropriate remuneration for work performed or to be performed by me:
+- (\*(b) an order that my parent, \[*full name*\], make suitable arrangements for my personal care after his (*or* her) death:
+- (\*(c) an order that the arrangements made by my parent, \[*full name*\], for my personal care after his (*or* her) death be observed (*or* be varied) as follows: \[*set out the way in which you wish the arrangements to be observed or varied*\]:
+- (\*(d) an order that I must enter, attend at, or leave the following institution: \[*name of institution*\]:
+- (\*(e) an order that I be provided with living arrangements of the following kind: \[*specify the kind of living arrangements with which you wish to be provided*\]:
+- (\*(f) an order that I be provided with medical advice of the following kinds: \[*specify the kind(s) of medical advice you wish to receive*\]:
+- (\*(g) an order that I be provided with educational, rehabilitative, therapeutic, or other services of the following kind(s): \[*specify the kind(s) of service you wish to receive*\]:
+- (\*(h) an order that I must not leave New Zealand without the Court's permission (*or* only on the following conditions): \[*specify the conditions on which you should, in your opinion, be able to leave New Zealand*\]:
+- (\*(i) an order appointing \[*full name*\] as next friend (*or* guardian *ad litem*) for me for the purposes of the following District Court proceedings: \[*specify the nature of the proceedings, and the District Court in which they are to be held*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+This application is made on the following ground:
+
+***either***
+
+\*I wholly (*or* partly) lack the capacity to understand the nature, and to foresee the consequences, of decisions relating to my personal care and welfare.
+
+***or***
+
+\*I have the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to my personal care and welfare, but I wholly lack the capacity to communicate decisions in respect of those matters.
+
+I say:
+
+- (\*1) I am of or over the age of 18 years
+
+  ***or***
+
+- (\*1) I am under the age of 18 years and I am (*or* have been) married or in a civil union
+- (2) \[*Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application.*\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Signature of applicant
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in form PPPR 14) must accompany this application.
 
 <details><summary>Amendment history</summary>
 
-- Form PPPR 3 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married”.
-- Form PPPR 3 was amended, as from 1 August 2007, by rule [4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in both places it appears.
+- Form PPPR 3 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married”.
+- Form PPPR 3 was amended, as from 1 August 2007, by [rule 4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in both places it appears.
 
 </details>
 
-<a id="DLM153000"></a>
+<a id="DLM2512668"></a>
 
 ### PPPR 4 Application for personal order
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Section [10](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 10](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583), Protection of Personal and Property Rights Act 1988
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_520_v1.jpg)
+\[**Note**: *This form may be used only if the applicant seeks in respect of some other person a personal order of 1 of the kinds listed below.*\]
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_521_v3.jpg)
+###### (Front page—Form PPPR 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_522_v2.jpg)
+I, \[*full name*\], apply for the following order(s) in respect of \[*name of person in respect of whom the application is made*\]:
+
+- (\*(a) an order that the person receive appropriate remuneration for work performed or to be performed by that person:
+- (\*(b) an order that the person's parent, \[*full name*\], make suitable arrangements for the person's care after that parent's death:
+- (\*(c) an order that the arrangements made by that person's parent, \[*full name*\], for the person's personal care after that parent's death be observed (*or* be varied) as follows: \[*set out the way in which you wish the arrangements to be observed or varied*\]:
+- (\*(d) an order that the person must enter, attend at, or leave the following institution: \[*name of institution*\]:
+- (\*(e) an order that the person be provided with living arrangements of the following kind: \[*specify the kind of living arrangements with which you wish the person to be provided*\]:
+- (\*(f) an order that the person be provided with medical advice of the following kind(s): \[*specify the kind(s) of medical advice you wish the person to receive*\]:
+- (\*(g) an order that the person be provided with educational, rehabilitative, therapeutic, or other services of the following kind(s): \[*specify the kind(s) of service you wish the person to receive*\]:
+- (\*(h) an order that the person must not leave New Zealand without the Court's permission (*or* only on the following conditions: \[*specify the conditions on which the person should, in your opinion, be able to leave New Zealand*\]):
+- (\*(i) an order appointing \[*full name*\] as next friend (*or* guardian *ad litem*) for the person for the purposes of the following District Court proceedings: \[*specify the nature of the proceedings, and the District Court in which they are to be held*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+I make this application in my capacity as—
+
+- (\*(a) a \[*specified relative*\] of \[*name of the person in respect of whom the application is made*\]:
+- (\*(b) the attorney of \[*name of the person in respect of whom the application is made*\]:
+- (\*(c) a social worker within the meaning of the Protection of Personal and Property Rights Act 1988:
+- (\*(d) a medical practitioner:
+- (\*(e) a representative of \[*name of group*\], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the Court has jurisdiction in accordance with section 6 of the Act:
+- (\*(f) the superintendent (*or* licensee *or* supervisor *or* other person in charge) of \[*name of institution*\], being the hospital (*or* home *or* other institution) in which \[*name of the person in respect of whom the application is made*\] is a patient (*or* resident):
+- (\*(g) the manager of the property of \[*name of the person in respect of whom the application is made*\]:
+- (\*(h) a person granted leave of the Court to make this application.
+
+I say:
+
+- (\*1) \[*Name of the person in respect of whom the application is made*\] is of or over the age of 18 years
+
+  ***or***
+
+- (\*1) \[*Name of the person in respect of whom the application is made*\] is under the age of 18 years and is (*or* has been) married or in a civil union
+- (2) \[*Here set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application.*\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Signature of applicant
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in form PPPR 14) must accompany this application.
+
+###### Meaning of the term **relative**
+
+The term **relative**, in relation to any person, means—
+
+- (a) the spouse, civil union partner, or de facto partner of that person; and
+- (b) a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and
+- (c) a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and
+- (d) a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and
+- (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and
+- (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a).
 
 <details><summary>Amendment history</summary>
 
-- Form PPPR 4 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married”.
-- relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
-- Form PPPR 4 was amended, as from 1 August 2007, by rule [4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in both places it appears.
+- Form PPPR 4 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married”.
+- relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
+- Form PPPR 4 was amended, as from 1 August 2007, by [rule 4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in both places it appears.
 
 </details>
 
-<a id="DLM153007"></a>
+<a id="DLM2512669"></a>
 
 ### PPPR 5 Application for order to administer property of applicant
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Section [11](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 11](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585), Protection of Personal and Property Rights Act 1988
 
-![Form PPPR 5 Application for order to administer property of applicant, p1](261-family-courts-rules-2002/familysch9formpppr5g1.jpg) \[Note: This form may be used only if the applicant seeks the order in respect of himself or herself.\] (Front page—Form PPPR 1) I, \[full name\], apply for an order appointing a person to administer, on my behalf, the following property (or income or benefit) belonging to me (or to which I may become entitled): \[specify the property, income, or benefit that you wish to have administered\] This application is made on the following ground: either \*I wholly or partly lack the capacity to understand the nature, and to foresee the consequences of, decisions relating to my personal care and welfare. or \* I have the capacity to understand the nature, and to foresee the consequences of, decisions in respect of matters relating to my personal care and welfare, but I wholly lack the capacity to communicate decisions in respect of those matters. I say: 1I am of or over the age of 18 years. or \*1I am under the age of 18 years and I am (or have been) married or in a civil union. 2I am not subject to a property order. 3No item of property in respect of which an order is sought exceeds $5,000 in value. 4No income or benefit in respect of which an order is sought exceeds $20,000 in any 1 year. †5The proposed appointee is \[full name\], of \[address\], \[occupation\]. †6The proposed appointee is of or over the age of 20 years (or a trustee corporation).
+\[**Note**: *This form may be used only if the applicant seeks the order in respect of himself or herself.*\]
 
-![Form PPPR 5 Application for order to administer property of applicant, p2](261-family-courts-rules-2002/familysch9formpppr5g2.jpg) 7 The proposed appointee is not the superintendent, licensee,supervisor, or other person in charge of a hospital, home, or other institution in which I am a patient or resident. 8 Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application. Notes Advice If you need help, consult a lawyer or contact a Family Court office immediately. Office hours The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive. Information sheet A duly completed information sheet (in form PPPR 14) must accompany this application
+###### (Front page—Form PPPR 1)
+
+I, \[*full name*\], apply for an order appointing a person to administer, on my behalf, the following property (*or* income or benefit) belonging to me (*or* to which I may become entitled):
+
+\[*specify the property, income, or benefit that you wish to have administered*\].
+
+This application is made on the following ground:
+
+***either***
+
+\*I wholly (*or* partly) lack the capacity to understand the nature, and to foresee the consequences, of decisions relating to my personal care and welfare.
+
+***or***
+
+\*I have the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to my personal care and welfare, but I wholly lack the capacity to communicate decisions in respect of those matters.
+
+I say:
+
+- (1) I am of or over the age of 18 years
+
+  ***or***
+
+- (\*1) I am under the age of 18 years and I am (*or* have been) married or in a civil union.
+- (2) I am not subject to a property order.
+- (3) No item of property in respect of which an order is sought exceeds $5,000 in value.
+- (4) No income or benefit in respect of which an order is sought exceeds $20,000 in any 1 year.
+- (†5) The proposed appointee is \[*full name*\], of \[*address*\], \[*occupation*\].
+- (†6) The proposed appointee is of or over the age of 20 years (*or* a trustee corporation).
+- (†7) The proposed appointee is not the superintendent, licensee, supervisor, or other person in charge of a hospital, home, or other institution in which I am a patient or resident.
+- (8) \[*Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application.*\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+| †Delete if the proposed appointee is not named in the application. |
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Signature of applicant
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in form PPPR 14) must accompany this application.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 9 form PPPR 5: amended, on 7 August 2008, by [rule 26](../2008/207-family-courts-amendment-rules-2008.md#DLM1425837) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Form PPPR 5 was amended, as from 1 July 2004, by rule [9(1)(a)](../2004/165-family-courts-amendment-rules-2004.md#DLM264708) Family Court Amendment Rules 2004 (SR 2004/165) by substituting “$2,000” for “$1,000”.
-- Form PPPR 5 was amended, as from 1 July 2004, by rule [9(1)(b)](../2004/165-family-courts-amendment-rules-2004.md#DLM264708) Family Court Amendment Rules 2004 (SR 2004/165) by substituting “$20,000” for “$10,000”.
-- Form PPPR 5 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married”.
-- Form PPPR 5 was amended, as from 1 August 2007, by rule [4(2)(a)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
-- Form PPPR 5 was amended, as from 1 August 2007, by rule [4(2)(b)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “$5,000” for “$2,000”.
+- Form PPPR 5 was amended, as from 1 July 2004, by [rule 9(1)(a)](../2004/165-family-courts-amendment-rules-2004.md#DLM264708) Family Court Amendment Rules 2004 (SR 2004/165) by substituting “$2,000” for “$1,000”.
+- Form PPPR 5 was amended, as from 1 July 2004, by [rule 9(1)(b)](../2004/165-family-courts-amendment-rules-2004.md#DLM264708) Family Court Amendment Rules 2004 (SR 2004/165) by substituting “$20,000” for “$10,000”.
+- Form PPPR 5 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married”.
+- Form PPPR 5 was amended, as from 1 August 2007, by [rule 4(2)(a)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
+- Form PPPR 5 was amended, as from 1 August 2007, by [rule 4(2)(b)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “$5,000” for “$2,000”.
 
 </details>
 
-<a id="DLM153015"></a>
+<a id="DLM2512670"></a>
 
 ### PPPR 6 Application for order to administer property
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Section [11](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 11](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585), Protection of Personal and Property Rights Act 1988
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_525_v1.jpg)
+\[**Note**: *This form may be used only if the applicant seeks the order in respect of some other person.*\]
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_526_v5.jpg)
+###### (Front page—Form PPPR 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_527_v2.jpg)
+I, \[*full name*\], apply for an order appointing a person to administer, on behalf of \[*name of the person in respect of whom the application is made*\], the following property (*or* income or benefit) belonging to \[*name of the person in respect of whom the application is made*\] (*or* to which that person may become entitled):
+
+\[*specify the property, income, or benefit that you wish to have administered*\].
+
+This application is made on the following grounds:
+
+\*\[*Name of the person in respect of whom the application is made*\] wholly (*or* partly) lacks the capacity to understand the nature, and to foresee the consequences, of decisions relating to his (*or* her) personal care and welfare.
+
+***or***
+
+\*\[*Name of the person in respect of whom the application is made*\] has the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to his (*or* her) personal care and welfare, but wholly lacks the capacity to communicate decisions in respect of those matters.
+
+I make this application in my capacity as—
+
+- (\*(a) a \[*specified relative*\] of \[*name of the person in respect of whom the application is made*\].
+- (\*(b) the attorney of \[*name of the person in respect of whom the application is made*\].
+- (\*(c) a social worker within the meaning of the Protection of Personal and Property Rights Act 1988.
+- (\*(d) a medical practitioner.
+- (\*(e) a representative of \[*name of group*\], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the Court has jurisdiction in accordance with section 6 of the Act.
+- (\*(f) the superintendent (*or* licensee *or* supervisor *or* other person in charge) of \[*name of institution*\], being the hospital (*or* home *or* other institution) in which \[*name of the person in respect of whom the application is made*\] is a patient (*or* resident).
+- (\*(g) a person granted leave of the Court to make this application.
+
+I say:
+
+- (\*1) \[*Name of the person in respect of whom the application is made*\] is of or over the age of 18 years.
+
+  ***or***
+
+- (\*1) \[*Name of the person in respect of whom the application is made*\] is under the age of 18 years and is (*or* has been) married or in a civil union.
+- (2) \[*Name of the person in respect of whom the application is made*\] is not subject to a property order.
+- (3) No item of property in respect of which an order is sought exceeds $5,000 in value.
+- (4) No income or benefit in respect of which an order is sought exceeds $20,000 in any 1 year.
+- (†5) The proposed appointee is \[*full name*\], of \[*address*\], \[*occupation*\].
+- (†6) The proposed appointee is of or over the age of 20 years (*or* a trustee corporation).
+- (†7) The proposed appointee is not the superintendent, licensee, supervisor, or other person in charge of a hospital, home, or other institution in which \[*name of the person in respect of whom the application is made*\]is a patient (*or* resident).
+- (8) \[*Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application.*\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+| †Delete if the proposed appointee is not named in the application. |
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Signature of applicant
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in form PPPR 14) must accompany this application.
+
+###### Meaning of the term **relative**
+
+The term **relative**, in relation to any person, means—
+
+- (a) the spouse, civil union partner, or de facto partner of that person; and
+- (b) a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and
+- (c) a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and
+- (d) a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and
+- (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and
+- (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a).
 
 <details><summary>Amendment history</summary>
 
-- Form PPPR 6 was amended, as from 1 July 2004, by rule [9(2)(a)](../2004/165-family-courts-amendment-rules-2004.md#DLM264708) Family Court Amendment Rules 2004 (SR 2004/165) by substituting “$2,000” for “$1,000”.
-- Form PPPR 6 was amended, as from 1 July 2004, by rule [9(2)(b)](../2004/165-family-courts-amendment-rules-2004.md#DLM264708) Family Court Amendment Rules 2004 (SR 2004/165) by substituting “$20,000” for “$10,000”.
-- Form PPPR 6 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married”.
-- relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
-- Form PPPR 6 was amended, as from 1 July 2005, by rule [38](../2005/101-family-courts-amendment-rules-2005.md#DLM326656) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting, in paragraph †7, “respect” for “repect”.
-- Form PPPR 6 was amended, as from 1 August 2007, by rule [4(3)(a)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting, in both the items described as item 1, “18 years” for “20 years” in both places it appears.
-- Form PPPR 6 was amended, as from 1 August 2007, by rule [4(3)(b)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “$5,000” for “$2,000”.
+- Form PPPR 6 was amended, as from 1 July 2004, by [rule 9(2)(a)](../2004/165-family-courts-amendment-rules-2004.md#DLM264708) Family Court Amendment Rules 2004 (SR 2004/165) by substituting “$2,000” for “$1,000”.
+- Form PPPR 6 was amended, as from 1 July 2004, by [rule 9(2)(b)](../2004/165-family-courts-amendment-rules-2004.md#DLM264708) Family Court Amendment Rules 2004 (SR 2004/165) by substituting “$20,000” for “$10,000”.
+- Form PPPR 6 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married”.
+- relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
+- Form PPPR 6 was amended, as from 1 July 2005, by [rule 38](../2005/101-family-courts-amendment-rules-2005.md#DLM326656) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting, in paragraph †7, “respect” for “repect”.
+- Form PPPR 6 was amended, as from 1 August 2007, by [rule 4(3)(a)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting, in both the items described as item 1, “18 years” for “20 years” in both places it appears.
+- Form PPPR 6 was amended, as from 1 August 2007, by [rule 4(3)(b)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “$5,000” for “$2,000”.
 
 </details>
 
-<a id="DLM153026"></a>
+<a id="DLM2512671"></a>
 
 ### PPPR 7 Application for appointment of welfare guardian for applicant
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Section [12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), Protection of Personal and Property Rights Act 1988
 
-![Form PPPR 7 Application for appointment of welfare guardian for applicant, p1](261-family-courts-rules-2002/familysch9formpppr7g1.jpg) Note This form may be used only if the applicant seeks the order in respect of himself or herself. I, \[full name\], apply for an order appointing a welfare guardian for me in relation to the following aspect(s) of my personal care and welfare: \[specify each aspect of your personal care and welfare for which you seek the assistance of a welfare guardian\] This application is made on the grounds that— I wholly lack the capacity to make or to communicate decisions relating to the aspects of my personal care and welfare specified above; and the appointment of a welfare guardian is the only satisfactory way to ensure that appropriate decisions are made relating to the aspects of my personal care and welfare specified above. I say:1 I am of or over the age of 18 years. or 1 I am under the age of 18 years and I am (or have been) married or in a civil union. or 1 I am under the age of 18 years, I have never been married, or in a civil union and I have no parent or guardian living (or in regular contact) with me. 2 The proposed appointee is \[full name\] of \[address\], \[occupation\]. 3 The proposed appointee is of or over the age of 20 years. 4 Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application. \*Delete if inapplicable. †Delete if no proposed appointee is named in the application.
+\[**Note**: *This form may be used only if the applicant seeks the order in respect of himself or herself.*\]
 
-![Form PPPR 7 Application for appointment of welfare guardian for applicant, p2](261-family-courts-rules-2002/familysch9formpppr7g2.jpg) Notes Advice If you need help, consult a lawyer or contact a Family Court office immediately. Office hours The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive. Information sheet A duly completed information sheet (in form PPPR 14) must accompany this application. Number of welfare guardians The Court must not appoint more than 1 welfare guardian for any person unless, in the exceptional circumstances of the case, the Court is satisfied that it would be in the interests of that person to do so. Wishes of the person in respect of whom the application is made So far as is practicable in the circumstances, a Court must ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian. Periodic reviews of order If the Court makes an order, it will be required to specify in it a date by which the welfare guardian must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order.
+###### (Front page—Form PPPR 1)
+
+I, \[*full name*\], apply for an order appointing a welfare guardian for me in relation to the following aspect(s) of my personal care and welfare:
+
+\[*specify each aspect of your personal care and welfare for which you seek the assistance of a welfare guardian*\].
+
+This application is made on the grounds that—
+
+- (a) I wholly lack the capacity to make or to communicate decisions relating to the aspects of my personal care and welfare specified above; and
+- (b) the appointment of a welfare guardian is the only satisfactory way to ensure that appropriate decisions are made relating to the aspects of my personal care and welfare specified above.
+
+I say:
+
+- (\*1) I am of or over the age of 18 years.
+
+  ***or***
+
+- (\*1) I am under the age of 18 years and I am (*or* have been) married or in a civil union.
+
+  ***or***
+
+- (\*1) I am under the age of 18 years, I have never been married or in a civil union, and I have no parent or guardian living (*or* in regular contact) with me.
+- (†2) The proposed appointee is \[*full name*\] of \[*address*\], \[*occupation*\].
+- (†3) The proposed appointee is of or over the age of 20 years.
+- (4) \[*Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application.*\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+| †Delete if no proposed appointee is named in the application. |
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Signature of applicant
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in form PPPR 14) must accompany this application.
+
+###### Number of welfare guardians
+
+The Court must not appoint more than 1 welfare guardian for any person unless, in the exceptional circumstances of the case, the Court is satisfied that it would be in the interests of that person to do so.
+
+###### Wishes of the person in respect of whom the application is made
+
+So far as is practicable in the circumstances, a Court must ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian.
+
+###### Periodic reviews of order
+
+If the Court makes an order, it will be required to specify in it a date by which the welfare guardian must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 9 form PPPR 7: amended, on 7 August 2008, by [rule 27](../2008/207-family-courts-amendment-rules-2008.md#DLM1425838) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Form PPPR 7 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married” in both places it appears.
-- Form PPPR 7 was amended, as from 1 August 2007, by rule [4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
+- Form PPPR 7 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married” in both places it appears.
+- Form PPPR 7 was amended, as from 1 August 2007, by [rule 4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
 
 </details>
 
-<a id="DLM153031"></a>
+<a id="DLM2512672"></a>
 
 ### PPPR 8 Application for appointment of welfare guardian
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Section [12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), Protection of Personal and Property Rights Act 1988
 
-![PPPR 8 Application for appointment of welfare guardian, p1](261-family-courts-rules-2002/familysch9formpppr8g1.jpg) Note: This form may be used only if the applicant seeks the order in respect of some other person. I, \[full name\], apply for an order appointing a welfare guardian for name of the person in respect of whom the application is made in relation to the following aspect(s) of his (or her) personal care and welfare. specify each aspect of that person’s personal care and welfare for which you seek the appointment of a welfare guardian This application is made on the grounds that— (a) name of the person in respect of whom the application is made \] wholly lacks the capacity to make or to communicate decisions relating to the aspects of his (or her) personal care and welfare specified above; and (b) the appointment of a welfare guardian is the only satisfactory way to ensure that appropriate decisions are made relating to the aspects of his (or her) personal care and welfare specified above. I make this application in my capacity as—(a) a specified relative of name of the person in respect of whom the application is made (b) the attorney of name of the person in respect of whom the application is made (c) a social worker employed by the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989. (d) a medical practitioner. (e) a representative of \[name of group \], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the Court has jurisdiction in accordance with section 6 of the Act. (f) the superintendent (or licensee, or supervisor, or other person in charge) of \[name of institution\], being the hospital (or home or other institution) in which \[name of the person in
+\[**Note**: *This form may be used only if the applicant seeks the order in respect of some other person.*\]
 
-![PPPR 8 Application for appointment of welfare guardian, p2](261-family-courts-rules-2002/familysch9formpppr8g2.jpg) respect of whom the application is made\] is a patient (or resident) (g) the manager of the property of \[name of the person in respect of whom the application is made (h) a person granted leave of the Court to make this application. I say: (1) \[Name of the person in respect of whom the application is made\] is of or over the age of 18 years. (1) Name of the person in respect of whom the application is made is under the age of 20 years and is (or has been) married or in a civil union. (1) Name of the person in respect of whom the application is made is under the age of 20 years and has never been married or in a civil union. and has no parent or guardian living (or in in regular contact) with him (or her). (2) The proposed appointee is \[name\], \[address\], \[occupation\]. (3) The proposed appointee is of or over the age of 20 years. (4) Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to the application. Notes Advice If you need help, consult a lawyer or contact a Family Court office immediately.
+###### (Front page—Form PPPR 1)
 
-![PPPR 8 Application for appointment of welfare guardian, p3](261-family-courts-rules-2002/familysch9formpppr8g3.jpg) Office hours The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive. Information sheet A duly completed information sheet (in form PPPR 14) must accompany this application. Meaning of the term relative. The term relative, in relation to nay person, means, (a) the spouse, civil union partner, or de facto partner of that person; and (b) a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and (c) a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and (d) a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a). Number of welfare guardians The Court must not appoint more than 1 welfare guardian for any person unless, in the exceptional circumstances of the case, the Court is satisfied that it would be in the interests of that person to do so. Wishes of the person in respect of whom the application is made So far as is practicable in the circumstances, a Court must ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian. Periodic reviews of order If the Court makes an order, it will be required to specify in it a date by which the welfare guardian must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order,
+I, \[*full name*\], apply for an order appointing a welfare guardian for \[*name of the person in respect of whom the application is made*\] in relation to the following aspect(s) of his (*or* her) personal care and welfare:
+
+\[*specify each aspect of that person's personal care and welfare for which you seek the appointment of a welfare guardian*\].
+
+This application is made on the grounds that—
+
+- (a) \[*name of the person in respect of whom the application is made*\] wholly lacks the capacity to make or to communicate decisions relating to the aspects of his (*or* her) personal care and welfare specified above; and
+- (b) the appointment of a welfare guardian is the only satisfactory way to ensure that appropriate decisions are made relating to the aspects of his (*or* her) personal care and welfare specified above.
+
+I make this application in my capacity as—
+
+- (\*(a) a \[*specified relative*\] of \[*name of the person in respect of whom the application is made*\].
+- (\*(b) the attorney of \[*name of the person in respect of whom the application is made*\].
+- (\*(c) a social worker employed by the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989.
+- (\*(d) a medical practitioner.
+- (\*(e) a representative of \[*name of group*\], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the Court has jurisdiction in accordance with section 6 of the Act.
+- (\*(f) the superintendent (*or* licensee *or* supervisor *or* other person in charge) of \[*name of institution*\], being the hospital (*or* home *or* other institution) in which \[*name of the person in respect of whom the application is made*\] is a patient (*or* resident).
+- (\*(g) the manager of the property of \[*name of the person in respect of whom the application is made*\].
+- (\*(h) a person granted leave of the Court to make this application.
+
+I say:
+
+- (\*1) \[*Name of the person in respect of whom the application is made*\] is of or over the age of 18 years.
+
+  ***or***
+
+- (\*1) \[*Name of the person in respect of whom the application is made*\] is under the age of 18 years and is (*or* has been) married or in a civil union.
+
+  ***or***
+
+- (\*1) \[*Name of the person in respect of whom the application is made*\] is under the age of 18 years, has never been married or in a civil union, and has no parent or guardian living (*or* in regular contact) with him (*or* her).
+- (†2) The proposed appointee is \[*full name*\], of \[*address*\], \[*occupation*\].
+- (†3) The proposed appointee is of or over the age of 20 years.
+- (4) \[*Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to the application.*\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+| †Delete if no proposed appointee is named in the application. |
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Signature of applicant
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in form PPPR 14) must accompany this application.
+
+###### Meaning of the term **relative**
+
+The term **relative**, in relation to any person, means—
+
+- (a) the spouse, civil union partner, or de facto partner of that person; and
+- (b) a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and
+- (c) a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and
+- (d) a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and
+- (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and
+- (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a).
+
+###### Number of welfare guardians
+
+The Court must not appoint more than 1 welfare guardian for any person unless, in the exceptional circumstances of the case, the Court is satisfied that it would be in the interests of that person to do so.
+
+###### Wishes of the person in respect of whom the application is made
+
+So far as is practicable in the circumstances, a Court must ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian.
+
+###### Periodic reviews of order
+
+If the Court makes an order, it will be required to specify in it a date by which the welfare guardian must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 9 form PPPR 8: amended, on 7 August 2008, by [rule 28](../2008/207-family-courts-amendment-rules-2008.md#DLM1425839) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Form PPPR 8 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married” in both places it appears.
-- relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
-- Form PPPR 8 was amended, as from 1 August 2007, by rule [4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
+- Form PPPR 8 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married” in both places it appears.
+- relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
+- Form PPPR 8 was amended, as from 1 August 2007, by [rule 4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
 
 </details>
 
-<a id="DLM153038"></a>
+<a id="DLM2512673"></a>
 
 ### PPPR 9 Application for appointment of welfare guardian to ensure compliance with personal order
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Section [23](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127001), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 23](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127001), Protection of Personal and Property Rights Act 1988
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_533_v1.jpg)
+\[**Note**: *This form is to be used only if the applicant seeks an appointment of a welfare guardian under section 23 of the Act to ensure compliance with a personal order.*\]
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_534_v1.jpg)
+###### (Front page—Form PPPR 1)
 
-<a id="DLM153041"></a>
+I, \[*full name*\], apply under section 23 of the Protection of Personal and Property Rights Act 1988 for an order appointing a welfare guardian.
+
+The function of that guardian must be to take all reasonable steps to ensure compliance by \[*full name*\] with a personal order made by the Court. A copy of that order is attached to this application.
+
+I say:
+
+- (\*1) I was a party to the proceedings in which the personal order was made.
+
+  ***or***
+
+- (\*1) I am the person in respect of whom the personal order was made.
+- (2) \[*Full name*\] has failed to comply with the following requirements of the personal order: \[*specify the requirements that have not been complied with*\].
+- (3) \[*Give the facts that show, in your opinion, that the requirements specified have not been complied with.*\]
+- (†4) The proposed appointee is \[*full name*\], of \[*address*\], \[*occupation*\].
+- (†5) The proposed appointee is of or over the age of 20 years.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+| †Delete if no proposed appointee is named in the application. |
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Signature of applicant
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in form PPPR 14) must accompany this application.
+
+###### Expiration of order
+
+If the Court appoints a welfare guardian under section 23 of the Protection of Personal and Property Rights Act 1988, it will specify in the order the date on which the welfare guardian must cease to act, and on that date the order must expire.
+
+<a id="DLM2512674"></a>
 
 ### PPPR 10 Application for property order in respect of applicant's property
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Section [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), Protection of Personal and Property Rights Act 1988
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_535_v1.jpg)
+\[**Note**: *This form may be used only if the applicant seeks the order in respect of himself or herself.*\]
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_536_v1.jpg)
+###### (Front page—Form PPPR 1)
 
-<a id="DLM153044"></a>
+I, \[*full name*\], apply for an order appointing 1 or more suitable persons (whether or not the person or persons proposed in this application) to act as the manager of my property (*or* as the manager of the following property of mine:
+
+\[*specify the property you wish to be managed*\]).
+
+This application is made on the ground that I wholly (*or* partly) lack the competence to manage my own affairs in relation to my property.
+
+I say:
+
+- (\*1) I am domiciled (*or* ordinarily resident) in New Zealand.
+
+  ***or***
+
+- (\*1) I am neither domiciled nor ordinarily resident in New Zealand, but all of the property in respect of which I seek the order is situated in New Zealand.
+- (†2) The proposed appointee is \[*full name*\], of \[*address*\], \[*occupation*\]. The proposed appointee is of or over the age of 20 years (*or* a trustee corporation).
+
+  ***or***
+
+- (†2) The proposed appointees are \[*full name and the address and occupation of each of the proposed appointees. State, in respect of each of the proposed appointees, either that the proposed appointee is of or over the age of 20 years or that the proposed appointee is a trustee corporation*\].
+- (†3) The proposed appointee is not (*or* None of the proposed appointees is) the superintendent, licensee, supervisor, or other person in charge of a hospital, home, or other institution in which I am a patient or resident.
+- (4) \[*Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application.*\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+| †Delete if no proposed appointee is named in the application. |
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Signature of applicant
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in form PPPR 14) must accompany this application.
+
+###### Two or more managers
+
+If the Court appoints 2 or more managers, their responsibility must be jointly held unless the Court orders otherwise.
+
+###### Periodic reviews of order
+
+If the Court makes an order, it will be required to specify a date by which the manager or managers must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order.
+
+<a id="DLM2512675"></a>
 
 ### PPPR 11 Application for property order
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Section [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), Protection of Personal and Property Rights Act 1988
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_537_v1.jpg)
+\[**Note**: *This form may be used only if the applicant seeks the order in respect of some other person.*\]
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_538_v1.jpg)
+###### (Front page—Form PPPR 1)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_539_v2.jpg)
+I, \[*full name*\], apply for an order appointing 1 or more suitable persons (whether or not the person or persons proposed in this application) to act as the manager of the property of \[*full name of the person in respect of whom the application is made*\] (*or* as the manager of the following property of \[*full name of person in respect of whom the application is made*\]:
+
+\[*specify the property in respect of which you seek the appointment of a manager*\]).
+
+This application is made on the ground that \[*name of the person in respect of whom the application is made*\] wholly (*or* partly) lacks the competence to manage his (or her) own affairs in relation to the property.
+
+I make this application in my capacity as—
+
+- (\*(a) a \[*specified relative*\] of \[*name of the person in respect of whom the application is made*\].
+- (\*(b) the attorney of \[*name of the person in respect of whom the application is made*\].
+- (\*(c) a social worker employed by the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989.
+- (\*(d) a medical practitioner.
+- (\*(e) a trustee corporation.
+- (\*(f) a representative of \[*name of group*\], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the Court has jurisdiction in accordance with section 25 of the Act.
+- (\*(g) the superintendent (*or* licensee *or* supervisor *or* other person in charge) of \[*name of institution*\], being the hospital (*or* home *or* other institution) in which \[*name of the person in respect of whom the application is made*\] is a patient (*or* resident).
+- (\*(h) the welfare guardian for \[*name of person in respect of whom the application is made*\].
+- (\*(i) a person granted leave of the Court to make this application.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+I say:
+
+- (\*1) \[*Name of the person in respect of whom the application is made*\] is domiciled (*or* ordinarily resident) in New Zealand.
+
+  ***or***
+
+- (\*1) \[*Name of the person in respect of whom the application is made*\] is neither domiciled nor ordinarily resident in New Zealand, but all of the property in respect of which the order is sought is situated in New Zealand.
+- (\*2) The proposed appointee is \[*full name*\], of \[*address*\], \[*occupation*\]. The proposed appointee is of or over the age of 20 years (*or* a trustee corporation).
+
+  ***or***
+
+- (\*2) The proposed appointees are \[*full name and the address and occupation of each of the proposed appointees. State, in respect of each of the proposed appointees, either that the proposed appointee is of or over the age of 20 years or that the proposed appointee is a trustee corporation*\].
+- (†3) The proposed appointee is not the superintendent, licensee, supervisor, or other person in charge of a hospital, home, or other institution in which \[*name of the person in respect of whom the application is made*\] is a patient (*or* resident).
+- (4) \[*Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+| †Delete if no proposed appointee is named in the application. |
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Signature of applicant
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in form PPPR 14) must accompany this application.
+
+###### Meaning of the term **relative**
+
+The term **relative**, in relation to any person, means—
+
+- (a) the spouse, civil union partner, or de facto partner of that person; and
+- (b) a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and
+- (c) a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and
+- (d) a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and
+- (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and
+- (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a).
+
+###### Two or more managers
+
+If the Court appoints 2 or more managers, their responsibility must be jointly held unless the Court orders otherwise.
+
+###### Periodic reviews of order
+
+If the Court makes an order, it will be required to specify a date by which the manager or managers must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order.
 
 <details><summary>Amendment history</summary>
 
-- relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
+- relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
-<a id="DLM153049"></a>
+<a id="DLM2512676"></a>
 
 ### PPPR 12 Application for appointment of welfare guardian and manager in respect of applicant
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Sections [12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) and [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Sections 12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) and [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-![Form PPPR 12 Application for appointment of welfare guardian and manager in respect of applicant, p1](261-family-courts-rules-2002/familysch9formpppr12g1.jpg) \[Note: This form may be used only if the applicant seeks the order in respect of himself or herself.(Front page—Form PPPR 1) I, full name, apply, (a) for an order appointing a welfare guardian for me in relation to the following aspect(s) of my personal care and welfare: specify each aspect of your personal care and welfare for which you seek the assistance of a welfare guardian ; and (b) an order appointing 1 or more suitable persons (whether or not the person or persons proposed in this application) to act as manager of my property ( or as the manager of the following property of mine): specify the property that you wish to have managed This application is made on the grounds that— (a) I wholly lack the capacity to make or to communicate deci- sions relating to the aspects of my personal care and welfare specified above; and (b) the appointment of a welfare guardian is the only satisfactory way to ensure that appropriate decisions are made relating to the aspects of my personal care and welfare specified above; and (c) I wholly or partly) lack the competence to manage my own affairs in relation to my property. I say: (1) I am of or over the age of 18 years. Or (1) I am under the age of 18 years and I am (or have been) married or in a civil union. Or (1) I am under the age of 18 years, I have never been married, or in a civil union and I have no parent or guardian living (or in regular contact) with me. (2) I am domiciled (or ordinarily resident) in New Zealand.
+###### (Note: *This form may be used only if the applicant seeks the order in respect of himself or herself*.)
 
-![PPPR 12 Application for appointment of welfare guardian and manager in respect of applicant, p2](261-family-courts-rules-2002/familysch9formpppr12g2.jpg) or (2) I am neither domiciled nor ordinarily resident in New Zealand, but all of the property in respect of which I seek the order is situated in New Zealand. (3) The proposed appointee as a welfare guardian is \[full name\], or \[address\], \[occupation\], who is of or over the age of 20 years. (4) The proposed appointee as a manager is \[\[full name\], or \[address\], \[occupation\], who is of or over the age of 20 years. or (4) The proposed appointees as managers are \[full name of each of the proposed appointees. State, in respect of each of the proposed appointees, either that the proposed appointee is of or over the age of 20 years or that the proposed appointee is a trustee corporation\] (5) The proposed appointee as manager is not (or None of the proposed appointees as managers is) the superintendent, licensee, supervisor, or other person in charge of a hospital, home, or other institution in which I am a patient or resident. (6) Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application.
+###### (Front page—Form PPPR 1)
 
-![Form PPPR 12 Application for appointment of welfare guardian and manager in respect of applicant, p3](261-family-courts-rules-2002/familysch9formpppr12g3.jpg) Notes Advice If you need help, consult a lawyer or contact a Family Court office immediately.If you need help, consult a lawyer or contact a Family Court office immediately. The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive. A duly completed information sheet (in form PPPR 14) must accompany this application. Meaning of the term relative. The term relative, in relation to nay person, means, (a) the spouse, civil union partner, or de facto partner of that person; and (b) a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and (c) a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and (d) a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a). Two or more managers If the Court appoints 2 or more managers, their responsibility is jointly held unless the Court orders otherwise. Periodic reviews of order If the Court makes an order, it will be required to specify a date by which the welfare or guardian or the manager (or managers or the welfare guardian and the manager(s)) must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order.
+I, \[*full name*\], apply—
+
+- for an order appointing a welfare guardian for me in relation to the following aspect(s) of my personal care and welfare:
+- \[*specify each aspect of your personal care and welfare for which you seek the assistance of a welfare guardian*\]; and
+- an order appointing 1 or more suitable persons (whether or not the person or persons proposed in this application) to act as manager of my property (*or* as the manager of the following property of mine:
+- \[*specify the property that you wish to have managed*\]).
+
+This application is made on the grounds that—
+
+- I wholly lack the capacity to make or to communicate decisions relating to the aspects of my personal care and welfare specified above; and
+- the appointment of a welfare guardian is the only satisfactory way to ensure that appropriate decisions are made relating to the aspects of my personal care and welfare specified above; and
+- I wholly (*or* partly) lack the competence to manage my own affairs in relation to my property.
+
+I say:
+
+- (\*1) I am of or over the age of \[18 years\].
+
+**or**
+
+- (\*1) I am under the age of \[18 years\] and I am (*or* have been) married \[or in a civil union\].
+
+**or**
+
+- (\*1) I am under the age of \[18 years\], I have never been married \[or in a civil union\], and I have no parent or guardian living (*or* in regular contact) with me.
+- (\*2) I am domiciled (*or* ordinarily resident) in New Zealand.
+
+**or**
+
+- (\*2) I am neither domiciled nor ordinarily resident in New Zealand, but all of the property in respect of which I seek the order is situated in New Zealand.
+- (\*\*3) The proposed appointee as a welfare guardian is \[*full name*\], of \[*address*\], \[*occupation*\], who is of or over the age of \[\[20 years\]\].
+- (\*\*4) The proposed appointee as a manager is \[*full name*\], of \[*address*\], \[*occupation*\], who is of or over the age of \[\[20 years\]\] (*or* a trustee corporation).
+
+**or**
+
+- (\*\*4) The proposed appointees as managers are \[*full name of each of the proposed appointees. State, in respect of each of the proposed appointees, either that the proposed appointee is of or over the age of* \[\[*20 years*\]\] *or that the proposed appointee is a trustee corporation*.)
+- (\*\*5) The proposed appointee as manager is not (*or* None of the proposed appointees as managers is) the superintendent, licensee, supervisor, or other person in charge of a hospital, home, or other institution in which I am a patient or resident.
+- (\*\*6) \[*Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application*.\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+| \*\*Delete if the proposed appointee is not named in the application |
+
+Date
+
+Signature of applicant
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in form PPPR 14) must accompany this application.
+
+###### Meaning of the term relative
+
+The term relative, in relation to any person, means—
+
+- the spouse, civil union partner, or de facto partner of that person; and\]
+- a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and
+- a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and
+- a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and
+- an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and
+- a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a).
+
+###### Two or more managers
+
+If the Court appoints 2 or more managers, their responsibility is jointly held unless the Court orders otherwise.
+
+###### Periodic reviews of order
+
+If the Court makes an order, it will be required to specify a date by which the welfare guardian or the manager (*or* managers *or* the welfare guardian and the manager(s)) must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 9 form PPPR 12: amended, on 7 August 2008, by [rule 29(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425840) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Schedule 9 form PPPR 12: amended, on 7 August 2008, by [rule 29(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425840) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Form PPPR 12 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married” in both places it appears.
-- relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
-- Form PPPR 12 was amended, as from 1 August 2007, by rule [4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
+- Form PPPR 12 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married” in both places it appears.
+- relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
+- Form PPPR 12 was amended, as from 1 August 2007, by [rule 4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
 
 </details>
 
-<a id="DLM153056"></a>
+<a id="DLM2512677"></a>
 
 ### PPPR 13 Application for appointment of welfare guardian and manager
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Sections [12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) and [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Sections 12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) and [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-![Form PPPR 13 Application for appointment of welfare guardian and manager, p1](261-family-courts-rules-2002/familysch9formpppr13g1.jpg) \[Note: This form may be used only if the applicant seeks the order in respect of some other person. I, \[full name\], apply (a) for an order appointing a welfare guardian for \[name of the person in respect of whom the application is made\] in relation to the following aspect(s) of his (or her) personal care and welfare: specify each aspect of that person’s personal care and welfare for which you seek the appointment of a welfare guardian\]; and (b) for an order appointing 1 or more suitable persons (whether or not the person or persons proposed in this application) to act as manager of the property of \[name of the person in respect of whom the application is made\] (or to act as the manager of the following property belonging to him (or her): specify the property in respect of which you seek the appointment of a manager. This application is made on the following grounds: (a) name of the person in respect of whom the application is made \] wholly lacks the capacity to make or to communicate decisions relating to the aspects of his (or her) personal care and welfare specified above; and (b) that the appointment of a welfare guardian is the only satisfactory way to ensure that appropriate decisions are made relating to the aspects of the personal care and welfare of \[name of the person in respect of whom the application is made \]; and (c) \[name of the person in respect of whom the application is made\] wholly (or partly) lacks the competence to manage his (or her) affairs in relation to his (or her) property.
+###### (Note: This form may be used only if the applicant seeks the order in respect of some other person.)
 
-![Form PPPR 13 Application for appointment of welfare guardian and manager, p2](261-family-courts-rules-2002/familysch9formpppr13g2.jpg) I make this application in my capacity as— (a) a \[specified relative\] of \[name of the person in respect of whom the application is made\] (b) the attorney of \[name of the person in respect of whom the application is made\] (c) a social worker employed by the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989. (d) a medical practitioner. (e) a representative of \[name of group \], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the Court has jurisdiction in accordance with section 6 of the Act. (f) the superintendent (or licensee, or supervisor, or other person in charge) of \[name of institution\], being the hospital (or home or other institution) in which \[name of the person in respect of whom the application is made\], (g) a person granted leave of the Court to make this application. I say: 1 \[Name of the person in respect of whom the application is made\] is of or over the age of 18 years. or 1 Name of the person in respect of whom the application is made is under the age of 20 years and is (or has been) married or in a civil union. or 1 Name of the person in respect of whom the application is made is under the age of 20 years and has never been married or in a civil union. and has no parent or guardian living (or in regular contact) with him (or her). 2 Name of the person in respect of whom the application is made is domiciled (or ordinarily resident) in New Zealand. or
+###### (Front page—Form PPPR 1)
 
-![Form PPPR 13 Application for appointment of welfare guardian and manager, p3](261-family-courts-rules-2002/familysch9formpppr13g3.jpg) 2 Name of the person in respect of whom the application is made is neither domiciled nor ordinarily resident in New Zealand, but all of the property in respect of which I seek the order is situated in New Zealand. 3 The proposed appointee as a welfare guardian is \[full name\], or \[address\], \[occupation\], who is of or over the age of 20 years. 4 The proposed appointee as a manager is \[\[full name\], or \[address\], \[occupation\], who is of or over the age of 20 years. or 4 The proposed appointees as managers are \[full name of each of the proposed appointees. State, in respect of each of the proposed appointees, either that the proposed appointee is of or over the age of 20 years or that the proposed appointee is a trustee corporation 5 The proposed appointee as manager is not (or None of the proposed appointees as managers is) the superintendent, licensee, supervisor, or other person in charge of a hospital, home, or other institution in which Name of the person in respect of whom the application is madeis a patient or resident. 6 Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application. Notes Advice If you need help, consult a lawyer or contact a Family Court office immediately.
+I, \[*full name*\], apply—
 
-![Form PPPR 13 Application for appointment of welfare guardian and manager, p4](261-family-courts-rules-2002/familysch9formpppr13g4.jpg) Office hours The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive. Information sheet A duly completed information sheet (in form PPPR 14) must accompany this application. Meaning of the term relative. The term relative, in relation to nay person, means, (a) the spouse, civil union partner, or de facto partner of that person; and (b) a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and (c) a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and (d) a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a). Two or more managers If the Court appoints 2 or more managers, their responsibility must be jointly held unless the Court orders otherwise. Periodic reviews of order If the Court makes an order, it will be required to specify in it a date by which the welfare guardian or the manager(s) (or the welfare guardian and the manager(s)) must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order,
+- for an order appointing a welfare guardian for \[*name of the person in respect of whom the application is made*\] in relation to the following aspect(s) of his (*or* her) personal care and welfare:
+
+  \[*specify each aspect of that person's personal care and welfare for which you seek the appointment of a welfare guardian*\]; and
+
+- for an order appointing 1 or more suitable persons (whether or not the person or persons proposed in this application) to act as manager of the property of \[*name of the person in respect of whom the application is made*\] (*or* to act as the manager of the following property belonging to him (*or* her):
+
+  \[*specify the property in respect of which you seek the appointment of a manager*\]).
+
+This application is made on the following grounds:
+
+- \[*name of the person in respect of whom the application is made*\] wholly lacks the capacity to make or to communicate decisions relating to the aspects of his (*or* her) personal care and welfare specified above; and
+- that the appointment of a welfare guardian is the only satisfactory way to ensure that appropriate decisions are made relating to the aspects of the personal care and welfare of \[*name of the person in respect of whom the application is made*\]; and
+- \[*name of the person in respect of whom the application is made*\] wholly (*or* partly) lacks the competence to manage his (*or* her) affairs in relation to his (*or* her) property.
+
+I make this application in my capacity as—
+
+- (\*(a) a \[*specified relative*\] of \[*name of the person in respect of whom the application is made*\].
+- (\*(b) the attorney of \[*name of the person in respect of whom the application is made*\].
+- (\*(c) a social worker employed by the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989.
+- (\*(d) a medical practitioner.
+- (\*(e) a representative of \[*name of group*\], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the Court has jurisdiction in accordance with both sections 6 and 25 of the Protection of Personal and Property Rights Act 1988.
+- (\*(f) the superintendent (*or* licensee *or* supervisor *or* other person in charge) of (*name of institution*), being the hospital (or home or other institution) in which (*name of the person in respect of whom the application is made*) is a patient (*or* resident).
+- (\*(g) a person granted leave of the Court to make this application.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+I say:
+
+- (\*1) \[*Name of the person in respect of whom the application is made*\] is of or over the age of \[18 years\].
+
+**or**
+
+- (\*1) \[*Name of the person in respect of whom the application is made*\] is under the age of \[18 years\] and is (*or* has been) married \[*or* in a civil union\].
+
+**or**
+
+- (\*1) \[*Name of the person in respect of whom the application is made*\] is under the age of \[18 years\], has never been married \[*or* in a civil union\], and has no parent or guardian living (*or* in regular contact) with him (*or* her).
+- (\*2) \[*Name of the person in respect of whom the application is made*\] is domiciled (*or* ordinarily resident) in New Zealand.
+
+**or**
+
+- (\*2) \[*Name of the person in respect of whom the application is made*\] is neither domiciled nor ordinarily resident in New Zealand, but all of the property in respect of which the order is sought is situated in New Zealand.
+- (\*\*3) The proposed appointee as a welfare guardian is \[*full name*\] of \[*address*\], \[*occupation*\], who is of or over the age of \[\[20 years\]\].
+- (\*\*4) The proposed appointee as a manager is \[*full name*\] of \[*address*\], \[*occupation*\], who is of or over the age of \[\[20 years\]\] (*or* a trustee corporation).
+
+**or**
+
+- (\*\*4) The proposed appointees as managers are \[*full name of each of the proposed appointees. State, in respect of each of the proposed appointees, either that the proposed appointee is of or over the age of* \[\[*20 years*\]\] *or that the proposed appointee is a trustee corporation*\].
+- (\*\*5) The proposed appointee as manager is not (*or* None of the proposed appointees as managers is) the superintendent, licensee, supervisor, or other person in charge of a hospital, home, or other institution in which \[*name of person in respect of whom the application is made*\] is a patient or resident.
+- (6) \[*Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application*.\]
+
+Date
+
+Signature of applicant
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in form PPPR 14) must accompany this application.
+
+###### Meaning of the term relative
+
+The term relative, in relation to any person, means—
+
+- (\[(a) the spouse, civil union partner, or de facto partner of that person; and\]
+- the spouse of that person, or any other person with whom that person has a relationship in the nature of marriage; and
+- a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and
+- a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and
+- a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and
+- an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and
+- a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a).
+
+###### Two or more managers
+
+If the Court appoints 2 or more managers, their responsibility must be jointly held unless the Court orders otherwise.
+
+###### Periodic reviews of order
+
+If the Court makes an order, it will be required to specify a date by which the welfare guardian or the manager(s) (*or* the welfare guardian and the manager(s)) must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 9 form PPPR 13: amended, on 7 August 2008, by [rule 30(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425841) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Schedule 9 form PPPR 13: amended, on 7 August 2008, by [rule 30(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425841) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Form PPPR 13 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married” in both places it appears.
-- relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
-- Form PPPR 13 was amended, as from 1 August 2007, by rule [4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
+- Form PPPR 13 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married” in both places it appears.
+- relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
+- Form PPPR 13 was amended, as from 1 August 2007, by [rule 4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
 
 </details>
 
-<a id="DLM153064"></a>
+<a id="DLM2512678"></a>
 
-### PPPR 14 Information sheet to accompany applications under [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+### PPPR 14 Information sheet to accompany applications under Protection of Personal and Property Rights Act 1988
 
-r [20(1)(b)](#DLM144174), [406](#DLM150111)
+[rr 20(1)(b)](#DLM144174), [406](#DLM150111)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_547_v1.jpg)
+In the Family Court at \[*place*\]
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_548_v2.jpg)
+PPPR no:
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_549_v1.jpg)
+This information sheet accompanies application(s) in respect of \[*full name of person in respect of whom application is made*\], \[*occupation*\].
+
+Home address:
+
+Work address:
+
+Contact telephone number(s):  \_\_\_\_ \[*home*\]  \_\_\_\_ \[*work*\]
+
+Age:
+
+Date of birth:
+
+Gender:
+
+Country of residence:
+
+Ethnic group: \[*please mark the space or spaces which apply*\]
+
+- New Zealand European
+- Maori
+- Samoan
+- Cook Island Maori
+- Tongan
+- Niuean
+- Chinese
+- Indian
+- Other \[*Dutch, Japanese, Tokelauan, etc*\]
+
+Please state:
+
+Interpreter required: Yes/No
+
+If yes, specify language:
+
+Name and address of the lawyer of the person in respect of whom the application is made:
+
+###### Nature of applications
+
+The applications are:
+
+- (1) *\[Blank\]*
+- (2) *\[Blank\]*
+
+###### Particulars of applicant
+
+The applicant is \[*full name*\], \[*occupation*\].
+
+Home address:
+
+Work address:
+
+Contact telephone number(s):
+
+\_\_\_\_ \[*home*\]  \_\_\_\_ \[*work*\]
+
+Country of residence:
+
+Capacity in which the application is made (as set out in the application):
+
+###### Particulars of other persons or organisations affected
+
+The following person(s) or organisation(s) may be affected by this application:
+
+Full name:
+
+Address:
+
+Occupation:
+
+Relationship or status in relation to the person in respect of whom the application is made (eg, spouse *or* \[civil union partner *or* de facto partner\] *or* parent *or* guardian *or* person with whom that person is living *or* proposed welfare guardian *or* proposed manager *or* welfare guardian *or* manager): \[*specify*\].
+
+###### Address for service
+
+The accompanying applications are filed by \[*full name*\], whose address for service<sub>1</sub> is \[*address*\].
+
+|  |
+| --- |
+| <sub>1</sub>This address must be a place in New Zealand where any document may be left for the applicant. It may not be the address of a Post Office box, document exchange, or rural delivery. |
+
+Previous applications: \[*give the file number of any previous applications relating to the person in respect of whom the application is made, and the Courts where those applications were filed*\].
+
+For Court use:
+
+Date stamp:
 
 <details><summary>Amendment history</summary>
 
-- Form PPPR 13 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting under the heading “Particulars of other persons or organisations affected” the words “civil union partner *or* de facto partner” for the words “person with whom that person has a relationship in the nature of marriage”.
+- Form PPPR 13 was amended, as from 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting under the heading “Particulars of other persons or organisations affected” the words “civil union partner *or* de facto partner” for the words “person with whom that person has a relationship in the nature of marriage”.
 
 </details>
 
-<a id="DLM153069"></a>
+<a id="DLM2512679"></a>
 
-### PPPR 15 Notice to respondent of application under [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+### PPPR 15 Notice to respondent of application under Protection of Personal and Property Rights Act 1988
 
-r [32(2)(b)](#DLM144194)
+[r 32(2)(b)](#DLM144194)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_550_v1.jpg)
+###### (Heading—Form PPPR 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_551_v1.jpg)
+To
 
-<a id="DLM153072"></a>
+An application has been filed in this Court by \[*full name*\].
+
+A copy of the application is attached. The order (*or* orders) sought by the applicant is (*or* are) specified in the application.
+
+\*The lawyer appointed by the Court to represent the person in respect of whom the application is made is \[*full name*\], of \[*address*\].
+
+**or**
+
+\*The lawyer retained by the person in respect of whom the application is made is \[*full name*\], of \[*address*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+If you wish to appear either to support or to oppose the application, you must, within 21 days after the service of this notice on you, file a notice of intention to appear in this office of the Court.
+
+If you file a notice of intention to appear, you must serve a copy of the notice—
+
+- on the applicant; and
+- on any lawyer appointed by the Court to represent the person in respect of whom the application is made or retained by that person.
+
+The copy may, in the case of the applicant, be delivered to the address for service given by the applicant and, in the case of any lawyer, be delivered to the address specified in this notice or the address of that lawyer.
+
+\[*In the case of the person in respect of whom the application is made*.\] Whether or not you file and serve a notice of intention to appear, you must attend the Court when the application is heard unless the Court directs that you be excused from attending.
+
+**or**
+
+\[*In the case of any other person*.\] Whether or not you file and serve a notice of intention to appear, you may attend the Court when the application is heard to support or oppose the application.
+
+If you do not wish to appear either to support or to oppose the application but you do wish to be kept informed of what is happening in respect of the application, you must—
+
+- file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- serve a copy of the notice on each of the other parties to the proceedings. That copy may be delivered to the address for service given by the other party.
+
+###### Assistance
+
+You may instruct a lawyer to prepare on your behalf a notice of intention to appear. If you want a lawyer but think you cannot afford one, contact an office of the Family Court immediately. You may also see a specimen form of the notice of intention to appear at any office of the Family Court.
+
+###### Pre-hearing conference
+
+You will be given notice of the time and place at which the pre-hearing conference will be held. You will be requested to attend that conference.
+
+###### Copies of orders
+
+You will get copies of any orders made under this application.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+Date
+
+Registrar
+
+<a id="DLM2512680"></a>
 
 ### PPPR 16 Statement of consent to appointment as welfare guardian
 
-r [410(1)](#DLM150115)
+[r 410(1)](#DLM150115)
 
-###### Section [12(5)(d)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 12(5)(d)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_552_v1.jpg)
+###### (Front page—Form PPPR 1)
 
-<a id="DLM153074"></a>
+I, \[*full name of the proposed welfare guardian*\], of \[*address*\], \[*occupation*\], consent to be appointed under section 12 of the Protection of Personal and Property Rights Act 1988 as a welfare guardian for \[*full name of the person in respect of whom the application is made*\], in relation to the aspect (*or* aspects) of the personal care and welfare of that person that the Court specifies in the order.
+
+Dated \[*date*\].
+
+Signed by the above-named, \[*full name of the proposed welfare guardian*\], in the presence of—
+
+Signature of witness:
+
+Address:
+
+Occupation:
+
+<a id="DLM2512681"></a>
 
 ### PPPR 17 Statement of consent to appointment as manager
 
-r [410(2)](#DLM150115)
+[r 410(2)](#DLM150115)
 
-###### Section [31(5)(c)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 31(5)(c)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_553_v1.jpg)
+###### (Front page—Form PPPR 1)
 
-<a id="DLM153076"></a>
+I, \[*full name of the proposed manager*\], of \[*address*\], \[*occupation*\], consent to be appointed to be manager of certain property belonging to \[*full name of the person in respect of whom the application is made*\].
+
+Dated \[*date*\].
+
+Signed by the above-named, \[*full name of the proposed manager*\], in the presence of—
+
+Signature of witness:
+
+Address:
+
+Occupation:
+
+<a id="DLM2512682"></a>
 
 ### PPPR 18 Summons to party to attend pre-hearing conference
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Section [71](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127098), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 71](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127098), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_554_v1.jpg)
+###### (Heading—Form PPPR 2)
 
-<a id="DLM153078"></a>
+**To**
+
+You have failed to comply with a letter sent to you by post requesting you to attend a pre-hearing conference at \[*time*\] on \[*date*\] at \[*place*\].
+
+**You are summoned**  to attend a pre-hearing conference at \[*time*\] on \[*date*\] at \[*place*\].
+
+\*You are required to bring with you and produce \[*specify what is to be produced*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+If, without sufficient cause, you refuse or neglect to attend or to produce anything that you are required to produce, you may be prosecuted and fined.
+
+Date
+
+Judge
+
+<a id="DLM2512683"></a>
 
 ### PPPR 19 Personal order
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Section [10](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 10](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_555_v1.jpg)
+###### (Heading—Form PPPR 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_556_v1.jpg)
+On application made to it, the Court makes an order that—
 
-<a id="DLM153081"></a>
+- (\*(a) \[*name of the person in respect of whom the order is made*\] receive appropriate remuneration for work performed or to be performed by him (*or* her):
+- (\*(b) \[*full name*\], a parent of \[*full name of the person in respect of whom the order is made*\], make suitable arrangements for the care of \[*full name of the person in respect of whom the order is made*\] after that parent's death:
+- (\*(c) the arrangements made by \[*full name*\], a parent of \[*full name of the person in respect of whom the order is made*\], for the personal care of \[*full name of the person in respect of whom the order is made*\] after that parent's death be observed (*or* be varied) as follows: \[*set out the way in which the arrangements are to be observed or varied*\]:
+- (\*(d) \[*full name of the person in respect of whom the order is made*\] must enter (*or* attend at or leave) \[*name of institution*\]:
+- (\*(e) \[*full name of the person in respect of whom the order is made*\] be provided with living arrangements of the following kind: \[*specify the kind of living arrangements with which the person is to be provided*\]:
+- (\*(f) \[*full name of the person in respect of whom the order is made*\] be provided with medical advice of the following kind(s): \[*specify the kind(s) of medical advice the person is to receive*\]:
+- (\*(g) \[*full name of the person in respect of whom the order is made*\] be provided with educational, rehabilitative, therapeutic, or other services of the following kind(s): \[*specify the kind(s) of service the person is to receive*\]:
+- (\*(h) \[*full name of the person in respect of whom the order is made*\] must not leave New Zealand without the Court's permission (*or* only on the following conditions: \[*specify the conditions (if any) on which the person may leave New Zealand*\]):
+- (\*(i) appointing \[*full name*\] as next friend (*or* guardian *ad litem*) for \[*full name of the person in respect of whom the order is made*\] for the purposes of the following District Court proceedings: \[*specify the nature of the proceedings, and the District Court in which they are to be held*\].
+
+This order is made under section 10(1) \[*specify paragraph of section 10(1) of the Act under which the order is made*\] of the Protection of Personal and Property Rights Act 1988.
+
+\*This order is made with the consent of each party to the proceedings, and the Court is satisfied that \[*full name of the person in respect of whom the order is made*\] understands the nature and foresees the consequences of the order and consents to it.
+
+\*This order must expire with the close of \[*date*\].
+
+**or**
+
+\*\[*Full name*\], of \[*address*\], \[*occupation*\], must apply to the Court for a review of this order before \[*date*\]. This order expires on that date unless, on a review of the order, the Court decides that it must continue beyond that date.
+
+**or**
+
+\*This order is an interim order. It continues in force until the close of \[*date, being not more than 6 months after the date on which the order is made*.\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+<a id="DLM2512684"></a>
 
 ### PPPR 20 Order to administer property
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Section [11](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 11](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_557_v1.jpg)
+###### (Heading—Form PPPR 2)
 
-<a id="DLM153083"></a>
+On application made to it, the Court makes an order appointing \[*name of the appointee*\], of \[*address*\], \[*occupation*\], to administer, on behalf of \[*name of the person in respect of whom the order is made*\], of \[*address*\], \[*occupation*\], the following property (*or* income *or* benefit), being property belonging to that person (*or* to which that person may become entitled): \[*specify the property, income, or benefit to be administered*\].
+
+\[*Name of the appointee*\] is required to administer the property (*or* income or benefit) in a way that enables or encourages \[*name of the person in respect of whom the order is made*\] to exercise and develop the capacity that person has to the greatest extent possible.
+
+This order is made under sections 10(1)(j) and 11 of the Protection of Personal and Property Rights Act 1988.
+
+\*This order is made with the consent of each party to the proceedings, the Court being satisfied that \[*full name of the person in respect of whom the order is made*\] understands the nature and foresees the consequences of the order and consents to it.
+
+\*\[*Name of appointee*\] must apply to the Court for a review of this order not later than \[*a date not later than 3 years after the date of the order*\]. This order must expire on that date unless, on a review of the order, the Court decides that it must continue beyond that date.
+
+**or**
+
+\*This order is an interim order. It is made pending the final determination of the application. It expires with the close of \[*date, being not more than 6 months after the date on which the order is made*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date
+
+Registrar
+
+<a id="DLM2512685"></a>
 
 ### PPPR 21 Order for appointment of welfare guardian
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_558_v1.jpg)
+###### (Heading—Form PPPR 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_559_v1.jpg)
+On application made to it, the Court makes an order appointing \[*name of the appointee*\], of \[*address*\], \[*occupation*\], to be a welfare guardian for \[*name of the person in respect of whom the order is made*\], of \[*address*\], \[*occupation*\].
 
-<a id="DLM153086"></a>
+\*This order is made with the consent of each party to the proceedings, the Court being satisfied that the person in respect of whom the application was made understands and foresees the consequences of the order and consents to it.
+
+***either***
+
+\[*If the order is made under section 12 of the Act.*\]
+
+This order is made under section 12 of the Protection of Personal and Property Rights Act 1988.
+
+The welfare guardian is appointed in relation to the following aspect(s) of the personal care and welfare of \[*name of the person in respect of whom the order is made*\]:
+
+\[*specify each aspect of the person's personal care and welfare in relation to which the welfare guardian is appointed*\].
+
+\*The welfare guardian must apply to this Court for a review of this order not later than \[*a date not later than 3 years after the date of the order*\]. This order expires on that date unless, on a review of the order, the Court decides that it must continue beyond that date.
+
+***or***
+
+\[*If the order is made under section 14 of the Act.*\]
+
+\*This order is an interim order. It continues in force until the close of \[*date, being not more than 6 months after the date on which the order is made*\].
+
+***or***
+
+\[*If the order is made under section 23 of the Act.*\]
+
+This order is made under section 23 of the Protection of Personal and Property Rights Act 1988.
+
+The function of the welfare guardian is to take all reasonable steps to ensure that \[*full name of the person who has so far failed to comply with the order*\] complies with the order of this Court dated \[*date*\].
+
+The welfare guardian must cease to act on the day \[*date*\], and on that date this order expires.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Registrar
+
+<a id="DLM2512686"></a>
 
 ### PPPR 22 Order for appointment of manager
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
-###### Section [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+[Section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), Protection of Personal and Property Rights Act 1988
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_560_v1.jpg)
+###### (Heading—Form PPPR 2)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_561_v1.jpg)
+On application made to it, the Court makes an order appointing \[*full name of appointee*\], of \[*address*\], \[*occupation*\], to act as manager of property belonging to \[*full name of the person in respect of whom the order is made*\], of \[*address*\], \[*occupation*\].
 
-<a id="DLM1638274"></a>
+This order applies to all the property of \[*full name of the person in respect of whom the order is made*\].
+
+***or***
+
+This order applies only to the following property belonging to \[*full name of the person in respect of whom the order is made*\]:
+
+\[*specify the property in respect of which the appointee is appointed manager*\].
+
+The manager has all the powers specified in Schedule 1 of the Act.
+
+***or***
+
+The manager has, in respect of the property to which this order relates, the following rights and powers, all of which are specified in clause 1 of Schedule 1 of the Protection of Personal and Property Rights Act 1988:
+
+\[*specify rights and powers of manager*\].
+
+\*The manager also has, in respect of the property to which this order relates, the following additional rights and powers:
+
+\[*specify additional rights and powers of manager*\].
+
+\*The manager's rights and powers are subject to the following restrictions:
+
+\[*specify restrictions on rights and powers of manager*\].
+
+\*The manager must apply to this Court for a review of this order not later than \[*a date not later than 3 years after the date of the order*\]. This order expires on that date unless, on a review of the order, the Court decides that it must continue beyond that date.
+
+***or***
+
+\*This order is a temporary order. It expires with the close of \[*date, being not more than 3 months after the date on which the order is made*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+\_\_\_\_
+
+Date
+
+\_\_\_\_
+
+Registrar
+
+<a id="DLM2512687"></a>
 
 ### PPPR 23 Application by attorney for directions
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
 [Section 101](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127564), Protection of Personal and Property Rights Act 1988
 
@@ -10848,7 +18999,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 ###### Information sheet
 
-A duly completed information sheet (in [form PPPR 14](#DLM153064)) must accompany this application.
+A duly completed information sheet (in form PPPR 14) must accompany this application.
 
 ###### Meaning of the term relevant health practitioner
 
@@ -10869,11 +19020,11 @@ When filing this application you must lodge in the office of the Court, unless t
 
 </details>
 
-<a id="DLM1638275"></a>
+<a id="DLM2512054"></a>
 
 ### PPPR 24 Application for exercise of Court's jurisdiction in respect of enduring power of attorney
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
 [Sections 102](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127565) and [102A](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634699), Protection of Personal and Property Rights Act 1988
 
@@ -11039,7 +19190,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 ###### Information sheet
 
-A duly completed information sheet (in [form PPPR 14](#DLM153064)) must accompany this application.
+A duly completed information sheet (in form PPPR 14) must accompany this application.
 
 ###### Meaning of the term relative
 
@@ -11071,11 +19222,11 @@ When filing this application you must, if possible, lodge in the office of the C
 
 </details>
 
-<a id="DLM1638276"></a>
+<a id="DLM2512074"></a>
 
 ### PPPR 25 Application for review of attorney's decision
 
-r [406](#DLM150111)
+[r 406](#DLM150111)
 
 [Section 103](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127566), Protection of Personal and Property Rights Act 1988
 
@@ -11221,7 +19372,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 ###### Information sheet
 
-A duly completed information sheet (in [form PPPR 14](#DLM153064)) must accompany this application.
+A duly completed information sheet (in form PPPR 14) must accompany this application.
 
 ###### Meaning of the term relative
 
@@ -11248,14 +19399,6 @@ Marie Shroff,
 
 Clerk of the Executive Council.
 
-<a id="DLM153090"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 21 October 2002, regulate the practice and procedure of Family Courts in proceedings that they have jurisdiction to hear and determine.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 19 September 2002.
@@ -11264,13 +19407,17 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is an eprint of the Family Courts Rules 2002. It incorporates all the amendments to the rules as at 3 August 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Family Courts Rules 2002. It incorporates all the amendments to the rules as at 28 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Domestic Violence Amendment Act 2009 (2009 No 43): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md)
 
 [Family Courts Amendment Rules 2009](../2009/185-family-courts-amendment-rules-2009.md#DLM2167013) (SR 2009/185)
 
