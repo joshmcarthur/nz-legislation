@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 November 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -104,6 +104,11 @@ In this rule, unless the context otherwise requires,—
 - (a) in relation to any portion of a roadway not marked with a flush median, means 1 or more broken or solid lines of paint or raised studs (or any combination of those lines and studs) intended to separate opposing traffic:
 - (b) in relation to any portion of a roadway marked with a flush median, means the longitudinal white line that forms the left side of the flush median as viewed by a driver facing forward
 
+**child safety lock** means a device that—
+
+- (a) is installed in a vehicle during the vehicle's manufacture; and
+- (b) prevents a door in the vehicle being opened from inside the vehicle
+
 **civil defence emergency vehicle** means a vehicle operated under the instructions of a controller appointed under [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 in an emergency as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act
 
 **controlled intersection** means any intersection where the traffic is for the time being controlled by an enforcement officer, a stop sign, a give-way sign, a hand-held stop sign, a roundabout, or traffic signals
@@ -119,6 +124,8 @@ In this rule, unless the context otherwise requires,—
 
 - (a) means part of the road that is physically separated from the roadway that is intended for the use of cyclists, but which may be used also by pedestrians; and
 - (b) includes a cycle track formed under [section 332](../../../act/public/1974/66-local-government-act-1974.md#DLM420453) of the Local Government Act 1974
+
+**daytime running lamp** has the same meaning as in Part 2 of the Land Transport Rule: Vehicle Lighting 2004
 
 **defence fire brigade** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975
 
@@ -182,11 +189,14 @@ In this rule, unless the context otherwise requires,—
 
 **half-way**, in relation to a roundabout, means a roadway that is straight ahead or substantially straight ahead from the road-way on which a driver enters a roundabout
 
-**headlamp** means a lamp designed to illuminate the road ahead of a vehicle and that is—
+**headlamp**,—
 
-- (a) a dipped-beam headlamp; or
-- (b) a main-beam headlamp; or
-- (c) a combination of a dipped-beam headlamp and a main-beam headlamp
+- (a) for a vehicle that is not a cycle, means a lamp that is—
+  - (i) designed to illuminate the road ahead of the vehicle; and
+  - (ii) a dipped-beam headlamp, a main-beam headlamp, or a combination of the two:
+- (b) for a cycle, means a lamp that is—
+  - (i) forward-facing; and
+  - (ii) sufficiently brilliant to be visible in normal atmospheric conditions for a distance of at least 100 m when it is switched on
 
 **heavy motor vehicle** means a motor vehicle that has a gross vehicle mass exceeding 3 500 kg
 
@@ -215,6 +225,8 @@ In this rule, unless the context otherwise requires,—
   - (i) a cycle lane; and
   - (ii) a lane for the use of vehicular traffic that is at least 2.5 m wide; and
   - (iii) a lane of a two-way road divided by a centre line
+
+**large passenger service vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Act
 
 **left side**, in relation to a vehicle, means the side to the left of the vehicle when the vehicle is facing forward
 
@@ -259,6 +271,13 @@ In this rule, unless the context otherwise requires,—
 
 **median** means a strip of land that may be part of a road and that separates vehicles travelling in opposite directions
 
+**mobile phone**—
+
+- (a) includes a portable electronic device whose functions include being a telephone:
+- (b) does not include a CB radio:
+- (c) does not include any other kind of two-way radio:
+- (d) does not include an earpiece or mouthpiece that is connected, physically or otherwise, to a mobile phone to allow a driver to use the phone without holding or manipulating it
+
 **mobility device** means—
 
 - (a) a vehicle that—
@@ -268,7 +287,10 @@ In this rule, unless the context otherwise requires,—
 
 **moped** means a motor vehicle running on 2 or 3 wheels that is fitted with a motor having a power output not exceeding 2 kW and is designed to be ridden at a speed not exceeding 50 km per hour under normal conditions of use
 
-**motor vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Act
+**motor vehicle**—
+
+- (a) has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Act; and
+- (b) in [Part 5](#DLM303082), includes a light rail vehicle
 
 **motorcycle**—
 
@@ -363,6 +385,11 @@ In this rule, unless the context otherwise requires,—
 
 **safe stopping distance** means the minimum distance required for a driver of normal vision, driving at a safe operating speed for the road, to recognise a hazard and decelerate with normal braking to stop completely before reaching the hazard
 
+**safety chain** means a chain or steel wire rope running from the rear of a vehicle to the front of a trailer for the purposes of—
+
+- (a) retaining the link between the vehicle and the trailer; and
+- (b) restricting the movement of the trailer if the link fails
+
 **safety zone** means a portion of roadway—
 
 - (a) indicated by a structure installed on the roadway; and
@@ -383,6 +410,10 @@ In this rule, unless the context otherwise requires,—
 
 **signalling device** means a vehicle lamp by means of which the driver can indicate the driver's manoeuvring intentions; and includes a stop lamp and a direction-indicator lamp
 
+**small passenger service vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Act
+
+**special signal for pedestrians** means a signal to pedestrians, riders of mobility devices, and riders of wheeled recreational devices
+
 **special vehicle lane** means a lane defined by signs or markings as restricted to a specified class or classes of vehicle; and includes a bus lane, a transit lane, a cycle lane, and a light rail vehicle lane
 
 **static roll threshold** has the same meaning as the term **Static Roll Threshold (SRT)** in Part 2 of Land Transport Rule 41001: Vehicle Dimensions and Mass 2002
@@ -392,6 +423,13 @@ In this rule, unless the context otherwise requires,—
 **stop lamp** means a lamp that is designed to operate when the service brake is activated
 
 **territorial authority** has the same meaning as in [section 5](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**towing connection**—
+
+- (a) means the combination of components that enables 1 vehicle to tow or be towed by another vehicle; and
+- (b) includes a drawbar and its associated safety chain or chains; and
+- (c) includes a drawbeam and coupling and their associated safety chain or chains; and
+- (d) includes a towbar and its associated safety chain or chains
 
 **traction engine** means a vehicle that—
 
@@ -459,23 +497,33 @@ In this rule, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Rule 1.6 **approved disabled person’s parking permit**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
-- Rule 1.6 **bus lane** paragraph (b): substituted, on 15 September 2005, by [clause 5(1)](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344936) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
-- Rule 1.6 **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Rule 1.6 **enforcement officer** paragraph (b): amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Rule 1.6 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Rule 1.6 **mobility device**: substituted, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Rule 1.6 **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Rule 1.6 **motorcycle** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Rule 1.6 **motorway**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Rule 1.6 **passenger service vehicle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Rule 1.6 **power-assisted cycle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Rule 1.6 **service brake**: inserted, on 1 October 2007, by [clause 6(1)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Rule 1.6 **stop lamp**: substituted, on 1 October 2007, by [clause 6(2)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Rule 1.6 **territorial authority**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
-- Rule 1.6 **transit lane** paragraph (e): added, on 15 September 2005, by [clause 5(2)](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344936) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
-- Rule 1.6 **vehicle recovery service vehicle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Rule 1.6 **wheeled recreational device** paragraph (b): amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 1.6 **approved disabled person’s parking permit**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+- Clause 1.6 **bus lane** paragraph (b): substituted, on 15 September 2005, by [clause 5(1)](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344936) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
+- Clause 1.6 **child safety lock**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **daytime running lamp**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 1.6 **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Clause 1.6 **enforcement officer** paragraph (b): amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Clause 1.6 **headlamp**: substituted, on 1 November 2009, by [clause 6(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **large passenger service vehicle**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **mobile phone**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **mobility device**: substituted, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 1.6 **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 1.6 **motor vehicle**: substituted, on 1 November 2009, by [clause 6(3)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **motorcycle** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 1.6 **motorway**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 1.6 **passenger service vehicle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 1.6 **power-assisted cycle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 1.6 **safety chain**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **service brake**: inserted, on 1 October 2007, by [clause 6(1)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 1.6 **small passenger service vehicle**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **special signal for pedestrians**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **stop lamp**: substituted, on 1 October 2007, by [clause 6(2)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 1.6 **territorial authority**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+- Clause 1.6 **towing connection**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **transit lane** paragraph (e): added, on 15 September 2005, by [clause 5(2)](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344936) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
+- Clause 1.6 **vehicle recovery service vehicle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 1.6 **wheeled recreational device** paragraph (b): amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -579,17 +627,25 @@ SR 1976/227 [r 16](../1976/227-traffic-regulations-1976.md#DLM50874)
 - (a) must drive as far as practicable entirely within a lane except when complying with subclause 2.1(2) or when changing lanes; and
 - (b) must not move from a lane until he or she has first ascertained that the manoeuvre may be made safely.
 
-(3) However, a driver may drive, either wholly or partly, in a lane that is unavailable to the driver under subclause (1) or subclause 4.6(2) to (4) if—
+(3) However, a driver may drive wholly or partly in a lane that is unavailable to the driver under subclause (1) or clause 4.6(2) to (4) if—
 
-- (a) it is impracticable to proceed otherwise because of the size of the driver's vehicle or the size of the load on the driver's vehicle or because of a road obstruction, and driving in that lane can be done safely and without impeding other traffic; or
-- (b) subject to giving way to vehicles entitled to use the lane,—
-  - (i) the driver crosses the lane in order to make a turn; or
-  - (ii) the lane is a special vehicle lane, and the driver crosses the lane in order to park in a place clear of that lane; or
-  - (iii) the driver is driving a passenger service vehicle or goods vehicle and the lane is not reserved for a vehicle of that class, and the driver crosses the lane in order to enter a specified stopping place or loading zone to pick up or drop off any passengers or load; or
-  - (iv) the driver crosses the lane in order to leave a road; or
-  - (v) the driver crosses the lane in order to enter a marked lane or line of traffic from the side of the road or from another marked lane.
+- (a) it is impracticable to proceed otherwise because of—
+  - (i) the size of the driver's vehicle; or
+  - (ii) the size of the load on the driver's vehicle; or
+  - (iii) a road obstruction; and
+- (b) driving in that lane can be done safely and without impeding other traffic.
 
-(4) A driver using a lane in accordance with subclause (3)(b) must keep his or her use of the lane to the minimum necessary in order to complete his or her manoeuvre.
+(4) A driver may also drive wholly or partly in a lane that is unavailable to the driver under subclause (1) or clause 4.6(2) to (4) if the driver—
+
+- (a) drives in the lane to cross it to—
+  - (i) make a turn; or
+  - (ii) leave a road; or
+  - (iii) enter a marked lane or line of traffic from the side of the road; or
+  - (iv) enter a marked lane or line of traffic from another marked lane; or
+  - (v) park in a place clear of a special vehicle lane, if the lane that the driver crosses is a special vehicle lane; or
+  - (vi) enter a specified stopping place or loading zone to pick up or drop off passengers or a load, if the driver is driving a passenger service vehicle or goods vehicle and the lane that the driver crosses is not reserved for a vehicle of that class; and
+- (b) drives in the lane for the minimum length necessary to complete the manoeuvre and for no more than a maximum length of 50 m; and
+- (c) gives way to vehicles entitled to use the lane.
 
 (5) A driver who is turning across a light rail vehicle lane or safety zone must not impede the progress of any light rail vehicle travelling along the same roadway in the same or opposite direction.
 
@@ -597,7 +653,9 @@ SR 1976/227 [rr 5](../1976/227-traffic-regulations-1976.md#DLM50832), [7(1A), (1
 
 <details><summary>Amendment history</summary>
 
-- Rule 2.3(1)(f): substituted, on 17 January 2008, by [clause 7](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063614) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+- Clause 2.3(1)(f): substituted, on 17 January 2008, by [clause 7](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063614) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+- Clause 2.3(3): substituted, on 1 November 2009, by [clause 7](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255768) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 2.3(4): substituted, on 1 November 2009, by [clause 7](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255768) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 
 </details>
 
@@ -628,6 +686,32 @@ SR 1976/227 [r 6](../1976/227-traffic-regulations-1976.md#DLM50835)
 (3) A driver is not in breach of subclause (2) if the driver proves that, in the interests of safety, the driver moved as far as practicable to the left of the roadway on which the driver was travelling and slowed or stopped the vehicle in advance of the point where he or she intended to turn right until the roadway was clear of traffic turning right from the centre of the road and it was safe to turn.
 
 SR 1976/227 [r 7(1), (2)](../1976/227-traffic-regulations-1976.md#DLM50837)
+
+<a id="DLM2510800"></a>
+
+#### 2.5A Cyclists turning right at intersections
+
+(1) A cyclist may turn right at an intersection by making a right turn in accordance with [clause 2.5(2) or (3)](#DLM303046).
+
+(2) Alternatively, a cyclist may turn right at an intersection by making a hook turn. To make a hook turn, the cyclist must do the following:
+
+- (a) approach and enter the intersection from as close as practicable to the far left side of the roadway that the cyclist is leaving; and
+- (b) move forward into the intersection while—
+  - (i) keeping as close as practicable to the far left side of the intersection; and
+  - (ii) keeping as clear as practicable of any marked foot crossing; and
+  - (iii) keeping clear of any driver turning left from the left side of the roadway that the cyclist is leaving; and
+- (c) go as close as practicable to the far left side of the roadway that the cyclist is entering; and
+- (d) turn the cycle so that it is facing the roadway that the cyclist is entering; and
+- (e) remain at the far left side of the roadway that the cyclist is entering until,—
+  - (i) if there are traffic signals at the intersection, the signal on the roadway that the cyclist is entering turns green; or
+  - (ii) if there are no traffic signals at the intersection, there are no approaching drivers on the roadway that the cyclist is leaving to whom the cyclist must give way; and
+- (f) move forward into the roadway that the cyclist is entering.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2.5A: inserted, on 1 November 2009, by [clause 8](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255769) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 ### Passing
 
@@ -739,9 +823,17 @@ SR 1976/227 [r 3A(1)–(3)](../1976/227-traffic-regulations-1976.md#DLM50827)
 
 #### 2.13 Driving along footpath
 
-A driver must not drive a motor vehicle along a footpath.
+(1) A driver must not drive a motor vehicle along a footpath.
+
+(2) Subclause (1) does not apply to a person who rides a moped or motorcycle on a footpath in the course of delivering newspapers, mail, or printed material to letter boxes if the road controlling authority has authorised the use of the footpath for that purpose.
 
 SR 1976/227 [r 14](../1976/227-traffic-regulations-1976.md#DLM50868)
+
+<details><summary>Amendment history</summary>
+
+- Clause 2.13(2): added, on 1 November 2009, by [clause 9](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255771) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303058"></a>
 
@@ -776,25 +868,35 @@ SR 1976/227 [r 18(1), (3), (6)](../1976/227-traffic-regulations-1976.md#DLM50879
 - (a) a driver facing the signal may proceed straight ahead or may turn left or right at an intersection unless a red signal in the form of an arrow or a special sign prohibits that movement:
 - (b) a driver facing the signal, including a driver turning left or right, must—
   - (i) proceed with due regard to the safety of other road users; and
-  - (ii) give way to pedestrians lawfully crossing or about to cross the roadway; and
+  - (ii) give way to pedestrians, riders of mobility devices, and riders of wheeled recreational devices lawfully crossing or about to cross the roadway; and
   - (iii) give way to motor vehicles and cycles lawfully proceeding straight ahead:
 - (c) a driver facing the signal and turning left must give way to vehicles approaching from the opposite direction and lawfully turning or about to turn right.
 
-(2) While a green signal in the form of a disc is the only signal displayed, pedestrians facing the signal may proceed across the roadway unless a special signal for pedestrians indicates a flashing or steady red standing human figure symbol.
+(2) While a green signal in the form of a disc is the only signal displayed, pedestrians, riders of mobility devices, and riders of wheeled recreational devices facing the signal may proceed across the roadway unless a special signal for pedestrians indicates a flashing or steady red standing human figure symbol.
 
-(3) If 2 drivers travelling in opposite directions each have a green signal to proceed and this clause does not specify who must give way, the driver required by [Part 4](#DLM303074) to give way must give way accordingly.
+(3) If 2 drivers travelling in opposite directions each has a green signal to proceed and this clause does not specify who must give way, the driver required by [clause 4.2](#DLM303076) to give way must give way accordingly.
 
 (4) While a steady yellow signal in the form of a disc is displayed,—
 
 - (a) a driver facing the signal must not enter the controlled area while the signal is displayed unless the driver's vehicle is, when the signal first appears, so close to the controlled area that it cannot safely be stopped before entering the area:
-- (b) pedestrians facing the signal must not enter the roadway unless a special signal for pedestrians indicates a green walking human figure symbol.
+- (b) pedestrians, riders of mobility devices, and riders of wheeled recreational devices facing the signal must not enter the roadway unless a special signal for pedestrians indicates a green walking human figure symbol.
 
 (5) While a steady red signal in the form of a disc is displayed or 2 alternately flashing red signals in the form of a disc are displayed,—
 
 - (a) a driver of a vehicle facing the signal or signals must not enter the controlled area, but a cyclist may enter ahead of a marked vehicle limit line and stop behind a marked cycle limit line:
-- (b) pedestrians facing the signal or signals must not enter the roadway unless a special signal for pedestrians indicates a green walking human figure symbol.
+- (b) pedestrians, riders of mobility devices, and riders of wheeled recreational devices facing the signal or signals must not enter the roadway unless a special signal for pedestrians indicates a green walking human figure symbol.
 
 SR 1976/227 [r 18(5)(a), (c), (e)](../1976/227-traffic-regulations-1976.md#DLM50879)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3.2(1)(b)(ii): substituted, on 1 November 2009, by [clause 10(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255772) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 3.2(2): substituted, on 1 November 2009, by [clause 10(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255772) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 3.2(3): substituted, on 1 November 2009, by [clause 10(3)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255772) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 3.2(4)(b): substituted, on 1 November 2009, by [clause 10(4)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255772) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 3.2(5)(b): substituted, on 1 November 2009, by [clause 10(5)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255772) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303063"></a>
 
@@ -803,17 +905,17 @@ SR 1976/227 [r 18(5)(a), (c), (e)](../1976/227-traffic-regulations-1976.md#DLM50
 (1) While a green signal in the form of an arrow is displayed,—
 
 - (a) a driver facing the signal may enter the controlled area and proceed only in the direction indicated by the signal, with due regard to the safety of other road users:
-- (b) pedestrians facing the signal must not enter the roadway unless a special signal for pedestrians indicates a green walking human figure symbol.
+- (b) pedestrians, riders of mobility devices, and riders of wheeled recreational devices facing the signal must not enter the roadway unless a special signal for pedestrians indicates a green walking human figure symbol.
 
 (2) While a yellow signal in the form of an arrow is displayed,—
 
 - (a) a driver facing the signal must not enter the controlled area and must not make the movement indicated by the signal, unless the driver intends to proceed in the direction indicated by the signal and, when the signal first appears, the driver's vehicle is so close to the controlled area that it cannot safely be stopped before entering the area:
-- (b) pedestrians facing the signal must not enter the roadway unless a special signal for pedestrians indicates a green walking human figure symbol.
+- (b) pedestrians, riders of mobility devices, and riders of wheeled recreational devices facing the signal must not enter the roadway unless a special signal for pedestrians indicates a green walking human figure symbol.
 
 (3) While a red signal in the form of an arrow is displayed,—
 
 - (a) a driver facing the signal must not enter the controlled area to proceed in the direction indicated by the signal:
-- (b) pedestrians facing the signal must not enter the roadway unless a special signal for pedestrians indicates a green walking human figure symbol.
+- (b) pedestrians, riders of mobility devices, and riders of wheeled recreational devices facing the signal must not enter the roadway unless a special signal for pedestrians indicates a green walking human figure symbol.
 
 (4) However, when a signal in the form of an arrow is displayed simultaneously with any other signal, in a single or a multi-column traffic signal display,—
 
@@ -821,6 +923,14 @@ SR 1976/227 [r 18(5)(a), (c), (e)](../1976/227-traffic-regulations-1976.md#DLM50
 - (b) no other signal or signals apply to that vehicular traffic.
 
 SR 1976/227 [r 18(5)(b), (d), (f), (g)](../1976/227-traffic-regulations-1976.md#DLM50879)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3.3(1)(b): substituted, on 1 November 2009, by [clause 11(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255773) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 3.3(2)(b): substituted, on 1 November 2009, by [clause 11(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255773) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 3.3(3)(b): substituted, on 1 November 2009, by [clause 11(3)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255773) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303064"></a>
 
@@ -935,12 +1045,21 @@ SR 1976/227 [r 13](../1976/227-traffic-regulations-1976.md#DLM50865)
 
 (6) A driver who intends to leave a roundabout must, if practicable, make any left-turn signal immediately before the intended exit and after any intervening exit from a roundabout.
 
+(6A) It is not a breach of subclause (5) or (6) for the rider of a cycle not to signal if is it impracticable for him or her to make an arm signal.
+
 (7) It is not a breach of this clause if—
 
-- (a) arm signals are not practicable or clearly visible because of the construction, equipment, or loading of the vehicle; and
+- (a) arm signals are impracticable or not clearly visible because of the construction, equipment, or loading of the vehicle; and
 - (b) the vehicle is not required to be fitted with the relevant approved signalling device and is not fitted with the device.
 
 SR 1976/227 [r 15](../1976/227-traffic-regulations-1976.md#DLM50870)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3.10(6A): inserted, on 1 November 2009, by [clause 12(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255774) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 3.10(7)(a): amended, on 1 November 2009, by [clause 12(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255774) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303072"></a>
 
@@ -978,9 +1097,18 @@ A driver must make way, by stopping if necessary, as soon as practicable with sa
 - (a) stop his or her vehicle before entering the path of any possible vehicle flow at such a position as to be able to ascertain whether the way is clear for the driver to proceed; and
 - (b) give way to any vehicles approaching or crossing the intersection from a roadway not controlled by a stop sign.
 
-(2) A driver approaching or entering an intersection on a roadway where the vehicles moving in the direction in which the driver is travelling is controlled by a give-way sign at or near the intersection must give way to any vehicles approaching or crossing the intersection from a roadway not controlled by either a stop sign or a give-way sign.
+(2) A driver approaching or entering an intersection on a roadway where the vehicles moving in the direction in which the driver is travelling are controlled by a give-way sign at or near the intersection must give way to any vehicles approaching or crossing the intersection from a roadway not controlled by either a stop sign or a give-way sign.
+
+(3) A driver approaching a section of road suitable for travel in only 1 direction and controlled by a one-way give-way sign at or near the section must give way to vehicles on or approaching the section.
 
 SR 1976/227 [r 9(1), (2)](../1976/227-traffic-regulations-1976.md#DLM50848)
+
+<details><summary>Amendment history</summary>
+
+- Clause 4.1(2): amended, on 1 November 2009, by [clause 13(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255775) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 4.1(3): added, on 1 November 2009, by [clause 13(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255775) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303076"></a>
 
@@ -1002,25 +1130,32 @@ SR 1976/227 [r 9(3), (4)](../1976/227-traffic-regulations-1976.md#DLM50848)
 
 <details><summary>Amendment history</summary>
 
-- Rule 4.2(1): amended, on 1 October 2007, by [clause 7(1)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Rule 4.2(1)(a): amended, on 1 October 2007, by [clause 7(2)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Rule 4.2(1)(a): amended, on 1 October 2007, by [clause 7(3)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Rule 4.2(1)(b): amended, on 1 October 2007, by [clause 7(4)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Rule 4.2(1)(b): amended, on 1 October 2007, by [clause 7(5)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Rule 4.2(1)(c): amended, on 1 October 2007, by [clause 7(6)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Rule 4.2(1)(c): amended, on 1 October 2007, by [clause 7(7)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Rule 4.2(2): substituted, on 1 October 2007, by [clause 7(8)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
-- Rule 4.2(2A): inserted, on 1 October 2007, by [clause 7(8)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1): amended, on 1 October 2007, by [clause 7(1)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1)(a): amended, on 1 October 2007, by [clause 7(2)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1)(a): amended, on 1 October 2007, by [clause 7(3)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1)(b): amended, on 1 October 2007, by [clause 7(4)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1)(b): amended, on 1 October 2007, by [clause 7(5)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1)(c): amended, on 1 October 2007, by [clause 7(6)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1)(c): amended, on 1 October 2007, by [clause 7(7)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(2): substituted, on 1 October 2007, by [clause 7(8)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(2A): inserted, on 1 October 2007, by [clause 7(8)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 
 </details>
 
 <a id="DLM303077"></a>
 
-#### 4.3 Giving way where intersection controlled by traffic signals or enforcement officer
+#### 4.3 Giving way where intersection controlled by enforcement officer
 
-[Clauses 4.1](#DLM303075) and [4.2](#DLM303076) do not apply to an intersection while it is controlled by traffic signals or an enforcement officer.
+[Clauses 4.1](#DLM303075) and [4.2](#DLM303076) do not apply to an intersection while it is controlled by an enforcement officer.
 
 SR 1976/227 [r 9(6)](../1976/227-traffic-regulations-1976.md#DLM50848)
+
+<details><summary>Amendment history</summary>
+
+- Clause 4.3 heading: amended, on 1 November 2009, by [clause 14(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255776) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 4.3: amended, on 1 November 2009, by [clause 14(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255776) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303078"></a>
 
@@ -1053,9 +1188,15 @@ SR 1976/227 [r 10](../1976/227-traffic-regulations-1976.md#DLM50851)
 
 (4) A driver approaching a multi-lane roundabout who intends to leave the roundabout more than half-way around the round-about must enter the roundabout from the right-hand lane or from a lane marked by lane-use arrows for traffic intending to leave more than half-way around.
 
-(5) Subclauses (2) to (4) are subject to paragraph 2.3(3)(a) (which relates to the use of lanes that are usually unavailable).
+(5) Subclauses (2) to (4) are subject to clause 2.3(3) and (4) (which relate to the use of lanes that are usually unavailable).
 
 (6) The required drivers' signals for entering and leaving a round-about are set out in [clause 3.10(5) and (6)](#DLM303071).
+
+<details><summary>Amendment history</summary>
+
+- Clause 4.6(5): amended, on 1 November 2009, by [clause 15](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255777) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303081"></a>
 
@@ -1112,30 +1253,40 @@ SR 1976/227 [r 25(2)](../1976/227-traffic-regulations-1976.md#DLM51022)
 
 #### 5.4 Speed limits for vehicles towing other vehicles
 
-(1) A driver must not drive on a road at a speed exceeding 90 km per hour any vehicle that is being used to tow—
+(1) A driver must not drive on a road at a speed exceeding 90 km per hour a vehicle that is towing, using a rigid towing connection, a vehicle normally propelled by mechanical power that is not a motorcycle or all terrain vehicle.
 
-- (a) a trailer or trailers; or
-- (b) a vehicle normally propelled by mechanical power.
+(2) A driver must not drive on a road at a speed exceeding 50 km per hour a vehicle that is towing, using a non-rigid towing connection, a vehicle normally propelled by mechanical power that is not a motorcycle or all terrain vehicle.
 
-(2) Subclause (1) is subject to subclauses (3) and (4).
+(3) A driver must not drive on a road at a speed exceeding 30 km per hour a vehicle that is towing a mechanically disabled motorcycle or all terrain vehicle, as permitted by [clause 7.18(6)](#DLM303638).
 
-(3) A driver must not drive on a road at a speed exceeding 40 km per hour any cycle, moped, motorcycle, or all terrain vehicle that is being used to tow a trailer that, together with its load, exceeds 50% of the unladen weight of the cycle, moped, motorcycle, or all terrain vehicle.
+(4) A driver must not drive on a road at a speed exceeding 90 km per hour a vehicle that is towing a trailer or trailers. This subclause is overridden by subclause (5).
 
-(4) A driver must not drive on a road any motor vehicle that is being used to tow a motorcycle or an all terrain vehicle unless the motorcycle or all terrain vehicle is mechanically disabled and the speed does not exceed 30 km per hour.
+(5) A driver must not drive on a road at a speed exceeding 40 km per hour a cycle, moped, motorcycle, or all terrain vehicle that is towing a trailer that, together with its load, exceeds 50% of the unladen weight of the cycle, moped, motorcycle, or all terrain vehicle.
 
-SR 1974/218 [r 9(2A), (2B)](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44399); SR 1976/227 [r 21(5), (5A), (8), (9)](../1976/227-traffic-regulations-1976.md#DLM50898)
+<details><summary>Amendment history</summary>
+
+- Clause 5.4: substituted, on 1 November 2009, by [clause 16](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255778) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303087"></a>
 
-#### 5.5 Speed limit for heavy motor vehicles
+#### 5.5 Speed limits for heavy motor vehicles
 
 (1) A driver must not operate at a speed in excess of 90 km per hour a heavy motor vehicle.
 
-(2) A driver must not operate a heavy motor vehicle constructed without springs or other effective cushioning apparatus between its road wheels and its chassis at a speed in excess of the appropriate speeds set out in subclause (1) or [clause 5.4(1)](#DLM303086) reduced by 50%.
+(2) A driver must not operate a heavy motor vehicle constructed without springs or other effective cushioning apparatus between its road wheels and its chassis at a speed in excess of 45 km per hour.
 
 (3) However, subclause (2) does not apply when the unsprung axles are connected to the vehicle chassis by a longitudinal walking beam or beams.
 
 SR 1974/218 [r 9(1), (5)](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44399)
+
+<details><summary>Amendment history</summary>
+
+- Clause 5.5 heading: amended, on 1 November 2009, by [clause 17(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255780) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 5.5(2): amended, on 1 November 2009, by [clause 17(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255780) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303088"></a>
 
@@ -1154,13 +1305,19 @@ SR 1976/227 [r 21(6), (7)](../1976/227-traffic-regulations-1976.md#DLM50898)
 
 #### 5.7 Speed limits for light rail vehicles
 
-(1) For the purposes of this Part, **motor vehicle** includes a light rail vehicle.
+(1) *\[Revoked\]*
 
 (2) A driver must not drive a light rail vehicle in any shared zone at a speed exceeding 10 km per hour.
 
 (3) A driver must not drive a light rail vehicle at a speed exceeding the maximum speed limit specified in the safety system of the operator of the vehicle that has been approved under [section 6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989.
 
 SR 1976/227 [r 21(15)–(17)](../1976/227-traffic-regulations-1976.md#DLM50898)
+
+<details><summary>Amendment history</summary>
+
+- Clause 5.7(1): revoked, on 1 November 2009, by [clause 18](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255783) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303091"></a>
 
@@ -1193,8 +1350,8 @@ SR 1976/227 [r 22](../1976/227-traffic-regulations-1976.md#DLM51012)
 
 <details><summary>Amendment history</summary>
 
-- Rule 5.9(4)(e): substituted, on 15 September 2005, by [clause 6](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344937) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
-- Rule 5.9(4)(f): added, on 15 September 2005, by [clause 6](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344937) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
+- Clause 5.9(4)(e): substituted, on 15 September 2005, by [clause 6](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344937) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
+- Clause 5.9(4)(f): added, on 15 September 2005, by [clause 6](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344937) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
 
 </details>
 
@@ -1220,9 +1377,15 @@ SR 1976/227 [r 35(1)(a)](../1976/227-traffic-regulations-1976.md#DLM51084)
 
 #### 6.2 Parking vehicles off roadway
 
-Unless a road controlling authority, by means of signs or markings, indicates otherwise, a driver or person in charge of a vehicle must not stop, stand, or park the vehicle on a roadway when it is reasonably practicable to do so on the road margin.
+(1) A driver or person in charge of a vehicle must not stop, stand, or park the vehicle on a roadway if he or she can stop, stand, or park it on the road margin without damaging ornamental grass plots, shrubs, or flower beds laid out or planted on the margin.
 
-SR 1976/227 [r 35(1)(b)](../1976/227-traffic-regulations-1976.md#DLM51084)
+(2) Subclause (1) does not apply if the road controlling authority provides signs or markings, or makes a bylaw, indicating that a rule different from the one in subclause (1) applies.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6.2: substituted, on 1 November 2009, by [clause 19](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255784) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303099"></a>
 
@@ -1238,7 +1401,11 @@ SR 1976/227 [r 35(2)(a), (d)](../1976/227-traffic-regulations-1976.md#DLM51084)
 
 #### 6.4 Parking contrary to notice, traffic sign, or marking
 
-(1) A driver or person in charge of a vehicle must not stop, stand, or park the vehicle on any part of a road contrary to the terms of any notice, traffic sign, or marking maintained on or adjacent to the road by a road controlling authority and indicating that the stopping, standing, or parking of vehicles is prohibited, limited, or restricted.
+(1) A driver or person in charge of a vehicle must not stop, stand, or park the vehicle on any part of a road contrary to the terms of a notice, traffic sign, or marking that—
+
+- (a) indicates that stopping, standing, or parking vehicles is prohibited, limited, or restricted; and
+- (b) is on or adjacent to the road; and
+- (c) is authorised by a road controlling authority under the Land Transport Rule: Traffic Control Devices 2004.
 
 (1A) Without limiting subclause (1), a driver or person in charge of a vehicle must not stop, stand, or park the vehicle in any parking area reserved for disabled persons unless—
 
@@ -1255,7 +1422,8 @@ SR 1976/227 [rr 35(2)(d), (e)](../1976/227-traffic-regulations-1976.md#DLM51084)
 
 <details><summary>Amendment history</summary>
 
-- Rule 6.4(1A): inserted, on 17 January 2008, by [clause 8](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063615) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+- Clause 6.4(1): substituted, on 1 November 2009, by [clause 20](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255786) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 6.4(1A): inserted, on 17 January 2008, by [clause 8](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063615) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
 
 </details>
 
@@ -1288,7 +1456,7 @@ A driver or person in charge of a vehicle must not stop, stand, or park the vehi
 
 <details><summary>Amendment history</summary>
 
-- Rule 6.6: substituted, on 17 January 2008, by [clause 9](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063616) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+- Clause 6.6: substituted, on 17 January 2008, by [clause 9](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063616) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
 
 </details>
 
@@ -1302,13 +1470,19 @@ SR 1976/227 [r 35(2)(bb)](../1976/227-traffic-regulations-1976.md#DLM51084)
 
 <a id="DLM303604"></a>
 
-#### 6.8 Parking near bus stop
+#### 6.8 Parking near bus stops
 
-(1) A driver or person in charge of a vehicle must not stop, stand, or park the vehicle within 6 m of a bus stop sign.
+(1) A driver or person in charge of a vehicle must not stop, stand, or park the vehicle within 6 m of a bus stop sign. This subclause is overridden by subclauses (2) and (3).
 
-(2) However, if the area of prohibition is marked out as being greater or less than 6 m, the provisions of [clause 6.15](#DLM303611) apply.
+(2) If the vehicle is a bus, the driver or person in charge of it may stop or stand the vehicle within 6 m of a bus stop sign.
 
-SR 1976/227 [r 35(2)(c)](../1976/227-traffic-regulations-1976.md#DLM51084)
+(3) If the area in which stopping, standing, or parking is prohibited is marked out as being longer or shorter than 6 m, the provisions of clause 6.15 apply.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6.8: substituted, on 1 November 2009, by [clause 21](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255787) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303605"></a>
 
@@ -1381,17 +1555,25 @@ SR 1976/227 [r 35(2)(k)](../1976/227-traffic-regulations-1976.md#DLM51084)
 
 #### 6.15 Parking on stopping places and stands
 
-(1) This clause applies to an area of roadway (**the area**) if—
+(1) This clause applies to an area of roadway that the road controlling authority—
 
-- (a) the area is reserved by a road controlling authority as a stopping place or stand for any class or classes of vehicle; and
-- (b) the location of the area is indicated by the road controlling authority by the installation adjoining the area (at any place or places that give any driver reasonable notice of the presence of the area) of 1 or more appropriate parking signs; and
-- (c) the area is marked on the roadway by lines.
+- (a) reserves as a stopping place or stand for a class or classes of vehicle; and
+- (b) tells drivers about by installing 1 or more appropriate parking signs at an adjoining place or at adjoining places that give drivers reasonable notice of the area's presence.
 
 (2) A driver or person in charge of a vehicle that does not belong to a class or classes of vehicle indicated by an appropriate parking sign installed at that stopping place or stand must not stop, stand, or park the vehicle, whether attended or unattended, on the area.
 
 (3) A driver or person in charge of a vehicle that belongs to a class or classes of vehicle indicated by an appropriate parking sign installed at that stopping place or stand must not leave the vehicle unattended on the area.
 
+(4) An area described in subclause (1) may be marked by lines on the roadway put there by the road controlling authority. The road controlling authority must mark the area by putting lines on the roadway if it is practicable for it to do so.
+
 SR 1976/227 [r 35(2)(l)](../1976/227-traffic-regulations-1976.md#DLM51084)
+
+<details><summary>Amendment history</summary>
+
+- Clause 6.15(1): substituted, on 1 November 2009, by [clause 22(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255789) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 6.15(4): added, on 1 November 2009, by [clause 22(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255789) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303613"></a>
 
@@ -1516,6 +1698,34 @@ SR 1976/227 [r 20](../1976/227-traffic-regulations-1976.md#DLM50896)
 
 SR 1976/227 [rr 19(3A)](../1976/227-traffic-regulations-1976.md#DLM50891), [27(1)–(3)](../1976/227-traffic-regulations-1976.md#DLM51031)
 
+<a id="DLM2510830"></a>
+
+#### 7.3A Ban on use of mobile phones while driving
+
+(1) A driver must not, while driving a vehicle, create, send, or read a text message on a mobile phone or make, receive, or terminate a telephone call on a mobile phone or use a mobile phone in any other way. This subclause is overridden by subclauses (2) to (6).
+
+(2) An enforcement officer may, while driving a vehicle, use a mobile phone to make, receive, or terminate a telephone call if the officer is making, receiving, or terminating the call in the execution of the officer's duty.
+
+(3) A driver may, while driving a vehicle, use a mobile phone if—
+
+- (a) the driver is using the phone to make a 111 or \*555 call; and
+- (b) it is unsafe or impracticable for the driver to stop and park the vehicle to make the call.
+
+(4) A driver may, while driving a vehicle, use a mobile phone to make, receive, or terminate a telephone call if the phone does not require the driver to hold or manipulate it to make, receive, or terminate the call.
+
+(5) A driver may, while driving a vehicle, use a mobile phone to make, receive, or terminate a telephone call if—
+
+- (a) the phone is secured in a mounting fixed to the vehicle; and
+- (b) the driver manipulates the phone infrequently and briefly.
+
+(6) A driver may, while driving a vehicle, use a mobile phone to make, receive, or terminate a telephone call if the vehicle has stopped for a reason other than the normal starting and stopping of vehicles in a flow of traffic.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7.3A: inserted, on 1 November 2009, by [clause 23](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2299800) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
+
 <a id="DLM303622"></a>
 
 #### 7.4 Noise
@@ -1588,11 +1798,24 @@ SR 1976/227 [r 30(2)](../1976/227-traffic-regulations-1976.md#DLM51052)
 
 <a id="DLM303626"></a>
 
-#### 7.8 Driver must ensure passengers of or over 8 years but under 15 years wear seat belts
+#### 7.8 Driver must ensure passengers of 8 to 14 years wear seat belts
 
-A driver must ensure that, while the motor vehicle is in motion on a road, passengers of or over the age of 8 years but under the age of 15 years occupying a seat that is fitted with a seat belt (whether that seat belt is an approved seat belt or not) wears the seat belt and keeps it securely fastened.
+(1) Subclause (2) applies when a person—
 
-SR 1976/227 [r 30B(1)](../1976/227-traffic-regulations-1976.md#DLM51060)
+- (a) is a passenger in a motor vehicle; and
+- (b) occupies a seat fitted with a seat belt, whether or not the seat belt is an approved seat belt; and
+- (c) is aged from 8 to 14 years.
+
+(2) The driver of the vehicle must ensure that, while the vehicle is in motion on the road, the person—
+
+- (a) wears the seat belt correctly so that he or she is properly restrained; and
+- (b) keeps the seat belt securely fastened.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7.8: substituted, on 1 November 2009, by [clause 24](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255792) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303627"></a>
 
@@ -1607,11 +1830,24 @@ SR 1976/227 [r 30A](../1976/227-traffic-regulations-1976.md#DLM51057)
 
 <a id="DLM303628"></a>
 
-#### 7.10 Persons of or over 15 years must wear seat belt and keep it fastened
+#### 7.10 Persons of or over 15 years must wear seat belts and keep them fastened
 
-A person of or over the age of 15 years who is in a motor vehicle in motion on a road and who is occupying a seat that is fitted with a seat belt (whether that seat belt is an approved seat belt or not) must wear the seat belt and must ensure that it is securely fastened.
+(1) Subclause (2) applies when a person—
 
-SR 1976/227 [r 30B(2)](../1976/227-traffic-regulations-1976.md#DLM51060)
+- (a) is in a motor vehicle; and
+- (b) is occupying a seat fitted with a seat belt, whether or not the seat belt is an approved seat belt; and
+- (c) is aged 15 years or more.
+
+(2) While the vehicle is in motion on the road, the person must—
+
+- (a) wear the seat belt correctly so that he or she is properly restrained; and
+- (b) keep the seat belt securely fastened.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7.10: substituted, on 1 November 2009, by [clause 25](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255794) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303629"></a>
 
@@ -1638,7 +1874,7 @@ SR 1976/227 [r 30B(2)](../1976/227-traffic-regulations-1976.md#DLM51060)
   - (ii) for that purpose is required to alight from and re-enter the vehicle at frequent intervals, so long as the vehicle is travelling at a speed not exceeding 50 km per hour; or
 - (e) is an enforcement officer or prison officer travelling with another person who is not an enforcement officer or prison officer in circumstances in which it is impracticable or undesirable to wear a seat belt.
 
-(4) The requirements of [clauses 7.7](#DLM303625), [7.8](#DLM303626), and [7.10](#DLM303628) do not apply to a driver (whether imposed in respect of himself or herself or any child), or to a passenger in any vehicle, if the person who would otherwise be required by those provisions to be restrained by a child restraint or seat belt is the driver of a bus.
+(4) [Clauses 7.7](#DLM303625), [7.8](#DLM303626), and [7.10](#DLM303628) do not apply to the driver of a bus.
 
 (5) The requirements of [clause 7.6](#DLM303624) do not apply to a driver (whether imposed in respect of himself or herself or any child), or to a passenger in any vehicle, if the driver—
 
@@ -1649,6 +1885,12 @@ SR 1976/227 [r 30B(2)](../1976/227-traffic-regulations-1976.md#DLM51060)
 - (e) is driving a motor vehicle that is being used by an enforcement officer in the execution of the officer's duty.
 
 SR 1976/227 [r 30C](../1976/227-traffic-regulations-1976.md#DLM51063)
+
+<details><summary>Amendment history</summary>
+
+- Clause 7.11(4): substituted, on 1 November 2009, by [clause 26](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255796) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303630"></a>
 
@@ -1703,7 +1945,7 @@ SR 1976/227 [r 31(2), (3)](../1976/227-traffic-regulations-1976.md#DLM51070)
 
 <details><summary>Amendment history</summary>
 
-- Rule 7.13(3)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 7.13(3)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1719,8 +1961,8 @@ SR 1976/227 [r 31(3A), (3B)](../1976/227-traffic-regulations-1976.md#DLM51070)
 
 <details><summary>Amendment history</summary>
 
-- Rule 7.14(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Rule 7.14(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 7.14(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 7.14(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1753,7 +1995,7 @@ SR 1976/227 [r 26](../1976/227-traffic-regulations-1976.md#DLM51028)
 
 <details><summary>Amendment history</summary>
 
-- Rule 7.16(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Clause 7.16(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1784,7 +2026,10 @@ SR 1976/227 [r 33](../1976/227-traffic-regulations-1976.md#DLM51080)
 
 (4A) A driver must not, during the hours of darkness, tow a trailer fitted with a position lamp or lamps unless the lamp or lamps are displayed.
 
-(5) A person may not operate a motor vehicle that is being used to tow a trailer unless the trailer is safely and securely attached by an adequate coupling to the rear of that motor vehicle.
+(5) A driver must not operate a motor vehicle towing a trailer unless—
+
+- (a) the trailer is safely and securely attached by an adequate towing connection to the rear of the towing vehicle; and
+- (b) all components of the towing connection are connected as required by any enactment that applies to the situation.
 
 (6) A driver must not tow a motorcycle or an all terrain vehicle unless that motorcycle or all terrain vehicle is mechanically disabled.
 
@@ -1797,7 +2042,8 @@ SR 1976/227 [rr 19](../1976/227-traffic-regulations-1976.md#DLM50891), [83](../1
 
 <details><summary>Amendment history</summary>
 
-- Rule 7.18(4A): inserted, on 17 January 2008, by [clause 10](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063618) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+- Clause 7.18(4A): inserted, on 17 January 2008, by [clause 10](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063618) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+- Clause 7.18(5): substituted, on 1 November 2009, by [clause 27](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255797) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 
 </details>
 
@@ -1832,7 +2078,7 @@ SR 1976/227 [r 34](../1976/227-traffic-regulations-1976.md#DLM51082)
 
 <details><summary>Amendment history</summary>
 
-- Rule 7.21(2)(c): amended, on 1 October 2008, pursuant to [section 116(b)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Clause 7.21(2)(c): amended, on 1 November 2009, by [clause 28](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255798) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 
 </details>
 
@@ -1846,6 +2092,25 @@ A road user must exercise due care towards—
   - (i) moving animals on a road; or
   - (ii) riding an animal on a road; and
 - (b) that person's animals.
+
+<a id="DLM2510839"></a>
+
+#### 7.23 Child safety locks in small passenger service vehicles
+
+(1) This clause applies to the driver of a small passenger service vehicle that is fitted with 1 or more child safety locks.
+
+(2) The driver must ensure that a sign approved by the Agency is displayed at the handle on the outside of each door that is fitted with a child safety lock.
+
+(3) The driver must ensure that a child safety lock is used only at the request of—
+
+- (a) the passenger nearest to the door fitted with the lock; or
+- (b) a person responsible for the well-being of the passenger nearest to the door fitted with the lock.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7.3: inserted, on 1 November 2009, by [clause 29](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255799) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303644"></a>
 
@@ -1883,7 +2148,15 @@ A driver must not operate a motor vehicle on a road unless that motor vehicle ha
 
 (4) A driver during the hours of darkness must use the vehicle's position lamp or lamps.
 
+(5) This subclause applies to the driver of a moped or motorcycle manufactured on or after 1 January 1980. The driver other than during the hours of darkness must use the moped's or motorcycle's headlamps or, if fitted, the moped's or motorcycle's daytime running lamps.
+
 SR 1976/227 [r 37(2), (6), (8), (10)](../1976/227-traffic-regulations-1976.md#DLM51093)
+
+<details><summary>Amendment history</summary>
+
+- Clause 8.3(5): added, on 1 November 2009, by [clause 30](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257001) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303648"></a>
 
@@ -1903,6 +2176,10 @@ SR 1976/227 [r 37(2), (6), (8), (10)](../1976/227-traffic-regulations-1976.md#DL
 (1) A person must not operate a beacon fitted to a vehicle unless the beacon has been approved for fitting to the vehicle, and is—
 
 - (a) a blue beacon or a red beacon fitted to a vehicle operated by an enforcement officer in the course of that officer's duty; or
+- (ab) a blue beacon fitted to a vehicle operated by—
+  - (i) a customs officer (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) to exercise a power to stop conferred on the officer under section 144 of that Act; or
+  - (ii) a fishery officer (as defined in [section 2(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996) to exercise a power to stop conferred on the officer under section 199 of that Act; or
+  - (iii) a ranger (as defined in [section 2](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM397843) of the Marine Reserves Act 1971) to exercise a power to stop conferred on the ranger under [section 18](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM398166) of that Act; or
 - (b) a red beacon fitted to an emergency vehicle that is being operated in an emergency; or
 - (c) a green beacon fitted to a vehicle operated by a registered medical practitioner or registered nurse or registered midwife while on urgent medical service; or
 - (d) a white forward-facing beacon fitted to an emergency vehicle being operated in an emergency and that is also operating a red beacon or a blue beacon or both a red beacon and a blue beacon; or
@@ -1921,7 +2198,8 @@ SR 1976/227 [r 67](../1976/227-traffic-regulations-1976.md#DLM51568)
 
 <details><summary>Amendment history</summary>
 
-- Rule 8.5(2): amended, on 1 October 2007, by [clause 8](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971938) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 8.5(1)(ab): inserted, on 1 November 2009, by [clause 31](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257002) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 8.5(2): amended, on 1 October 2007, by [clause 8](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971938) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 
 </details>
 
@@ -1955,7 +2233,7 @@ SR 1976/227 [r 37(4), (5)](../1976/227-traffic-regulations-1976.md#DLM51093)
 
 <details><summary>Amendment history</summary>
 
-- Rule 8.7(3): amended, on 1 October 2007, by [clause 9](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971939) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 8.7(3): amended, on 1 October 2007, by [clause 9](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971939) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 
 </details>
 
@@ -2018,7 +2296,7 @@ SR 1976/227 [r 73(3)](../1976/227-traffic-regulations-1976.md#DLM51600)
 
 <details><summary>Amendment history</summary>
 
-- Rule 9.1(5): revoked, on 20 July 2005, by [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Clause 9.1(5): revoked, on 20 July 2005, by [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 
 </details>
 
@@ -2053,7 +2331,7 @@ SR 1976/227 [r 11(2)](../1976/227-traffic-regulations-1976.md#DLM50853)
 
 (1) This clause applies to—
 
-- (a) a vehicle (other than a taxi) being used on any road for the carriage of passengers for hire or reward (with or without goods); or
+- (a) a large passenger service vehicle being used on any road for the carriage of passengers (with or without goods); or
 - (b) the carriage of school children on any road in a school bus.
 
 (2) Before entering a level crossing, the driver of a vehicle to which this clause applies must—
@@ -2063,6 +2341,12 @@ SR 1976/227 [r 11(2)](../1976/227-traffic-regulations-1976.md#DLM50853)
 
 SR 1976/227 [r 11(2A), (2B)](../1976/227-traffic-regulations-1976.md#DLM50853)
 
+<details><summary>Amendment history</summary>
+
+- Clause 9.4(1)(a): substituted, on 1 November 2009, by [clause 32](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257003) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
+
 <a id="DLM303661"></a>
 
 #### 9.5 Exceptions to level crossing requirements
@@ -2070,9 +2354,17 @@ SR 1976/227 [r 11(2A), (2B)](../1976/227-traffic-regulations-1976.md#DLM50853)
 [Clause 9.4](#DLM303660) does not apply if—
 
 - (a) the road controlling authority has installed at the level crossing a sign indicating that vehicles are not required to stop in accordance with that clause; or
-- (b) a warning device in the form of barrier arms is for the time being installed at the level crossing.
+- (b) barrier arms are installed at the level crossing; or
+- (c) a traffic signal producing a steady red signal in the form of a disc or 2 alternately flashing red signals is installed at the level crossing.
 
 SR 1976/227 [r 11(3), (3A)](../1976/227-traffic-regulations-1976.md#DLM50853)
+
+<details><summary>Amendment history</summary>
+
+- Clause 9.5(b): substituted, on 1 November 2009, by [clause 33](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257004) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 9.5(c): added, on 1 November 2009, by [clause 33](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257004) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303662"></a>
 
@@ -2084,7 +2376,9 @@ SR 1976/227 [r 11(3), (3A)](../1976/227-traffic-regulations-1976.md#DLM50853)
 
 (1) A driver approaching a pedestrian crossing must—
 
-- (a) give way to pedestrians, and to riders of wheeled recreational devices or mobility devices, on that pedestrian crossing; and
+- (a) give way to pedestrians, and to riders of wheeled recreational devices or mobility devices,—
+  - (i) on the pedestrian crossing; or
+  - (ii) obviously waiting to cross it; and
 - (b) if necessary, slow down and stop the driver's vehicle for that purpose.
 
 (2) A driver approaching a pedestrian crossing must not enter the crossing if the driver's intended passage is blocked by stationary traffic.
@@ -2094,6 +2388,12 @@ SR 1976/227 [r 11(3), (3A)](../1976/227-traffic-regulations-1976.md#DLM50853)
 (4) This clause does not apply to a pedestrian crossing that is for the time being controlled by an enforcement officer.
 
 SR 1976/227 [r 12(1), (3)](../1976/227-traffic-regulations-1976.md#DLM50859)
+
+<details><summary>Amendment history</summary>
+
+- Clause 10.1(1)(a): substituted, on 1 November 2009, by [clause 34](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257005) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303664"></a>
 
@@ -2109,7 +2409,13 @@ SR 1976/227 [r 12A](../1976/227-traffic-regulations-1976.md#DLM50862)
 
 ## Part 11 Requirements for particular road users
 
-### Pedestrians, riders of mobility devices, and wheeled recreational devices
+### Pedestrians and riders of mobility devices or wheeled recreational devices
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 November 2009, by [clause 35](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257006) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303667"></a>
 
@@ -2128,7 +2434,48 @@ SR 1976/227 [r 12A](../1976/227-traffic-regulations-1976.md#DLM50862)
 
 (5) A person using a wheeled recreational device on a footpath must give way to pedestrians and drivers of mobility devices.
 
-(6) A pedestrian must not unduly impede the passage of a mobility device or wheeled recreational device on the footpath.
+(6) A pedestrian must not unduly impede the passage of—
+
+- (a) a mobility device or wheeled recreational device permitted to use the footpath by this clause; or
+- (b) a moped or motorcycle permitted to use the footpath by [clause 2.13(2)](#DLM303057).
+
+<details><summary>Amendment history</summary>
+
+- Clause 11.1(6): substituted, on 1 November 2009, by [clause 36](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257008) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
+
+<a id="DLM2510854"></a>
+
+#### 11.1A Use of shared path
+
+(1) This clause applies to a path that—
+
+- (a) may be a cycle path, a footpath, or some other kind of path; and
+- (b) may be used by some or all of the following persons at the same time:
+  - (i) pedestrians:
+  - (ii) cyclists:
+  - (iii) riders of mobility devices:
+  - (iv) riders of wheeled recreational devices.
+
+(2) A person using the path—
+
+- (a) must use it in a careful and considerate manner; and
+- (b) must not use it in a manner that constitutes a hazard to other persons using it.
+
+(3) A rider of a cycle, mobility device, or wheeled recreational device on the path must not operate the cycle or device at a speed that constitutes a hazard to other persons using the path.
+
+(4) If a sign or marking on the path gives priority to pedestrians or cyclists, the following rules apply on the path:
+
+- (a) pedestrians, riders of mobility devices, and riders of wheeled recreational devices must give priority to cyclists if the sign or marking gives priority to cyclists:
+- (b) cyclists must give priority to pedestrians, riders of mobility devices, and riders of wheeled recreational devices if the sign or marking gives priority to pedestrians:
+- (c) no user may unduly impede the passage of any other user, whatever priority the sign or marking gives.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11.1A: inserted, on 1 November 2009, by [clause 37](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257009) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303668"></a>
 
@@ -2230,9 +2577,9 @@ SR 1976/227 [r 38A](../1976/227-traffic-regulations-1976.md#DLM51109)
 
 <details><summary>Amendment history</summary>
 
-- Rule 11.8(7): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Rule 11.8(8): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Rule 11.8(9): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 11.8(7): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 11.8(8): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 11.8(9): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2262,13 +2609,20 @@ SR 1976/227 [r 40](../1976/227-traffic-regulations-1976.md#DLM51117)
 
 <a id="DLM303678"></a>
 
-#### 11.11 Riding cycles or mopeds on footpaths, etc
+#### 11.11 Riding cycles on footpaths, etc
 
-(1) A person must not ride a cycle or moped on a footpath or on a lawn, garden, or other cultivation forming part of a road.
+(1) A person must not ride a cycle on a footpath or on a lawn, garden, or other cultivation forming part of a road.
 
 (2) Subclause (1) does not apply to a person who rides a cycle on a footpath in the course of delivering newspapers, mail, or printed material to letterboxes.
 
 SR 1976/227 [r 41](../1976/227-traffic-regulations-1976.md#DLM51121)
+
+<details><summary>Amendment history</summary>
+
+- Clause 11.11 heading: amended, on 1 November 2009, by [clause 38(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257011) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 11.11(1): amended, on 1 November 2009, by [clause 38(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257011) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+
+</details>
 
 <a id="DLM303679"></a>
 
@@ -2447,7 +2801,7 @@ Dated at Wellington this 6th day of December 2004.
 
 Harry Duynhoven,<br>Minister for Transport Safety.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)f.
 
 Date of notification in *Gazette*: 16 December 2004.
 
@@ -2455,7 +2809,7 @@ Date of notification in *Gazette*: 16 December 2004.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Road User) Rule 2004. The reprint incorporates all the amendments to the rule as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Road User) Rule 2004. The reprint incorporates all the amendments to the rule as at 1 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2496,7 +2850,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (vii), (b), (d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
+[Land Transport (Road User) Amendment Rule 2009](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255738) (SR 2009/253)
+
+Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (vii), (d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227556)
 
