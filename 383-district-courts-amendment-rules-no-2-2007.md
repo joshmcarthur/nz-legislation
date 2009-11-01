@@ -10,9 +10,21 @@ gazetted: "2007-12-13"
 
 # District Courts Amendment Rules (No 2) 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/383/en/2007-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/383/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Amendment Rules (No 2) 2007: revoked, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 <a id="DLM1061552"></a>
 
@@ -20,7 +32,7 @@ These rules are administered by the Ministry of Justice.
 
 At Wellington this 10th day of December 2007
 
-Pursuant to section 122 of the District Courts Act 1947, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief District Court Judge and 2 other members of the Rules Committee established under section 51B of the Judicature Act 1908 (of whom at least 1 was a District Court Judge), makes the following rules.
+Pursuant to section 122 of the District Courts Act 1947, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief District Court Judge and 2 other members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a District Court Judge), makes the following rules.
 
 <a id="DLM1061555"></a>
 
@@ -38,7 +50,7 @@ These rules come into force on 1 March 2008.
 
 #### 3 Principal rules amended
 
-These rules amend the District Courts Rules 1992.
+These rules amend the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
 
 2008-03-01
 
@@ -48,13 +60,13 @@ These rules amend the District Courts Rules 1992.
 
 #### 4 Forms
 
-Rule 7 is amended by adding “, and such information may be added as is required for identification or other official purposes”.
+[Rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) is amended by adding “, and such information may be added as is required for identification or other official purposes”.
 
 <a id="DLM1061559"></a>
 
 #### 5 Bailiff to execute warrants, etc
 
-Rule 574 is amended by revoking subclause (1) and substituting the following subclause:
+[Rule 574](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) is amended by revoking subclause (1) and substituting the following subclause:
 
 > (1) The bailiff must—
 >
@@ -65,13 +77,13 @@ Rule 574 is amended by revoking subclause (1) and substituting the following sub
 
 #### 6 Schedule 1 amended
 
-Schedule 1 is amended by revoking forms 60 and 75 and substituting the forms 60 and 75 set out in the [Schedule](#DLM1061562) of these rules.
+[Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) is amended by revoking forms 60 and 75 and substituting the forms 60 and 75 set out in the [Schedule](#DLM1061562) of these rules.
 
 <a id="DLM1061561"></a>
 
 #### 7 Schedule 2A amended
 
-The item relating to 10.3 of Schedule 2A is amended by inserting “(with or without judgment debtor present)” after “hearing”.
+The item relating to 10.3 of [Schedule 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) is amended by inserting “(with or without judgment debtor present)” after “hearing”.
 
 <a id="DLM1061562"></a>
 
@@ -105,22 +117,18 @@ Rebecca Kitteridge,
 
 for Clerk of the Executive Council.
 
-<a id="DLM1061573"></a>
+**Notes**
 
-## Explanatory note
+### 1 General
 
-*This note is not part of the rules, but is intended to indicate their general effect.*
+This is an eprint of the District Courts Amendment Rules (No 2) 2007. It incorporates all the amendments to the rules as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-These rules, which come into force on 1 March 2008, amend the District Courts Rules 1992 (the **principal rules**).
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-*Rule [4](#DLM1061558)* amends rule 7 of the principal rules to allow information that may be required for identification or other official purposes to be added to any forms authorised for use under the principal rules.
+### 2 About this eprint
 
-*Rule [5](#DLM1061559)* replaces rule 574(1) of the principal rules, which currently requires bailiffs to keep, in a book, records of all warrants, writs, and other processes received for execution or service. *New rule 574(1*) continues to require those records to be kept, but the form in which they must be kept is no longer prescribed. The purpose of this amendment is to enable such records to be kept in electronic form.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
-*Rule [6](#DLM1061560)* revokes and substitutes forms 60 and 75 of Schedule 1 of the principal rules.
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-*Rule [7](#DLM1061561)* amends Schedule 2A of the principal rules, which sets out time allocations for solicitors' costs. The item relating to 10.3 of that schedule provides time allocations for each attendance (by a solicitor) at an examination hearing of a judgment debtor. The words “(with or without judgment debtor present)” are added to clarify that solicitors' costs may still be added if the judgment debtor fails to attend.
-
-Issued under the authority of the Acts and Regulations Publication Act 1989.
-
-Date of notification in *Gazette*: 13 December 2007.
+District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
