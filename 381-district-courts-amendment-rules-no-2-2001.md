@@ -2,6 +2,7 @@
 title: "District Courts Amendment Rules (No 2) 2001"
 work: "secondary-legislation/pco-drafted/2001/381"
 number: "SR 2001/381"
+made: "2001-12-10"
 gazetted: "2001-12-13"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2001-12-13"
 
 # District Courts Amendment Rules (No 2) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/381-district-courts-amendment-rules-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/381-district-courts-amendment-rules-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/381-district-courts-amendment-rules-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/381/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/381-district-courts-amendment-rules-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/381-district-courts-amendment-rules-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/381-district-courts-amendment-rules-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/381/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Ministry of Justice and the Department for Courts.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Amendment Rules (No 2) 2001: revoked, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 Pursuant to section [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief District Court Judge and at least 2 other members of the Rules Committee (of whom at least 1 was a District Court Judge), makes the following rules.
 
@@ -98,28 +111,20 @@ Marie Shroff,
 
 Clerk of the Executive Council.
 
-<a id="DLM97695"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 February 2002, amend the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (“the principal rules”). The rule changes arise from the enactment of the [Property (Relationships) Amendment Act 2001](../../../act/public/2001/5-property-relationships-amendment-act-2001.md#DLM86487), most of which comes into force on that date. Under that Amendment Act, the [Matrimonial Property Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) is renamed the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944), and replaces completely the Matrimonial Property Act 1963 (the 1963 Act).
-
-*Rule [3](#DLM97684)* amends rule [69(4)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules, which relates to searching of Court records generally, to reflect the renaming of the [Matrimonial Property Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944).
-
-*Rule [4](#DLM97685)* amends rule [242](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules, which permits certain proceedings that cannot be served in New Zealand to be served overseas without leave of the Court. Rule [242(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) is amended so that it refers to proceedings under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944), rather than to proceedings under the 1963 Act or the [Matrimonial Property Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944).
-
-*Rule [5](#DLM97686)* amends rule [440](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules by revoking the reference to the 1963 Act. No reference to the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) is substituted. The amendment ensures that, except as provided by new rule [440A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (inserted by rule [6](#DLM97687)), Part 5 of the principal rules (procedure in special cases) does not apply to proceedings under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944).
-
-*Rule [6](#DLM97687)* inserts new rule [440A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) into the principal rules. Under new rule [440A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), rule [447](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (as amended by rule [8](#DLM97690)) is the only rule in Part 5 of the principal rules that applies to proceedings under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944).
-
-*Rule [7](#DLM97689)* amends rule [444](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules, which relates to applications for directions for service and orders for representation. The amendment ensures that rule [444](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) no longer refers to proceedings under the 1963 Act.
-
-*Rule [8](#DLM97690)* amends rule [447](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules, which relates to joinder of claims and consolidation. New rule [447(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and [(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) re-enact rule [447(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), but refer to the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944), and include references to deceased and surviving de facto partners. Further, rule [447(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) makes it clear that separate proceedings against an estate under any of the [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745), [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703), and [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944), may be consolidated, under rules [384](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and [385](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules.
-
-*Rule [9](#DLM97692)* relates to rule [449](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules, which requires claimants under the [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) or the 1963 Act to serve their own affidavits in support at the same time as they serve their statements of claim. A new rule [449](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) is substituted that re-enacts rule [449](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), but for claimants under the [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) only.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-Date of notification in *Gazette*: 13 December 2001.
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Courts Amendment Rules (No 2) 2001. It incorporates all the amendments to the rules as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
