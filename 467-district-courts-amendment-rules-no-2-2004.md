@@ -2,6 +2,7 @@
 title: "District Courts Amendment Rules (No 2) 2004"
 work: "secondary-legislation/pco-drafted/2004/467"
 number: "SR 2004/467"
+made: "2004-12-20"
 gazetted: "2004-12-23"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2004-12-23"
 
 # District Courts Amendment Rules (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/467-district-courts-amendment-rules-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/467-district-courts-amendment-rules-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/467-district-courts-amendment-rules-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/467/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/467-district-courts-amendment-rules-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/467-district-courts-amendment-rules-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/467-district-courts-amendment-rules-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/467/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Amendment Rules (No 2) 2004: revoked, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 Pursuant to section [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee established under section [51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (of whom at least 1 is a District Court Judge), makes the following rules.
 
@@ -647,52 +660,20 @@ Diane Morcom,
 
 Clerk of the Executive Council.
 
-<a id="DLM309702"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 February 2005, amend the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (the “principal rules”).
-
-Rule [3](#DLM309217) consequentially amends the definition of the term Act in the principal rules.
-
-Rule [4](#DLM309220) revokes rules [45 to 47A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules and substitutes new rules [45 to 47I](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md). The new rules set out a new regime for the recovery of costs, which corresponds to the regime in the High Court Rules. Significant characteristics of the new regime are—
-
-- • the classification of proceedings into 3 categories according to their complexity for the purpose of assigning to each category of proceeding a daily recovery rate that is specified in new Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md):
-- • the assessment of costs allowed for completing a step in a proceeding by reference to the time considered reasonable for the step by applying the appropriate time allocations set out in new Schedule [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), which are stated in 3 bands, ranked in order of the complexity of the particular step:
-- • the Court continues to have an overriding discretion in matters of costs and may increase, reduce, or deny costs that would otherwise be recoverable:
-- • in the case of a Calderbank offer, that is a written offer to settle without prejudice except as to costs, the basic principle is that, if the final judgment is less than the Calderbank offer, the party who made the offer is entitled to costs on the steps in the proceeding taken after the offer. That principle is subject to the overriding discretion of the Court.
-
-Rule [5](#DLM309239) revokes the provisions concerning payment into Court. The revocation is related to the new rules on Calderbank offers. The corresponding provisions in the High Court Rules were revoked in conjunction with a reformulation of the rules on Calderbank offers (see [High Court Amendment Rules 2004](320-high-court-amendment-rules-2004.md#DLM288509) (SR 2004/320)).
-
-Rule [6](#DLM309240) revokes existing Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules and substitutes new Schedules [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), which set out respectively the daily recovery rates and time allocations for particular steps in proceedings.
-
-Rule [7](#DLM309241) sets out transitional provisions in relation to awards of costs. Costs for steps taken in proceedings prior to the commencement of these rules depend on when the step concerned was taken. If the step was taken prior to that commencement, the costs for the step are determined under the old rules. If the step was taken subsequent to that commencement, the costs for the step are determined under the new rules. Schedule [2](#DLM309294) of these rules sets out the dates on which a step is taken for the purposes of these transitional provisions. If these provisions would, in the opinion of the Court, lead to an unjust result, the Court may take into account the effect that the new rules would have had on prior steps and, similarly, the effect that the old rules would have had on subsequent steps.
-
-Rule [8](#DLM309242) sets out transitional provisions relating to payment into Court. Rules [356 to 377](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (revoked by rule [5](#DLM309239)) will continue to apply to every payment, and to every admission, made under those rules before the commencement of these rules.
-
-Rule [9](#DLM309243) amends rule [452](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules, which lists proceedings that must be brought by originating application. The amendment adds to that list applications to the District Court under the [Criminal Records (Clean Slate) Act 2004](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md#DLM280839).
-
-Rule [10](#DLM309244) inserts new Parts [6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and [6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) into the principal rules.
-
-New Part [6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) prescribes the procedure to be followed in respect of the following proceedings under the [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058) (the **Act**):
-
-- • an application made by an owner who is not a respondent under section [52](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163442) of the Act for a review of
-- • an adjudicator's determination that the owner is jointly and severally liable with the respondent to make a payment to the claimant; and
-- • an adjudicator's approval for the issue of a charging order in respect of the construction site:
-- • an application for an adjudicator's determination to be enforced by entry as a judgment in accordance with subpart 2 of Part [4](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163470) of the Act.
-
-New Part [6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) should be read in conjunction with the [Construction Contracts Regulations 2003](../2003/30-construction-contracts-regulations-2003.md#DLM183470), which prescribe the form for an application for review of an adjudicator's determination in respect of an owner who is not a respondent.
-
-New Part [6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) applies to proceedings in the admiralty jurisdiction of the District Court. The Part replaces the existing provisions that govern the procedures in shipping cases (the District Courts (Admiralty) Rules 1976) and aligns those procedures with the principal rules. New Part [6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) changes the times for filing preliminary acts, that is documents that set out the circumstances of a collision between ships. The plaintiff's preliminary act must be filed at the time that the statement of claim is filed. The defendant's preliminary act must be filed at the time that the statement of defence is filed. New Part [6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) also clarifies that if a party to a shipping case seeks relief by way
-
-of limiting the party's liability under Part [7](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM335788) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659), that relief must be sought in the High Court. In such a case, the District Court may proceed to a hearing on liability or stay the proceeding or transfer the proceeding to the High Court.
-
-Rule [11](#DLM309285) revokes the existing rules governing the admiralty jurisdiction of District Courts, the District Courts (Admiralty) Rules 1976 (SR 1976/195), which are continued by rule [12](#DLM309286) for the purposes of proceedings commenced before the commencement of these rules.
-
-Rule [13](#DLM309287) inserts 2 new forms into Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules. Those forms relate to the procedure for proceedings under the [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058), set out in new Part [6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-Date of notification in *Gazette*: 23 December 2004.
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Courts Amendment Rules (No 2) 2004. It incorporates all the amendments to the rules as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
