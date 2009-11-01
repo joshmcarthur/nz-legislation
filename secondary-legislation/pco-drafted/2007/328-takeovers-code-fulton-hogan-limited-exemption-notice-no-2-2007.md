@@ -10,9 +10,9 @@ gazetted: "2007-11-01"
 
 # Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/328/en/2009-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/328/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 August 2009
+**Version as at:** 1 November 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -42,7 +42,7 @@ This notice applies to acts or omissions occurring on or after 27 October 2007.
 
 This notice expires on the close of 31 October 2014.
 
-2014-10-31
+2014-11-01
 
 [Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007](#DLM981153)
 
@@ -60,7 +60,7 @@ This notice expires on the close of 31 October 2014.
 
 **Act** means the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508)
 
-**buyback** means any acquisition by Fulton Hogan, in accordance with its constitution, of voting securities under Fulton Hogan's buyback programme
+**buyback** means any acquisition by Fulton Hogan, in accordance with its constitution, of voting securities under Fulton Hogan’s buyback programme
 
 **Code** means the [Takeovers Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10106) under the Act
 
@@ -120,48 +120,37 @@ This notice expires on the close of 31 October 2014.
 
 #### 5 Exemptions from rule 6(1) of Code in respect of buybacks
 
-Shell and each of the Fulton family shareholders are exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in their voting control that results from a buyback.
+<details><summary>Amendment history</summary>
+
+- Clause 5: revoked, on 1 November 2009, by [clause 5](../2009/223-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-amendment-notice-2009.md#DLM2303701) of the Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) Amendment Notice 2009 (SR 2009/223).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM981201"></a>
 
 #### 6 Conditions of exemptions in clause 5
 
-(1) In this clause, references to an **exempted person** are a reference to Shell or the combined Fulton family shareholders, as the case may be.
+<details><summary>Amendment history</summary>
 
-(2) The exemptions in [clause 5](#DLM981200) are subject to the conditions that—
+- Clause 6: revoked, on 1 November 2009, by [clause 5](../2009/223-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-amendment-notice-2009.md#DLM2303701) of the Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) Amendment Notice 2009 (SR 2009/223).
 
-- (a) Shell's increase in voting control is approved by an ordinary resolution of the shareholders of Fulton Hogan, and neither Shell, nor any person who is or was at the time an associate of Shell, may vote in favour of the resolution; and
-- (b) the increase in voting control of each Fulton family shareholder is approved by an ordinary resolution of the shareholders of Fulton Hogan, and none of the Fulton family shareholders, nor any person who is or was at the time an associate of any of the Fulton family shareholders, may vote in favour of the resolution; and
-- (c) the notice of meeting containing the proposed resolution contains, or is accompanied by, the following information:
-  - (i) the consideration per share for the buyback, or the manner in which the consideration would be determined, and when the consideration would be payable:
-  - (ii) the reasons for the buyback:
-  - (iii) a description of the person or persons whose increase in voting control is to be approved by the resolution:
-  - (iv) particulars of the increase in the exempted person's voting control that may result from the buyback, including—
-    - (A) the maximum increase in the exempted person's voting control if the maximum number of voting securities were acquired under the buyback; and
-    - (B) the maximum percentage of the total voting securities on issue that could be held or controlled by the exempted person if the maximum number of voting securities were acquired under the buyback; and
-    - (C) the maximum percentage of the total voting securities on issue that could be held or controlled by the exempted person and the exempted person's associates if the maximum number of voting securities were acquired under the buyback:
-  - (v) a statement to the effect that the increase in the exempted person's voting control that would result only from the buybacks, if approved, would be permitted as an exception to [rule 6](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code:
-  - (vi) a report (or summary of a report) from an independent adviser in relation to the increase in the exempted person's voting control that complies with [rule 18](../2000/210-takeovers-code-approval-order-2000.md#DLM10346) of the Code (as if the references in that rule to acquisition under [rule 7(c)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code and notice of meeting referred to in [rule 15](../2000/210-takeovers-code-approval-order-2000.md#DLM10339) of the Code were references to the buyback and the notice, respectively):
-  - (vii) a statement by the directors of Fulton Hogan in relation to the buyback that complies with [rule 19](../2000/210-takeovers-code-approval-order-2000.md#DLM10348) of the Code (as if the reference in that rule to acquisition under [rule 7(c)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code was a reference to the buyback); and
-- (d) the form of the notice of meeting is approved by the Panel; and
-- (e) at the same time that the notice of meeting containing the proposed resolution is sent to shareholders, Fulton Hogan also sends to the Panel, in hard copy and in electronic form, a copy of the notice and any document accompanying it that relates to the meeting; and
-- (f) at the same time that a person (if any) publishes or sends to the shareholders, in respect of the meeting, a statement or information that is not required to be published or sent by the rules of the Code, or by this clause as a condition of the exemptions in [clause 5](#DLM981200), that person also sends to the Panel, in hard copy and in electronic form, a copy of that statement or information; and
-- (g) the notice of meeting displays, in a prominent position, a disclaimer stating that, by exempting the increase in the voting securities held or controlled by the exempted person, as a result of the buyback, from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code, the Panel is—
-  - (i) neither endorsing nor supporting the accuracy or reliability of the contents of the notice of meeting; and
-  - (ii) not implying it has a view on the merits of the proposed buyback; and
-- (h) every annual report from the year after the resolution is passed until the expiry of this notice contains, or is accompanied by, information prominently setting out—
-  - (i) a summary of the terms and conditions of the exemptions in [clause 5](#DLM981200) and their effect; and
-  - (ii) the maximum increase in the voting control of the exempted person if the maximum number of voting securities were acquired under the buyback; and
-  - (iii) the maximum percentage of the total voting securities on issue that could be held or controlled by the exempted person if the maximum number of voting securities were acquired under the buyback; and
-  - (iv) the maximum percentage of the total voting securities on issue that could be held or controlled by the exempted person and that person's associates if the maximum number of voting securities were acquired under the buyback; and
-- (i) the numbers and percentages referred to in paragraphs (c)(iv) and (h) are calculated on the basis that there is no change to the total number of voting securities on issue between the date of the notice of meeting and the date of expiry of this notice other than as a result of the buyback; and
-- (j) the exemption does not apply to any increase in voting control as a result of a buyback if, immediately after the completion of that buyback, the total percentage of voting securities held or controlled by the exempted person is greater than the maximum percentage of voting securities that could be held or controlled by the exempted person as disclosed in the notice of meeting under paragraph (c)(iv)(B).
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM981203"></a>
 
 #### 7 Extra condition of exemption in clause 5 for Shell
 
-The exemption in [clause 5](#DLM981200) for Shell is subject to the condition that Shell does not become the holder or controller of any higher percentage of voting rights in Fulton Hogan except as a result of the buyback which is approved by shareholders in accordance with the conditions in [clause 6](#DLM981201).
+<details><summary>Amendment history</summary>
+
+- Clause 7: revoked, on 1 November 2009, by [clause 5](../2009/223-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-amendment-notice-2009.md#DLM2303701) of the Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) Amendment Notice 2009 (SR 2009/223).
+
+</details>
+
+*\[Revoked\]*
 
 ### Intra-family transfers
 
@@ -169,7 +158,7 @@ The exemption in [clause 5](#DLM981200) for Shell is subject to the condition th
 
 #### 8 Exemptions from rule 6(1) of Code in respect of intra-family transfers
 
-Each of the Fulton family shareholders is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in that person's voting control that results from a transfer of voting securities to that person pursuant to an intra-family transfer.
+Each of the Fulton family shareholders is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in that person’s voting control that results from a transfer of voting securities to that person pursuant to an intra-family transfer.
 
 <a id="DLM981206"></a>
 
@@ -197,13 +186,13 @@ The exemptions in [clause 8](#DLM981205) are subject to the conditions that—
 
 #### 10 Exemptions from rule 6(1) of Code in respect of employee share scheme allotment
 
-Each of the Fulton family shareholders is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in that person's voting control that results from that person being allotted voting securities under an employee share scheme allotment.
+Each of the Fulton family shareholders is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in that person’s voting control that results from that person being allotted voting securities under an employee share scheme allotment.
 
 <a id="DLM981209"></a>
 
 #### 11 Exemptions from rule 6(1) of Code in respect of share bonus scheme allotment
 
-Each of the Fulton family shareholders is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in that person's voting control that results from that person being allotted voting securities under a share bonus scheme allotment.
+Each of the Fulton family shareholders is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in that person’s voting control that results from that person being allotted voting securities under a share bonus scheme allotment.
 
 <a id="DLM981210"></a>
 
@@ -221,12 +210,12 @@ Each of the Fulton family shareholders is exempted from [rule 6(1)](../2000/210-
   - (i) the consideration per share for the transaction, or the manner in which the consideration would be determined, and when the consideration would be payable:
   - (ii) the reasons for the transaction:
   - (iii) a description of the person or persons whose increase in voting control is to be approved by the resolution:
-  - (iv) particulars of the increase in the combined Fulton family shareholders' voting control that may result from the transaction, including—
+  - (iv) particulars of the increase in the combined Fulton family shareholders’ voting control that may result from the transaction, including—
     - (A) the maximum increase in the voting control of the combined Fulton family shareholders if the maximum number of voting securities were allotted under the transaction; and
     - (B) the maximum percentage of the total voting securities on issue that could be held or controlled by the combined Fulton family shareholders if the maximum number of voting securities were allotted under the transaction; and
-    - (C) the maximum percentage of the total voting securities on issue that could be held or controlled by the combined Fulton family shareholders and the Fulton family shareholders' associates if the maximum number of voting securities were allotted under the transaction:
-  - (v) a statement to the effect that the increase in the combined Fulton family shareholders' voting control that would result only from the transaction, if approved, would be permitted as an exception to [rule 6](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code:
-  - (vi) a report (or summary of a report) from an independent adviser in relation to the increase in the combined Fulton family shareholders' voting control that complies with [rule 18](../2000/210-takeovers-code-approval-order-2000.md#DLM10346) of the Code (as if the references in that rule to allotment under [rule 7(d)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code and notice of meeting referred to in [rule 16](../2000/210-takeovers-code-approval-order-2000.md#DLM10341) of the Code were references to the transaction and the notice, respectively):
+    - (C) the maximum percentage of the total voting securities on issue that could be held or controlled by the combined Fulton family shareholders and the Fulton family shareholders’ associates if the maximum number of voting securities were allotted under the transaction:
+  - (v) a statement to the effect that the increase in the combined Fulton family shareholders’ voting control that would result only from the transaction, if approved, would be permitted as an exception to [rule 6](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code:
+  - (vi) a report (or summary of a report) from an independent adviser in relation to the increase in the combined Fulton family shareholders’ voting control that complies with [rule 18](../2000/210-takeovers-code-approval-order-2000.md#DLM10346) of the Code (as if the references in that rule to allotment under [rule 7(d)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code and notice of meeting referred to in [rule 16](../2000/210-takeovers-code-approval-order-2000.md#DLM10341) of the Code were references to the transaction and the notice, respectively):
   - (vii) a statement by the directors of Fulton Hogan in relation to the transaction that complies with [rule 19](../2000/210-takeovers-code-approval-order-2000.md#DLM10348) of the Code (as if the reference in that rule to allotment under [rule 7(d)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code was a reference to the transaction); and
 - (c) the form of the notice of meeting is approved by the Panel; and
 - (d) at the same time that the notice of meeting containing the proposed resolution is sent to shareholders, Fulton Hogan also sends to the Panel, in hard copy and in electronic form, a copy of the notice and any document accompanying it that relates to the meeting; and
@@ -238,7 +227,7 @@ Each of the Fulton family shareholders is exempted from [rule 6(1)](../2000/210-
   - (i) a summary of the terms and the conditions of the exemptions in [clauses 10](#DLM981208) and [11](#DLM981209) and their effect; and
   - (ii) the maximum increase in the voting control of the combined Fulton family shareholders if the maximum number of voting securities were allotted under the transaction; and
   - (iii) the maximum percentage of total voting securities on issue that could be held or controlled by the combined Fulton family shareholders if the maximum number of voting securities were allotted under the transaction; and
-  - (iv) the maximum percentage of the total voting securities on issue that could be held or controlled by the combined Fulton family shareholders and the Fulton family shareholders' associates if the maximum number of voting securities were allotted under the transaction; and
+  - (iv) the maximum percentage of the total voting securities on issue that could be held or controlled by the combined Fulton family shareholders and the Fulton family shareholders’ associates if the maximum number of voting securities were allotted under the transaction; and
 - (h) the numbers and percentages referred to in paragraphs (b)(iv) and (g) are calculated on the basis that there is no change to the total number of voting securities on issue between the date of the notice of meeting and the date of expiry of this notice other than as a result of the employee share scheme allotment or the share bonus scheme allotment, as the case may be; and
 - (i) the exemption does not apply to any increase in voting control that results from an employee share scheme allotment or a share bonus scheme allotment, as the case may be, if, immediately after the completion of that allotment, the total percentage of voting securities held or controlled by the combined Fulton family shareholders is greater than the maximum percentage of voting securities that could be held or controlled by the combined Fulton family shareholders as disclosed in the notice of meeting under paragraph (b)(iv)(B).
 
@@ -276,10 +265,10 @@ This notice applies to acts or omissions occurring on or after 27 October 2007 a
 The Takeovers Panel (the **Panel**) has granted exemptions to—
 
 - Shell New Zealand Holding Company Limited (**Shell**) from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code, subject to conditions, in relation to any increase in the percentage of voting securities which are held or controlled (**voting control**) by Shell that results from Fulton Hogan Limited (**Fulton Hogan**) acquiring its own voting securities:
-- any person who is a Fulton family shareholder (as that term is defined in this notice) from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code, subject to conditions, in relation to any increase in that person's voting control that results from—
+- any person who is a Fulton family shareholder (as that term is defined in this notice) from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code, subject to conditions, in relation to any increase in that person’s voting control that results from—
   - Fulton Hogan acquiring its own voting securities:
-  - allotments of voting securities under Fulton Hogan's employee share scheme:
-  - allotments of voting securities under Fulton Hogan's share bonus scheme:
+  - allotments of voting securities under Fulton Hogan’s employee share scheme:
+  - allotments of voting securities under Fulton Hogan’s share bonus scheme:
   - transfers of voting securities between persons who are Fulton family shareholders.
 
 It is arguable that the Fulton family shareholders are associates for the purposes of the Code. The exemptions were considered on the basis that the Fulton family shareholders are associates for the purposes of the Code. The persons who comprise the Fulton family shareholders hold or control more than 20% of the voting securities in Fulton Hogan. Given this, if any person who is a Fulton family shareholder increases their voting control as a result of the transactions mentioned above, that person would breach [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code.
@@ -290,17 +279,17 @@ Shell currently holds or controls more than 20% of the voting securities in Fult
 
 The Panel considers that the exemptions for Shell and the Fulton family shareholders from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in relation to any future increases in their voting control that results from Fulton Hogan acquiring its own voting securities is appropriate and consistent with the objectives of the Code for the reason that the conditions to the exemptions require that the possible increases in voting control resulting from the buyback of Fulton Hogan voting securities is approved by shareholders not associated with the party increasing their voting control.
 
-#### Allotments of voting securities under Fulton Hogan's employee share scheme
+#### Allotments of voting securities under Fulton Hogan’s employee share scheme
 
-The Panel considers that the exemptions for any person who is a Fulton family shareholder from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in relation to any increase in that person's voting control that results from that person being allotted voting securities under Fulton Hogan's employee share scheme is appropriate and consistent with the objectives of the Code for the following reasons:
+The Panel considers that the exemptions for any person who is a Fulton family shareholder from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in relation to any increase in that person’s voting control that results from that person being allotted voting securities under Fulton Hogan’s employee share scheme is appropriate and consistent with the objectives of the Code for the following reasons:
 
 - all non-associated shareholders will have an opportunity to vote on the potential allotment of voting securities to all members of the Fulton family shareholders in aggregate under that scheme:
 - as the Fulton family shareholders are assumed to all be associates for the purposes of the Code and essentially one voting group, the conditions of the exemptions allow the notice of meeting to specify the maximum number of voting securities that will be allotted to all members of the Fulton family shareholders in aggregate:
 - if the non-associated shareholders approve the potential maximum allotment of voting securities to the Fulton family shareholders, then, by implication, the shareholders also approve any lesser percentage of voting rights that may be acquired due to the allotment of voting securities under the employee share scheme.
 
-#### Allotments of voting securities under Fulton Hogan's share bonus scheme
+#### Allotments of voting securities under Fulton Hogan’s share bonus scheme
 
-The Panel considers that the exemptions for any person who is a Fulton family shareholder from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in relation to any increase in that person's voting control that results from that person being allotted voting securities under Fulton Hogan's share bonus scheme is appropriate and consistent with the objectives of the Code for the following reasons:
+The Panel considers that the exemptions for any person who is a Fulton family shareholder from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in relation to any increase in that person’s voting control that results from that person being allotted voting securities under Fulton Hogan’s share bonus scheme is appropriate and consistent with the objectives of the Code for the following reasons:
 
 - all non-associated shareholders will have an opportunity to vote on the potential allotment of voting securities to each Fulton family shareholder under the share bonus scheme:
 - as the Fulton family shareholders are assumed to all be associates for the purposes of the Code and essentially one voting group, the conditions of the exemptions allow the notice of meeting to specify the maximum number of voting securities that will be allotted to all members of the Fulton family shareholders in aggregate:
@@ -308,9 +297,9 @@ The Panel considers that the exemptions for any person who is a Fulton family sh
 
 #### Transfers of voting securities between Fulton family shareholders
 
-The Panel considers that the exemptions for any person who is a Fulton family shareholder from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in relation to any increase to that person's voting control that results from that person being transferred voting securities in Fulton Hogan from another person who is also a Fulton family shareholder is appropriate and consistent with the objectives of the Code for the following reasons:
+The Panel considers that the exemptions for any person who is a Fulton family shareholder from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in relation to any increase to that person’s voting control that results from that person being transferred voting securities in Fulton Hogan from another person who is also a Fulton family shareholder is appropriate and consistent with the objectives of the Code for the following reasons:
 
-- the transactions covered by the exemptions are confined to those that take place under Fulton Hogan's constitution, the principal purpose of which is to facilitate transfers of voting securities between family interests, not changes of control of voting rights:
+- the transactions covered by the exemptions are confined to those that take place under Fulton Hogan’s constitution, the principal purpose of which is to facilitate transfers of voting securities between family interests, not changes of control of voting rights:
 - there are restrictions on the transfer of voting securities that may take place in any 12-month period to limit the possibility of a change of control occurring without using one of the mechanisms of the Code:
 - intra-family transfers permitted by the exemption will not result in an effective change in the control of voting rights in Fulton Hogan.
 
@@ -326,7 +315,7 @@ Date of notification in *Gazette*: 1 November 2007.
 
 ### 1 General
 
-This is a reprint of the Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007. The reprint incorporates all the amendments to the notice as at 28 August 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007. The reprint incorporates all the amendments to the notice as at 1 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
