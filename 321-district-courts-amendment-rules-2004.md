@@ -2,6 +2,7 @@
 title: "District Courts Amendment Rules 2004"
 work: "secondary-legislation/pco-drafted/2004/321"
 number: "SR 2004/321"
+made: "2004-09-20"
 gazetted: "2004-09-23"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2004-09-23"
 
 # District Courts Amendment Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/321-district-courts-amendment-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/321-district-courts-amendment-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/321-district-courts-amendment-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/321/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/321-district-courts-amendment-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/321-district-courts-amendment-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/321-district-courts-amendment-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/321/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Amendment Rules 2004: revoked, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 Pursuant to section [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee (of whom at least 1 was a District Court Judge), makes the following rules.
 
@@ -215,34 +228,20 @@ Diane Morcom,
 
 Clerk of the Executive Council.
 
-<a id="DLM289157"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 November 2004, amend the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) ( “the principal rules”).
-
-The rules make a number of miscellaneous changes to the principal rules that have also been made to the High Court Rules. Most of the changes mirror provisions included in the High Court Amendment Rules 2004, which will also come into force on 1 November 2004.
-
-Rule [3](#DLM289137) replaces rule [29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules with a new rule relating to the format of the first page of originating documents. In future, the first page of every originating document and notice of interlocutory application will be required to state the **next event date**, that is, the date and nature of a hearing or conference to be held next after filing the document. The first page of the document will also be required to state the name of the Judge to whom the proceeding has been assigned.
-
-Rule [4](#DLM289140) inserts a new rule [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), which provides that a party to a proceeding must be promptly notified by the solicitor on the record of any order or direction that affects the party.
-
-Rule [5](#DLM289142) replaces rule [307](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules, which relates to defamation proceedings, with a new rule. The corresponding rule in the High Court Rules will be replaced in the same way. An earlier proposal to revoke the corresponding High Court rule altogether and allow the common law rules to apply was not proceeded with. There are 2 changes to the former rule. The first, which addresses comments made by the Court of Appeal in Lange v Atkinson \[2000\] 3 NZLR 385 at 404 to 405 (paragraphs \[55\] to \[58\]) about the absolute nature of the corresponding High Court rule, will allow interrogatories if necessary in the interests of justice. The second is to replace the reference in the current rule to the defence of fair comment with a reference to the defence of honest opinion to bring the rule into line with section [9](../../../act/public/1992/105-defamation-act-1992.md#DLM281219) of the [Defamation Act 1992](../../../act/public/1992/105-defamation-act-1992.md#DLM280686).
-
-Rule [6](#DLM289144) relates to the taking of affidavits and to giving evidence outside New Zealand by means of an authenticated deposition. The principal changes are—
-
-- • inconsistencies between the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) and the principal rules are removed. Currently, section [10](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM316102) of the Act authorises a Commonwealth representative to take an affidavit in a foreign country while rule [521](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules requires that he or she must be authorised under the law of that foreign country to administer an oath. In addition, section [12](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM316111) of the Act authorises members of the armed forces to take affidavits while the principal rules make no provision for this to occur:
-- • the distinction between persons authorised to take affidavits in Commonwealth countries and foreign countries is removed. An affidavit may be taken in countries outside New Zealand by a Commissioner of the High Court, a person with authority to administer oaths under the local law, or a person authorised by a Judge:
-- • new rules provide for the evidence of a witness overseas to be in the form of an authenticated deposition.
-
-Rule [7](#DLM289151) amends rule [530](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules relating to the giving of written judgments. Written judgments must be endorsed by the Registrar with a date and time directed by the Judge or, in the absence of a direction, with a date and time nominated by the Registrar (delivery time). A written judgment is given at the delivery time so endorsed. After a judgment is endorsed, the Registrar must endeavour to notify the parties of the delivery time. Parties may request the Registrar to fax or email the judgment or make a copy available for collection. However, if a party who has given an address for service does not make a request, the Registrar must send a copy of the judgment by post to that party.
-
-Rule [8](#DLM289153) amends rule [531](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules in 2 respects. First, except with the leave of the Court, a judgment may not be sealed until any application for recall under rule [533](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules has been determined. Second, the requirement in the current rule [533](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (which relates to when a judgment takes effect) to serve a sealed copy of a judgment is brought into rule [531](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md). A sealed copy of the judgment must be served on every party who has given an address for service and on any other person who, although not a party, is affected by the judgment. The heading to the rule is also changed to reflect the requirement for service.
-
-Rule [9](#DLM289154) replaces rule [533](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules with a new rule. The effect of the new rule is to make 2 exceptions to the principle that no step may be taken on a judgment until it has been sealed. The first is that the Court may direct that a step may be taken before sealing. The second is that a party may commence an appeal under the High Court Rules before sealing as long as the party takes steps to have the judgment sealed promptly after the appeal is brought. The power to recall a judgment before sealing, formerly in rule [530(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), is brought into the new rule.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-Date of notification in *Gazette*: 23 September 2004.
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Courts Amendment Rules 2004. It incorporates all the amendments to the rules as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
