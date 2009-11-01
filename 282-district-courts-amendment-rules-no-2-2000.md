@@ -2,6 +2,7 @@
 title: "District Courts Amendment Rules (No 2) 2000"
 work: "secondary-legislation/pco-drafted/2000/282"
 number: "SR 2000/282"
+made: "2000-12-18"
 gazetted: "2000-12-20"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2000-12-20"
 
 # District Courts Amendment Rules (No 2) 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/282-district-courts-amendment-rules-no-2-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/282-district-courts-amendment-rules-no-2-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/282-district-courts-amendment-rules-no-2-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/282/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/282-district-courts-amendment-rules-no-2-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/282-district-courts-amendment-rules-no-2-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/282-district-courts-amendment-rules-no-2-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/282/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Department for Courts.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Amendment Rules (No 2) 2000: revoked, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 Pursuant to the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and, as far as the rules regulate the practice and procedure of District Courts in the exercise of jurisdiction conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), with the concurrence of the Chief District Court Judge and at least 2 of the other members of the Rules Committee established under section [51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (of whom at least 1 is a District Court Judge), makes the following rules.
 
@@ -794,102 +807,20 @@ Marie Shroff,
 
 Clerk of the Executive Council.
 
-<a id="DLM17399"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 March 2001, amend the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md). In general terms, the amendments are to bring the rules up to date with relevant changes made to the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) since 1992, except where the nature of proceedings involving smaller claims makes a difference between the 2 sets of rules appropriate.
-
-*Rule [3](#DLM17319)* substitutes a new definition of the term **mentally disordered person** in rule [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules.
-
-*Rule [4](#DLM17322)* amends rule [20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules by changing the opening hours of District Courts from 9.30 am to 4 pm Monday to Friday to 8.30 am to 5 pm Monday to Friday.
-
-*Rule [5](#DLM17323)* revokes rule [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to appointment or change of solicitor or address for service) and substitutes a new rule. The changes are that, in relation to the appointment or change of solicitor or representation,—
-
-- • if the party's address for service after the appointment or change of solicitor or representation will be different from that which applied before, the party must serve a copy of the notice of change at the address that was, immediately before the change, the party's address for service:
-- • the notice must contain, in relation to a new solicitor, the information required by paragraphs [(b) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of rule 43(1):
-- • the change is effected upon the filing of an affidavit proving compliance with the rule, and exhibiting and verifying a copy of the notice served.
-
-*Rule [6](#DLM17325)* amends rule [69](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to search of Court records). The amendments—
-
-- • include provisions relating to the search of records concerning interlocutory applications:
-- • insert a reference to proceedings under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) into the list of proceedings in relation to which files and documents cannot be searched.
-
-*Rule [7](#DLM17326)* revokes rules [151 to 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relate to summary judgment procedure) and substitutes new rules. The main differences between the existing rules and the new rules are as follows:
-
-- • except as provided in the principal rules or by any other enactment, the summary judgment rules now apply to every proceeding other than a proceeding under Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules:
-- • the summary judgment procedure is now available to defendants:
-- • existing rule [152 (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (relating to specific performance) is not carried forward into the new rules:
-- • existing rule [154(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (no application for summary judgment can be based on an allegation of fraud made in the statement of claim) is not carried forward into the new rules:
-- • existing rule [159](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) requires a notice of opposition to an application for summary judgment to be filed at least 3 days before the date for hearing the application. The *new rule [159](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* requires that notice to be filed at least 3 working days before the date for hearing. **Working day** is defined in rule [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules:
-- • existing rule [164](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) sets the time limit for filing a statement of defence as 30 days after dismissal of a summary judgment application. The *new rule [164](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* shortens that time limit to 14 days.
-
-*Rule [8](#DLM17344)* makes a minor drafting amendment to rule [230](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to personal service on mentally disordered persons). The words omitted from the rule are unnecessary given the definition of **mentally disordered person** in rule [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules.
-
-*Rule [9](#DLM17345)* amends rule [258](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to applications for injunctions) to make the form of wording the same as that in the equivalent High Court rule.
-
-*Rule [10](#DLM17346)* amends rule [287(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to review of orders). The amendment provides that an application to vary or rescind an interlocutory order must be both filed and served within the time limits set out in rule [287(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
-
-*Rule [11](#DLM17347)* is a transitional provision which provides that the new requirement to serve a copy of an application under rule [287(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) does not apply in relation to applications made before *rule [10](#DLM17346)* comes into force.
-
-*Rule [12](#DLM17348)* revokes rule [308](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to who may swear affidavits) and substitutes a new rule. The new rule is consistent with the terms of new rule [515](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules on the qualifications of persons who make affidavits on behalf of corporations (see rule [24](#DLM17367) of these rules).
-
-*Rule [13](#DLM17350)* amends rule [313](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to notice to admit facts) by revoking subclause [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and substituting a new subclause. The amendment substitutes references to proceeding or interlocutory application for the existing references to cause or matter. This amendment aligns the wording of the subclause with the equivalent High Court rule.
-
-*Rule [14](#DLM17351)* revokes rule [325](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to who may swear an affidavit verifying a list of documents) and substitutes a new rule. The new rule is consistent with the terms of new rule [515](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules on the qualifications of persons who make affidavits on behalf of corporations (see rule [24](#DLM17367) of these rules).
-
-*Rule [15](#DLM17353)* amends rule [348](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to calling of expert witnesses) by revoking subclause [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and substituting a new subclause. The amendment substitutes references to proceeding or interlocutory application for the existing references to cause or matter. The amendment aligns the wording of the subclause with the equivalent High Court rule.
-
-*Rule [16](#DLM17354)* amends rule [375](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to payment out when person entitled under disability). A minor drafting amendment is made to subclause [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md). The words omitted from *new paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* are unnecessary given the definition of **mentally disordered person** in rule [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules. Subclause [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) is amended to substitute a reference to the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) for the existing reference to the Mental Health Act 1969.
-
-*Rule [17](#DLM17355)* inserts *new rule [385A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* which provides for arbitration by consent during the course of a proceeding. The new rule is in the same terms as rule [383A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
-
-*Rule [18](#DLM17358)* inserts *new rule [426A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* into the principal rules. The new rule provides that where a proceeding has not been set down for trial and at least 12 months have elapsed since the last step was taken in that proceeding, no further step may be taken in that proceeding without the leave of the Court. Leave must not be given unless the Court is satisfied that there is a proper issue to be heard in the proceeding.
-
-The new rule is in substantially the same terms as rule [426A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
-
-*Rule [19](#DLM17360)* amends rule [433](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to directions before setting down). The amendment provides for mediation or some other form of alternative dispute resolution to be ordered by the Court or Registrar, by consent, before a proceeding is set down for hearing.
-
-*Rule [20](#DLM17361)* amends rule [434](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to directions affecting the hearing). The amendment provides for mediation or some other form of alternative dispute resolution to be ordered by consent during the course of the hearing.
-
-*Rule [21](#DLM17362)* revokes rule [438](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to a Judge assisting in negotiations for settlement) and substitutes a new rule. *New rule [438(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* is similar to the existing rule except that the requirement for the parties to agree to the conference is omitted. *New rule [438(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* provides for a judicial settlement conference to be held by consent during the hearing.
-
-*Rule [22](#DLM17364)* revokes rule [452](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to the application of provisions on originating applications) and substitutes a new rule. The new rule sets out the proceedings to which Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (originating applications) applies. The approach taken in new rule [452(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of listing provisions is similar to the approach in rule [458D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules. The following proceedings are proceedings to which Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) applies:
-
-- • an application to the Court under any of the provisions listed in the new rule:
-- • an application under any provision if the relevant enactment provides for the application to be made by originating application:
-- • any other proceeding that the Court, in the interests of justice, permits to be commenced by the filing of an originating application.
-
-*Rule [23](#DLM17366)* amends rule [457](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to directions before the hearing of an originating application). The existing rule [457(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) provides that any party may file an interlocutory application for directions regarding a proceeding commenced by originating application. The new rule provides, in addition to this, that the Court may of its own motion give directions.
-
-*Rule [24](#DLM17367)* revokes rule [515](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to affidavits made on behalf of corporations) and substitutes a new rule. The new rule allows any person to make an affidavit on behalf of a corporation if the person knows the relevant facts and is authorised to make the affidavit.
-
-*Rule [25](#DLM17369)* revokes rule [530](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to time and mode of giving judgment) and substitutes a new rule. The new rule is in the same terms as rule [540](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
-
-The principal changes made by the new rule are to provide for judgments to be given orally without the necessity for them to be given in open Court and for written judgments to bear the date and time they are signed by the Judge.
-
-*Rule [26](#DLM17371)* amends rule [531](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which provides for judgments to be sealed and dated). *New subclauses [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* are substituted. *New subclause [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* provides that a judgment may be sealed in accordance with any direction given by the Judge or, if no direction is given, at any time after the judgment is given. *New subclause [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* provides that a sealed judgment must show both the date on which it is given in accordance with *new rule [530](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* and the date on which it is sealed.
-
-*Rule [27](#DLM17372)* revokes rule [533](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to effective date of judgment) and substitutes a new rule. The existing rule [533](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) states that a judgment takes effect from the day of its date.
-
-The new rule provides that a judgment takes effect when it is given (in terms of *new rule [530](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*).
-
-*Rule [28](#DLM17374)* revokes rule [549](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules (which relates to contents of notice of appeal) and substitutes a new rule. The changes made by the new rule are—
-
-- • the notice of appeal must have a heading in form 1 and refer to the Act under which the appeal is brought:
-- • the notice of appeal must not name the decision-maker as a respondent.
-
-*Rules [29 to 31](#DLM17376) and [33 to 43](#DLM17383)* make consequential changes to forms in the First Schedule of the principal rules.
-
-*Rule [32](#DLM17382)* substitutes a new form 14 in Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules. The new form—
-
-- • expressly refers to the requirements of rule [218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules
-- • provides for the deponent to state his or her reasons for believing that the person served was the defendant.
-
-*Rule [44](#DLM17394)* effects consequential revocations.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-Date of notification in *Gazette*: 20 December 2000.
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Courts Amendment Rules (No 2) 2000. It incorporates all the amendments to the rules as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
