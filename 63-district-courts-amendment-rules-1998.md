@@ -2,6 +2,7 @@
 title: "District Courts Amendment Rules 1998"
 work: "secondary-legislation/pco-drafted/1998/63"
 number: "SR 1998/63"
+made: "1998-03-30"
 gazetted: "1998-04-02"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1998-04-02"
 
 # District Courts Amendment Rules 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/63-district-courts-amendment-rules-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/63-district-courts-amendment-rules-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/63-district-courts-amendment-rules-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/63/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/63-district-courts-amendment-rules-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/63-district-courts-amendment-rules-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/63-district-courts-amendment-rules-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/63/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Ministry of Justice and Department for Courts.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Amendment Rules 1998: revoked, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 PURSUANT to section [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and section [42](../../../act/public/1997/92-harassment-act-1997.md#DLM417794) of the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following rules.
 
@@ -771,14 +784,22 @@ MARIE SHROFF,
 
 Clerk of the Executive Council.
 
-<a id="DLM246483"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 May 1998, prescribe the procedure to be followed in respect of proceedings relating to restraining orders under the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 2 April 1998.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Courts Amendment Rules 1998. It incorporates all the amendments to the rules as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
