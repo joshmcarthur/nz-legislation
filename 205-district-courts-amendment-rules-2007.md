@@ -2,6 +2,7 @@
 title: "District Courts Amendment Rules 2007"
 work: "secondary-legislation/pco-drafted/2007/205"
 number: "SR 2007/205"
+made: "2007-07-23"
 gazetted: "2007-07-26"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2007-07-26"
 
 # District Courts Amendment Rules 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/205-district-courts-amendment-rules-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/205-district-courts-amendment-rules-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/205-district-courts-amendment-rules-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/205/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/205-district-courts-amendment-rules-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/205-district-courts-amendment-rules-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/205-district-courts-amendment-rules-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/205/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Amendment Rules 2007: revoked, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 <a id="DLM443477"></a>
 
@@ -341,46 +354,18 @@ Rebecca Kitteridge,
 
 for Clerk of the Executive Council.
 
-<a id="DLM443723"></a>
+**Notes**
 
-## Explanatory note
+### 1 General
 
-*This note is not part of the rules, but is intended to indicate their general effect.*
+This is an eprint of the District Courts Amendment Rules 2007. It incorporates all the amendments to the rules as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-These rules, which come into force on 24 August 2007, amend the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md). In general terms, the amendments—
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-- • change the name given to the first sheet of all documents presented for filing and how documents must be numbered (rules [4 to 7](#DLM443483) and [19](#DLM443721)):
-- • change the definition of an incapacitated person and a minor and substitute new rules for the conduct of proceedings involving these persons:
-- • make consequential amendments to rules relating to persons who may swear an affidavit verifying a list of documents or statement in answer to interrogatories and how interim payments must be dealt with in particular cases:
-- • make consequential amendments to rules relating to applications by and against minors under the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077).
+### 2 About this eprint
 
-Rule [4](#DLM443483) substitutes new rule 28, which relates to the first sheet of a document filed in Court, page numbering, and document fastening. Under existing rules [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), and [29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) the first sheet of a document is referred to as the first page and all pages of the document are numbered consecutively. Under the new rule, the first sheet, showing the document's description required by rule [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), and the heading and further information required by rule [29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), will be referred to as the cover sheet. The cover sheet will not be numbered even if the heading continues on another sheet. All subsequent pages will be numbered consecutively, starting at 1.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
-Rules [5 to 7](#DLM443485) and [19](#DLM443721) consequentially amend rules [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), and [508](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-Rules [8 to 10](#DLM443488) substitute new rules 84 to 88E, 91, and 96 to 98, which relate to the conduct of proceedings involving incapacitated persons and minors. These changes reflect a number of recent decisions on capacity to conduct proceedings, including *Masterman-Lister v Brutton and Co* \[2003\] 3 All ER 162 and *Dalle-Molle (By His Next Friend Public Trustee) v Manos and Anor* \[2004\] SASC 102, and are consistent with procedural provisions that now apply in England and a number of Australian States. Equivalent changes are made to the High Court Rules by the [High Court Amendment Rules 2007](206-high-court-amendment-rules-2007.md#DLM443725). Key features of the new rules include—
-
-- • an incapacitated person is defined by reference to a person's capability to understand issues on which his or her decision would be required as a litigant conducting proceedings or to give sufficient instructions for the purposes of proceedings:
-- • a minor is defined as a person under 18 years of age:
-- • separate rules apply to proceedings involving incapacitated persons and those involving minors:
-- • an incapacitated person must have a litigation guardian as his or her representative in a proceeding, unless the Court orders otherwise:
-- • a minor must also be represented by a litigation guardian in a proceeding, unless an enactment requires or permits the proceeding to be conducted without a litigation guardian. However, a minor may apply for an order allowing conduct of the proceeding in his or her own name:
-- • if an incapacitated person does not have a litigation guardian, one may be appointed by the Court, on its own initiative or on the application of any person. This rule, and subsequent rules concerning proceedings where a person is represented by a litigation guardian, apply equally to a minor who does not conduct proceedings in his or her own name:
-- • if a person becomes incapacitated during a proceeding, no party can take a further step in the proceeding without the Court's permission until the person has a litigation guardian:
-- • the Court may set aside a step taken in a proceeding if an incapacitated person did not have a litigation guardian when the step was taken and the Court considers that the person was unfairly prejudiced:
-- • the Court must make an order ending the appointment of a litigation guardian if it is satisfied that a person is no longer an incapacitated person. From that date, the person formerly represented must take all steps in the proceeding and is liable for all costs:
-- • a minor who turns 18 must file an affidavit confirming that he or she is no longer a minor. From that date, unless the Court orders otherwise, the appointment of the minor's litigation guardian ends, all steps must be carried on by that person, and he or she is liable for all costs.
-
-Rule [11](#DLM443711) consequentially amends rule [308](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), which sets out who may swear an affidavit verifying a statement in answer to interrogatories. A statement by a minor who is not within rule [87(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) or an incapacitated person must be verified by an affidavit made by his or her litigation guardian.
-
-Rule [12](#DLM443712) consequentially amends rule [325](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), which sets out who may swear an affidavit verifying a list of documents. If the person required to make the list is a minor who is not within rule [87(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) or an incapacitated person, the affidavit must be sworn by the person's litigation guardian.
-
-Rule [13](#DLM443713) consequentially amends rule [355E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), which relates to the manner in which an interim payment ordered to be made to a plaintiff under rules [355C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) or [355D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) must be made. New subclause (2) provides that in the case of an interim payment to a minor who is not within rule [87(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) or an incapacitated person, acceptance of an interim payment must be approved by the Court and payment out cannot be made without the leave of the Court.
-
-Rule [14](#DLM443714) amends rule [444(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), which relates to directions as to service or representation. This is consequential on new rules 84 to 88E, 91, and 96 to 98, which treat minors and incapacitated persons separately. The effect of the amendment is to provide that the Court may make an order for the representation of a minor or incapacitated person without the appointment of a litigation guardian under new rule 88C.
-
-Rules [15 to 18](#DLM443715) amend rules in Part [6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), which regulate practice and procedure of District Courts in proceedings under the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) (the **Act**), to align these with the new rules on incapacitated persons and minors and take account of amendments made to sections [2](../../../act/public/1997/92-harassment-act-1997.md#DLM417085), [11](../../../act/public/1997/92-harassment-act-1997.md#DLM417740), and [13](../../../act/public/1997/92-harassment-act-1997.md#DLM417749) of the Act by the [Relationships (Statutory References) Act 2005](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333764).
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
-
-Date of notification in *Gazette*: 26 July 2007.
+District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
