@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Education (Hostels) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 November 2009
 
 Silvia Cartwright, Governor-General
 
@@ -189,6 +189,14 @@ An application for a licence for a hostel must include or be accompanied by—
 - (b) the management of the hostel complies with [Part 4](#DLM362429); and
 - (c) the owner is a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in [regulation 13](#DLM362080)) in relation to the individual concerned or, if the owner is a body corporate, every director, and every person concerned in the management, of the body corporate.
 
+(3) Despite subclause (2)(c), if the applicant is a board, the board is not required to include in the information provided under subclause (1) the explanation referred to in subclause (2)(c).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(3): added, on 1 November 2009, by [regulation 4](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338508) of the Education (Hostels) Amendment Regulations 2009 (SR 2009/262).
+
+</details>
+
 <a id="DLM362079"></a>
 
 #### 12 Authority may rely on review by Chief Review Officer
@@ -206,11 +214,18 @@ The matters referred to in [regulation 11(2)(c)](#DLM362078) (and in [regulation
 
 - (a) any previous cancellation of a licence involving 1 or more of the same individuals as a (or the) licensee or, if the licensee is a body corporate, as a director, or a person concerned in the management, of the licensee; and
 - (b) any conviction for any offence against these regulations, any crime involving dishonesty, any offence involving harm to children or violence, or any sexual offence; and
-- (c) any history of mental illness or serious behavioural problems; and
+- (c) any health problems that may affect the applicant's ability to comply with any condition of a licence that is issued to the applicant under these regulations or to comply with any other obligations under these regulations; and
+- (ca) any property order made under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); and
+- (cb) any personal order made under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) that reflects adversely on the person's—
+  - (i) competence to manage his or her own affairs in relation to his or her property; or
+  - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of his or her personal care and welfare; and
 - (d) any adjudication of bankruptcy under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298), or prohibition from being a director or promoter of, or being concerned or taking part in the management of, a company under any of [sections 382](../../../act/public/1993/105-companies-act-1993.md#DLM323249), [383](../../../act/public/1993/105-companies-act-1993.md#DLM323252), and [385](../../../act/public/1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13(c): substituted, on 1 November 2009, by [regulation 5](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338510) of the Education (Hostels) Amendment Regulations 2009 (SR 2009/262).
+- Regulation 13(ca): inserted, on 1 November 2009, by [regulation 5](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338510) of the Education (Hostels) Amendment Regulations 2009 (SR 2009/262).
+- Regulation 13(cb): inserted, on 1 November 2009, by [regulation 5](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338510) of the Education (Hostels) Amendment Regulations 2009 (SR 2009/262).
 - Regulation 13(d): amended, on 3 December 2007, by [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
@@ -240,6 +255,8 @@ An application for a licence, or for renewal of a licence, for a hostel, and eve
 - (c) the owner is a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in [regulation 13](#DLM362080)) in relation to the individual concerned or, if the owner is a body corporate, every director, and every person concerned in the management, of the body corporate; and
 - (d) any relevant fee under [regulation 42](#DLM362417) has been paid.
 
+(1A) Despite subclause (1)(c), if the applicant is a board, the authority is not required to be satisfied that the board is a fit and proper person to hold a licence.
+
 (2) Renewal of a licence may be with or without amendments (for example, an amendment to the maximum permitted number of boarders in the standard condition in [regulation 22](#DLM362092)).
 
 (3) A licence granted or renewed under this regulation is subject to—
@@ -256,6 +273,12 @@ An application for a licence, or for renewal of a licence, for a hostel, and eve
 
 - (a) the authority’s decision to grant or to decline the application; and
 - (b) the authority’s reasons for that decision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1A): inserted, on 1 November 2009, by [regulation 6](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338512) of the Education (Hostels) Amendment Regulations 2009 (SR 2009/262).
+
+</details>
 
 <a id="DLM362084"></a>
 
@@ -379,6 +402,14 @@ The licensee must, on a request for the purpose and at times reasonable and conv
 (2) The licensee must explain in the notice how and why the owner considers that the owner remains a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in [regulation 13](#DLM362080)) in relation to every new director, and every new person concerned in the management, of the body corporate.
 
 (3) The licensee must include in the notice the declaration required by [regulation 14](#DLM362081).
+
+(4) Despite subclause (1), a licensee that is a board is not required to comply with this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(4): added, on 1 November 2009, by [regulation 7](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338514) of the Education (Hostels) Amendment Regulations 2009 (SR 2009/262).
+
+</details>
 
 ### Formal directions to licensee to eliminate non-compliance
 
@@ -791,6 +822,11 @@ The owner of a hostel must ensure that the records required by [regulation 59](#
 - (e) staff and boarders are encouraged to maintain positive relationships with each other; and
 - (f) security measures are used to prevent unauthorised access to the hostel’s premises.
 
+(2A) Any of the following persons who has regular access to the hostel or has unsupervised contact with boarders must request a Police vet of himself or herself and provide it to the authority:
+
+- (a) if the owner is an individual, the owner:
+- (b) if the owner is a body corporate, any director or person concerned in the management of the owner.
+
 (3) The owner of a hostel must ensure that the hostel is at all times staffed with a ratio of staff to boarders present at the hostel that ensures the safety of those boarders having regard to—
 
 - (a) the number of them and their ages and needs; and
@@ -801,6 +837,12 @@ The owner of a hostel must ensure that the records required by [regulation 59](#
 
 - (a) have no duties beyond administration, cleaning, food preparation and serving, or maintenance; or
 - (b) are having meal breaks or periods during which they are not in contact with, or accessible to, the boarders.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61(2A): inserted, on 1 November 2009, by [regulation 8](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338516) of the Education (Hostels) Amendment Regulations 2009 (SR 2009/262).
+
+</details>
 
 <a id="DLM362439"></a>
 
@@ -896,10 +938,16 @@ The owner of a hostel must ensure that—
 
 - (a) a complaint under this Part and relating to or involving the hostel is, if made orally, put in writing by the owner (as required by [regulation 67(3)](#DLM362445)); and
 - (b) the complaint is (unless earlier resolved to the complainant’s satisfaction) acknowledged in writing within 5 working days of receipt; and
-- (c) the complainant is informed of any relevant internal complaints procedures; and
+- (c) the complainant is informed of any relevant internal complaints procedures and given a copy of these on request; and
 - (d) the owner’s response to the complaint is documented; and
 - (e) the complainant receives a copy of all information held by the owner that is or may be relevant to the complaint; and
 - (f) the owner decides whether the complaint is justified in accordance with [regulation 69](#DLM362447).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 68(2)(c): substituted, on 1 November 2009, by [regulation 9](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338518) of the Education (Hostels) Amendment Regulations 2009 (SR 2009/262).
+
+</details>
 
 <a id="DLM362447"></a>
 
@@ -1036,7 +1084,7 @@ Date of notification in *Gazette*: 15 December 2005.
 
 ### 1 General
 
-This is a reprint of the Education (Hostels) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 3 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education (Hostels) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1076,5 +1124,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Education (Hostels) Amendment Regulations 2009](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338529) (SR 2009/262)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857)
