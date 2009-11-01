@@ -10,9 +10,9 @@ gazetted: "2006-12-21"
 
 # Education (Extension of Application Period) Order 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/391-education-extension-of-application-period-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/391-education-extension-of-application-period-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/391-education-extension-of-application-period-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/391/en/2006-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/391-education-extension-of-application-period-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/391-education-extension-of-application-period-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/391-education-extension-of-application-period-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/391/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2006
+**Version as at:** 1 November 2009
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (Extension of Application Period) Order 2006: revoked, on 1 November 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/232-education-extension-of-application-period-order-2009.md) of the Education (Extension of Application Period) Order 2009 (SR 2009/232).
+
+</details>
 
 Pursuant to [section 91M(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -58,14 +64,6 @@ The Education (Extension of Application Period) Order 2003 (SR 2003/199) is revo
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM423465"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 22 December 2006, extends the period during which the salaries of teachers employed at State schools will be paid in accordance with [Part 8A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989. As extended by this order, that period expires with the close of 1 January 2010.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 21 December 2006.
@@ -74,7 +72,7 @@ Date of notification in *Gazette*: 21 December 2006.
 
 ### 1 General
 
-This is a reprint of the Education (Extension of Application Period) Order 2006. The reprint incorporates all the amendments to the order as at 22 December 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education (Extension of Application Period) Order 2006. The reprint incorporates all the amendments to the order as at 1 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -114,3 +112,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Education (Extension of Application Period) Order 2009 (SR 2009/232): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/232-education-extension-of-application-period-order-2009.md)
