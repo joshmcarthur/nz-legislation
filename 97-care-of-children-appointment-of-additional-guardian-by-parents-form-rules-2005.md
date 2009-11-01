@@ -1,5 +1,5 @@
 ---
-title: "Care of Children (Appointment of Additional Guardian by Parents) (Form) Rules 2005"
+title: "Care of Children (Appointment of Additional Guardian by Parents) (Forms) Rules 2005"
 work: "secondary-legislation/pco-drafted/2005/97"
 number: "SR 2005/97"
 made: "2005-04-18"
@@ -8,11 +8,11 @@ gazetted: "2005-04-21"
 
 <a id="DLM326020"></a>
 
-# Care of Children (Appointment of Additional Guardian by Parents) (Form) Rules 2005
+# Care of Children (Appointment of Additional Guardian by Parents) (Forms) Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/97/en/2005-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/97/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 April 2005
+**Version as at:** 1 November 2009
 
 Silvia Cartwright, Governor-General
 
@@ -28,6 +28,12 @@ A general outline of these changes is set out in the notes at the end of this re
 
 These rules are administered by the Ministry of Justice.
 
+<details><summary>Amendment history</summary>
+
+- Rules name: amended, on 1 November 2009, by [rule 4(1)(a)](../2009/291-care-of-children-appointment-of-additional-guardian-by-parents-form-amendment.md#DLM2376407) of the Care of Children (Appointment of Additional Guardian by Parents) (Form) Amendment Rules 2009 (SR 2009/291).
+
+</details>
+
 Pursuant to [sections 23](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) and [146(4)(b)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317980) of the Care of Children Act 2004, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
 
 **Rules**
@@ -36,7 +42,13 @@ Pursuant to [sections 23](../../../act/public/2004/90-care-of-children-act-2004.
 
 #### 1 Title
 
-These rules are the Care of Children (Appointment of Additional Guardian by Parents) (Form) Rules 2005.
+These rules are the Care of Children (Appointment of Additional Guardian by Parents) (Forms) Rules 2005.
+
+<details><summary>Amendment history</summary>
+
+- Rule 1: amended, on 1 November 2009, by [rule 4(2)](../2009/291-care-of-children-appointment-of-additional-guardian-by-parents-form-amendment.md#DLM2376407) of the Care of Children (Appointment of Additional Guardian by Parents) (Form) Amendment Rules 2009 (SR 2009/291).
+
+</details>
 
 <a id="DLM326025"></a>
 
@@ -54,7 +66,13 @@ In these rules, **Act** means the [Care of Children Act 2004](../../../act/publi
 
 #### 4 Form that must be used for appointments
 
-Every appointment of an additional guardian under [section 23](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) of the Act must be in the [form](#DLM326030) in the Schedule.
+Every appointment of an additional guardian under [section 23](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) of the Act must be in [form 1](#DLM326030) of the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4: amended, on 1 November 2009, by [rule 5](../2009/291-care-of-children-appointment-of-additional-guardian-by-parents-form-amendment.md#DLM2376408) of the Care of Children (Appointment of Additional Guardian by Parents) (Form) Amendment Rules 2009 (SR 2009/291).
+
+</details>
 
 <a id="DLM326028"></a>
 
@@ -73,15 +91,35 @@ Every appointment of an additional guardian under [section 23](../../../act/publ
 - (b) the associated statutory declarations specified in [section 24](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317438) of the Act (as required by [section 23(5)(a)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) of the Act, and which may be in a form approved for the purpose by the Secretary for Justice); and
 - (c) the proposed additional guardian's criminal record (as required by [section 23(5)(b)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) of the Act, and which must be obtained from the Ministry of Justice).
 
+<a id="DLM2511404"></a>
+
+#### 6 Registrar's approval
+
+Notice of a Registrar's approval given in accordance with [section 25](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317440) of the Act may be issued in form 2 of the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6: added, on 1 November 2009, by [rule 6](../2009/291-care-of-children-appointment-of-additional-guardian-by-parents-form-amendment.md#DLM2376409) of the Care of Children (Appointment of Additional Guardian by Parents) (Form) Amendment Rules 2009 (SR 2009/291).
+
+</details>
+
 <a id="DLM326029"></a>
 
-## Schedule Form for appointment of additional guardian by parents
+## Schedule **Forms**
 
-[r 4](#DLM326027)
+[rr 4](#DLM326027), [6](#DLM2511404)
+
+<details><summary>Amendment history</summary>
+
+- Schedule heading: substituted, on 1 November 2009, by [rule 7](../2009/291-care-of-children-appointment-of-additional-guardian-by-parents-form-amendment.md#DLM2376412) of the Care of Children (Appointment of Additional Guardian by Parents) (Form) Amendment Rules 2009 (SR 2009/291).
+
+</details>
 
 <a id="DLM326030"></a>
 
-### Form Appointment of additional guardian by parents
+### 1 Appointment of eligible spouse or partner of parent as additional guardian
+
+[r 4](#DLM326027)
 
 [Section 23](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431), Care of Children Act 2004
 
@@ -272,9 +310,9 @@ Persons who are unsure about what it means to complete, sign, and submit this fo
 
 When submitted for approval under [section 25](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317440) of the Act, this form must be accompanied by \[*tick both*\]—
 
-- □ the associated statutory declarations specified in [section 24](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317438) of the Act (as required by [section 23(5)(a)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) of the Act, and which may be in a form approved for the purpose by the Secretary for Justice and available from the local Family Court or from—
+- □ the associated statutory declarations specified in [section 24](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317438) of the Act (as required by [section 23(5)(a)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) of the Act), which may be in a form approved for the purpose by the Secretary for Justice and available from the local Family Court or from—
   - http://www.justice.govt.nz/family; and
-- □ the proposed additional guardian's criminal record (as required by [section 23(5)(b)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) of the Act, and which must be obtained from the Privacy Unit, Ministry of Justice, National Office, PO Box 180, Wellington, or by using an application form available from—
+- □ the proposed additional guardian's criminal record (as required by [section 23(5)(b)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) of the Act), which must be obtained from the Privacy Unit, Ministry of Justice, National Office, PO Box 180, Wellington, or by using an application form available from—
   - http://www.justice.govt.nz.
 
 Those documents, once completed,—
@@ -284,21 +322,38 @@ Those documents, once completed,—
 
 Information submitted as part of this form will be used by the Registrar of the relevant Family Court, the Ministry of Justice, or both, for generating a record of the request, making inquiries related to approval, and for processing the appointment.
 
+<details><summary>Amendment history</summary>
+
+- Schedule form 1 heading: substituted, on 1 November 2009, by [rule 8](../2009/291-care-of-children-appointment-of-additional-guardian-by-parents-form-amendment.md#DLM2376414) of the Care of Children (Appointment of Additional Guardian by Parents) (Form) Amendment Rules 2009 (SR 2009/291).
+
+</details>
+
+<a id="DLM2511416"></a>
+
+### 2 Notice of Registrar's approval of appointment of eligible spouse or partner of parent as additional guardian
+
+[r 6](#DLM2511404)
+
+[Section 25](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317440), Care of Children Act 2004
+
+- (1) On \[*date*\], the Registrar of the Family Court at \[*place*\] approved—
+  - (a) an appointment of an additional guardian made under [section 23](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) of the Care of Children Act 2004 by \[*full name of each person who made the appointment*\] appointing \[*full name*\] an additional guardian of \[*full name and date of birth of child who is the subject of the appointment*\]; and
+  - (b) the statutory declarations of \[*full name of each person*\] referred to in [section 23(5)(a)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) of the Care of Children Act 2004.
+- (2) The appointment of \[*full name*\] as an additional guardian of \[*full name and date of birth of child who is the subject of the appointment*\] is effective from \[*date*\].
+
+Date:
+
+Signature:
+
+(Registrar)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 2: added, on 1 November 2009, by [rule 9](../2009/291-care-of-children-appointment-of-additional-guardian-by-parents-form-amendment.md#DLM2376416) of the Care of Children (Appointment of Additional Guardian by Parents) (Form) Amendment Rules 2009 (SR 2009/291).
+
+</details>
+
 Diane Morcom,<br>Clerk of the Executive Council.
-
-<a id="DLM326038"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 July 2005, are made under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) (the **Act**). They prescribe the form that must be used for appointments of an additional guardian under [section 23](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) of the Act. Section 23 of the Act enables a child's parents or guardians, if authorised by [section 21](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317427) of the Act, to appoint an eligible spouse or partner of a parent as an additional guardian of the child.
-
-The appointment must be accompanied by statutory declarations by every person making the appointment and by the proposed additional guardian. (These include one declaring whether the appointment is, in their opinion, conducive to the welfare and best interests of the child.) These declarations may be in a form approved for the purpose by the Secretary for Justice and available from Family Courts or from http://www.justice.govt.nz/family.
-
-To help to ensure the proposed additional guardian is an eligible spouse or partner of a parent, this form must also be accompanied by the proposed additional guardian's criminal record (which must be obtained from the Ministry of Justice).
-
-The appointment takes effect only on being approved by the Registrar of a Family Court under [section 25](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317440) of the Act.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -308,7 +363,7 @@ Date of notification in *Gazette*: 21 April 2005.
 
 ### 1 General
 
-This is a reprint of the Care of Children (Appointment of Additional Guardian by Parents) (Form) Rules 2005. The reprint incorporates all the amendments to the rules as at 22 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Care of Children (Appointment of Additional Guardian by Parents) (Forms) Rules 2005. The reprint incorporates all the amendments to the rules as at 1 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -348,3 +403,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Care of Children (Appointment of Additional Guardian by Parents) (Form) Amendment Rules 2009](../2009/291-care-of-children-appointment-of-additional-guardian-by-parents-form-amendment.md#DLM2376400) (SR 2009/291)
