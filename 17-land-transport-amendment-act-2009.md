@@ -9,11 +9,19 @@ assent: "2009-06-25"
 
 # Land Transport Amendment Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/17-land-transport-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/17-land-transport-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/17-land-transport-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/17/en/2009-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/17-land-transport-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/17-land-transport-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/17-land-transport-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/17/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2009
 
 **Assent:** 25 June 2009
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+The Land Transport Amendment Act 2009 is administered by the Ministry of Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -35,6 +43,12 @@ This Act is the Land Transport Amendment Act 2009.
 (2) [Sections 4](#DLM2014908), [24](#DLM2014948), [27 to 31](#DLM2014952), [32(1)](#DLM2014957), (4), (16), and (17), and [35(2)](#DLM2015063) and (3) come into force on 29 June 2009.
 
 (3) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 5–23, 25, and 26 brought into force, on 1 November 2009, by the [Land Transport Amendment Act 2009 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/263-land-transport-amendment-act-2009-commencement-order-2009.md#DLM2362934) (SR 2009/263).
+
+</details>
 
 <a id="DLM2014907"></a>
 
@@ -209,7 +223,13 @@ The following section is inserted after [section 57](../1998/110-land-transport-
 >   - (i) a controlled drug; or
 >   - (ii) any prescription medicine.
 
-(2) [Section 62(2)](../1998/110-land-transport-act-1998.md#DLM434811) is amended by inserting “or (1A) ” after “subsection (1),”.
+(2) [Section 62(2)](../1998/110-land-transport-act-1998.md#DLM434811) is amended by inserting “or (1B)” after “subsection (1),”.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(2): amended, on 1 November 2009, by [section 39(2)](36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+
+</details>
 
 <a id="DLM2014934"></a>
 
@@ -217,7 +237,7 @@ The following section is inserted after [section 57](../1998/110-land-transport-
 
 [Section 64](../1998/110-land-transport-act-1998.md#DLM434814) is amended by inserting the following subsections after subsection (1):
 
-> (1A) It is a defence to proceedings for an offence against section 57A(1) or 62(1A) if the Court is satisfied that the person has consumed the relevant controlled drug or prescription medicine—
+> (1A) It is a defence to proceedings for an offence against section 57A(1) or 62(1B) if the Court is satisfied that the person has consumed the relevant controlled drug or prescription medicine—
 >
 > - (a) in accordance with—
 >   - (i) a current and valid prescription written for that person by a health practitioner; and
@@ -228,6 +248,12 @@ The following section is inserted after [section 57](../1998/110-land-transport-
 >
 > - (a) a pre-existing medical condition or pre-existing disability that precludes undergoing the test:
 > - (b) an injury, sustained in a motor vehicle accident giving rise to an obligation to undergo the test, that precludes undergoing the test.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: amended, on 1 November 2009, by [section 39(2)](36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+
+</details>
 
 <a id="DLM2014935"></a>
 
@@ -2102,20 +2128,51 @@ Paragraph (b) of Schedule 3 in Part 3: omit “section 35 of the Transport (Vehi
 
 Clause 4.4(1): omit “, the registered owner of which” and substitute “in respect of which the person registered under Part 17 of the Land Transport Act 1998”.
 
-**Legislative history**
+**Notes**
 
-2007-10-03 Introduction (Bill 164–1)
+### 1 General
 
-2007-10-16 First reading and referral to Transport and Industrial Relations Committee
+This is a reprint of the Land Transport Amendment Act 2009. The reprint incorporates all the amendments to the Act as at 1 November 2009, as specified in the list of amendments at the end of these notes.
 
-2009-05-06 Reported from Transport and Industrial Relations Committee (Bill 164–2)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-2009-06-16 Second reading
+### 2 Status of reprints
 
-2009-06-18 Reported from committee of the whole House (Bill 164–3)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2009-06-24 Third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2009-06-25 Royal assent
+### 3 How reprints are prepared
 
-This Act is administered by the Ministry of Transport.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36): [section 39(2)](36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710)
+
+[Land Transport Amendment Act 2009 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/263-land-transport-amendment-act-2009-commencement-order-2009.md#DLM2362934) (SR 2009/263)
