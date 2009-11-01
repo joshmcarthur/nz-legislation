@@ -10,9 +10,9 @@ gazetted: "1936-12-09"
 
 # Goods Service Vehicle (Constructional) Regulations 1936
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1936/80/en/2008-08-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1936/80/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 November 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -175,15 +175,13 @@ Supplies of motor spirits or other liquid fuel intended to be consumed in any ve
 
 #### 9 Notification of name and weight
 
-(1) Every vehicle used regularly under the authority of a goods service licence shall at all times bear conspicuously displayed thereon the name or trade name and the business address of the licensee.
-
-(2) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was revoked, as from 1 January 1970, by regulation 18 Heavy Motor Vehicle Regulations 1969 (SR 1969/231).
+- Regulation 9: revoked, on 1 November 2009, by [regulation 4](../2009/288-goods-service-vehicle-constructional-amendment-regulations-2009.md#DLM2379483) of the Goods Service Vehicle (Constructional) Amendment Regulations 2009 (SR 2009/288).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM2044"></a>
 
@@ -230,12 +228,14 @@ Date of notification of principal regulations in *Gazette*: 10 December 1936.
 
 ### 1 General
 
-This is an eprint of the Goods Service Vehicle (Constructional) Regulations 1936. It incorporates all the amendments to the Goods Service Vehicle (Constructional) Regulations 1936 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Goods Service Vehicle (Constructional) Regulations 1936. It incorporates all the amendments to the regulations as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Goods Service Vehicle (Constructional) Amendment Regulations 2009](../2009/288-goods-service-vehicle-constructional-amendment-regulations-2009.md#DLM2379476) (SR 2009/288)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
