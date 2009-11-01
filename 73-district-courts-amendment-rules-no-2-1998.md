@@ -2,6 +2,7 @@
 title: "District Courts Amendment Rules (No 2) 1998"
 work: "secondary-legislation/pco-drafted/1998/73"
 number: "SR 1998/73"
+made: "1998-04-20"
 gazetted: "1998-04-23"
 ---
 
@@ -9,11 +10,23 @@ gazetted: "1998-04-23"
 
 # District Courts Amendment Rules (No 2) 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/73-district-courts-amendment-rules-no-2-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/73-district-courts-amendment-rules-no-2-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/73-district-courts-amendment-rules-no-2-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/73/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/73-district-courts-amendment-rules-no-2-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/73-district-courts-amendment-rules-no-2-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/73-district-courts-amendment-rules-no-2-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/73/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Ministry of Justice and Department for Courts.
 
-PURSUANT to section [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and section [692ZN](../../../act/public/1974/66-local-government-act-1974.md#DLM424245) of the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, makes the following rules.
+<details><summary>Amendment history</summary>
+
+- District Courts Amendment Rules (No 2) 1998: revoked, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
+
+PURSUANT to [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and [section 692ZN](../../../act/public/1974/66-local-government-act-1974.md#DLM424245) of the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, makes the following rules.
 
 <a id="DLM247154"></a>
 
@@ -27,21 +40,21 @@ PURSUANT to section [122](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 #### 2 Interpretation
 
-(1) Rule [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules is amended by inserting in the definition of the term **the Act**, after the expression “6A”, the words “and in Part 6B”.
+(1) [Rule 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules is amended by inserting in the definition of the term **the Act**, after the expression “6A”, the words “and in Part 6B”.
 
-(2) Rule [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules is amended by inserting in the definition of the term **working day**, after the expression “means”, the words “, except in Part 6B,”.
+(2) [Rule 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules is amended by inserting in the definition of the term **working day**, after the expression “means”, the words “, except in Part 6B,”.
 
 <a id="DLM247157"></a>
 
 #### 3 Proper Court
 
-Rule [113(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules is amended by omitting the word “Henderson”, and substituting the word “Waitakere”.
+[Rule 113(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules is amended by omitting the word “Henderson”, and substituting the word “Waitakere”.
 
 <a id="DLM247158"></a>
 
 #### 4 Proceeding commenced at Auckland, North Shore, Otahuhu, Papakura, or Waitakere
 
-The principal rules are amended by revoking rule [250](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), and substituting the following rule:
+The principal rules are amended by revoking [rule 250](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), and substituting the following rule:
 
 > #### 250
 >
@@ -55,7 +68,7 @@ The principal rules are amended by revoking rule [250](https://github.com/joshmc
 
 #### 5 New Part 6B inserted
 
-The principal rules are amended by inserting, after Part [6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), the following Part:
+The principal rules are amended by inserting, after [Part 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), the following Part:
 
 > ## Part 6B Proceedings under Part 43C of the Local Government Act 1974
 >
@@ -232,23 +245,23 @@ The principal rules are amended by inserting, after Part [6A](https://github.com
 
 #### 6 New forms inserted
 
-Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules is amended by inserting, after form [40G](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), the new forms [40H to 40M](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) set out in the Schedule.
+[Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules is amended by inserting, after [form 40G](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), the new forms 40H to 40M set out in the [Schedule](#DLM247187).
 
 <a id="DLM247187"></a>
 
 ## Schedule New forms inserted in Schedule 1 of principal rules
 
-Rule [6](#DLM247186)
+[Rule 6](#DLM247186)
 
 <a id="DLM247188"></a>
 
 ### 40H Application for removal order
 
-Rule [461ZQ](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+[Rule 461ZQ](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| *Section [692ZD](../../../act/public/1974/66-local-government-act-1974.md#DLM424211), [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531)* |  |  |  |
+| *[Section 692ZD](../../../act/public/1974/66-local-government-act-1974.md#DLM424211), Local Government Act 1974* |  |  |  |
 | (General heading—Form 1 and endorsement) |  |  |  |
 | APPLICATION FOR REMOVAL ORDER |  |  |  |
 | I, \[*Full name and description of applicant*\], apply for a removal order against \[*Full name, address and occupation, if known*\], the respondent. |  |  |  |
@@ -268,7 +281,7 @@ Rule [461ZQ](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 |  | \*5. | A further order is sought authorising entry onto \[*Identify any adjoining land that would need to be entered to enforce the removal order sought*\]. |  |
 | Costs and expenses of complying with order sought |  |  |  |
 |  | \*6. | A direction is sought that the respondent not be required to pay the costs and expenses of complying with the removal order sought. |  |
-|  |  | \[*Note that section [692ZK(1)(d)](../../../act/public/1974/66-local-government-act-1974.md#DLM424234) of the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531) provides that, unless a removal order directs otherwise, the respondent must pay all the costs and expenses of complying with the order*.\] |  |
+|  |  | \[*Note that [section 692ZK(1)(d)](../../../act/public/1974/66-local-government-act-1974.md#DLM424234) of the Local Government Act 1974 provides that, unless a removal order directs otherwise, the respondent must pay all the costs and expenses of complying with the order*.\] |  |
 | Service |  |  |  |
 |  | 7. | The respondent is the \*owner \*occupier. |  |
 |  | 8. | In addition to the respondent, the following persons will also be served with a copy of the order: |  |
@@ -296,11 +309,11 @@ Rule [461ZQ](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 
 ### 40I Removal order
 
-Rule [461ZS](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+[Rule 461ZS](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| *Section [692ZF](../../../act/public/1974/66-local-government-act-1974.md#DLM424217), [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531)* |  |  |  |  |
+| *[Section 692ZF](../../../act/public/1974/66-local-government-act-1974.md#DLM424217), Local Government Act 1974* |  |  |  |  |
 | (General heading—Form 1 and endorsement) |  |  |  |  |
 | To: The Respondent |  |  |  |  |
 | \[*Full name and address*\]. |  |  |  |  |
@@ -318,7 +331,7 @@ Rule [461ZS](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 |  | \*2. | The respondent must also remove the following attachments from the \*fence, \*structure, or \*vegetation: |  |  |
 |  |  | \[*List attachments (such as video cameras, sensors, barbed wire) to be removed as a consequence of the removal or alteration referred to above*\]. |  |  |
 |  | \*3. | The Court also makes the following consequential orders \*and gives the following directions: |  |  |
-|  |  |  | \*If this removal order needs to be enforced, entry may be made onto \[*Identify portion of land adjoining property to which the order relates*\] in accordance with section [692ZK(4)](../../../act/public/1974/66-local-government-act-1974.md#DLM424234) of the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531). |  |
+|  |  |  | \*If this removal order needs to be enforced, entry may be made onto \[*Identify portion of land adjoining property to which the order relates*\] in accordance with [section 692ZK(4)](../../../act/public/1974/66-local-government-act-1974.md#DLM424234) of the Local Government Act 1974. |  |
 |  |  |  | \*\[*Here set out any other consequential orders made, any directions as to service, and any direction relating to the costs of compliance.*\] |  |
 | Period within which action must be taken |  |  |  |  |
 | The respondent must comply with this order within \[*Specify period*\]. \[*The period must be a reasonable period, having regard to the circumstances giving rise to the removal order*\] |  |  |  |  |
@@ -344,11 +357,11 @@ Rule [461ZS](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 
 ### 40J Notice of making of removal order
 
-Rule [461ZU](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+[Rule 461ZU](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 |  |  |
 | --- | --- |
-| *Section [692ZF](../../../act/public/1974/66-local-government-act-1974.md#DLM424217), [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531)* |  |
+| *[Section 692ZF](../../../act/public/1974/66-local-government-act-1974.md#DLM424217), Local Government Act 1974* |  |
 | (General heading—Form 1 and endorsement) |  |
 | To: \[*Names of persons other than respondent who are entitled to be served*\]. |  |
 | The Court has made a removal order in respect of the property at \[*Give street address or other locality description*\]. A copy of the order is attached for your information. |  |
@@ -383,11 +396,11 @@ Rule [461ZU](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 
 ### 40K Notice of objection to removal order
 
-Rule [461ZW](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+[Rule 461ZW](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 |  |  |
 | --- | --- |
-| *Section [692ZG](../../../act/public/1974/66-local-government-act-1974.md#DLM424221), [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531)* |  |
+| *[Section 692ZG](../../../act/public/1974/66-local-government-act-1974.md#DLM424221), Local Government Act 1974* |  |
 | (General heading—Form 1 and endorsement) |  |
 | I, \[*Full name*\], |  |
 | \*the respondent |  |
@@ -442,11 +455,11 @@ Rule [461ZW](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 
 ### 40L Notice of entry to owner or occupier of property to which removal order relates
 
-Rule [46lZZA(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+[Rule 461ZZA(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 |  |  |
 | --- | --- |
-| *Section [692ZK](../../../act/public/1974/66-local-government-act-1974.md#DLM424234), [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531)* |  |
+| *[Section 692ZK](../../../act/public/1974/66-local-government-act-1974.md#DLM424234), Local Government Act 1974* |  |
 | (General heading—Form 1 and endorsement) |  |
 | TO: \[*Full name*\] the \*occupier \*owner of the property at \[*Give street address or other locality description*\]. |  |
 | TAKE NOTICE that the property at \[*Give street address or other locality description*\] that you \*occupy \*own was entered on \[*Date of entry*\] to \*remove \*alter the \*fence, \*structure, \*vegetation which \[*State full name of respondent*\] has failed to remove or alter in accordance with the removal order made against \[*State name of respondent*\], the respondent, by the District Court at ... on \[*Date of order*\] a copy of which is attached. |  |
@@ -462,11 +475,11 @@ Rule [46lZZA(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 ### 40M Notice of entry to owner or occupier of property adjoining property to which removal order relates
 
-Rule [461ZZA(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+[Rule 461ZZA(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 |  |  |
 | --- | --- |
-| *Section [692ZK](../../../act/public/1974/66-local-government-act-1974.md#DLM424234), [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531)* |  |
+| *[Section 692ZK](../../../act/public/1974/66-local-government-act-1974.md#DLM424234), Local Government Act 1974* |  |
 | (General heading—Form 1 and endorsement) |  |
 | TO: \[*Full name*\] the \*occupier \*owner of the property at \[*Give street address or other locality description*\]. |  |
 | TAKE NOTICE that the property at \[*Give street address or other locality description*\] that you \*occupy \*own was entered on \[*Date of entry*\] for the purpose of enforcing a removal order made in respect of the property at \[*Give street address or other locality description*\] adjoining your property. |  |
@@ -482,20 +495,22 @@ MARIE SHROFF,
 
 Clerk of the Executive Council.
 
-<a id="DLM247195"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into effect on 1 May 1998, amend the [District Courts Rules 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
-
-The rules amend the principal rules in 2 ways.
-
-First, they change references to the Court at Henderson to the Court at Waitakere.
-
-Secondly, they prescribe the procedure to be followed in respect of orders, under Part [43C](../../../act/public/1974/66-local-government-act-1974.md#DLM424077) of the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531), to remove fences, structures, or vegetation linked to the commission or alleged commission of offences.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 23 April 1998.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Courts Amendment Rules (No 2) 1998. It incorporates all the amendments to the rules as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
