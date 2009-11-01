@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2008-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2008
+**Version as at:** 1 November 2009
 
 **Assent:** 29 September 1989
 
@@ -4365,7 +4365,7 @@ Notwithstanding [sections 79 to 81](#DLM180131),—
 
 (1) In this Part, unless the context otherwise requires,—
 
-**application period** means the period commencing on the commencement of the Education Amendment Act 1992, and ending with 31 December 1994 (as from time to time extended under [section 91M(1)](#DLM180444))
+**application period** means the period commencing on the commencement of the Education Amendment Act 1992, and ending with 30 December 2012 (as from time to time extended under [section 91M(1)](#DLM180444))
 
 **board** means a board of trustees constituted under [Part 9](#DLM180448); and, in relation to a school, means the school's board
 
@@ -4393,6 +4393,7 @@ Notwithstanding [sections 79 to 81](#DLM180131),—
 <details><summary>Amendment history</summary>
 
 - Section 91A: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
+- Section 91A(1) **application period**: amended, on 1 November 2009, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/232-education-extension-of-application-period-order-2009.md) of the Education (Extension of Application Period) Order 2009 (SR 2009/232).
 - Section 91A(2): repealed, on 15 July 1998, by [section 2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 
 </details>
@@ -4593,7 +4594,7 @@ In determining for the purposes of [section 79](#DLM180131) the amount of any gr
 
 #### 91M Application period may be extended
 
-(1) Subject to subsection (2), the Governor-General may from time to time, by Order in Council, extend the application period to a day specified in the order.
+(1) Subject to subsection (2), the Governor-General may from time to time, by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/232-education-extension-of-application-period-order-2009.md), extend the application period to a day specified in the order.
 
 (2) No order shall be made under subsection (1) after the application period (as from time to time extended) has expired.
 
@@ -19727,7 +19728,7 @@ This Act comes into force on 1 January 2008.
 
 ### 1 General
 
-This is a reprint of the Education Act 1989. The reprint incorporates all the amendments to the Act as at 17 December 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education Act 1989. The reprint incorporates all the amendments to the Act as at 1 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -19767,6 +19768,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Education (Extension of Application Period) Order 2009 (SR 2009/232): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/232-education-extension-of-application-period-order-2009.md)
 
 [Education (National Standards) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) (2008 No 108)
 
