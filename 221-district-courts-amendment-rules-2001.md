@@ -2,6 +2,7 @@
 title: "District Courts Amendment Rules 2001"
 work: "secondary-legislation/pco-drafted/2001/221"
 number: "SR 2001/221"
+made: "2001-08-27"
 gazetted: "2001-08-30"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2001-08-30"
 
 # District Courts Amendment Rules 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/221-district-courts-amendment-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/221-district-courts-amendment-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/221-district-courts-amendment-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/221/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/221-district-courts-amendment-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/221-district-courts-amendment-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/221-district-courts-amendment-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/221/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Department for Courts.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Amendment Rules 2001: revoked, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 Pursuant to section [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief District Court Judge and at least 2 other members of the Rules Committee (of whom at least 1 was a District Court Judge), makes the following rules.
 
@@ -88,26 +101,22 @@ Marie Shroff,
 
 Clerk of the Executive Council.
 
-<a id="DLM68460"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 October 2001, amend the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (“the principal rules”). The rule changes are the same as a number of changes made to the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) by the [High Court Amendment Rules 2001](220-high-court-amendment-rules-2001.md#DLM68410) at the same time as these rules.
-
-*Rule [3](#DLM68450)* replaces rule [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules with a new rule that suspends the period from 25 December to 15 January in calculating a period of time within which a particular thing is to be done. The new *rule [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* also provides that, in calculating a period of 6 days or less, Saturdays, Sundays, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's Birthday, and Waitangi Day are excluded. The new *rule [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* is subject to the provisions of any Act or of the principal rules, or to a direction by the Court. The new rule is the same as new rule [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md). The position under both the principal rules and the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) will therefore be the same.
-
-*Rule [4](#DLM68452)* revokes rule [135(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules. Rule [135(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) excludes the period 25 December to 2 January (the Christmas Vacation) from the period within which a statement of defence must be filed and served. In future, new *rule [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* will apply so that the period 25 December to 15 January will be excluded. The new rule is the same as rule [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md). The position under both the principal rules and the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) will therefore be the same.
-
-*Rule [5](#DLM68453)* replaces rule [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) with a new rule. The existing rule provides that in the case of a summary judgment application that is to be served overseas, the Court must fix both the date for the hearing and the time within which the opposing party must file notice of opposition and other documents. In *Hodder Moa Beckett Publishers Ltd v Weinbaum* (High Court, Auckland (CP 346/97)), Master Faire noted that it was not clear whether under the comparable rule [138A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), for the Court to fix the date of hearing and the time for filing documents in opposition, the rule required an application to be made by the party seeking summary judgment. The rule may also allow an opposing party who is overseas more time to file documents in opposition than a party in New Zealand has under rule [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
-
-The new *rule [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* requires a plaintiff who applies for summary judgment to serve the documents on a defendant who is overseas not less than 21 days before the hearing if the defendant is in Australia, or not less than 35 days before the hearing if the defendant is elsewhere. The new *rule [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* does not apply to summary judgment applications by defendants. Those applications will be subject to rule [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), which requires the service of documents not less than 21 days before the hearing. The new rule is the same as new rule [138A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md). The position under the principal rules and the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) will therefore be the same.
-
-*Rule [6](#DLM68455)* makes rule [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) expressly subject to new *rule [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*. Rule [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is amended in the same way.
-
-*Rule [7](#DLM68457)* consequentially amends clause 5 of the form of Memorandum to be attached to a Notice of Proceeding in line with the change to rule [135](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md). Form [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) in Schedule 1 of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is also amended in the same way.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 August 2001.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Courts Amendment Rules 2001. It incorporates all the amendments to the rules as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
