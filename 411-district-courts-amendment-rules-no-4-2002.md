@@ -2,6 +2,7 @@
 title: "District Courts Amendment Rules (No 4) 2002"
 work: "secondary-legislation/pco-drafted/2002/411"
 number: "SR 2002/411"
+made: "2002-12-16"
 gazetted: "2002-12-18"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2002-12-18"
 
 # District Courts Amendment Rules (No 4) 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/411-district-courts-amendment-rules-no-4-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/411-district-courts-amendment-rules-no-4-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/411-district-courts-amendment-rules-no-4-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/411/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/411-district-courts-amendment-rules-no-4-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/411-district-courts-amendment-rules-no-4-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/411-district-courts-amendment-rules-no-4-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/411/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Ministry of Justice and the Department for Courts.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Amendment Rules (No 4) 2002: revoked, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 Pursuant to section [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief District Court Judge and at least 2 of the other members of the Rules Committee (of whom at least 1 was a District Court Judge) makes the following rules.
 
@@ -368,69 +381,20 @@ Marie Shroff,
 
 Clerk of the Executive Council.
 
-<a id="DLM177903"></a>
-
-## Explanatory note
-
-This note is not part of the rules, but is intended to indicate their general effect.
-
-These rules amend the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (the principal rules). The rules come into force on 1 February 2003. The principal changes relate to—
-
-- • the authority of a solicitor to file documents (*new rule [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • disbursements (*new rule [47A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • representation of minors and mentally disordered persons (*new rules [84 to 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • a single procedure for discontinuance that replaces the existing rules for discontinuance and nonsuit (*new rules [478 to 480E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*).
-
-Similar amendments are made to the High Court Rules by the [High Court Amendment Rules (No 2) 2002](410-high-court-amendment-rules-no-2-2002.md#DLM176381).
-
-*Rule [3](#DLM177156)* changes the office hours of District Courts from “8.30 am to 5pm” to “9am to 5pm”.
-
-*Rule [4](#DLM177157)* substitutes a *new rule [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* in the principal rules, which relates to authority to file documents. Under existing rule [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), a solicitor may not file a document unless the solicitor is in practice on his or her own account or a principal in a firm of solicitors. The rule also authorises certain solicitors employed by the Crown Law Office, Public Trust, government departments, and corporations to file documents. The new rule will authorise any solicitor who holds a practising certificate as a solicitor or as a barrister and solicitor to file documents.
-
-*Rule [5](#DLM177159)* inserts a *new rule [47A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*, which relates to disbursements, into the principal rules. The [Second](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) Schedule of the principal rules currently lists certain specific disbursements that may be recovered as part of an award of costs. *New rule [47A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* expressly allows disbursements as a recoverable cost. The rule defines disbursements as expenses paid or incurred for the purposes of a proceeding that would ordinarily be charged for separately from professional services in a solicitor's bill of costs. It specifically includes court fees, fees for service of documents, photocopying, and telephone and video link conference expenses. Counsel's fees are expressly excluded. Disbursements may be recovered if they either are of a class approved by the Court or come within 1 of the specific categories. They must also be specific to the proceeding, necessary to the conduct of the proceeding, and reasonable in amount. A Registrar may, if directed, exercise the powers of a Judge under the rule.
-
-*Rule [6](#DLM177161)* substitutes a new rule [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) in the principal rules, which relates to the taxation of disbursements, as a consequence of *new rule [47A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*.
-
-*Rule [7](#DLM177163)* is a transitional rule relating to disbursements. It provides that any question whether disbursements paid or invoiced before the commencement of the rules are to be included in an award of costs is to be decided in accordance with the principal rules as in force before the commencement of the rules. However, if the Court considers that a determination on that basis would lead to an unjust result, the question may be decided under *new rule [47A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*.
-
-*Rule [8](#DLM177164)* replaces rules [84 to 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules, which relate to representation in proceedings of minors and persons who are mentally disordered, with new *rules [84 to 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*. The new rules apply to an incapacitated person, that is,—
-
-- • a minor:
-- • a person subject to a compulsory treatment order under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
-- • a person subject to an order under section [10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) or section [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
-- • a person whose property is managed by a trustee corporation under section [32](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or section [33](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
-
-The key features of the new rules are as follows:
-
-- • an incapacitated person is required to have a litigation guardian as his or her representative in a proceeding in a District Court unless the incapacitated person is authorised to conduct the proceeding in his or her own name (new rules [85](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)):
-- • a litigation guardian may be either a person authorised under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) to conduct a proceeding or a person appointed by the Court (*new rules [84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • a litigation guardian may do anything in relation to a proceeding that could be done by an incapacitated person if he or she were not incapacitated (*new rule [89](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • special provisions apply to the service of documents in proceedings in which an incapacitated person is a party (*new rule [91](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • the fact that an incapacitated person is represented by a litigation guardian must be disregarded in any award of costs (*new rule [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • an award of costs may be enforced against an incapacitated person or a litigation guardian or, in certain circumstances, against a former litigation guardian (*new rules [93](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and [94](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • a litigation guardian is entitled to be reimbursed out of the property of an incapacitated person for any costs paid or incurred by the litigation guardian in conducting the proceeding (*new rule [95](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • a litigation guardian may not cease to be a litigation guardian without the leave of the Court and, if a litigation guardian retires, is removed, or dies, no further step may be taken in the proceeding unless a replacement is appointed (*new rule [96](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • if a person ceases to be an incapacitated person, subsequent steps in the proceeding must be carried on by that person and he or she becomes liable for all the costs of the proceeding (*new rule [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*).
-
-*Rules [9](#DLM177184) and [10](#DLM177185)* make consequential amendments to other rules.
-
-*Rule [11](#DLM177186)* is a transitional provision relating to litigation guardians. The new rules relating to litigation guardians apply to an existing proceeding only if the proceeding has not been set down for hearing when the new rules come into force. If the proceeding has been set down for hearing, the new rules will not apply. Instead, the principal rules as in force before the commencement of the new rules will continue to apply.
-
-*Rules [12](#DLM177187) and [13](#DLM177196)* replace rules [478 to 480](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (relating to discontinuance) and rules [490 to 492](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (relating to nonsuit) of the principal rules with a single procedure for discontinuance. The key features of the new discontinuance procedure are as follows:
-
-- • a plaintiff may discontinue a proceeding at any time before judgment or a verdict by filing a notice of discontinuance or by orally advising the Court at the hearing (*new rule [479](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • in certain circumstances leave of the Court or the consent of the other parties is required (*new rule [480](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • discontinuance brings the proceeding to an end (*new rule [480A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • the Court may set a discontinuance aside if satisfied the discontinuance was an abuse of the process of the Court (*new rule [480B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • a plaintiff who discontinues a proceeding is liable for the defendant's costs (*new rule [480C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*):
-- • a plaintiff who discontinues a proceeding may not commence another proceeding on the same or substantially the same facts unless the plaintiff pays any costs ordered to be paid to the defendant (*new rule [480D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*).
-
-*Rule [14](#DLM177197)* inserts a *new form [40AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)* (Notice of discontinuance) into the [First](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) Schedule of the principal rules.
-
-*Rule [15](#DLM177198)* revokes item 36 in the [Second](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) Schedule of the principal rules. Item 36 relates to disbursements. Disbursements may now be included in an award of costs under *new rule [47A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)*.
-
-*Rule [16](#DLM177199)* consequentially amends a number of forms as a result of the change to the office hours of District Courts.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-Date of notification in *Gazette*: 18 December 2002.
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Courts Amendment Rules (No 4) 2002. It incorporates all the amendments to the rules as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
