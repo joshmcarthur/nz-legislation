@@ -2,6 +2,7 @@
 title: "District Courts Amendment Rules 2005"
 work: "secondary-legislation/pco-drafted/2005/119"
 number: "SR 2005/119"
+made: "2005-05-09"
 gazetted: "2005-05-12"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2005-05-12"
 
 # District Courts Amendment Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/119-district-courts-amendment-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/119-district-courts-amendment-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/119-district-courts-amendment-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/119/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/119-district-courts-amendment-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/119-district-courts-amendment-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/119-district-courts-amendment-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/119/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Amendment Rules 2005: revoked, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 Pursuant to section [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee established under section [51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (of whom at least 1 is a District Court Judge), makes the following rules.
 
@@ -55,18 +68,18 @@ Martin Bell,
 
 Acting for Clerk of the Executive Council.
 
-<a id="DLM328601"></a>
+**Notes**
 
-## Explanatory note
+### 1 General
 
-*This note is not part of the rules, but is intended to indicate their general effect.*
+This is an eprint of the District Courts Amendment Rules 2005. It incorporates all the amendments to the order as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-These rules, which come into effect on 23 May 2005, amend the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) ( “the principal rules”).
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-Rule [3](#DLM327998) amends rule [463](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules, which relates to cases where a defendant does not respond in time to a plaintiff's liquidated demand. The existing rule entitles the plaintiff to obtain judgment together with costs. On 1 February 2005, the system for awarding costs in the High Court became operational in District Courts. The new system depends on assessments of the complexity of the proceeding and the time reasonably required for the work done. These assessments must be undertaken by District Court Judges. However, in the High Court, Registrars may award costs when default judgments for liquidated demands are obtained. The amendment to rule [463](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the principal rules similarly empowers District Court Registrars to award costs in those cases.
+### 2 About this eprint
 
-Rule [4](#DLM327999) amends a form consequential on the amendment in rule [3](#DLM327998).
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-Date of notification in *Gazette*: 12 May 2005.
+District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
