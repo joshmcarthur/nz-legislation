@@ -10,17 +10,27 @@ gazetted: "2000-10-19"
 
 # Animal Products (Exemptions and Inclusions) Order 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/209/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/209/en/2009-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 2 November 2009
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Michael Hardie Boys, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-This order is administered in the Ministry of Agriculture and Forestry.
+At Wellington this 16th day of October 2000
 
-Pursuant to sections [9](../../../act/public/1999/93-animal-products-act-1999.md#DLM34305), [15](../../../act/public/1999/93-animal-products-act-1999.md#DLM34321), and [49](../../../act/public/1999/93-animal-products-act-1999.md#DLM34809) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), His Excellency the Governor-General, on the recommendation of the Minister of Agriculture made in accordance with those sections, and acting on the advice and with the consent of the Executive Council, makes the following order.
+Present: <br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This order is administered by the New Zealand Food Safety Authority.
+
+Pursuant to [sections 9](../../../act/public/1999/93-animal-products-act-1999.md#DLM34305), [15](../../../act/public/1999/93-animal-products-act-1999.md#DLM34321), and [49](../../../act/public/1999/93-animal-products-act-1999.md#DLM34809) of the Animal Products Act 1999, His Excellency the Governor-General, on the recommendation of the Minister of Agriculture made in accordance with those sections, and acting on the advice and with the consent of the Executive Council, makes the following order.
+
+**Order**
 
 <a id="DLM9812"></a>
 
@@ -42,32 +52,17 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 
 **alcoholic beverage** means an alcoholic beverage that contains dairy product or alcohol derived from dairy material or product
 
-<details><summary>Amendment history</summary>
-
-- alcoholic beverage: this definition was inserted, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
-
-</details>
-
 **formulated caffeinated beverage** means a non-alcoholic water-based flavoured beverage that contains caffeine and dairy material or product, and that may contain carbohydrates, amino acids, vitamins and other substances, including other foods, for the purpose of enhancing mental performance
 
-<details><summary>Amendment history</summary>
-
-- formulated caffeinated beverage: this definition was inserted, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
-
-</details>
-
 **ice cream** means a sweet frozen food, generally aerated, made from dairy material and other foods
-
-<details><summary>Amendment history</summary>
-
-- ice cream: this definition was inserted, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
-
-</details>
 
 **petfood** means any material prepared and traded as food for cats or dogs, and includes any such product intended for cats or dogs but fed to other pets or captive animals.
 
 <details><summary>Amendment history</summary>
 
+- Clause 3 **alcoholic beverage**: added, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 3 **formulated caffeinated beverage**: added, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 3 **ice cream**: added, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 - Clause 3 **petfood**: added, on 30 June 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/63-animal-products-exemptions-and-inclusions-amendment-order-2008.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2008 (SR 2008/63).
 
 </details>
@@ -82,13 +77,13 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 
 #### 4 Certain fish taken in exclusive economic zone exempt from Act
 
-(1) Fish taken in the exclusive economic zone (as defined by section [9](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442682) of the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578)), and any animal product derived from such fish, are exempt from the requirements of the Act if—
+(1) Fish taken in the exclusive economic zone (as defined by [section 9](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442682) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977), and any animal product derived from such fish, are exempt from the requirements of the Act if—
 
 - (a) *\[Revoked\]*
 - (b) the fish, or animal product derived from the fish, are not landed in New Zealand; and
 - (c) the fish, or animal product derived from the fish, are not claimed to be New Zealand fish or product.
 
-(2) For the purposes of subclause [(1)(b)](#DLM9827), fish or animal product derived from the fish will not be treated as having been landed in New Zealand if—
+(2) For the purposes of subclause (1)(b), fish or animal product derived from the fish will not be treated as having been landed in New Zealand if—
 
 - (a) it has been brought on shore in New Zealand for the sole purpose of being transferred to another vessel for dispatch to another country, and has not been processed on-shore; or
 - (b) its landing in New Zealand has been necessitated by vessel breakdown, weather or sea conditions, or other unavoidable circumstances, and it has not been processed on-shore (except to the extent necessary for its preservation or maintenance in good condition); or
@@ -98,7 +93,7 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(a) was revoked, as from 10 May 2001, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/63-animal-products-exemptions-and-inclusions-amendment-order-2001.md) Animal Products (Exemptions and Inclusions) Amendment Order 2001 (SR 2001/63).
+- Clause 4(1)(a): revoked, on 10 May 2001, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/63-animal-products-exemptions-and-inclusions-amendment-order-2001.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2001 (SR 2001/63).
 
 </details>
 
@@ -106,26 +101,25 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 
 <a id="DLM9830"></a>
 
-#### 5 Medicines and related products covered by [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)
+#### 5 Medicines and related products covered by Medicines Act 1981
 
-(1) Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act do not apply to the secondary processing of animal products or the processing of dairy material, being products or material that are, or are being processed to become or form part of, a medicine or related product that is subject to the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789).
+(1) [Parts 2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act do not apply to the secondary processing of animal products or the processing of dairy material, being products or material that are, or are being processed to become or form part of, a medicine or related product that is subject to the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789).
 
-(2) The exemption under subclause [(1)](#DLM9830) includes—
+(2) The exemption under subclause (1) includes—
 
 - (a) the secondary processing of animal products or the processing of dairy material, for the purpose or in the course of manufacturing, packing or labelling, or selling or supplying any medicine that consists of or contains those animal products or that dairy material, by—
-  - (i) a person licensed under Part [3](../../../act/public/1981/118-medicines-act-1981.md#DLM55493) of the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789) to manufacture, pack or label, or sell by wholesale any medicine; or
-  - (ii) a person permitted by regulations under that Act to manufacture, pack or label, or sell by wholesale any medicine otherwise than in accordance with a licence issued under Part [3](../../../act/public/1981/118-medicines-act-1981.md#DLM55493) of that Act; or
-  - (iii) a person subject to an exemption under any of sections [25 to 34](../../../act/public/1981/118-medicines-act-1981.md#DLM55417) of that Act:
-- (b) the secondary processing of animal products or the processing of dairy material for the purpose of manufacturing, packing or labelling, or selling or supplying any cosmetic or dentifrice or food that is a related product within the meaning of section [94](../../../act/public/1981/118-medicines-act-1981.md#DLM56098) of the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789).
+  - (i) a person licensed under [Part 3](../../../act/public/1981/118-medicines-act-1981.md#DLM55493) of the Medicines Act 1981 to manufacture, pack or label, or sell by wholesale any medicine; or
+  - (ii) a person permitted by regulations under that Act to manufacture, pack or label, or sell by wholesale any medicine otherwise than in accordance with a licence issued under [Part 3](../../../act/public/1981/118-medicines-act-1981.md#DLM55493) of that Act; or
+  - (iii) a person subject to an exemption under any of [sections 25 to 34](../../../act/public/1981/118-medicines-act-1981.md#DLM55417) of that Act:
+- (b) the secondary processing of animal products or the processing of dairy material for the purpose of manufacturing, packing or labelling, or selling or supplying any cosmetic or dentifrice or food that is a related product within the meaning of [section 94](../../../act/public/1981/118-medicines-act-1981.md#DLM56098) of the Medicines Act 1981.
 
-(3) The exemption in this clause does not obviate the need for compliance with provisions of Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act if the medicine or related product is intended for export in circumstances that would require an official assurance to be issued, and the official assurance may only be issued on the basis of compliance with those provisions.
+(3) The exemption in this clause does not obviate the need for compliance with provisions of [Parts 2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act if the medicine or related product is intended for export in circumstances that would require an official assurance to be issued, and the official assurance may only be issued on the basis of compliance with those provisions.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27) by inserting the words “or the processing of dairy material, being products or material” after the words “animal products”.
-- Subclause (2)(a) was amended, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27) by inserting the words “or the processing of dairy material” after the words “processing of animal products”.
-- Subclause (2)(a) was amended, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27) by inserting the words “or that dairy material” after the words “those animal products”.
-- Subclause (2)(b) was amended, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27) by inserting the words “or the processing of dairy material” after the words “processing of animal products”.
+- Clause 5(1): amended, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 5(2)(a): amended, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 5(2)(b): amended, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 
 </details>
 
@@ -135,7 +129,7 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 
 <details><summary>Amendment history</summary>
 
-- Clause 6 was revoked, as from 19 May 2005, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
+- Clause 6: revoked, on 19 May 2005, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
 
 </details>
 
@@ -173,7 +167,7 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 
 #### 7A Processing of certain dairy products consumed on premises
 
-Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act do not apply to the processing of dairy products for human consumption if—
+[Parts 2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act do not apply to the processing of dairy products for human consumption if—
 
 - (a) the processing is carried out at the premises where all the resulting product is consumed; and
 - (b) no dairy product is exported from those premises; and
@@ -181,7 +175,7 @@ Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308)
 
 <details><summary>Amendment history</summary>
 
-- Clause 7A was inserted, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 7A: inserted, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 
 </details>
 
@@ -189,7 +183,7 @@ Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308)
 
 #### 7B Processing of certain dairy products that are food
 
-(1) Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act do not apply to the processing of the following dairy material or products (being material or products that consist of or contain dairy material or products):
+(1) [Parts 2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act do not apply to the processing of the following dairy material or products (being material or products that consist of or contain dairy material or products):
 
 - (a) multi-ingredient foods and other prepared foods that, despite containing 1 or more ingredients that are dairy material or products, do not consist principally of dairy material or products (for example, biscuits, cakes, bread, soups, sauces, snack goods, pastries, confectionery, and also prepared meals that do not consist principally of dairy product):
 - (b) formulated caffeinated beverages and alcoholic beverages.
@@ -200,7 +194,7 @@ Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308)
 
 <details><summary>Amendment history</summary>
 
-- Clause 7B was inserted, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 7B: inserted, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 - Clause 7B(3): added, on 30 June 2008, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/63-animal-products-exemptions-and-inclusions-amendment-order-2008.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2008 (SR 2008/63).
 
 </details>
@@ -209,21 +203,21 @@ Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308)
 
 <a id="DLM9846"></a>
 
-#### 8 Primary processing of animal material for purposes other than human or animal consumption - skinning, shearing, etc
+#### 8 Primary processing of animal material for purposes other than human or animal consumption — skinning, shearing, etc
 
 (1) A risk management programme is not required for the primary processing of animal material if—
 
 - (a) the resulting product is not intended for human or animal consumption; and
 - (b) the processing occurs at a place or premises where no other operations requiring a risk management programme take place.
 
-(2) Without limiting the generality of subclause [(1)](#DLM9846) in any way, the following activities are an illustration of various kinds of processing operations that do not require a risk management programme if they meet the requirements of subclause [(1)](#DLM9846):
+(2) Without limiting the generality of subclause (1) in any way, the following activities are an illustration of various kinds of processing operations that do not require a risk management programme if they meet the requirements of subclause (1):
 
 - (a) the skinning of slinks, possums, or rabbits in the field, or at a place where such activities are carried out exclusively:
 - (b) the shearing of sheep, goats, and alpacas:
 - (c) feather and fibre removal:
 - (d) the collection or extraction of reproductive material.
 
-(3) The exemption in subclause [(1)](#DLM9846) does not obviate the need for a risk management programme if the processed product is intended for export in circumstances that would require an official assurance to be issued, and the official assurance may only be issued on the basis of compliance with the requirements of a risk management programme.
+(3) The exemption in subclause (1) does not obviate the need for a risk management programme if the processed product is intended for export in circumstances that would require an official assurance to be issued, and the official assurance may only be issued on the basis of compliance with the requirements of a risk management programme.
 
 <a id="DLM9847"></a>
 
@@ -239,7 +233,7 @@ Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308)
 
 <details><summary>Amendment history</summary>
 
-- Clause 8A was inserted, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 8A: inserted, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 
 </details>
 
@@ -253,7 +247,7 @@ Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308)
 
 <details><summary>Amendment history</summary>
 
-- Clause 8B was inserted, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 8B: inserted, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 
 </details>
 
@@ -261,38 +255,25 @@ Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308)
 
 #### 8C Transporting of certain animal products for export
 
-(1) No risk management programme is required for transporting animal products (including transferring animal products between vehicles) in respect of animal products for export that require official assurances.
-
-(2) This exemption does not apply to dairy material and products.
-
-(3) This exemption is deemed to have come into effect on 1 November 2000.
-
-(4) This exemption expires on the close of 1 November 2009.
-
 <details><summary>Amendment history</summary>
 
-- Clause 8C: inserted, on 1 August 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/222-animal-products-exemptions-and-inclusions-amendment-order-no-2-2008.md) of the Animal Products (Exemptions and Inclusions) Amendment Order (No 2) 2008 (SR 2008/222).
+- Clause 8C: revoked, on 2 November 2009, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2009 (SR 2009/293).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1496748"></a>
 
 #### 8D Storage of certain animal products for export
 
-(1) No risk management programme is required for the storage at the following places of animal products for export that require official assurances:
-
-- (a) an airport within the meaning of [section 2](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966:
-- (b) any premises or structure in or from which passengers or goods may be taken on board or landed from vessels.
-
-(2) This exemption is deemed to have come into effect on 1 November 2000.
-
-(3) This exemption expires on the close of 1 November 2009.
-
 <details><summary>Amendment history</summary>
 
-- Clause 8D: inserted, on 1 August 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/222-animal-products-exemptions-and-inclusions-amendment-order-no-2-2008.md) of the Animal Products (Exemptions and Inclusions) Amendment Order (No 2) 2008 (SR 2008/222).
+- Clause 8D: revoked, on 2 November 2009, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2009 (SR 2009/293).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM9851"></a>
 
@@ -303,7 +284,24 @@ Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308)
 - (a) the processing is carried out in accordance with the Food Act regime for human consumption; and
 - (b) the resulting product that is fit for human consumption is voluntarily made available for animal consumption.
 
-(2) The exemption under subclause [(1)](#DLM9851) does not apply in circumstances where the resulting product is downgraded under the Food Act regime as unfit for human consumption.
+(2) The exemption under subclause (1) does not apply in circumstances where the resulting product is downgraded under the Food Act regime as unfit for human consumption.
+
+<a id="DLM2519203"></a>
+
+#### 9A Transporting of animal material or animal product for animal consumption
+
+(1) A risk management programme is not required for the transporting of animal material or animal product (other than dairy material or dairy product) for animal consumption for export without official assurances or for the domestic market.
+
+(2) In subclause (1), **transporting**—
+
+- (a) means transporting by vehicle or any other mode of transport; and
+- (b) includes transferring animal material or animal product between vehicles or any other mode of transport used.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9A: inserted, on 2 November 2009, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2009 (SR 2009/293).
+
+</details>
 
 <a id="DLM9852"></a>
 
@@ -320,7 +318,7 @@ Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308)
 
 #### 11 Fish—temporary holding and storage places
 
-(1) No risk management programme is required for operations occurring at any place used only for the temporary holding, storage, or transport of fish pending their transport or delivery to the premises of a primary processor of fish, whether or not the primary processor is exempt from the requirements of Part [2](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act.
+(1) No risk management programme is required for operations occurring at any place used only for the temporary holding, storage, or transport of fish pending their transport or delivery to the premises of a primary processor of fish, whether or not the primary processor is exempt from the requirements of [Part 2](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act.
 
 (2) The following activities are the main examples of what constitutes the temporary holding, storage, or transport of fish:
 
@@ -332,11 +330,11 @@ Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308)
 
 #### 11A Fish processed on registered limited processing fishing vessels
 
-A risk management programme is not required for the processing of fish on a fishing vessel that is registered as a limited processing fishing vessel under Part [3](../2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md#DLM91853) of the [Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001](../2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md#DLM91158).
+A risk management programme is not required for the processing of fish on a fishing vessel that is registered as a limited processing fishing vessel under [Part 3](../2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md#DLM91853) of the Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001.
 
 <details><summary>Amendment history</summary>
 
-- Clause 11A was inserted, as from 20 November 2001, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/336-animal-products-exemptions-and-inclusions-amendment-order-no-2-2001.md) Animal Products (Exemptions and Inclusions) Amendment Order (No 2) 2001 (SR 2001/336).
+- Clause 11A: inserted, on 20 November 2001, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/336-animal-products-exemptions-and-inclusions-amendment-order-no-2-2001.md) of the Animal Products (Exemptions and Inclusions) Amendment Order (No 2) 2001 (SR 2001/336).
 
 </details>
 
@@ -348,7 +346,7 @@ No risk management programme is required in respect of processing operations tha
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11B to 11G were inserted, as from 19 May 2005, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
+- Clause 11B: inserted, on 19 May 2005, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
 
 </details>
 
@@ -362,11 +360,11 @@ No risk management programme is required in respect of processing operations tha
 - (b) provides any services for sailing or operating the vessel, guidance in respect of fishing, or catch support activities (such as storage, gutting, filleting, and any other preparation activity for the catch by the fishing party); and
 - (c) at no stage owns the fish or is involved in the sale of the fish.
 
-(2) The persons referred to in subclause [(1)](#DLM9858) are also exempt under clause [19A](#DLM9883) from the requirement to be listed as a homekill or recreational catch service provider.
+(2) The persons referred to in subclause (1) are also exempt under [clause 19A](#DLM9883) from the requirement to be listed as a homekill or recreational catch service provider.
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11B to 11G were inserted, as from 19 May 2005, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
+- Clause 11C: inserted, on 19 May 2005, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
 
 </details>
 
@@ -392,7 +390,7 @@ No risk management programme is required in respect of processing operations tha
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11B to 11G were inserted, as from 19 May 2005, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
+- Clause 11D: inserted, on 19 May 2005, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
 
 </details>
 
@@ -406,7 +404,7 @@ No risk management programme is required in respect of processing operations tha
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11B to 11G were inserted, as from 19 May 2005, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
+- Clause 11E: inserted, on 19 May 2005, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
 
 </details>
 
@@ -422,7 +420,7 @@ No risk management programme is required for the production, processing, or sale
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11B to 11G were inserted, as from 19 May 2005, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
+- Clause 11F: inserted, on 19 May 2005, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
 
 </details>
 
@@ -434,7 +432,7 @@ No risk management programme is required by an operator of facilities for the te
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11B to 11G were inserted, as from 19 May 2005, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
+- Clause 11G: inserted, on 19 May 2005, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
 
 </details>
 
@@ -444,7 +442,7 @@ No risk management programme is required by an operator of facilities for the te
 
 (1) A person who harvests, collects, stores, grades, or transports raw deer velvet is exempt from the requirement to develop and operate under a risk management programme in respect of that velvet if the only operations the person carries out in relation to raw deer velvet are its harvesting, collection, storage, grading, or transport.
 
-(2) The exemption under subclause [(1)](#DLM9870) does not apply if the person also dries the velvet, slices it, grinds it, preserves it, or otherwise processes it to the point that it may be used as an ingredient in further processing or packaged for retail sale.
+(2) The exemption under subclause (1) does not apply if the person also dries the velvet, slices it, grinds it, preserves it, or otherwise processes it to the point that it may be used as an ingredient in further processing or packaged for retail sale.
 
 <a id="DLM9871"></a>
 
@@ -456,7 +454,7 @@ A person who harvests animal material or products produced by bees is exempt fro
 
 #### 14 Taxidermy operations
 
-A person who performs taxidermy operations is exempt from the requirement to have a risk management programme for those operations, and also from the requirements of Part [6](../../../act/public/1999/93-animal-products-act-1999.md#DLM34877) of the Act (which relates to homekill and recreational catch), if—
+A person who performs taxidermy operations is exempt from the requirement to have a risk management programme for those operations, and also from the requirements of [Part 6](../../../act/public/1999/93-animal-products-act-1999.md#DLM34877) of the Act (which relates to homekill and recreational catch), if—
 
 - (a) the person does not trade any part of the animals to which the operations relate for human or animal consumption, or any such trade is only to a person carrying out rendering operations under a risk management programme; and
 - (b) the person does not provide any other type of homekill or recreational catch services on the same premises.
@@ -469,12 +467,12 @@ A person who performs taxidermy operations is exempt from the requirement to hav
 
 An owner of an animal who exports that animal live for non-commercial purposes is, in respect of the export of that animal, exempt from—
 
-- (a) the requirement to register as an exporter under Part [5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) of the Act; and
-- (b) the obligations set out in section [51(c)(i)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34811) and [(d)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34811) of the Act.
+- (a) the requirement to register as an exporter under [Part 5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) of the Act; and
+- (b) the obligations set out in [section 51(c)(i) and (d)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34811) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Clauses 15 and 16 were substituted, as from 19 May 2005, by clause [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
+- Clause 15: substituted, on 19 May 2005, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
 
 </details>
 
@@ -484,14 +482,14 @@ An owner of an animal who exports that animal live for non-commercial purposes i
 
 (1) A person who exports a sample of animal material or animal product for scientific or analytical purposes is, in respect of that export, exempt from—
 
-- (a) the requirement to register as an exporter under Part [5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) of the Act; and
-- (b) the obligations set out in section [51(c)(i)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34811), [(c)(iii)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34811), and [(d)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34811) of the Act.
+- (a) the requirement to register as an exporter under [Part 5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) of the Act; and
+- (b) the obligations set out in [section 51(c)(i), (c)(iii), and (d)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34811) of the Act.
 
-(2) The exemption under subclause [(1)](#DLM9876) applies only to persons who are not primarily in the business of sending samples for examination overseas for the purposes of trade or reward.
+(2) The exemption under subclause (1) applies only to persons who are not primarily in the business of sending samples for examination overseas for the purposes of trade or reward.
 
 <details><summary>Amendment history</summary>
 
-- Clauses 15 and 16 were substituted, as from 19 May 2005, by clause [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
+- Clause 16: substituted, on 19 May 2005, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
 
 </details>
 
@@ -499,17 +497,17 @@ An owner of an animal who exports that animal live for non-commercial purposes i
 
 #### 17 Exemption from export requirements for certain foods
 
-(1) Consignments of the following material or products (being material or products that consist of or contain animal material or animal products) are exempt from the requirements of Part [5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) of the Act:
+(1) Consignments of the following material or products (being material or products that consist of or contain animal material or animal products) are exempt from the requirements of [Part 5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) of the Act:
 
 - (a) multi-ingredient foods and other prepared foods which, despite containing 1 or more ingredients that are animal material or products, do not consist principally of animal material or products (for example, biscuits, cakes, bread, soups, sauces, snack goods, pastries, confectionary, and also prepared meals that do not consist principally of meat):
 - (aa) formulated caffeinated beverages and alcoholic beverages:
 - (b) food for the consumption on any vessel or aircraft of passengers, crew, and animals during transit by sea or air from New Zealand, being meals in a ready-to-eat state or other food for human or animal consumption (for example, airline meals, ships' stores, and feed for animals being transported).
 
-(2) Nothing in subclause [(1)](#DLM9878) operates to exempt from the requirements of Part [5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) any consignment or class of consignments for which an official assurance is required.
+(2) Nothing in subclause (1) operates to exempt from the requirements of [Part 5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) any consignment or class of consignments for which an official assurance is required.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(aa) was inserted, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 17(1)(aa): inserted, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 
 </details>
 
@@ -519,23 +517,23 @@ An owner of an animal who exports that animal live for non-commercial purposes i
 
 #### 18 Transporters of homekill or recreational catch need not be registered
 
-A person who for trade or reward transports homekill or recreational catch is exempt from the requirement to be listed as a homekill or recreational catch service provider under Part [6](../../../act/public/1999/93-animal-products-act-1999.md#DLM34877) of the Act, if that is the only service the person provides in relation to homekill or recreational catch.
+A person who for trade or reward transports homekill or recreational catch is exempt from the requirement to be listed as a homekill or recreational catch service provider under [Part 6](../../../act/public/1999/93-animal-products-act-1999.md#DLM34877) of the Act, if that is the only service the person provides in relation to homekill or recreational catch.
 
 <a id="DLM9882"></a>
 
 #### 19 Taxidermists
 
-Taxidermists are exempt from the requirements of Part [6](../../../act/public/1999/93-animal-products-act-1999.md#DLM34877) of the Act to the extent specified in **clause [14](#DLM9872)**.
+Taxidermists are exempt from the requirements of [Part 6](../../../act/public/1999/93-animal-products-act-1999.md#DLM34877) of the Act to the extent specified in [clause 14](#DLM9872).
 
 <a id="DLM9883"></a>
 
 #### 19A Tourist and charter fishing vessel operators and fishing guides who are also exempt from requirement to have risk management programme
 
-A person who is exempt under clause [11C](#DLM9858) from the requirement to have a risk management programme in respect of fishing and catch support activities is also exempt from the requirement to be listed as a homekill or recreational catch service provider in respect of those activities under Part [6](../../../act/public/1999/93-animal-products-act-1999.md#DLM34877) of the Act.
+A person who is exempt under [clause 11C](#DLM9858) from the requirement to have a risk management programme in respect of fishing and catch support activities is also exempt from the requirement to be listed as a homekill or recreational catch service provider in respect of those activities under [Part 6](../../../act/public/1999/93-animal-products-act-1999.md#DLM34877) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Clause 19A was inserted, as from 19 May 2005, by clause [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
+- Clause 19A: inserted, on 19 May 2005, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
 
 </details>
 
@@ -569,7 +567,7 @@ A person who is exempt under clause [11C](#DLM9858) from the requirement to have
 
 <details><summary>Amendment history</summary>
 
-- Clause 20A was inserted, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 20A: inserted, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 
 </details>
 
@@ -579,7 +577,7 @@ A person who is exempt under clause [11C](#DLM9858) from the requirement to have
 
 #### 21 Exporters of glands, bile, blood, or deer velvet to be registered, whether or not material or product intended for human or animal consumption
 
-Exporters of the following animal material or products must be registered as exporters under Part [5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) of the Act, whether or not the material or products are intended for human or animal consumption:
+Exporters of the following animal material or products must be registered as exporters under [Part 5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) of the Act, whether or not the material or products are intended for human or animal consumption:
 
 - (a) the glands or bile of any animal:
 - (b) animal blood or blood products:
@@ -589,11 +587,11 @@ Exporters of the following animal material or products must be registered as exp
 
 #### 21A Exporters of live animals, embryos, semen, and ova
 
-Exporters of live animals, embryos, semen, and ova must be registered as exporters under Part [5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) of the Act if the export is for the purposes of trade or reward.
+Exporters of live animals, embryos, semen, and ova must be registered as exporters under [Part 5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) of the Act if the export is for the purposes of trade or reward.
 
 <details><summary>Amendment history</summary>
 
-- Clause 21A was inserted, as from 19 May 2005, by clause [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
+- Clause 21A: inserted, on 19 May 2005, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2005 (SR 2005/103).
 
 </details>
 
@@ -610,87 +608,7 @@ The following orders are revoked:
 - (a) Animal Products (Additional Products for which Exporter Registration Required) Order 1999 (SR 1999/346):
 - (b) Animal Products (Exemptions) Order 1999 (SR 1999/347).
 
-Martin Bell,
-
-for Clerk of the Executive Council.
-
-<a id="DLM9899"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which is made under sections [9](../../../act/public/1999/93-animal-products-act-1999.md#DLM34305), [15](../../../act/public/1999/93-animal-products-act-1999.md#DLM34321), and [49](../../../act/public/1999/93-animal-products-act-1999.md#DLM34809) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501),—
-
-- (a) in *Part [1](#DLM9825)*, exempts certain persons and operations from certain requirements of the Act:
-- (b) in *Part [2](#DLM9885)*, imposes requirements on certain persons who would not otherwise fall within the ambit of the Act.
-
-**Part 1 Exemptions**
-
-*Clause [4](#DLM9827)* provides for total exemption from the Act of certain fish taken in the exclusive economic zone by foreign fishing vessels and not landed in New Zealand. This repeats the existing exemption contained in the Animal Products (Exemptions) Order 1999 (which is revoked by *clause [22](#DLM9897)* of this order), except that—
-
-- (a) *clause [4(2)](#DLM9827)* indicates situations where fish will not be treated as having been landed in New Zealand; and
-- (b) the previous limitation in relation to bivalve molluscan shellfish is removed.
-
-*Clauses [5 to 7](#DLM9830)* exempt from the requirements of Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act (which relate to risk management programmes, regulated control schemes, and animal product standards and specifications) the secondary processing of—
-
-- (a) medicines and related products covered by the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789):
-- (b) animal remedies covered by the Animal Remedies Act 1967:
-- (c) agricultural compounds and veterinary medicines covered by the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576).
-
-*Clauses [8 to 14](#DLM9846)* provide for exemptions from the requirement to have a risk management programme. The following persons, processes, other matters are exempt:
-
-- (•) *Simple shearing, skinning, etc (clause [8](#DLM9846))*
-
-  This exemption covers primary processing of animal material for purposes other than human or animal consumption, where such processing occurs in isolation from processing of the same animal for purposes of human or animal consumption. It would cover, for instance, the skinning of slinks, possums, or rabbits in the field, or shearing or feather or fibre removal where these occur separately from a place or premises where meat processing also occurs.
-
-- (•) *Animal food processed in accordance with Food Act regime (clause [9](#DLM9851))*
-
-  This exemption covers the secondary processing of animal product for animal (rather than human) consumption if, having been processed under the Food Act regime as if it were a food for human consumption, the product is then voluntarily made available for animal consumption. The exemption does not apply if the product has been downgraded under the Food Act regime as unfit for human consumption.
-
-- (•) *Fish on retail premises (clause [10](#DLM9852))*
-
-  This exemption applies to cover all fish on premises where fish are sold that are covered by a food safety programme under the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) (or, in the case of premises that sell fish by retail only, by the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md)), so long as no fish from those premises are for export. The exemption applies to all fish at the premises regardless of whether they are to be sold by retail or wholesale sale.
-
-- (•) *Fish—temporary holding and storage places (clause [11](#DLM9853))*
-
-  No risk management programme is required for operations at a place used only for the temporary holding, storage, or transport of fish pending their transport or delivery to the premises of a primary processor of fish.
-
-- (•) *Deer velvet (clause [12](#DLM9870))*
-
-  This exemption covers a person who, in relation to deer velvet, carries out no operation other than the harvesting, collection, storage, grading, or transport of raw velvet. If the person also dries the velvet, slices it, grinds it, preserves it, or otherwise processes it then the exemption does not apply.
-
-- (•) *Apiarists (clause [13](#DLM9871))*
-
-  The harvesting of bee material or products, and any associated storage or transport operations, is exempt from the requirement for a risk management programme.
-
-- (•) *Taxidermy operations (clause [14](#DLM9872))*
-
-  Taxidermy operations are exempt from the requirement for a risk management programme (and also from the requirement to be registered as a homekill or recreational catch service provider), so long as—
-
-  - (a) no part of the animal is traded for human or animal consumption, or any such trade is only to a person carrying out rendering operations under a risk management programme; and
-  - (b) the person does not provide any other type of homekill or recreational catch services on the same premises.
-
-*Clauses [15 to 17](#DLM9874)* provide exemptions in relation to the export requirements of Part [5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) of the Act as follows:
-
-- • *clause [15](#DLM9874)* exempts from the requirement to be registered as an exporter the owner of any animal who is exporting it live for non-commercial purposes. The clause repeats the already existing exemption in regulation 3 of the Animal Products Regulations 1999, which is now revoked by the [Animal Products (General) Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/207-animal-products-regulations-2000.md)
-- • *clause [16](#DLM9876)* similarly exempts from exporter registration certain persons exporting samples for scientific analysis
-- • *clause [17](#DLM9878)* repeats the existing exemption from all the export requirements of Part [5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) of the Act of certain multi-ingredient foods and food for the consumption of passenger, crew, and animals while in transit from New Zealand by sea or air (this exemption was formerly contained in regulation 4 of the Animal Products Regulations 1999, now revoked).
-
-*Clauses [18](#DLM9881) and [19](#DLM9882)* provide exemptions in relation to the homekill and recreational catch requirements of Part [6](../../../act/public/1999/93-animal-products-act-1999.md#DLM34877) of the Act as follows:
-
-- • *clause [18](#DLM9881)* exempts from the requirement to register as a homekill or recreational catch service provider persons who simply transport homekill or recreational catch
-- • *clause [19](#DLM9882)* exempts taxidermists from all the requirements of Part [6](../../../act/public/1999/93-animal-products-act-1999.md#DLM34877), so long as they do not trade any part of the animal concerned for human or animal consumption (other than for rendering operations) and do not provide any other type of homekill or recreational catch services on the same premises.
-
-**Part 2 Inclusions within ambit of Act**
-
-- • *Clause [20](#DLM9887)* provides that all rendering and blood-drying operations carried out for purposes of trade are to be subject to risk management programmes, regardless of whether or not the resulting product is intended for human or animal consumption.
-- • *Clause [21](#DLM9893)* requires all persons who export animal glands and bile, animal blood and blood products, and deer velvet and deer velvet products to be registered as exporters under Part [5](../../../act/public/1999/93-animal-products-act-1999.md#DLM34802) of the Act, regardless of whether the material or products are intended for human or animal consumption. This repeats the existing provisions of clause 3 of the Animal Products (Additional Products for which Exporter Registration Required) Order 1999, which is now revoked by *clause [22](#DLM9897)* of the present order.
-
-**Part 3 Miscellaneous provisions**
-
-- • *Clause [22](#DLM9897)* revokes the Animal Products (Exemptions) Order 1999 and the Animal Products (Additional Products for which Exporter Registration Required) Order 1999.
-- • The order comes into force on 20 November 2000, the same day as the date of commencement of Part [2](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501).
+Martin Bell,<br>for Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -700,14 +618,55 @@ Date of notification in *Gazette*: 19 October 2000.
 
 ### 1 General
 
-This is an eprint of the Animal Products (Exemptions and Inclusions) Order 2000. It incorporates all the amendments to the Animal Products (Exemptions and Inclusions) Order 2000 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Animal Products (Exemptions and Inclusions) Order 2000. The reprint incorporates all the amendments to the order as at 2 November 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-[Animal Products (Exemptions and Inclusions) Amendment Order (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/222-animal-products-exemptions-and-inclusions-amendment-order-no-2-2008.md) (SR 2008/222)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Animal Products (Exemptions and Inclusions) Amendment Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) (SR 2009/293)
 
 [Animal Products (Exemptions and Inclusions) Amendment Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/63-animal-products-exemptions-and-inclusions-amendment-order-2008.md) (SR 2008/63)
+
+[Animal Products (Exemptions and Inclusions) Amendment Order 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/103-animal-products-exemptions-and-inclusions-amendment-order-2005.md) (SR 2005/103)
+
+Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27): [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md)
+
+[Animal Products (Exemptions and Inclusions) Amendment Order (No 2) 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/336-animal-products-exemptions-and-inclusions-amendment-order-no-2-2001.md) (SR 2001/336)
+
+[Animal Products (Exemptions and Inclusions) Amendment Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/63-animal-products-exemptions-and-inclusions-amendment-order-2001.md) (SR 2001/63)
