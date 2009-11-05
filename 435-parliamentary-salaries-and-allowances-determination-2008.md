@@ -10,9 +10,9 @@ gazetted: "2008-11-20"
 
 # Parliamentary Salaries and Allowances Determination 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/435-parliamentary-salaries-and-allowances-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/435-parliamentary-salaries-and-allowances-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/435-parliamentary-salaries-and-allowances-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/435/en/2009-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/435-parliamentary-salaries-and-allowances-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/435-parliamentary-salaries-and-allowances-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/435-parliamentary-salaries-and-allowances-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/435/en/2009-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2009
+**Version as at:** 5 November 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -22,7 +22,7 @@ This determination is administered by the Remuneration Authority.
 
 <details><summary>Amendment history</summary>
 
-- Parliamentary Salaries and Allowances Determination 2008: expired, on 30 June 2009, by [clause 3](#DLM1738006).
+- Parliamentary Salaries and Allowances Determination 2008: revoked, on 5 November 2009 (after expiring on 30 June 2009), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/340-parliamentary-salaries-and-allowances-determination-2009.md) of the Parliamentary Salaries and Allowances Determination 2009 (SR 2009/340).
 
 </details>
 
@@ -211,7 +211,7 @@ Date of notification in *Gazette*: 20 November 2008.
 
 ### 1 General
 
-This is a reprint of the Parliamentary Salaries and Allowances Determination 2008. The reprint incorporates all the amendments to the determination as at 30 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parliamentary Salaries and Allowances Determination 2008. The reprint incorporates all the amendments to the determination as at 5 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -251,5 +251,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Parliamentary Salaries and Allowances Determination 2009 (SR 2009/340): [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/340-parliamentary-salaries-and-allowances-determination-2009.md)
 
 Parliamentary Salaries and Allowances Determination 2008 (SR 2008/435): [clause 3](#DLM1738006)
