@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Securities Act (Authorised Futures Contracts) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/295-securities-act-authorised-futures-contracts-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/295-securities-act-authorised-futures-contracts-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/295-securities-act-authorised-futures-contracts-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/295/en/2007-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/295-securities-act-authorised-futures-contracts-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/295-securities-act-authorised-futures-contracts-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/295-securities-act-authorised-futures-contracts-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/295/en/2009-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2007
+**Version as at:** 6 November 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -70,7 +70,15 @@ This notice expires on the close of 30 September 2012.
 
 #### 5 Exemption
 
-Every person who deals in an authorised futures contract, every person acting on behalf of that person, and every person on whose behalf that person acts are exempted from [sections 33(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations (except [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)) in respect of that contract.
+(1) Every person who deals in an authorised futures contract, every person acting on behalf of that person, and every person on whose behalf that person acts are exempted from [sections 33(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations (except [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)) in respect of that contract.
+
+(2) The exemption in subclause (1) does not apply to Savings & Investments Limited.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(2): added, on 6 November 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/336-securities-act-authorised-futures-contracts-exemption-amendment-notice-2009.md) of the Securities Act (Authorised Futures Contracts) Exemption Amendment Notice 2009 (SR 2009/336).
+
+</details>
 
 Dated at Wellington this 17th day of September 2002.
 
@@ -88,7 +96,7 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Authorised Futures Contracts) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 21 September 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Authorised Futures Contracts) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 6 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -128,5 +136,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Act (Authorised Futures Contracts) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/336-securities-act-authorised-futures-contracts-exemption-amendment-notice-2009.md) (SR 2009/336)
 
 Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md)
