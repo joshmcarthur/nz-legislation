@@ -10,9 +10,9 @@ gazetted: "2004-08-26"
 
 # Health Practitioners (Quality Assurance Activity: Waikato District Health Board) Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/260-health-practitioners-quality-assurance-activity-waikato-district-health-board.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/260-health-practitioners-quality-assurance-activity-waikato-district-health-board.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/260-health-practitioners-quality-assurance-activity-waikato-district-health-board.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/260/en/2009-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/260-health-practitioners-quality-assurance-activity-waikato-district-health-board.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/260-health-practitioners-quality-assurance-activity-waikato-district-health-board.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/260-health-practitioners-quality-assurance-activity-waikato-district-health-board.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/260/en/2009-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2009
+**Version as at:** 6 November 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -22,7 +22,7 @@ This notice is administered by the Ministry of Health.
 
 <details><summary>Amendment history</summary>
 
-- Health Practitioners (Quality Assurance Activity: Waikato District Health Board) Notice 2004: expired, on 16 August 2009, pursuant to [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Health Practitioners (Quality Assurance Activity: Waikato District Health Board) Notice 2004: revoked, on 6 November 2009 (after expiring on 16 August 2009), by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/338-health-practitioners-quality-assurance-activitieswaikato-dhb-notice-2009.md) of the Health Practitioners (Quality Assurance Activities—Waikato DHB) Notice 2009 (SR 2009/338).
 
 </details>
 
@@ -103,7 +103,7 @@ Date of notification in *Gazette*: 26 August 2004.
 
 ### 1 General
 
-This is a reprint of the Health Practitioners (Quality Assurance Activity: Waikato District Health Board) Notice 2004. The reprint incorporates all the amendments to the notice as at 16 August 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health Practitioners (Quality Assurance Activity: Waikato District Health Board) Notice 2004. The reprint incorporates all the amendments to the notice as at 6 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -143,5 +143,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Health Practitioners (Quality Assurance Activities—Waikato DHB) Notice 2009 (SR 2009/338): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/338-health-practitioners-quality-assurance-activitieswaikato-dhb-notice-2009.md)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852)
