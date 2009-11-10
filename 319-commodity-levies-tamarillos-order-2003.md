@@ -10,9 +10,9 @@ gazetted: "2003-11-13"
 
 # Commodity Levies (Tamarillos) Order 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/319-commodity-levies-tamarillos-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/319-commodity-levies-tamarillos-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/319-commodity-levies-tamarillos-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/319/en/2003-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/319-commodity-levies-tamarillos-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/319-commodity-levies-tamarillos-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/319-commodity-levies-tamarillos-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/319/en/2009-11-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2003
+**Version as at:** 10 November 2009
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry of Agriculture and Forestry.
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Tamarillos) Order 2003: revoked, on 10 November 2009, by [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (1990 No 127).
+
+</details>
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -49,6 +55,12 @@ This order comes into force on the 28th day after the date of its notification i
 [Commodity Levies (Tamarillos) Order 2003](#DLM223413)
 
 Expiry
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Tamarillos) Order 2003: confirmed, on 22 December 2004, by section 9(a) of the Subordinate Legislation (Confirmation and Validation) Act 2004 (2004 No 110).
+
+</details>
 
 <a id="DLM223421"></a>
 
@@ -453,14 +465,6 @@ Every party to a dispute, and every representative of a party allowed by the med
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM223490"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on the 28th day after the date of its notification in the *Gazette*, imposes a levy on tamarillos grown for commercial purposes. The levy is payable to the New Zealand Tamarillo Growers Association Incorporated. Growers are primarily responsible for paying the levy. However, a collection agent who buys tamarillos from a grower must pay the levy to the New Zealand Tamarillo Growers Association Incorporated and recover it from the grower.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 13 November 2003.
@@ -469,7 +473,7 @@ Date of notification in *Gazette*: 13 November 2003.
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Tamarillos) Order 2003. The reprint incorporates all the amendments to the order as at 14 November 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commodity Levies (Tamarillos) Order 2003. The reprint incorporates all the amendments to the order as at 10 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -509,3 +513,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Subordinate Legislation (Confirmation and Validation) Act 2004 (2004 No 110): section 9(a)
+
+Commodity Levies Act 1990 (1990 No 127): [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338)
