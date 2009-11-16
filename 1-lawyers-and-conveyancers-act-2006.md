@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 16 November 2009
 
 **Assent:** 20 March 2006
 
@@ -1028,10 +1028,12 @@ that lawyer is not entitled to practise on his or her own account as a barrister
 - (a) the tenancy is for a term of 12 months or less; and
 - (b) no right of renewal is conferred on the tenant by the agreement.
 
-(2) [Sections 32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) do not prevent any real estate agent who holds a licence in force under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)—
+(2) [Sections 32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) do not prevent any person who holds a current licence under the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900)—
 
 - (a) from preparing any agreement for sale and purchase of land or any interest in land or of the goodwill of a business or of chattels; or
 - (b) from giving advice about legal rights and obligations that is incidental to the preparing of an agreement of the kind referred to in paragraph (a).
+
+(2A) However, subsection (2) does not apply to a person who, under the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900), holds a licence as a salesperson unless the person has had at least 6 months experience as such as a licensee.
 
 (3) [Sections 32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) do not prevent a patent attorney from drawing, preparing, or reviewing—
 
@@ -1052,6 +1054,13 @@ that lawyer is not entitled to practise on his or her own account as a barrister
 - (b) from doing any thing that is intended to facilitate, or is conducive or incidental to, the discharge of the functions conferred on the statutory officer or Crown organisation by any enactment.
 
 1982 No 123 [s 65(1)(c), (2)(a), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2): amended, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
+- Section 36(2A): inserted, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
+
+</details>
 
 <a id="DLM365748"></a>
 
@@ -8018,7 +8027,7 @@ unless the Council or the committee or person has acted in bad faith.
 
 ### 1 General
 
-This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 16 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -8030,7 +8039,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -8060,6 +8069,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (iii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Real Estate Agents Act 2008 (2008 No 66): [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186)
 
 [Lawyers and Conveyancers Amendment Act 2008](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375400) (2008 No 54)
 
