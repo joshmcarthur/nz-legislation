@@ -9,9 +9,9 @@ assent: "1996-04-01"
 
 # Financial Transactions Reporting Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2009-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2009
+**Version as at:** 16 November 2009
 
 **Assent:** 1 April 1996
 
@@ -119,7 +119,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **principal facility holder**, in relation to a facility provided by a financial institution, means the facility holder or facility holders whom that financial institution reasonably regards, for the time being, as principally responsible for the administration of that facility
 
-**real estate agent** has the same meaning as it has in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the Real Estate Agents Act 1976
+**real estate agent** has the same meaning as the definition of **agent** in [section 4](../2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008.
 
 **real estate transaction** means any matter that involves any work that, by virtue of [sections 35](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365745) and [36(2)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365747) of the Lawyers and Conveyancers Act 2006, may be done only—
 
@@ -127,7 +127,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - (b) by an incorporated law firm; or
 - (c) by or under the supervision of a conveyancing practitioner; or
 - (d) by an incorporated conveyancing firm; or
-- (e) by a real estate agent who holds a licence in force under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)
+- (e) by a real estate agent who holds a licence in force under the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900)
 
 **search warrant** means a warrant issued under [section 44](#DLM374171) of this Act
 
@@ -171,7 +171,9 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - Section 2(1) **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) **money laundering offence**: amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **Officer of Customs**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **real estate agent**: substituted, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
 - Section 2(1) **real estate transaction**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) **real estate transaction** paragraph (e): amended, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
 - Section 2(1) **transaction** paragraph (c)(ii): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 
 </details>
@@ -1536,7 +1538,7 @@ If applicable, the branch name, address, and telephone number of the financial i
 
 ### 1 General
 
-This is an eprint of the Financial Transactions Reporting Act 1996. It incorporates all the amendments to the Act as at 17 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Financial Transactions Reporting Act 1996. It incorporates all the amendments to the Act as at 16 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1549,5 +1551,7 @@ This eprint has not been officialised. For more information about officialisatio
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(1) and (2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Real Estate Agents Act 2008 (2008 No 66): [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
