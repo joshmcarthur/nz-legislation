@@ -9,9 +9,9 @@ assent: "1971-10-16"
 
 # Unclaimed Money Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/28-unclaimed-money-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/28/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/28-unclaimed-money-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/28/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 16 November 2009
 
 **Assent:** 16 October 1971
 
@@ -143,7 +143,7 @@ Provided that this subsection shall not apply to any money of the kind referred 
 - (e) Any person, firm, body, or institution carrying on the business of borrowing and lending money in New Zealand, in respect of money borrowed:
 - (f) Any insurance office or company carrying on business in New Zealand, including the Government Life Insurance Corporation:
 - (g) Any auctioneer within the meaning of the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md), whether or not a company, in respect of any balance of proceeds of any auction sale:
-- (h) Any real estate agent within the meaning of the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md), whether or not a company, in respect of money held in a trust account:
+- (h) any agent within the meaning of the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900), whether or not a company, in respect of money held in a trust account:
 - (ha) any conveyancing practitioner within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), in respect of money held in a trust account:
 - (i) Any sharebroker within the meaning of the [Sharebrokers Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md), whether or not a company, in respect of money held on behalf of clients:
 - (j) Any chartered accountant (within the meaning of section [19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363)) in respect of money held on behalf of clients:
@@ -161,6 +161,7 @@ and in that case he or it shall be deemed to be the holder in respect of that mo
 <details><summary>Amendment history</summary>
 
 - The reference to “the Government Life Insurance Corporation” in subsection (1)(f) was substituted, as from 1 April 1987, for a reference to “the Government Life Insurance Office” pursuant to section 34(3) Government Life Insurance Corporation Act 1987 (1987 No 70). That Act was repealed, as from 20 August 1990, by section 31(1) Tower Corporation Act 1990 (1990 No 2 (Private)).
+- Section 5(1)(h): amended, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
 - The reference to the Real Estate Agents Act 1976 in subsection (1)(h) was substituted, as from 1 April 1977, for a reference to the Real Estate Agents Act 1963 pursuant to section [125(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) Real Estate Agents Act 1976 (1976 No 9).
 - Section 5(1)(ha): inserted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Subsection (1)(j) was substituted, as from 1 October 1996, by section [23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
@@ -356,12 +357,16 @@ Section [6(1)](#DLM398455)
 
 ### 1 General
 
-This is an eprint of the Unclaimed Money Act 1971. It incorporates all the amendments to the Unclaimed Money Act 1971 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Unclaimed Money Act 1971. It incorporates all the amendments to the Act as at 16 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Real Estate Agents Act 2008 (2008 No 66): [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1) [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
