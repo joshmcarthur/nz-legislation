@@ -9,11 +9,21 @@ assent: "1992-03-23"
 
 # Real Estate Agents Amendment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/12-real-estate-agents-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/12-real-estate-agents-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/12-real-estate-agents-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/12/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/12-real-estate-agents-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/12-real-estate-agents-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/12-real-estate-agents-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/12/en/2009-11-16B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 November 2009
 
 **Assent:** 23 March 1992
 
-This Act is administered in the Department of Justice.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Real Estate Agents Amendment Act 1992: repealed, on 16 November 2009, pursuant to [section 157](../2008/66-real-estate-agents-act-2008.md#DLM1152169) of the Real Estate Agents Act 2008 (2008 No 66).
+
+</details>
 
 An Act to amend the Real Estate Agents Act 1976
 
@@ -31,7 +41,7 @@ This Act may be cited as the Real Estate Agents Amendment Act 1992, and shall be
 
 (1) *\[Blank\]*
 
-(2) Nothing in section [51A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the principal Act (as inserted by subsection [(1)](#DLM259659) of this section) limits or affects the generality of section 2(2) of the Accident Compensation Act 1982.
+(2) Nothing in [section 51A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the principal Act (as inserted by subsection (1) of this section) limits or affects the generality of section 2(2) of the Accident Compensation Act 1982.
 
 <a id="DLM259660"></a>
 
@@ -41,7 +51,7 @@ This Act may be cited as the Real Estate Agents Amendment Act 1992, and shall be
 
 #### 4 Transitional
 
-Notwithstanding anything in the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), where a salesperson is deemed by section [51A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the principal Act (as inserted by section [2(1)](#DLM259659) of this Act) to be engaged by a real estate agent under a contract for services at a time before the 1st day of May 1992,—
+Notwithstanding anything in the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), where a salesperson is deemed by [section 51A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the principal Act (as inserted by [section 2(1)](#DLM259659) of this Act) to be engaged by a real estate agent under a contract for services at a time before the 1st day of May 1992,—
 
 - (a) It shall be a sufficient compliance with any obligation under that Act—
   - (i) Arising in respect of or as a consequence of the engagement; and
@@ -56,4 +66,18 @@ Notwithstanding anything in the [Goods and Services Tax Act 1985](../1985/141-go
 
 #### 5 Current proceedings not affected
 
-Nothing in section [51A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the principal Act (as inserted by section [2(1)](#DLM259659) of this Act) shall have any effect in relation to any proceedings commenced before the 22nd day of August 1991.
+Nothing in [section 51A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the principal Act (as inserted by [section 2(1)](#DLM259659) of this Act) shall have any effect in relation to any proceedings commenced before the 22nd day of August 1991.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Real Estate Agents Amendment Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Real Estate Agents Act 2008 (2008 No 66): [section 157](../2008/66-real-estate-agents-act-2008.md#DLM1152169)
