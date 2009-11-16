@@ -9,9 +9,21 @@ assent: "2005-03-24"
 
 # Real Estate Agents Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/20-real-estate-agents-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/20-real-estate-agents-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/20-real-estate-agents-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/20/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/20-real-estate-agents-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/20-real-estate-agents-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/20-real-estate-agents-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/20/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 November 2009
 
 **Assent:** 24 March 2005
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Real Estate Agents Amendment Act 2005: repealed, on 16 November 2009, pursuant to [section 157](../2008/66-real-estate-agents-act-2008.md#DLM1152169) of the Real Estate Agents Act 2008 (2008 No 66).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -53,8 +65,16 @@ This Act comes into force on 26 April 2005.
 
 Section [82(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the principal Act is amended by inserting, after the word “spouse”, the words “, civil union partner, or de facto partner”.
 
-**Legislative history**
+**Consolidation notes**
 
-10 March 2005 Divided from Relationships (Statutory References) Bill (Bill 151-2) as Bill 151-3Q
+### 1 General
 
-15 March 2005 Third reading
+This is a consolidation of the Real Estate Agents Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Real Estate Agents Act 2008 (2008 No 66): [section 157](../2008/66-real-estate-agents-act-2008.md#DLM1152169)
