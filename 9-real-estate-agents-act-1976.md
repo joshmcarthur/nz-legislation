@@ -9,9 +9,9 @@ assent: "1976-08-27"
 
 # Real Estate Agents Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/9-real-estate-agents-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/9-real-estate-agents-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/9/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/9-real-estate-agents-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/9-real-estate-agents-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/9/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 16 November 2009
 
 **Assent:** 27 August 1976
 
@@ -20,6 +20,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Real Estate Agents Act 1976: repealed, on 16 November 2009, by [section 157](../2008/66-real-estate-agents-act-2008.md#DLM1152169) of the Real Estate Agents Act 2008 (2008 No 66).
+
+</details>
 
 An Act to make better provision for the licensing of real estate agents and for matters related thereto, and to consolidate and amend the law relating to the conduct of the business of real estate agents
 
@@ -3055,7 +3061,7 @@ Sections [76(1)](#DLM438557), [78](#DLM438564), [79(1)](#DLM438566), [123](#DLM4
 
 ### 1 General
 
-This is an eprint of the Real Estate Agents Act 1976. It incorporates all the amendments to the Real Estate Agents Act 1976 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Real Estate Agents Act 1976. It incorporates all the amendments to the Act as at 16 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -3064,5 +3070,7 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Real Estate Agents Act 2008 (2008 No 66): [section 157](../2008/66-real-estate-agents-act-2008.md#DLM1152169)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [sections 340](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367834) and [341](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367835)
