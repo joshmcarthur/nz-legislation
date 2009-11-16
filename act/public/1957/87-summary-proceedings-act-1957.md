@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 16 November 2009
 
 **Assent:** 24 October 1957
 
@@ -8298,7 +8298,6 @@ Section [6](#DLM311147)
 | The [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814) | 23 | Offence to breach prohibitions on use in prostitution of persons under 18 years |
 | The Protection of Personal and Property Rights Act 1988 | [45(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127046) | False statement |
 | The [Public Service Investment Society Management Act (No 2) 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) | 22 | Destroying or altering records |
-| The [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) | 59 | Rendering false account |
 | The [Referenda (Postal Voting) Act 2000](../2000/48-referenda-postal-voting-act-2000.md#DLM73880) | 68(2) | Voting papers |
 | The Reserve Bank of New Zealand Act 1989 | [29](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200017) | Making or issuing of other bank notes or coins |
 |  | [176](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202416) | Offence against Act |
@@ -8467,7 +8466,7 @@ Section [6](#DLM311147)
 - The reference to the Prostitution Reform Act 2003 was inserted, as from 28 August 2003, by section [50(1)](../2003/28-prostitution-reform-act-2003.md#DLM198311) Prostitution Reform Act 2003 (2003 No 28). *See* section [51](../2003/28-prostitution-reform-act-2003.md#DLM198312) of that Act as to the transitional provisions for past offences.
 - Schedule 1 Part 2 Protection of Personal and Property Rights Act 1988: inserted, on 26 June 2008, by [section 14(5)(i)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - The reference to the Public Service Investment Society Management Act (No 2) 1979 (1979 No 9) was substituted for the previous reference (as inserted by section 16(3) of the Public Service Investment Society Management Act 1979) by section [22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) of the first-mentioned Act.
-- The reference to section 59 Real Estate Agents Act 1976 (1976 No 9) was substituted for a reference to section 22 of the repealed Land Agents Act 1953.
+- Schedule 1 Part 2 Real Estate Agents Act 2008: repealed, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
 - The reference to the Referenda (Postal Voting) Act 2000 was inserted, as from 15 November 2000, by section [81](../2000/48-referenda-postal-voting-act-2000.md#DLM74677) of that Act.
 - The reference to the Reserve Bank of New Zealand Act 1964 was substituted for the former reference (as inserted by section 52(3) of that Act) by section 4(2) of the Reserve Bank of New Zealand Amendment Act 1968.
 - The reference to the Reserve Bank of New Zealand Act 1989 was inserted, as from 24 March 1995, by section 14 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
@@ -8923,7 +8922,7 @@ This Act is the Summary Proceedings Amendment Act (No 2) 2008.
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 16 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -8942,6 +8941,8 @@ Electoral Amendment Act 2009 (2009 No 1): [section 16](../2009/1-electoral-amend
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): [section 56(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370226)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Real Estate Agents Act 2008 (2008 No 66): [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
