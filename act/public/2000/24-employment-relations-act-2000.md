@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2009
+**Version as at:** 16 November 2009
 
 **Assent:** 19 August 2000
 
@@ -297,7 +297,7 @@ In this Act, unless the context otherwise requires,—
 - (a) must consider all relevant matters, including any matters that indicate the intention of the persons; and
 - (b) is not to treat as a determining matter any statement by the persons that describes the nature of their relationship.
 
-(4) Subsections (2) and (3) do not limit or affect the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) or the [Sharemilking Agreements Act 1937](../1937/37-share-milking-agreements-act-1937.md#DLM222098).
+(4) Subsections (2) and (3) do not limit or affect the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) or the [Sharemilking Agreements Act 1937](../1937/37-share-milking-agreements-act-1937.md#DLM222098).
 
 (5) The court may, on the application of a union, a Labour Inspector, or 1 or more other persons, by order declare whether the person or persons named in the application are—
 
@@ -310,6 +310,12 @@ In this Act, unless the context otherwise requires,—
   - (i) is the applicant; or
   - (ii) has consented in writing to another person applying for the order; and
 - (b) the other person who is alleged to be the employer of the person is a party to the application or has an opportunity to be heard on the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(4): amended, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
+
+</details>
 
 <a id="DLM58621"></a>
 
@@ -3584,7 +3590,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 74(1): amended, on 1 December 2004, by [section 33(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316421) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
-- Section 74(1) table column 1 heading: amended, on 1 December 2004, by [section 33(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316421) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 74(1) table: amended, on 1 December 2004, by [section 33(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316421) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
 
@@ -4382,7 +4388,7 @@ For the purposes of [section 103(1)(a) and (b)](#DLM60322), the question of whet
 - (j) *\[Repealed\]*
 - (k) [section 34](../1993/82-human-rights-act-1993.md#DLM304603) (which relates to regular forces and Police):
 - (l) [section 35](../1993/82-human-rights-act-1993.md#DLM304604) (which provides a general qualification on exceptions):
-- (m) [section 70](#DLM59936) (which relates to superannuation schemes).
+- (m) [section 70](../1993/82-human-rights-act-1993.md#DLM304664) (which relates to superannuation schemes).
 
 (2) For the purposes of subsection (1), [sections 24 to 35](../1993/82-human-rights-act-1993.md#DLM304486) of the Human Rights Act 1993 must be read as if they referred to [section 104](#DLM60329) of this Act, rather than to [section 22](../1993/82-human-rights-act-1993.md#DLM304483) of that Act. In particular,—
 
@@ -8832,6 +8838,15 @@ see section 2
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="DLM3054602"></a>
+
+#### 3 Purpose
+
+The purpose of this Act is—
+
+- (a) to validate the registration of certain societies as unions under the principal Act, and to provide for matters relating to the validation; and
+- (b) to amend the principal Act to provide that the Employment Relations Authority, in complying with the rules of natural justice, is not required to allow cross-examination of parties or persons, but may, in its absolute discretion, permit such cross-examination.
+
 ## Part 2 Validation of union registration, and amendments relating to cross-examination
 
 ### Validation of union registration and related matters
@@ -8913,6 +8928,20 @@ see section 2
 
 This Act comes into force on 1 December 2004.
 
+<a id="DLM3054603"></a>
+
+#### 3 Purpose
+
+(1) This Part—
+
+- (a) amends the provisions of the principal Act, particularly in relation to—
+  - (i) the duty of good faith; and
+  - (ii) collective bargaining; and
+  - (iii) the processes for resolution of employment relationship problems; and
+- (b) provides, in the principal Act, protection to employees in situations where business undertakings are sold, transferred, or contracted out.
+
+(2) The purpose of the amendments referred to in subsection (1) is to promote and encourage behaviour that meets the object of the principal Act of building productive employment relationships.
+
 <a id="DLM2098541"></a>
 
 #### 73 Transitional provisions
@@ -8982,9 +9011,15 @@ This Act is the [Employment Relations Amendment Act 2006](../2006/41-employment-
 (1) The following provisions come into force 3 months after the date on which this Act receives the Royal assent:
 
 - (a) subpart 2 of Part 6A of the principal Act (as inserted by section 6 of this Act); and
-- (b) sections 8 and 9.
+- (b) sections 8 and 9 of this Act.
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM3054605"></a>
+
+#### 4 Purpose
+
+The purpose of this Act is to substitute a new Part 6A of the principal Act to extend and clarify its application, especially to specified categories of employees in relation to subsequent contracting (sometimes referred to as succession contracts) and subcontracting.
 
 <a id="DLM2101933"></a>
 
@@ -9025,6 +9060,17 @@ This Act is the [Employment Relations (Breaks, Infant Feeding, and Other Matters
 
 ## Part 1 Preliminary provisions
 
+<a id="DLM3054606"></a>
+
+#### 4 Purpose
+
+The purpose of this Act is—
+
+- (a) to insert new Parts 6C and 6D into the principal Act to—
+  - (i) require facilities and breaks to be provided, so far as is reasonable and practicable in the circumstances, for employees who wish to breastfeed in the workplace or during work periods; and
+  - (ii) require employees to be provided with rest breaks and meal breaks; and
+- (b) to make it a ground for a personal grievance for an employee's employment to be adversely affected because he or she is a member of a KiwiSaver scheme or a complying superannuation fund.
+
 <a id="DLM1602773"></a>
 
 #### 5 Application
@@ -9040,13 +9086,48 @@ This Act is the [Employment Relations (Breaks, Infant Feeding, and Other Matters
 - (a) only to matters occurring on or after 2 September 2008; and
 - (b) whether or not an employee's employment agreement was entered into before 2 September 2008.
 
+**Employment Relations Amendment Act 2008**
+
+2008-12-15
+
+see section 2
+
+<a id="DLM3054607"></a>
+
+#### 1 Title
+
+This Act is the [Employment Relations Amendment Act 2008](../2008/106-employment-relations-amendment-act-2008.md#DLM1765600).
+
+<a id="DLM3054608"></a>
+
+#### 2 Commencement
+
+(1) This Act (except sections 6 and 7) comes into force on the day after the date on which it receives the Royal assent.
+
+(2) Sections 6 and 7 come into force on 1 March 2009.
+
+<a id="DLM3054613"></a>
+
+#### 4 Purpose
+
+The purpose of this Act is—
+
+- (a) to provide when an employment agreement may specify a trial period of 90 days or less, during which an employee can be dismissed and cannot bring a personal grievance or other legal proceedings in respect of the dismissal, subject to certain exceptions; and
+- (b) to repeal the amendments made by the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 relating to employees' membership of a KiwiSaver scheme or complying superannuation fund.
+
+<a id="DLM3054614"></a>
+
+#### 5 Application
+
+The amendments made by sections 6 and 7 apply to employment agreements entered into only after the commencement of those sections.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 1 April 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 16 November 2009, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -9056,7 +9137,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -9088,6 +9169,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Employment Relations Amendment Act 2008](../2008/106-employment-relations-amendment-act-2008.md#DLM1765600) (2008 No 106)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [120–122](../2008/72-policing-act-2008.md#DLM1102354), [130(4)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Real Estate Agents Act 2008 (2008 No 66): [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186)
 
 [Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229700) (2008 No 58)
 
