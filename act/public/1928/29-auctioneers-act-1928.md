@@ -9,7 +9,9 @@ assent: "1928-10-09"
 
 # Auctioneers Act 1928
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1928/29-auctioneers-act-1928.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1928/29-auctioneers-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/public/1928/29/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1928/29-auctioneers-act-1928.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1928/29-auctioneers-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/public/1928/29/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 November 2009
 
 **Assent:** 9 October 1928
 
@@ -266,13 +268,13 @@ Provided also that, where application is made by a company in respect of 2 or mo
 
 #### 13 Applicant also applying for licence as real estate agent
 
-In any case where an applicant for an auctioneer's licence also files in the same Court an application for a licence under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md), the notice required by section [10](#DLM205359) hereof may in the prescribed form be combined with the notice required by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the aforesaid Act, and both applications may be heard and determined together.
-
 <details><summary>Amendment history</summary>
 
-- References to the Land Agents Act 1953 and section 7 were substituted, as from 1 January 1954, for references to the Land Agents Act 1921-22 and section 9 by section 32(1)(a) Land Agents Act 1953x (1979 No 125). Those references were in turn substituted, as from 1 April 1964, by references to the Real Estate Agents Act 1963 and section 8 by section 84(1) Real Estate Agents Act 1963 (1963 No 135) for references to the Real Estate Agents Act. Those references were in turn substituted, as from 1 April 1977, by references to the Real Estate Agents Act 1976 and section 20 by section [125(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) Real Estate Agents Act 1976 (1976 No 9) by substituting the expression “the Real Estate Agents Act 1976” for the expression “the Land Agents Act 1953”.
+- Section 13: repealed, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM205377"></a>
 
@@ -739,3 +741,19 @@ Now, the condition of the above-written bond is such that if such licence shall 
 then the above-written obligation shall be void, but otherwise shall remain in full force and effect.
 
 Signed, sealed, and delivered, etc
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auctioneers Act 1928. It incorporates all the amendments to the Act as at 16 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Real Estate Agents Act 2008 (2008 No 66): [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186)
