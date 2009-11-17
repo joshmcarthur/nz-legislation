@@ -9,9 +9,9 @@ assent: "1987-04-21"
 
 # Immigration Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/74-immigration-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/74-immigration-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/74/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/74-immigration-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/74-immigration-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/74/en/2009-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 17 November 2009
 
 **Assent:** 21 April 1987
 
@@ -3324,18 +3324,34 @@ You must leave New Zealand before expiry of your permit, or face removal
 
 (4) In the case of a person who has already been removed from or has left New Zealand, an immigration officer of the type referred to in subsection [(1)](#DLM111368) may cancel a removal order by sending the person named in it a notice to that effect in the prescribed form.
 
-(5) Nothing in this section gives any person a right to apply to an immigration officer for the cancellation of a removal order, and where any person purports to so apply—
+(5) Nothing in this section gives a person a right to apply to an immigration officer for the cancellation of a removal order. However, an immigration officer must consider cancelling the removal order of a person who is in New Zealand if the person provides information to the officer concerning his or her personal circumstances, and the information is relevant to New Zealand's international obligations.
 
-- (a) The immigration officer is under no obligation to consider the application; and
-- (b) Whether the application is considered or not,—
-  - (i) The immigration officer is under no obligation to give reasons for any decision relating to the application, other than the reason that this subsection applies; and
-  - (ii) Section [23](../1982/156-official-information-act-1982.md#DLM65628) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) does not apply in respect of the application.
+(6) If an immigration officer does consider cancelling a removal order, whether by way of a purported application or his or her own motion, the officer must have regard to any relevant international obligations, but otherwise,—
+
+- (a) may make a decision as he or she thinks fit; and
+- (b) in doing so, is not under any obligation, whether by implication or otherwise,—
+  - (i) to apply any test or any particular test and, in particular, the officer is not obliged to apply the test set out in [section 47(3)](#DLM111323); or
+  - (ii) to inquire into the circumstances of, or to make any further inquiries in respect of the information provided by or in respect of, the person who is the subject of the removal order or any other person.
+
+(7) Whether or not an immigration officer considers cancelling a removal order,—
+
+- (a) he or she is not obliged to give reasons for any decision, other than the reason that this subsection applies; and
+- (b) [section 23](../1982/156-official-information-act-1982.md#DLM65628) of the Official Information Act 1982 does not apply in respect of the decision.
+
+(8) However, to the extent that an immigration officer does have regard to any international obligations, the officer is obliged to record—
+
+- (a) a description of the international obligations; and
+- (b) the facts about the person's personal circumstances.
 
 <details><summary>Amendment history</summary>
 
 - Subsections (1)(a)(i) and (2)(a)(i) were amended, as from 1 November 1989, by section [449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) Children, Young Persons, and Their Families Act 1989 (1989 No 24) by substituting “section 2(1) of the Children, Young Persons, and Their Families Act 1989” for “section 2 of the Children and Young Persons Act 1974”.
 - Subsection (2)(b) was amended, as from 18 November 1991, by section [23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/113-immigration-amendment-act-1991.md) Immigration Amendment Act 1991 (1991 No 113) by substituting “on whom a removal order has not been served” for “in respect of whom a removal warrant has not been issued”.
 - Part 2 (comprising sections 45 to 70) was substituted for the old Part 2 (comprising sections 45 to 71), as from 1 October 1999, by section [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) Immigration Amendment Act 1999 (1999 No 16).
+- Section 58(5): substituted, on 17 November 2009, by [section 476](../2009/51-immigration-act-2009.md#DLM2393704) of the Immigration Act 2009 (2009 No 51).
+- Section 58(6): added, on 17 November 2009, by [section 476](../2009/51-immigration-act-2009.md#DLM2393704) of the Immigration Act 2009 (2009 No 51).
+- Section 58(7): added, on 17 November 2009, by [section 476](../2009/51-immigration-act-2009.md#DLM2393704) of the Immigration Act 2009 (2009 No 51).
+- Section 58(8): added, on 17 November 2009, by [section 476](../2009/51-immigration-act-2009.md#DLM2393704) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -7250,6 +7266,7 @@ In sections [141AE](#DLM113698) and [141AF](#DLM114000), unless the context othe
 - (a) a fine within the meaning of section [79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or an amount of reparation:
 - (b) a fine or other sum of money to which any of sections [19 to 19E](../1961/43-crimes-act-1961.md#DLM328088) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) applies:
 - (c) a fine to which any of sections [43 to 46](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) of the [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069) applies
+- (d) any levy payable under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)
 
 **fines enforcement action** includes the execution of a warrant to arrest a person in respect of the non-payment of the whole, or of any part, of any fine
 
@@ -7271,6 +7288,7 @@ In sections [141AE](#DLM113698) and [141AF](#DLM114000), unless the context othe
 <details><summary>Amendment history</summary>
 
 - Sections 141AD to 141AG were inserted, as from 10 April 2006, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/9-immigration-amendment-act-2006.md) Immigration Amendment Act 2006 (2006 No 9).
+- Section 141AD **fine** paragraph (d): added, on 17 November 2009, by [section 478](../2009/51-immigration-act-2009.md#DLM2465800) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -9381,13 +9399,17 @@ A copy of the present Protocol, of which the Chinese, English, French, Russian a
 
 ### 1 General
 
-This is an eprint of the Immigration Act 1987. It incorporates all the amendments to the Immigration Act 1987 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Immigration Act 1987. It incorporates all the amendments to the Act as at 17 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [sections 476](../2009/51-immigration-act-2009.md#DLM2393704), [478](../2009/51-immigration-act-2009.md#DLM2465800)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
