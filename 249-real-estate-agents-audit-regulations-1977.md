@@ -2,6 +2,7 @@
 title: "Real Estate Agents Audit Regulations 1977"
 work: "secondary-legislation/pco-drafted/1977/249"
 number: "SR 1977/249"
+made: "1977-09-26"
 gazetted: "1977-09-29"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1977-09-29"
 
 # Real Estate Agents Audit Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/249-real-estate-agents-audit-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/249-real-estate-agents-audit-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/249-real-estate-agents-audit-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/249/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/249-real-estate-agents-audit-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/249-real-estate-agents-audit-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/249-real-estate-agents-audit-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/249/en/2009-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Real Estate Agents Audit Regulations 1977: revoked, on 17 November 2009, by [regulation 31](../2009/279-real-estate-agents-audit-regulations-2009.md#DLM2393265) of the Real Estate Agents (Audit) Regulations 2009 (SR 2009/279).
+
+</details>
 
 PURSUANT to section [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -389,28 +402,26 @@ Reg [6(6)](#DLM58964)
 
 ![Image](249-real-estate-agents-audit-regulations-1977/reg_nzl_pub.1977_249_end_sch_frm.47_gph.48_v3.jpg)
 
-![Image](249-real-estate-agents-audit-regulations-1977/reg_nzl_pub.1977_249_end_sch_frm.47_gph.50_v3.jpg) AUDITOR'S REPORT In the matter of the Real Estate Agents Audit Regulations 1977 and in the matter of the Trust Account of............of...............Real Estate Agent(s) I,..............., of.............accountant, declare that— 1. I am registered as a member of the New Zealand Society of Accountants incorporated under the New Zealand Society of Accountants Act 1958. 2. I was not at any time during which I was conducting the audit referred to in paragraph 4 of this declaration nor at any time within one year of my engagement by the said real estate agent(s) to conduct the said audit, an employee or partner of the said real estate agent(s), and that I was not at any time during which I was conducting the said audit an employee of any other practising real estate agent(s) (except in my professional capacity as secretary of a limited company holding a real estate agent's licence) or myself in business as a real estate agent, and that neither I nor any member of my firm or staff was at any time during which I was conducting the said audit engaged or concerned in keeping the books of the said real estate agent(s) (otherwise than in the completion of the closing entries at the end of a financial year or the preparation of the profit and loss account, balance sheet, or returns for taxation). 3. In accordance with section 60 of the Real Estate Agents Act 1976, and the regulations made under that Act, I have, with the assistance of my employees, audited the trust account of...............real estate agent (or real estate agents) carrying on business at for the year ended with the day of 19, and in the course of that audit I did complete interim examinations of the said account on the following dates: (a) Date.............covering period from...........to.............. (b) Date.............covering period from...........to.............. and did complete the final audit of the said account on the............day of.............19... 4. Pursuant to regulation 6(7) of the Real Estate Audit Regulations 1977, I report as follows: (a) The said trust account has, in my opinion, been kept regularly and properly written up (b) The said real estate agent(s) has (have) forwarded each month or specify period if varied by Institute pursuant to regulation 14 of the said Regulations to me a certified list of the balances of the said trust account for the previous month or specify period if varied by Institute pursuant to regulation 14 of the said regulations within the periods prescribed by the said regulations, except that the lists for the following months were received on the dates stated below— Month Date Received (c) The said trust account has been ready for examination at the appointed periods. (d) The said real estate agent(s) has (have) complied with my requirements. (e) The said trust account is in my opinion in order. (f) The said real estate agent(s) has (have) produced all unused receipt forms which, according to advice received by me, have been issued to him (them). (g) In my opinion the following matters or things in relation to the said trust account should be communicated tO the Secretary of the Real Estate Institute of New Zealand Incorporated: Specify matters Dated at this day of 19 Auditor
+![Image](249-real-estate-agents-audit-regulations-1977/reg_nzl_pub.1977_249_end_sch_frm.47_gph.50_v3.jpg) AUDITOR'S REPORT In the matter of the Real Estate Agents Audit Regulations 1977 and in the matter of the Trust Account of............of...............Real Estate Agent(s) I,..............., of.............accountant, declare that— 1. I am registered as a member of the New Zealand Society of Accountants incorporated under the New Zealand Society of Accountants Act 1958. 2. I was not at any time during which I was conducting the audit referred to in paragraph 4 of this declaration nor at any time within one year of my engagement by the said real estate agent(s) to conduct the said audit, an employee or partner of the said real estate agent(s), and that I was not at any time during which I was conducting the said audit an employee of any other practising real estate agent(s) (except in my professional capacity as secretary of a limited company holding a real estate agent's licence) or myself in business as a real estate agent, and that neither I nor any member of my firm or staff was at any time during which I was conducting the said audit engaged or concerned in keeping the books of the said real estate agent(s) (otherwise than in the completion of the closing entries at the end of a financial year or the preparation of the profit and loss account, balance sheet, or returns for taxation). 3. In accordance with section 60 of the Real Estate Agents Act 1976, and the regulations made under that Act, I have, with the assistance of my employees, audited the trust account of...............real estate agent (or real estate agents) carrying on business at for the year ended with the day of 19, and in the course of that audit I did complete interim examinations of the said account on the following dates: (a) Date.............covering period from...........to.............. (b) Date.............covering period from...........to.............. and did complete the final audit of the said account on the............day of.............19... 4. Pursuant to regulation 6(7) of the Real Estate Audit Regulations 1977, I report as follows: (a) The said trust account has, in my opinion, been kept regularly and properly written up (b) The said real estate agent(s) has (have) forwarded each month or specify period if varied by Institute pursuant to regulation 14 of the said Regulations to me a certified list of the balances of the said trust account for the previous month or specify period if varied by Institute pursuant to regulation 14 of the said regulations within the periods prescribed by the said regulations, except that the lists for the following months were received on the dates stated below— Month Date Received (c) The said trust account has been ready for examination at the appointed periods. (d) The said real estate agent(s) has (have) complied with my requirements. (e) The said trust account is in my opinion in order. (f) The said real estate agent(s) has (have) produced all unused receipt forms which, according to advice received by me, have been issued to him (them). (g) In my opinion the following matters or things in relation to the said trust account should be communicated to the Secretary of the Real Estate Institute of New Zealand Incorporated: Specify matters Dated at this day of 19 Auditor
 
-P G MILLEN,
-
-Clerk of the Executive Council
-
-<a id="DLM58995"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations replace the Real Estate Agents Audit Regulations 1967.
-
-The principal changes are—
-
-- (a) Definition and procedures are brought into line with the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md):
-- (b) Provisions relating to trust account receipt forms have been extended:
-- (c) Matters which previously went to a Magistrate's Court are now to be dealt with by the Real Estate Agents Licensing Board:
-- (d) The Institute is given the power to vary time limits in which to make various returns:
-- (e) The form of auditor's report is amended.
+P G MILLEN,<br>Clerk of the Executive Council
 
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 29 September 1977.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Real Estate Agents Audit Regulations 1977. It incorporates all the amendments to the regulations as at 17 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Real Estate Agents (Audit) Regulations 2009 (SR 2009/279): [regulation 31](../2009/279-real-estate-agents-audit-regulations-2009.md#DLM2393265)
