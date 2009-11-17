@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2009-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 November 2009
+**Version as at:** 17 November 2009
 
 **Assent:** 17 May 1993
 
@@ -3005,7 +3005,7 @@ The income of the Commissioner shall be exempt from income tax.
 | [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) \_\_\_\_ | [Section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) |
 | [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) \_\_\_\_ | [Section 3D](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144444) |
 | [Industrial and Provident Societies Amendment Act 1952](../1952/45-industrial-and-provident-societies-amendment-act-1952.md#DLM266518) \_\_\_\_ |  |
-| Insolvency Act 2006 \_\_\_\_ | [Sections 62](../2006/55-insolvency-act-2006.md#DLM385948), [368](../2006/55-insolvency-act-2006.md#DLM387717) |
+| Insolvency Act 2006 \_\_\_\_ | [Sections 62](../2006/55-insolvency-act-2006.md#DLM385948), [354](../2006/55-insolvency-act-2006.md#DLM387599), [368](../2006/55-insolvency-act-2006.md#DLM387717) |
 | [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) \_\_\_\_ | [Sections 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) |
 | Land Transfer Regulations 1966 \_\_\_\_ | Regulation 5 |
 | [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) \_\_\_\_ | [Section 199](../1998/110-land-transport-act-1998.md#DLM435603) |
@@ -3074,6 +3074,7 @@ The income of the Commissioner shall be exempt from income tax.
 - Schedule 2 Part 1 Industrial and Provident Societies Amendment Act 1952: repealed, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Schedule 2 Part 1 Insolvency Act 1967: repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Schedule 2 Part 1 Insolvency Act 2006: inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Schedule 2 Part 1 Insolvency Act 2006: amended, on 17 November 2009, by [section 21(2)](../2009/52-insolvency-amendment-act-2009.md#DLM2098106) of the Insolvency Amendment Act 2009 (2009 No 52).
 - Schedule 2 Part 1 Land Transfer Regulations 1966: inserted, on 19 November 1998, by [clause 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) of the Privacy (Second Schedule) Order 1998 (SR 1998/327).
 - Schedule 2 Part 1 Land Transport Act 1998: inserted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Schedule 2 Part 1 Limited Partnerships Act 2008: inserted, on 2 May 2008, by [section 120](../2008/1-limited-partnerships-act-2008.md#DLM1139295) of the Limited Partnerships Act 2008 (2008 No 1).
@@ -3737,7 +3738,7 @@ Section 1
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Act as at 16 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Act as at 17 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3746,6 +3747,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Amendment Act 2009 (2009 No 52): [section 21(2)](../2009/52-insolvency-amendment-act-2009.md#DLM2098106)
 
 Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97): [section 81](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109606)
 
