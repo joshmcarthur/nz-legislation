@@ -10,15 +10,21 @@ gazetted: "2001-05-31"
 
 # District Courts Fees Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/106/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/106/en/2009-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 20 November 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department for Courts.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Fees Regulations 2001: revoked, on 20 November 2009, by [regulation 12(1)](../2009/318-district-courts-fees-regulations-2009.md#DLM2438166) of the District Courts Fees Regulations 2009 (SR 2009/318).
+
+</details>
 
 Pursuant to [section 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -36,8 +42,7 @@ These regulations come into force on 15 October 2001.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2 was amended, as from 29 June 2001, by regulation [3](#DLM29912) District Courts Fees Regulations 2001 (SR 2001/169) by substituting the expression “1 October” for the expression “1 July”.
-- Regulation 2 was amended, as from 28 September 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/293-district-courts-fees-amendment-regulations-no-2-2001.md) District Courts Fees Amendment Regulations (No 2) 2001 (SR 2001/293) by substituting the expression “15 October” for “1 October”.
+- Regulation 2: amended, on 28 September 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/293-district-courts-fees-amendment-regulations-no-2-2001.md) of the District Courts Fees Amendment Regulations (No 2) 2001 (SR 2001/293).
 
 </details>
 
@@ -47,10 +52,10 @@ These regulations come into force on 15 October 2001.
 
 (1) These regulations apply to—
 
-- (a) any civil proceedings taken in a District Court under the District Courts Act 1947; and
+- (a) any civil proceedings taken in a District Court under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); and
 - (b) any proceedings under [section 357](../../../act/public/2007/91-property-law-act-2007.md#DLM969630) of the Property Law Act 2007 (which relates to orders dispensing with, or directing the manner of, service of notices, cross-notices, or other documents).
 
-(2) Subject to subclause [(1)](#DLM29912), these regulations do not apply to proceedings under an enactment other than the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) unless the enactment otherwise provides.
+(2) Subject to subclause (1), these regulations do not apply to proceedings under an enactment other than the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) unless the enactment otherwise provides.
 
 <details><summary>Amendment history</summary>
 
@@ -64,11 +69,11 @@ These regulations come into force on 15 October 2001.
 
 (1) The fees payable for proceedings to which these regulations apply are those specified in the Schedule; and all those fees must be prepaid.
 
-(2) Subclause [(1)](#DLM29913) is subject to regulations [4A](#DLM29915) and [4B](#DLM29921).
+(2) Subclause (1) is subject to [regulations 4A](#DLM29915) and [4B](#DLM29921).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was inserted, as from 15 October 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) District Courts Fees Amendment Regulations (No 3) 2001 (SR 2001/311).
+- Regulation 4(2): added, on 15 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) of the District Courts Fees Amendment Regulations (No 3) 2001 (SR 2001/311).
 
 </details>
 
@@ -80,16 +85,16 @@ These regulations come into force on 15 October 2001.
 
 (2) The Registrar may waive the fee payable by the applicant if satisfied,—
 
-- (a) on the basis of 1 of the criteria specified in subclause [(3)](#DLM29915), that the applicant is unable to pay the fee; or
+- (a) on the basis of 1 of the criteria specified in subclause (3), that the applicant is unable to pay the fee; or
 - (b) that the proceeding,—
-  - (i) on the basis of 1 of the criteria specified in subclause [(4)](#DLM29915), concerns a matter of genuine public interest; and
+  - (i) on the basis of 1 of the criteria specified in subclause (4), concerns a matter of genuine public interest; and
   - (ii) is unlikely to be commenced or continued unless the fee is waived.
 
 (3) For the purposes of these regulations, an applicant is unable to pay the fee sought to be waived if—
 
 - (a) the applicant has been granted legal aid in respect of the matter for which the fee is payable; or
 - (b) the applicant has not been granted legal aid in respect of the matter for which the fee is payable and the applicant—
-  - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), (h), and (j) of the definition of **income-tested benefit** in section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
+  - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), (h), and (j) of the definition of **income-tested benefit** in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
   - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); or
   - (iii) would otherwise suffer undue financial hardship if he or she paid the fee.
 
@@ -100,14 +105,13 @@ These regulations come into force on 15 October 2001.
   - (i) raises issues of significant interest to the public or to a substantial section of the public; and
   - (ii) has been or is intended to be commenced by an organisation that, by its governing enactment, constitution, or rules, is expressly or by necessary implication required to promote matters in the public interest.
 
-(5) An application under subclause [(1)](#DLM29915) must be made in a form approved for the purpose by the chief executive of the Department for Courts unless, in a particular case, the Registrar considers that an application in that form is not necessary.
+(5) An application under subclause (1) must be made in a form approved for the purpose by the chief executive of the Department for Courts unless, in a particular case, the Registrar considers that an application in that form is not necessary.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4A was inserted, as from 15 October 2001, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) District Courts Fees Amendment Regulations (No 3) 2001 (SR 2001/311).
-- Subclause (3)(b)(ii) was substituted, as from 15 April 2003, by section [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) War Pensions Amendment Act 2003 (2003 No 18).
-- Subclause (3) was substituted, as from 1 July 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) District Courts Fees Amendment Regulations 2004 (SR 2004/164).
-- Subclause (3)(b)(ii) was amended, as from 21 April 2005, by section [9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting the words “New Zealand Superannuation and Retirement Income Act 2001” for the words “New Zealand Superannuation Act 2001”.
+- Regulation 4A: inserted, on 15 October 2001, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) of the District Courts Fees Amendment Regulations (No 3) 2001 (SR 2001/311).
+- Regulation 4A(3): substituted, on 1 July 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) of the District Courts Fees Amendment Regulations 2004 (SR 2004/164).
+- Regulation 4A(3)(b)(ii): amended, on 21 April 2005, by [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 
 </details>
 
@@ -115,15 +119,15 @@ These regulations come into force on 15 October 2001.
 
 #### 4B Payment of fee may be postponed pending determination of application for waiver or review
 
-(1) A Registrar may, on application by a person who is awaiting the determination of an application under regulation [4A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or section [123A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), postpone the payment of the fee to which the application relates until the date on which the person is notified of the determination.
+(1) A Registrar may, on application by a person who is awaiting the determination of an application under [regulation 4A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [section 123A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, postpone the payment of the fee to which the application relates until the date on which the person is notified of the determination.
 
-(2) A Registrar may exercise the power under subclause [(1)](#DLM29921) if satisfied that the person awaiting the determination of his or her application would be prejudiced if the matter to which the fee relates did not proceed before the determination.
+(2) A Registrar may exercise the power under subclause (1) if satisfied that the person awaiting the determination of his or her application would be prejudiced if the matter to which the fee relates did not proceed before the determination.
 
-(3) An application under subclause [(1)](#DLM29921) must be made in a form approved for the purpose by the chief executive of the Department for Courts unless, in a particular case, the Registrar considers that an application in that form is not necessary.
+(3) An application under subclause (1) must be made in a form approved for the purpose by the chief executive of the Department for Courts unless, in a particular case, the Registrar considers that an application in that form is not necessary.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4B was inserted, as from 15 October 2001, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) District Courts Fees Amendment Regulations (No 3) 2001 (SR 2001/311).
+- Regulation 4B: inserted, on 15 October 2001, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) of the District Courts Fees Amendment Regulations (No 3) 2001 (SR 2001/311).
 
 </details>
 
@@ -131,20 +135,20 @@ These regulations come into force on 15 October 2001.
 
 #### 4C Recovery of postponed fee
 
-(1) This regulation applies to a fee (the **fee**) that has been postponed under regulation [4B](#DLM29921).
+(1) This regulation applies to a fee (the **fee**) that has been postponed under [regulation 4B](#DLM29921).
 
-(2) If the effect of a determination under regulation [4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or section [123A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) is that the fee is not to be waived, the fee—
+(2) If the effect of a determination under [regulation 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [section 123A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 is that the fee is not to be waived, the fee—
 
 - (a) must be paid, without delay, to the Registrar; and
 - (b) is recoverable as a debt due to the Crown in any court of competent jurisdiction.
 
-(3) Following a determination that has the effect referred to in subclause [(2)](#DLM29923), the person responsible for paying the fee may not take a step in the proceeding to which the fee relates unless the fee is paid.
+(3) Following a determination that has the effect referred to in subclause (2), the person responsible for paying the fee may not take a step in the proceeding to which the fee relates unless the fee is paid.
 
-(4) This regulation has effect subject to regulation [4B](#DLM29921) during any period that the question of the waiver of the fee is the subject of a pending application under section [123A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(4) This regulation has effect subject to [regulation 4B](#DLM29921) during any period that the question of the waiver of the fee is the subject of a pending application under [section 123A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4C was inserted, as from 15 October 2001, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) District Courts Fees Amendment Regulations (No 3) 2001 (SR 2001/311).
+- Regulation 4C: inserted, on 15 October 2001, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) of the District Courts Fees Amendment Regulations (No 3) 2001 (SR 2001/311).
 
 </details>
 
@@ -154,15 +158,15 @@ These regulations come into force on 15 October 2001.
 
 (1) A Registrar may, on application made to him or her, refund a fee that has already been paid if satisfied that—
 
-- (a) No application, under regulation [4A](#DLM29915), for a waiver of the fee was made; and
-- (b) the fee would have been waived, in accordance with regulation [4A](#DLM29915), had such an application been made; and
+- (a) No application, under [regulation 4A](#DLM29915), for a waiver of the fee was made; and
+- (b) the fee would have been waived, in accordance with [regulation 4A](#DLM29915), had such an application been made; and
 - (c) the criteria that would have justified that waiver still apply at the date of the application for the refund.
 
-(2) An application under subclause [(1)](#DLM29926) must be made in a form approved for the purpose by the chief executive of the Department for Courts unless, in a particular case, the Registrar considers that an application in that form is not necessary.
+(2) An application under subclause (1) must be made in a form approved for the purpose by the chief executive of the Department for Courts unless, in a particular case, the Registrar considers that an application in that form is not necessary.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4D was inserted, as from 15 October 2001, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) District Courts Fees Amendment Regulations (No 3) 2001 (SR 2001/311).
+- Regulation 4D: inserted, on 15 October 2001, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) of the District Courts Fees Amendment Regulations (No 3) 2001 (SR 2001/311).
 
 </details>
 
@@ -170,14 +174,14 @@ These regulations come into force on 15 October 2001.
 
 #### 5 Fee if court directs that proceeding be set down for hearing
 
-If any District Court makes an order under rule [432](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) in respect of any proceeding (other than a proceeding for which the fee specified in item 6 of the Schedule has been paid), the fee specified in that item is payable for that proceeding not later than the earlier of—
+If any District Court makes an order under [rule 432](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 in respect of any proceeding (other than a proceeding for which the fee specified in item 6 of the [Schedule](#DLM29934) has been paid), the fee specified in that item is payable for that proceeding not later than the earlier of—
 
 - (a) the commencement of the hearing; or
 - (b) the expiration of the period of 7 days beginning with the day after the day on which the order is made.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5 was amended, as from 1 July 2004, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) District Courts Fees Amendment Regulations 2004 (SR 2004/164) by substituting the expression “item 6” for the expression “item 5”.
+- Regulation 5: amended, on 1 July 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) of the District Courts Fees Amendment Regulations 2004 (SR 2004/164).
 
 </details>
 
@@ -187,7 +191,7 @@ If any District Court makes an order under rule [432](https://github.com/joshmca
 
 (1) The hearing fees specified in item 8 of the [Schedule](#DLM29934) must be prepaid not later than the beginning of the hearing on the day or half-day to which they relate.
 
-(2) The party in the proceeding who files an application for a fixture under rule [426](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) or who makes an application under rule [432](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) is responsible for the payment of the hearing fee or fees.
+(2) The party in the proceeding who files an application for a fixture under [rule 426](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 or who makes an application under [rule 432](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 is responsible for the payment of the hearing fee or fees.
 
 (3) If a claim in any proceeding is discontinued but a counterclaim remains to be heard, the party still requiring the hearing is responsible for the payment of the hearing fee or fees for that hearing.
 
@@ -195,7 +199,7 @@ If any District Court makes an order under rule [432](https://github.com/joshmca
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 July 2004, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) District Courts Fees Amendment Regulations 2004 (SR 2004/164) by substituting the expression “item 8” for the expression “item 7”.
+- Regulation 6(1): amended, on 1 July 2004, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) of the District Courts Fees Amendment Regulations 2004 (SR 2004/164).
 
 </details>
 
@@ -217,7 +221,7 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 
 ## Schedule Fees payable in respect of proceedings in District Courts
 
-r [4](#DLM29913)
+[r 4](#DLM29913)
 
 |  |  |  |
 | --- | --- | --- |
@@ -245,10 +249,10 @@ r [4](#DLM29913)
 |  | However, no sealing fee is payable in respect of any order made in an interlocutory proceeding, other than an order made on a summary judgment application. |  |
 | 10 | Attendance before Registrar in inquiry or reference or examination of witnesses by Registrar under an order of the Court | 335.00 |
 | 11 | Filing application for an attachment order | 80.00 |
-| 12 | Filing application under section [84B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) for an examination of judgment debtor | 90.00 |
+| 12 | Filing application under [section 84B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 for an examination of judgment debtor | 90.00 |
 | 13 | Filing application for warrant of distress or warrant for recovery of specific chattels or warrant for recovery of land | 55.00 |
-| 14 | Filing application under rule 378 of the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) for an order that a witness be examined otherwise than at the time and place appointed for the hearing of the proceeding | 145.00 |
-| 15 | Filing application under rule 566 of the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) for an order that any party be examined, for each party | 135.00 |
+| 14 | Filing application under [rule 378](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 for an order that a witness be examined otherwise than at the time and place appointed for the hearing of the proceeding | 145.00 |
+| 15 | Filing application under [rule 566](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 for an order that any party be examined, for each party | 135.00 |
 | 16 | Application for charging order nisi or charging order absolute | 80.00 |
 | 17 | Filing affidavit in support of garnishee summons | 105.00 |
 | 18 | Issue of certificate of judgment or order | 30.00 |
@@ -266,34 +270,20 @@ r [4](#DLM29913)
 
 <details><summary>Amendment history</summary>
 
-- Item 1 of the Schedule was amended, as from 15 October 2001, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) District Courts Fees Amendment Regulations (No 3) 2001 (SR 2001/311) by substituting the expression “120.00” for the expression “100.00”.
-- Items 1 to 4 of the Schedule were substituted, as from 1 July 2004, by regulation [6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) District Courts Fees Amendment Regulations 2004 (SR 2004/164).
-- Item 4 of the Schedule was amended, as from 1 July 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/189-district-courts-fees-amendment-regulations-no-2-2004.md) District Courts Fees Amendment Regulations (No 2) 2004 (SR 2004/189) by substituting the expression “140” for the expression “90”.
-- Items 5 to 8 of the Schedule were substituted, as from 1 July 2004, by regulation [6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) District Courts Fees Amendment Regulations 2004 (SR 2004/164).
-- Item 20 of the Schedule was amended, as from 1 July 2004, by regulation [6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) District Courts Fees Amendment Regulations 2004 (SR 2004/164) by substituting the words “actual and reasonable costs” for the expression “5.00”.
+- Schedule item 1: substituted, on 1 July 2004, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) of the District Courts Fees Amendment Regulations 2004 (SR 2004/164).
+- Schedule item 2: substituted, on 1 July 2004, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) of the District Courts Fees Amendment Regulations 2004 (SR 2004/164).
+- Schedule item 3: substituted, on 1 July 2004, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) of the District Courts Fees Amendment Regulations 2004 (SR 2004/164).
+- Schedule item 4: substituted, on 1 July 2004, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) of the District Courts Fees Amendment Regulations 2004 (SR 2004/164).
+- Schedule item 4: amended, on 1 July 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/189-district-courts-fees-amendment-regulations-no-2-2004.md) of the District Courts Fees Amendment Regulations (No 2) 2004 (SR 2004/189).
+- Schedule item 5: substituted, on 1 July 2004, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) of the District Courts Fees Amendment Regulations 2004 (SR 2004/164).
+- Schedule item 6: substituted, on 1 July 2004, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) of the District Courts Fees Amendment Regulations 2004 (SR 2004/164).
+- Schedule item 7: substituted, on 1 July 2004, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) of the District Courts Fees Amendment Regulations 2004 (SR 2004/164).
+- Schedule item 8: substituted, on 1 July 2004, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) of the District Courts Fees Amendment Regulations 2004 (SR 2004/164).
+- Schedule item 20: amended, on 1 July 2004, by [regulation 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) of the District Courts Fees Amendment Regulations 2004 (SR 2004/164).
 
 </details>
 
-Martin Bell,
-
-for Clerk of the Executive Council.
-
-<a id="DLM29942"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2001, alter the fees payable in respect of proceedings in District Courts as follows:
-
-- • the fee for filing the original document commencing any proceeding (other than an interlocutory application) is increased from $50 to $100:
-- • the fee for filing an application for a fixture for the hearing of any proceeding (other than for an interlocutory proceeding or an appeal or cross-appeal or a hearing for an undefended demand for an unliquidated amount) is increased from $145 to $450:
-- • the fee for setting down an appeal or cross-appeal for hearing is increased from $145 to $450:
-- • the hearing fee for each half-day or part of a half-day, after the first half-day is increased from $255 to $450.
-
-The fees include goods and services tax.
-
-The District Court Fees Regulations 1997 are consequentially revoked.
+Martin Bell,<br>for Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -303,12 +293,16 @@ Date of notification in *Gazette*: 31 May 2001.
 
 ### 1 General
 
-This is an eprint of the District Courts Fees Regulations 2001. It incorporates all the amendments to the regulations as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the District Courts Fees Regulations 2001. It incorporates all the amendments to the regulations as at 20 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+District Courts Fees Regulations 2009 (SR 2009/318): [regulation 12(1)](../2009/318-district-courts-fees-regulations-2009.md#DLM2438166)
 
 [District Courts Fees (Property Law Act 2007) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/388-district-courts-fees-property-law-act-2007-amendment-regulations-2007.md) (SR 2007/388)
