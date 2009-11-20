@@ -2,6 +2,7 @@
 title: "District Courts Fees Amendment Regulations (No 3) 2001"
 work: "secondary-legislation/pco-drafted/2001/311"
 number: "SR 2001/311"
+made: "2001-10-09"
 gazetted: "2001-10-11"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2001-10-11"
 
 # District Courts Fees Amendment Regulations (No 3) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/311/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/311/en/2009-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department for Courts.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Fees Amendment Regulations (No 3) 2001: revoked, on 20 November 2009, pursuant to [regulation 12(1)](../2009/318-district-courts-fees-regulations-2009.md#DLM2438166) of the District Courts Fees Regulations 2009 (SR 2009/318).
+
+</details>
 
 PURSUANT to section [123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -112,18 +125,22 @@ Marie Shroff,
 
 Clerk of the Executive Council.
 
-<a id="DLM88600"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 15 October 2001, amend the District Courts Fees Regulations 2001, which come into force on the same date.
-
-The regulations increase the fee for filing the original document for commencing a proceeding from $100 to $120.
-
-The regulations also prescribe the criteria for determining whether court fees may be waived. A person is eligible for a waiver if he or she is not legally aided and depends on an income-tested benefit, or depends wholly on New Zealand superannuation or on a veteran's pension, or if he or she would otherwise suffer undue financial hardship if required to pay the fee. Fees may also be waived in the case of proceedings that concern matters of genuine public interest and that would be unlikely to be commenced or continued without a waiver. For the purposes of the regulations, a proceeding of that nature is one that is to determine a question of law of significant public interest, or one that is brought by a public-interest organisation and that raises issues of significant public interest.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 11 October 2001.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Courts Fees Amendment Regulations (No 3) 2001. It incorporates all the amendments to the regulations as at 20 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+District Courts Fees Regulations 2009 (SR 2009/318): [regulation 12(1)](../2009/318-district-courts-fees-regulations-2009.md#DLM2438166)
