@@ -2,6 +2,7 @@
 title: "District Courts Fees Amendment Regulations 2004"
 work: "secondary-legislation/pco-drafted/2004/164"
 number: "SR 2004/164"
+made: "2004-05-26"
 gazetted: "2004-06-03"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2004-06-03"
 
 # District Courts Fees Amendment Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/164/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/164/en/2009-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Fees Amendment Regulations 2004: revoked, on 20 November 2009, pursuant to [regulation 12(1)](../2009/318-district-courts-fees-regulations-2009.md#DLM2438166) of the District Courts Fees Regulations 2009 (SR 2009/318).
+
+</details>
 
 Pursuant to section [123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -97,25 +110,22 @@ Diane Morcom,
 
 Clerk of the Executive Council.
 
-<a id="DLM264094"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2004, amend the [District Courts Fees Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md).
-
-Regulation [3](#DLM264087) amends regulation [4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) of the principal regulations, which relates to the Registrar's power to waive fees. The criteria by which a Registrar determines a fee waiver application are amended so that a person who has been granted legal aid is eligible for a fee waiver. Previously, a grant of legal aid was not in itself a ground for a fee waiver.
-
-Regulations [4 to 6](#DLM264088) relate to fees payable in the District Court. Regulation [6](#DLM264090) amends the existing Schedule of fees. The principal changes are as follows:
-
-- • fees for proceedings in the District Court are increased in relation to—
-  - • documents commencing proceedings, counterclaims, and interlocutory applications:
-  - • fixing dates for proceedings, including appeals:
-  - • hearings:
-- • the fee for setting down a hearing for an undefended demand for an unliquidated amount is revoked:
-- • the fee for copying documents (other than notes of the Judge or Registrar or judgment or order), per page, is now actual and reasonable costs.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 3 June 2004.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Courts Fees Amendment Regulations 2004. It incorporates all the amendments to the regulations as at 20 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+District Courts Fees Regulations 2009 (SR 2009/318): [regulation 12(1)](../2009/318-district-courts-fees-regulations-2009.md#DLM2438166)
