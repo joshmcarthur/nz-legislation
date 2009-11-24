@@ -9,9 +9,9 @@ assent: "1967-11-22"
 
 # Insolvency Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/54-insolvency-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/54-insolvency-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/54/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/54-insolvency-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/54-insolvency-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/54/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 24 November 2009
 
 **Assent:** 22 November 1967
 
@@ -1496,7 +1496,7 @@ Provided that the powers conferred upon the Assignee by this section shall be in
 
   Provided that the sale shall be in accordance with the terms of the authority so conferred:
 
-- (e) Securities in any company, securities of the Government of New Zealand, and securities issued by any local authority, if the sale is made through a person authorised to undertake trading activities on a registered exchange's market (within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)).
+- (e) Securities in any company, securities of the Government of New Zealand, and securities issued by any local authority, if the sale is made through a person authorised to undertake trading activities on a registered exchange's securities market (within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)).
 
 (3) The Assignee may surrender to a building society in accordance with the rules of the society any shares of the bankrupt in the society.
 
@@ -1510,6 +1510,7 @@ Provided that the Assignee may, after consulting with any creditor or creditors,
 
 <details><summary>Amendment history</summary>
 
+- Section 72(2)(e): amended, on 24 November 2009, pursuant to [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Subsection (2)(e) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “person authorised to undertake trading activities on a registered exchange's market (within the meaning of section 2(1) of the Securities Markets Act 1988)” for the words “member of a registered stock exchange”.
 - Subsection (2)(e) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by omitting the words “within the meaning of Part 1 of the Local Authorities Loans Act 1956”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
@@ -3590,12 +3591,16 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is an eprint of the Insolvency Act 1967. It incorporates all the amendments to the Insolvency Act 1967 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Insolvency Act 1967. It incorporates all the amendments to the Act as at 24 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Markets Amendment Act 2009 (2009 No 54): [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
 
 Insolvency Act 2006 (2006 No 55): [section 443(1)](../2006/55-insolvency-act-2006.md#DLM387849)
