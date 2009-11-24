@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 24 November 2009
 
 **Assent:** 22 March 1989
 
@@ -715,14 +715,14 @@ The Securities Commission shall not make a recommendation under section [38](#DL
   - (ii) The taking of an account, in accordance with the netting agreement, of all money due between the parties to the netting agreement in respect of transactions affected by the termination; and
 - (c) Nothing in subsection [(1)](#DLM144948) limits or prevents the exercise by a recognised clearing house (within the meaning of section [310A](../1993/105-companies-act-1993.md#DLM322351) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)), of any right referred to in subsection [(1)(d) to (f)](#DLM144948) in respect of any property of that corporation if the right that is exercised has been granted to secure, or to assist in securing, the due performance, by that corporation, of obligations entered into by that corporation under a recognised multilateral netting agreement (within the meaning of that section).
 
-(8) In the case of netting under the rules of a payment system that is declared to be a designated payment system under Part [5C](157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the [Reserve Bank of New Zealand Act 1989](157-reserve-bank-of-new-zealand-act-1989.md#DLM199363),—
+(8) In the case of netting under the rules of a settlement system that is declared to be a designated settlement system under Part [5C](157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the [Reserve Bank of New Zealand Act 1989](157-reserve-bank-of-new-zealand-act-1989.md#DLM199363),—
 
 - (a) nothing in subsection [(1)](#DLM144948) limits or prevents the exercise of any rights relating to the calculation of a netted balance under those rules; and
-- (b) nothing in subsection subsection [(1)](#DLM144948) limits or prevents the exercise of any right referred to in paragraphs [(d) to (f)](#DLM144948) of that subsection in respect of any property of that corporation if the right that is exercised—
-  - (i) is provided under the rules of the designated payment system; and
+- (b) nothing in subsection [(1)](#DLM144948) limits or prevents the exercise of any right referred to in paragraphs [(d) to (f)](#DLM144948) of that subsection in respect of any property of that corporation if the right that is exercised—
+  - (i) is provided under the rules of the designated settlement system; and
   - (ii) has been granted to secure, or to assist in securing, the due performance, by that corporation, of obligations entered into by that corporation under those rules.
 
-(9) For the purpose of subsection [(8)](#DLM144948), **netted balance**, **netting**, and **rules** have the meanings set out in section [156L](157-reserve-bank-of-new-zealand-act-1989.md#DLM202004) of the [Reserve Bank of New Zealand Act 1989](157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
+(9) For the purpose of subsection [(8)](#DLM144948), **netted balance**, **netting**, and **rules** have the meanings set out in [section 156M](157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989.
 
 1964 No 134 s 38V; 1986 No 131 s 10
 
@@ -735,7 +735,11 @@ The Securities Commission shall not make a recommendation under section [38](#DL
 - Subsections (5) and (6) were amended, as from 26 April 1999, by section [3(1)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22795) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20) by inserting the words “, and the time at which,”.
 - Subsection (7) was inserted, as from 26 April 1999, by section [3(2)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22795) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 42(7): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Subsections (8) and (9) were inserted, as from 21 August 2003, by section [48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Subsection (8) was inserted, as from 21 August 2003, by section [48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 42(8): amended, on 24 November 2009, by [section 13(1)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498402) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 42(8)(b)(i): amended, on 24 November 2009, by [section 13(1)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498402) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Subsection (9) was inserted, as from 21 August 2003, by section [48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 42(9): amended, on 24 November 2009, by [section 13(2)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498402) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -764,7 +768,7 @@ The Securities Commission shall not make a recommendation under section [38](#DL
 
 (3) Nothing in subsection [(1)](#DLM144954) of this section shall authorise the suspension by the statutory manager of the repayment of any deposit, or the payment of any debt, or the discharge of any obligation, to any person where the obligation to repay the deposit, or to pay the debt, or to discharge the obligation, was incurred by the corporation or by the statutory manager after the date upon which, and the time at which, the corporation became subject to statutory management.
 
-(4) Nothing in subsection [(1)](#DLM144954) authorises the suspension by the statutory manager of the payment of any amount that would be included in the calculation of a netted balance in accordance with [section 310C](../1993/105-companies-act-1993.md#DLM322371) of the Companies Act 1993 or [section 257](../2006/55-insolvency-act-2006.md#DLM387263) of the Insolvency Act 2006 or section [156R](157-reserve-bank-of-new-zealand-act-1989.md#DLM202034) of the [Reserve Bank of New Zealand Act 1989](157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), as the case may be. However, subsection [(1)](#DLM144954) applies to the payment of the netted balance.
+(4) Nothing in subsection [(1)](#DLM144954) authorises the suspension by the statutory manager of the payment of any amount that would be included in the calculation of a netted balance in accordance with [section 310C](../1993/105-companies-act-1993.md#DLM322371) of the Companies Act 1993 or [section 257](../2006/55-insolvency-act-2006.md#DLM387263) of the Insolvency Act 2006 or [section 156T](157-reserve-bank-of-new-zealand-act-1989.md#DLM202038) of the Reserve Bank of New Zealand Act 1989, as the case may be. However, subsection [(1)](#DLM144954) applies to the payment of the netted balance.
 
 1964 No 134 s 38Y; 1986 No 131 s 10
 
@@ -772,6 +776,7 @@ The Securities Commission shall not make a recommendation under section [38](#DL
 
 - Subsection (3) was amended, as from 26 April 1999, by section [4(1)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22796) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20) by inserting the words “, and the time at which,”.
 - Subsection (4) was inserted, as from 26 April 1999, by section [4(2)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22796) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 44(4): amended, on 24 November 2009, by [section 14](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498403) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 44(4): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (4) was amended, as from 21 August 2003, by section [48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or section 156R of the Reserve Bank of New Zealand Act 1989” after the words “section 93C of the Insolvency Act 1967”.
 
@@ -1413,13 +1418,17 @@ Section [73](#DLM145341)
 
 ### 1 General
 
-This is an eprint of the Corporations (Investigation and Management) Act 1989. It incorporates all the amendments to the Corporations (Investigation and Management) Act 1989 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Corporations (Investigation and Management) Act 1989. It incorporates all the amendments to the Act as at 24 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53): [sections 13](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498402), [14](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498403)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
