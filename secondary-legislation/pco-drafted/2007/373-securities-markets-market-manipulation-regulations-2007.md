@@ -10,9 +10,9 @@ gazetted: "2007-12-06"
 
 # Securities Markets (Market Manipulation) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/373/en/2008-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/373/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 April 2008
+**Version as at:** 24 November 2009
 
 Anand Satyanand, Governor-General
 
@@ -65,7 +65,7 @@ These regulations come into force on 29 February 2008.
 
 **issuer** means the issuer or offeror of the securities
 
-**market** means the registered exchange's market on which the securities are listed
+**market** means the registered exchange’s securities market on which the securities are listed
 
 **market stabilisation** means the process of stabilising the market for securities offered under an IPO
 
@@ -80,7 +80,7 @@ These regulations come into force on 29 February 2008.
 
 **over-allotment** means the allotment of additional securities by the issuer at the option of the stabilisation manager
 
-**securities** means the securities (as defined in paragraphs (a) and (b) of the definition of security in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act) that are listed on a registered exchange's market and to which the market stabilisation relates
+**securities** means the securities (as defined in paragraphs (a) and (b) of the definition of security in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act) that are listed on a registered exchange’s securities market and to which the market stabilisation relates
 
 **stabilisation agreement** means the agreement referred to in [regulation 9](#DLM1061289)
 
@@ -93,6 +93,13 @@ These regulations come into force on 29 February 2008.
 **trade** means a completed buy and sell transaction.
 
 (2) Any term or expression that is defined in the Act and used, but not defined, in this Part has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **market**: amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Regulation 3(1) **securities**: amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+
+</details>
 
 <a id="DLM1061283"></a>
 
@@ -139,7 +146,7 @@ The market stabilisation is limited to the period of 30 days beginning with the 
   - (ii) whether over-allotment has been agreed and, if so, the limit of the over-allotment; and
 - (b) the issuer must include with each offer document other than an investment statement a copy of the stabilisation agreement.
 
-(2) The issuer's obligation of disclosure under this regulation is discharged only if the issuer makes disclosure in a way that provides clear and meaningful information to prospective investors.
+(2) The issuer’s obligation of disclosure under this regulation is discharged only if the issuer makes disclosure in a way that provides clear and meaningful information to prospective investors.
 
 <a id="DLM1061289"></a>
 
@@ -158,7 +165,7 @@ The market stabilisation is limited to the period of 30 days beginning with the 
 
 #### 10 Appointment of stabilisation manager
 
-(1) The issuer must appoint a stabilisation manager, and must notify the stabilisation manager's name and contact details to the registered exchange.
+(1) The issuer must appoint a stabilisation manager, and must notify the stabilisation manager’s name and contact details to the registered exchange.
 
 (2) A person (**A**) may be appointed the stabilisation manager only if, before the appointment is made,—
 
@@ -167,8 +174,8 @@ The market stabilisation is limited to the period of 30 days beginning with the 
 
 (3) In subclause (2), **Chinese wall** means an internal information barrier and other necessary procedures to—
 
-- (a) confine confidential information relating to the market stabilisation and the securities to those of A's officer, employees, or agents (including any broker) who are engaged in the market stabilisation; and
-- (b) prevent that information passing to any other of A's officers, employees, or agents (including any broker).
+- (a) confine confidential information relating to the market stabilisation and the securities to those of A’s officer, employees, or agents (including any broker) who are engaged in the market stabilisation; and
+- (b) prevent that information passing to any other of A’s officers, employees, or agents (including any broker).
 
 <a id="DLM1061293"></a>
 
@@ -196,7 +203,7 @@ The stabilisation manager must do the following things:
 
 #### 13 Stabilisation bids
 
-(1) A stabilisation bid must be made through a registered exchange's automated trading system.
+(1) A stabilisation bid must be made through a registered exchange’s automated trading system.
 
 (2) The stabilisation manager must notify each stabilisation bid to the registered exchange for release to the market at the same time that the bid is made.
 
@@ -227,7 +234,7 @@ The stabilisation manager must keep a record for each day of trading during mark
 
 <a id="DLM1061299"></a>
 
-#### 17 Stabilisation manager's report to registered exchange
+#### 17 Stabilisation manager’s report to registered exchange
 
 After the close of each trading day during the market stabilisation, and before the start of trading on the next trading day,—
 
@@ -276,20 +283,6 @@ Short selling and crossings under the rules of a registered exchange are not mar
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM1349100"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 29 February 2008. They are made under [section 49D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (the **Act**) as amended by the Securities Markets Amendment Act 2006. The Act (among other things) allows regulations to be made exempting conduct from being market manipulation—(that is, a false or misleading statement or information (*see* section 11 of the Act) or a false or misleading appearance of trading, etc (*see* section 11B of the Act).
-
-These regulations exempt 2 categories of securities market conduct which might technically be caught by section 11 or 11B of the Act, but which are common practice on some securities markets and are considered appropriate, and accordingly should be exempted from coming within the market manipulation provisions of the Act. The 2 categories of conduct are market stabilisation following the first offer of securities for sale to the public, and short selling and crossings.
-
-Regulation [4](#DLM1061283) exempts market stabilisation subject to the conditions in regulations [5 to 18](#DLM1061284). Those clauses impose significant limitations as to the scope of a market stabilisation and the requirements for the conduct of the market stabilisation, if it is to qualify for the exemption.
-
-Regulation [20](#DLM1061310) exempts short selling and crossings. The exemption is not subject to any conditions.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 6 December 2007.
@@ -298,7 +291,7 @@ Date of notification in *Gazette*: 6 December 2007.
 
 ### 1 General
 
-This is a reprint of the Securities Markets (Market Manipulation) Regulations 2007. The reprint incorporates all the amendments to the Securities Markets (Market Manipulation) Regulations 2007 as at 2 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Markets (Market Manipulation) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 24 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -310,7 +303,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -338,3 +331,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Markets Amendment Act 2009 (2009 No 54): [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
