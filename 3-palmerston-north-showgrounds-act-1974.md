@@ -9,9 +9,21 @@ assent: "1974-07-19"
 
 # Palmerston North Showgrounds Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1974/3-palmerston-north-showgrounds-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1974/3-palmerston-north-showgrounds-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1974/3-palmerston-north-showgrounds-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/private/1974/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1974/3-palmerston-north-showgrounds-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1974/3-palmerston-north-showgrounds-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1974/3-palmerston-north-showgrounds-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/private/1974/3/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 November 2009
 
 **Assent:** 19 July 1974
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Palmerston North Showgrounds Act 1974: repealed, on 24 November 2009, by [section 8](../2009/2-palmerston-north-showgrounds-act-repeal-act-2009.md#DLM1343630) of the Palmerston North Showgrounds Act Repeal Act 2009 (2009 No 2 (P)).
+
+</details>
 
 An Act to enable the Manawatu and West Coast Agricultural and Pastoral Association to dispose of certain land in the City of Palmerston North to the Palmerston North City Council for a recreation reserve and to constitute and incorporate the Palmerston North Showgrounds Board of Control for the management and control of the land as a recreation reserve
 
@@ -373,3 +385,19 @@ The Board shall have all powers necessary for carrying into effect the purposes 
 #### 17 Arbitration
 
 All questions, disputes and differences which may from time to time arise between the Board, the Council, the Society or any 2 of them concerning the meaning or construction of any part of the Empowering Act, the Deed of Agreement and this Schedule or any variations or additions made to the Empowering Act, the Deed of Agreement and this Schedule from time to time or concerning the rights or obligations of any person or organisation pursuant to the Empowering Act, the Deed of Agreement and this Schedule shall be negotiated in good faith by the parties to resolve the dispute. If the dispute is not resolved within 6 weeks of the date on which the parties begin their negotiations, the parties shall submit the matter to the arbitration of an independent arbitrator appointed jointly by the parties in dispute, or if one cannot be agreed upon within 14 days, to an independent arbitrator appointed by the President for the time being of the Manawatu District Law Society. Such arbitration shall be deemed to be a reference to arbitration in accordance with the [Arbitration Act 1996](../../public/1996/99-arbitration-act-1996.md#DLM403276) and any amendments to or any enactment passed in substitution for that Act.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Palmerston North Showgrounds Act 1974. It incorporates all the amendments to the Act as at 24 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Palmerston North Showgrounds Act Repeal Act 2009 (2009 No 2 (P)): [section 8](../2009/2-palmerston-north-showgrounds-act-repeal-act-2009.md#DLM1343630)
