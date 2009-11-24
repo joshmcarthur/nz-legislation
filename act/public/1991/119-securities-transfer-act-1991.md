@@ -9,9 +9,9 @@ assent: "1991-12-09"
 
 # Securities Transfer Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/119-securities-transfer-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/119-securities-transfer-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/119/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/119-securities-transfer-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/119-securities-transfer-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/119/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 24 November 2009
 
 **Assent:** 9 December 1991
 
@@ -131,13 +131,7 @@ that are transferable and registered
 
 </details>
 
-**stock exchange's market** means a registered exchange's market within the meaning of section 2(1) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md).
-
-<details><summary>Amendment history</summary>
-
-- Stock exchange's market: this definition replaced the definition of stock exchange, as from 1 December 2002, pursuant to section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
-
-</details>
+**stock exchange's market** means a registered exchange's securities market within the meaning of section 2(1) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md).
 
 **Unlimited company** means—
 
@@ -159,6 +153,8 @@ as the case may be.
 - Authorised transaction: paragraph (a) of this definition was substituted, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 2 **authorised transaction** paragraph (b): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Authorised transaction: paragraph (c) of this definition was substituted, as from 1 October 1996, by section [23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- Stock exchange's market: this definition replaced the definition of stock exchange, as from 1 December 2002, pursuant to section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 2 **stock exchange's market**: amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -333,13 +329,17 @@ Section [11](#DLM250660)
 
 ### 1 General
 
-This is an eprint of the Securities Transfer Act 1991. It incorporates all the amendments to the Securities Transfer Act 1991 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Transfer Act 1991. It incorporates all the amendments to the Act as at 24 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
 
 [Securities Transfer Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/80-securities-transfer-amendment-act-2007.md) (2007 No 80)
 
