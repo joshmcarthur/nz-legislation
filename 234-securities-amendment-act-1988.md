@@ -9,9 +9,9 @@ assent: "1988-12-21"
 
 # Securities Markets Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/234-securities-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/234-securities-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/234/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/234-securities-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/234-securities-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/234/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 May 2008
+**Version as at:** 24 November 2009
 
 **Assent:** 21 December 1988
 
@@ -85,10 +85,10 @@ This Act is administered in the Ministry of Commerce.
 
 **business** includes any profession, trade, or undertaking, whether or not carried on with the intention of making a pecuniary profit
 
-**business rules** means the rules made by a securities exchange that govern the conduct of—
+**business rules** means the rules made by a registered exchange that govern the conduct of—
 
-- (a) business on securities markets operated by the securities exchange:
-- (b) persons authorised to undertake trading activities on those securities markets
+- (a) business on any securities markets or futures markets operated by the registered exchange:
+- (b) persons authorised to undertake trading activities on any securities markets or futures markets operated by the registered exchange
 
 **chief executive** means the chief executive of the department that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -104,7 +104,10 @@ This Act is administered in the Ministry of Commerce.
 
 **company** means a company, or an overseas company, within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
-**conduct rules** means the business rules and the listing rules of a securities exchange
+**conduct rules** means,—
+
+- (a) in relation to a securities market, the business rules and listing rules of a registered exchange in relation to the securities market; and
+- (b) in relation to a futures market, the business rules of a registered exchange in relation to the futures market
 
 **consideration** includes consideration other than money
 
@@ -182,7 +185,9 @@ This Act is administered in the Ministry of Commerce.
 
 **exemption** means, in [Part 5](#DLM1171391), in respect of an obligation or provision, an exemption granted by or under this Act from that obligation or provision (for example, a continuous disclosure obligation exemption is an exemption from a continuous disclosure obligation), and a reference to a person **contravening or complying with an exemption** is to a person contravening or complying with a term or condition of that exemption
 
-**futures contract** has the meaning set out in [section 37(1)](#DLM141755)
+**futures contract** has the meaning set out in [section 37](#DLM141755)
+
+**futures market** means a market, exchange, or other facility for trading in futures contracts
 
 **general dealing misconduct prohibition** means [section 13](#DLM140438)
 
@@ -242,11 +247,11 @@ This Act is administered in the Ministry of Commerce.
 
 **investment property** and **property**, in relation to an investment broker, mean security certificates or other valuable property received from, or on account of, a member of the public in relation to acquiring or disposing of securities
 
-**listed**, in relation to securities of a public issuer, means securities of the issuer that are approved for trading on the relevant registered exchange's market (and, for the avoidance of doubt, securities do not cease to be listed merely because trading in those securities is suspended)
+**listed**, in relation to securities of a public issuer, means securities of the issuer that are approved for trading on the relevant registered exchange's securities market (and, for the avoidance of doubt, securities do not cease to be listed merely because trading in those securities is suspended)
 
-**listing rules** means the rules made by a securities exchange that relate to—
+**listing rules** means the rules made by a registered exchange that relate to—
 
-- (a) the governance of the persons who are parties to listing agreements with the securities exchange; and
+- (a) the governance of the persons who are parties to listing agreements with the registered exchange; and
 - (b) the entry into, and revocation of, those listing agreements
 
 **market manipulation prohibition** means either of [sections 11](#DLM140427) or [11B](#DLM140429)
@@ -262,7 +267,7 @@ This Act is administered in the Ministry of Commerce.
 - (a) means a person, however designated, who is concerned or takes part in the management of the public issuer's business; but
 - (b) excludes any persons (whether described as a class or otherwise) that are declared by regulations not to be officers for the purposes of this definition
 
-**operate**, in relation to a securities market, includes control the operation of that market
+**operate**, in relation to a securities market or futures market, includes control the operation of that market
 
 **prescribed** means prescribed by regulations made under this Act
 
@@ -290,17 +295,16 @@ This Act is administered in the Ministry of Commerce.
 
 - (a) a body corporate registered under [section 36F](#DLM141341):
 - (b) a body corporate that is treated as if it were registered as a registered exchange under [section 36X(3)](#DLM141388):
-- (c) a subsidiary of a registered exchange if the subsidiary operates a securities market
+- (c) a subsidiary of a registered exchange if the subsidiary operates a securities market:
+- (d) a subsidiary of a registered exchange in respect of futures markets if the subsidiary operates a futures market
 
-**registered exchange's market** means a securities market operated by a registered exchange
+**registered exchange's securities market** means a securities market operated by a registered exchange
 
 **related** has the meaning set out in [section 5B(2)](#DLM139987)
 
 **relevant event** means an event that results in a person having to disclose matters under [sections 22 to 25](#DLM140965)
 
 **relevant interest** has the meaning set out in [sections 5 to 5B](#DLM139980)
-
-**securities exchange** means a body corporate that operates a securities market
 
 **securities market** means a market, exchange, or other facility for trading securities
 
@@ -310,7 +314,7 @@ This Act is administered in the Ministry of Commerce.
   - (i) any interest in, or right to participate in, any capital, assets, earnings, royalties, or other property of any person:
   - (ii) any interest in, or right to be paid, money that is, or is to be, deposited with, lent to, or otherwise owing by, any person (whether or not the interest or right is secured by a charge over any property):
   - (iii) any renewal or variation of the terms or conditions of any existing security; but
-- (b) in [subpart 1](#DLM1171396) of Part 1, means a security (as defined in paragraph (a)) that has been allotted and is listed on a registered exchange's market or approved for trading on an authorised futures exchange; but excludes a previously allotted security to the extent that conduct in relation to that security is regulated by the Securities Act 1978 except [section 6A](#DLM139993); and
+- (b) in [subpart 1](#DLM1171396) of Part 1, means a security (as defined in paragraph (a)) that has been allotted and is listed on a registered exchange's securities market or approved for trading on an authorised futures exchange; but excludes a previously allotted security to the extent that conduct in relation to that security is regulated by the Securities Act 1978 except [section 6A](#DLM139993); and
 - (c) in [subpart 2](#DLM1171393) of Part 1, means a security (as defined in paragraph (a)) and includes a futures contract; but excludes a security exempted from [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 under any of paragraphs (b) to (h) of [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act; and
 - (d) in both [subparts 1](#DLM1171396) and [2](#DLM1171393) of Part 1, also means—
   - (i) any form of beneficial interest in the security:
@@ -340,7 +344,7 @@ This Act is administered in the Ministry of Commerce.
 - (a) means acquire or dispose of; but
 - (b) does not include acquire, or dispose of, by inheritance or gift
 
-**trading day** means a day during which securities are traded on a registered exchange's market
+**trading day** means a day during which securities are traded on a registered exchange's securities market
 
 **transacting shareholder** has the same meaning as in [section 4](../1996/24-co-operative-companies-act-1996.md#DLM376828) of the Co-operative Companies Act 1996
 
@@ -375,9 +379,23 @@ This Act is administered in the Ministry of Commerce.
 <details><summary>Amendment history</summary>
 
 - Section 2: substituted, on 29 February 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 2(1) **business rules**: substituted, on 24 November 2009, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **conduct rules**: substituted, on 24 November 2009, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) **director** paragraph (b): amended, on 2 May 2008, by [section 121(4)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) **director** paragraph (c): amended, on 2 May 2008, by [section 121(4)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) **director** paragraph (d): amended, on 2 May 2008, by [section 121(4)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) **futures contract**: amended, on 24 November 2009, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **futures market**: inserted, on 24 November 2009, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **listed**: amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **listing rules**: amended, on 24 November 2009, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **listing rules** paragraph (a): amended, on 24 November 2009, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **operate**: amended, on 24 November 2009, by [section 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **registered exchange** paragraph (d): added, on 24 November 2009, by [section 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **registered exchange's market**: repealed, on 24 November 2009, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **registered exchange's securities market**: inserted, on 24 November 2009, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **securities exchange**: repealed, on 24 November 2009, by [section 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **security** paragraph (b): amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **trading day**: amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Subsections (2) and (3) were inserted, as from 1 December 2002, by section [5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
 
 </details>
@@ -426,11 +444,12 @@ For the purposes of this Act, unless the context otherwise requires, **material 
 
 (2) In this section, **relevant securities** means securities of a kind the price or (in the case of futures contracts) the value of which might reasonably be expected to be affected by the information.
 
-(3) Information that is notified in accordance with a continuous disclosure obligation is generally available to the market under subsection (1)(a) immediately on it being made available to participants in a registered exchange's market (without limiting how quickly the reasonable period of dissemination in subsection (1)(a)(ii) may be satisfied in other cases).
+(3) Information that is notified in accordance with a continuous disclosure obligation is generally available to the market under subsection (1)(a) immediately on it being made available to participants in a registered exchange's securities market (without limiting how quickly the reasonable period of dissemination in subsection (1)(a)(ii) may be satisfied in other cases).
 
 <details><summary>Amendment history</summary>
 
 - Section 4: substituted, on 29 February 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 4(3): amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -509,7 +528,7 @@ For the purposes of this Act, unless the context otherwise requires, **material 
 (1) A person (**A**) does not have a relevant interest in securities under [sections 5 to 5B](#DLM139980) merely because—
 
 - (a) the ordinary business of A consists of, or includes, the lending of money or the provision of financial services, or both, and A has the relevant interest only as security given for the purposes of a transaction entered into in the ordinary course of the business of A; or
-- (b) A is authorised to undertake trading activities on a registered exchange's market and A acts for another person to acquire or dispose of those securities on behalf of that person in the ordinary course of A's business of carrying out those trading activities; or
+- (b) A is authorised to undertake trading activities on a registered exchange's securities market and A acts for another person to acquire or dispose of those securities on behalf of that person in the ordinary course of A's business of carrying out those trading activities; or
 - (c) A has been authorised by resolution of the directors or other governing body of a body corporate to act as its representative at a particular meeting of members, or class of members, of a public issuer, and a copy of the resolution is deposited with the public issuer before the meeting; or
 - (d) A is appointed as a proxy to vote at a particular meeting of members, or of a class of members, of the public issuer and the instrument of A's appointment is deposited with the public issuer before the meeting; or
 - (e) A is a bare trustee of a trust to which the security is subject; or
@@ -525,6 +544,7 @@ For the purposes of this Act, unless the context otherwise requires, **material 
 - Section 6: substituted, on 29 February 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsection (1) was amended, as from 1 December 2002, by section [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by inserting the words “or other security” after the words “voting security” in the first place where they occur.
 - Subsection (1) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “subpart 3 of Part 2” for the words “Part 2 of this Act”.
+- Section 6(1)(b): amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Subsection (1)(b)(i) was substituted, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
 - Subsection (1)(f) was amended, as from 1 December 2002, by section [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by omitting the word “voting”.
 
@@ -1382,11 +1402,12 @@ A public issuer must notify information in accordance with the continuous disclo
 
 #### 19D What are continuous disclosure provisions
 
-For the purposes of this Act, **continuous disclosure provisions** means provisions that require a public issuer that is a party to a listing agreement with a registered exchange to notify information about events or matters as they arise for the purpose of that information being made available to participants in the registered exchange's market.
+For the purposes of this Act, **continuous disclosure provisions** means provisions that require a public issuer that is a party to a listing agreement with a registered exchange to notify information about events or matters as they arise for the purpose of that information being made available to participants in the registered exchange's securities market.
 
 <details><summary>Amendment history</summary>
 
 - Subpart 1 (comprising sections 19A to 19S) was inserted, as from 1 December 2002, by section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 19D: amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -2363,12 +2384,14 @@ Every person who knows or ought to know information that the person is required 
 
 A registered exchange must—
 
-- (a) notify each disclosure given to it under this subpart to the registered exchange's market as soon as practicable after receiving it; and
-- (b) publish that disclosure on its website soon after notifying it to the registered exchange's market.
+- (a) notify each disclosure given to it under this subpart to the registered exchange's securities market as soon as practicable after receiving it; and
+- (b) publish that disclosure on its website soon after notifying it to the registered exchange's securities market.
 
 <details><summary>Amendment history</summary>
 
 - Section 35G: inserted, on 29 February 2008, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 35G(a): amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 35G(b): amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -2429,11 +2452,12 @@ No public issuer is liable for any false or misleading information published und
 
 <a id="DLM141325"></a>
 
-## Part 2B Securities exchanges
+## Part 2B Registered exchanges
 
 <details><summary>Amendment history</summary>
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Part 2B heading: substituted, on 24 November 2009, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -2537,9 +2561,9 @@ No public issuer is liable for any false or misleading information published und
 
 <a id="DLM141338"></a>
 
-#### 36E Power to exempt securities markets from this Part
+#### 36E Power to exempt securities markets and futures markets from this Part
 
-(1) The Minister may, by notice in the *Gazette*, exempt a securities market, or class of securities markets, from any provision or provisions of this Part.
+(1) The Minister may, by notice in the *Gazette*, exempt a securities market, class of securities markets, futures market, or class of futures markets from any provision or provisions of this Part.
 
 (2) The exemption may be on any terms or conditions that the Minister thinks fit.
 
@@ -2554,6 +2578,8 @@ No public issuer is liable for any false or misleading information published und
 <details><summary>Amendment history</summary>
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36E heading: amended, on 24 November 2009, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 36E(1): substituted, on 24 November 2009, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -2563,21 +2589,26 @@ No public issuer is liable for any false or misleading information published und
 
 #### 36F Registration of exchanges
 
-(1) Any body corporate may apply to become a registered exchange by delivering to the chief executive—
+(1) A body corporate may apply to become a registered exchange—
+
+- (a) in respect of 1 or more securities markets; or
+- (b) in respect of 1 or more securities markets and 1 or more futures markets; or
+- (c) in respect of 1 or more futures markets, provided that the body corporate is already a registered exchange in respect of 1 or more securities markets.
+
+(2) A body corporate may apply to become a registered exchange by delivering to the chief executive—
 
 - (a) an application for registration in the form, and containing the information, required by the chief executive; and
-- (b) a copy of the proposed conduct rules for securities markets to be operated by the body corporate; and
+- (b) a copy of the proposed conduct rules for the securities markets, securities markets and futures markets, or futures markets to which the application applies; and
 - (c) any fees required by regulations made under [section 49D](#DLM142025) and evidence of payment to the Commission of the fees, charges, or costs required to be paid to it by those regulations.
 
-(2) The chief executive must register the body corporate as a registered exchange, by entering the name of the body corporate in a register, after—
+(3) The chief executive must register the body corporate as a registered exchange in respect of the securities markets, securities markets and futures markets, or futures markets to which the application applies, by entering the name of the body corporate in a register, after—
 
-- (a) receipt of the documents and fees referred to in subsection [(1)](#DLM141341); and
-- (b) approval of the proposed conduct rules under section [36O](#DLM141364).
+- (a) receipt of the documents and fees referred to in subsection (2); and
+- (b) approval of the proposed conduct rules under [section 36O](#DLM141364).
 
 <details><summary>Amendment history</summary>
 
-- Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
-- Section 36F(1)(c): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 36F: substituted, on 24 November 2009, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -2585,9 +2616,9 @@ No public issuer is liable for any false or misleading information published und
 
 <a id="DLM141344"></a>
 
-#### 36G Registered exchange must operate securities markets with conduct rules that include required matters and have effect
+#### 36G Registered exchange must operate securities and futures markets in accordance with conduct rules that include required matters and have effect
 
-(1) A registered exchange must operate each of its securities markets in accordance with conduct rules for that market that—
+(1) A registered exchange must operate each of its securities markets and, if registered in respect of futures markets, each of its futures markets in accordance with conduct rules for that market that—
 
 - (a) include the required matters set out in section [36H](#DLM141346); and
 - (b) have effect under section [36I](#DLM141350).
@@ -2597,6 +2628,8 @@ No public issuer is liable for any false or misleading information published und
 <details><summary>Amendment history</summary>
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36G heading: amended, on 24 November 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 36G(1): amended, on 24 November 2009, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 36G(2): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 </details>
@@ -2605,7 +2638,7 @@ No public issuer is liable for any false or misleading information published und
 
 #### 36H Required matters for conduct rules
 
-Conduct rules for a securities market must—
+(1) Conduct rules for a securities market must—
 
 - (a) include rules (**listing rules**) that—
   - (i) require each person whose securities are listed on that market to be a party to a listing agreement with the registered exchange; and
@@ -2615,9 +2648,15 @@ Conduct rules for a securities market must—
   - (i) business on that market; and
   - (ii) persons authorised to undertake trading activities on that market.
 
+(2) Conduct rules for a futures market must include rules (**business rules**) that govern the conduct of—
+
+- (a) business on that market; and
+- (b) persons authorised to undertake trading activities on that market.
+
 <details><summary>Amendment history</summary>
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36H(2): added, on 24 November 2009, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -2648,9 +2687,12 @@ A conduct rule, or part of a conduct rule, has no effect in contract or for the 
 
 (2) A **change**, in relation to a conduct rule for the purposes of this subpart, includes an amendment to, and a revocation or cancellation of, the conduct rule.
 
+(3) However, subsection (1) does not apply in respect of conduct rules for a futures market unless the registered exchange is registered in respect of both securities markets and futures markets under [section 36F](#DLM141341).
+
 <details><summary>Amendment history</summary>
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36J(3): added, on 24 November 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -2710,15 +2752,15 @@ A conduct rule, or part of a conduct rule, has no effect in contract or for the 
 
 (1) The approval process in section [36O](#DLM141364) applies to a proposed new conduct rule or change if—
 
-- (a) the Minister is satisfied that the proposal relates to a securities market that is not operated by the registered exchange under its existing conduct rules (a **new securities market**); and
+- (a) the Minister is satisfied that the proposal relates to a securities market or futures market that is not operated by the registered exchange under its existing conduct rules (a **new market**); and
 - (b) the Minister is satisfied it is in the public interest to apply the approval process; and
 - (c) the Minister applies the approval process by written notice to the registered exchange within 15 working days after receipt of the proposed conduct rule or change under section [36J](#DLM141352).
 
 (2) Before applying the approval process, the Minister must have regard to—
 
-- (a) the integrity and effectiveness of securities markets in New Zealand; and
-- (b) the confidence of investors in securities markets in New Zealand; and
-- (c) the extent of the difference between existing securities markets operated by the registered exchange and the new securities market; and
+- (a) the integrity and effectiveness of securities markets, futures markets, or both (as the case may be) in New Zealand; and
+- (b) the confidence of investors in securities markets, futures markets, or both (as the case may be) in New Zealand; and
+- (c) the extent of the difference between existing markets operated by the registered exchange and the new market; and
 - (d) the extent of the difference between the existing conduct rules and the proposed new conduct rules or changes.
 
 (3) In determining whether or not to apply the approval process, the Minister must seek the advice of the Commission.
@@ -2728,6 +2770,8 @@ A conduct rule, or part of a conduct rule, has no effect in contract or for the 
 <details><summary>Amendment history</summary>
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36N(1)(a): substituted, on 24 November 2009, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 36N(2): substituted, on 24 November 2009, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -2752,15 +2796,17 @@ A conduct rule, or part of a conduct rule, has no effect in contract or for the 
 
 <a id="DLM141366"></a>
 
-#### 36P Registered exchange must not operate new securities market if proposed conduct rules or changes not approved
+#### 36P Registered exchange must not operate new market if proposed conduct rules or changes not approved
 
-(1) A registered exchange must not operate a securities market described in a notice given under section [36N](#DLM141361) unless the proposed conduct rules or changes to which that notice relates are approved under section [36O](#DLM141364).
+(1) A registered exchange must not operate a securities market or futures market described in a notice given under [section 36N](#DLM141361) unless the proposed conduct rules or changes to which that notice relates are approved under [section 36O](#DLM141364).
 
 (2) A registered exchange that acts in contravention of subsection [(1)](#DLM141366) commits an offence (*see* [section 43B](#DLM141873) for the maximum penalty of a $10,000 fine per day).
 
 <details><summary>Amendment history</summary>
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36P heading: amended, on 24 November 2009, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 36P(1): amended, on 24 November 2009, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 36P(2): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 </details>
@@ -2769,13 +2815,14 @@ A conduct rule, or part of a conduct rule, has no effect in contract or for the 
 
 #### 36Q Conduct rules must be available for public inspection
 
-(1) A registered exchange that operates a securities market must ensure that a copy of the conduct rules for that market are available for public inspection, free of charge and during normal office hours, at the office of that registered exchange.
+(1) A registered exchange that operates a securities market or futures market must ensure that a copy of the conduct rules for that market are available for public inspection, free of charge and during normal office hours, at the office of that registered exchange.
 
 (2) A registered exchange that fails to comply with subsection [(1)](#DLM141368) commits an offence (*see* [section 43B](#DLM141873) for the maximum penalty of a $5,000 fine).
 
 <details><summary>Amendment history</summary>
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36Q(1): amended, on 24 November 2009, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 36Q(2): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 </details>
@@ -3077,11 +3124,12 @@ The registered exchange must give the notice under section [36ZD](#DLM141703) im
 
 #### 36ZG Registered exchange must give Commission material information given to market participants
 
-If a registered exchange makes material information available to participants, or any class of participants, of a securities market operated by the exchange, the exchange must also give that information to the Commission in accordance with sections [36ZH to 36ZJ](#DLM141712).
+If a registered exchange makes material information available to participants, or any class of participants, of a securities market or futures market operated by the exchange, the exchange must also give that information to the Commission in accordance with sections [36ZH to 36ZJ](#DLM141712).
 
 <details><summary>Amendment history</summary>
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36ZG: amended, on 24 November 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -3214,7 +3262,9 @@ If the registered exchange thinks it necessary or desirable in the public intere
 
 (2) The Commission may, for up to 21 days,—
 
-- (a) direct a registered exchange to suspend trading of the securities, or a class of securities, of 1 or more public issuers; or
+- (a) direct a registered exchange to suspend trading of either or both of the following:
+  - (i) the securities, or a class of securities, of 1 or more public issuers:
+  - (ii) 1 or more futures contracts, or a class of futures contracts, traded on a futures market operated by the registered exchange; or
 - (b) give the registered exchange any other direction in relation to that trading.
 
 (3) For the avoidance of doubt, the Commission may not use its power to direct the registered exchange to amend the conduct rules or direct the registered exchange on the making of a determination on the conduct rules.
@@ -3224,6 +3274,7 @@ If the registered exchange thinks it necessary or desirable in the public intere
 <details><summary>Amendment history</summary>
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36ZO(2)(a): substituted, on 24 November 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 36ZO(4): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 </details>
@@ -3257,12 +3308,15 @@ If the registered exchange thinks it necessary or desirable in the public intere
 
 A direction may also be given under section [36ZO](#DLM141730) in accordance with sections [36ZR to 36ZT](#DLM141737) if the Commission is satisfied that—
 
-- (a) the direction is necessary in the public interest to protect people trading the securities, or the class of securities, of 1 or more public issuers; but
+- (a) the direction is necessary in the public interest to protect people trading in either or both of the following:
+  - (i) the securities, or a class of securities, of 1 or more public issuers:
+  - (ii) 1 or more futures contracts, or a class of futures contracts, traded on a futures market operated by the registered exchange; but
 - (b) it is not a matter to which the purpose of subpart [1](#DLM140472) of Part 2 is relevant.
 
 <details><summary>Amendment history</summary>
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36ZQ(a): substituted, on 24 November 2009, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -3270,16 +3324,17 @@ A direction may also be given under section [36ZO](#DLM141730) in accordance wit
 
 #### 36ZR Notice, opportunity for exchange to act, and submissions before Commission gives directions
 
-(1) A direction may be given under section [36ZO](#DLM141730) only if—
+(1) A direction may be given under [section 36ZO](#DLM141730) only if—
 
-- (a) the Commission has given written notice to the registered exchange and public issuer or issuers concerned of—
-  - (i) its opinion that the requirements of section [36ZP](#DLM141732) or section [36ZQ](#DLM141735) are satisfied; and
+- (a) the Commission has given written notice to the registered exchange, and in the case of a direction to suspend the trading of securities or a class of securities, the public issuer or issuers concerned, of—
+  - (i) its opinion that the requirements of [section 36ZP](#DLM141732) or [36ZQ](#DLM141735) are satisfied; and
   - (ii) the proposed terms of the direction; and
   - (iii) the reasons for its opinion; and
 - (b) after receiving the Commission's notice, the registered exchange does not take, within the reasonable period stated in the notice,—
-  - (i) in the case of a proposed direction to suspend trading of the securities, action to prevent that trading; or
-  - (ii) in any other case, any other action that, in the Commission's view, is adequate to address the situation raised in the advice; and
-- (c) the Commission has had regard to any written submissions made to it by the registered exchange and public issuer or issuers concerned within that notice period; and
+  - (i) in the case of a proposed direction to suspend the trading of securities or a class of securities, action to prevent that trading; or
+  - (ii) in the case of a proposed direction to suspend the trading of futures contracts, or a class of futures contracts, action to prevent that trading; or
+  - (iii) in any other case, any other action that, in the Commission's view, is adequate to assess the situation raised in the notice; and
+- (c) the Commission has had regard to any written submissions made to it by the registered exchange, and in the case of a direction to suspend the trading of securities or a class of securities, the public issuer or issuers concerned, within that notice period; and
 - (d) the Commission still considers that it is appropriate to give the direction to the registered exchange.
 
 (2) A **reasonable period** in subsection [(1)(b)](#DLM141737) is, in the case of a continuous disclosure direction, 2 trading days (or any longer time the Commission wishes to allow) and, in the case of any other direction, any longer time that is reasonable in the circumstances.
@@ -3287,6 +3342,7 @@ A direction may also be given under section [36ZO](#DLM141730) in accordance wit
 <details><summary>Amendment history</summary>
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36ZR(1): substituted, on 24 November 2009, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -3311,7 +3367,7 @@ If the Commission thinks it necessary or desirable in the public interest for a 
 
 If a direction is given under section [36ZO](#DLM141730), the Commission—
 
-- (a) must, as soon as reasonably practicable, give written notice to the registered exchange and public issuer or issuers concerned of—
+- (a) must, as soon as reasonably practicable, give written notice to the registered exchange, and in the case of a direction to suspend the trading of securities or a class of securities, the public issuer or issuers concerned, of—
   - (i) its opinion that the requirements of section [36ZP](#DLM141732) or section [36ZQ](#DLM141735) are satisfied; and
   - (ii) the terms of the direction; and
   - (iii) the reasons for its opinion; and
@@ -3321,6 +3377,7 @@ If a direction is given under section [36ZO](#DLM141730), the Commission—
 <details><summary>Amendment history</summary>
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36ZT(a): amended, on 24 November 2009, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -3425,24 +3482,31 @@ If a direction is given under section [36ZO](#DLM141730), the Commission—
 **authorised futures exchange** means—
 
 - (a) a body corporate that is declared by the Commission to be an authorised futures exchange for the purposes of this Part:
+- (ab) a body corporate that is a registered exchange in respect of securities markets and futures markets whose conduct rules for futures markets have effect under [section 36I](#DLM141350):
 - (b) a subsidiary of an authorised futures exchange if the subsidiary conducts a market or exchange in New Zealand for trading in futures contracts.
+- (c) a subsidiary of a body corporate that is registered in respect of futures markets if the subsidiary's conduct rules for futures markets have effect under section 36I:
 
-<details><summary>Amendment history</summary>
+**commodity** means any type of goods; and includes foreign currency, a financial instrument, and emissions units
 
-- Authorised futures exchange: this definition was substituted, as from 1 December 2002, by section [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
-
-</details>
-
-**Commodity** means any type of goods; and includes foreign currency and a financial instrument
-
-**Dispose of**, in relation to a futures contract, includes—
+**dispose of**, in relation to a futures contract, includes—
 
 - (a) In the case of a futures contract described in paragraph (d) of the definition of that term, assign and exercise:
 - (b) In the case of any other futures contract, discharge obligations under;—
 
 and **disposes** and **disposition** have corresponding meanings
 
-**Futures contract** means—
+**emissions units** means—
+
+- (a) units as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002; and
+- (b) personal property that—
+  - (i) is created by, or in accordance with, any enactment (whether of New Zealand, another country, or any jurisdiction of any country), rule of law, contractual provision, or international treaty or protocol as—
+    - (A) one of a fixed number of units issued by reference to a specified amount of greenhouse gas; or
+    - (B) evidence of a specified amount of reductions, removals, avoidance, storage, sequestration, or any other form of mitigation of greenhouse gas emissions; and
+  - (ii) can be surrendered, retired, cancelled, or otherwise used to—
+    - (A) offset greenhouse gas emissions under, or otherwise comply with, any enactment (whether of New Zealand, another country, or any jurisdiction of any country), rule of law, contractual provision, or international treaty or protocol; or
+    - (B) enable a person who surrenders, retires, cancels, or otherwise uses it to claim an environmental benefit
+
+**futures contract** means—
 
 - (a) An agreement under which one party agrees to deliver to another party at a specified future time a specified commodity or a quantity of a specified commodity at a price which is fixed when the agreement is made but under which it is contemplated or understood that the obligations of the parties may be satisfied by means other than actual delivery:
 - (b) An agreement under which each party has either—
@@ -3458,8 +3522,10 @@ and **disposes** and **disposition** have corresponding meanings
   depending on whether at a future date the value or level of a specified index calculated in a manner specified by, or in accordance with, the agreement is greater or less than the value or level agreed upon by the parties when the agreement was made:
 
 - (d) An option or right to assume, at a specified price or value, or within a specified period, or by a specified date, rights and obligations under an agreement of a kind described in a preceding paragraph:
-- (e) An agreement, option or right which is declared by the Commission, in accordance with this section, to be an agreement, option or right to which this Part of this Act applies:
-- (f) An agreement, option or right which is of a class of agreements, options or rights declared by the Commission, in accordance with this section, to be a class to which this Part of this Act applies:
+- (e) An agreement, option or right which is declared by the Commission, in accordance with this section, to be an agreement, option or right to which this Act or any Part of this Act applies:
+- (f) An agreement, option or right which is of a class of agreements, options or rights declared by the Commission, in accordance with this section, to be a class to which this Act or any Part of this Act applies:
+
+**greenhouse gas** has the meaning set out in [section 31](../2002/40-climate-change-response-act-2002.md#DLM159573) of the Climate Change Response Act 2002
 
 **Registered bank** has the same meaning as in section [2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
 
@@ -3469,7 +3535,7 @@ and **disposes** and **disposition** have corresponding meanings
 
 </details>
 
-(2) For the purposes of this Part of this Act, none of the following agreements or contracts is a futures contract:
+(2) For the purposes of this Act, none of the following agreements or contracts is a futures contract:
 
 - (a) A currency swap agreement to which a registered bank is a party:
 - (b) An interest rate swap agreement to which a registered bank is a party:
@@ -3501,8 +3567,8 @@ and **disposes** and **disposition** have corresponding meanings
 
 (7) The Commission may, by notice in the *Gazette*, declare—
 
-- (a) An agreement, option, or right to be an agreement, option, or right to which this Part of this Act applies:
-- (b) A class of agreements, options, or rights to be a class of agreements, options, or rights to which this Part of this Act applies.
+- (a) An agreement, option, or right to be an agreement, option, or right to which this Act applies:
+- (b) A class of agreements, options, or rights to be a class of agreements, options, or rights to which this Act applies.
 
 (8) The Commission may, on the terms and conditions (if any) that it thinks fit, by notice in the *Gazette*, declare a body corporate that conducts, or proposes to conduct, a market or exchange in New Zealand for trading in futures contracts to be an authorised futures exchange for the purposes of this Part of this Act.
 
@@ -3514,7 +3580,18 @@ and **disposes** and **disposition** have corresponding meanings
 
 <details><summary>Amendment history</summary>
 
+- Authorised futures exchange: this definition was substituted, as from 1 December 2002, by section [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 37(1) **authorised futures exchange** paragraph (ab): inserted, on 24 November 2009, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(1) **authorised futures exchange** paragraph (c): added, on 24 November 2009, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(1) **commodity**: amended, on 24 November 2009, by [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(1) **emissions units**: inserted, on 24 November 2009, by [section 19(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(1) **futures contract** paragraph (e): amended, on 24 November 2009, by [section 19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(1) **futures contract** paragraph (f): amended, on 24 November 2009, by [section 19(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(1) **greenhouse gas**: inserted, on 24 November 2009, by [section 19(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(2): amended, on 24 November 2009, by [section 19(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Subsection (2) was amended, as from 3 June 1998, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/59-securities-amendment-act-1998.md) Securities Amendment Act 1998 (1998 No 59) by omitting the words “an authorised dealer in foreign exchange or” wherever they occur.
+- Section 37(7)(a): amended, on 24 November 2009, by [section 19(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 37(7)(b): amended, on 24 November 2009, by [section 19(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Subsection (8) was amended, as from 1 December 2002, by section [21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by inserting the words “, on the terms and conditions (if any) that it thinks fit” after the word “may”.
 - Subsection (8A) was inserted, as from 1 December 2002, by section [21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
 - Subsection (10) was inserted, as from 3 June 1998, by section [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/59-securities-amendment-act-1998.md) Securities Amendment Act 1998 (1998 No 59).
@@ -3620,9 +3697,14 @@ and **disposes** and **disposition** have corresponding meanings
 
 #### 38 Dealers in futures contracts to be authorised
 
-(1) No person shall carry on the business of dealing in futures contracts unless that person is, or is a member of a class of persons that is, authorised by the Commission by notice in the *Gazette* to carry on the business of dealing in futures contracts.
+(1) No person may carry on the business of dealing in futures contracts unless that person—
 
-(2) For the purposes of subsection [(1)](#DLM141794) of this section, any authorisation may be for—
+- (a) is, or is a member of a class of persons that is, authorised by the Commission by notice in the *Gazette* to carry on the business of dealing in futures contracts; or
+- (b) has been approved by an authorised futures exchange under its rules to carry on the business of dealing in futures contracts in accordance with the rules of that exchange.
+
+(1A) However, a person who receives approval under subsection (1)(b) may carry on the business of dealing in futures contracts only if that dealing is subject to the regulation and oversight of the authorised futures exchange that approved the person.
+
+(2) For the purposes of subsection (1)(a) of this section, any authorisation may be for—
 
 - (a) Specified futures contracts:
 - (b) A specified class or specified classes of futures contracts:
@@ -3633,13 +3715,19 @@ and **disposes** and **disposition** have corresponding meanings
 
   and may be on such terms and conditions as the Commission thinks fit.
 
-(3) The Commission may, by notice in the *Gazette*, vary or revoke, in whole or in part, any authorisation given under this section.
+(3) The Commission may, by notice in the *Gazette*, vary or revoke, in whole or in part, any authorisation given under subsection (1)(a).
+
+(4) For the purposes of subsection (1)(b), **rules**, in relation to an authorised futures exchange within the meaning of paragraph (ab) of the definition of authorised futures exchange in [section 37(1)](#DLM141755), means conduct rules.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 2 September 1996, by section 3(1) Sharebrokers Amendment Act 1996 (1996 No 144).
+- Section 38(1): substituted, on 24 November 2009, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 38(1A): inserted, on 24 November 2009, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 38(2): amended, on 24 November 2009, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Subsection (2) was amended, as from 2 September 1996, by section 3(2) Sharebrokers Amendment Act 1996 (1996 No 144) by omitting the words “paragraph (b) of”.
 - Subsection (3) was inserted, as from 3 June 1998, by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/59-securities-amendment-act-1998.md) Securities Amendment Act 1998 (1998 No 59).
+- Section 38(3): amended, on 24 November 2009, by [section 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 38(4): added, on 24 November 2009, by [section 20(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -5046,14 +5134,14 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 #### 43B Penalties for failing to comply with Part 2B
 
-(1) A person who commits an offence against [section 36ZX](#DLM141752) (offence for failing to comply with monitoring of securities exchange provisions) is liable on summary conviction to a fine not exceeding $30,000.
+(1) A person who commits an offence against [section 36ZX](#DLM141752) (offence for failing to comply with monitoring of registered exchange provisions) is liable on summary conviction to a fine not exceeding $30,000.
 
 (2) A person who commits an offence against any of the following sections is liable on summary conviction to a fine not exceeding $10,000 for every day or part of a day during which the contravention occurs:
 
 - (a) [section 36A(1)](#DLM141330) (no holding out as securities exchange unless registered):
 - (b) [section 36B(1)](#DLM141332) (no operation of securities markets unless registered (if restriction applies)):
-- (c) [section 36G(1)](#DLM141344) (registered exchange must operate securities markets with conduct rules that include required matters and have effect):
-- (d) [section 36P(1)](#DLM141366) (registered exchange must not operate new securities market if proposed conduct rules or changes not approved):
+- (c) [section 36G(1)](#DLM141344) (registered exchange must operate securities and futures markets in accordance with conduct rules that include required matters and have effect):
+- (d) [section 36P(1)](#DLM141366) (registered exchange must not operate new market if proposed conduct rules or changes not approved):
 - (e) [section 36Z](#DLM141392) (offence for breach of terms or conditions of authorisation).
 
 (3) A person who commits an offence against [section 36Q(1)](#DLM141368) (conduct rules must be available for public inspection) is liable on summary conviction to a fine not exceeding $5,000.
@@ -5063,6 +5151,9 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 <details><summary>Amendment history</summary>
 
 - Section 43B: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43B(1): amended, on 24 November 2009, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 43B(2)(c): amended, on 24 November 2009, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 43B(2)(d): amended, on 24 November 2009, by [section 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -5776,8 +5867,8 @@ A registered exchange, or an officer or employee of a registered exchange, is no
 (2) Those regulations may—
 
 - (a) declare that [section 19C](#DLM140480) applies to a registered exchange:
-- (b) contain requirements for the purpose of requiring public issuers that are parties to listing agreements with that exchange to notify information about events or matters as they arise (being material information that is not generally available to the market) for the purpose of that information being made available to participants in the registered exchange's market:
-- (c) determine the form in which, how, and when that information must be made available to participants in the registered exchange's market, or provide who may determine any of these matters:
+- (b) contain requirements for the purpose of requiring public issuers that are parties to listing agreements with that exchange to notify information about events or matters as they arise (being material information that is not generally available to the market) for the purpose of that information being made available to participants in the registered exchange's securities market:
+- (c) determine the form in which, how, and when that information must be made available to participants in the registered exchange's securities market, or provide who may determine any of these matters:
 - (d) determine the form of, method of, and any additional details required with, the notification of that information, or provide who may determine any of these matters:
 - (e) exempt (on terms and conditions, if any) persons, classes of persons, information, and classes of information from compliance with any provision or provisions of the regulations:
 - (f) provide for a specified person or persons to exempt (on terms and conditions, if any) persons, classes of persons, information, and classes of information from compliance with any provision or provisions of the regulations, and to vary and revoke those exemptions:
@@ -5790,6 +5881,8 @@ A registered exchange, or an officer or employee of a registered exchange, is no
 <details><summary>Amendment history</summary>
 
 - Section 48E: inserted, on 29 February 2008, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 48E(2)(b): amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 48E(2)(c): amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -6087,13 +6180,17 @@ This Act is the Securities Markets Amendment Act 2006.
 
 ### 1 General
 
-This is an eprint of the Securities Markets Act 1988. It incorporates all the amendments to the Securities Markets Act 1988 as at 2 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Markets Act 1988. It incorporates all the amendments to the Act as at 24 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Markets Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) (2009 No 54)
 
 Limited Partnerships Act 2008 (2008 No 1): [section 121(4)](../2008/1-limited-partnerships-act-2008.md#DLM1183103)
 
