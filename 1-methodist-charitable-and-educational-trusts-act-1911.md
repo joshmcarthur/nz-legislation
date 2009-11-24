@@ -9,9 +9,15 @@ assent: "1911-09-21"
 
 # Methodist Charitable and Educational Trusts Act 1911
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [Official version](https://www.legislation.govt.nz/act/local/1911/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [Official version](https://www.legislation.govt.nz/act/local/1911/1/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 November 2009
 
 **Assent:** 21 September 1911
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to incorporate and confer certain Powers on the Trustees of the Three Kings Institution, and to make other Provisions in regard thereto.
 
@@ -306,7 +312,7 @@ The Board shall be competent to take and receive in its corporate name, either b
 - (c) On first mortgage of the interest of the lessee under any lease in perpetuity or lease with the right of perpetual renewal, or any other lease for an unexpired term (including any right of renewal thereof) in excess of 21 years of any land where all conditions of improvement required under the lease have been complied with, and the lease is not liable to forfeiture in respect of default in complying with the aforesaid conditions and the lessee is entitled under such lease to compensation or adequate protection in respect of all improvements on the land which are made by the lessee or in which the lessee has any interest:
 - (d) In contributory first mortgage of land or any interest therein either directly in its own name or through a nominee provided that the total amount secured by any such mortgage shall not exceed two-thirds of the value of the property against which such mortgage is secured as certified by a registered valuer:
 - (e) In Commercial Bills drawn on or accepted or endorsed by any bank registered under the [Reserve Bank of New Zealand Act 1989](../../public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or by any company that is party to a listing agreement with a registered exchange (within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)):
-- (f) In the securities of any company whether incorporated in New Zealand or elsewhere, which are listed on a registered exchange's market (within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)), and which comprise—
+- (f) In the securities of any company whether incorporated in New Zealand or elsewhere, which are listed on a registered exchange's securities market (within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)), and which comprise—
   - (i) Ordinary or preference shares, stock, or debentures (including debenture stock and bonds and whether constituting a charge on assets or not); or
   - (ii) Secured or unsecured notes, whether registered or unregistered, and whether conveying the right of conversion to shares or not;—
 
@@ -338,6 +344,7 @@ The Board shall be competent to take and receive in its corporate name, either b
 - Section 30 was further substituted, as from 14 May 1988, by section 2 Methodist Charitable and Educational Trusts Amendment Act 1988 (1988 No 3(P)).
 - The reference to the Reserve Bank of New Zealand Act 1989, in subsection (1)(e), was substituted, as from 1 February 1990, for a reference to the Reserve Bank of New Zealand Act 1964 pursuant to section [186](../../public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202446) Reserve Bank of New Zealand Act 1989 (1989 No 157).
 - Subsection (1)(e) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “that is party to a listing agreement with a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988)” for the words “listed on the New Zealand Stock Exchange”.
+- Section 30(1)(f): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Subsection (1)(f) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “a registered exchange's market (within the meaning of section 2(1) of the Securities Markets Act 1988)” for the words “the New Zealand Stock Exchange”.
 
 </details>
@@ -460,3 +467,19 @@ Dated this day of \_\_\_\_ , 19 \_\_\_\_ .
 | --- | --- | --- |
 | Signed: | , President | of the Conference of the Methodist Church of Australasia in New Zealand. |
 | Countersigned: | , Secretary |  |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Methodist Charitable and Educational Trusts Act 1911. It incorporates all the amendments to the Act as at 24 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
