@@ -10,9 +10,9 @@ gazetted: "1983-07-07"
 
 # Securities Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/121/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/121/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 24 November 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -437,13 +437,7 @@ but does not include any such policy, or a security referred to in paragraph (b)
 
 </details>
 
-**registered exchange's market** means a securities market operated by a registered exchange.
-
-<details><summary>Amendment history</summary>
-
-- registered exchange's market: this definition was inserted, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
-
-</details>
+**registered exchange's securities market** means a securities market operated by a registered exchange.
 
 **Registered prospectus** means—
 
@@ -623,6 +617,9 @@ and **related body corporate** has a corresponding meaning.
 - Associated persons: paragraph (a) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Regulation 2(1) **call building society share**: revoked, on 1 October 2009, by [regulation 48(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 - Regulation 2(1) **call debt security**: revoked, on 1 October 2009, by [regulation 48(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+- Regulation 2(1) **registered exchange's market**: repealed, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- registered exchange's market: this definition was inserted, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Regulation 2(1) **registered exchange's securities market**: inserted, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Regulation 2(1) **term life insurance policy**: revoked, on 1 October 2009, by [regulation 48(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 - Subclause (6) was inserted, as from 1 October 1997, by regulation [2(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
 
@@ -1092,11 +1089,11 @@ No registered prospectus or advertisement shall refer to securities as mortgage 
 
 <a id="DLM86380"></a>
 
-#### 23 Listing securities on registered exchange's market
+#### 23 Listing securities on registered exchange's securities market
 
 (1) Except as provided in subclauses [(2) to (4)](#DLM86380) of this regulation, no registered prospectus or advertisement shall contain—
 
-- (a) A statement to the effect that permission has been granted for the securities to which the registered prospectus or advertisement relates to be listed on a registered exchange's market; or
+- (a) A statement to the effect that permission has been granted for the securities to which the registered prospectus or advertisement relates to be listed on a registered exchange's securities market; or
 - (b) A statement in any way referring to any such permission, or to any application or intended application for any such permission, or to listing the securities or to any requirements of the registered exchange.
 
 (2) Where, on or before the date of a registered prospectus, or the date of distribution of an advertisement, relating to securities, there has been delivered to the Registrar for registration an acknowledgment by a registered exchange to the effect that all its requirements (other than those relating to the number of holders of the securities) for listing the securities have been met, the registered prospectus or advertisement may include a statement in the following terms:
@@ -1111,7 +1108,9 @@ The securities have been accepted for listing by \[*name of registered exchange*
 
 <details><summary>Amendment history</summary>
 
+- Regulation 23 heading: amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - The heading to regulation 23 was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44), by substituting the words “registered exchange's market” for the words “stock exchange”.
+- Regulation 23(1)(a): amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Subclause (1)(a) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44), by substituting the words “on a registered exchange's market” for the words “by a trading exchange”.
 - Subclause (1)(b) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44), by substituting the words “the registered exchange” for the words “the Stock Exchange Association of New Zealand”.
 - Subclause (2) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44), by substituting the words “a registered exchange” for the words “the Stock Exchange Association of New Zealand” in the first place they occur.
@@ -5094,13 +5093,17 @@ Date of notification in *Gazette*: 13 March 2008.
 
 ### 1 General
 
-This is an eprint of the Securities Regulations 1983. It incorporates all the amendments to the regulations as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Regulations 1983. It incorporates all the amendments to the regulations as at 24 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Markets Amendment Act 2009 (2009 No 54): [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
 
 Securities Regulations 2009 (SR 2009/230): [regulations 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md), [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
 
