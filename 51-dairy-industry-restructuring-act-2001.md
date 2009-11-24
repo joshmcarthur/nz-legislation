@@ -9,19 +9,19 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 24 November 2009
 
 **Assent:** 26 September 2001
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 2
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Agriculture and Forestry.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Parliament of New Zealand enacts as follows:
+This Act is administered by the Ministry of Agriculture and Forestry.
 
 <a id="DLM106754"></a>
 
@@ -39,24 +39,30 @@ This Act is the Dairy Industry Restructuring Act 2001.
 
 (1) The following provisions come into force on the day after the date on which this Act receives the Royal assent:
 
-- (a) Part [1](#DLM106755) (preliminary provisions):
-- (b) subpart [1](#DLM108961) of Part 2 (authorisations under [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622)), except for section [8](../1986/5-commerce-act-1986.md#DLM87970):
-- (c) subpart [2](#DLM108967) of Part 2 (matters relating to New Zealand Dairy Board):
-- (d) sections [157 to 159](#DLM109591) (The New Zealand Dairy Research Institute):
-- (e) section [164](#DLM110108) (validation of issue of certain shares):
-- (f) section [166](#DLM110113) (Board must supply information about export permits).
+- (a) [Part 1](#DLM106755) (preliminary provisions):
+- (b) [subpart 1](#DLM108961) of Part 2 (authorisations under [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622)), except for [section 8](#DLM108963):
+- (c) [subpart 2](#DLM108967) of Part 2 (matters relating to New Zealand Dairy Board):
+- (d) [sections 157 to 159](#DLM109591) (The New Zealand Dairy Research Institute):
+- (e) [section 164](#DLM110108) (validation of issue of certain shares):
+- (f) [section 166](#DLM110113) (Board must supply information about export permits).
 
-(2) Section [160](#DLM110102) (sharemilkers) comes into force on the 21st working day after the date on which this Act receives the Royal assent.
+(2) [Section 160](#DLM110102) (sharemilkers) comes into force on the 21st working day after the date on which this Act receives the Royal assent.
 
 (3) The rest of this Act comes into force on the amalgamation date.
 
 (4) New co-op must publish the amalgamation date in the *Gazette* as soon as practicable after it is known.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(3): 16 October 2001 appointed as amalgamation date, published in *Gazette* 2001, p 3635.
+
+</details>
+
 <a id="DLM106757"></a>
 
 #### 3 Expiry
 
-Section [149](#DLM109561) provides for the expiry of subpart [5](#DLM109144) of Part 2 (regulation of dairy markets and obligations of new co-op).
+[Section 149](#DLM109561) provides for the expiry of [subpart 5](#DLM109144) of Part 2 (regulation of dairy markets and obligations of new co-op).
 
 <a id="DLM106758"></a>
 
@@ -86,41 +92,41 @@ The purpose of this Act is to—
 
 **amalgamation date** means the date on which the new co-op amalgamation becomes effective
 
-**application period** means a period set by new co-op as an application period under section [75](#DLM109152)
+**application period** means a period set by new co-op as an application period under [section 75](#DLM109152)
 
 **approved restructuring day**, in relation to LIC, means 1 June 2002 or any earlier date in the restructuring plan that is approved by the Minister
 
-**associated person** has the meaning given by subsection [(2)](#DLM106759)
+**associated person** has the meaning given by subsection (2)
 
 **Board** means the New Zealand Dairy Board established under the Dairy Board Act 1961; and, on and after the conversion date, means the company into which the Board converts
 
-**Board's constitution** means the constitution of the Board that was adopted on 5 November 1996 (as amended on 2 December 1997)
+**Board’s constitution** means the constitution of the Board that was adopted on 5 November 1996 (as amended on 2 December 1997)
 
 **capital notes** means the notes issued or to be issued by new co-op (or a wholly-owned subsidiary of new co-op) and defined as capital notes in the constitution of new co-op
 
 **chief executive** means the chief executive of the Ministry
 
-**Commission** means the Commerce Commission established by section [8](../1986/5-commerce-act-1986.md#DLM87970) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622)
+**Commission** means the Commerce Commission established by [section 8](../1986/5-commerce-act-1986.md#DLM87970) of the Commerce Act 1986
 
 **competent authority** means the department of State that is for the time being responsible for the administration of the Animal Products Act 1999
 
-**control** has the meaning given by sections [5 to 7](../1993/105-companies-act-1993.md#DLM319999) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
+**control** has the meaning given by [sections 5 to 7](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
-**conversion date** means the date on which the Board converts into a company under section [14](#DLM108972)
+**conversion date** means the date on which the Board converts into a company under [section 14](#DLM108972)
 
 **co-operative share** means a share in new co-op issued, or to be issued,—
 
 - (a) from the new co-op amalgamation; or
 - (b) in relation to the supply of milk to new co-op by new entrants or shareholding farmers
 
-**co-operative share standard** means the share standard referred to in new co-op's constitution that determines the number of shares that a new entrant or shareholding farmer is required to hold
+**co-operative share standard** means the share standard referred to in new co-op’s constitution that determines the number of shares that a new entrant or shareholding farmer is required to hold
 
-**core database** means the part of the database operated by LIC that comprises the following information
+**core database** means the part of the database operated by LIC that comprises the following information:
 
 - (a) information provided to LIC under the [Herd Testing Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) or under the terms and conditions of any licence issued under those regulations:
 - (b) information provided to LIC under any regulations made under this Act
 
-**dairy farmer**, in subpart [5](#DLM109144) of Part 2,—
+**dairy farmer**, in [subpart 5](#DLM109144) of Part 2,—
 
 - (a) means a person who produces milk, or intends to produce milk, in New Zealand from dairy cows as a business; but
 - (b) does not include a sharemilker
@@ -145,7 +151,7 @@ The purpose of this Act is to—
 
 **export** means any shipment in any craft for transportation to a point outside New Zealand
 
-**export licence**, in respect of a designated market, means any of the following
+**export licence**, in respect of a designated market, means any of the following:
 
 - (a) the initial licences of the Board:
 - (b) a licence allocated under [section 25](#DLM108990), [26](#DLM108991), or [29](#DLM108994)
@@ -167,18 +173,18 @@ The purpose of this Act is to—
 - (a) means a processor of milk or milksolids or dairy products who is not an associated person of new co-op; and
 - (b) includes New Zealand Dairy Foods Limited and any associated person of that company other than new co-op
 
-**initial licence** means each licence conferred on the Board by section [24](#DLM108988)
+**initial licence** means each licence conferred on the Board by [section 24](#DLM108988)
 
-**initial period** has the meaning given by section [24](#DLM108988)
+**initial period** has the meaning given by [section 24](#DLM108988)
 
 **insolvency**, in relation to the Board, means—
 
 - (a) the appointment of a receiver in respect of all or substantially all of the property of the Board; or
-- (b) the appointment of a liquidator or interim liquidator under Part [16](../1993/105-companies-act-1993.md#DLM321666) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
-- (c) removal from the register of companies kept pursuant to section [360(1)(a)](../1993/105-companies-act-1993.md#DLM323203) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
-- (d) the appointment of a statutory manager under Part [3](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144941) of the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263)
+- (b) the appointment of a liquidator or interim liquidator under [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993; or
+- (c) removal from the register of companies kept pursuant to [section 360(1)(a)](../1993/105-companies-act-1993.md#DLM323203) of the Companies Act 1993; or
+- (d) the appointment of a statutory manager under [Part 3](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144941) of the Corporations (Investigation and Management) Act 1989
 
-**interconnected body corporate** has the meaning given by section [2(7)](../1986/5-commerce-act-1986.md#DLM87631) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622)
+**interconnected body corporate** has the meaning given by [section 2(7)](../1986/5-commerce-act-1986.md#DLM87631) of the Commerce Act 1986
 
 **interim licence** means, in respect of exports to designated markets in—
 
@@ -191,7 +197,7 @@ The purpose of this Act is to—
 
 **interim period** means the period for which an interim licence is valid
 
-**June price** means the price of a co-operative share determined as at 1 June by new co-op's board under its constitution
+**June price** means the price of a co-operative share determined as at 1 June by new co-op’s board under its constitution
 
 **LIC** means Livestock Improvement Corporation Limited
 
@@ -207,23 +213,23 @@ The purpose of this Act is to—
 
 **new co-op** means the amalgamated company under the new co-op amalgamation; and includes any company resulting from a further amalgamation involving new co-op
 
-**new co-op amalgamation** means the amalgamation that occurs if The New Zealand Co-operative Dairy Company Limited, Kiwi Co-operative Dairies Limited, and Fonterra Co-operative Group Limited amalgamate under Part [13](../1993/105-companies-act-1993.md#DLM321142) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
+**new co-op amalgamation** means the amalgamation that occurs if The New Zealand Co-operative Dairy Company Limited, Kiwi Co-operative Dairies Limited, and Fonterra Co-operative Group Limited amalgamate under [Part 13](../1993/105-companies-act-1993.md#DLM321142) of the Companies Act 1993
 
-**new entrant** means a dairy farmer who is not a shareholding farmer who applies to become a shareholding farmer under section [73](#DLM109150)
+**new entrant** means a dairy farmer who is not a shareholding farmer who applies to become a shareholding farmer under [section 73](#DLM109150)
 
-**panel** means the panel established under regulations made under section [63](#DLM109137)
+**panel** means the panel established under regulations made under [section 63](#DLM109137)
 
-**peak note price** means the price of a peak note set under section [78](#DLM109155)
+**peak note price** means the price of a peak note set under [section 78](#DLM109155)
 
-**peak note standard** means the peak note standard referred to in new co-op's constitution that determines the number of peak notes that a new entrant or shareholding farmer is required to hold
+**peak note standard** means the peak note standard referred to in new co-op’s constitution that determines the number of peak notes that a new entrant or shareholding farmer is required to hold
 
 **peak notes** means the notes issued or to be issued by new co-op and defined as peak notes in the first constitution of new co-op
 
 **person eligible to hold an export licence** means a natural person, unincorporated body, or body corporate who is registered to export under [Part 5](../1999/93-animal-products-act-1999.md#DLM34802) of the Animal Products Act 1999
 
-**price range**, in relation to an application under section [73](#DLM109150) or a notice of withdrawal under section [97](#DLM109182), means the range of prices from 7.5% more than the published price at the time that the application is made or the notice is given to 7.5% less than the published price at that time
+**price range**, in relation to an application under [section 73](#DLM109150) or a notice of withdrawal under [section 97](#DLM109182), means the range of prices from 7.5% more than the published price at the time that the application is made or the notice is given to 7.5% less than the published price at that time
 
-**published price** means the price of a co-operative share set under section [77(1)](#DLM109154) or amended under section [77(2)](#DLM109154) as published by new co-op
+**published price** means the price of a co-operative share set under [section 77(1)](#DLM109154) or amended under section 77(2) as published by new co-op
 
 **qualifying company** has the meaning given by section 2A of the Dairy Board Act 1961
 
@@ -238,15 +244,15 @@ The purpose of this Act is to—
 
 **shareholding farmer** means a dairy farmer who is registered as the holder of co-operative shares
 
-**sharemilker** has the meaning given by section [2](../1937/37-share-milking-agreements-act-1937.md#DLM222504) of the [Sharemilking Agreements Act 1937](../1937/37-share-milking-agreements-act-1937.md#DLM222098)
+**sharemilker** has the meaning given by [section 2](../1937/37-share-milking-agreements-act-1937.md#DLM222504) of the Sharemilking Agreements Act 1937
 
 **supply redemption rights** means the rights issued or to be issued by new co-op and defined as supply redemption rights in the constitution of new co-op
 
-**surrender amount** means the amount payable to a shareholding farmer who reduces or ceases supply under section [97](#DLM109182)
+**surrender amount** means the amount payable to a shareholding farmer who reduces or ceases supply under [section 97](#DLM109182)
 
 **tariff quota** includes trade restrictions with similar effect to a tariff quota
 
-**transacting shareholder** has the meaning given by section [4](../1996/24-co-operative-companies-act-1996.md#DLM376828) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809)
+**transacting shareholder** has the meaning given by [section 4](../1996/24-co-operative-companies-act-1996.md#DLM376828) of the Co-operative Companies Act 1996
 
 **year** means a calendar year ending on 31 December.
 
@@ -267,7 +273,7 @@ The purpose of this Act is to—
 - Section 5(1) **export licence** paragraph (b): substituted, on 15 December 2007, by [section 4(4)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **general export licence**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **holder**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
-- Section 5(1) **initial licence**: amended, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **initial licence**: amended, on 15 December 2007, by [section 4(5)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **interim licence**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **interim period**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **marae**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
@@ -296,47 +302,47 @@ This Act binds the Crown.
 
 #### 7 Authorisations granted
 
-(1) Authorisations under section [67(3)(b)](../1986/5-commerce-act-1986.md#DLM89064) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) are granted for—
+(1) Authorisations under [section 67(3)(b)](../1986/5-commerce-act-1986.md#DLM89064) of the Commerce Act 1986 are granted for—
 
 - (a) the new co-op amalgamation; and
 - (b) the acquisition by new co-op of all the shares in the Board; and
-- (c) the amalgamation of new co-op (or a wholly-owned subsidiary of new co-op) and The Tatua Co-operative Dairy Company Limited under Part [13](../1993/105-companies-act-1993.md#DLM321142) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and
-- (d) the amalgamation of new co-op (or a wholly-owned subsidiary of new co-op) and Westland Co-operative Dairy Co Limited under Part [13](../1993/105-companies-act-1993.md#DLM321142) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+- (c) the amalgamation of new co-op (or a wholly-owned subsidiary of new co-op) and The Tatua Co-operative Dairy Company Limited under [Part 13](../1993/105-companies-act-1993.md#DLM321142) of the Companies Act 1993; and
+- (d) the amalgamation of new co-op (or a wholly-owned subsidiary of new co-op) and Westland Co-operative Dairy Co Limited under [Part 13](../1993/105-companies-act-1993.md#DLM321142) of the Companies Act 1993.
 
-(2) The authorisations under subsection [(1)](#DLM108962) are granted on the date of commencement of this subpart.
+(2) The authorisations under subsection (1) are granted on the date of commencement of this subpart.
 
-(3) The authorisation under subsection [(1)(a)](#DLM108962) expires 20 working days after it is granted.
+(3) The authorisation under subsection (1)(a) expires 20 working days after it is granted.
 
-(4) The authorisation under subsection [(1)(c)](#DLM108962) expires on the date that The Tatua Co-operative Dairy Company Limited transfers or surrenders all its shares in the Board under this Act.
+(4) The authorisation under subsection (1)(c) expires on the date that The Tatua Co-operative Dairy Company Limited transfers or surrenders all its shares in the Board under this Act.
 
-(5) The authorisation under subsection [(1)(d)](#DLM108962) expires on the date that Westland Co-operative Dairy Co Limited transfers or surrenders all its shares in the Board under this Act.
+(5) The authorisation under subsection (1)(d) expires on the date that Westland Co-operative Dairy Co Limited transfers or surrenders all its shares in the Board under this Act.
 
-(6) Sections [91](../1986/5-commerce-act-1986.md#DLM89498) to [97](../1986/5-commerce-act-1986.md#DLM89913) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) do not apply to the authorisations granted under this section.
+(6) [Sections 91 to 97](../1986/5-commerce-act-1986.md#DLM89498) of the Commerce Act 1986 do not apply to the authorisations granted under this section.
 
 <a id="DLM108963"></a>
 
 #### 8 Assets and shares acquired after 15 August 2001
 
-(1) Despite section [7](../1986/5-commerce-act-1986.md#DLM87968), section [47](../1986/5-commerce-act-1986.md#DLM88421) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) applies to an acquisition of assets of a business or shares by any of the persons specified in subsection [(2)](#DLM108963) (or any interconnected body corporate of any of those persons), as if the assets or shares were acquired by new co-op immediately after the new co-op amalgamation, if—
+(1) Despite [section 7](#DLM108962), [section 47](../1986/5-commerce-act-1986.md#DLM88421) of the Commerce Act 1986 applies to an acquisition of assets of a business or shares by any of the persons specified in subsection (2) (or any interconnected body corporate of any of those persons), as if the assets or shares were acquired by new co-op immediately after the new co-op amalgamation, if—
 
 - (a) the acquisition took place during the period commencing on 15 August 2001 and ending on the amalgamation date; and
 - (b) the assets or shares are held by new co-op (or any interconnected body corporate of new co-op) immediately after the amalgamation date.
 
-(2) The persons referred to in subsection [(1)](#DLM108963) are—
+(2) The persons referred to in subsection (1) are—
 
 - (a) The New Zealand Co-operative Dairy Company Limited:
 - (b) Kiwi Co-operative Dairies Limited:
 - (c) Fonterra Co-operative Group Limited:
 - (d) the Board.
 
-(3) Despite section [7](#DLM108962), if the amalgamation referred to in section [7(1)(c)](#DLM108962) takes place, section [47](../1986/5-commerce-act-1986.md#DLM88421) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) applies to an acquisition of assets of a business or shares by The Tatua Co-operative Dairy Company Limited (or any interconnected body corporate of that company), as if the assets or shares were acquired by new co-op immediately after the amalgamation referred to in section [7(1)(c)](#DLM108962), if—
+(3) Despite [section 7](#DLM108962), if the amalgamation referred to in section 7(1)(c) takes place, [section 47](../1986/5-commerce-act-1986.md#DLM88421) of the Commerce Act 1986 applies to an acquisition of assets of a business or shares by The Tatua Co-operative Dairy Company Limited (or any interconnected body corporate of that company), as if the assets or shares were acquired by new co-op immediately after the amalgamation referred to in section 7(1)(c), if—
 
-- (a) the acquisition took place during the period commencing on 15 August 2001 and ending on the date of the amalgamation referred to in section [7(1)(c)](#DLM108962); and
+- (a) the acquisition took place during the period commencing on 15 August 2001 and ending on the date of the amalgamation referred to in [section 7(1)(c)](#DLM108962); and
 - (b) the assets or shares are held by new co-op (or any interconnected body corporate of new co-op) immediately after that date.
 
-(4) Despite section [7](#DLM108962), if the amalgamation referred to in section [7(1)(d)](#DLM108962) takes place, section [47](../1986/5-commerce-act-1986.md#DLM88421) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) applies to an acquisition of assets of a business or shares by Westland Co-operative Dairy Co Limited (or any interconnected body corporate of that company), as if the assets or shares were acquired by new co-op immediately after the amalgamation referred to in section [7(1)(d)](#DLM108962), if—
+(4) Despite [section 7](#DLM108962), if the amalgamation referred to in section 7(1)(d) takes place, [section 47](../1986/5-commerce-act-1986.md#DLM88421) of the Commerce Act 1986 applies to an acquisition of assets of a business or shares by Westland Co-operative Dairy Co Limited (or any interconnected body corporate of that company), as if the assets or shares were acquired by new co-op immediately after the amalgamation referred to in section 7(1)(d), if—
 
-- (a) the acquisition took place during the period commencing on 15 August 2001 and ending on the date of the amalgamation referred to in section [7(1)(d)](#DLM108962); and
+- (a) the acquisition took place during the period commencing on 15 August 2001 and ending on the date of the amalgamation referred to in [section 7(1)(d)](#DLM108962); and
 - (b) the assets or shares are held by new co-op (or any interconnected body corporate of new co-op) immediately after that date.
 
 <a id="DLM108964"></a>
@@ -345,37 +351,37 @@ This Act binds the Crown.
 
 (1) New co-op must unconditionally dispose of all its shares in New Zealand Dairy Foods Limited within 12 months after the date of commencement of this subpart.
 
-(2) The disposal required by subsection [(1)](#DLM108964) must have the effect of passing control of the assets of New Zealand Dairy Foods Limited described in subsection [(3)](#DLM108964) and must not be to an associated person of new co-op.
+(2) The disposal required by subsection (1) must have the effect of passing control of the assets of New Zealand Dairy Foods Limited described in subsection (3) and must not be to an associated person of new co-op.
 
-(3) The assets referred to in subsection [(2)](#DLM108964) are all the assets of New Zealand Dairy Foods Limited as at 1 June 2001, and the assets acquired by that company between 1 June 2001 and the date of an unconditional disposal under subsection [(1)](#DLM108964), excluding assets sold by that company in the ordinary course of its business.
+(3) The assets referred to in subsection (2) are all the assets of New Zealand Dairy Foods Limited as at 1 June 2001, and the assets acquired by that company between 1 June 2001 and the date of an unconditional disposal under subsection (1), excluding assets sold by that company in the ordinary course of its business.
 
 <a id="DLM108965"></a>
 
 #### 10 Nature of obligation
 
-The obligation in section [9](#DLM108964)—
+The obligation in [section 9](#DLM108964)—
 
-- (a) constitutes an undertaking that forms part of the authorisation granted by section [7(1)(a)](#DLM108962); and
-- (b) must be treated and enforced as if it were an undertaking given under section [69A](../1986/5-commerce-act-1986.md#DLM89072) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
+- (a) constitutes an undertaking that forms part of the authorisation granted by [section 7(1)(a)](#DLM108962); and
+- (b) must be treated and enforced as if it were an undertaking given under [section 69A](../1986/5-commerce-act-1986.md#DLM89072) of the Commerce Act 1986.
 
 <a id="DLM108966"></a>
 
-#### 11 New co-op's constitution
+#### 11 New co-op’s constitution
 
-(1) New co-op and its shareholders are authorised to adopt and give effect to clauses that are identical to the clauses set out in Schedule [1](#DLM110118) in the constitution of new co-op.
+(1) New co-op and its shareholders are authorised to adopt and give effect to clauses that are identical to the clauses set out in [Schedule 1](#DLM110118) in the constitution of new co-op.
 
-(2) The authorisation under subsection [(1)](#DLM108966) ceases to apply to a clause set out in Schedule [1](#DLM110118) if new co-op—
+(2) The authorisation under subsection (1) ceases to apply to a clause set out in [Schedule 1](#DLM110118) if new co-op—
 
 - (a) changes that clause; or
 - (b) changes the effect of that clause (for example, by changing any other part of the constitution in a way that alters the meaning or operation of that clause).
 
-(3) The authorisation under subsection [(1)](#DLM108966) must be treated as if it were an authorisation granted by the Commerce Commission under section [58(1)](../1986/5-commerce-act-1986.md#DLM89031), [(2)](../1986/5-commerce-act-1986.md#DLM89031), [(5)](../1986/5-commerce-act-1986.md#DLM89031), and [(6)](../1986/5-commerce-act-1986.md#DLM89031) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
+(3) The authorisation under subsection (1) must be treated as if it were an authorisation granted by the Commerce Commission under [section 58(1), (2), (5), and (6)](../1986/5-commerce-act-1986.md#DLM89031) of the Commerce Act 1986.
 
-(4) Sections [65](../1986/5-commerce-act-1986.md#DLM89056) and [91 to 97](../1986/5-commerce-act-1986.md#DLM89498) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) do not apply to the authorisation under subsection [(1)](#DLM108966).
+(4) [Sections 65](../1986/5-commerce-act-1986.md#DLM89056) and [91 to 97](../1986/5-commerce-act-1986.md#DLM89498) of the Commerce Act 1986 do not apply to the authorisation under subsection (1).
 
-(5) The effect of the authorisation under subsection [(1)](#DLM108966) is the same as that stated in section [58A(1)](../1986/5-commerce-act-1986.md#DLM89033) and [(2)](../1986/5-commerce-act-1986.md#DLM87631) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
+(5) The effect of the authorisation under subsection (1) is the same as that stated in [section 58A(1) and (2)](../1986/5-commerce-act-1986.md#DLM89033) of the Commerce Act 1986.
 
-(6) For the purposes of section [58B(2)](../1986/5-commerce-act-1986.md#DLM89035) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622), the authorisation under subsection [(1)](#DLM108966) applies to a person who becomes a shareholder in new co-op.
+(6) For the purposes of [section 58B(2)](../1986/5-commerce-act-1986.md#DLM89035) of the Commerce Act 1986, the authorisation under subsection (1) applies to a person who becomes a shareholder in new co-op.
 
 <a id="DLM108967"></a>
 
@@ -387,12 +393,12 @@ The obligation in section [9](#DLM108964)—
 
 The purpose of this subpart is, in the event that the new co-op amalgamation takes effect,—
 
-- (a) to facilitate the Board's operation as a subsidiary of new co-op for the period from the amalgamation date to the conversion date; and
+- (a) to facilitate the Board’s operation as a subsidiary of new co-op for the period from the amalgamation date to the conversion date; and
 - (b) to provide for the conversion of the Board into a company 12 months after the commencement of this subpart; and
 - (c) to remove restrictions on exporting New Zealand dairy products; and
-- (d) to enable the Board and 1 or more of The Tatua Co-operative Dairy Company Limited or Westland Co-operative Dairy Co Limited or New Zealands Premier Dairy Cooperative Limited to reach agreement for the buy-out of the exiting company's shares in the Board; and
-- (e) to provide a default procedure for the compulsory buy-out of an exiting company's shares in the Board if the exiting company does not reach agreement with the Board and, in the case of The Tatua Co-operative Dairy Company Limited or Westland Co-operative Dairy Co Limited, if the exiting company does not choose to amalgamate with new co-op; and
-- (f) to provide for miscellaneous provisions relating to a buy-out of an exiting company's shares in the Board.
+- (d) to enable the Board and 1 or more of The Tatua Co-operative Dairy Company Limited or Westland Co-operative Dairy Co Limited or New Zealands Premier Dairy Cooperative Limited to reach agreement for the buy-out of the exiting company’s shares in the Board; and
+- (e) to provide a default procedure for the compulsory buy-out of an exiting company’s shares in the Board if the exiting company does not reach agreement with the Board and, in the case of The Tatua Co-operative Dairy Company Limited or Westland Co-operative Dairy Co Limited, if the exiting company does not choose to amalgamate with new co-op; and
+- (f) to provide for miscellaneous provisions relating to a buy-out of an exiting company’s shares in the Board.
 
 ### Amendments to Dairy Board Act 1961 taking effect on amalgamation date
 
@@ -400,7 +406,7 @@ The purpose of this subpart is, in the event that the new co-op amalgamation tak
 
 #### 13 Amendments to Dairy Board Act 1961
 
-The Dairy Board Act 1961 is amended in the manner shown in Schedule [2](#DLM110177) on the amalgamation date.
+The Dairy Board Act 1961 is amended in the manner shown in [Schedule 2](#DLM110177) on the amalgamation date.
 
 ### Conversion of Board into company after 1 year
 
@@ -412,7 +418,7 @@ The Dairy Board Act 1961 is amended in the manner shown in Schedule [2](#DLM1101
 
 (2) This section applies only if the new co-op amalgamation takes effect.
 
-(3) The provisions contained in Schedule [3](#DLM110515) apply to the conversion of the Board.
+(3) The provisions contained in [Schedule 3](#DLM110515) apply to the conversion of the Board.
 
 ### Exiting company buy-out agreements
 
@@ -425,29 +431,29 @@ The Dairy Board Act 1961 is amended in the manner shown in Schedule [2](#DLM1101
 - (a) transfer the shares it holds in the Board to any qualifying company by agreement with the qualifying company; or
 - (b) surrender those shares by agreement with the Board.
 
-(2) This section does not apply after an exiting company has given a binding notice under clause 12.15 of the Board's constitution.
+(2) This section does not apply after an exiting company has given a binding notice under clause 12.15 of the Board’s constitution.
 
-### Default procedure for buy-out of exiting companies' interests in Board
+### Default procedure for buy-out of exiting companies’ interests in Board
 
 <a id="DLM108976"></a>
 
-#### 16 Default procedure for buy-out of exiting companies' interests in Board
+#### 16 Default procedure for buy-out of exiting companies’ interests in Board
 
-Schedule [4](#DLM110547) applies from the commencement of this subpart.
+[Schedule 4](#DLM110547) applies from the commencement of this subpart.
 
 <a id="DLM108977"></a>
 
 #### 17 Notice to stop default procedure
 
-(1) The Board and an exiting company may give the Minister a notice in writing requesting that the default procedure under Schedule [4](#DLM110547) should stop.
+(1) The Board and an exiting company may give the Minister a notice in writing requesting that the default procedure under [Schedule 4](#DLM110547) should stop.
 
-(2) The Minister must stop the default procedure under Schedule [4](#DLM110547) if he or she receives notices from the Board and every exiting company.
+(2) The Minister must stop the default procedure under [Schedule 4](#DLM110547) if he or she receives notices from the Board and every exiting company.
 
 <a id="DLM108978"></a>
 
 #### 18 Default procedure to stop if new co-op amalgamation does not take effect
 
-The Minister must stop the default procedure under Schedule [4](#DLM110547) if, at the expiry of the 20-working-day period granted under section [7(3)](#DLM108962) for the new co-op amalgamation, the new co-op amalgamation has not taken effect.
+The Minister must stop the default procedure under [Schedule 4](#DLM110547) if, at the expiry of the 20-working-day period granted under [section 7(3)](#DLM108962) for the new co-op amalgamation, the new co-op amalgamation has not taken effect.
 
 ### Miscellaneous provisions relating to exiting company buy-out
 
@@ -481,12 +487,12 @@ Sections 15M and 15N of the Dairy Board Act 1961 apply to shares that are surren
 
 - (a) maximise the economic benefits to New Zealand arising from tariff quotas maintained by foreign governments controlling access to their domestic markets:
 - (b) provide that the New Zealand dairy industry is the recipient of these benefits:
-- (c) safeguard New Zealand's interests in respect of those tariff quotas:
-- (d) ensure that the administrative and other arrangements made are consistent with New Zealand's international obligations.
+- (c) safeguard New Zealand’s interests in respect of those tariff quotas:
+- (d) ensure that the administrative and other arrangements made are consistent with New Zealand’s international obligations.
 
-(2) The Crown owns the rights to secure the economic benefits deriving from the tariff quotas referred to in subsection [(1)](#DLM108984).
+(2) The Crown owns the rights to secure the economic benefits deriving from the tariff quotas referred to in subsection (1).
 
-(3) Those rights in respect of designated markets described in Schedules [5](#DLM110574) and [5A](#DLM1125418) are or will be allocated as provided by this subpart.
+(3) Those rights in respect of designated markets described in [Schedules 5](#DLM110574) and [5A](#DLM1125418) are or will be allocated as provided by this subpart.
 
 (4) This subpart does not prevent the Crown from engaging in international trade negotiations for the purpose of establishing, amending, or terminating tariff quotas.
 
@@ -502,9 +508,9 @@ Sections 15M and 15N of the Dairy Board Act 1961 apply to shares that are surren
 
 #### 22 Overview
 
-(1) Section [23](#DLM108986) restricts exports to designated markets.
+(1) [Section 23](#DLM108986) restricts exports to designated markets.
 
-(2) Sections [24](#DLM108988) and [25](#DLM108990) confer initial export licences on the Board.
+(2) [Sections 24](#DLM108988) and [25](#DLM108990) confer initial export licences on the Board.
 
 (3) [Sections 26 to 42](#DLM108991) contain provisions relating to further export licences, restrictions on dealing with export licences, transferring export licences, enforcement, cost recovery, Ministerial directions on international obligations, and other miscellaneous provisions.
 
@@ -554,7 +560,7 @@ Sections 15M and 15N of the Dairy Board Act 1961 apply to shares that are surren
 
 #### 25 Reduction of licences in respect of designated markets in European Communities during the interim period
 
-(1) The Board holds the interim licences to export to designated markets in the European Communities for the periods and the reduced amounts specified in [subsection (2)](#DLM108990).
+(1) The Board holds the interim licences to export to designated markets in the European Communities for the periods and the reduced amounts specified in subsection (2).
 
 (2) The reductions applying to the interim licences for designated markets in the European Communities must result in each licence being,—
 
@@ -621,7 +627,7 @@ Sections 15M and 15N of the Dairy Board Act 1961 apply to shares that are surren
 - (a) be satisfied that an allocation is appropriate in the circumstances; and
 - (b) have regard to the purpose in [section 21(1)](#DLM108984).
 
-(9) Subsection (1) does not limit the Minister's power under subsection (3) or (5), or the Governor-General's power under subsection (7), to allocate new licences in respect of those rights or quantities to the Board or new co-op.
+(9) Subsection (1) does not limit the Minister’s power under subsection (3) or (5), or the Governor-General’s power under subsection (7), to allocate new licences in respect of those rights or quantities to the Board or new co-op.
 
 <details><summary>Amendment history</summary>
 
@@ -633,7 +639,7 @@ Sections 15M and 15N of the Dairy Board Act 1961 apply to shares that are surren
 
 #### 27 Increases in rights to export to designated markets during initial period
 
-(1) This section applies if, during the initial period, there is an increase in the Crown's rights to secure the economic benefits that are obtained from designated markets that are not allocated in an existing export licence.
+(1) This section applies if, during the initial period, there is an increase in the Crown’s rights to secure the economic benefits that are obtained from designated markets that are not allocated in an existing export licence.
 
 (2) Any such increase vests automatically in the Board as part of the initial licences conferred on the Board under this subpart.
 
@@ -667,7 +673,7 @@ Sections 15M and 15N of the Dairy Board Act 1961 apply to shares that are surren
 
 (1) The Board may not transfer, sub-license, or otherwise dispose of an initial licence in respect of a designated market to any other person.
 
-(2) In order to comply with the restriction on transfer in subsection [(1)](#DLM108993) and for the purposes of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the Board must own any dairy products which it exports to designated markets.
+(2) In order to comply with the restriction on transfer in subsection (1) and for the purposes of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the Board must own any dairy products which it exports to designated markets.
 
 ### Transferring export licences
 
@@ -709,7 +715,7 @@ Sections 15M and 15N of the Dairy Board Act 1961 apply to shares that are surren
 
 (1) All of the initial licences of the Board are revoked in the case of—
 
-- (a) the Board's insolvency:
+- (a) the Board’s insolvency:
 - (b) new co-op ceasing to control the Board.
 
 (2) An initial licence of the Board is revoked if the Board transfers, sub-licenses, or otherwise disposes of any rights conferred by it to another person.
@@ -718,9 +724,9 @@ Sections 15M and 15N of the Dairy Board Act 1961 apply to shares that are surren
 
 (4) The Governor-General may, by Order in Council made on the recommendation of the Minister, allocate new licences in respect of the rights that revert to the Crown under this section.
 
-(5) Before making a recommendation under subsection [(4)](#DLM108994), the Minister must have regard to the purpose in section [21(1)](#DLM108984).
+(5) Before making a recommendation under subsection (4), the Minister must have regard to the purpose in [section 21(1)](#DLM108984).
 
-(6) Subsection [(1)](#DLM108994) does not limit the Governor-General's power under subsection [(4)](#DLM108994) to allocate new licences in respect of those rights to the Board or new co-op.
+(6) Subsection (1) does not limit the Governor-General’s power under subsection (4) to allocate new licences in respect of those rights to the Board or new co-op.
 
 1999 No 97 s 17
 
@@ -743,13 +749,13 @@ Sections 15M and 15N of the Dairy Board Act 1961 apply to shares that are surren
 
 (2) For the markets listed in subsection (1), in any quota year, holders of export licences for trade at the normal tariff may not use those export licences until the quota for the market is filled in that quota year.
 
-(3) A quota is to be treated as filled when the competent authority has issued export certificates to all licence holders for at least 95% of each export licence holder's quantity of export licences.
+(3) A quota is to be treated as filled when the competent authority has issued export certificates to all licence holders for at least 95% of each export licence holder’s quantity of export licences.
 
 (4) The competent authority must publicly notify the industry when a quota is filled in accordance with subsection (3).
 
 (5) When a quota is filled, the competent authority must, as soon as is reasonably practicable,—
 
-- (a) publish a notice in the *Gazette* ; and
+- (a) publish a notice in the *Gazette*; and
 - (b) notify the eligible participants in any manner that the competent authority considers effective and appropriate, including electronically.
 
 (6) An export licence holder may use the export licence for trade at the normal tariff only for the remainder of the quota year in which publication and notification are made in accordance with subsection (5).
@@ -916,6 +922,12 @@ For the purpose of determining and monitoring compliance with the rules set out 
 
 ### Search warrants
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
 <a id="DLM1125401"></a>
 
 #### 29I Issue of search warrant
@@ -928,11 +940,12 @@ For the purpose of determining and monitoring compliance with the rules set out 
 
 (2) The District Court Judge, Community Magistrate, Justice of the Peace, or Registrar may impose any reasonable conditions on the warrant that he or she thinks fit.
 
-(3) A search warrant must be directed to a member of the police by name or to every member of the police or to the chief executive or to a person authorised by the chief executive by name, but, in any of these cases, the warrant may be executed by any member of the police.
+(3) A search warrant must be directed to a constable by name or to every constable or to the chief executive or to a person authorised by the chief executive by name, but, in any of these cases, the warrant may be executed by any constable.
 
 <details><summary>Amendment history</summary>
 
 - Section 29I: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 29I(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -996,18 +1009,20 @@ For the purpose of determining and monitoring compliance with the rules set out 
 
 #### 29L Disposal of property seized under search warrant
 
-[Section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 applies to any property seized by a member of the police under a search warrant and, with any necessary modifications, to property seized under a search warrant by the chief executive, or a person authorised by the chief executive, subject to the following provisions:
+[Section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 applies to any property seized by a constable under a search warrant and, with any necessary modifications, to property seized under a search warrant by the chief executive, or a person authorised by the chief executive, subject to the following provisions:
 
-- (a) where a member of the police seized the item in question, it may be retained by the Commissioner of Police pending the trial of the person for the offence in respect of which the item was seized:
+- (a) where a constable seized the item in question, it may be retained by the Commissioner of Police pending the trial of the person for the offence in respect of which the item was seized:
 - (b) where the chief executive, or a person authorised by the chief executive, seized the item in question, it may be retained by the chief executive pending the trial of the person for the offence in respect of which the item was seized:
 - (c) the item in question must be returned to the person from whom it was seized—
   - (i) if no proceedings are taken in respect of an offence to which the item relates within 6 months after its seizure; or
   - (ii) if proceedings are completed in respect of such an offence and no order of forfeiture is made in respect of the item:
-- (d) if any person is convicted of an offence to which the item relates, the Court may, if it thinks fit, order that the item be forfeited to the Crown or disposed of as the Court directs at the expense of the convicted person, and may order that the person pay any reasonable costs incurred by the Commissioner of Police or the chief executive in retaining the item.
+- (d) if any person is convicted of an offence to which the item relates, the court may, if it thinks fit, order that the item be forfeited to the Crown or disposed of as the court directs at the expense of the convicted person, and may order that the person pay any reasonable costs incurred by the Commissioner of Police or the chief executive in retaining the item.
 
 <details><summary>Amendment history</summary>
 
 - Section 29L: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 29L: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 29L(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1015,11 +1030,11 @@ For the purpose of determining and monitoring compliance with the rules set out 
 
 <a id="DLM108996"></a>
 
-#### 30 [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to apply to prohibited exports
+#### 30 Customs and Excise Act 1996 to apply to prohibited exports
 
-(1) All the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and any regulations made under that Act, that apply to prohibited exports apply to the export of any dairy products in contravention of this Act in all respects as if the export of those dairy products were prohibited under Part [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+(1) All the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and any regulations made under that Act, that apply to prohibited exports apply to the export of any dairy products in contravention of this Act in all respects as if the export of those dairy products were prohibited under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
-(2) The penalty for an offence against section [209(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) is a fine not exceeding $200,000 if the offence is in respect of the export of any dairy products in contravention of this Act.
+(2) The penalty for an offence against [section 209(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 is a fine not exceeding $200,000 if the offence is in respect of the export of any dairy products in contravention of this Act.
 
 1999 No 97 s 27
 
@@ -1027,7 +1042,7 @@ For the purpose of determining and monitoring compliance with the rules set out 
 
 #### 31 Offences
 
-(1) Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $200,000 who exports a dairy product contrary to section [23](#DLM108986).
+(1) Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $200,000 who exports a dairy product contrary to [section 23](#DLM108986).
 
 (2) Every person commits an offence against this Act, and is liable on summary conviction to the following fines, who does not provide the information or document required under [section 29G](#DLM1124196):
 
@@ -1039,7 +1054,7 @@ For the purpose of determining and monitoring compliance with the rules set out 
 - (a) a declaration by a court of competent jurisdiction that the person is not eligible for further allocations of export licences for a period determined by the court; and
 - (b) a fine not exceeding $200,000 or a term of imprisonment not exceeding 3 months, or both.
 
-1999 No 97 s 28; [1996 No 40](../1996/40-ozone-layer-protection-act-1996.md#DLM391468) ss [13](../1996/40-ozone-layer-protection-act-1996.md#DLM391910), [15](../1996/40-ozone-layer-protection-act-1996.md#DLM391912)
+1996 No 40 [ss 13](../1996/40-ozone-layer-protection-act-1996.md#DLM391910), [15](../1996/40-ozone-layer-protection-act-1996.md#DLM391912); 1999 No 97 s 28
 
 <details><summary>Amendment history</summary>
 
@@ -1052,24 +1067,24 @@ For the purpose of determining and monitoring compliance with the rules set out 
 
 #### 32 Strict liability
 
-(1) In any proceedings for an offence under section [31](#DLM108997), it is not necessary for the prosecution to prove that the defendant intended to commit the offence.
+(1) In any proceedings for an offence under [section 31](#DLM108997), it is not necessary for the prosecution to prove that the defendant intended to commit the offence.
 
-(2) This section does not limit section [239(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) if proceedings are taken for an offence under that Act.
+(2) This section does not limit [section 239(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 if proceedings are taken for an offence under that Act.
 
-[1999 No 97](../1996/40-ozone-layer-protection-act-1996.md#DLM391468) s [29](../1996/40-ozone-layer-protection-act-1996.md#DLM391933); [1996 No 88](../1996/88-fisheries-act-1996.md#DLM394191) s [240](../1996/88-fisheries-act-1996.md#DLM398692)
+1996 No 88 [s 240](../1996/88-fisheries-act-1996.md#DLM398692); 1999 No 97 [s 29](../1996/40-ozone-layer-protection-act-1996.md#DLM391933)
 
 <a id="DLM108999"></a>
 
 #### 33 Defence available
 
-(1) It is a defence in any proceedings for an offence under section [31](#DLM108997) if the defendant proves that—
+(1) It is a defence in any proceedings for an offence under [section 31](#DLM108997) if the defendant proves that—
 
 - (a) the contravention was due to an event or cause beyond the control of the defendant, including natural disaster, mechanical failure, or sabotage; and
 - (b) the defendant took reasonable precautions and exercised due diligence to avoid the contravention.
 
-(2) A defendant is not, without leave of the Court, entitled as part of a defence provided by this section to rely on any of the matters specified in subsection [(1)(a)](#DLM108999) unless the defendant has, not later than 7 working days before the date on which the hearing of the proceedings commences, served on the informant a notice in writing identifying the event or cause relied on by the defendant.
+(2) A defendant is not, without leave of the court, entitled as part of a defence provided by this section to rely on any of the matters specified in subsection (1)(a) unless the defendant has, not later than 7 working days before the date on which the hearing of the proceedings commences, served on the informant a notice in writing identifying the event or cause relied on by the defendant.
 
-1999 No 97 s 30; [1996 No 88](../1996/88-fisheries-act-1996.md#DLM394191) s [241](../1996/88-fisheries-act-1996.md#DLM398695)
+1996 No 88 [s 241](../1996/88-fisheries-act-1996.md#DLM398695); 1999 No 97 s 30
 
 <a id="DLM109100"></a>
 
@@ -1078,18 +1093,18 @@ For the purpose of determining and monitoring compliance with the rules set out 
 (1) Any act or omission on behalf of a person other than a body corporate by—
 
 - (a) an agent or employee of that person; or
-- (b) any person at the direction or with the consent or agreement, whether express or implied, of any person referred to in paragraph [(a)](#DLM109100),—
+- (b) any person at the direction or with the consent or agreement, whether express or implied, of any person referred to in paragraph (a),—
 
 is treated, for the purpose of this subpart, also as the act or omission of the first-mentioned person.
 
 (2) Any act or omission on behalf of a body corporate by—
 
 - (a) a director, agent, or employee of that body corporate; or
-- (b) any other person at the direction or with the consent or agreement, whether express or implied, of any person referred to in paragraph [(a)](#DLM109100)—
+- (b) any other person at the direction or with the consent or agreement, whether express or implied, of any person referred to in paragraph (a)—
 
 is treated, for the purpose of this subpart, also as the act or omission of the body corporate.
 
-(3) However, if proceedings are brought under section [31](#DLM108997) in respect of an act or omission under subsection [(1)](#DLM109100) or subsection [(2)](#DLM109100), it is a good defence if the defendant proves,—
+(3) However, if proceedings are brought under [section 31](#DLM108997) in respect of an act or omission under subsection (1) or subsection (2), it is a good defence if the defendant proves,—
 
 - (a) in the case of a natural person (including a partner in a firm), that—
   - (i) he or she did not know nor could reasonably be expected to have known that the offence was to be or was being committed; or
@@ -1102,24 +1117,24 @@ is treated, for the purpose of this subpart, also as the act or omission of the 
 (4) For the purposes of this section,—
 
 - (a) a person may act as an agent of another person or body corporate whether or not the first-mentioned person is employed by the other person or body corporate and whether or not he or she is acting for reward:
-- (b) any agent or employee of a person acting as an agent is treated as also acting as an agent for the other person or body corporate referred to in paragraph [(a)](#DLM109100).
+- (b) any agent or employee of a person acting as an agent is treated as also acting as an agent for the other person or body corporate referred to in paragraph (a).
 
-[1996 No 88](../1996/88-fisheries-act-1996.md#DLM394191) s [245](../1996/88-fisheries-act-1996.md#DLM398805); 1999 No 97 s 31
+1996 No 88 [s 245](../1996/88-fisheries-act-1996.md#DLM398805); 1999 No 97 s 31
 
 <a id="DLM109101"></a>
 
 #### 35 Liability of directors and managers
 
-(1) If a body corporate commits an offence under section [31](#DLM108997), every director, and every person concerned in the management of the body corporate, also commits an offence under that section if it is proved that—
+(1) If a body corporate commits an offence under [section 31](#DLM108997), every director, and every person concerned in the management of the body corporate, also commits an offence under that section if it is proved that—
 
-- (a) the act or omission that constituted the offence took place with the director's or person's authority, permission, or consent; or
+- (a) the act or omission that constituted the offence took place with the director’s or person’s authority, permission, or consent; or
 - (b) the director or person knew or should have known that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
 
-(2) Every person to whom subsection [(1)](#DLM109101) applies is liable on summary conviction to the fine specified in section [31](#DLM108997).
+(2) Every person to whom subsection (1) applies is liable on summary conviction to the fine specified in [section 31](#DLM108997).
 
 (3) A person may be convicted of the offence even though the body corporate has not been charged with that offence or a similar offence.
 
-[1996 No 88](../1996/88-fisheries-act-1996.md#DLM394191) s [246](../1996/88-fisheries-act-1996.md#DLM398808); 1999 No 97 s 31
+1996 No 88 [s 246](../1996/88-fisheries-act-1996.md#DLM398808); 1999 No 97 s 31
 
 <a id="DLM109102"></a>
 
@@ -1127,7 +1142,7 @@ is treated, for the purpose of this subpart, also as the act or omission of the 
 
 A return, record, transaction, form, application, or other information purporting to be completed, kept, or provided by, or on behalf of, any person is, for the purpose of this subpart, treated as having been completed, kept, or provided by that person unless the contrary is proved.
 
-[1996 No 88](../1996/88-fisheries-act-1996.md#DLM394191) s [247](../1996/88-fisheries-act-1996.md#DLM398810); 1999 No 97 s 31
+1996 No 88 [s 247](../1996/88-fisheries-act-1996.md#DLM398810); 1999 No 97 s 31
 
 <a id="DLM109103"></a>
 
@@ -1143,30 +1158,30 @@ The Crown is not liable to any person for—
 
 #### 38 Infringement actionable by licensee
 
-(1) The export of dairy product to a designated market in breach of section [23](#DLM108986) is actionable by the holder of an export licence in respect of the export of that product to that market.
+(1) The export of dairy product to a designated market in breach of [section 23](#DLM108986) is actionable by the holder of an export licence in respect of the export of that product to that market.
 
-(2) No proceedings may be brought under subsection [(1)](#DLM109104) in respect of the export of any dairy product unless the customs administration or other authority responsible for the administration of the tariff quota in the market to which the specific product has been exported has treated, or has determined (whether provisionally or finally) to treat, that specific product as falling within the relevant designated market.
+(2) No proceedings may be brought under subsection (1) in respect of the export of any dairy product unless the Customs administration or other authority responsible for the administration of the tariff quota in the market to which the specific product has been exported has treated, or has determined (whether provisionally or finally) to treat, that specific product as falling within the relevant designated market.
 
-(3) In proceedings under subsection [(1)](#DLM109104), the court may award any relief by way of damages, injunctions, accounts, or otherwise that the court considers appropriate in the circumstances.
+(3) In proceedings under subsection (1), the court may award any relief by way of damages, injunctions, accounts, or otherwise that the court considers appropriate in the circumstances.
 
-(4) In proceedings under subsection [(1)](#DLM109104), the court may give any directions it thinks just in respect of the joinder of any person having concurrent rights of action under subsection [(1)](#DLM109104) in respect of the alleged breach.
+(4) In proceedings under subsection (1), the court may give any directions it thinks just in respect of the joinder of any person having concurrent rights of action under subsection (1) in respect of the alleged breach.
 
-1999 No 97 s 33; [1994 No 143](../1994/143-copyright-act-1994.md#DLM345633) ss [120](../1994/143-copyright-act-1994.md#DLM346287), [124](../1994/143-copyright-act-1994.md#DLM346292); 1962 No 33 s 24(1)
+1962 No 33 s 24(1); 1994 No 143 [ss 120](../1994/143-copyright-act-1994.md#DLM346287), [124](../1994/143-copyright-act-1994.md#DLM346292); 1999 No 97 s 33
 
 <a id="DLM109105"></a>
 
 #### 39 Unjustified proceedings
 
-(1) If a person brings proceedings under section [38](#DLM109104), a court may, on the application of any person against whom the proceedings are brought,—
+(1) If a person brings proceedings under [section 38](#DLM109104), a court may, on the application of any person against whom the proceedings are brought,—
 
 - (a) make a declaration that the bringing of proceedings was unjustified:
 - (b) on making a declaration, make an order for the payment of damages for any loss suffered by the person against whom the proceedings are brought.
 
-(2) A court must not grant relief under this section if the person who brought the proceedings proves that the acts in respect of which proceedings were brought constituted a breach of section [23](#DLM108986).
+(2) A court must not grant relief under this section if the person who brought the proceedings proves that the acts in respect of which proceedings were brought constituted a breach of [section 23](#DLM108986).
 
 (3) Nothing in this section makes a barrister or solicitor of the High Court of New Zealand liable to any proceedings under this section in respect of any act done in his or her professional capacity on behalf of a client.
 
-1999 No 97 s 34; [1994 No 116](../1994/116-layout-designs-act-1994.md#DLM341480) s [40](../1994/116-layout-designs-act-1994.md#DLM342181); [1994 No 143](../1994/143-copyright-act-1994.md#DLM345633) s [130](../1994/143-copyright-act-1994.md#DLM346600)
+1994 No 116 [s 40](../1994/116-layout-designs-act-1994.md#DLM342181); 1994 No 143 [s 130](../1994/143-copyright-act-1994.md#DLM346600); 1999 No 97 s 34
 
 ### Notice of international obligations
 
@@ -1177,7 +1192,7 @@ The Crown is not liable to any person for—
 (1) The Minister of the Crown who (under the authority of any warrant or with the authority of the Prime Minister) is in charge of international trade may at any time give to any exporter to a designated market a written notice specifying—
 
 - (a) a particular international obligation of New Zealand; and
-- (b) an element of the performance of the exporter's functions or the exercise of the exporter's powers to which, in the Minister's opinion, the obligation is relevant.
+- (b) an element of the performance of the exporter’s functions or the exercise of the exporter’s powers to which, in the Minister’s opinion, the obligation is relevant.
 
 (2) The exporter to whom the notice is given is under a legal duty to ensure that its performance or the exercise of the element is consistent with the obligation until the notice is revoked.
 
@@ -1187,11 +1202,11 @@ The Crown is not liable to any person for—
 
 #### 41 Minister may require information
 
-(1) Any holder of an export licence must supply to the Minister any information relating to designated markets that the Minister considers is relevant to the purpose in section [21(1)](#DLM108984) and that the Minister from time to time requests in writing.
+(1) Any holder of an export licence must supply to the Minister any information relating to designated markets that the Minister considers is relevant to the purpose in [section 21(1)](#DLM108984) and that the Minister from time to time requests in writing.
 
-(2) Subsection [(1)](#DLM109109) applies only to information that is in the person's possession or that the person can obtain without unreasonable difficulty or expense.
+(2) Subsection (1) applies only to information that is in the person’s possession or that the person can obtain without unreasonable difficulty or expense.
 
-(3) Every person commits an offence who fails, without reasonable excuse, to comply with a request under subsection [(1)](#DLM109109) and is liable on summary conviction to a fine not exceeding $200,000 and, if the offence is a continuing one, to further fines not exceeding $10,000 for every day or part of a day during which the offence is continued.
+(3) Every person commits an offence who fails, without reasonable excuse, to comply with a request under subsection (1) and is liable on summary conviction to a fine not exceeding $200,000 and, if the offence is a continuing one, to further fines not exceeding $10,000 for every day or part of a day during which the offence is continued.
 
 <a id="DLM109110"></a>
 
@@ -1199,7 +1214,7 @@ The Crown is not liable to any person for—
 
 (1) The chief executive (or any officer of his or her Ministry authorised in that behalf) and the Comptroller of Customs (or any officer of Customs authorised in that behalf) may, for the purpose of the administration of this Act or the Dairy Industry Act 1952 or the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), disclose to each other, on request, information on exporters of dairy products and dairy products exported or proposed to be exported.
 
-(2) Information obtained under subsection [(1)](#DLM109110) must not be disclosed except—
+(2) Information obtained under subsection (1) must not be disclosed except—
 
 - (a) to the persons authorised under that subsection; or
 - (b) for the purpose of any proceedings that have been commenced or that are reasonably in contemplation and that are connected with a matter in relation to which those persons perform their duties.
@@ -1214,11 +1229,11 @@ The Crown is not liable to any person for—
 
 #### 43 Overview
 
-(1) Sections [44 to 61](#DLM109114) describe the procedure by which LIC will be restructured into a co-operative company owned by purchasers of LIC products and services.
+(1) [Sections 44 to 61](#DLM109114) describe the procedure by which LIC will be restructured into a co-operative company owned by purchasers of LIC products and services.
 
 (2) [Sections 62 to 65A](#DLM109136) contain regulation-making powers relating to herd testing, the provision of information to the core database, access to the core database, disclosure of information by LIC, and regulations relating to a dairy industry entity other than LIC.
 
-(3) Sections [66 to 69](#DLM109140) provide for information to be supplied to the chief executive, offences, and deeming herd testing regulations to be made under this Act.
+(3) [Sections 66 to 69](#DLM109140) provide for information to be supplied to the chief executive, offences, and deeming herd testing regulations to be made under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -1244,7 +1259,7 @@ The restructuring plan must—
 
 - (a) contain a share allocation plan for LIC; and
 - (b) contain a constitution for LIC that complies with the requirements of this Act; and
-- (c) be accompanied by the proposed application for registration of LIC under Part [2](../1996/24-co-operative-companies-act-1996.md#DLM376831) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809); and
+- (c) be accompanied by the proposed application for registration of LIC under [Part 2](../1996/24-co-operative-companies-act-1996.md#DLM376831) of the Co-operative Companies Act 1996; and
 - (d) specify a restructuring day.
 
 <a id="DLM109116"></a>
@@ -1261,7 +1276,7 @@ The restructuring plan must—
   - (ii) the amount paid by the purchaser for qualifying products or services purchased from LIC during the year ending 31 May 2000; and
 - (c) specifies clearly the proposed basis of allocation.
 
-(2) LIC must, in the share allocation plan, treat participants in LIC's Sire Proving Scheme and contract mating scheme who acquired qualifying products or services at no cost, or less than full cost, as if they were purchasers who had paid the amount that would have been payable if they were not participants in those schemes.
+(2) LIC must, in the share allocation plan, treat participants in LIC’s Sire Proving Scheme and contract mating scheme who acquired qualifying products or services at no cost, or less than full cost, as if they were purchasers who had paid the amount that would have been payable if they were not participants in those schemes.
 
 <a id="DLM109117"></a>
 
@@ -1278,12 +1293,12 @@ The LIC board must ensure that the constitution in the restructuring plan requir
 - (a) derive an income from farming dairy cows in New Zealand whose milk is supplied for processing in New Zealand (including sharemilkers); and
 - (b) purchase products or services from LIC, as determined by LIC.
 
-(2) The LIC board must ensure that the constitution in the restructuring plan requires a shareholder who is not, or has ceased to be, a transacting shareholder of LIC to surrender all or any of the shareholder's shares in LIC.
+(2) The LIC board must ensure that the constitution in the restructuring plan requires a shareholder who is not, or has ceased to be, a transacting shareholder of LIC to surrender all or any of the shareholder’s shares in LIC.
 
-(3) The provision in the constitution required by subsection [(1)](#DLM109118) does not prevent—
+(3) The provision in the constitution required by subsection (1) does not prevent—
 
-- (a) shareholders continuing to hold shares until surrender, in accordance with the provision in the constitution required by subsection [(2)](#DLM109118); or
-- (b) LIC holding its own shares under section [24](../1996/24-co-operative-companies-act-1996.md#DLM376853) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809) or section [67A](../1993/105-companies-act-1993.md#DLM320401) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+- (a) shareholders continuing to hold shares until surrender, in accordance with the provision in the constitution required by subsection (2); or
+- (b) LIC holding its own shares under [section 24](../1996/24-co-operative-companies-act-1996.md#DLM376853) of the Co-operative Companies Act 1996 or [section 67A](../1993/105-companies-act-1993.md#DLM320401) of the Companies Act 1993.
 
 <a id="DLM109119"></a>
 
@@ -1291,7 +1306,7 @@ The LIC board must ensure that the constitution in the restructuring plan requir
 
 (1) The LIC board must ensure that the constitution in the restructuring plan provides that no person may exercise, or control the exercise of, more than 1% of the maximum number of votes that may be exercised at a meeting of LIC.
 
-(2) The LIC board must ensure that the constitution in the restructuring plan provides that the following are included in the calculation of a person's number of votes:
+(2) The LIC board must ensure that the constitution in the restructuring plan provides that the following are included in the calculation of a person’s number of votes:
 
 - (a) the number of votes that an associated person of the person may exercise or control the exercise of; and
 - (b) the number of votes that a person may exercise or control the exercise of by reason of being appointed as a proxy.
@@ -1300,29 +1315,29 @@ The LIC board must ensure that the constitution in the restructuring plan requir
 
 #### 50 Constitution must provide for postal voting
 
-The LIC board must ensure that the constitution in the restructuring plan provides for postal voting in accordance with clause [7](../1993/105-companies-act-1993.md#DLM323299) of Schedule [1](../1993/105-companies-act-1993.md#DLM323288) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+The LIC board must ensure that the constitution in the restructuring plan provides for postal voting in accordance with [clause 7](../1993/105-companies-act-1993.md#DLM323299) of Schedule 1 of the Companies Act 1993.
 
 <a id="DLM109121"></a>
 
-#### 51 Minister's consent needed to change certain provisions of constitution
+#### 51 Minister’s consent needed to change certain provisions of constitution
 
-The provisions of the constitution of LIC referred to in sections [47 to 50](#DLM109117) may not be amended or revoked without the written consent of the Minister.
+The provisions of the constitution of LIC referred to in [sections 47 to 50](#DLM109117) may not be amended or revoked without the written consent of the Minister.
 
 <a id="DLM109122"></a>
 
 #### 52 Corporate form
 
-(1) The LIC board must ensure that, under the restructuring plan, LIC becomes a company registered under Part [2](../1996/24-co-operative-companies-act-1996.md#DLM376831) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809).
+(1) The LIC board must ensure that, under the restructuring plan, LIC becomes a company registered under [Part 2](../1996/24-co-operative-companies-act-1996.md#DLM376831) of the Co-operative Companies Act 1996.
 
-(2) No application may be made under section [12](../1996/24-co-operative-companies-act-1996.md#DLM376839) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809) in relation to LIC without the written consent of the Minister.
+(2) No application may be made under [section 12](../1996/24-co-operative-companies-act-1996.md#DLM376839) of the Co-operative Companies Act 1996 in relation to LIC without the written consent of the Minister.
 
-(3) Subsection [(2)](#DLM109122) is additional to the requirements in section [12](../1996/24-co-operative-companies-act-1996.md#DLM376839) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809).
+(3) Subsection (2) is additional to the requirements in [section 12](../1996/24-co-operative-companies-act-1996.md#DLM376839) of the Co-operative Companies Act 1996.
 
 <a id="DLM109123"></a>
 
 #### 53 Application for registration of co-operative company
 
-The LIC board must ensure that the application for registration of LIC as a co-operative company under the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809) that is part of the restructuring plan complies with section [6](../1996/24-co-operative-companies-act-1996.md#DLM376833) of that Act.
+The LIC board must ensure that the application for registration of LIC as a co-operative company under the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809) that is part of the restructuring plan complies with [section 6](../1996/24-co-operative-companies-act-1996.md#DLM376833) of that Act.
 
 ### Minister approves restructuring plan
 
@@ -1332,7 +1347,7 @@ The LIC board must ensure that the application for registration of LIC as a co-o
 
 (1) The LIC board must give the restructuring plan to the Minister no later than 30 November 2001.
 
-(2) The LIC board must also give the Minister a certificate signed by not less than 2 directors of the LIC board certifying that sections [44 to 53](#DLM109114) have been complied with.
+(2) The LIC board must also give the Minister a certificate signed by not less than 2 directors of the LIC board certifying that [sections 44 to 53](#DLM109114) have been complied with.
 
 <a id="DLM109126"></a>
 
@@ -1355,7 +1370,7 @@ The LIC board must ensure that the application for registration of LIC as a co-o
 - (b) the Minister must direct the LIC board to prepare and submit a revised plan; and
 - (c) the LIC board must submit a revised restructuring plan to the Minister not later than 15 working days after the date on which approval was declined or any later date that the Minister in any particular case may allow.
 
-(2) Section [54(2)](#DLM109125) applies in respect of a revised restructuring plan that is required to be submitted to the Minister under this section.
+(2) [Section 54(2)](#DLM109125) applies in respect of a revised restructuring plan that is required to be submitted to the Minister under this section.
 
 <a id="DLM109128"></a>
 
@@ -1368,17 +1383,17 @@ The LIC board must ensure that the application for registration of LIC as a co-o
   - (i) make any amendments to the plan that the Minister considers necessary; and
   - (ii) approve the plan (as amended) by notice in writing to the LIC board, which notice must be accompanied by a copy of the plan as approved.
 
-(2) Before making any amendments to a restructuring plan under this section, the Minister must advise the LIC board of the Minister's intention to do so, and must give the LIC board a reasonable opportunity to make submissions on the matter.
+(2) Before making any amendments to a restructuring plan under this section, the Minister must advise the LIC board of the Minister’s intention to do so, and must give the LIC board a reasonable opportunity to make submissions on the matter.
 
 <a id="DLM109129"></a>
 
 #### 58 Failure to submit restructuring plan
 
-(1) If the LIC board has not given a restructuring plan to the Minister by 30 November 2001, or has not given the Minister a revised restructuring plan by the date required by section [56(1)(c)](#DLM109127), the Minister must arrange for a restructuring plan to be prepared and the Minister has all the powers necessary for that purpose.
+(1) If the LIC board has not given a restructuring plan to the Minister by 30 November 2001, or has not given the Minister a revised restructuring plan by the date required by [section 56(1)(c)](#DLM109127), the Minister must arrange for a restructuring plan to be prepared and the Minister has all the powers necessary for that purpose.
 
-(2) Sections [44 to 53](#DLM109114) and [57(1)](#DLM109128) apply to a restructuring plan prepared under subsection [(1)](#DLM109129) as if the restructuring plan were a revised restructuring plan given to the Minister by the LIC board.
+(2) [Sections 44 to 53](#DLM109114) and [57(1)](#DLM109128) apply to a restructuring plan prepared under subsection (1) as if the restructuring plan were a revised restructuring plan given to the Minister by the LIC board.
 
-(3) If, as a result of the default of the LIC board, the Minister acts under subsection [(1)](#DLM109129), the Minister is entitled to be reimbursed by LIC for all costs and expenses that the Minister incurs in taking the action.
+(3) If, as a result of the default of the LIC board, the Minister acts under subsection (1), the Minister is entitled to be reimbursed by LIC for all costs and expenses that the Minister incurs in taking the action.
 
 ### Notification to prospective shareholders
 
@@ -1399,12 +1414,12 @@ As soon as practicable after the Minister approves the restructuring plan, the L
 - (a) the constitution in the approved restructuring plan becomes the constitution of LIC:
 - (b) any shares in LIC in force immediately before the approved restructuring day are cancelled and the rights and privileges attached to those shares expire:
 - (c) shares are issued in accordance with the share allocation plan in the approved restructuring plan:
-- (d) the LIC board must cause the application under section [6](../1996/24-co-operative-companies-act-1996.md#DLM376833) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809) in the approved restructuring plan to be presented to the Registrar of Companies:
-- (e) on receiving the application, the Registrar of Companies must issue a certificate of registration under section [6(3)(b)](../1996/24-co-operative-companies-act-1996.md#DLM376833) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809).
+- (d) the LIC board must cause the application under [section 6](../1996/24-co-operative-companies-act-1996.md#DLM376833) of the Co-operative Companies Act 1996 in the approved restructuring plan to be presented to the Registrar of Companies:
+- (e) on receiving the application, the Registrar of Companies must issue a certificate of registration under section 6(3)(b) of the Co-operative Companies Act 1996.
 
-(2) Clauses [3](#DLM110528) and [7](#DLM110533) of Schedule 3 apply as if references to the Board were references to LIC, references to the company were references to LIC as registered as a co-operative company, and with all necessary modifications.
+(2) [Clauses 3](#DLM110528) and [7](#DLM110533) of Schedule 3 apply as if references to the Board were references to LIC, references to the company were references to LIC as registered as a co-operative company, and with all necessary modifications.
 
-(3) The shares are cancelled and issued under subsection [(1)(b)](#DLM109133) and [(c)](#DLM109133) without payment or other consideration.
+(3) The shares are cancelled and issued under subsection (1)(b) and (c) without payment or other consideration.
 
 <a id="DLM109134"></a>
 
@@ -1453,19 +1468,19 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (ii) to the owner of the dairy herd to which the data relates:
 - (d) requiring the panel to grant an application for access, or to make a determination regarding access, to data in the core database only if it is satisfied that to do so is likely to be beneficial to the New Zealand dairy industry:
 - (e) if the panel is not satisfied that to do so is likely to be beneficial to the New Zealand dairy industry, enabling the panel to grant an application for access, or to make a determination regarding access, to data in the core database only if the panel is satisfied that to do so would not be harmful to the New Zealand dairy industry:
-- (f) providing for matters concerning the panel's functions, powers, members (including their appointment, removal, duties, and protection from liability), procedures, employees, administration, operation, and reporting requirements:
-- (g) allowing the panel to set terms and conditions (excluding LIC's charges) on which data in the core database may be made available including the form in which it must be made available and time limits for access:
+- (f) providing for matters concerning the panel’s functions, powers, members (including their appointment, removal, duties, and protection from liability), procedures, employees, administration, operation, and reporting requirements:
+- (g) allowing the panel to set terms and conditions (excluding LIC’s charges) on which data in the core database may be made available including the form in which it must be made available and time limits for access:
 - (h) requiring LIC to comply with decisions of the panel (subject to payment of any charge for access set by LIC):
 - (i) prescribing fees that may be charged by the panel for applications for access, or the basis on which fees may be calculated:
 - (j) requiring LIC to pay a levy to the Minister in each financial year.
 
-(2) A levy order under subsection [(1)(j)](#DLM109137) must specify the amount of the levy or the way the levy must be calculated.
+(2) A levy order under subsection (1)(j) must specify the amount of the levy or the way the levy must be calculated.
 
 (3) The Minister must calculate the amount of the levy so as to ensure that the costs of the panel (net of any application fees) are met fully from the levy.
 
 (4) LIC must pay any levy required by regulations made under this section.
 
-(5) The Minister must consult with LIC before making a recommendation under subsection [(1)(j)](#DLM109137).
+(5) The Minister must consult with LIC before making a recommendation under subsection (1)(j).
 
 (6) The Minister may—
 
@@ -1484,10 +1499,10 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (i) information supplied to LIC for entry in the core database; and
   - (ii) data in the core database; and
   - (iii) information about applications for access:
-- (b) providing for audits of LIC's compliance with any regulations made under section [62](#DLM109136) or section [63](#DLM109137) or this section and for matters related to the audit, including the auditor's powers:
+- (b) providing for audits of LIC’s compliance with any regulations made under [section 62](#DLM109136) or [section 63](#DLM109137) or this section and for matters related to the audit, including the auditor’s powers:
 - (c) prescribing offences for the breach of, or non-compliance with, any of those regulations:
 - (d) prescribing penalties not exceeding $20,000 for any offences prescribed under any of those regulations:
-- (e) providing that a person is liable for damages for any loss or damage caused by that person's contravention of any of those regulations.
+- (e) providing that a person is liable for damages for any loss or damage caused by that person’s contravention of any of those regulations.
 
 <a id="DLM109139"></a>
 
@@ -1496,9 +1511,9 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) requiring LIC to publish, in the prescribed manner, information about the supply of data in the core database, that may include—
-  - (i) LIC's pricing methodology and other terms and conditions:
-  - (ii) LIC's procedures, including for complying with decisions of the panel, and for ensuring confidentiality:
-- (b) prescribing the form of statutory declaration and who must provide it under section [66(4)](#DLM109140):
+  - (i) LIC’s pricing methodology and other terms and conditions:
+  - (ii) LIC’s procedures, including for complying with decisions of the panel, and for ensuring confidentiality:
+- (b) prescribing the form of statutory declaration and who must provide it under [section 66(4)](#DLM109140):
 - (c) setting rules about when and for how long information must be disclosed.
 
 <a id="DLM1125412"></a>
@@ -1523,13 +1538,13 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 #### 66 Information to be supplied to chief executive
 
-(1) LIC or any other dairy industry entity nominated by the Crown to manage the core database must send a copy of the information that it is required to make publicly available by regulations under section [65](#DLM109139) to the chief executive within 20 working days of making it publicly available.
+(1) LIC or any other dairy industry entity nominated by the Crown to manage the core database must send a copy of the information that it is required to make publicly available by regulations under [section 65](#DLM109139) to the chief executive within 20 working days of making it publicly available.
 
-(2) The chief executive may request (in writing) information, statements, or reports from LIC or any other dairy industry entity nominated by the Crown to manage the core database to monitor LIC' s or that other dairy industry entity's compliance with regulations made under [section 65](#DLM109139).
+(2) The chief executive may request (in writing) information, statements, or reports from LIC or any other dairy industry entity nominated by the Crown to manage the core database to monitor LIC’s or that other dairy industry entity’s compliance with regulations made under [section 65](#DLM109139).
 
-(3) LIC or any other dairy industry entity nominated by the Crown to manage the core database must comply with a request made under subsection [(2)](#DLM109140) within 20 working days of receiving the request or within any longer period allowed by the chief executive.
+(3) LIC or any other dairy industry entity nominated by the Crown to manage the core database must comply with a request made under subsection (2) within 20 working days of receiving the request or within any longer period allowed by the chief executive.
 
-(4) Information, statements, or reports supplied to the chief executive under this section must be verified by statutory declaration in the form and by the persons prescribed by regulations made under section [65(b)](#DLM109139).
+(4) Information, statements, or reports supplied to the chief executive under this section must be verified by statutory declaration in the form and by the persons prescribed by regulations made under [section 65(b)](#DLM109139).
 
 <details><summary>Amendment history</summary>
 
@@ -1545,14 +1560,14 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (1) Every person commits an offence against this section who—
 
-- (a) fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under section [65](#DLM109139); or
-- (b) fails, without reasonable excuse, to comply with the requirements of section [66(1)](#DLM109140) or [(3)](#DLM109140).
+- (a) fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under [section 65](#DLM109139); or
+- (b) fails, without reasonable excuse, to comply with the requirements of [section 66(1) or (3)](#DLM109140).
 
-(2) Every person commits an offence against this section who makes a false declaration under section [66(4)](#DLM109140) in relation to any statement, forecast, report, agreement, particulars, or information supplied under section [66(1)](#DLM109140) or [(3)](#DLM109140).
+(2) Every person commits an offence against this section who makes a false declaration under [section 66(4)](#DLM109140) in relation to any statement, forecast, report, agreement, particulars, or information supplied under section 66(1) or (3).
 
-(3) Every person who commits an offence against subsection [(1)](#DLM109141) is liable on summary conviction to a fine not exceeding $200,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
+(3) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $200,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
 
-(4) Every person who commits an offence against subsection [(2)](#DLM109141) is liable on summary conviction to a fine not exceeding $20,000.
+(4) Every person who commits an offence against subsection (2) is liable on summary conviction to a fine not exceeding $20,000.
 
 <a id="DLM109142"></a>
 
@@ -1560,14 +1575,14 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (1) This section applies if—
 
-- (a) a liquidator or interim liquidator is appointed in respect of LIC under Part [16](../1993/105-companies-act-1993.md#DLM321666) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
-- (b) LIC is removed from the register of companies kept pursuant to section [360(1)(a)](../1993/105-companies-act-1993.md#DLM323203) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+- (a) a liquidator or interim liquidator is appointed in respect of LIC under [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993; or
+- (b) LIC is removed from the register of companies kept pursuant to [section 360(1)(a)](../1993/105-companies-act-1993.md#DLM323203) of the Companies Act 1993.
 
 (2) In that case, any interest of LIC in the core database reverts to the Crown until ongoing arrangements can be made for it to be taken over by a dairy industry body.
 
 <a id="DLM109143"></a>
 
-#### 69 [Herd Testing Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) deemed to have been made under this Act
+#### 69 Herd Testing Regulations 1958 deemed to have been made under this Act
 
 The [Herd Testing Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) (SR 1958/44) are deemed to have been made under this Act, and may be amended and revoked accordingly.
 
@@ -1600,32 +1615,32 @@ The intention of this subpart is to promote the following principles:
 
 #### 72 Overview
 
-(1) Sections [73 to 85](#DLM109150) describe the obligation of new co-op to accept applications from new entrants and shareholding farmers to supply milk, as shareholding farmers.
+(1) [Sections 73 to 85](#DLM109150) describe the obligation of new co-op to accept applications from new entrants and shareholding farmers to supply milk, as shareholding farmers.
 
-(2) Sections [86 to 93](#DLM109164) describe circumstances when the commencement of supply of milk to new co-op may be deferred.
+(2) [Sections 86 to 93](#DLM109164) describe circumstances when the commencement of supply of milk to new co-op may be deferred.
 
-(3) Sections [94 to 96](#DLM109173) are exceptions to the obligation to accept applications.
+(3) [Sections 94 to 96](#DLM109173) are exceptions to the obligation to accept applications.
 
-(4) Sections [97 to 105](#DLM109182) describe the right of shareholding farmers to cease or reduce the supply of milk to new co-op as shareholding farmers.
+(4) [Sections 97 to 105](#DLM109182) describe the right of shareholding farmers to cease or reduce the supply of milk to new co-op as shareholding farmers.
 
-(5) Sections [106 to 109](#DLM109199) regulate the supply of milk to new co-op.
+(5) [Sections 106 to 109](#DLM109199) regulate the supply of milk to new co-op.
 
-(6) Sections [110 to 114](#DLM109505) provide transitional arrangements for certain exiting companies in relation to the marketing of their export produce.
+(6) [Sections 110 to 114](#DLM109505) provide transitional arrangements for certain exiting companies in relation to the marketing of their export produce.
 
-(7) Sections [115 to 119](#DLM109519) are regulatory powers concerning the supply of dairy goods or services, and the publication and supply of information.
+(7) [Sections 115 to 119](#DLM109519) are regulatory powers concerning the supply of dairy goods or services, and the publication and supply of information.
 
-(8) Sections [120 to 133](#DLM109525) empower the Commission to determine disputes arising under this subpart.
+(8) [Sections 120 to 133](#DLM109525) empower the Commission to determine disputes arising under this subpart.
 
-(9) Section [134](#DLM109541) provides for the imposition of a levy on new co-op to pay the costs of the Commission.
+(9) [Section 134](#DLM109541) provides for the imposition of a levy on new co-op to pay the costs of the Commission.
 
-(10) Sections [135 to 146](#DLM109543)—
+(10) [Sections 135 to 146](#DLM109543)—
 
 - (a) allocate responsibility for enforcing this subpart; and
 - (b) contain general provisions.
 
-(11) Sections [147 to 149](#DLM109559) describe the circumstances that must exist before the subpart expires, and how the subpart expires.
+(11) [Sections 147 to 149](#DLM109559) describe the circumstances that must exist before the subpart expires, and how the subpart expires.
 
-(12) Section [150](#DLM109562) is a transitional provision.
+(12) [Section 150](#DLM109562) is a transitional provision.
 
 ### New co-op must accept supply
 
@@ -1639,7 +1654,7 @@ The intention of this subpart is to promote the following principles:
 
 (3) New co-op must notify acceptance to the applicant within 15 working days of receipt of the application.
 
-(4) Sections [136 to 139](#DLM109544) specify—
+(4) [Sections 136 to 139](#DLM109544) specify—
 
 - (a) how an application may be given; and
 - (b) when an application is made.
@@ -1648,9 +1663,9 @@ The intention of this subpart is to promote the following principles:
 
 #### 74 Commencement and terms of supply
 
-(1) If an application referred to in section [73](#DLM109150) is made to new co-op in an application period, new co-op must accept the milk to which the application relates from the beginning of the season following that application period.
+(1) If an application referred to in [section 73](#DLM109150) is made to new co-op in an application period, new co-op must accept the milk to which the application relates from the beginning of the season following that application period.
 
-(2) Despite subsection [(1)](#DLM109151), new co-op is not required to accept milk if the shareholding farmer fails to satisfy the applicable terms of supply.
+(2) Despite subsection (1), new co-op is not required to accept milk if the shareholding farmer fails to satisfy the applicable terms of supply.
 
 (3) New co-op may, in its discretion, accept an application made outside an application period from a dairy farmer, including a shareholding farmer, to supply milk as a shareholding farmer.
 
@@ -1666,16 +1681,16 @@ The intention of this subpart is to promote the following principles:
 
 #### 76 Publication of application period
 
-(1) New co-op must publish details of each application period set by it under section [75](#DLM109152),—
+(1) New co-op must publish details of each application period set by it under [section 75](#DLM109152),—
 
-- (a) in each of the daily newspapers published in Whangarei, Auckland, Hamilton, Rotorua, Hawke's Bay, New Plymouth, Palmerston North, Wellington, Nelson, Christchurch, Dunedin, and Invercargill; and
-- (b) on new co-op's website in an electronic form that is publicly accessible.
+- (a) in each of the daily newspapers published in Whangarei, Auckland, Hamilton, Rotorua, Hawke’s Bay, New Plymouth, Palmerston North, Wellington, Nelson, Christchurch, Dunedin, and Invercargill; and
+- (b) on new co-op’s website in an electronic form that is publicly accessible.
 
 (2) New co-op must publish details of an application period before the application period begins.
 
-(3) New co-op must publish the details under subsection [(1)(a)](#DLM109153) as soon as practicable after those details are determined by new co-op.
+(3) New co-op must publish the details under subsection (1)(a) as soon as practicable after those details are determined by new co-op.
 
-(4) Publication under subsection [(1)(b)](#DLM109153) must be continuous throughout the application period.
+(4) Publication under subsection (1)(b) must be continuous throughout the application period.
 
 <a id="DLM109154"></a>
 
@@ -1683,9 +1698,9 @@ The intention of this subpart is to promote the following principles:
 
 (1) New co-op must set a price of a co-operative share to apply from the beginning of each application period.
 
-(2) New co-op may amend the price set under subsection [(1)](#DLM109154) throughout an application period.
+(2) New co-op may amend the price set under subsection (1) throughout an application period.
 
-(3) An amendment to the price set under subsection [(1)](#DLM109154) takes effect on the day after the day it is published under section [80](#DLM109157).
+(3) An amendment to the price set under subsection (1) takes effect on the day after the day it is published under [section 80](#DLM109157).
 
 (4) New co-op must set a June price for a co-operative share to apply as at 1 June in each season.
 
@@ -1699,8 +1714,8 @@ The intention of this subpart is to promote the following principles:
 
 (3) New co-op must—
 
-- (a) charge the peak note price for all peak notes issued to new entrants and shareholding farmers who apply under section [73](#DLM109150), or whose application is accepted under section [74(3)](#DLM109151); and
-- (b) redeem all peak notes at the peak note price to shareholding farmers who give notice of withdrawal under section [98(1)](#DLM109183) or whose notice of withdrawal is accepted under section [99](#DLM109184).
+- (a) charge the peak note price for all peak notes issued to new entrants and shareholding farmers who apply under [section 73](#DLM109150), or whose application is accepted under [section 74(3)](#DLM109151); and
+- (b) redeem all peak notes at the peak note price to shareholding farmers who give notice of withdrawal under [section 98(1)](#DLM109183) or whose notice of withdrawal is accepted under [section 99](#DLM109184).
 
 <a id="DLM109156"></a>
 
@@ -1708,49 +1723,50 @@ The intention of this subpart is to promote the following principles:
 
 (1) New co-op must set a co-operative share standard and a peak note standard at the beginning of each application period to apply from the beginning of the next season.
 
-(2) New co-op may not amend the co-operative share standard or the peak note standard set under subsection [(1)](#DLM109156) until the beginning of the next application period.
+(2) New co-op may not amend the co-operative share standard or the peak note standard set under subsection (1) until the beginning of the next application period.
 
 <a id="DLM109157"></a>
 
 #### 80 Publication of prices and standards
 
-(1) New co-op must ensure that the following prices and standards are published on or before the first day of each application period: (a) the price of a co-operative share set at the beginning of the application period:
+(1) New co-op must ensure that the following prices and standards are published on or before the first day of each application period:
 
+- (a) the price of a co-operative share set at the beginning of the application period:
 - (b) the peak note price:
 - (c) the co-operative share standard set at the beginning of the application period:
 - (d) the peak note standard set at the beginning of the application period.
 
 (2) New co-op must ensure that the price of a co-operative share is published each time it is amended.
 
-(3) New co-op must ensure that the June price is published as soon as practicable after it is set under section [77(4)](#DLM109154).
+(3) New co-op must ensure that the June price is published as soon as practicable after it is set under [section 77(4)](#DLM109154).
 
-(4) New co-op must comply with subsections [(1) to (3)](#DLM109157) by publishing the information—
+(4) New co-op must comply with subsections (1) to (3) by publishing the information—
 
-- (a) once in each of the daily newspapers published in Whangarei, Auckland, Hamilton, Rotorua, Hawke's Bay, New Plymouth, Palmerston North, Wellington, Nelson, Christchurch, Dunedin, and Invercargill; and
-- (b) on new co-op's website in an electronic form that is publicly accessible in the following manner:
-  - (i) for information required to be published by subsections [(1)](#DLM109157) and [(2)](#DLM109157), continuously throughout the application period:
-  - (ii) for information required to be published by subsection [(3)](#DLM109157), continuously throughout the season to which it applies.
+- (a) once in each of the daily newspapers published in Whangarei, Auckland, Hamilton, Rotorua, Hawke’s Bay, New Plymouth, Palmerston North, Wellington, Nelson, Christchurch, Dunedin, and Invercargill; and
+- (b) on new co-op’s website in an electronic form that is publicly accessible in the following manner:
+  - (i) for information required to be published by subsections (1) and (2), continuously throughout the application period:
+  - (ii) for information required to be published by subsection (3), continuously throughout the season to which it applies.
 
 <a id="DLM109158"></a>
 
 #### 81 Requirements applying to co-operative shares and peak notes for applications in application period
 
-(1) The price of a co-operative share issued to a new entrant or a shareholding farmer in response to an application that new co-op is required by section [73](#DLM109150) to accept is—
+(1) The price of a co-operative share issued to a new entrant or a shareholding farmer in response to an application that new co-op is required by [section 73](#DLM109150) to accept is—
 
 - (a) the June price in the first season for the supply of milk to which the application relates if the new entrant or shareholding farmer elects to pay that price; or
 - (b) the default price if that election is not made.
 
-(2) An election under subsection [(1)(a)](#DLM109158) must be made with the application from the new entrant or shareholding farmer.
+(2) An election under subsection (1)(a) must be made with the application from the new entrant or shareholding farmer.
 
-(3) The co-operative share standard and the peak note standard that apply to a new entrant or a shareholding farmer who makes an application under section [73](#DLM109150) that new co-op is required to accept are the co-operative share standard and the peak note standard published at the beginning of the application period in which the application is made.
+(3) The co-operative share standard and the peak note standard that apply to a new entrant or a shareholding farmer who makes an application under [section 73](#DLM109150) that new co-op is required to accept are the co-operative share standard and the peak note standard published at the beginning of the application period in which the application is made.
 
 <a id="DLM109159"></a>
 
 #### 82 Requirements applying to co-operative shares and peak notes for applications outside application period
 
-(1) The price of a co-operative share issued to a new entrant or a shareholding farmer in response to an application to which section [74(3)](#DLM109151) applies is the June price in the first season for the supply of milk to which the application relates.
+(1) The price of a co-operative share issued to a new entrant or a shareholding farmer in response to an application to which [section 74(3)](#DLM109151) applies is the June price in the first season for the supply of milk to which the application relates.
 
-(2) The co-operative share standard and the peak note standard that apply to a new entrant or a shareholding farmer who makes an application to which section [74(3)](#DLM109151) applies are the co-operative share standard and the peak note standard published at the beginning of the application period in the season immediately before the first season for the supply of milk to which the application relates.
+(2) The co-operative share standard and the peak note standard that apply to a new entrant or a shareholding farmer who makes an application to which [section 74(3)](#DLM109151) applies are the co-operative share standard and the peak note standard published at the beginning of the application period in the season immediately before the first season for the supply of milk to which the application relates.
 
 (3) The co-operative share standard and the peak note standard that apply to a new entrant or shareholding farmer who is allocated shares and peak notes in respect of supply in the 2001/2002 season are the co-operative share standard and the peak note standard set in accordance with the first constitution of new co-op.
 
@@ -1764,7 +1780,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 #### 84 Deposit restriction
 
-(1) This section regulates deposits payable by new entrants or shareholding farmers who apply under section [73](#DLM109150).
+(1) This section regulates deposits payable by new entrants or shareholding farmers who apply under [section 73](#DLM109150).
 
 (2) New co-op must not require a new entrant or a shareholding farmer to pay a deposit for the purchase of co-operative shares and peak notes—
 
@@ -1773,16 +1789,16 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
   - (i) 15 working days from the notification of acceptance of an application; or
   - (ii) the last day of the application period in which the application is made.
 
-(3) The total amount payable for the co-operative shares and peak notes referred to in subsection [(2)(a)](#DLM109161) is calculated based on—
+(3) The total amount payable for the co-operative shares and peak notes referred to in subsection (2)(a) is calculated based on—
 
-- (a) the published price on the date that the application under section [73](#DLM109150) is made; and
+- (a) the published price on the date that the application under [section 73](#DLM109150) is made; and
 - (b) the co-operative share standard and the peak note standard published at the beginning of the application period in which the application is made.
 
 <a id="DLM109162"></a>
 
 #### 85 Balance of purchase price
 
-(1) This section regulates the timing of payment of the balance of the purchase price payable by a new entrant or a shareholding farmer who applies under section [73](#DLM109150).
+(1) This section regulates the timing of payment of the balance of the purchase price payable by a new entrant or a shareholding farmer who applies under [section 73](#DLM109150).
 
 (2) New co-op must not require a new entrant or a shareholding farmer to pay the following amounts, or part of those amounts, before 1 June in the first season for the supply of milk to which the application relates:
 
@@ -1795,7 +1811,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 #### 86 Publishing capacity constraint notices
 
-(1) New co-op may publish a capacity constraint notice for a geographical area specified in the notice if, in new co-op's reasonable opinion, processing the expected increase in the volume of milk supplied to new co-op from that area in the next season cannot be reasonably managed.
+(1) New co-op may publish a capacity constraint notice for a geographical area specified in the notice if, in new co-op’s reasonable opinion, processing the expected increase in the volume of milk supplied to new co-op from that area in the next season cannot be reasonably managed.
 
 (2) A capacity constraint notice—
 
@@ -1804,19 +1820,19 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 - (c) must be published not later than the first day of the application period for the season to which the notice applies; and
 - (d) may not apply to more than 1 season.
 
-(3) Sections [87 to 93](#DLM109165) apply while a capacity constraint notice applies to a geographical area.
+(3) [Sections 87 to 93](#DLM109165) apply while a capacity constraint notice applies to a geographical area.
 
 <a id="DLM109165"></a>
 
 #### 87 Effect of capacity constraint notice on supply
 
-(1) New co-op must defer, until the end of the period specified in the capacity constraint notice, the commencement of the supply of milk that is the subject of applications that new co-op is required to accept under section [73](#DLM109150) in the area to which the capacity constraint notice applies.
+(1) New co-op must defer, until the end of the period specified in the capacity constraint notice, the commencement of the supply of milk that is the subject of applications that new co-op is required to accept under [section 73](#DLM109150) in the area to which the capacity constraint notice applies.
 
-(2) However, a subsequent capacity constraint notice is of no effect in relation to a supply of milk that has previously been deferred under subsection [(1)](#DLM109165).
+(2) However, a subsequent capacity constraint notice is of no effect in relation to a supply of milk that has previously been deferred under subsection (1).
 
-(3) Despite subsection [(1)](#DLM109165), new co-op may accept a supply of milk that is the subject of an application that new co-op is required to accept under section [73](#DLM109150) earlier than the end of a period of deferral specified by new co-op under section [86(2)](#DLM109164).
+(3) Despite subsection (1), new co-op may accept a supply of milk that is the subject of an application that new co-op is required to accept under [section 73](#DLM109150) earlier than the end of a period of deferral specified by new co-op under [section 86(2)](#DLM109164).
 
-(4) Offers to accept supply of milk under subsection [(3)](#DLM109165) must be made in the same order that applications to supply the milk were received by new co-op.
+(4) Offers to accept supply of milk under subsection (3) must be made in the same order that applications to supply the milk were received by new co-op.
 
 <a id="DLM109166"></a>
 
@@ -1832,11 +1848,11 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 - (a) the June price in the first season for the supply of milk to which the application relates if the new entrant or shareholding farmer elects to pay that price; or
 - (b) the default price if that election is not made.
 
-(3) An election under subsection [(2)(a)](#DLM109166) must be made with the application to which the supply relates.
+(3) An election under subsection (2)(a) must be made with the application to which the supply relates.
 
 (4) The co-operative share standard and the peak note standard that apply to a new entrant or a shareholding farmer to whom this section applies are,—
 
-- (a) if the new entrant or shareholding farmer makes an election under subsection [(2)(a)](#DLM109166), the co-operative share standard and the peak note standard published at the beginning of the application period immediately before the first season for the supply of milk to which the application relates; or
+- (a) if the new entrant or shareholding farmer makes an election under subsection (2)(a), the co-operative share standard and the peak note standard published at the beginning of the application period immediately before the first season for the supply of milk to which the application relates; or
 - (b) if that election is not made, the co-operative share standard and the peak note standard published at the beginning of the application period in which the application is made.
 
 <a id="DLM109167"></a>
@@ -1845,8 +1861,8 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 (1) This section applies if—
 
-- (a) a new entrant or shareholding farmer to whom section [88](#DLM109166) applies commences supply of milk in a season later than the season immediately following the season in which the application was made; and
-- (b) the new entrant or shareholding farmer does not make an election under section [88(2)(a)](#DLM109166); and
+- (a) a new entrant or shareholding farmer to whom [section 88](#DLM109166) applies commences supply of milk in a season later than the season immediately following the season in which the application was made; and
+- (b) the new entrant or shareholding farmer does not make an election under [section 88(2)(a)](#DLM109166); and
 - (c) the co-operative share standard or the peak note standard published by new co-op at the beginning of the application period immediately before the first season for the supply of milk to which the application relates is different from the co-operative share standard or the peak note standard published by new co-op at the beginning of the application period in which the application was made.
 
 (2) If this section applies, the number of co-operative shares and peak notes to be issued to the new entrant or shareholding farmer, and the amount payable for those co-operative shares and peak notes, must be calculated as if—
@@ -1859,7 +1875,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 #### 90 Deposit if default price applies
 
-(1) This section applies to a new entrant or a shareholding farmer who is committed under section [88(2)(b)](#DLM109166) to pay the default price.
+(1) This section applies to a new entrant or a shareholding farmer who is committed under [section 88(2)(b)](#DLM109166) to pay the default price.
 
 (2) New co-op must not require a new entrant or a shareholding farmer to pay more than 2 deposits for the purchase of co-operative shares and peak notes.
 
@@ -1875,7 +1891,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 - (a) must not exceed 10% of the total amount payable for the co-operative shares and peak notes; and
 - (b) must not be payable earlier than the last day of the application period immediately before the first season for the supply of milk to which the application relates.
 
-(5) The total amount payable for the co-operative shares and peak notes referred to in subsections [(3)(a)](#DLM109168) and [(4)(a)](#DLM109168) is calculated based on—
+(5) The total amount payable for the co-operative shares and peak notes referred to in subsections (3)(a) and (4)(a) is calculated based on—
 
 - (a) the published price on the date that the application is made; and
 - (b) the co-operative share standard and the peak note standard published at the beginning of the application period in which the application is made.
@@ -1884,7 +1900,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 #### 91 Balance of purchase price if default price applies
 
-(1) This section regulates the timing of payment of the balance of the purchase price by a new entrant or a shareholding farmer who is committed under section [88(2)(b)](#DLM109166) to pay the default price.
+(1) This section regulates the timing of payment of the balance of the purchase price by a new entrant or a shareholding farmer who is committed under [section 88(2)(b)](#DLM109166) to pay the default price.
 
 (2) New co-op must not require a new entrant or a shareholding farmer to pay the following amounts, or part of those amounts, before 1 June in the first season for the supply of milk to which the application relates:
 
@@ -1895,20 +1911,20 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 #### 92 Deposit if June price elected
 
-(1) This section applies to a new entrant or a shareholding farmer who elects under section [88(2)(a)](#DLM109166) to pay the June price.
+(1) This section applies to a new entrant or a shareholding farmer who elects under [section 88(2)(a)](#DLM109166) to pay the June price.
 
 (2) New co-op must not require a new entrant or a shareholding farmer to pay a deposit for the purchase of co-operative shares and peak notes—
 
 - (a) that exceeds 20% of the total amount payable for the co-operative shares and peak notes; and
 - (b) earlier than the last day of the application period immediately before the first season for the supply of milk to which the application relates.
 
-(3) The total amount payable for the co-operative shares and peak notes referred to in subsection [(2)(a)](#DLM109170) is calculated based on the most recent published price, co-operative share standard, and peak note standard on the date that the deposit is payable, and the peak note price.
+(3) The total amount payable for the co-operative shares and peak notes referred to in subsection (2)(a) is calculated based on the most recent published price, co-operative share standard, and peak note standard on the date that the deposit is payable, and the peak note price.
 
 <a id="DLM109171"></a>
 
 #### 93 Balance of purchase price if June price elected
 
-(1) This section regulates the timing of payment of the balance of the purchase price by a new entrant or a shareholding farmer who elects under section [88(2)(a)](#DLM109166) to pay the June price.
+(1) This section regulates the timing of payment of the balance of the purchase price by a new entrant or a shareholding farmer who elects under [section 88(2)(a)](#DLM109166) to pay the June price.
 
 (2) New co-op must not require a new entrant or a shareholding farmer to pay the following amounts, or part of those amounts, before 1 June in the first season for the supply of milk to which the application relates:
 
@@ -1927,15 +1943,15 @@ New co-op may reject an application by a new entrant or a shareholding farmer if
 
 #### 95 Transport costs: second exception
 
-(1) New co-op may reject an application by a new entrant if the cost of transporting the milk of the new entrant exceeds the highest cost of transporting another shareholding farmer's milk.
+(1) New co-op may reject an application by a new entrant if the cost of transporting the milk of the new entrant exceeds the highest cost of transporting another shareholding farmer’s milk.
 
-(2) In subsection [(1)](#DLM109174) and this subsection,—
+(2) In subsection (1) and this subsection,—
 
 **cost of transporting the milk of the new entrant** is the lowest cost practically available to new co-op for transporting 1 000 litres of that milk to a factory
 
-**highest cost of transporting another shareholding farmer's milk** is the highest cost incurred by new co-op of transporting 1 000 litres of milk to the same factory from any of the shareholding farmers whose milk is routinely transported to that factory in the season in which the application is made.
+**highest cost of transporting another shareholding farmer’s milk** is the highest cost incurred by new co-op of transporting 1 000 litres of milk to the same factory from any of the shareholding farmers whose milk is routinely transported to that factory in the season in which the application is made.
 
-(3) In subsection [(2)](#DLM109174), **factory** means a facility operated by new co-op that—
+(3) In subsection (2), **factory** means a facility operated by new co-op that—
 
 - (a) has a capacity to store at least 50 000 litres of milk; and
 - (b) has operated for more than 120 days in the season before the season in which the application is made.
@@ -1949,9 +1965,9 @@ New co-op may reject an application by a new entrant or a shareholding farmer if
 
 #### 96 Order in Council may terminate second exception
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare that section [95](#DLM109174) does not apply to a geographical area specified in the order from a date specified in the order.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare that [section 95](#DLM109174) does not apply to a geographical area specified in the order from a date specified in the order.
 
-(2) The Minister must not make a recommendation under subsection [(1)](#DLM109180) unless the Minister is satisfied that new co-op pays shareholding farmers in the geographical area different amounts for milk based on the different costs of transporting that milk.
+(2) The Minister must not make a recommendation under subsection (1) unless the Minister is satisfied that new co-op pays shareholding farmers in the geographical area different amounts for milk based on the different costs of transporting that milk.
 
 ### New co-op must allow withdrawal
 
@@ -1974,7 +1990,7 @@ New co-op may reject an application by a new entrant or a shareholding farmer if
   - (ii) the default price if that election is not made, multiplied by the number of shares; and
 - (b) a surrender value for the relevant peak notes which is the peak note price multiplied by the number of peak notes.
 
-(2) An election under subsection [(1)(a)(i)](#DLM109183) must be made with the notice of withdrawal.
+(2) An election under subsection (1)(a)(i) must be made with the notice of withdrawal.
 
 <a id="DLM109184"></a>
 
@@ -1991,13 +2007,13 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 
 (1) This section applies if the co-operative share standard or the peak note standard published by new co-op at the beginning of an application period in a season in which a shareholding farmer gives a notice of withdrawal is different from the co-operative share standard or peak note standard published by new co-op at the beginning of the preceding application period.
 
-(2) If this section applies, the amount that a shareholding farmer must receive under section [98(1)](#DLM109183) or section [99](#DLM109184), as the case may be, must be calculated after applying all changes to the co-operative share standard and to the peak note standard as if the shareholding farmer had not given the notice of withdrawal.
+(2) If this section applies, the amount that a shareholding farmer must receive under [section 98(1)](#DLM109183) or [section 99](#DLM109184), as the case may be, must be calculated after applying all changes to the co-operative share standard and to the peak note standard as if the shareholding farmer had not given the notice of withdrawal.
 
 <a id="DLM109186"></a>
 
 #### 101 Payment on withdrawal
 
-(1) New co-op must ensure that a shareholding farmer who ceases or reduces supply as a shareholding farmer under section [97](#DLM109182) receives the surrender value of the relevant co-operative shares and the surrender value of the relevant peak notes within 30 working days after the end of the season in which the notice of withdrawal is given.
+(1) New co-op must ensure that a shareholding farmer who ceases or reduces supply as a shareholding farmer under [section 97](#DLM109182) receives the surrender value of the relevant co-operative shares and the surrender value of the relevant peak notes within 30 working days after the end of the season in which the notice of withdrawal is given.
 
 (2) New co-op must pay or satisfy the surrender amount payable to a withdrawing shareholding farmer by—
 
@@ -2005,9 +2021,9 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 - (b) issuing capital notes; or
 - (c) a combination of both cash and capital notes.
 
-(3) However, new co-op may satisfy all or part of the surrender amount referred to in subsection [(1)](#DLM109186) by issuing supply redemption rights, if the withdrawing shareholding farmer referred to in subsection [(1)](#DLM109186) requests new co-op to do so.
+(3) However, new co-op may satisfy all or part of the surrender amount referred to in subsection (1) by issuing supply redemption rights, if the withdrawing shareholding farmer referred to in subsection (1) requests new co-op to do so.
 
-(4) New co-op may satisfy the surrender amount under subsection [(2)(b)](#DLM109186) or [(c)](#DLM109186) by issuing capital notes itself or by procuring a wholly-owned subsidiary to issue them.
+(4) New co-op may satisfy the surrender amount under subsection (2)(b) or (c) by issuing capital notes itself or by procuring a wholly-owned subsidiary to issue them.
 
 <a id="DLM109187"></a>
 
@@ -2015,17 +2031,19 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 
 (1) New co-op must ensure that the total market value of the capital notes issued to satisfy or partly satisfy a surrender amount is not less than the surrender amount to be satisfied by their issue.
 
-(2) The **total market value** of capital notes in subsection [(1)](#DLM109187) is calculated using their **market price** which is the volume-weighted average sale price for all trades of the capital notes, through the electronic matching markets of all stock exchanges on which the capital notes are quoted, adjusted to remove the impact of any interest accrued on the capital notes, for the 1-month period immediately before the capital notes are issued.
+(2) The **total market value** of capital notes in subsection (1) is calculated using their **market price** which is the volume-weighted average sale price for all trades of the capital notes, through the electronic matching markets of all stock exchanges on which the capital notes are quoted, adjusted to remove the impact of any interest accrued on the capital notes, for the 1-month period immediately before the capital notes are issued.
 
-(3) New co-op may not issue capital notes under section [101](#DLM109186) if,—
+(3) New co-op may not issue capital notes under [section 101](#DLM109186) if,—
 
-- (a) during the month immediately before the capital notes are to be issued, capital notes that are the same as the capital notes to be issued were not traded through a registered exchange's market (within the meaning of section 2(1) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)); or
-- (b) capital notes that are the same as the capital notes to be issued have not been listed continuously on that registered exchange's market for 6 months or more.
+- (a) during the month immediately before the capital notes are to be issued, capital notes that are the same as the capital notes to be issued were not traded through a registered exchange’s securities market (within the meaning of section 2(1) of the Securities Markets Act 1988); or
+- (b) capital notes that are the same as the capital notes to be issued have not been listed continuously on that registered exchange’s securities market for 6 months or more.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(a) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “registered exchange's market (within the meaning of section 2(1) of the Securities Markets Act 1988)” for the words “stock exchange registered in New Zealand”.
-- Subsection (3)(b) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “that registered exchange's market” for the words “that stock exchange”.
+- Section 102(3)(a): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 102(3)(a): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 102(3)(b): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 102(3)(b): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 
 </details>
 
@@ -2033,7 +2051,7 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 
 #### 103 Repurchase of capital notes by new co-op
 
-(1) This section applies if any of the following persons acquires or enters into an arrangement to acquire capital notes during the month immediately before new co-op issues capital notes under section [101](#DLM109186) and the capital notes are the same as the capital notes issued:
+(1) This section applies if any of the following persons acquires or enters into an arrangement to acquire capital notes during the month immediately before new co-op issues capital notes under [section 101](#DLM109186) and the capital notes are the same as the capital notes issued:
 
 - (a) new co-op:
 - (b) an associated person of new co-op:
@@ -2041,15 +2059,15 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 
 (2) The person to whom the capital notes are issued may require new co-op, by written notice to new co-op, to acquire some or all of those capital notes at any time within 6 weeks after their date of issue.
 
-(3) New co-op must repurchase capital notes under sub- section [(2)](#DLM106756)—
+(3) New co-op must repurchase capital notes under subsection (2)—
 
 - (a) by payment in cash; and
 - (b) at a price that is not less than 97.5% of the market price at which they were issued to the person; and
 - (c) within 10 working days after receiving the written notice.
 
-(4) New co-op must, by notice in writing, no later than the day on which the capital notes are issued under section [101](#DLM109186), advise every person to whom the capital notes are issued, of the following matters:
+(4) New co-op must, by notice in writing, no later than the day on which the capital notes are issued under [section 101](#DLM109186), advise every person to whom the capital notes are issued, of the following matters:
 
-- (a) that a person specified in paragraph [(a)](#DLM109192) or paragraph [(b)](#DLM109192) or paragraph [(c)](#DLM109192) of subsection (1) acquired or entered into an arrangement to acquire the capital notes:
+- (a) that a person specified in paragraph (a) or paragraph (b) or paragraph (c) of subsection (1) acquired or entered into an arrangement to acquire the capital notes:
 - (b) that the recipient of the notice may require new co-op to acquire some or all of the capital notes issued to the person, in cash:
 - (c) the price at which the person may require new co-op to acquire the capital notes:
 - (d) the date by which the person must make the requirement under this section.
@@ -2061,23 +2079,23 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 (1) This section applies if—
 
 - (a) the value of equities surrendered in a season minus the value of equities issued in that season exceeds 5% of the value of equities on issue on 31 May in the previous season; and
-- (b) new co-op's board considers and certifies that paying cash and issuing capital notes that exceed the 5% threshold described in paragraph [(a)](#DLM109193) would materially and adversely affect new co-op's ability to implement its business plan.
+- (b) new co-op’s board considers and certifies that paying cash and issuing capital notes that exceed the 5% threshold described in paragraph (a) would materially and adversely affect new co-op’s ability to implement its business plan.
 
-(2) If this section applies, new co-op may satisfy that part of the total value of equities surrendered that exceeds the 5% threshold referred to in subsection [(1)(a)](#DLM109193) by—
+(2) If this section applies, new co-op may satisfy that part of the total value of equities surrendered that exceeds the 5% threshold referred to in subsection (1)(a) by—
 
 - (a) payment in cash; or
-- (b) issuing capital notes, subject to section [102](#DLM109187) and section [103](#DLM109192); or
+- (b) issuing capital notes, subject to [section 102](#DLM109187) and [section 103](#DLM109192); or
 - (c) issuing redeemable preference shares; or
 - (d) a combination of cash, capital notes, and redeemable preference shares.
 
-(3) However, new co-op may satisfy all or part of any surrender amount that falls within the total value of equities covered by subsection [(2)](#DLM109193) by issuing supply redemption rights if the withdrawing shareholding farmer requests new co-op to do so.
+(3) However, new co-op may satisfy all or part of any surrender amount that falls within the total value of equities covered by subsection (2) by issuing supply redemption rights if the withdrawing shareholding farmer requests new co-op to do so.
 
-(4) In subsection [(1)(a)](#DLM109193), **equities** means co-operative shares and supply redemption rights in new co-op.
+(4) In subsection (1)(a), **equities** means co-operative shares and supply redemption rights in new co-op.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 15 December 2005, by section [3(1)](../2005/99-dairy-industry-restructuring-amendment-act-2005.md#DLM361702) Dairy Industry Restructuring Amendment Act 2005 (2005 No 99) by substituting the words “that part of the total value of equities surrendered” for the words “the surrender amount”.
-- Subsection (3) was amended, as from 15 December 2005, by section [3(2)](../2005/99-dairy-industry-restructuring-amendment-act-2005.md#DLM361702) Dairy Industry Restructuring Amendment Act 2005 (2005 No 99) by substituting the words “any surrender amount that falls within the total value of equities covered by subsection (2)” for the words “the surrender amount referred to in subsection (2)”.
+- Section 104(2): amended, on 15 December 2005, by [section 3(1)](../2005/99-dairy-industry-restructuring-amendment-act-2005.md#DLM361702) of the Dairy Industry Restructuring Amendment Act 2005 (2005 No 99).
+- Section 104(3): amended, on 15 December 2005, by [section 3(2)](../2005/99-dairy-industry-restructuring-amendment-act-2005.md#DLM361702) of the Dairy Industry Restructuring Amendment Act 2005 (2005 No 99).
 
 </details>
 
@@ -2085,14 +2103,14 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 
 #### 105 Provisions concerning redeemable preference shares
 
-New co-op must ensure that redeemable preference shares issued by it under section [104](#DLM109193)—
+New co-op must ensure that redeemable preference shares issued by it under [section 104](#DLM109193)—
 
 - (a) are tradeable; and
 - (b) have total face values that at least equal the surrender amount for which they are issued; and
 - (c) bear a dividend at a rate that is 50% or more of the interest rate on capital notes issued at the same time as, or most recently before, the redeemable preference shares; and
 - (d) entitle the holder to accumulate unpaid dividends; and
-- (e) are convertible, at the holder's election, at not less than their face values, into co-operative shares that the holder is entitled to hold under new co-op's constitution at a time specified by new co-op, but not later than 3 years after their issue; and
-- (f) are redeemable, at the holder's election, for cash or capital notes (as determined by new co-op) at a time specified by new co-op, but not later than 3 years after their issue.
+- (e) are convertible, at the holder’s election, at not less than their face values, into co-operative shares that the holder is entitled to hold under new co-op’s constitution at a time specified by new co-op, but not later than 3 years after their issue; and
+- (f) are redeemable, at the holder’s election, for cash or capital notes (as determined by new co-op) at a time specified by new co-op, but not later than 3 years after their issue.
 
 ### Regulation of milk supply
 
@@ -2107,7 +2125,7 @@ New co-op must ensure that redeemable preference shares issued by it under secti
 
 (2) New co-op must ensure that the terms and effect of securities offered or issued in new co-op are the same for new entrants as for shareholding farmers.
 
-(3) In this section, **securities** has the same meaning as in section [2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
+(3) In this section, **securities** has the same meaning as in [section 2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
 
 (4) New co-op must not treat a shareholding farmer who exercises an entitlement under this subpart any less favourably than a shareholding farmer who does not do so.
 
@@ -2117,16 +2135,16 @@ New co-op must ensure that redeemable preference shares issued by it under secti
 
 (1) New co-op must offer new entrants contracts for milk supply as shareholding farmers for 1 season.
 
-(2) New co-op may offer new entrants and shareholding farmers longer-term contracts for milk supply if new co-op complies with subsection [(3)](#DLM109501).
+(2) New co-op may offer new entrants and shareholding farmers longer-term contracts for milk supply if new co-op complies with subsection (3).
 
 (3) New co-op must ensure that, at all times, 33% or a greater percentage of the milksolids produced within a 160 kilometre radius of any point in New Zealand—
 
 - (a) is supplied under contracts with independent processors; or
 - (b) is supplied under contracts with new co-op that—
   - (i) expire or may be terminated by the supplier at the end of the current season without penalty to the supplier; and
-  - (ii) on expiry or termination, end all the supplier's obligations to supply milk to new co-op.
+  - (ii) on expiry or termination, end all the supplier’s obligations to supply milk to new co-op.
 
-(4) A requirement in a supply contract that the supplier give new co-op up to 3 months' notice to terminate the contract is not a penalty under subsection [(3)(b)(i)](#DLM109501).
+(4) A requirement in a supply contract that the supplier give new co-op up to 3 months’ notice to terminate the contract is not a penalty under subsection (3)(b)(i).
 
 <a id="DLM109502"></a>
 
@@ -2134,9 +2152,9 @@ New co-op must ensure that redeemable preference shares issued by it under secti
 
 (1) Shareholding farmers are entitled to allocate to independent processors up to 20% of their weekly production throughout the season.
 
-(2) Subsection [(1)](#DLM109502) does not entitle shareholding farmers to allocate to independent processors in any month other than October a higher percentage of their weekly production than their average weekly allocation to independent processors in October.
+(2) Subsection (1) does not entitle shareholding farmers to allocate to independent processors in any month other than October a higher percentage of their weekly production than their average weekly allocation to independent processors in October.
 
-(3) A shareholding farmer who exercises the entitlement in subsection [(1)](#DLM109502) must give new co-op 20 working days' notice of the arrangements for the collection of milk allocated to independent processors.
+(3) A shareholding farmer who exercises the entitlement in subsection (1) must give new co-op 20 working days’ notice of the arrangements for the collection of milk allocated to independent processors.
 
 (4) If new co-op requires separate storage, milk supplied to independent processors must be stored in milk vats that are separate from milk vats that store milk for supply to new co-op.
 
@@ -2146,21 +2164,21 @@ New co-op must ensure that redeemable preference shares issued by it under secti
 
 #### 109 Sale of milk vats
 
-(1) A shareholding farmer who withdraws totally from new co-op may require new co-op to sell, and new co-op must sell, a milk vat situated on the withdrawing shareholding farmer's farm to—
+(1) A shareholding farmer who withdraws totally from new co-op may require new co-op to sell, and new co-op must sell, a milk vat situated on the withdrawing shareholding farmer’s farm to—
 
 - (a) the shareholding farmer; or
 - (b) an independent processor, if the independent processor has agreed with the shareholding farmer to buy the milk vat.
 
-(2) A shareholding farmer must notify new co-op of a requirement to sell a milk vat under subsection [(1)](#DLM109503) with the relevant notice of withdrawal.
+(2) A shareholding farmer must notify new co-op of a requirement to sell a milk vat under subsection (1) with the relevant notice of withdrawal.
 
 (3) A sale of a milk vat by new co-op under this section must be at market value.
 
-(4) If new co-op and the buyer of the milk vat do not agree on the market value of the milk vat within 10 working days of receipt by new co-op of the notification under subsection [(2)](#DLM109503), the following provisions apply:
+(4) If new co-op and the buyer of the milk vat do not agree on the market value of the milk vat within 10 working days of receipt by new co-op of the notification under subsection (2), the following provisions apply:
 
 - (a) new co-op and the buyer will attempt to agree on a valuer within a further 10 working days:
 - (b) if new co-op and the buyer do not agree on a valuer within that time, the New Zealand Property Institute Incorporated must appoint a valuer:
-- (c) a valuer appointed under paragraph [(a)](#DLM109503) or paragraph [(b)](#DLM109503) acts as an expert:
-- (d) the valuer's decision is binding on new co-op and the buyer, and is not appealable:
+- (c) a valuer appointed under paragraph (a) or paragraph (b) acts as an expert:
+- (d) the valuer’s decision is binding on new co-op and the buyer, and is not appealable:
 - (e) the costs of valuing a milk vat and appointing a valuer must be shared equally by new co-op and the buyer.
 
 (5) New co-op must not require payment for a milk vat sold under this section before the end of the season in which the shareholding farmer gives notice of withdrawal to new co-op.
@@ -2171,7 +2189,7 @@ New co-op must ensure that redeemable preference shares issued by it under secti
 
 #### 110 Purpose
 
-The purpose of the transitional provisions in sections [111 to 114](#DLM109508) is to ensure that, if either or both of The Tatua Co-operative Dairy Company Limited (**Tatua**) or Westland Co-operative Dairy Co Limited (**Westland**) do not amalgamate with new co-op (or a wholly-owned subsidiary of new co-op), that exiting company has a reasonable opportunity to establish its own export marketing arrangements, by ensuring that—
+The purpose of the transitional provisions in [sections 111 to 114](#DLM109508) is to ensure that, if either or both of The Tatua Co-operative Dairy Company Limited (**Tatua**) or Westland Co-operative Dairy Co Limited (**Westland**) do not amalgamate with new co-op (or a wholly-owned subsidiary of new co-op), that exiting company has a reasonable opportunity to establish its own export marketing arrangements, by ensuring that—
 
 - (a) new co-op provides it with information about the export marketing of its produce; and
 - (b) new co-op provides it with access to export marketing services for a transitional period.
@@ -2180,16 +2198,16 @@ The purpose of the transitional provisions in sections [111 to 114](#DLM109508) 
 
 #### 111 Application
 
-The transitional provisions in sections [110 to 114](#DLM109505) apply subject to any agreement that Tatua and Westland may reach with new co-op.
+The transitional provisions in [sections 110 to 114](#DLM109505) apply subject to any agreement that Tatua and Westland may reach with new co-op.
 
 <a id="DLM109509"></a>
 
 #### 112 New co-op must supply information
 
-(1) Tatua or Westland may from time to time, by notice in writing to new co-op, require new co-op to supply it with the information specified in subsection [(2)](#DLM109509) for produce—
+(1) Tatua or Westland may from time to time, by notice in writing to new co-op, require new co-op to supply it with the information specified in subsection (2) for produce—
 
 - (a) supplied by the exiting company and exported by the Board (or its subsidiaries) in the 1999/2000 or 2000/2001 season or during the period beginning on 1 June 2001 and ending with the amalgamation date; or
-- (b) purchased from the exiting company by new co-op (or its subsidiaries) as required under section [113](#DLM109510).
+- (b) purchased from the exiting company by new co-op (or its subsidiaries) as required under [section 113](#DLM109510).
 
 (2) The information that may be required is as follows:
 
@@ -2199,7 +2217,7 @@ The transitional provisions in sections [110 to 114](#DLM109505) apply subject t
 - (d) information held by the Board, new co-op, or any of their subsidiaries as to the payment history and creditworthiness of those customers; and
 - (e) information held by the Board, new co-op, or any of their subsidiaries as to customer satisfaction with, or complaints about, that produce.
 
-(3) If a supply contract referred to in subsection [(2)](#DLM109509) relates to produce from more than 1 supplier or produce of more than 1 type, the information supplied to Tatua or Westland must cover all the matters relevant to the produce of the type supplied by that company under the contract, but need not cover matters relevant only to produce from other suppliers or other types of produce.
+(3) If a supply contract referred to in subsection (2) relates to produce from more than 1 supplier or produce of more than 1 type, the information supplied to Tatua or Westland must cover all the matters relevant to the produce of the type supplied by that company under the contract, but need not cover matters relevant only to produce from other suppliers or other types of produce.
 
 (4) New co-op must supply any information required by Tatua or Westland in accordance with this section to the exiting company as soon as reasonably practicable and in any event not later than 20 working days after the requirement is sent.
 
@@ -2209,54 +2227,54 @@ The transitional provisions in sections [110 to 114](#DLM109505) apply subject t
 
 (1) Tatua or Westland may from time to time, by notice in writing to new co-op, require new co-op to purchase some of the dairy produce produced by Tatua or Westland, as the case may be.
 
-(2) New co-op must then purchase that produce from Tatua or Westland, as the case may be, subject to the restrictions in subsections [(3) to (6)](#DLM109510).
+(2) New co-op must then purchase that produce from Tatua or Westland, as the case may be, subject to the restrictions in subsections (3) to (6).
 
 (3) The quantity of produce that Tatua and Westland may require new co-op to purchase must not exceed—
 
 - (a) for any particular type of produce, the amount of produce of that type that was supplied by Tatua or Westland, as the case may be, to the Board in the 1999/2000 or the 2000/2001 season or during the period beginning on 1 June 2001 and ending with the amalgamation date, whichever is the higher; and
-- (b) for all produce in aggregate for that company, the maximum amounts in subsections [(4)](#DLM109510) and [(5)](#DLM109510).
+- (b) for all produce in aggregate for that company, the maximum amounts in subsections (4) and (5).
 
 (4) The maximum amount of produce that Tatua may require new co-op to purchase is—
 
-- (a) in the 2001/2002 season, 7,650 tonnes:
-- (b) in the 2002/2003 season, 5,950 tonnes:
-- (c) in the 2003/2004 season, 4,250 tonnes.
+- (a) in the 2001/2002 season, 7 650 tonnes:
+- (b) in the 2002/2003 season, 5 950 tonnes:
+- (c) in the 2003/2004 season, 4 250 tonnes.
 
 (5) The maximum amount of produce that Westland may require new co-op to purchase is—
 
-- (a) in the 2001/2002 season, 47,700 tonnes:
-- (b) in the 2002/2003 season, 37,100 tonnes:
-- (c) in the 2003/2004 season, 26,500 tonnes.
+- (a) in the 2001/2002 season, 47 700 tonnes:
+- (b) in the 2002/2003 season, 37 100 tonnes:
+- (c) in the 2003/2004 season, 26 500 tonnes.
 
-(6) Produce supplied to the Board during the period beginning on 1 June 2001 and ending with the amalgamation date counts towards the maximum amounts specified under subsections [(3)(a)](#DLM109510) and [(4)(a)](#DLM109510) and [(5)(a)](#DLM109510).
+(6) Produce supplied to the Board during the period beginning on 1 June 2001 and ending with the amalgamation date counts towards the maximum amounts specified under subsections (3)(a) and (4)(a) and (5)(a).
 
-(7) Tatua and Westland must give new co-op no less than 60 working days notice of a requirement that new co-op purchase produce under this section.
+(7) Tatua and Westland must give new co-op no less than 60 working days’ notice of a requirement that new co-op purchase produce under this section.
 
 (8) However, in the case of produce that Tatua or Westland requires new co-op to purchase in the 60-working-day period beginning on the amalgamation date, Tatua and Westland must give new co-op the requirement within 5 working days of the amalgamation date.
 
 <a id="DLM109511"></a>
 
-#### 114 Terms of purchase of exiting company's produce
+#### 114 Terms of purchase of exiting company’s produce
 
-(1) New co-op must, in respect of the produce purchased under section [113](#DLM109510),—
+(1) New co-op must, in respect of the produce purchased under [section 113](#DLM109510),—
 
 - (a) offer to Tatua and Westland terms and conditions of supply that are reasonable, having regard to the terms and conditions of supply that Tatua and Westland received from the Board during the period beginning on 1 June 1999 and ending with the amalgamation date; and
 - (b) pay Tatua or Westland, for each type of produce purchased under that section, no less than the net sales revenue minus an agency fee.
 
-(2) In subsection [(1)(b)](#DLM109511),—
+(2) In subsection (1)(b),—
 
-**agency fee** means a fee set by new co-op of no greater than 4% of the FOB (free on board) sales value of the exiting company's produce
+**agency fee** means a fee set by new co-op of no greater than 4% of the FOB (free on board) sales value of the exiting company’s produce
 
 **net sales revenue** is the higher of—
 
-- (a) the selling price of the exiting company's produce less the sales costs (adjusted, if the produce is exported to a designated market, to remove the value of premiums arising from new co-op's export licences to designated markets); or
-- (b) new co-op's average worldwide revenue for produce of the same type (excluding sales to designated markets) minus new co-op's average reasonable costs of those sales
+- (a) the selling price of the exiting company’s produce less the sales costs (adjusted, if the produce is exported to a designated market, to remove the value of premiums arising from new co-op’s export licences to designated markets); or
+- (b) new co-op’s average worldwide revenue for produce of the same type (excluding sales to designated markets) minus new co-op’s average reasonable costs of those sales
 
 **sales costs** means—
 
 - (a) internal New Zealand and international freight, financing, and insurance costs; and
-- (b) all customs duties; and
-- (c) all other reasonable charges, costs, and expenses related to the supply and delivery of the exiting company's produce to a customer.
+- (b) all Customs duties; and
+- (c) all other reasonable charges, costs, and expenses related to the supply and delivery of the exiting company’s produce to a customer.
 
 ### Regulatory powers
 
@@ -2271,16 +2289,16 @@ The transitional provisions in sections [110 to 114](#DLM109505) apply subject t
   - (ii) components of milk:
   - (iii) products derived from milk:
   - (iv) transportation, processing, and packaging of milk, components of milk, and products derived from milk; and
-- (b) prescribe the terms of supply for goods or services regulated under paragraph [(a)](#DLM109519), and specify a price, or a methodology for determining a price, for those goods or services; and
-- (c) subject to subsection [(2)](#DLM109519), limit the amount of goods or services that new co-op is required to supply, including different limitations for—
+- (b) prescribe the terms of supply for goods or services regulated under paragraph (a), and specify a price, or a methodology for determining a price, for those goods or services; and
+- (c) subject to subsection (2), limit the amount of goods or services that new co-op is required to supply, including different limitations for—
   - (i) different independent processors; and
   - (ii) different geographical areas; and
-- (d) allow new co-op to require independent processors to give new co-op advance notice of their requirements for the goods or services to which regulations under paragraph [(a)](#DLM109519) apply, prescribe the maximum period of advance notice that it may require, and authorise new co-op to require buyers to buy the amount of goods or services specified in an advance notice; and
+- (d) allow new co-op to require independent processors to give new co-op advance notice of their requirements for the goods or services to which regulations under paragraph (a) apply, prescribe the maximum period of advance notice that it may require, and authorise new co-op to require buyers to buy the amount of goods or services specified in an advance notice; and
 - (e) empower the Commerce Commission to fix a discount rate in calculating the price of goods or services regulated under this section; and
 - (f) require new co-op and independent processors to provide periodic returns of milksolids collected from dairy farmers; and
 - (g) authorise new co-op to perform obligations imposed by the regulations through an associated person.
 
-(2) Regulations made under subsection [(1)](#DLM109519) must not require new co-op to supply a total amount of goods or services that exceeds, in the Minister's opinion, 5% of the amount of those goods or services produced by, or supplied to, new co-op, as the case may be.
+(2) Regulations made under subsection (1) must not require new co-op to supply a total amount of goods or services that exceeds, in the Minister’s opinion, 5% of the amount of those goods or services produced by, or supplied to, new co-op, as the case may be.
 
 (3) A regulation under this section is not invalid because it leaves a matter or thing to be decided by a person.
 
@@ -2297,25 +2315,25 @@ The transitional provisions in sections [110 to 114](#DLM109505) apply subject t
   - (iv) the pay-outs to shareholding farmers for the supply of milk to new co-op:
   - (v) forecasts of the price of dairy goods and services, including components of those prices and information used to calculate those prices:
   - (vi) prices for dairy goods or services, including components of those prices and information and methodologies used to calculate those prices:
-  - (vii) the total volume of dairy goods or services that new co-op has contracted to supply to independent processors under regulations made under section [115](#DLM109519), for current or future seasons:
+  - (vii) the total volume of dairy goods or services that new co-op has contracted to supply to independent processors under regulations made under [section 115](#DLM109519), for current or future seasons:
   - (viii) the market price of capital notes:
   - (ix) average premiums payable for winter milk in particular areas; and
 - (b) prescribe when and how the information must be published; and
-- (c) prescribe the form of statutory declaration and who must provide it under section [117(4)](#DLM109521).
+- (c) prescribe the form of statutory declaration and who must provide it under [section 117(4)](#DLM109521).
 
-(2) Disclosure of information required by regulations made under subsection [(1)](#DLM109520) is not an offer nor an advertisement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
+(2) Disclosure of information required by regulations made under subsection (1) is not an offer nor an advertisement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
 
 <a id="DLM109521"></a>
 
 #### 117 Information to be supplied to Commission
 
-(1) New co-op must send a copy of the information that it is required to publish by regulations under section [116](#DLM109520) to the Commission within 3 working days of publication.
+(1) New co-op must send a copy of the information that it is required to publish by regulations under [section 116](#DLM109520) to the Commission within 3 working days of publication.
 
-(2) The Commission may request (in writing) information, statements, or reports from new co-op to monitor new co-op's compliance with regulations made under section [116](#DLM109520).
+(2) The Commission may request (in writing) information, statements, or reports from new co-op to monitor new co-op’s compliance with regulations made under [section 116](#DLM109520).
 
-(3) New co-op must comply with a request under subsection [(2)](#DLM109521) within 20 working days of receiving the request or within a longer period allowed by the Commission.
+(3) New co-op must comply with a request under subsection (2) within 20 working days of receiving the request or within a longer period allowed by the Commission.
 
-(4) Information, statements, or reports supplied to the Commission under this section must be verified by statutory declaration in the form, and by the persons, prescribed by regulations made under section [116(1)(c)](#DLM109520).
+(4) Information, statements, or reports supplied to the Commission under this section must be verified by statutory declaration in the form, and by the persons, prescribed by regulations made under [section 116(1)(c)](#DLM109520).
 
 <a id="DLM109522"></a>
 
@@ -2323,20 +2341,20 @@ The transitional provisions in sections [110 to 114](#DLM109505) apply subject t
 
 (1) Every person commits an offence against this section who—
 
-- (a) fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under section [116](#DLM109520); or
-- (b) fails, without reasonable excuse, to comply with the requirements of section [117(1)](#DLM109521) and [(3)](#DLM106757).
+- (a) fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under [section 116](#DLM109520); or
+- (b) fails, without reasonable excuse, to comply with the requirements of [section 117(1) and (3)](#DLM109521).
 
-(2) Every person commits an offence against this section who makes a false declaration under section [117(4)](#DLM109521) in relation to any information, statement, or report supplied under section [117(1)](#DLM109521) or [(3)](#DLM106757).
+(2) Every person commits an offence against this section who makes a false declaration under [section 117(4)](#DLM109521) in relation to any information, statement, or report supplied under section 117(1) or (3).
 
-(3) Every person who commits an offence against subsection [(1)](#DLM109522) is liable on summary conviction to a fine not exceeding $200,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
+(3) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $200,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
 
-(4) Every person who commits an offence against subsection [(2)](#DLM109522) is liable on summary conviction to a fine not exceeding $20,000.
+(4) Every person who commits an offence against subsection (2) is liable on summary conviction to a fine not exceeding $20,000.
 
 <a id="DLM109523"></a>
 
 #### 119 Regulations prescribing fees
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing fees for applications to the Commission under section [120](#DLM109525).
+The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing fees for applications to the Commission under [section 120](#DLM109525).
 
 ### Determination by Commission
 
@@ -2344,9 +2362,9 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 #### 120 Determination to resolve conflict
 
-(1) A person may apply to the Commission for a determination if the person has a dispute with new co-op about the application of this subpart or regulations made under section [115](#DLM109519).
+(1) A person may apply to the Commission for a determination if the person has a dispute with new co-op about the application of this subpart or regulations made under [section 115](#DLM109519).
 
-(2) Despite subsection [(1)](#DLM109525), the Commission may reject an application, and return it to the applicant (and do no more in relation to the application), if, in the Commission's opinion,—
+(2) Despite subsection (1), the Commission may reject an application, and return it to the applicant (and do no more in relation to the application), if, in the Commission’s opinion,—
 
 - (a) the dispute is not genuine or is vexatious or frivolous; or
 - (b) the applicant does not have a direct financial interest in the matter to which the application relates; or
@@ -2355,13 +2373,13 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (3) The Commission may consider related applications together.
 
-(4) An application under subsection [(1)](#DLM109525) must be made within 3 years after the matter giving rise to the dispute arose.
+(4) An application under subsection (1) must be made within 3 years after the matter giving rise to the dispute arose.
 
 <a id="DLM109526"></a>
 
 #### 121 Requirements for application
 
-An application made under section [120(1)](#DLM109525) must—
+An application made under [section 120(1)](#DLM109525) must—
 
 - (a) be in writing; and
 - (b) be given in the prescribed manner, if any; and
@@ -2372,7 +2390,7 @@ An application made under section [120(1)](#DLM109525) must—
 
 #### 122 Commission must notify parties
 
-On receiving an application made correctly under section [121](#DLM109526), the Commission—
+On receiving an application made correctly under [section 121](#DLM109526), the Commission—
 
 - (a) must notify new co-op in writing that the application has been made; and
 - (b) must provide a copy of the application to new co-op; and
@@ -2398,10 +2416,10 @@ The Commission must complete a determination as soon as practicable after it has
 
 #### 125 Requirements for determinations
 
-In deciding whether to make a determination under section [123(a)](#DLM109528) and in making a determination under section [124](#DLM109529), the Commission must—
+In deciding whether to make a determination under [section 123(a)](#DLM109528) and in making a determination under [section 124](#DLM109529), the Commission must—
 
-- (a) consider the purpose in section [70](#DLM109146); and
-- (b) consider whether the decision or determination promotes the principles specified in section [71](#DLM109147)
+- (a) consider the purpose in [section 70](#DLM109146); and
+- (b) consider whether the decision or determination promotes the principles specified in [section 71](#DLM109147)
 
 <a id="DLM109531"></a>
 
@@ -2409,7 +2427,7 @@ In deciding whether to make a determination under section [123(a)](#DLM109528) a
 
 (1) A determination by the Commission must—
 
-- (a) state the Commission's decision on the matters in dispute; and
+- (a) state the Commission’s decision on the matters in dispute; and
 - (b) state clearly whether a breach of this subpart or any regulations has occurred; and
 - (c) include the reasons for the determination; and
 - (d) include the terms and conditions on which the determination is made; and
@@ -2432,22 +2450,22 @@ For a determination made under this subpart, the Commission—
 
 (1) An applicant for a determination may, at any time, withdraw the application by written notice to the Commission.
 
-(2) If the Commission receives a notice of withdrawal under subsection [(1)](#DLM109533),—
+(2) If the Commission receives a notice of withdrawal under subsection (1),—
 
 - (a) it must notify the parties to the determination, or to an application for a determination, of the withdrawal and do no more in relation to the application; and
-- (b) it may apportion costs under section [129](#DLM109534).
+- (b) it may apportion costs under [section 129](#DLM109534).
 
 <a id="DLM109534"></a>
 
-#### 129 Parties' costs
+#### 129 Parties’ costs
 
 (1) The parties to a determination or application for a determination bear their own costs.
 
-(2) However, the Commission may, by written direction to a party to a determination or to an application for a determination, require that party to meet some or all of the other party's costs in respect of the determination or application if, in the opinion of the Commission, the party has contributed unreasonably to costs or delays.
+(2) However, the Commission may, by written direction to a party to a determination or to an application for a determination, require that party to meet some or all of the other party’s costs in respect of the determination or application if, in the opinion of the Commission, the party has contributed unreasonably to costs or delays.
 
-(3) A party in whose favour a direction under subsection [(2)](#DLM109534) is given may enforce that direction by filing it in the prescribed form (if any) in the Wellington Registry of the High Court.
+(3) A party in whose favour a direction under subsection (2) is given may enforce that direction by filing it in the prescribed form (if any) in the Wellington Registry of the High Court.
 
-(4) A direction that is filed in the High Court under subsection [(3)](#DLM109534) is enforceable as a judgment of the High Court in its civil jurisdiction.
+(4) A direction that is filed in the High Court under subsection (3) is enforceable as a judgment of the High Court in its civil jurisdiction.
 
 <a id="DLM109535"></a>
 
@@ -2457,7 +2475,7 @@ The Commission may amend a determination to clarify it if—
 
 - (a) the Commission, on its own initiative or on the application of a party to the determination, considers that a determination requires clarification; and
 - (b) the clarification is either not material to any person affected by the determination or is agreed to by the parties to the determination; and
-- (c) No appeal of the determination is pending.
+- (c) no appeal of the determination is pending.
 
 <a id="DLM109536"></a>
 
@@ -2469,7 +2487,7 @@ The Commission may amend a determination to clarify it if—
 - (b) the determination requires clarification in a material respect and is not agreed to by all persons affected by the determination; or
 - (c) the determination was made on the basis of information that was materially false or misleading.
 
-(2) Despite subsection [(1)](#DLM109536), a determination may not be reconsidered if an appeal of the determination is pending.
+(2) Despite subsection (1), a determination may not be reconsidered if an appeal of the determination is pending.
 
 (3) In reconsidering a determination, the Commission must follow the same process that was followed for the initial determination.
 
@@ -2482,13 +2500,13 @@ The Commission may amend a determination to clarify it if—
 (1) A party to a determination made under this subpart may appeal to the High Court against—
 
 - (a) the determination, including an amended or reconsidered determination, on a question of law:
-- (b) a decision of the Commission not to clarify a determination under section [130](#DLM109535) on a question of law:
-- (c) a decision of the Commission not to reconsider a determination under section [131](#DLM109536) on a question of law.
+- (b) a decision of the Commission not to clarify a determination under [section 130](#DLM109535) on a question of law:
+- (c) a decision of the Commission not to reconsider a determination under [section 131](#DLM109536) on a question of law.
 
-(2) Despite subsection [(1)](#DLM109537), no party may appeal against a determination made under this subpart—
+(2) Despite subsection (1), no party may appeal against a determination made under this subpart—
 
-- (a) while a clarification of the determination under section [130](#DLM109535) is pending; or
-- (b) while a reconsideration of the determination under section [131](#DLM109536) is pending.
+- (a) while a clarification of the determination under [section 130](#DLM109535) is pending; or
+- (b) while a reconsideration of the determination under [section 131](#DLM109536) is pending.
 
 (3) If appeal or judicial review proceedings are commenced about a determination, the determination continues to have effect and is enforceable as if the proceedings had not been commenced until the proceedings are finally disposed of.
 
@@ -2498,7 +2516,7 @@ The Commission may amend a determination to clarify it if—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5) was repealed, as from 1 January 2004, by section [48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 132(5): repealed, on 1 January 2004, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -2508,9 +2526,9 @@ The Commission may amend a determination to clarify it if—
 
 (1) A party to a determination made under this subpart, or the Commission, may enforce the determination by filing it in the prescribed form (if any) in the Wellington Registry of the High Court.
 
-(2) A determination filed in the High Court under subsection [(1)](#DLM109539) is enforceable as a judgment of the High Court in its civil jurisdiction.
+(2) A determination filed in the High Court under subsection (1) is enforceable as a judgment of the High Court in its civil jurisdiction.
 
-(3) A party who has filed a determination in the High Court under subsection [(1)](#DLM109539) must file in the High Court in the prescribed form (if any) any clarification or reconsideration of the determination.
+(3) A party who has filed a determination in the High Court under subsection (1) must file in the High Court in the prescribed form (if any) any clarification or reconsideration of the determination.
 
 ### Levy
 
@@ -2522,15 +2540,15 @@ The Commission may amend a determination to clarify it if—
 
 (2) The order must specify the amount of the levy or the way the levy must be calculated.
 
-(3) The Minister must calculate the amount of the levy so as to ensure that the costs to the Commission estimated under subsection [(4)](#DLM109541) are met fully from the levy.
+(3) The Minister must calculate the amount of the levy so as to ensure that the costs to the Commission estimated under subsection (4) are met fully from the levy.
 
-(4) In calculating estimated costs under subsection [(3)](#DLM109541), the Commission—
+(4) In calculating estimated costs under subsection (3), the Commission—
 
 - (a) may include—
   - (i) the cost of making determinations; and
   - (ii) the cost of enforcing this subpart; and
   - (iii) the cost of enforcing determinations in the High Court; and
-  - (iv) over-recoveries or under-recoveries referred to in subsection [(9)](#DLM109541); and
+  - (iv) over-recoveries or under-recoveries referred to in subsection (9); and
 - (b) must exclude—
   - (i) the cost of taking other proceedings in the High Court, or defending proceedings against the Commission in the High Court; and
   - (ii) the cost of investigations that are not related to complaints or determinations made under this subpart; and
@@ -2542,7 +2560,7 @@ The Commission may amend a determination to clarify it if—
 
 (7) New co-op must pay any levy required by regulations made under this section.
 
-(8) The Minister must consult with new co-op before making a recommendation under subsection [(1)](#DLM109541).
+(8) The Minister must consult with new co-op before making a recommendation under subsection (1).
 
 (9) The Minister may—
 
@@ -2563,9 +2581,9 @@ This subpart applies despite anything in the constitution of new co-op or the [C
 
 #### 136 Making and giving applications or notices
 
-(1) Applications or notices made or given under sections [73 to 109](#DLM109150) may be delivered, posted, or sent by facsimile or electronically.
+(1) Applications or notices made or given under [sections 73 to 109](#DLM109150) may be delivered, posted, or sent by facsimile or electronically.
 
-(2) Sections [137 to 139](#DLM109545) apply to applications or notices under this section.
+(2) [Sections 137 to 139](#DLM109545) apply to applications or notices under this section.
 
 <a id="DLM109545"></a>
 
@@ -2597,50 +2615,50 @@ An application or notice sent electronically is made or given at the time that t
 
 The High Court may hear and determine the following matters:
 
-- (a) proceedings for recovering pecuniary penalties under section [141](#DLM109550):
-- (b) applications for injunctions under section [142](#DLM109551):
-- (c) actions for damages under section [143](#DLM109552).
+- (a) proceedings for recovering pecuniary penalties under [section 141](#DLM109550):
+- (b) applications for injunctions under [section 142](#DLM109551):
+- (c) actions for damages under [section 143](#DLM109552).
 
 <a id="DLM109550"></a>
 
 #### 141 Pecuniary penalties
 
-(1) If the Court is satisfied, on the application of the Commission, that a person has contravened this subpart or regulations made under section [115](#DLM109519), the Court may order the person to pay to the Crown a pecuniary penalty that the Court determines to be appropriate.
+(1) If the court is satisfied, on the application of the Commission, that a person has contravened this subpart or regulations made under [section 115](#DLM109519), the court may order the person to pay to the Crown a pecuniary penalty that the court determines to be appropriate.
 
-(2) The maximum amount of a pecuniary penalty under subsection [(1)](#DLM109550) is the same as the amount that applies under section [80](../1986/5-commerce-act-1986.md#DLM89442) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
+(2) The maximum amount of a pecuniary penalty under subsection (1) is the same as the amount that applies under [section 80](../1986/5-commerce-act-1986.md#DLM89442) of the Commerce Act 1986.
 
-(3) Despite section [145](#DLM109554), section [79](../1986/5-commerce-act-1986.md#DLM89439) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) does not apply to proceedings under this section.
+(3) Despite [section 145](#DLM109554), [section 79](../1986/5-commerce-act-1986.md#DLM89439) of the Commerce Act 1986 does not apply to proceedings under this section.
 
 <a id="DLM109551"></a>
 
 #### 142 Injunctions
 
-If the Court is satisfied, on the application of the Commission or any other person, that a person has contravened this subpart or regulations made under section [115](#DLM109519), the Court may grant an injunction restraining a person from continuing the contravention.
+If the court is satisfied, on the application of the Commission or any other person, that a person has contravened this subpart or regulations made under [section 115](#DLM109519), the court may grant an injunction restraining a person from continuing the contravention.
 
 <a id="DLM109552"></a>
 
 #### 143 Actions for damages
 
-(1) Every person is liable for damages for loss or damage caused by that person engaging in conduct that constitutes a contravention of this subpart or regulations made under section [115](#DLM109519).
+(1) Every person is liable for damages for loss or damage caused by that person engaging in conduct that constitutes a contravention of this subpart or regulations made under [section 115](#DLM109519).
 
-(2) Sections [82](../1986/5-commerce-act-1986.md#DLM89467) and [82A](../1986/5-commerce-act-1986.md#DLM89469) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) apply to actions for damages under this section.
+(2) [Sections 82](../1986/5-commerce-act-1986.md#DLM89467) and [82A](../1986/5-commerce-act-1986.md#DLM89469) of the Commerce Act 1986 apply to actions for damages under this section.
 
 <a id="DLM109553"></a>
 
 #### 144 Miscellaneous
 
-(1) In determining an appropriate penalty under section [141](#DLM109550), the Court must have regard to all relevant matters, including the following:
+(1) In determining an appropriate penalty under [section 141](#DLM109550), the court must have regard to all relevant matters, including the following:
 
-- (a) the purpose and principles of this subpart, as expressed in sections [70](#DLM109146) and [71](#DLM109147):
+- (a) the purpose and principles of this subpart, as expressed in [sections 70](#DLM109146) and [71](#DLM109147):
 - (b) the nature and extent of the act or omission:
 - (c) the nature and extent of any loss or damage suffered by any person as a result of the act or omission:
 - (d) in the case of a body corporate, the nature and extent of any commercial gain resulting from the contravention:
 - (e) the circumstances in which the act or omission took place:
-- (f) whether or not the person has previously been found by the Court in proceedings under this subpart to have engaged in similar conduct.
+- (f) whether or not the person has previously been found by the court in proceedings under this subpart to have engaged in similar conduct.
 
 (2) The standard of proof in proceedings under this subpart is the standard of proof that applies in civil proceedings.
 
-(3) In any proceedings under this subpart, the Commission, on the order of the Court, may obtain discovery and administer interrogatories.
+(3) In any proceedings under this subpart, the Commission, on the order of the court, may obtain discovery and administer interrogatories.
 
 (4) Proceedings under this subpart may be commenced within 3 years after the matter giving rise to the contravention arose.
 
@@ -2648,33 +2666,33 @@ If the Court is satisfied, on the application of the Commission or any other per
 
 <a id="DLM109554"></a>
 
-#### 145 Application of [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) provisions
+#### 145 Application of Commerce Act 1986 provisions
 
 The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) apply with all necessary modifications:
 
-- (a) sections [15 to 17](../1986/5-commerce-act-1986.md#DLM88206) (proceedings of the Commission):
-- (b) sections [77](../1986/5-commerce-act-1986.md#DLM89425) and [78](../1986/5-commerce-act-1986.md#DLM89430) (lay members):
-- (c) section [79](../1986/5-commerce-act-1986.md#DLM89439) (evidence not otherwise admissible):
-- (d) section [88](../1986/5-commerce-act-1986.md#DLM89490) (general provisions relating to granting of injunctions):
-- (e) section [88A](../1986/5-commerce-act-1986.md#DLM89493) (when undertakings as to damages not required):
-- (f) section [89](../1986/5-commerce-act-1986.md#DLM89495) (other orders):
-- (g) section [90](../1986/5-commerce-act-1986.md#DLM89496) (conduct by servants or agents):
-- (h) section [98](../1986/5-commerce-act-1986.md#DLM89917) (Commission may require person to supply information or documents or give evidence):
-- (i) section [98A](../1986/5-commerce-act-1986.md#DLM89919) (power to search):
-- (j) sections [98B](../1986/5-commerce-act-1986.md#DLM89922) to [98G](../1986/5-commerce-act-1986.md#DLM89932) (relating to warrants, etc):
-- (k) section [99](../1986/5-commerce-act-1986.md#DLM89937) (powers of Commission to take evidence):
-- (l) section [100](../1986/5-commerce-act-1986.md#DLM89944) (powers of Commission to prohibit disclosure of information, documents, and evidence):
-- (m) sections [101](../1986/5-commerce-act-1986.md#DLM89948) and [102](../1986/5-commerce-act-1986.md#DLM89950) (notices):
-- (n) section [103](../1986/5-commerce-act-1986.md#DLM89951) (offences):
-- (o) section [104](../1986/5-commerce-act-1986.md#DLM89955) (determinations of Commission):
-- (p) section [106](../1986/5-commerce-act-1986.md#DLM89961) (proceedings privileged):
-- (q) section [106A](../1986/5-commerce-act-1986.md#DLM89967) (judicial notice):
-- (r) section [109](../1986/5-commerce-act-1986.md#DLM89981) (Commission may prescribe forms).
+- (a) [sections 15 to 17](../1986/5-commerce-act-1986.md#DLM88206) (proceedings of the Commission):
+- (b) [sections 77](../1986/5-commerce-act-1986.md#DLM89425) and [78](../1986/5-commerce-act-1986.md#DLM89430) (lay members):
+- (c) [section 79](../1986/5-commerce-act-1986.md#DLM89439) (evidence not otherwise admissible):
+- (d) [section 88](../1986/5-commerce-act-1986.md#DLM89490) (general provisions relating to granting of injunctions):
+- (e) [section 88A](../1986/5-commerce-act-1986.md#DLM89493) (when undertakings as to damages not required):
+- (f) [section 89](../1986/5-commerce-act-1986.md#DLM89495) (other orders):
+- (g) [section 90](../1986/5-commerce-act-1986.md#DLM89496) (conduct by servants or agents):
+- (h) [section 98](../1986/5-commerce-act-1986.md#DLM89917) (Commission may require person to supply information or documents or give evidence):
+- (i) [section 98A](../1986/5-commerce-act-1986.md#DLM89919) (power to search):
+- (j) [sections 98B to 98G](../1986/5-commerce-act-1986.md#DLM89922) (relating to warrants, etc):
+- (k) [section 99](../1986/5-commerce-act-1986.md#DLM89937) (powers of Commission to take evidence):
+- (l) [section 100](../1986/5-commerce-act-1986.md#DLM89944) (powers of Commission to prohibit disclosure of information, documents, and evidence):
+- (m) [sections 101](../1986/5-commerce-act-1986.md#DLM89948) and [102](../1986/5-commerce-act-1986.md#DLM89950) (notices):
+- (n) [section 103](../1986/5-commerce-act-1986.md#DLM89951) (offences):
+- (o) [section 104](../1986/5-commerce-act-1986.md#DLM89955) (determinations of Commission):
+- (p) [section 106](../1986/5-commerce-act-1986.md#DLM89961) (proceedings privileged):
+- (q) [section 106A](../1986/5-commerce-act-1986.md#DLM89967) (judicial notice):
+- (r) [section 109](../1986/5-commerce-act-1986.md#DLM89981) (Commission may prescribe forms).
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Paragraph (o) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 145(a): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 145(o): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2690,28 +2708,28 @@ Proceedings brought under this Part are in addition to any proceedings brought u
 
 #### 147 North Island
 
-(1) If an order has not been made under section [148](#DLM109560), the Governor-General may, by Order in Council made on the recommendation of the Minister, declare that this subpart, except sections [104](#DLM109193), [105](#DLM109197), and [110 to 146](#DLM109505), ceases to apply in the North Island of New Zealand and specify a date on which the declaration takes effect.
+(1) If an order has not been made under [section 148](#DLM109560), the Governor-General may, by Order in Council made on the recommendation of the Minister, declare that this subpart, except [sections 104](#DLM109193), [105](#DLM109197), and [110 to 146](#DLM109505), ceases to apply in the North Island of New Zealand and specify a date on which the declaration takes effect.
 
-(2) If an order has been made under section [148](#DLM109560), the Governor-General may, by Order in Council made on the recommendation of the Minister, declare that this subpart ceases to apply and specify a date on which the declaration takes effect.
+(2) If an order has been made under [section 148](#DLM109560), the Governor-General may, by Order in Council made on the recommendation of the Minister, declare that this subpart ceases to apply and specify a date on which the declaration takes effect.
 
-(3) The Minister must, as soon as practicable, make a recommendation under subsection [(1)](#DLM109559) or subsection [(2)](#DLM109559) if the Minister is satisfied that independent processors collected 12.5% or more of milksolids collected from dairy farmers in the North Island in a season.
+(3) The Minister must, as soon as practicable, make a recommendation under subsection (1) or subsection (2) if the Minister is satisfied that independent processors collected 12.5% or more of milksolids collected from dairy farmers in the North Island in a season.
 
-(4) The Minister may not make a recommendation under subsection [(1)](#DLM109559) or subsection [(2)](#DLM109559) if the Minister is not satisfied that independent processors collected 12.5% or more of milksolids collected from dairy farmers in the North Island in a season.
+(4) The Minister may not make a recommendation under subsection (1) or subsection (2) if the Minister is not satisfied that independent processors collected 12.5% or more of milksolids collected from dairy farmers in the North Island in a season.
 
 <a id="DLM109560"></a>
 
 #### 148 South Island
 
-(1) If an order has not been made under section [147](#DLM109559), the Governor-General may, by Order in Council made on the recommendation of the Minister, declare that this subpart, except sections [104](#DLM109193), [105](#DLM109197), and [110 to 146](#DLM109505), ceases to apply in the South Island of New Zealand and specify a date on which the declaration takes effect.
+(1) If an order has not been made under [section 147](#DLM109559), the Governor-General may, by Order in Council made on the recommendation of the Minister, declare that this subpart, except [sections 104](#DLM109193), [105](#DLM109197), and [110 to 146](#DLM109505), ceases to apply in the South Island of New Zealand and specify a date on which the declaration takes effect.
 
-(2) If an order has been made under section [147](#DLM109559), the Governor-General may, by Order in Council made on the recommendation of the Minister, declare that this subpart ceases to apply and specify a date on which the declaration takes effect.
+(2) If an order has been made under [section 147](#DLM109559), the Governor-General may, by Order in Council made on the recommendation of the Minister, declare that this subpart ceases to apply and specify a date on which the declaration takes effect.
 
-(3) The Minister must, as soon as practicable, make a recommendation under subsection [(1)](#DLM109560) or subsection [(2)](#DLM109560) if the Minister is satisfied that—
+(3) The Minister must, as soon as practicable, make a recommendation under subsection (1) or subsection (2) if the Minister is satisfied that—
 
 - (a) independent processors collected at least 65 million kilograms of milksolids from dairy farmers in the South Island in a season; and
 - (b) 1 independent processor collected at least 25 million kilograms of milksolids from dairy farmers in the South Island outside the boundaries of the Westland Regional Council.
 
-(4) The Minister may not make a recommendation under subsection [(1)](#DLM109560) or subsection [(2)](#DLM109560) if the Minister is not satisfied that—
+(4) The Minister may not make a recommendation under subsection (1) or subsection (2) if the Minister is not satisfied that—
 
 - (a) independent processors collected at least 65 million kilograms of milksolids from dairy farmers in the South Island in a season; and
 - (b) 1 independent processor collected at least 25 million kilograms of milksolids from dairy farmers in the South Island outside the boundaries of the Westland Regional Council.
@@ -2720,23 +2738,23 @@ Proceedings brought under this Part are in addition to any proceedings brought u
 
 #### 149 Expiry of subpart
 
-(1) This subpart (except sections [110](#DLM109505), [111](#DLM109508), [113](#DLM109510), [114](#DLM109511), and [134](#DLM109541)) expires on the last of the dates declared in the Orders in Council made under sections [147](#DLM109559) and [148](#DLM109560).
+(1) This subpart (except [sections 110](#DLM109505), [111](#DLM109508), [113](#DLM109510), [114](#DLM109511), and [134](#DLM109541)) expires on the last of the dates declared in the Orders in Council made under [sections 147](#DLM109559) and [148](#DLM109560).
 
-(2) Section [134](#DLM109541) expires 2 years after the last of the dates declared in the Orders in Council made under sections [147](#DLM109559) and [148](#DLM109560).
+(2) [Section 134](#DLM109541) expires 2 years after the last of the dates declared in the Orders in Council made under [sections 147](#DLM109559) and [148](#DLM109560).
 
-(3) Regulations made under section [115](#DLM109519) or [116](#DLM109520) are revoked on the expiry of this subpart.
+(3) Regulations made under [section 115](#DLM109519) or [116](#DLM109520) are revoked on the expiry of this subpart.
 
 <a id="DLM109562"></a>
 
 #### 150 Transition
 
-(1) The expiry of this subpart and the revocation of regulations made under it does not affect the ability of the Commission to receive and determine applications in respect of conduct before the expiry or revocation, or the ability of a party to a determination or the Commission to enforce a determination, and sections [120 to 133](#DLM109525) remain in force for that purpose.
+(1) The expiry of this subpart and the revocation of regulations made under it does not affect the ability of the Commission to receive and determine applications in respect of conduct before the expiry or revocation, or the ability of a party to a determination or the Commission to enforce a determination, and [sections 120 to 133](#DLM109525) remain in force for that purpose.
 
-(2) An application under section [120](#DLM109525) may not be made later than 1 year after the expiry of this subpart.
+(2) An application under [section 120](#DLM109525) may not be made later than 1 year after the expiry of this subpart.
 
-(3) The expiry of this subpart and the revocation of regulations made under it does not affect the liability of a person for a contravention of this subpart or of those regulations committed before the expiry or revocation and sections [140](#DLM109549) to [146](#DLM109557) remain in force for that purpose.
+(3) The expiry of this subpart and the revocation of regulations made under it does not affect the liability of a person for a contravention of this subpart or of those regulations committed before the expiry or revocation and [sections 140 to 146](#DLM109549) remain in force for that purpose.
 
-(4) Proceedings for a contravention described in subsection [(3)](#DLM109562) may be taken as if this subpart had not expired and those regulations were not revoked.
+(4) Proceedings for a contravention described in subsection (3) may be taken as if this subpart had not expired and those regulations were not revoked.
 
 <a id="DLM109563"></a>
 
@@ -2746,16 +2764,15 @@ Proceedings brought under this Part are in addition to any proceedings brought u
 
 #### 151 Shares issued on amalgamation neither dutiable gift nor dividend
 
-(1) The receipt by a person of shares issued by new co-op on the new co-op amalgamation in respect of shares held by the person in an amalgamating co-operative dairy company is neither a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) nor a dividend for the purposes of the Income Tax Act 2007.
+(1) The receipt by a person of shares issued by new co-op on the new co-op amalgamation in respect of shares held by the person in an amalgamating co-operative dairy company is neither a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) nor a dividend for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
-(2) Neither regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/55-co-operative-dairy-companies-income-tax-regulations-1955.md) of the [Co-operative Dairy Companies Income Tax Regulations 1955](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/55-co-operative-dairy-companies-income-tax-regulations-1955.md) nor regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/1-cooperative-milk-marketing-companies-income-tax-regulations-1960.md) of the [Cooperative Milk Marketing Companies Income Tax Regulations 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/1-cooperative-milk-marketing-companies-income-tax-regulations-1960.md) applies to permit the Commissioner of Inland Revenue to deem any of the receipts referred to in subsection [(1)](#DLM109564) to be gross income other than a dividend.
+(2) Neither [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/55-co-operative-dairy-companies-income-tax-regulations-1955.md) of the Co-operative Dairy Companies Income Tax Regulations 1955 nor [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/1-cooperative-milk-marketing-companies-income-tax-regulations-1960.md) of the Cooperative Milk Marketing Companies Income Tax Regulations 1960 applies to permit the Commissioner of Inland Revenue to deem any of the receipts referred to in subsection (1) to be gross income other than a dividend.
 
 1999 No 97 s 7(2), (3), (7)
 
 <details><summary>Amendment history</summary>
 
-- Section 151(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 151(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2763,22 +2780,21 @@ Proceedings brought under this Part are in addition to any proceedings brought u
 
 #### 152 Available subscribed capital of new co-op
 
-For the purposes of the definition of the term available subscribed capital in section YA 1 of the Income Tax Act 2007, and despite anything in that definition,—
+For the purposes of the definition of the term available subscribed capital in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, and despite anything in that definition,—
 
-- (a) new co-op is deemed to receive, on the amalgamation date, an aggregate amount of consideration in respect of the issue of its shares equal to the total available subscribed capital of the Board at that date (before the application of paragraph [(e)](#DLM109566)); and
+- (a) new co-op is deemed to receive, on the amalgamation date, an aggregate amount of consideration in respect of the issue of its shares equal to the total available subscribed capital of the Board at that date (before the application of paragraph (e)); and
 - (b) new co-op is deemed to receive on each 1 June after the amalgamation date, up to and including 1 June 2006, an additional aggregate amount of consideration of $140,000,000 in respect of the issue of its shares; and
-- (c) the amounts of consideration new co-op is deemed to receive under paragraphs [(a)](#DLM109566) and [(b)](#DLM109566) are in addition to any other amount of consideration taken into account before the application of this section under the definition of available subscribed capital in the Income Tax Act 2007; and
-- (d) the total available subscribed capital of the Board referred to in paragraph [(a)](#DLM109566) includes any amount of consideration that the Board is deemed to have received by virtue of section 15ZE(2) of the Dairy Board Act 1961; and
-- (e) the Board is deemed to have no available subscribed capital for the purposes of the Income Tax Act 2007 on the amalgamation date, but is from that time onwards to have the available subscribed capital that it has according to the definition of available subscribed capital in section YA 1 of the Income Tax Act 2007 as if it had never received any consideration in respect of the issue of its shares before that time.
+- (c) the amounts of consideration new co-op is deemed to receive under paragraphs (a) and (b) are in addition to any other amount of consideration taken into account before the application of this section under the definition of available subscribed capital in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
+- (d) the total available subscribed capital of the Board referred to in paragraph (a) includes any amount of consideration that the Board is deemed to have received by virtue of section 15ZE(2) of the Dairy Board Act 1961; and
+- (e) the Board is deemed to have no available subscribed capital for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) on the amalgamation date, but is from that time onwards to have the available subscribed capital that it has according to the definition of available subscribed capital in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 as if it had never received any consideration in respect of the issue of its shares before that time.
 
 1961 No 5 s 15ZE(2); 1999 No 97 s 7(6)
 
 <details><summary>Amendment history</summary>
 
-- Section 152: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 152(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 152(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 152 was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
+- Section 152: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 152(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 152(e): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2788,14 +2804,14 @@ For the purposes of the definition of the term available subscribed capital in s
 
 (1) The consideration deemed to be received by new co-op—
 
-- (a) under section [152(a)](#DLM109566) is deemed to be received in respect of the classes of shares of new co-op issued on or before the amalgamation date in the proportions nominated by new co-op; and
-- (b) under section [152(b)](#DLM109566) is further deemed to be received in respect of the classes of shares of new co-op issued on or before the relevant 1 June in the proportions nominated by new co-op.
+- (a) under [section 152(a)](#DLM109566) is deemed to be received in respect of the classes of shares of new co-op issued on or before the amalgamation date in the proportions nominated by new co-op; and
+- (b) under [section 152(b)](#DLM109566) is further deemed to be received in respect of the classes of shares of new co-op issued on or before the relevant 1 June in the proportions nominated by new co-op.
 
-(2) A class of shares referred to in subsection [(1)(a)](#DLM109568) or [(b)](#DLM109568) may, for the purposes of that subsection, be substituted if necessary by any class of shares that may reasonably be regarded as the successor to all or part of the original class.
+(2) A class of shares referred to in subsection (1)(a) or (b) may, for the purposes of that subsection, be substituted if necessary by any class of shares that may reasonably be regarded as the successor to all or part of the original class.
 
-(3) Subsections [(1)](#DLM109568) and [(2)](#DLM109568) apply if new co-op nominates the proportions by notice in writing to the Commissioner of Inland Revenue within 30 days after the date on which the consideration is deemed to be received.
+(3) Subsections (1) and (2) apply if new co-op nominates the proportions by notice in writing to the Commissioner of Inland Revenue within 30 days after the date on which the consideration is deemed to be received.
 
-(4) If no valid nomination is made under subsection [(3)](#DLM109568) in respect of an amount of consideration, the amount is deemed to have been received in respect of the class of shares in new co-op that is required to be held by transacting shareholders.
+(4) If no valid nomination is made under subsection (3) in respect of an amount of consideration, the amount is deemed to have been received in respect of the class of shares in new co-op that is required to be held by transacting shareholders.
 
 1999 No 97 s 7(5), (6)
 
@@ -2803,22 +2819,19 @@ For the purposes of the definition of the term available subscribed capital in s
 
 #### 154 Net losses and imputation credits of amalgamating co-ops
 
-(1) For the purpose of subsection [(2)](#DLM109569), the holders of shares or options over shares in each company amalgamating in the new co-op amalgamation are deemed, at all times before the new co-op amalgamation, to be the same persons, holding in the same proportions, as the actual holders of shares or options over shares in new co-op immediately after the new co-op amalgamation.
+(1) For the purpose of subsection (2), the holders of shares or options over shares in each company amalgamating in the new co-op amalgamation are deemed, at all times before the new co-op amalgamation, to be the same persons, holding in the same proportions, as the actual holders of shares or options over shares in new co-op immediately after the new co-op amalgamation.
 
-(2) Subsection [(1)](#DLM109569) applies for the purpose of determining the voting interest or market value interest of any person in the companies amalgamating in the new co-op amalgamation (other than Fonterra Co-operative Group Limited), in the Board, and in all companies in which new co-op has a voting interest or market value interest (determined as if sections YC 4 and YC 5 of the Income Tax Act 2007 did not deem voting interests and market value interests held by new co-op not to be so held by new co-op).
+(2) Subsection (1) applies for the purpose of determining the voting interest or market value interest of any person in the companies amalgamating in the new co-op amalgamation (other than Fonterra Co-operative Group Limited), in the Board, and in all companies in which new co-op has a voting interest or market value interest (determined as if [sections YC 4](../2007/97-income-tax-act-2007.md#DLM1523065) and [YC 5](../2007/97-income-tax-act-2007.md#DLM1523074) of the Income Tax Act 2007 did not deem voting interests and market value interests held by new co-op not to be so held by new co-op).
 
-(3) For the purposes of subpart IE of the Income Tax Act 2007 and the provisions relevant to section IA 6 of that Act, new co-op and all the companies that amalgamate to form new co-op, and all the companies in the same group of companies as any company that amalgamates to form new co-op, including, for the avoidance of doubt, consolidated groups of companies (determined immediately before the new co-op amalgamation), are deemed to be in existence and in the same group of companies at all times before the new co-op amalgamation.
+(3) For the purposes of [subpart IE](../2007/97-income-tax-act-2007.md#DLM1517764) of the Income Tax Act 2007 and the provisions relevant to [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of that Act, new co-op and all the companies that amalgamate to form new co-op, and all the companies in the same group of companies as any company that amalgamates to form new co-op, including, for the avoidance of doubt, consolidated groups of companies (determined immediately before the new co-op amalgamation), are deemed to be in existence and in the same group of companies at all times before the new co-op amalgamation.
 
-(4) In this section, **consolidated group**, **group of companies**, **market value interest**, and **voting interest** have the same meanings as in the Income Tax Act 2007.
+(4) In this section, **consolidated group**, **group of companies**, **market value interest**, and **voting interest** have the same meanings as in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 <details><summary>Amendment history</summary>
 
-- Section 154(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Section 154(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart IG of the Income Tax Act 2004” for the words “Part IG of the Income Tax Act 1994”.
-- Section 154(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 154(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 154(3): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 154(4): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2826,29 +2839,26 @@ For the purposes of the definition of the term available subscribed capital in s
 
 #### 155 Taxation of company into which Board converts
 
-(1) This section applies, for the purposes of the Inland Revenue Acts (within the meaning of section [3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)), if the Board becomes, under this Act, a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+(1) This section applies, for the purposes of the Inland Revenue Acts (within the meaning of [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994), if the Board becomes, under this Act, a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
-(2) The company is not a statutory producer board for the purposes of the Income Tax Act 2007.
+(2) The company is not a statutory producer board for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
-(3) For the avoidance of doubt, and for the purposes of the Income Tax Act 2007, the unexpired portion of any amount of accrual expenditure of the Board for the tax year of the conversion is deemed to be the unexpired portion of an amount of accrual expenditure of the company for the tax year of the conversion.
+(3) For the avoidance of doubt, and for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the unexpired portion of any amount of accrual expenditure of the Board for the tax year of the conversion is deemed to be the unexpired portion of an amount of accrual expenditure of the company for the tax year of the conversion.
 
-(4) Subject to section [154](#DLM109569) and for the purposes of the Income Tax Act 2007 the voting interests and market value interests in the Board for the period up until the conversion of the Board into a company must be calculated as if section 15ZE(3) to (5) of the Dairy Board Act 1961 had not been repealed.
+(4) Subject to [section 154](#DLM109569) and for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the voting interests and market value interests in the Board for the period up until the conversion of the Board into a company must be calculated as if section 15ZE(3) to (5) of the Dairy Board Act 1961 had not been repealed.
 
-(5) Subsections [(1) to (3)](#DLM109577) apply on and after the conversion date.
+(5) Subsections (1) to (3) apply on and after the conversion date.
 
-(6) Subsection [(4)](#DLM109577) applies on and after the amalgamation date.
+(6) Subsection (4) applies on and after the amalgamation date.
 
 1961 No 5 s 15ZE(6)
 
 <details><summary>Amendment history</summary>
 
-- Section 155(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Section 155(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” in all places in which it appear.
-- Section 155(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 155(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 155(3): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 155(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 155(4): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2856,40 +2866,36 @@ For the purposes of the definition of the term available subscribed capital in s
 
 #### 156 Gift duty and taxation in respect of Livestock Improvement Corporation Limited
 
-(1) The issue of shares by LIC under section [60](#DLM109133) is not a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) or a dividend for the purposes of the Income Tax Act 2007.
+(1) The issue of shares by LIC under [section 60](#DLM109133) is not a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) or a dividend for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
-(2) For the purposes of the Income Tax Act 2007, the available subscribed capital of the shares issued under section [60](#DLM109133) is equal to the available subscribed capital of the shares which are cancelled under section [60](#DLM109133).
+(2) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the available subscribed capital of the shares issued under [section 60](#DLM109133) is equal to the available subscribed capital of the shares which are cancelled under section 60.
 
-(3) For the purposes of the Income Tax Act 2007, if the constitution of LIC is altered on or after the day on which shares in LIC are issued under section [60](#DLM109133) (or with effect as at or after that date) to allow any part of the funds of LIC to be used or be available to be used for the private pecuniary profit of any shareholder (referred to in section CW 42(5)(b) of that Act),—
+(3) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), if the constitution of LIC is altered on or after the day on which shares in LIC are issued under [section 60](#DLM109133) (or with effect as at or after that date) to allow any part of the funds of LIC to be used or be available to be used for the private pecuniary profit of any shareholder referred to in [section CW 42(5)(b)](../2007/97-income-tax-act-2007.md#DLM1513271) of that Act,—
 
-- (a) the income of LIC that is exempt income only by virtue of section CB 5(1)(g) of that Act immediately before the alteration that is derived in the tax year in which the alteration comes into effect is income of LIC and is not exempt income under section CB 5(1)(g) of that Act; and
+- (a) the income of LIC that is exempt income only by virtue of [section CW 51](../2007/97-income-tax-act-2007.md#DLM1513289) of that Act immediately before the alteration that is derived in the tax year in which the alteration comes into effect is income of LIC and is not exempt income under section CW 51 of that Act; and
 - (b) the assets and rights of LIC are deemed to be disposed of to a person, not being an associated person of LIC, immediately before the beginning of the tax year in which the alteration is made, and to be re-acquired by LIC from that person for a consideration equal to their market value at the beginning of that tax year; and
-- (c) the alteration of the constitution may not be treated as altering or affecting in any way the status, as exempt income, of any income of LIC that is exempt income under section CW 51 of that Act, derived before the beginning of the tax year in which the alteration comes into effect.
+- (c) the alteration of the constitution may not be treated as altering or affecting in any way the status, as exempt income, of any income of LIC that is exempt income under [section CW 51](../2007/97-income-tax-act-2007.md#DLM1513289) of that Act, derived before the beginning of the tax year in which the alteration comes into effect.
 
-(4) Subsection [(3)(c)](#DLM109582) does not apply if the Board retains any interest in LIC at the time that the constitution comes into effect so that any part of the funds of LIC is used or is available for use for the private pecuniary profit of the Board.
+(4) Subsection (3)(c) does not apply if the Board retains any interest in LIC at the time that the constitution comes into effect so that any part of the funds of LIC is used or is available for use for the private pecuniary profit of the Board.
 
-(5) Subsection [(4)](#DLM109582) does not apply to an interest that the Board retains in LIC by reason of the issue of shares under section [60](#DLM109133) to a person.
+(5) Subsection (4) does not apply to an interest that the Board retains in LIC by reason of the issue of shares under [section 60](#DLM109133) to a person.
 
-(6) The interpretation of the Income Tax Act 2007 is not affected by subsection [(3)(a)](#DLM109582), except to the extent of the effect of the application of that subsection to LIC in the circumstances indicated in that subsection.
+(6) The interpretation of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) is not affected by subsection (3)(a), except to the extent of the effect of the application of that subsection to LIC in the circumstances indicated in that subsection.
 
 1999 No 97 s 37
 
 <details><summary>Amendment history</summary>
 
-- Section 156(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Section 156(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Section 156(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the expression “tax year” for the expression “income year” in all places in which it appears.
-- Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “referred to in section CW 35(5)(b) of that Act” for the words “(as defined in section CB 4(2) of that Act)”.
-- Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the expression “section CW 43” for the expression “section CB 4(1)(g)” in all places in which it appears.
-- Section 156(3)(a): amended, on 1 April 2008, pursuant to section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3)(a) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “gross”.
-- Section 156(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 156(6): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (6) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 156(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 156(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 156(3): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 156(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 156(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), pursuant to [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 156(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 156(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 156(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 156(3)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 156(6): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2897,24 +2903,22 @@ For the purposes of the definition of the term available subscribed capital in s
 
 #### 157 Taxation of The New Zealand Dairy Research Institute
 
-(1) For the purposes of the Income Tax Act 2007, the company referred to in section [158(2)(a)](#DLM109597)—
+(1) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the company referred to in [section 158(2)(a)](#DLM109597)—
 
 - (a) is deemed to acquire the assets, rights, and liabilities of the charitable trust known as The New Zealand Dairy Research Institute on the amalgamation date for their market values on that date; and
-- (b) despite paragraph [(a)](#DLM109591), is deemed to be the same person as that charitable trust.
+- (b) despite paragraph (a), is deemed to be the same person as that charitable trust.
 
-(2) For the purposes of the Income Tax Act 2007, nothing effected by section [158](#DLM109597) may be treated as in any way altering or affecting the status, as exempt income under subpart CW of that Act, of any income of that charitable trust before the amalgamation date.
+(2) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), nothing effected by [section 158](#DLM109597) may be treated as in any way altering or affecting the status, as exempt income under [subpart CW](../2007/97-income-tax-act-2007.md#DLM1513125) of that Act, of any income of that charitable trust before the amalgamation date.
 
-(3) Subsection [(1)(b)](#DLM109591) also applies for the purposes of the other Inland Revenue Acts (within the meaning of section [3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)).
+(3) Subsection (1)(b) also applies for the purposes of the other Inland Revenue Acts (within the meaning of [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994).
 
-(4) For the avoidance of doubt, the vesting that takes place under section [158(2)(a)](#DLM109597) is not a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
+(4) For the avoidance of doubt, the vesting that takes place under [section 158(2)(a)](#DLM109597) is not a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
 
 <details><summary>Amendment history</summary>
 
-- Section 157(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Section 157(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Subsection (2) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the expression “subpart CW” for the expression “section CB 4”.
+- Section 157(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 157(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 157(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -2928,17 +2932,17 @@ For the purposes of the definition of the term available subscribed capital in s
 
 #### 158 The New Zealand Dairy Research Institute
 
-(1) The charitable trust known as The New Zealand Dairy Research Institute (the **trust**)is terminated on the amalgamation date, and the property of the trust ceases on that date to be trust property.
+(1) The charitable trust known as The New Zealand Dairy Research Institute (the **trust**) is terminated on the amalgamation date, and the property of the trust ceases on that date to be trust property.
 
 (2) Despite the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795) or any other Act or rule of law,—
 
 - (a) on the amalgamation date, the assets, rights, interests, obligations, and liabilities of the trust vest beneficially in the company that is on that date the trustee of the trust (the **Institute company**); and
-- (b) the Institute company may, on or after the amalgamation date and without further authority than this section, alter or revoke its constitution in accordance with the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), including for the purpose of removing the company's charitable purposes and the restrictions on its capacity, rights, powers, and privileges; and
+- (b) the Institute company may, on or after the amalgamation date and without further authority than this section, alter or revoke its constitution in accordance with the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), including for the purpose of removing the company’s charitable purposes and the restrictions on its capacity, rights, powers, and privileges; and
 - (c) proceedings that could have been commenced or continued by or against the trust before its termination may be commenced or continued by or against the Institute company; and
 - (d) all transactions entered into by, and acts of, the trust before the termination of the trust must be treated as having been entered into by, or as being those of, the Institute company and as having been entered into, or performed by, the Institute company at the time when they were entered into, or performed by, the trust; and
 - (e) the Institute company is deemed to be the same person as the trust.
 
-(3) The New Zealand Dairy Research Institute, a trust board registered under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795), is dissolved on the amalgamation date and the Registrar of Incorporated Societies is directed to remove it from the register under section [26](../1957/18-charitable-trusts-act-1957.md#DLM309946) of that Act.
+(3) The New Zealand Dairy Research Institute, a trust board registered under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795), is dissolved on the amalgamation date and the Registrar of Incorporated Societies is directed to remove it from the register under [section 26](../1957/18-charitable-trusts-act-1957.md#DLM309946) of that Act.
 
 <a id="DLM110100"></a>
 
@@ -2946,10 +2950,10 @@ For the purposes of the definition of the term available subscribed capital in s
 
 For the avoidance of doubt,—
 
-- (a) section [158](#DLM109597) does not affect any employment agreement that is applicable to the trust; and
+- (a) [section 158](#DLM109597) does not affect any employment agreement that is applicable to the trust; and
 - (b) each employee of the trust is an employee of the Institute company and, for the purposes of every enactment, law, award, determination, contract, and agreement that relates to the employment of the employee, his or her employment agreement is unbroken and the period of his or her service with the trust, and every other period of service that is recognised by the trust as his or her continuous service, is a period of service with the Institute company; and
 - (c) the terms and conditions of the employment of each employee with the trust company are (until varied) identical to the terms and conditions of his or her employment with the trust and are capable of variation in the same manner; and
-- (d) an employee is not entitled to receive any payment or other benefit by reason only of section [158](#DLM109597).
+- (d) an employee is not entitled to receive any payment or other benefit by reason only of [section 158](#DLM109597).
 
 ### Sharemilkers
 
@@ -2957,61 +2961,44 @@ For the avoidance of doubt,—
 
 #### 160 Sharemilkers
 
-(1) Section [44](../1996/24-co-operative-companies-act-1996.md#DLM376894) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809) (as repealed and substituted by this section) applies to new co-op with any necessary modifications, while new co-op is registered under either Part [2](../1996/24-co-operative-companies-act-1996.md#DLM376831) or Part [3](../1996/24-co-operative-companies-act-1996.md#DLM376876) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809).
+(1) [Section 44](../1996/24-co-operative-companies-act-1996.md#DLM376894) of the Co-operative Companies Act 1996 (as repealed and substituted by this section) applies to new co-op with any necessary modifications, while new co-op is registered under either [Part 2](../1996/24-co-operative-companies-act-1996.md#DLM376831) or [Part 3](../1996/24-co-operative-companies-act-1996.md#DLM376876) of the Co-operative Companies Act 1996.
 
-(2) The [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809) is amended by repealing section [44](../1996/24-co-operative-companies-act-1996.md#DLM376894), and substituting the following section:
-
-> #### 44 Transfer of shares to sharemilkers
->
-> (1) A supplying shareholder of a co-operative dairy company registered under this Part may transfer to a sharemilker any of the shares in the company, and any or all rights to vote, held by that shareholder.
->
-> (2) Subsection (1) applies despite the fact that the constitution of the company may expressly provide otherwise.
->
-> (3) Despite subsection (2), the constitution of the company may include a requirement that, or a power to require that, the shareholder must retain 1 share.
->
-> (4) The transfer is subject to compliance with any terms and conditions in the company's constitution relating to the transfer of shares.
->
-> (5) If shares have been transferred under this section,—
->
-> - (a) for the purpose of determining whether shareholding is in proportion to supply, the supplying shareholder and the sharemilker to whom shares have been transferred must be treated as if they were 1 person; and
-> - (b) a sharemilker to whom those shares are transferred is a supplying shareholder subject to any terms and conditions contained in the constitution of the company.
->
-> (6) However, the terms and conditions referred to in subsections (4) or (5) do not apply if they would defeat the operation of subsection (1).
+(2) *Amendment(s) incorporated in the [Act(s)](../1996/24-co-operative-companies-act-1996.md#DLM376809).*
 
 ### Miscellaneous provisions
 
 <a id="DLM110105"></a>
 
-#### 161 Application of [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809) to new co-op shares
+#### 161 Application of Co-operative Companies Act 1996 to new co-op shares
 
-(1) New co-op's constitution may include, in relation to any shares or class of shares, provisions that—
+(1) New co-op’s constitution may include, in relation to any shares or class of shares, provisions that—
 
 - (a) entitle any shareholder to elect to surrender shares at a value determined in accordance with the constitution; or
 - (b) require shares to be surrendered or forfeited at a value determined in accordance with the constitution.
 
-(2) Sections [17](../1996/24-co-operative-companies-act-1996.md#DLM376846) to [21](../1996/24-co-operative-companies-act-1996.md#DLM376850), [22(4)](../1996/24-co-operative-companies-act-1996.md#DLM376851), [23 to 28](../1996/24-co-operative-companies-act-1996.md#DLM376852), and [29(a)](../1996/24-co-operative-companies-act-1996.md#DLM376863) and [(b)](../1996/24-co-operative-companies-act-1996.md#DLM376863) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809) apply to the issue, surrender, or forfeiture of those shares by or to new co-op as if references in those sections to nominal value were references to the value of the shares determined in accordance with the constitution and with all other necessary modifications.
+(2) [Sections 17 to 21](../1996/24-co-operative-companies-act-1996.md#DLM376846), [22(4)](../1996/24-co-operative-companies-act-1996.md#DLM376851), [23 to 28](../1996/24-co-operative-companies-act-1996.md#DLM376852), and [29(a) and (b)](../1996/24-co-operative-companies-act-1996.md#DLM376863) of the Co-operative Companies Act 1996 apply to the issue, surrender, or forfeiture of those shares by or to new co-op as if references in those sections to nominal value were references to the value of the shares determined in accordance with the constitution and with all other necessary modifications.
 
 <a id="DLM110106"></a>
 
-#### 162 Shareholders' Council of new co-op
+#### 162 Shareholders’ Council of new co-op
 
-(1) This section applies if new co-op's constitution provides for a Shareholders' Council.
+(1) This section applies if new co-op’s constitution provides for a Shareholders’ Council.
 
-(2) Every application under section [12](../1996/24-co-operative-companies-act-1996.md#DLM376839) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809) in relation to new co-op must be authorised by an ordinary resolution of the Shareholders' Council and must be accompanied by a copy of the resolution.
+(2) Every application under [section 12](../1996/24-co-operative-companies-act-1996.md#DLM376839) of the Co-operative Companies Act 1996 in relation to new co-op must be authorised by an ordinary resolution of the Shareholders’ Council and must be accompanied by a copy of the resolution.
 
-(3) This section is additional to the requirements in section [12](../1996/24-co-operative-companies-act-1996.md#DLM376839) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809).
+(3) This section is additional to the requirements in [section 12](../1996/24-co-operative-companies-act-1996.md#DLM376839) of the Co-operative Companies Act 1996.
 
 <a id="DLM110107"></a>
 
 #### 163 General regulations
 
-Any regulations made under sections [62 to 65](#DLM109136), [115](#DLM109519), [116](#DLM109520), [119](#DLM109523), or [134](#DLM109541) may provide for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
+Any regulations made under [sections 62 to 65](#DLM109136), [115](#DLM109519), [116](#DLM109520), [119](#DLM109523), or [134](#DLM109541) may provide for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
 <a id="DLM110108"></a>
 
 #### 164 Validation of issue of certain shares
 
-(1) A failure to comply with section [50](../1993/105-companies-act-1993.md#DLM320167) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) does not invalidate the issue, before the commencement of this section, of a share in a co-operative company that is registered as a co-operative dairy company under Part [3](../1996/24-co-operative-companies-act-1996.md#DLM376876) of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809).
+(1) A failure to comply with [section 50](../1993/105-companies-act-1993.md#DLM320167) of the Companies Act 1993 does not invalidate the issue, before the commencement of this section, of a share in a co-operative company that is registered as a co-operative dairy company under [Part 3](../1996/24-co-operative-companies-act-1996.md#DLM376876) of the Co-operative Companies Act 1996.
 
 (2) This section does not affect any rights at issue in an action commenced before 6 September 2001.
 
@@ -3023,17 +3010,17 @@ Any regulations made under sections [62 to 65](#DLM109136), [115](#DLM109519), [
 
 (1) The Dairy Board Act 1961 (1961 No 5) is repealed on the conversion date.
 
-(2) The orders specified in Schedule [6](#DLM110576) are revoked on the amalgamation date.
+(2) The orders specified in [Schedule 6](#DLM110576) are revoked on the amalgamation date.
 
 (3) *\[Repealed\]*
 
-(4) The rest of the Acts specified in Schedule [7](#DLM110588) are amended in the manner shown in that schedule on the amalgamation date.
+(4) The rest of the Acts specified in [Schedule 7](#DLM110588) are amended in the manner shown in that schedule on the amalgamation date.
 
-(5) The orders specified in Schedule [8](#DLM110912) are amended in the manner shown in that schedule on the amalgamation date.
+(5) The orders specified in [Schedule 8](#DLM110912) are amended in the manner shown in that schedule on the amalgamation date.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was repealed, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 165(3): repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -3053,139 +3040,83 @@ Any regulations made under sections [62 to 65](#DLM109136), [115](#DLM109519), [
 
 #### 167 Saving relating to export produce
 
-Despite section 13, section 18(3) and (4) of the Dairy Board Act 1961 continues in force on and after the amalgamation date in respect of any export produce that became the property of the Board before that date.
+Despite [section 13](#DLM108970), section 18(3) and (4) of the Dairy Board Act 1961 continues in force on and after the amalgamation date in respect of any export produce that became the property of the Board before that date.
 
 <a id="DLM110116"></a>
 
 #### 168 Annual report and statements for season ending 31 May 2001
 
-Despite section 13, section 67A of the Dairy Board Act 1961 continues in force on and after the amalgamation date in respect of the season ending on 31 May 2001.
+Despite [section 13](#DLM108970), section 67A of the Dairy Board Act 1961 continues in force on and after the amalgamation date in respect of the season ending on 31 May 2001.
 
 <a id="DLM110117"></a>
 
 #### 169 Saving relating to superannuation schemes
 
-Despite section [165(1)](#DLM110110), section 45(2) and (3) of the Dairy Board Act 1961 continues to apply on and after the conversion date in respect of any person who,—
+Despite [section 165(1)](#DLM110110), section 45(2) and (3) of the Dairy Board Act 1961 continues to apply on and after the conversion date in respect of any person who,—
 
 - (a) before that date, became a member of a scheme established under that section; or
-- (b) is entitled to any benefit under the scheme by virtue of a person to whom paragraph [(a)](#DLM110117) applies being a member of that scheme.
+- (b) is entitled to any benefit under the scheme by virtue of a person to whom paragraph (a) applies being a member of that scheme.
 
 <a id="DLM110118"></a>
 
 ## Schedule 1 Specified provisions of new co-op constitution
 
-s [11(1)](#DLM108966)
+[s 11(1)](#DLM108966)
 
-These clauses are extracts from new co-op's constitution.
+These clauses are extracts from new co-op’s constitution.
 
-The clauses are set out only for the purposes of the Commerce Act authorisation under section [11(1)](#DLM108966).
+The clauses are set out only for the purposes of the Commerce Act authorisation under [section 11(1)](#DLM108966).
 
 <a id="DLM110119"></a>
 
 #### 2. SHAREHOLDERS
 
-<a id="DLM110120"></a>
+(2.1) **Applications for supply**: Any person that intends to commence the supply of Milk to the Company shall give written notice of that intention to the Company and complete such application in the form and by the time the Board may from time to time determine in a manner consistent with any applicable enactment.
 
-#### 2.1 Applications for supply:
+(2.2) **Irrevocable application**: The supply by any person of Milk to the Company is an irrevocable application by that person to become a Shareholder of the Company and to hold the number of Co-operative Shares from time to time required by the Share Standard.
 
-Any person that intends to commence the supply of Milk to the Company shall give written notice of that intention to the Company and complete such application in the form and by the time the Board may from time to time determine in a manner consistent with any applicable enactment.
+(2.3) **Board may accept application**: The Board may in its absolute discretion decide:
 
-<a id="DLM110121"></a>
-
-#### 2.2 Irrevocable application:
-
-The supply by any person of Milk to the Company is an irrevocable application by that person to become a Shareholder of the Company and to hold the number of Co-operative Shares from time to time required by the Share Standard.
-
-<a id="DLM110122"></a>
-
-#### 2.3 Board may accept application:
-
-The Board may in its absolute discretion decide:
-
-- (a) whether or not to accept an application by a person to become a Shareholder made in accordance with clause 2(2) or any application procedure which the Board may from time to time determine; and
+- (a) whether or not to accept an application by a person to become a Shareholder made in accordance with clause 2.2 or any application procedure which the Board may from time to time determine; and
 - (b) whether or not to accept the supply of Milk from any person, on such terms and conditions as the Board thinks fit, without requiring that person to become a Shareholder in respect of that supply.
 
-<a id="DLM110123"></a>
-
-#### 2.4 Board may not issue Co-operative Shares to certain persons:
-
-The Board may not issue Co-operative Shares to a person
+(2.4) **Board may not issue Co-operative Shares to certain persons**: The Board may not issue Co-operative Shares to a person:
 
 - (a) whose supply or estimated supply of Milksolids obtainable from Milk to be supplied to the Company by that person in a Season is less than 1,000 kilograms of Milksolids or such minimum level of supply as determined from time to time by the Board, being a level not more than 15% greater than the level applying in the preceding Season; or
 - (b) who is a Sharemilker who has not been approved by the Board as a Shareholder in accordance with either any rules established by the Board from time to time or any applicable enactment.
 
-<a id="DLM110124"></a>
+(2.5) **Separate designation for supplies from each farm dairy**: The supply of Milk to the Company from each farm dairy shall be treated as a supply from a separate Shareholder and the Company shall take appropriate steps to ensure the Co-operative Shares relating to the supply from each such farm dairy are registered separately in the Share Register and other applicable records of the Company.
 
-#### 2.5 Separate designation for supplies from each farm dairy:
+(2.6) **Requests for separate designation for supplies from same farm dairy**: A Shareholder may request the Company to treat the supply of Milk from the same farm dairy as split between supply by each of two or more separate persons and, subject to clause 2.7, the Company shall take appropriate steps to ensure the Co-operative Shares relating to each such separate supply are registered separately in the Share Register and other applicable records of the Company.
 
-The supply of Milk to the Company from each farm dairy shall be treated as a supply from a separate Shareholder and the Company shall take appropriate steps to ensure the Co-operative Shares relating to the supply from each such farm dairy are registered separately in the Share Register and other applicable records of the Company.
+(2.7) **Requests for acceptance of supply as not being from a Shareholder**: A Shareholder may request the Company to accept one of the supplies of Milk described in clause 2.6 as being a supply from a person not required to become a Shareholder in respect of that supply, and that request shall be determined by the Board in accordance with clause 2.3(b).
 
-<a id="DLM110125"></a>
-
-#### 2.6 Requests for separate designation for supplies from same farm dairy:
-
-A Shareholder may request the Company to treat the supply of Milk from the same farm dairy as split between supply by each of two or more separate persons and, subject to clause 2(7), the Company shall take appropriate steps to ensure the Co-operative Shares relating to each such separate supply are registered separately in the Share Register and other applicable records of the Company.
-
-<a id="DLM110126"></a>
-
-#### 2.7 Requests for acceptance of supply as not being from a Shareholder
-
-A Shareholder may request the Company to accept one of the supplies of Milk described in clause 2(6) as being a supply from a person not required to become a Shareholder in respect of that supply, and that request shall be determined by the Board in accordance with clause 2(3)(b).
-
-<a id="DLM110127"></a>
-
-#### 2.8 Identification of separate supply:
-
-For the purposes of clauses 2(5), 2(6) and 2(7) a farm dairy or separate supply from a farm dairy shall be identified in such reasonable manner as the Board determines shall most effectively ensure that the Company may treat supply from that farm dairy as being separate and distinct from any other farm dairy, or from other Milk supplied from that farm dairy, in the case of clauses 2(6) and 2(7), for operational, Milk quality and commercial purposes. The initial identification shall be by reference to the farm dairy supply number or, in the Company's discretion, the farm tank number by which that farm dairy or that separate supply is identified in the records of the Company for the time being.
+(2.8) **Identification of separate supply**: For the purposes of clauses 2.5, 2.6 and 2.7 a farm dairy or separate supply from a farm dairy shall be identified in such reasonable manner as the Board determines shall most effectively ensure that the Company may treat supply from that farm dairy as being separate and distinct from any other farm dairy, or from other Milk supplied from that farm dairy, in the case of clauses 2.6 and 2.7, for operational, Milk quality and commercial purposes. The initial identification shall be by reference to the farm dairy supply number or, in the Company’s discretion, the farm tank number by which that farm dairy or that separate supply is identified in the records of the Company for the time being.
 
 <a id="DLM110128"></a>
 
 #### 3. CO-OPERATIVE SHARE STANDARD
 
-<a id="DLM110129"></a>
+(3.1) **Shareholders to hold number of Co-operative Shares determined by Share Standard**: Each Shareholder supplying Milk to the Company in a Season shall hold a number of Co-operative Shares for that Season, determined in accordance with the Share Standard.
 
-#### 3.1 Shareholders to hold number of Co-operative Shares determined by Share Standard
-
-Each Shareholder supplying Milk to the Company in a Season shall hold a number of Co-operative Shares for that Season, determined in accordance with the Share Standard.
-
-<a id="DLM110130"></a>
-
-#### 3.2 Share Standard
-
-The Share Standard for each Season, and therefore the number of Co-operative Shares a Shareholder shall hold for that Season, shall be one Co-operative Share for each kilogram of Milksolids obtainable from Milk supplied to the Company by that Shareholder in that Season.
+(3.2) **Share Standard**: The Share Standard for each Season, and therefore the number of Co-operative Shares a Shareholder shall hold for that Season, shall be one Co-operative Share for each kilogram of Milksolids obtainable from Milk supplied to the Company by that Shareholder in that Season.
 
 <a id="DLM110131"></a>
 
 #### 4. FAIR VALUE OF CO-OPERATIVE SHARES AND COMMODITY MILK PRICE
 
-<a id="DLM110132"></a>
+(4.1) **Fair Value of a Co-operative Share**: A Co-operative Share shall have a Fair Value, as determined from time to time in accordance with this clause 4.
 
-#### 4.1 Fair Value of a Co-operative Share
+(4.2) **Fair Value Range method**: The Valuer shall determine the method for establishing the Fair Value Range for a Co-operative Share (within a range of 92.5% to 107.5% of the mid point) which is fair to all holders of Co-operative Shares having regard to the projected businesses and projected sustainable earnings of the Company as at 1 June of the Season to which the Fair Value Range relates, taking into account the factors described in clause 4.4, and otherwise acting in accordance with best valuation practices.
 
-A Co-operative Share shall have a Fair Value, as determined from time to time in accordance with this clause 4.
-
-<a id="DLM110133"></a>
-
-#### 4.2 Fair Value Range method
-
-The Valuer shall determine the method for establishing the Fair Value Range for a Co-operative Share (within a range of 92.5% to 107.5% of the mid point) which is fair to all holders of Co-operative Shares having regard to the projected businesses and projected sustainable earnings of the Company as at 1 June of the Season to which the Fair Value Range relates, taking into account the factors described in clause 4(4), and otherwise acting in accordance with best valuation practices.
-
-<a id="DLM110134"></a>
-
-#### 4.3 Consistency of Fair Value Range method
-
-Subject to this clause, the valuation method applied by the Valuer for each Season shall be consistent with the method applied for the preceding Season. The Valuer may apply a method (determined by the Valuer acting reasonably) which is different from that applied for the preceding Season if in the Valuer's reasonable opinion:
+(4.3) **Consistency of Fair Value Range method**: Subject to this clause, the valuation method applied by the Valuer for each Season shall be consistent with the method applied for the preceding Season. The Valuer may apply a method (determined by the Valuer acting reasonably) which is different from that applied for the preceding Season if in the Valuer’s reasonable opinion:
 
 - (a) exceptional circumstances require that a different method be applied for a particular Season, in which case the Valuer shall apply the different method for that Season; or
 - (b) a different method is required on an ongoing basis, in which case the Valuer thereafter shall apply the different method. If a single element of the different method would, by itself, result in the mid point of the Fair Value Range for a Co-operative Share differing by more than 5% from the mid point which would have resulted had there been no such change to that element, then that different element shall be limited in its application to 5% for each subsequent Season, until fully implemented by the cumulative effect of those applications.
 
-<a id="DLM110135"></a>
+(4.4) **Factors to be taken into account in determining the Fair Value Range for a Co-operative Share**: The method for establishing the Fair Value Range for a Co-operative Share shall take into account:
 
-#### 4.4 Factors to be taken into account in determining the Fair Value Range for a Co-operative Share
-
-The method for establishing the Fair Value Range for a Co-operative Share shall take into account:
-
-- (a) the projected sustainable earnings of the Company's Commodity Milk Business based on a cost for Milk supplied to the Company by Shareholders equal to the Commodity Milk Price;
+- (a) the projected sustainable earnings of the Company’s Commodity Milk Business based on a cost for Milk supplied to the Company by Shareholders equal to the Commodity Milk Price;
 - (b) the projected sustainable earnings of all other business of the Company based on a cost for Milk supplied to the Company by Shareholders equal to the Commodity Milk Price;
 - (c) forecast movements in volumes of Milk to be supplied to the Company and the consequent impact on the capital structure of the Company and the operating and capital expenditure required by the Company;
 - (d) forecast foreign currency exchange rates;
@@ -3196,124 +3127,73 @@ The method for establishing the Fair Value Range for a Co-operative Share shall 
 - (i) the rights and obligations of and limitations on Shareholders set out in the Act, the Co-operative Companies Act and this Constitution; and
 - (j) the right of Shareholders to receive Distributions, including distributions of the surplus assets of the Company on liquidation.
 
-<a id="DLM110136"></a>
+(4.5) **Determination of Fair Value Range**: Not later than 1 December each year the Valuer shall advise the Board of the Valuer’s estimates of the Fair Value Range for a Co-operative Share for the next Season. The Board shall promptly require and the Valuer shall promptly provide further estimates if in its opinion circumstances have arisen as a result of which such further estimates would substantially differ from those most recently provided. Not later than the following 15 May, the Valuer shall finally determine and advise the Board of the Fair Value Range for a Co-operative Share for the next Season and the Valuer’s method used in determining them in accordance with this Constitution.
 
-#### 4.5 Determination of Fair Value Range
+(4.6) **Valuations of the Commodity Milk Price**: The Valuer shall, at the times specified in clause 4.5, provide to the Board its estimate and final determination, as the case may be, of the annual forecast Commodity Milk Price for the Season to which that estimate or final determination relates.
 
-Not later than 1 December each year the Valuer shall advise the Board of the Valuer's estimates of the Fair Value Range for a Co-operative Share for the next Season. The Board shall promptly require and the Valuer shall promptly provide further estimates if in its opinion circumstances have arisen as a result of which such further estimates would substantially differ from those most recently provided. Not later than the following 15 May, the Valuer shall finally determine and advise the Board of the Fair Value Range for a Co-operative Share for the next Season and the Valuer's method used in determining them in accordance with this Constitution.
+(4.7) **Reporting Fair Value Range**: At the time the Valuer advises the Board of the estimates and final values in accordance with clause 4.5, the Valuer shall provide to the Board and the Shareholders’ Council an outline of:
 
-<a id="DLM110137"></a>
-
-#### 4.6 Valuations of the Commodity Milk Price
-
-The Valuer shall, at the times specified in clause [4.5](#DLM110136), provide to the Board its estimate and final determination, as the case may be, of the annual forecast Commodity Milk Price for the Season to which that estimate or final determination relates.
-
-<a id="DLM110138"></a>
-
-#### 4.7 Reporting Fair Value Range
-
-At the time the Valuer advises the Board of the estimates and final values in accordance with clause 4(5), the Valuer shall provide to the Board and the Shareholders' Council an outline of:
-
-- (a) Valuer's determination of the Fair Value Range for a Co-operative Share;
+- (a) Valuer’s determination of the Fair Value Range for a Co-operative Share;
 - (b) the method adopted for establishing the Fair Value Range for a Co-operative Share;
 - (c) any change in the method used by the Valuer for determining the Fair Value Range for a Co-operative Share;
 - (d) the reasons for adopting the method referred to in sub-clause (b) and for changes in the method as described in sub-clause (c), as the case may require;
 - (e) the amount of, and the method adopted for establishing the forecast Commodity Milk Revenue, Efficient Commodity Milk Costs and Commodity Milk Price;
 - (f) the reasons for adopting the method referred to in sub-clause (e); and
-- (g) the key assumptions made in determining the values, prices and costs provided by the Valuer; but this outline shall not contain any confidential information if that information may, in the opinion of the Valuer (in consultation with the Board), adversely affect the Company's business.
+- (g) the key assumptions made in determining the values, prices and costs provided by the Valuer;
 
-<a id="DLM110139"></a>
+but this outline shall not contain any confidential information if that information may, in the opinion of the Valuer (in consultation with the Board), adversely affect the Company’s business.
 
-#### 4.8 Estimated Fair Value to be advised by the Board:
+(4.8) **Estimated Fair Value to be advised by the Board**: The Board shall advise Shareholders within 15 days of the receipt by the Board of the estimates referred to in clause 4.5 of the value which the Board then estimates will be the most appropriate Fair Value for a Co-operative Share for the Season to which the estimate relates should no circumstances change between then and the time when it is required to determine the final value pursuant to clause 4.9. Except as may be required by any applicable enactment, that estimate shall not bind the Board when making that final determination.
 
-The Board shall advise Shareholders within 15 days of the receipt by the Board of the estimates referred to in clause 4(5) of the value which the Board then estimates will be the most appropriate Fair Value for a Co-operative Share for the Season to which the estimate relates should no circumstances change between then and the time when it is required to determine the final value pursuant to clause 4(9). Except as may be required by any applicable enactment, that estimate shall not bind the Board when making that final determination.
-
-<a id="DLM110140"></a>
-
-#### 4.9 Determination of Fair Value:
-
-The Board shall not later than 1 June each year determine the Fair Value for a Co-operative Share that shall apply for the Season commencing on that date. The Fair Value shall be within the Fair Value Range for a Co-operative Share. In determining that Fair Value the Board shall seek to avoid acting in a manner that is, or is likely to be oppressive, unjustifiably discriminatory, or unfairly prejudicial to:
+(4.9) **Determination of Fair Value**: The Board shall not later than 1 June each year determine the Fair Value for a Co-operative Share that shall apply for the Season commencing on that date. The Fair Value shall be within the Fair Value Range for a Co-operative Share. In determining that Fair Value the Board shall seek to avoid acting in a manner that is, or is likely to be oppressive, unjustifiably discriminatory, or unfairly prejudicial to:
 
 - (a) a Shareholder who wishes to surrender Co-operative Shares in, and cease supplying Milk to, the Company; or
 - (b) a Shareholder who increases or decreases the supply of Milk to the Company during a Season resulting in that Shareholder having to subscribe for further Co-operative Shares or surrender existing Co-operative Shares, in accordance with the Share Standard,
 
 and shall not unjustifiably discriminate between prospective Shareholders of the Company who wish to commence supplying Milk to the Company. The Fair Value for the 2001/2002 Season shall be that specified in the Merger Proposal.
 
-<a id="DLM110141"></a>
+(4.10) **Disclosure to Shareholders**: Upon determining the Fair Value the Board shall promptly disclose to Shareholders:
 
-#### 4.10 Disclosure to Shareholders
-
-Upon determining the Fair Value the Board shall promptly disclose to Shareholders:
-
-- (a) the Board's determination of the Fair Value for a Co-operative Share;
-- (b) the Board's reasons for determining that Fair Value for a Co-operative Share including any reasons for not determining that Fair Value as the mid point of the Fair Value Range;
-- (c) the outline provided by the Valuer pursuant to clause 4(7);
-- (d) the forecast referred to in clause 4(6) and the Board's opinion on that forecast; and
+- (a) the Board’s determination of the Fair Value for a Co-operative Share;
+- (b) the Board’s reasons for determining that Fair Value for a Co-operative Share including any reasons for not determining that Fair Value as the mid point of the Fair Value Range;
+- (c) the outline provided by the Valuer pursuant to clause 4.7;
+- (d) the forecast referred to in clause 4.6 and the Board’s opinion on that forecast; and
 - (e) the other information required for the purposes of the Shareholder statements described in clause 22.
 
-The Board need not disclose confidential information if disclosure of that information may, in the opinion of the Board, adversely affect the Company's business.
+The Board need not disclose confidential information if disclosure of that information may, in the opinion of the Board, adversely affect the Company’s business.
 
 <a id="DLM110142"></a>
 
 #### 5. ISSUE AND SURRENDER OF CO-OPERATIVE SHARES
 
-<a id="DLM110143"></a>
+(5.1) **Issue and surrender of Co-operative Shares**: Subject to the terms of the Merger Proposal:
 
-#### 5.1 Issue and surrender of Co-operative Shares
-
-Subject to the terms of the Merger Proposal:
-
-**New Shareholder Shares:**
-
-- (a) Where a new Shareholder whose application to become a new Shareholder in a Season has been accepted by the Board in accordance with clause 2(3), the Board shall issue to that Shareholder the number of Co-operative Shares that Shareholder is required to hold in accordance with the Share Standard (based on the Company's estimate of supply of Milk by that Shareholder to the Company during that Season). The consideration for the issue of each of those Co-operative Shares shall be the Fair Value for that Season. Those Co-operative Shares shall be issued on or before 15 July in that Season, or as soon as practicable thereafter, but shall be deemed to have been issued at the commencement of that Season.
-
-**Undershared Shareholders**
-
-- (b) Where a Shareholder holds fewer Co-operative Shares than required by the Share Standard in a Season (based on actual supply of Milk by that Shareholder to the Company during that Season), the Board shall issue to that Shareholder the additional number of Co-operative Shares that Shareholder is so required to hold. The consideration for the issue of each of those Co-operative Shares shall be the Fair Value for that Season or, where the Shareholder holds Supply Redemption Rights, the exercise of the option in clause 6(2). Those Co-operative Shares shall be issued on or before 15 July in the Season next following the Season of supply, or as soon as practicable thereafter, but shall be deemed to have been issued at the commencement of the Season of supply.
-
-**Overshared Shareholders**
-
-- (c) Where a Shareholder holds more Co-operative Shares than required by the Share Standard in a Season (based on actual supply of Milk by that Shareholder to the Company during that Season), the Company shall require that Shareholder to surrender those excess Co-operative Shares. The consideration for the surrender of each of those Co-operative Shares shall be the Fair Value for that Season less any amount not paid up on that Co-operative Share. The Company shall on or before 15 July in the Season next following the Season of supply, or as soon as practicable thereafter, require the surrender of those Co-operative Shares, but those Co-operative Shares shall be deemed to have been surrendered at the commencement of the Season of supply.
-
-**Exiting Shareholders**
-
-- (d) Where a Shareholder has given notice in accordance with clause 5(3) of intention not to supply any Milk to the Company in a Season, the Company shall require that Shareholder to surrender all Co-operative Shares held by that Shareholder and redeem all Peak Notes held by that Shareholder, but for the avoidance of doubt only after any surrenders required by clause 5(1)(c) have taken place. The consideration for that surrender or redemption shall be:
+- (a) **New Shareholder Shares**: Where a new Shareholder whose application to become a new Shareholder in a Season has been accepted by the Board in accordance with clause 2(3), the Board shall issue to that Shareholder the number of Co-operative Shares that Shareholder is required to hold in accordance with the Share Standard (based on the Company’s estimate of supply of Milk by that Shareholder to the Company during that Season). The consideration for the issue of each of those Co-operative Shares shall be the Fair Value for that Season. Those Co-operative Shares shall be issued on or before 15 July in that Season, or as soon as practicable thereafter, but shall be deemed to have been issued at the commencement of that Season.
+- (b) **Undershared Shareholders**: Where a Shareholder holds fewer Co-operative Shares than required by the Share Standard in a Season (based on actual supply of Milk by that Shareholder to the Company during that Season), the Board shall issue to that Shareholder the additional number of Co-operative Shares that Shareholder is so required to hold. The consideration for the issue of each of those Co-operative Shares shall be the Fair Value for that Season or, where the Shareholder holds Supply Redemption Rights, the exercise of the option in clause 6.2. Those Co-operative Shares shall be issued on or before 15 July in the Season next following the Season of supply, or as soon as practicable thereafter, but shall be deemed to have been issued at the commencement of the Season of supply.
+- (c) **Overshared Shareholders**: Where a Shareholder holds more Co-operative Shares than required by the Share Standard in a Season (based on actual supply of Milk by that Shareholder to the Company during that Season), the Company shall require that Shareholder to surrender those excess Co-operative Shares. The consideration for the surrender of each of those Co-operative Shares shall be the Fair Value for that Season less any amount not paid up on that Co-operative Share. The Company shall on or before 15 July in the Season next following the Season of supply, or as soon as practicable thereafter, require the surrender of those Co-operative Shares, but those Co-operative Shares shall be deemed to have been surrendered at the commencement of the Season of supply.
+- (d) **Exiting Shareholders**: Where a Shareholder has given notice in accordance with clause 5.3 of intention not to supply any Milk to the Company in a Season, the Company shall require that Shareholder to surrender all Co-operative Shares held by that Shareholder and redeem all Peak Notes held by that Shareholder, but for the avoidance of doubt only after any surrenders required by clause 5.1(c) have taken place. The consideration for that surrender or redemption shall be:
   - (i) in the case of a surrender of each of those Co-operative Shares, the Fair Value for the Season in respect of which that Shareholder has given notice of intention not to supply any Milk to the Company less any amount not paid up on that Co-operative Share; and
   - (ii) in the case of a redemption of each of those Peak Notes, the Peak Note Price.
 
   The Company shall on or before 15 July in the Season in respect of which that Shareholder has given notice of intention not to supply any Milk to the Company, or as soon as practicable thereafter, require the surrender of those Co-operative Shares and redeem those Peak Notes, but those Co-operative Shares and Peak Notes shall be deemed to have been surrendered or redeemed at the commencement of the Season in respect of which that Shareholder has given notice of intention not to supply any Milk to the Company.
 
-**Split supply Shareholder**
+- (e) **Split supply Shareholder**: Where a Shareholder has given notice of intention to not supply in a Season a percentage of the Milk previously supplied by that Shareholder from a farm or farm dairy (the percentage so notified being called “**Diverted Milk Percentage**”) and that Milk is to be supplied by that Shareholder to another purchaser pursuant to any applicable enactment, the Company shall require that Shareholder to surrender a percentage of the Co-operative Shares held by that Shareholder at the commencement of that Season equal to the Diverted Milk Percentage. The consideration for the surrender of each of those Co-operative Shares shall be the Fair Value for the Season in respect of which that Shareholder has given notice of intention not to supply the Diverted Milk Percentage to the Company less any amount not paid up on that Co-operative Share. The Company shall on or before 15 July in the Season in respect of which that Shareholder has given notice of intention not to supply the Diverted Milk Percentage to the Company, or as soon as practicable thereafter, require the surrender of those Co-operative Shares, but those Co-operative Shares shall be deemed to have been surrendered at the commencement of the Season in respect of which that Shareholder has given notice of intention not to supply the Diverted Milk Percentage to the Company. The Diverted Milk Percentage shall not at any time exceed 20% of the total Milk produced in the whole of the applicable Season and in each day of that Season on that farm or farm dairy. Whether any such notice may be given by any Shareholder, the time for giving any such notice and the conditions on which it shall be given or accepted shall be those determined by the Board from time to time in a manner consistent with any applicable enactment.
 
-- (e) Where a Shareholder has given notice of intention to not supply in a Season a percentage of the Milk previously supplied by that Shareholder from a farm or farm dairy (the percentage so notified being called **Diverted Milk Percentage**) and that Milk is to be supplied by that Shareholder to another purchaser pursuant to any applicable enactment, the Company shall require that Shareholder to surrender a percentage of the Co-operative Shares held by that Shareholder at the commencement of that Season equal to the Diverted Milk Percentage. The consideration for the surrender of each of those Co-operative Shares shall be the Fair Value for the Season in respect of which that Shareholder has given notice of intention not to supply the Diverted Milk Percentage to the Company less any amount not paid up on that Co-operative Share. The Company shall on or before 15 July in the Season in respect of which that Shareholder has given notice of intention not to supply the Diverted Milk Percentage to the Company, or as soon as practicable thereafter, require the surrender of those Co-operative Shares, but those Co-operative Shares shall be deemed to have been surrendered at the commencement of the Season in respect of which that Shareholder has given notice of intention not to supply the Diverted Milk Percentage to the Company. The Diverted Milk Percentage shall not at any time exceed 20% of the total Milk produced in the whole of the applicable Season and in each day of that Season on that farm or farm dairy. Whether any such notice may be given by any Shareholder, the time for giving any such notice and the conditions on which it shall be given or accepted shall be those determined by the Board from time to time in a manner consistent with any applicable enactment.
-
-<a id="DLM110144"></a>
-
-#### 5.2 Company may issue or surrender Co-operative Shares during a Season:
-
-The Company may at any time during a Season determine that the quantity of Milksolids obtainable from Milk to be supplied to the Company by a Shareholder in that Season will differ from that on which the number of Co-operative Shares required to be held by that Shareholder for the time being is then based. In that case and based on that determination:
+(5.2) **Company may issue or surrender Co-operative Shares during a Season**: The Company may at any time during a Season determine that the quantity of Milksolids obtainable from Milk to be supplied to the Company by a Shareholder in that Season will differ from that on which the number of Co-operative Shares required to be held by that Shareholder for the time being is then based. In that case and based on that determination:
 
 - (a) the Board may, at any time, issue to that Shareholder the additional number of Co-operative Shares that Shareholder is required to hold in accordance with the Share Standard;
 - (b) the Company may, at any time, require that Shareholder to surrender the number of Co-operative Shares held in excess of the number required to be held in accordance with the Share Standard;
-- (c) the consideration for the issue of each such Co-operative Share shall be the Fair Value for the Season during which those Co-operative Shares are so issued, or where the Shareholder holds a Supply Redemption Right, the exercise of the option in clause 6(2);
+- (c) the consideration for the issue of each such Co-operative Share shall be the Fair Value for the Season during which those Co-operative Shares are so issued, or where the Shareholder holds a Supply Redemption Right, the exercise of the option in clause 6.2;
 - (d) the consideration for the surrender of each such Co-operative Share shall be the Fair Value for the Season in which that surrender is required less any amount not paid up on that Co-operative Share; and
 - (e) those Co-operative Shares shall be deemed to be issued or surrendered, as the case may require, at the commencement of the Season during which those Co-operative Shares are so issued or required to be surrendered.
 
 In exercising this discretion the Company may rely on any information or estimate of supply provided to it by that Shareholder.
 
-<a id="DLM110145"></a>
+(5.3) **Notice of intention to cease to supply Milk to the Company**: Any Shareholder that intends not to supply any Milk to the Company in a Season, or to supply less Milk in a Season than the minimum that is required at that time for the Shareholder to hold Co-operative Shares pursuant to clause 2.4(a), shall give written notice of that intention to the Company. Such notice (except to the extent agreed otherwise by the Board) shall be given not fewer than three months before the commencement of that Season. If a Shareholder fails to give notice as required by this clause, the payment due to that Shareholder pursuant to clause 5.6 shall, at the discretion of the Board, be due 12 months later than it otherwise would.
 
-#### 5.3 Notice of intention to cease to supply Milk to the Company
+(5.4) **Surrender of Co-operative Shares at option of Company**: The Company may require a Shareholder to surrender any or all Co-operative Shares held by that Shareholder or the Company may redeem any or all Peak Notes held by a Shareholder at any time, if:
 
-Any Shareholder that intends not to supply any Milk to the Company in a Season, or to supply less Milk in a Season than the minimum that is required at that time for the Shareholder to hold Co-operative Shares pursuant to clause 2(4)(a), shall give written notice of that intention to the Company. Such notice (except to the extent agreed otherwise by the Board) shall be given not fewer than three months before the commencement of that Season. If a Shareholder fails to give notice as required by this clause, the payment due to that Shareholder pursuant to clause 5(6) shall, at the discretion of the Board, be due 12 months later than it otherwise would.
-
-<a id="DLM110146"></a>
-
-#### 5.4 Surrender of Co-operative Shares at option of Company
-
-The Company may require a Shareholder to surrender any or all Co-operative Shares held by that Shareholder or the Company may redeem any or all Peak Notes held by a Shareholder at any time, if
-
-- (a) the Company becomes aware that that Shareholder is a person to whom the Board may not then issue Co-operative Shares in accordance with clause 2(4);
+- (a) the Company becomes aware that that Shareholder is a person to whom the Board may not then issue Co-operative Shares in accordance with clause 2.4;
 - (b) that Shareholder has ceased to supply Milk to the Company; or
 - (c) that Shareholder has failed to comply in any material respect with the Terms and Conditions on which that Shareholder supplies Milk to the Company;
 
@@ -3322,522 +3202,154 @@ and the Board may in its absolute discretion determine the time at which the sur
 - (d) in the case of a surrender of each of those Co-operative Shares, shall be the Fair Value for the Season in which the Board determines the surrender shall take effect less any amount not paid up on that Co-operative Share; and
 - (e) in the case of a redemption of each of those Peak Notes, shall be the Peak Note Price;
 
-and shall be due at such time as the Board determines, being no later than the date on which it would have been due pursuant to clause 5(3).
+and shall be due at such time as the Board determines, being no later than the date on which it would have been due pursuant to clause 5.3.
 
-<a id="DLM110147"></a>
-
-#### 5.5 Payment for the issue of Co-operative Shares
-
-The Board may issue Co-operative Shares on the basis that the consideration for the issue of those Co-operative Shares may be debited to an account of the Shareholder held with the Company and in any event may require or permit:
+(5.5) **Payment for the issue of Co-operative Shares**: The Board may issue Co-operative Shares on the basis that the consideration for the issue of those Co-operative Shares may be debited to an account of the Shareholder held with the Company and in any event may require or permit:
 
 - (a) payment of the issue price at such time or times as the Board shall specify; and
 - (b) satisfaction of the issue price either:
-  - (i) by the purchase by the Company from the Shareholder or the redemption by the Company (at the Company's option) of such Capital Notes or Peak Notes having an aggregate principal amount equal to the issue price and the application of the proceeds thereof to the issue price; or
+  - (i) by the purchase by the Company from the Shareholder or the redemption by the Company (at the Company’s option) of such Capital Notes or Peak Notes having an aggregate principal amount equal to the issue price and the application of the proceeds thereof to the issue price; or
   - (ii) by payment in cash; or
   - (iii) a combination of (i) and (ii);
 
-but if the Shareholder holds any Supply Redemption Rights the issue price shall be satisfied by the exercise of the option in clause 6(2).
+but if the Shareholder holds any Supply Redemption Rights the issue price shall be satisfied by the exercise of the option in clause 6.2.
 
-<a id="DLM110148"></a>
-
-#### 5.6 Payment for surrender of Co-operative Shares
-
-The Surrender Value for the surrender of Co-operative Shares may be credited to an account of the Shareholder held with the Company and in any event satisfied by any one or more of the following means, and in such combination as the Board determines, but applied in a uniform manner in respect of all Shareholders required to surrender Co-operative Shares at the same time:
+(5.6) **Payment for surrender of Co-operative Shares**: The Surrender Value for the surrender of Co-operative Shares may be credited to an account of the Shareholder held with the Company and in any event satisfied by any one or more of the following means, and in such combination as the Board determines, but applied in a uniform manner in respect of all Shareholders required to surrender Co-operative Shares at the same time:
 
 - (a) the issue to the Shareholder, within 30 Working Days after the resolution of the Board requiring the surrender of those Co-operative Shares, of Capital Notes having an aggregate Capital Note Value equal to the Surrender Value of the relevant Co-operative Shares being surrendered, but only if Capital Notes are, at that time, quoted on a stock exchange (whether or not that quotation is suspended at that time); or
 - (b) payment in cash, within 30 Working Days after the resolution of the Board requiring the surrender of those Co-operative Shares;
 
-but in any case where a Shareholder requires the issue of Supply Redemption Rights in accordance with clause 6(1), the Surrender Value shall be satisfied in accordance with clause 6.
+but in any case where a Shareholder requires the issue of Supply Redemption Rights in accordance with clause 6.1, the Surrender Value shall be satisfied in accordance with clause 6.
 
-<a id="DLM110149"></a>
-
-#### 5.7 Special provisions for surrender in certain circumstances
-
-If, the number of Co-operative Shares required to be surrendered and the number of Supply Redemption Rights being surrendered in any Season exceeds 5% of the total number of Co-operative Shares on issue at the commencement of that Season, and the Board considers that payment of the Surrender Value for those Co-operative Shares required to be surrendered (and payment of the Peak Note Price for the Peak Notes to be redeemed and the surrender value for the Supply Redemption Rights being surrendered in that Season) will be likely to materially adversely affect the ability of the Company to carry out its then current business plan, then the Board may satisfy the Surrender Value for the surrender of those Co-operative Shares by any combination both of the means described in the preceding clause and the issue of Redeemable Preference Shares to the Shareholders surrendering Co-operative Shares as the Board determines, but applied in a uniform manner in respect of all Shareholders required to surrender Co-operative Shares at the same time, except that in any case where a Shareholder requires the issue of Supply Redemption Rights in accordance with clause 6(1), the Surrender Value shall be satisfied in accordance with clause 6. Those Redeemable Preference Shares
+(5.7) **Special provisions for surrender in certain circumstances**: If, the number of Co-operative Shares required to be surrendered and the number of Supply Redemption Rights being surrendered in any Season exceeds 5% of the total number of Co-operative Shares on issue at the commencement of that Season, and the Board considers that payment of the Surrender Value for those Co-operative Shares required to be surrendered (and payment of the Peak Note Price for the Peak Notes to be redeemed and the surrender value for the Supply Redemption Rights being surrendered in that Season) will be likely to materially adversely affect the ability of the Company to carry out its then current business plan, then the Board may satisfy the Surrender Value for the surrender of those Co-operative Shares by any combination both of the means described in the preceding clause and the issue of Redeemable Preference Shares to the Shareholders surrendering Co-operative Shares as the Board determines, but applied in a uniform manner in respect of all Shareholders required to surrender Co-operative Shares at the same time, except that in any case where a Shareholder requires the issue of Supply Redemption Rights in accordance with clause 6.1, the Surrender Value shall be satisfied in accordance with clause 6. Those Redeemable Preference Shares:
 
 - (a) shall have a compulsory redemption date determined by the Board at the time of issue, being a date not later than three years after their issue and may be redeemed at any time at the option of the Company;
-- (b) shall be redeemable (at the Company's option) for cash for an amount, or the issue to the Shareholder of Capital Notes having an aggregate Capital Note Value, equal to the Surrender Value of the Co-operative Shares in respect of which they are issued as at the date of issue of the Redeemable Preference Shares;
+- (b) shall be redeemable (at the Company’s option) for cash for an amount, or the issue to the Shareholder of Capital Notes having an aggregate Capital Note Value, equal to the Surrender Value of the Co-operative Shares in respect of which they are issued as at the date of issue of the Redeemable Preference Shares;
 - (c) shall have no voting rights except for one vote on a poll for each Redeemable Preference Share on a resolution which relates to actions that affect the rights attached to Redeemable Preference Shares;
 - (d) shall bear a cumulative dividend at the rate determined by reference to such percentage of the interest rate of the Capital Notes as shall be determined by the Board; and
 - (e) shall rank in preference to all other Shares issued by the Company but shall otherwise be subordinated to all other indebtedness of the Company.
 
-<a id="DLM110150"></a>
+(5.8) **Company to issue or Shareholder to acquire Co-operative Shares**: The Co-operative Shares required to be held by each Shareholder in accordance with the Share Standard may be issued by the Company under the preceding provisions of this clause or acquired by the Shareholder from another Shareholder and in the latter case, the Shareholder shall not be treated by the Company as being the holder of those Co-operative Shares until the name of the new holder of those Co-operative Shares has been entered in the Share Register, and the provisions of this Constitution in respect of that transfer have been complied with.
 
-#### 5.8 Company to issue or Shareholder to acquire Co-operative Shares
+(5.9) **Limitation on surrender of Co-operative Shares**: Co-operative Shares may only be surrendered in accordance with this clause 5.
 
-The Co-operative Shares required to be held by each Shareholder in accordance with the Share Standard may be issued by the Company under the preceding provisions of this clause or acquired by the Shareholder from another Shareholder and in the latter case, the Shareholder shall not be treated by the Company as being the holder of those Co-operative Shares until the name of the new holder of those Co-operative Shares has been entered in the Share Register, and the provisions of this Constitution in respect of that transfer have been complied with.
-
-<a id="DLM110151"></a>
-
-#### 5.9 Limitation on surrender of Co-operative Shares
-
-Co-operative Shares may only be surrendered in accordance with this clause 5.
-
-<a id="DLM110152"></a>
-
-#### 5.10 Information to be provided by Shareholders
-
-A Shareholder shall provide such reasonable information as the Board considers necessary to enable it to ensure that the Shareholder holds the number of Co-operative Shares required by this Constitution.
+(5.10) **Information to be provided by Shareholders**: A Shareholder shall provide such reasonable information as the Board considers necessary to enable it to ensure that the Shareholder holds the number of Co-operative Shares required by this Constitution.
 
 <a id="DLM110153"></a>
 
 #### 7. PEAK NOTES
 
-<a id="DLM110154"></a>
+(7.1) **Shareholders to hold number of Peak Notes determined by the Peak Notes Standard**: Each Shareholder supplying Milk to the Company in a Season shall hold a number of Peak Notes for that Season, determined in accordance with the Peak Note Standard.
 
-#### 7.1 Shareholders to hold number of Peak Notes determined by the Peak Notes Standard:
+(7.2) **Peak Note Standard**: The Peak Note Standard for each Season, and therefore the number of Peak Notes a Shareholder shall hold for that Season, shall be promptly fixed by the Board at the commencement of each Season, but the initial Peak Note Standard shall be that specified in the Merger Proposal. The Company shall give Shareholders reasonable notice of any proposed change to the Peak Note Standard for a Season from that which applied in the preceding Season.
 
-Each Shareholder supplying Milk to the Company in a Season shall hold a number of Peak Notes for that Season, determined in accordance with the Peak Note Standard.
+(7.3) **Peak Note Price**: The Peak Note Price for a Peak Note shall be fixed by the Board at the time of issue, but the initial Peak Note Price shall be that specified in the Merger Proposal. The Company shall give Shareholders reasonable notice of any proposed change to the Peak Note Price in a Season from that which applied in the preceding Season.
 
-<a id="DLM110155"></a>
+(7.4) **Issue or redemption of Peak Notes**: Subject to the terms of the Merger Proposal:
 
-#### 7.2 Peak Note Standard
+- (a) **New Shareholder Peak Notes**: Where a new Shareholder whose application to become a new Shareholder in a Season has been accepted by the Board in accordance with clause 2.3, the Company shall issue to that Shareholder the number of Peak Notes that Shareholder is required to hold in accordance with the Peak Note Standard (based on the Company’s estimate of the Milk Supply Profile of that Shareholder during that Season). The consideration for the issue of each of those Peak Notes shall be the Peak Note Price. Those Peak Notes shall be issued on or before 15 July in that Season, or as soon as practicable thereafter.
+- (b) **Under holdings of Peak Notes**: Where a Shareholder holds fewer Peak Notes than required by the Peak Note Standard in a Season (based on the Milk Supply Profile of that Shareholder during the preceding Season), the Company shall issue to that Shareholder the additional number of Peak Notes that Shareholder is so required to hold. The consideration for the issue of each of those Peak Notes shall be the Peak Note Price. Those Peak Notes shall be issued on or before 15 July in that Season, or as soon as practicable thereafter.
+- (c) **Excess holdings of Peak Notes**: Where a Shareholder holds more Peak Notes than required by the Peak Note Standard in a Season (based on the Milk Supply Profile of that Shareholder during the preceding Season), the Company may redeem those excess Peak Notes. The consideration for the redemption of each of those Peak Notes shall be the Peak Note Price. Those Peak Notes shall be redeemed on or before 15 July in that Season, or as soon as practicable thereafter.
 
-The Peak Note Standard for each Season, and therefore the number of Peak Notes a Shareholder shall hold for that Season, shall be promptly fixed by the Board at the commencement of each Season, but the initial Peak Note Standard shall be that specified in the Merger Proposal. The Company shall give Shareholders reasonable notice of any proposed change to the Peak Note Standard for a Season from that which applied in the preceding Season.
+All issues and redemptions of Peak Notes pursuant to this clause or clauses 5.1(d), 5.4 or 7.5 shall otherwise be made in accordance with the terms of the Peak Notes Trust Deed.
 
-<a id="DLM110156"></a>
+(7.5) **Redemption at option of Peak Note holder**: All or any Peak Notes held by a Shareholder in excess of the Peak Note Standard in a Season may be redeemed at the same time the Board issues and redeems Peak Notes in accordance with clause 7.4 by the Shareholder giving written notice to the Board before 30 June of that Season.
 
-#### 7.3 Peak Note Price:
+(7.6) **Order of redemption of Peak Notes**: Peak Notes redeemed by the Company or at the option of the Shareholder pursuant to clause 7.5 shall be redeemed first in respect of those Peak Notes longest held and shall be redeemable in accordance with the Merger Proposal or their terms of issue.
 
-The Peak Note Price for a Peak Note shall be fixed by the Board at the time of issue, but the initial Peak Note Price shall be that specified in the Merger Proposal. The Company shall give Shareholders reasonable notice of any proposed change to the Peak Note Price in a Season from that which applied in the preceding Season.
-
-<a id="DLM110157"></a>
-
-#### 7.4 Issue or redemption of Peak Notes:
-
-Subject to the terms of the Merger Proposal:
-
-**New Shareholder Peak Notes**
-
-- (a) Where a new Shareholder whose application to become a new Shareholder in a Season has been accepted by the Board in accordance with clause 2(3), the Company shall issue to that Shareholder the number of Peak Notes that Shareholder is required to hold in accordance with the Peak Note Standard (based on the Company's estimate of the Milk Supply Profile of that Shareholder during that Season). The consideration for the issue of each of those Peak Notes shall be the Peak Note Price. Those Peak Notes shall be issued on or before 15 July in that Season, or as soon as practicable thereafter.
-
-**Under holdings of Peak Notes**
-
-- (b) Where a Shareholder holds fewer Peak Notes than required by the Peak Note Standard in a Season (based on the Milk Supply Profile of that Shareholder during the preceding Season), the Company shall issue to that Shareholder the additional number of Peak Notes that Shareholder is so required to hold. The consideration for the issue of each of those Peak Notes shall be the Peak Note Price. Those Peak Notes shall be issued on or before 15 July in that Season, or as soon as practicable thereafter.
-
-**Excess holdings of Peak Notes:**
-
-- (c) Where a Shareholder holds more Peak Notes than required by the Peak Note Standard in a Season (based on the Milk Supply Profile of that Shareholder during the preceding Season), the Company may redeem those excess Peak Notes. The consideration for the redemption of each of those Peak Notes shall be the Peak Note Price. Those Peak Notes shall be redeemed on or before 15 July in that Season, or as soon as practicable thereafter.
-
-All issues and redemptions of Peak Notes pursuant to this clause or clauses 5(1)(d), 5(4) or 7(5) shall otherwise be made in accordance with the terms of the Peak Notes Trust Deed.
-
-<a id="DLM110158"></a>
-
-#### 7.5 Redemption at option of Peak Note holder:
-
-All or any Peak Notes held by a Shareholder in excess of the Peak Note Standard in a Season may be redeemed at the same time the Board issues and redeems Peak Notes in accordance with clause 7(4) by the Shareholder giving written notice to the Board before 30 June of that Season.
-
-<a id="DLM110159"></a>
-
-#### 7.6 Order of redemption of Peak Notes
-
-Peak Notes redeemed by the Company or at the option of the Shareholder pursuant to clause 7(5) shall be redeemed first in respect of those Peak Notes longest held and shall be redeemable in accordance with the Merger Proposal or their terms of issue.
-
-<a id="DLM110160"></a>
-
-#### 7.7 Payment or other satisfaction of Peak Note Price on issue
-
-The Company may issue Peak Notes on the basis that the Peak Note Price payable for the issue of those Peak Notes may be debited to an account of the Shareholder held with the Company and in any event may require or permit
+(7.7) **Payment or other satisfaction of Peak Note Price on issue**: The Company may issue Peak Notes on the basis that the Peak Note Price payable for the issue of those Peak Notes may be debited to an account of the Shareholder held with the Company and in any event may require or permit:
 
 - (a) payment of the Peak Note Price at such time or times as the Board shall specify; and
 - (b) satisfaction of the Peak Note Price either:
-  - (i) by the purchase by the Company from the Shareholder or the redemption by the Company (at the Company's option) of such Capital Notes having an aggregate principal amount equal to the Peak Note Price and the application of the proceeds thereof to the Peak Note Price; or
+  - (i) by the purchase by the Company from the Shareholder or the redemption by the Company (at the Company’s option) of such Capital Notes having an aggregate principal amount equal to the Peak Note Price and the application of the proceeds thereof to the Peak Note Price; or
   - (ii) by payment in cash; or
   - (iii) a combination of (i) or (ii).
 
-<a id="DLM110161"></a>
+(7.8) **Payment of Peak Note Price on redemption**: The Peak Note Price payable by the Company on redemption of any Peak Notes may be credited to an account of the Shareholder held with the Company and in any event satisfied by any one or more of the following means, and in such combination as the Board determines, but applied in a uniform manner in respect of all Shareholders redeeming Peak Notes at the same time:
 
-#### 7.8 Payment of Peak Note Price on redemption
-
-The Peak Note Price payable by the Company on redemption of any Peak Notes may be credited to an account of the Shareholder held with the Company and in any event satisfied by any one or more of the following means, and in such combination as the Board determines, but applied in a uniform manner in respect of all Shareholders redeeming Peak Notes at the same time:
-
-- (a) the issue to the Shareholder, within 30 Working Days after the resolution of the Board issuing or requiring the redemption of Peak Notes in accordance with clause 7(4), of Capital Notes having an aggregate Capital Note Value equal to the Peak Note Price of the relevant Peak Notes being redeemed, but only if Capital Notes are, at that time, quoted on a stock exchange (whether or not that quotation is suspended at that time); or
-- (b) payment in cash, within 30 Working Days after the resolution of the Board issuing or requiring the redemption of Peak Notes in accordance with clause 7(4);
+- (a) the issue to the Shareholder, within 30 Working Days after the resolution of the Board issuing or requiring the redemption of Peak Notes in accordance with clause 7.4, of Capital Notes having an aggregate Capital Note Value equal to the Peak Note Price of the relevant Peak Notes being redeemed, but only if Capital Notes are, at that time, quoted on a stock exchange (whether or not that quotation is suspended at that time); or
+- (b) payment in cash, within 30 Working Days after the resolution of the Board issuing or requiring the redemption of Peak Notes in accordance with clause 7.4;
 
 but otherwise paid or satisfied in accordance with the Peak Notes Trust Deed.
 
-<a id="DLM110162"></a>
-
-#### 7.9 Special provisions for redemption in certain circumstances
-
-If, the number of Co-operative Shares required to be surrendered and the number of Supply Redemption Rights being surrendered in any Season exceeds 5% of the total number of Co-operative Shares on issue at the commencement of that Season, and the Board considers that payment of the Surrender Value for those Co-operative Shares required to be surrendered (and payment of the Peak Note Price for the Peak Notes to be redeemed and the surrender value for the Supply Redemption Rights being surrendered in that Season) will be likely to materially adversely affect the ability of the Company to carry out its then current business plan, then the Board may satisfy the Peak Note Price payable by the Company on the redemption of Peak Notes by any combination both of the means described in the preceding clause and the issue of Redeemable Preference Shares to the holders of those Peak Notes as Board determines, but applied in a uniform manner in respect of all Shareholders redeeming Peak Notes at the same time. Those Redeemable Preference Shares:
+(7.9) **Special provisions for redemption in certain circumstances**: If, the number of Co-operative Shares required to be surrendered and the number of Supply Redemption Rights being surrendered in any Season exceeds 5% of the total number of Co-operative Shares on issue at the commencement of that Season, and the Board considers that payment of the Surrender Value for those Co-operative Shares required to be surrendered (and payment of the Peak Note Price for the Peak Notes to be redeemed and the surrender value for the Supply Redemption Rights being surrendered in that Season) will be likely to materially adversely affect the ability of the Company to carry out its then current business plan, then the Board may satisfy the Peak Note Price payable by the Company on the redemption of Peak Notes by any combination both of the means described in the preceding clause and the issue of Redeemable Preference Shares to the holders of those Peak Notes as Board determines, but applied in a uniform manner in respect of all Shareholders redeeming Peak Notes at the same time. Those Redeemable Preference Shares:
 
 - (a) shall have a compulsory redemption date determined by the Board at the time of issue, being a date not later than three years after their issue and may be redeemed at any time at the option of the Company;
-- (b) shall be redeemable (at the Company's option) for cash for an amount, or the issue to the Shareholder of Capital Notes having an aggregate Capital Note Value, equal to the consideration for the redemption of the Peak Notes in respect of which they are issued as at the date of issue of the Redeemable Preference Shares;
+- (b) shall be redeemable (at the Company’s option) for cash for an amount, or the issue to the Shareholder of Capital Notes having an aggregate Capital Note Value, equal to the consideration for the redemption of the Peak Notes in respect of which they are issued as at the date of issue of the Redeemable Preference Shares;
 - (c) shall have no voting rights except for one vote on a poll for each Redeemable Preference Share on a resolution which relates to actions that affect the rights attached to Redeemable Preference Shares;
 - (d) shall bear a cumulative dividend at the rate determined by reference to such percentage of the interest rate of the Capital Notes as shall be determined by the Board; and
 - (e) shall rank in preference to all other Shares issued by the Company but shall otherwise be subordinated to all other indebtedness of the Company.
 
 In the exercise of its powers pursuant to this clause, the Board shall as far as possible make decisions which apply to an equal proportion of Peak Notes held by each affected Shareholder.
 
-<a id="DLM110163"></a>
+(7.10) **Company to issue or Shareholder to acquire Peak Notes**: The Peak Notes required to be held by each Shareholder in accordance with the Peak Note Standard may be issued by the Company under the preceding provisions of this clause or acquired by the Shareholder from another Shareholder and in the latter case, the Shareholder shall not be treated by the Company as being the holder of those Peak Notes until the name of the new holder of those Peak Notes has been entered in the Peak Note Register, and the provisions of the Peak Notes Trust Deed in respect of that transfer have been complied with.
 
-#### 7.10 Company to issue or Shareholder to acquire Peak Notes
+(7.11) **Other redemptions**: Nothing in this Constitution shall derogate from the Company’s rights and obligations to redeem Peak Notes in accordance with the Peak Notes Trust Deed.
 
-The Peak Notes required to be held by each Shareholder in accordance with the Peak Note Standard may be issued by the Company under the preceding provisions of this clause or acquired by the Shareholder from another Shareholder and in the latter case, the Shareholder shall not be treated by the Company as being the holder of those Peak Notes until the name of the new holder of those Peak Notes has been entered in the Peak Note Register, and the provisions of the Peak Notes Trust Deed in respect of that transfer have been complied with.
+(7.12) **Peak Notes not a Share or separate Class**: Peak Notes shall not be or have any rights attaching to a Share, shall not constitute a Class and the holders of Peak Notes shall not constitute a separate Interest Group.
 
-<a id="DLM110164"></a>
-
-#### 7.11 Other redemptions
-
-Nothing in this Constitution shall derogate from the Company's rights and obligations to redeem Peak Notes in accordance with the Peak Notes Trust Deed.
-
-<a id="DLM110165"></a>
-
-#### 7.12 Peak Notes not a Share or separate Class
-
-Peak Notes shall not be or have any rights attaching to a Share, shall not constitute a Class and the holders of Peak Notes shall not constitute a separate Interest Group.
-
-<a id="DLM110166"></a>
-
-#### 7.13 Information to be provided by Shareholders
-
-A Shareholder shall provide such reasonable information as the Board considers necessary to enable it to ensure that the Shareholder holds the number of Peak Notes required by this Constitution.
+(7.13) **Information to be provided by Shareholders**: A Shareholder shall provide such reasonable information as the Board considers necessary to enable it to ensure that the Shareholder holds the number of Peak Notes required by this Constitution.
 
 <a id="DLM110167"></a>
 
 #### 9. TERMS AND CONDITIONS OF SUPPLY OF MILK BY SHAREHOLDERS
 
-<a id="DLM110168"></a>
+(9.1) **Shareholders to supply all Milk to the Company**: Except as may otherwise expressly be agreed in writing between a Shareholder and the Company or required pursuant to and on conditions permitted or required by any enactment, and subject to this Constitution, each Shareholder is required to make available for supply to the Company, all Milk produced on each farm or farm dairy referred to in clause 2.5 and clause 2.6 except for:
 
-#### 9.1 Shareholders to supply all Milk to the Company:
-
-Except as may otherwise expressly be agreed in writing between a Shareholder and the Company or required pursuant to and on conditions permitted or required by any enactment, and subject to this Constitution, each Shareholder is required to make available for supply to the Company, all Milk produced on each farm or farm dairy referred to in clause 2(5) and clause 2(6) except for:
-
-- (a) Milk required for the personal use of the Shareholder's family, employees or by a Sharemilker engaged by the Shareholder on that farm or farm dairy;
+- (a) Milk required for the personal use of the Shareholder’s family, employees or by a Sharemilker engaged by the Shareholder on that farm or farm dairy;
 - (b) Milk required for the raising of calves reared on that farm;
 - (c) Milk from that farm or farm dairy which the Company and the Shareholder have expressly agreed in writing is not required for supply to the Company;
 - (d) any Diverted Milk Percentage; and
-- (e) Milk which the Company has agreed need not be supplied from that farm dairy in accordance with clause 2(6) and clause 2(3)(b).
+- (e) Milk which the Company has agreed need not be supplied from that farm dairy in accordance with clause 2.6 and clause 2.3(b).
 
-<a id="DLM110169"></a>
+(9.2) **Notice may not be given if inconsistent with Terms and Conditions**: A notice of intention to cease supplying Milk to the Company may not be given by a Shareholder in accordance with clause 5.3 or a reduction in supply may not be made that would be inconsistent with the Terms and Conditions on which that Shareholder supplies Milk to the Company.
 
-#### 9.2 Notice may not be given if inconsistent with Terms and Conditions
+(9.5) **Terms and Conditions to be notified**: The Company shall notify all Shareholders in writing of the standard Terms and Conditions and shall notify Shareholders concerned in writing of special Terms and Conditions fixed by the Board.
 
-A notice of intention to cease supplying Milk to the Company may not be given by a Shareholder in accordance with clause 5(3) or a reduction in supply may not be made that would be inconsistent with the Terms and Conditions on which that Shareholder supplies Milk to the Company.
-
-<a id="DLM110170"></a>
-
-#### 9.5 Terms and Conditions to be notified
-
-The Company shall notify all Shareholders in writing of the standard Terms and Conditions and shall notify Shareholders concerned in writing of special Terms and Conditions fixed by the Board.
-
-<a id="DLM110171"></a>
-
-#### 9.6 Terms and Conditions binding
-
-The standard or special Terms and Conditions shall be binding on the Company and on each Shareholder to whom they apply.
+(9.6) **Terms and Conditions binding**: The standard or special Terms and Conditions shall be binding on the Company and on each Shareholder to whom they apply.
 
 <a id="DLM110172"></a>
 
 #### 10. PAYMENT FOR MILK SUPPLIED BY SHAREHOLDERS
 
-<a id="DLM110173"></a>
+(10.1) **Payment for Milk supplied**: After each Season the Board shall determine the payment to be made for Milk supplied by Shareholders during that Season by reference to such components as shall be identified by the Board and subject to such adjustments for Milk volumes or such other factors as the Board determines. In determining that payment, the Board shall have regard to the income from all activities of the Company, including any dividends received or receivable by the Company and any transfers to or from reserves as the Board, in its absolute discretion, determines are desirable, less the costs of the Company. The costs of the Company include all manufacturing costs, costs directly attributable to the other activities of the Company, and any Distribution paid or accrued.
 
-#### 10.1 Payment for Milk supplied:
+(10.2) **Special Terms and Conditions**: The payment for Milk supplied under special Terms and Conditions determined pursuant to clause 9.4 may be adjusted by the Board, in accordance with those Terms and Conditions.
 
-After each Season the Board shall determine the payment to be made for Milk supplied by Shareholders during that Season by reference to such components as shall be identified by the Board and subject to such adjustments for Milk volumes or such other factors as the Board determines. In determining that payment, the Board shall have regard to the income from all activities of the Company, including any dividends received or receivable by the Company and any transfers to or from reserves as the Board, in its absolute discretion, determines are desirable, less the costs of the Company. The costs of the Company include all manufacturing costs, costs directly attributable to the other activities of the Company, and any Distribution paid or accrued.
+(10.3) **Shareholder accounts**: The Company shall establish an account in respect of each Shareholder to which the Company shall credit from time to time all amounts payable by the Company to that Shareholder and may debit from time to time all amounts payable by the Shareholder to the Company or any subsidiary of the Company in accordance with the provisions of this Constitution or the Terms and Conditions.
 
-<a id="DLM110174"></a>
-
-#### 10.2 Special Terms and Conditions
-
-The payment for Milk supplied under special Terms and Conditions determined pursuant to clause 9(4) may be adjusted by the Board, in accordance with those Terms and Conditions.
-
-<a id="DLM110175"></a>
-
-#### 10.3 Shareholder accounts
-
-The Company shall establish an account in respect of each Shareholder to which the Company shall credit from time to time all amounts payable by the Company to that Shareholder and may debit from time to time all amounts payable by the Shareholder to the Company or any subsidiary of the Company in accordance with the provisions of this Constitution or the Terms and Conditions.
-
-<a id="DLM110176"></a>
-
-#### 10.4 Interim payments
-
-The Board may, in its absolute discretion, and in accordance with the Terms and Conditions, decide to set and to credit to Shareholders' accounts interim part payments of the payment to be made for Milk.
+(10.4) **Interim payments**: The Board may, in its absolute discretion, and in accordance with the Terms and Conditions, decide to set and to credit to Shareholders’ accounts interim part payments of the payment to be made for Milk.
 
 <a id="DLM110177"></a>
 
 ## Schedule 2 Amendments to Dairy Board Act 1961 taking effect on amalgamation date
 
-s [13](#DLM108970)
+[s 13](#DLM108970)
 
-<a id="DLM110178"></a>
-
-###### Section 2(1)
-
-Add to the definition of **co-operative company**
-
-> - (d) new co-op:
-
-.
-
-<a id="DLM110179"></a>
-
-###### Section 2(1)
-
-Add to the definition of **supplying shareholder** the words “and, in relation to new co-op, includes transacting shareholders as defined in section 4 of the Co-operative Companies Act 1996”.
-
-<a id="DLM110180"></a>
-
-###### Section 2(1)
-
-Insert in paragraph (a) of the definition of **voting milksolids**, after the words “of that Act”, the words “or new co-op”.
-
-<a id="DLM110181"></a>
-
-###### Section [2](#DLM106756)
-
-Add:
-
-> (3) Terms used but not defined in this Act, but defined in the Dairy Industry Restructuring Act 2001, have the same meanings as in that Act.
-
-<a id="DLM110182"></a>
-
-###### Section 2A
-
-Insert, after subsection (2):
-
-> (2A) New co-op is treated as a qualifying company for the purposes of this Act whether or not it complies with the requirements of this section.
-
-<a id="DLM110183"></a>
-
-###### Section 2C
-
-Repeal.
-
-<a id="DLM110184"></a>
-
-###### Section 3AA
-
-Repeal and substitute:
-
-> #### 3AA Constitution of board of directors
->
-> (1) The Board has a board of directors appointed in accordance with the Board's constitution.
->
-> (2) Every existing director vacates office immediately before the first appointment after the amalgamation date of 1 or more directors of the Board under the Board's constitution.
->
-> (3) **Existing director** means every director of the Board who is in office immediately before that appointment.
->
-> (4) The existing directors are treated as having resigned from that position, but may be reappointed in accordance with the Board's constitution.
-
-<a id="DLM110187"></a>
-
-###### Section 3A
-
-Add:
-
-> (4) The Board may exercise any of its powers in the best interests of new co-op.
-
-<a id="DLM110188"></a>
-
-###### Section 3B
-
-Repeal subsection (2) and substitute:
-
-> (2) The provisions referred to are sections 18(3) and (4), 25A, 25B, 26, 26A, 26C, 28, and 28A.
-
-<a id="DLM110189"></a>
-
-###### Sections 3C to 3G
-
-Repeal.
-
-<a id="DLM110190"></a>
-
-###### Section 4
-
-Repeal.
-
-<a id="DLM110191"></a>
-
-###### Section 6
-
-Repeal.
-
-<a id="DLM110192"></a>
-
-###### Section 7
-
-Repeal.
-
-<a id="DLM110193"></a>
-
-###### Section 12
-
-Repeal subsection (4) and substitute:
-
-> (4) At all meetings of the Board, the quorum necessary for the transaction of business is the number of directors set by the Board's constitution.
-
-<a id="DLM110194"></a>
-
-###### Section 14
-
-Repeal and substitute:
-
-> #### 14. General functions of Board
->
-> (1) The general functions of the Board are—
->
-> - (a) to acquire, pay for, and market any export produce that the Board may from time to time determine; and
-> - (b) to facilitate the conversion of the Board into a company under the Dairy Industry Restructuring Act 2001; and
-> - (c) to fund activities for the development of the dairy industry that were funded by the Board in the 12 months before the Dairy Industry Restructuring Act 2001 receives the Royal assent that the Board may from time to time determine; and
-> - (d) to facilitate the exit from the Board on fair and reasonable terms of exiting companies; and
-> - (e) to hold shares in Livestock Improvement Corporation Limited before those shares are cancelled in accordance with section 60 of the Dairy Industry Restructuring Act 2001; and
-> - (f) to hold shares in Dexcel Holdings Limited before those shares are transferred to the trustees of the Dexcel Trust; and
-> - (g) to undertake or support any other activities that the Board may from time to time determine are compatible with its other functions.
->
-> (2) The Board has all further functions that are conferred on it by this Act or otherwise.
-
-<a id="DLM110196"></a>
-
-###### Section 15B
-
-Add:
-
-> (6) The Board may not issue shares, or require a qualifying company to hold shares, under this section by reference to the number of kilograms of milksolids paid for by the Board in respect of any qualifying export produce acquired after 31 May 2001.
-
-<a id="DLM110197"></a>
-
-###### Section 15ZD
-
-Repeal.
-
-<a id="DLM110198"></a>
-
-###### Section 15ZE
-
-Repeal.
-
-<a id="DLM110199"></a>
-
-###### Section 17
-
-Repeal subsection (1)(h).
-
-Repeal subsections (1A) to (1F).
-
-<a id="DLM110500"></a>
-
-###### Section 18
-
-Repeal.
-
-<a id="DLM110501"></a>
-
-###### New section 25B
-
-Insert, after section 25A:
-
-> #### 25B Methods of calculation of prices for produce acquired between 1 June 2001 until amalgamation
->
-> The Board must apply the methods of calculation of prices specified in sections 26 and 26A (before those sections were amended by the Dairy Industry Restructuring Act 2001) for export produce it has acquired in the period from 1 June 2001 until the new co-op amalgamation, unless the supplier of the export produce has agreed in writing to a different method of calculation of prices.
-
-<a id="DLM110503"></a>
-
-###### Section 26
-
-Omit from subsection (2) the words “the approval of the dairy industry” and substitute the words “the approval of the qualifying companies holding shares”.
-
-<a id="DLM110504"></a>
-
-###### Section 26A
-
-Repeal subsections (1) to (4) and substitute:
-
-> (1) The Board may from time to time establish formulas for the calculation of prices to be paid by it for export produce it acquires on or after the amalgamation date.
->
-> (2) This section is subject to section 114 of the Dairy Industry Restructuring Act 2001 (Terms of purchase of exiting company's produce).
-
-<a id="DLM110505"></a>
-
-###### Section 26D
-
-Repeal.
-
-<a id="DLM110506"></a>
-
-###### Section 28
-
-Omit from subsection (1) the word “shall” and substitute the word “may”.
-
-<a id="DLM110507"></a>
-
-###### Section 30
-
-Omit from subsection (1) the words “Subject to subsection (1A) of this section,”.
-
-Repeal subsections (1A) and (1B).
-
-<a id="DLM110508"></a>
-
-###### Section 39
-
-Repeal.
-
-<a id="DLM110509"></a>
-
-###### Section 41
-
-Repeal.
-
-<a id="DLM110510"></a>
-
-###### Section 55
-
-Repeal.
-
-<a id="DLM110511"></a>
-
-###### Section 67A
-
-Repeal subsection (1) and substitute:
-
-> (1) On the day before the conversion date, the Board must give to the Minister a report on the exercise of its statutory powers during the period from 1 June 2001 to that date.
-
-Repeal subsection (3).
-
-<a id="DLM110512"></a>
-
-###### Sections 67B, 68, and 69
-
-Repeal.
-
-<a id="DLM110513"></a>
-
-###### Schedule 4
-
-Omit clause 16 and substitute:
-
-> #### 16 Duties owed to Board
->
-> A director of the Board may, when exercising powers or performing duties as a director, act in a manner that he or she believes is in the best interests of new co-op even though it may not be in the best interests of the Board.
->
-> 1993 No 105 s 131(2)
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM110515"></a>
 
-## Schedule 3 Provisions applying in relation to conversion of board
+## Schedule 3 Provisions applying in relation to conversion of Board
 
-s [14](#DLM108972)
+[s 14](#DLM108972)
 
 <a id="DLM110516"></a>
 
-### 1 Interpretation
+## Part 1 Interpretation
 
 <a id="DLM110517"></a>
 
 #### 1 Interpretation
 
-In this schedule and in the Board's constitution, unless the context otherwise requires,—
+In this schedule and in the Board’s constitution, unless the context otherwise requires,—
 
 **assets**, in relation to the Board, means property of all kinds, both real and personal, of whatever nature and wherever situated; and (without limitation) includes—
 
 - (a) property over which the Board has a power of disposition or appointment; and
 - (b) any copyright, patent, registered design, trade mark, know-how, service marks, trade secrets, or other intellectual or industrial property owned by the Board and any applications pending for patents, trade marks, copyright, and other intellectual or industrial property; and
 - (c) choses in action and money owned by, or vested in, the Board; and
-- (d) the Board's goodwill; and
+- (d) the Board’s goodwill; and
 - (e) rights, interests, and claims in or to property of every kind that are exercisable by, or vested in, or capable of being made by, the Board,—
   - (i) whether or not arising from, accruing under, created or evidenced by, or the subject of any instrument or other document; and
   - (ii) whether liquidated or unliquidated; and
@@ -3854,15 +3366,15 @@ In this schedule and in the Board's constitution, unless the context otherwise r
 
 <a id="DLM110526"></a>
 
-### 2 Board converts into company on conversion date
+## Part 2 Board converts into company on conversion date
 
 <a id="DLM110527"></a>
 
 #### 2 Board converted into company on conversion date
 
-(1) The Board, on the conversion date, is converted into a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) under the name New Zealand Dairy Board (in this Part referred to as the company).
+(1) The Board, on the conversion date, is converted into a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) under the name New Zealand Dairy Board (in this Part referred to as the **company**).
 
-(2) The name applies despite section [21](../1993/105-companies-act-1993.md#DLM320124) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+(2) The name applies despite [section 21](../1993/105-companies-act-1993.md#DLM320124) of the Companies Act 1993.
 
 (3) The Board must, before the conversion, deliver to the Registrar of Companies the following documents and fee:
 
@@ -3876,7 +3388,7 @@ In this schedule and in the Board's constitution, unless the context otherwise r
 
 (5) The company must, as soon as practicable after its conversion, give notice that the Board has converted into a company with limited liability by—
 
-- (a) publishing a notice in the *Gazette* and in each of the daily newspapers published in Whangarei, Auckland, Hamilton, Rotorua, Hawke's Bay, New Plymouth, Palmerston North, Wellington, Nelson, Christchurch, Dunedin, and Invercargill; and
+- (a) publishing a notice in the *Gazette* and in each of the daily newspapers published in Whangarei, Auckland, Hamilton, Rotorua, Hawke’s Bay, New Plymouth, Palmerston North, Wellington, Nelson, Christchurch, Dunedin, and Invercargill; and
 - (b) taking all other steps for that purpose that the company considers are reasonably practicable and necessary.
 
 (6) The certificate of incorporation is conclusive evidence that the company was, on the date of conversion of the Board, registered as a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
@@ -3924,11 +3436,9 @@ The Board may, at any time before its conversion, and with the approval of quali
 
 #### 6 Annual return
 
-Within 20 working days after the registration of the company, the board of the company must deliver to the Registrar of Companies, for registration under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), an annual return for the company that, so far as practicable, contains the information specified in Schedule [4](../1993/105-companies-act-1993.md#DLM323519) of that Act.
+Within 20 working days after the registration of the company, the board of the company must deliver to the Registrar of Companies, for registration under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), an annual return for the company that, so far as practicable, contains the information specified in [Schedule 4](../1993/105-companies-act-1993.md#DLM323519) of that Act.
 
-<a id="DLM110532"></a>
-
-###### Extra transitional provisions applying to conversion of Board
+### Extra transitional provisions applying to conversion of Board
 
 <a id="DLM110533"></a>
 
@@ -3964,7 +3474,7 @@ Nothing effected or authorised by this Act relating to the conversion of the Boa
 - (b) replacing any reference to the Board with a reference to the advisory committee, the employers, or the trustee; or
 - (c) providing a procedure for decision-making by employers.
 
-(3) No consents from a member or beneficiary of the scheme, or from any other person or organisation, are required in relation to the making of any amendments to the trust deed under subclause [(2)](#DLM110534).
+(3) No consents from a member or beneficiary of the scheme, or from any other person or organisation, are required in relation to the making of any amendments to the trust deed under subclause (2).
 
 (4) This clause applies despite the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) or any other enactment or rule of law or any provision of the trust deed.
 
@@ -3981,7 +3491,7 @@ For the avoidance of doubt,—
 
 <a id="DLM110544"></a>
 
-### 3 General provisions
+## Part 3 General provisions
 
 <a id="DLM110545"></a>
 
@@ -4004,15 +3514,15 @@ If the Board is converted, no qualifying company is liable by reason only of bei
 
 ## Schedule 4 Default procedure for compulsory buy-out of exiting companies before conversion of Board into company
 
-s [16](#DLM108976)
+[s 16](#DLM108976)
 
 <a id="DLM110548"></a>
 
 #### 1 Application
 
-(1) This schedule provides a set of rules that apply, if the new co-op amalgamation takes effect, for the buy-out under section [16](#DLM108976) of the interests in the Board of exiting companies.
+(1) This schedule provides a set of rules that apply, if the new co-op amalgamation takes effect, for the buy-out under [section 16](#DLM108976) of the interests in the Board of exiting companies.
 
-(2) If this schedule applies, the only clauses in the Board's constitution that apply to the buy-out are the ones specified in this schedule, as applied by this schedule.
+(2) If this schedule applies, the only clauses in the Board’s constitution that apply to the buy-out are the ones specified in this schedule, as applied by this schedule.
 
 <a id="DLM110549"></a>
 
@@ -4025,7 +3535,7 @@ In this schedule,—
 - (a) property over which the Board has a power of disposition or appointment; and
 - (b) any copyright, patent, registered design, trade mark, know-how, service marks, trade secrets, or other intellectual or industrial property owned by the Board and any applications pending for patents, trade marks, copyright, and other intellectual or industrial property; and
 - (c) choses in action and money owned by, or vested in, the Board; and
-- (d) the Board's goodwill; and
+- (d) the Board’s goodwill; and
 - (e) rights, interests, and claims in or to property of every kind that are exercisable by, or vested in, or capable of being made by, the Board,—
   - (i) whether or not arising from, accruing under, created or evidenced by, or the subject of any instrument or other document; and
   - (ii) whether liquidated or unliquidated; and
@@ -4044,17 +3554,17 @@ In this schedule,—
 
 #### 3 Minister must appoint valuer
 
-(1) The Minister must, within 15 working days after the commencement of subpart [2](#DLM108967) of Part 2, appoint the valuer who is to establish the price for the Board shares of the exiting companies.
+(1) The Minister must, within 15 working days after the commencement of [subpart 2](#DLM108967) of Part 2, appoint the valuer who is to establish the price for the Board shares of the exiting companies.
 
 (2) The Minister must, before appointing the valuer, have regard to any views that the exiting companies, the Board, and any other qualifying companies holding shares in the Board may give to the Minister.
 
 <a id="DLM110559"></a>
 
-#### 4 Terms of valuer's appointment
+#### 4 Terms of valuer’s appointment
 
-(1) The Minister (and not the Board) must set the terms and conditions of the valuer's appointment.
+(1) The Minister (and not the Board) must set the terms and conditions of the valuer’s appointment.
 
-(2) The Board (and not the Minister) must pay all of the valuer's costs.
+(2) The Board (and not the Minister) must pay all of the valuer’s costs.
 
 (3) The Minister is not liable for any act or omission of the valuer or for any other matter relating to the appointment of the valuer, the actions of the valuer, or any matter arising out of the valuation process.
 
@@ -4068,34 +3578,34 @@ The number of shares held by each qualifying company in the Board is fixed at th
 
 #### 6 How Board shares must be valued
 
-(1) The valuer must establish a fair and reasonable price for the purchase of each company's shares in the Board by calculating a fair and reasonable value for the Board as at 31 May 2001 and then dividing that value by the number of shares held by qualifying companies in the Board (as fixed by clause [5](#DLM110561)) to give a fair and reasonable price per share.
+(1) The valuer must establish a fair and reasonable price for the purchase of each company’s shares in the Board by calculating a fair and reasonable value for the Board as at 31 May 2001 and then dividing that value by the number of shares held by qualifying companies in the Board (as fixed by [clause 5](#DLM110561)) to give a fair and reasonable price per share.
 
-(2) The value for the Board is to be established in accordance with clause 12.10 of the Board's constitution, which is deemed to include a requirement to take into account,—
+(2) The value for the Board is to be established in accordance with clause 12.10 of the Board’s constitution, which is deemed to include a requirement to take into account,—
 
-- (a) the initial licences to be conferred on the Board under subpart [3](#DLM108982) of Part 2; and
+- (a) the initial licences to be conferred on the Board under [subpart 3](#DLM108982) of Part 2; and
 - (b) the assets, rights, and liabilities of The New Zealand Dairy Research Institute to be vested in the company which is the trustee of the trust under this Act; and
 - (c) the available subscribed capital augmentation to be granted to new co-op under this Act; and
-- (d) the financial provision made in the Board accounts for the Board's contribution to Dairy Industry Good Incorporated in the 12 months ending on 31 May 2002.
+- (d) the financial provision made in the Board accounts for the Board’s contribution to Dairy Industry Good Incorporated in the 12 months ending on 31 May 2002.
 
-(3) Subclause [(2)(a) to (c)](#DLM110561) applies as if those licences, assets, rights, liabilities, and available subscribed capital augmentation were, as at 31 May 2001, held or to be held by, or granted or to be granted to, or suffered or to be suffered by, the Board.
+(3) Subclause (2)(a) to (c) applies as if those licences, assets, rights, liabilities, and available subscribed capital augmentation were, as at 31 May 2001, held or to be held by, or granted or to be granted to, or suffered or to be suffered by, the Board.
 
-(4) The procedure in the Board's constitution for establishing the value for the Board is deemed to include a requirement to disregard the assets, rights, and liabilities of LIC.
+(4) The procedure in the Board’s constitution for establishing the value for the Board is deemed to include a requirement to disregard the assets, rights, and liabilities of LIC.
 
-(5) If the Board and an exiting company agree to exclude assets under clause [8](#DLM110563), the valuer must, in establishing the price for that exiting company's shares, establish the value for the Board disregarding the assets to which the agreement relates.
+(5) If the Board and an exiting company agree to exclude assets under [clause 8](#DLM110563), the valuer must, in establishing the price for that exiting company’s shares, establish the value for the Board disregarding the assets to which the agreement relates.
 
-(6) The valuer may deduct from the price for the purchase of each company's shares in the Board any dividend or distribution paid by the Board to the exiting company on or after 31 May 2001 in respect of any period ending on or before that date.
+(6) The valuer may deduct from the price for the purchase of each company’s shares in the Board any dividend or distribution paid by the Board to the exiting company on or after 31 May 2001 in respect of any period ending on or before that date.
 
 (7) The Board may deduct from the amount payable in respect of any exiting company any amount due and unpaid on the shares of that exiting company.
 
 <a id="DLM110562"></a>
 
-#### 7 Valuer's access to information
+#### 7 Valuer’s access to information
 
 (1) The directors of the Board must ensure that the valuer has access at all times to the accounting records and other documents of the Board and of any subsidiaries of the Board (whether incorporated in New Zealand or overseas) for the purpose of carrying out the valuation.
 
 (2) The valuer is entitled to require from a director or employee of the Board any information and explanations relating to the Board and its subsidiaries that he or she thinks necessary for the effective carrying out of the valuation.
 
-(3) Section [206(3) to (5)](../1993/105-companies-act-1993.md#DLM321101) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) applies as if a failure to comply with this section were a failure to comply with that section.
+(3) [Section 206(3) to (5)](../1993/105-companies-act-1993.md#DLM321101) of the Companies Act 1993 applies as if a failure to comply with this section were a failure to comply with that section.
 
 (4) The valuation report must contain the following information:
 
@@ -4108,7 +3618,7 @@ The number of shares held by each qualifying company in the Board is fixed at th
 
 (1) The Board and any exiting company may agree to exclude particular assets for the purpose of valuing the shares of that exiting company.
 
-(2) The Board and the exiting company must notify the Minister in writing, within 10 working days of the commencement of subpart [2](#DLM108967) of Part 2, of the assets to be excluded.
+(2) The Board and the exiting company must notify the Minister in writing, within 10 working days of the commencement of [subpart 2](#DLM108967) of Part 2, of the assets to be excluded.
 
 (3) The Minister must then instruct the valuer to exclude those assets, and the valuer must comply with that instruction.
 
@@ -4116,9 +3626,9 @@ The number of shares held by each qualifying company in the Board is fixed at th
 
 #### 9 Contracting out of valuation requirements
 
-(1) The Board and all the exiting companies may agree to any alternative method of valuing the shares to be purchased by the Board (or, under clause [16](#DLM110573), another person).
+(1) The Board and all the exiting companies may agree to any alternative method of valuing the shares to be purchased by the Board (or, under [clause 16](#DLM110573), another person).
 
-(2) The Board and all exiting companies must notify the Minister in writing, within 10 working days of the commencement of subpart [2](#DLM108967) of Part 2, of the alternative valuation methodology that has been agreed.
+(2) The Board and all exiting companies must notify the Minister in writing, within 10 working days of the commencement of [subpart 2](#DLM108967) of Part 2, of the alternative valuation methodology that has been agreed.
 
 (3) The Minister must then instruct the valuer to conduct the valuation in accordance with the agreed notified valuation methodology, and the valuer must comply with that instruction.
 
@@ -4126,31 +3636,31 @@ The number of shares held by each qualifying company in the Board is fixed at th
 
 #### 10 Binding notice for buy-out
 
-Clauses 12.12 to 12.15 of the Board's constitution apply, with necessary modifications.
+Clauses 12.12 to 12.15 of the Board’s constitution apply, with necessary modifications.
 
 <a id="DLM110566"></a>
 
 #### 11 Time that Board must make payment for shares
 
-(1) The Board must pay, to any exiting company which has given a notice under clause 12.15 of the Board's constitution, the amount established by the valuer for that company's shares in the Board (minus any deduction under clause [6(7)](#DLM110561)) within 5 working days of the receipt by the Board of the notice under clause 12.15 of the Board's constitution.
+(1) The Board must pay, to any exiting company which has given a notice under clause 12.15 of the Board’s constitution, the amount established by the valuer for that company’s shares in the Board (minus any deduction under [clause 6(7)](#DLM110561)) within 5 working days of the receipt by the Board of the notice under clause 12.15 of the Board’s constitution.
 
-(2) For the avoidance of doubt, this clause overrides clauses 12.24 and 12.25 of the Board's constitution.
+(2) For the avoidance of doubt, this clause overrides clauses 12.24 and 12.25 of the Board’s constitution.
 
-(3) The payment must be made before any arbitration process under clauses 12.19 to 12.23 of the Board's constitution starts.
+(3) The payment must be made before any arbitration process under clauses 12.19 to 12.23 of the Board’s constitution starts.
 
-(4) When an exiting company receives payment under subclause [(1)](#DLM110566), the exiting company must provide an absolute transfer or surrender of its shares in the Board free of all liens, charges, encumbrances, or other adverse interests of any nature.
+(4) When an exiting company receives payment under subclause (1), the exiting company must provide an absolute transfer or surrender of its shares in the Board free of all liens, charges, encumbrances, or other adverse interests of any nature.
 
 <a id="DLM110567"></a>
 
 #### 12 Interest on payment for Board shares from 1 June 2001 till payment
 
-(1) The Board must pay to an exiting company interest at the specified rate on the amount established by the valuer for that company's shares in the Board (minus any deduction under clause [6(7)](#DLM110561)).
+(1) The Board must pay to an exiting company interest at the specified rate on the amount established by the valuer for that company’s shares in the Board (minus any deduction under [clause 6(7)](#DLM110561)).
 
-(2) The interest is payable for the period beginning on 1 June 2001 and ending with the date on which payment is made under clause [11](#DLM110566).
+(2) The interest is payable for the period beginning on 1 June 2001 and ending with the date on which payment is made under [clause 11](#DLM110566).
 
-(3) In this section, the **specified rate** means the rate established by the valuer (expressed as a percentage rate per annum) that, in the valuer's opinion, is the risk-free rate as at 31 May 2001, plus an additional margin of 1.25%.
+(3) In this section, the **specified rate** means the rate established by the valuer (expressed as a percentage rate per annum) that, in the valuer’s opinion, is the risk-free rate as at 31 May 2001, plus an additional margin of 1.25%.
 
-(4) The interest accrues daily and must be paid at the same time, and in addition to, the amount required to be paid under clause [11](#DLM110566).
+(4) The interest accrues daily and must be paid at the same time, and in addition to, the amount required to be paid under [clause 11](#DLM110566).
 
 <a id="DLM110569"></a>
 
@@ -4158,19 +3668,19 @@ Clauses 12.12 to 12.15 of the Board's constitution apply, with necessary modific
 
 (1) This clause applies to an exiting company that—
 
-- (a) has not given a notice under clause 12.15 of the Board's constitution at the end of the 20-working-day period referred to in that clause; and
-- (b) has not reached an agreement under section [16](#DLM108976); and
+- (a) has not given a notice under clause 12.15 of the Board’s constitution at the end of the 20-working-day period referred to in that clause; and
+- (b) has not reached an agreement under [section 16](#DLM108976); and
 - (c) does not amalgamate with new co-op (or a wholly-owned subsidiary of new co-op) within a further 30 working days after the end of that 20-working-day period (the **final date**).
 
-(2) The exiting company is treated as having given a notice under clause 12.15 of the Board's constitution at the end of the final date.
+(2) The exiting company is treated as having given a notice under clause 12.15 of the Board’s constitution at the end of the final date.
 
 <a id="DLM110571"></a>
 
-#### 14 Application of arbitration process in Board's constitution
+#### 14 Application of arbitration process in Board’s constitution
 
 (1) The Board or an exiting company may refer the price established by the valuer to arbitration at any time before the expiry of the 20th working day after receiving the valuation report.
 
-(2) Clauses 12.19 to 12.23 of the Board's constitution apply with necessary modifications.
+(2) Clauses 12.19 to 12.23 of the Board’s constitution apply with necessary modifications.
 
 (3) The valuer must supply to the arbitrators on request any information obtained by the valuer in the course of the valuation.
 
@@ -4178,30 +3688,30 @@ Clauses 12.12 to 12.15 of the Board's constitution apply, with necessary modific
 
 #### 15 Balance of arbitration value
 
-(1) This clause applies if the arbitration process in the Board's constitution is triggered.
+(1) This clause applies if the arbitration process in the Board’s constitution is triggered.
 
-(2) If the value set by the arbitrators is higher than the amount paid by the Board under clause [11](#DLM110566) (or by another person under clause [16](#DLM110573)), the Board or the other person, as the case may be, must pay the difference to the exiting company within 5 working days of the receipt by the Board of the arbitrators' report.
+(2) If the value set by the arbitrators is higher than the amount paid by the Board under [clause 11](#DLM110566) (or by another person under [clause 16](#DLM110573)), the Board or the other person, as the case may be, must pay the difference to the exiting company within 5 working days of the receipt by the Board of the arbitrators’ report.
 
-(3) If the value set by the arbitrators is lower than the amount paid by the Board under clause [11](#DLM110566) (or by another person under clause [16](#DLM110573)), the exiting company must pay the difference to the Board or to the other person, as the case may be, within 5 working days of the receipt by the exiting company of the arbitrators' report.
+(3) If the value set by the arbitrators is lower than the amount paid by the Board under [clause 11](#DLM110566) (or by another person under [clause 16](#DLM110573)), the exiting company must pay the difference to the Board or to the other person, as the case may be, within 5 working days of the receipt by the exiting company of the arbitrators’ report.
 
 <a id="DLM110573"></a>
 
 #### 16 Board may arrange alternative purchaser of Board shares
 
-(1) The Board may arrange for another person to purchase an exiting company's shares in the Board on the same terms that would have applied if the Board had been required to buy out the shares under this schedule.
+(1) The Board may arrange for another person to purchase an exiting company’s shares in the Board on the same terms that would have applied if the Board had been required to buy out the shares under this schedule.
 
 (2) The Board is then relieved of its obligation to buy out the shares if—
 
 - (a) the exiting company agrees that the other person is to purchase the shares; and
 - (b) the other person purchases the shares on those terms.
 
-(3) Subclause [(1)](#DLM110573) applies despite this schedule, the Board's constitution, and section 15Q of the Dairy Board Act 1961.
+(3) Subclause (1) applies despite this schedule, the Board’s constitution, and section 15Q of the Dairy Board Act 1961.
 
 <a id="DLM110574"></a>
 
 ## Schedule 5 Designated markets for initial and interim licences
 
-ss 5, 23
+[ss 5](#DLM106759), [23](#DLM108986)
 
 <details><summary>Amendment history</summary>
 
@@ -4209,29 +3719,25 @@ ss 5, 23
 
 </details>
 
-|  |  |  |
-| --- | --- | --- |
 | **Market** | **Product** | **Further product description** |
-| European Communities | Butter | Destined for import into the European Communities under the tariff quota for butter of New Zealand origin, as provided for in the Current Access Quotas part of Section I-B of Schedule CXL/European Communities of the World Trade Organization (this being the document circulated as WTO document G/L/65) or any successor to that schedule. |
-| European Communities | Cheddar cheese | Destined for import into the European Communities under the tariff quota for cheddar cheese of New Zealand origin, as provided for in the Current Access Quotas part of Section I-B of Schedule CXL/European Communities of the World Trade Organization (this being the document circulated as WTO document G/L/65) or any successor to that schedule. |
-| European Communities | Cheese for processing | Destined for import into the European Communities under the tariff quota for cheese for processing of New Zealand origin, as provided for in the Current Access Quotas part of Section I-B of Schedule CXL/European Communities of the World Trade Organization (this being the document circulated as WTO document G/L/65) or any successor to that schedule. |
-| United States of America | Cheddar cheese | Product which falls within the product description provided in headnote 16 of Schedule XX /United States of the World Trade Organization for entry under the tariff quota for cheddar cheese of New Zealand origin, even if the product is destined for import into the United States other than under the terms of that tariff quota. |
-| United States of America | Low-fat cheese | Product which falls within the product description provided in headnote 21 of Schedule XX /United States of the World Trade Organization for entry under the tariff quota for low-fat cheese of New Zealand origin, even if the product is destined for import into the United States other than under the terms of that tariff quota. |
-| United States of America | NSPF cheese | Cheese and substitutes for cheese which fall within the product description provided in headnote 14 of Schedule XX /United States of the World Trade Organization for entry under the tariff quota for cheese of New Zealand origin, even if the product is destined for import into the United States other than under the terms of that tariff quota. |
-| United States of America | Other American-type cheese | Product which falls within the product description provided in headnote 17 of Schedule XX /United States of the World Trade Organization for entry under the tariff quota for other American-type cheese of New Zealand origin, even if the product is destined for import into the United States other than under the terms of that tariff quota. |
+| --- | --- | --- |
+| European Communities | Butter | Destined for import into the European Communities under the tariff quota for butter of New Zealand origin, as provided for in the Current Access Quotas part of Section I–B of Schedule CXL/European Communities of the World Trade Organization (this being the document circulated as WTO document G/L/65) or any successor to that schedule. |
+| European Communities | Cheddar cheese | Destined for import into the European Communities under the tariff quota for cheddar cheese of New Zealand origin, as provided for in the Current Access Quotas part of Section I–B of Schedule CXL/European Communities of the World Trade Organization (this being the document circulated as WTO document G/L/65) or any successor to that schedule. |
+| European Communities | Cheese for processing | Destined for import into the European Communities under the tariff quota for cheese for processing of New Zealand origin, as provided for in the Current Access Quotas part of Section I–B of Schedule CXL/European Communities of the World Trade Organization (this being the document circulated as WTO document G/L/65) or any successor to that schedule. |
+| United States of America | Cheddar cheese | Product which falls within the product description provided in headnote 16 of Schedule XX/United States of the World Trade Organization for entry under the tariff quota for cheddar cheese of New Zealand origin, even if the product is destined for import into the United States other than under the terms of that tariff quota. |
+| United States of America | Low-fat cheese | Product which falls within the product description provided in headnote 21 of Schedule XX/United States of the World Trade Organization for entry under the tariff quota for low-fat cheese of New Zealand origin, even if the product is destined for import into the United States other than under the terms of that tariff quota. |
+| United States of America | NSPF cheese | Cheese and substitutes for cheese which fall within the product description provided in headnote 14 of Schedule XX/United States of the World Trade Organization for entry under the tariff quota for cheese of New Zealand origin, even if the product is destined for import into the United States other than under the terms of that tariff quota. |
+| United States of America | Other American-type cheese | Product which falls within the product description provided in headnote 17 of Schedule XX/United States of the World Trade Organization for entry under the tariff quota for other American-type cheese of New Zealand origin, even if the product is destined for import into the United States other than under the terms of that tariff quota. |
 | Canada | Butter | Butter falling within HS code 0405.10. |
-| Japan | Prepared edible fat | Product falling within HS code 2106.90 which falls within the product description provided in Schedule XXXVIII /Japan of the World Trade Organization for entry under the tariff quota for prepared edible fat of New Zealand origin, even if the product is destined for import into Japan other than under the terms of that tariff quota. |
-| Japan | Cheese | Product falling within HS code 0406 excluding— |
-|  |  | (a) cheeses not made from cows milk; and |
-|  |  | (b) mascarpone, ricotta, feta, blue mould cheeses, and white mould cheeses, in each case in immediate packages having a net content not exceeding 12 kilograms; and |
-|  |  | (c) all other cheese in immediate packages having a net content not exceeding 3 kilograms (prepared for immediate consumption, not for further processing). |
-| Dominican Republic | Milk powder | Product which falls within the product description provided in Schedule XXIII /Dominican Republic of the World Trade Organization for entry under the tariff quota for milk powder of New Zealand origin, even if the product is destined for import into the Dominican Republic other than under the terms of that tariff quota. |
+| Japan | Prepared edible fat | Product falling within HS code 2106.90 which falls within the product description provided in Schedule XXXVIII/Japan of the World Trade Organization for entry under the tariff quota for prepared edible fat of New Zealand origin, even if the product is destined for import into Japan other than under the terms of that tariff quota. |
+| Japan | Cheese | Product falling within HS code 0406 excluding—<br>- (a) cheeses not made from cows milk; and<br>- (b) mascarpone, ricotta, feta, blue mould cheeses, and white mould cheeses, in each case in immediate packages having a net content not exceeding 12 kilograms; and<br>- (c) all other cheese in immediate packages having a net content not exceeding 3 kilograms (prepared for immediate consumption, not for further processing). |
+| Dominican Republic | Milk powder | Product which falls within the product description provided in Schedule XXIII/Dominican Republic of the World Trade Organization for entry under the tariff quota for milk powder of New Zealand origin, even if the product is destined for import into the Dominican Republic other than under the terms of that tariff quota. |
 
 <a id="DLM1125418"></a>
 
 ## Schedule 5A Designated markets following expiry of initial and interim licences
 
-[ss 21(3)](#DLM108984), [23](#DLM108986),[26](#DLM108991)
+[ss 21(3)](#DLM108984), [23](#DLM108986), [26](#DLM108991)
 
 <details><summary>Amendment history</summary>
 
@@ -4273,7 +3779,7 @@ Export licences are allocated to eligible participants on the basis of the perce
 
 #### 2
 
-To be eligible to receive a share of export licences, participants must collect (or a participant's employees, contractors, or agents may collect) and acquire legal title in at least 0.1% of total milksolids collected from dairy farmers in New Zealand, based on—
+To be eligible to receive a share of export licences, participants must collect (or a participant’s employees, contractors, or agents may collect) and acquire legal title in at least 0.1% of total milksolids collected from dairy farmers in New Zealand, based on—
 
 - (a) the most representative data of total milksolids collected in New Zealand, in the latest year for which data is available prior to an allocation period; and
 - (b) milksolids collection data submitted by each eligible participant by statutory declaration for—
@@ -4295,7 +3801,7 @@ For the purposes of assessing the share of export licences, each participant mus
 
 #### 4
 
-Each eligible participant receives an export licence in a market only if that participant's share of export licences in that market equates to a volume of 20 tonnes or more of product. Any volume of export licences that is available as a result of this rule will be allocated pro rata to the remaining eligible participants.
+Each eligible participant receives an export licence in a market only if that participant’s share of export licences in that market equates to a volume of 20 tonnes or more of product. Any volume of export licences that is available as a result of this rule will be allocated pro rata to the remaining eligible participants.
 
 <a id="DLM1124138"></a>
 
@@ -4321,11 +3827,24 @@ An export licence is to be allocated for a period of 1 quota year.
 
 </details>
 
-<a id="DLM1125424"></a>
+<a id="DLM2498302"></a>
 
 ### Form Form of statutory declaration
 
-![Image](51-dairy-industry-restructuring-act-2001/dairysch5cformv1.jpg) I, \[full name\], of \[address\], being the chief executive officer/director of \[name of company\], solemnly and sincerely declare that to the best of my knowledge, having made all reasonable inquiries,(a) the information attached to this declaration is a true copy of information that complies with the requirements of Schedule 5B; and (b) the \[specify statement(s), report(s), or information\] attached to this declaration is/are the \[statement(s), report(s), or information\] required to be supplied by the chief executive under Schedule 5B. Delete if inapplicable. And I make this solemn declaration conscientiously believing the same to be true and by virtue of the Oaths and Declarations Act 1957. Declared at \[place\] on \[date\] Registrar or Justice of the Peace or Solicitor or other person authorised to take a statutory declaration
+I, \[*full name*\], of \[*address*\], being the chief executive officer\*/director\* of \[*name of company*\], solemnly and sincerely declare that to the best of my knowledge, having made all reasonable inquiries,—
+
+- (a) the information attached to this declaration is a true copy of information that complies with the requirements of [Schedule 5B](#DLM1125420); and
+- (b) the \[*specify statement(s), report(s), or information*\] attached to this declaration is/are\* the \[*statement(s), report(s), or information*\] required to be supplied by the chief executive under [Schedule 5B](#DLM1125420).
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+And I make this solemn declaration conscientiously believing the same to be true and by virtue of the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552).
+
+Declared at \[*place*\] on \[*date*\]
+
+\_\_\_\_ <br>Registrar <br>*or* Justice of the Peace <br>*or* Solicitor <br>*or* other person authorised to take a statutory declaration
 
 <a id="DLM1125426"></a>
 
@@ -4343,293 +3862,323 @@ An export licence is to be allocated for a period of 1 quota year.
 
 ### Form Search warrant
 
-![Image](51-dairy-industry-restructuring-act-2001/dairysch5dformv1.jpg) Section 29I, Dairy Industry Restructuring Act 2001 To every member of the police or To \[full name\], the chief executive officer of the Ministry of Agriculture and Forestry /person authorised by the chief executive /member of the police Delete if inapplicable. I am satisfied on an application in writing made on oath by \[full name\], the chief executive (or an authorised person under the Dairy Industry Restructuring Act 2001), that there is reasonable ground for believing that there is (or are) at \[describe place, dwellinghouse, or marae\] the following thing(s): in respect of which an offence against section 31(3) of the Dairy Industry Restructuring Act 2001 has been committed; or that is evidence of the commission of an offence against section 31(3) of the Dairy Industry Restructuring Act 2001; or that is intended to be used for the commission of an offence under section 31(3) of the Dairy Industry Restructuring Act 2001. \[Describe thing or things and, in respect of each, reference to offence concerned.\] I authorise you to enter and search that place on one occasion at any reasonable time within 14 days of the date of this warrant. I also authorise you to exercise all of the powers of the chief executive, or a person authorised by the chief executive, under sections 29E to 29L of the Dairy Industry Restructuring Act 2001 (or such of those powers as are specified). This warrant is issued subject to the following conditions: \[specify conditions\] Delete this sentence if no conditions apply. Issued at \[place\] on \[date\] District Court Judge or Community Magistrate or Justice of the Peace or Registrar (not being a member of the police)
+[Section 29I](#DLM1125401), Dairy Industry Restructuring Act 2001
+
+**To** every constable
+
+***or***
+
+**To** \[*full name*\], the chief executive officer of the Ministry of Agriculture and Forestry\*/person authorised by the chief executive\*/constable\*
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+I am satisfied on an application in writing made on oath by \[*full name*\], the chief executive (*or* an authorised person under the Dairy Industry Restructuring Act 2001), that there is reasonable ground for believing that there is (*or* are) at \[*describe place, dwellinghouse, or marae*\] the following thing(s):
+
+- in respect of which an offence against [section 31(3)](#DLM108997) of the Dairy Industry Restructuring Act 2001 has been committed; or
+- that is evidence of the commission of an offence against [section 31(3)](#DLM108997) of the Dairy Industry Restructuring Act 2001; or
+- that is intended to be used for the commission of an offence under [section 31(3)](#DLM108997) of the Dairy Industry Restructuring Act 2001.
+
+\[*Describe thing or things and, in respect of each, reference to offence concerned*.\]
+
+I authorise you to enter and search that place on one occasion at any reasonable time within 14 days of the date of this warrant.
+
+I also authorise you to exercise all of the powers of the chief executive, or a person authorised by the chief executive, under [sections 29E to 29L](#DLM1124112) of the Dairy Industry Restructuring Act 2001 (or such of those powers as are specified).
+
+This warrant is issued subject to the following conditions: \[*specify conditions*\]\*
+
+|  |
+| --- |
+| \*Delete this sentence if no conditions apply. |
+
+Issued at \[*place*\] on \[*date*\]
+
+\_\_\_\_ <br>District Court Judge <br>*or* Community Magistrate <br>*or* Justice of the Peace<br> *or* Registrar (not being a constable)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5D form: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM110576"></a>
 
 ## Schedule 6 Orders revoked
 
-s [165(2)](#DLM110110)
+[s 165(2)](#DLM110110)
 
 <a id="DLM110577"></a>
 
-###### Auckland Milk Supply Association Order 1984 (SR 1984/221)
+#### Auckland Milk Supply Association Order 1984 (SR 1984/221)
 
 <a id="DLM110578"></a>
 
-###### Dairy Board Amendment Act Commencement Order 1993 (SR 1993/17)
+#### Dairy Board Amendment Act Commencement Order 1993 (SR 1993/17)
 
 <a id="DLM110579"></a>
 
-###### Dairy Board Amendment Act Commencement Order 1996 (SR 1996/210)
+#### Dairy Board Amendment Act Commencement Order 1996 (SR 1996/210)
 
 <a id="DLM110580"></a>
 
-###### Dairy Board Amendment Act (No 2) Commencement Order 1996 (SR 1996/328)
-
-<a id="DLM110581"></a>
-
-###### Dairy Companies Borrowing Powers Regulations 1935 (*Gazette* 1935, p 1943)
+#### Dairy Board Amendment Act (No 2) Commencement Order 1996 (SR 1996/328)
 
 <a id="DLM110582"></a>
 
-###### Dairy Board (Local Marketing) Regulations 1987 (SR 1987/131)
+#### Dairy Board (Local Marketing) Regulations 1987 (SR 1987/131)
 
 <a id="DLM110583"></a>
 
-###### Dairy Board (Means of Determining Prices) Order 1973 (SR 1973/138)
+#### Dairy Board (Means of Determining Prices) Order 1973 (SR 1973/138)
 
 <a id="DLM110584"></a>
 
-###### Dairy Board Order 1966 (SR 1966/115)
+#### Dairy Board Order 1966 (SR 1966/115)
+
+<a id="DLM110581"></a>
+
+#### Dairy Companies Borrowing Powers Regulations 1935 (*Gazette* 1935, p 1943)
 
 <a id="DLM110585"></a>
 
-###### Hutt Valley and Bays Metropolitan Milk Board Order 1963 (SR 1963/18)
+#### Hutt Valley and Bays Metropolitan Milk Board Order 1963 (SR 1963/18)
 
 <a id="DLM110586"></a>
 
-###### Rotorua and Murupara District Milk Supply Association Order 1986 (SR 1986/174)
+#### Rotorua and Murupara District Milk Supply Association Order 1986 (SR 1986/174)
 
 <a id="DLM110587"></a>
 
-###### Turangi Milk District Regulations 1966 (SR 1966/55)
+#### Turangi Milk District Regulations 1966 (SR 1966/55)
 
 <a id="DLM110588"></a>
 
 ## Schedule 7 Enactments amended
 
-s [165(3)](#DLM110110), [(4)](#DLM106758)
+[s 165(3), (4)](#DLM110110)
 
-<a id="DLM110589"></a>
+<a id="DLM2007473"></a>
 
-###### Agriculture (Emergency Powers) Act 1934 (1934 No 34)
+#### Agriculture (Emergency Powers) Act 1934 (1934 No 34)
 
-Repeal section 7(1)(b).
+*Amendment(s) incorporated in the Act(s).*
 
-<a id="DLM110590"></a>
+<a id="DLM2007474"></a>
 
-###### [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) (1994 No 16)
+#### Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16)
 
-Repeal so much of Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) as relates to the Dairy Board Act 1961.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md).*
 
-<a id="DLM110591"></a>
+<a id="DLM2007475"></a>
 
-###### [Co-operative Companies Amendment Act 1998](../1998/117-co-operative-companies-amendment-act-1998.md#DLM18082) (1998 No 117)
+#### Co-operative Companies Amendment Act 1998 (1998 No 117)
 
-Repeal section [4](../1998/117-co-operative-companies-amendment-act-1998.md#DLM18090).
+*Amendment(s) incorporated in the [Act(s)](../1998/117-co-operative-companies-amendment-act-1998.md#DLM18090).*
 
-<a id="DLM110592"></a>
+<a id="DLM2007476"></a>
 
-###### Dairy Industry Act 1952 (1952 No 55)
+#### Dairy Industry Act 1952 (1952 No 55)
 
-Repeal sections 10, 22 to 25, and 29.
+*Amendment(s) incorporated in the Act(s).*
 
-Repeal section 26 substitute:
+<a id="DLM2007477"></a>
 
-> #### 26 Certain dairy exporters must be registered
->
-> - (1) A person must not export dairy produce at any time when the person is not registered as a dairy exporter, in accordance with regulations made under this Act, in respect of the class or description of dairy produce concerned.
-> - (2) This section applies on and after the earlier of—
->   - (a) the day that is 6 months after the amalgamation date (within the meaning of section 5 of the Dairy Industry Restructuring Act 2001); or
->   - (b) a day appointed by the Governor-General, by Order in Council, under section 32(1)(cc).
-> - (3) This section does not apply to dairy produce of a class or description that has been exempted from registration under the regulations.
+#### Dairy Industry Amendment Act 1954 (1954 No 13)
 
-Repeal paragraphs (t), (u), (w), (x), and (za) of section 32(1).
+*Amendment(s) incorporated in the Act(s).*
 
-Insert after paragraph (xab) in section 32(1):
+<a id="DLM2007478"></a>
 
-> - (xac) providing for the registration of exporters of dairy produce under section 26, including providing for exemptions from registration requirements:
-> - (xad) prescribing the duties of persons exporting dairy produce:
-> - (xae) providing for the monitoring of residues in dairy produce, including—
->   - (i) prescribing the permitted levels of specified substances in dairy produce:
->   - (ii) conferring on Inspectors such powers as are necessary to monitor compliance with prescribed levels:
->   - (iii) prescribing the monitoring programme:
->   - (iv) requiring the making of reports to the Director:
-> - (xaf) providing for recovery of the costs of delivering market access functions:
+#### Dairy Industry Amendment Act 1955 (1955 No 55)
 
-.
+*Amendment(s) incorporated in the Act(s).*
 
-Repeal section 32(2) and (3).
+<a id="DLM2007479"></a>
 
-<a id="DLM110594"></a>
+#### Dairy Industry Amendment Act 1975 (1975 No 68)
 
-###### Dairy Industry Amendment Act 1954 (1954 No 13)
+*Amendment(s) incorporated in the Act(s).*
 
-Repeal section 2.
+<a id="DLM2007480"></a>
 
-<a id="DLM110595"></a>
+#### Dairy Industry Amendment Act 1976 (1976 No 47)
 
-###### Dairy Industry Amendment Act 1955 (1955 No 55)
+*Amendment(s) incorporated in the Act(s).*
 
-Repeal section 2.
+<a id="DLM2007481"></a>
 
-<a id="DLM110596"></a>
+#### Dairy Industry Amendment Act 1980 (1980 No 109)
 
-###### Dairy Industry Amendment Act 1975 (1975 No 68)
+*Amendment(s) incorporated in the Act(s).*
 
-Repeal section 2(2).
+<a id="DLM2007482"></a>
 
-<a id="DLM110597"></a>
+#### Fees and Travelling Allowances Act 1951 (1951 No 79)
 
-###### Dairy Industry Amendment Act 1976 (1976 No 47)
+*Amendment(s) incorporated in the [Act(s)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264983).*
 
-Repeal section 3.
+<a id="DLM2007483"></a>
 
-<a id="DLM110598"></a>
+#### Finance Act 1988 (1988 No 107)
 
-###### Dairy Industry Amendment Act 1980 (1980 No 109)
+*Amendment(s) incorporated in the [Act(s)](../1988/107-finance-act-1988.md#DLM133232).*
 
-Repeal section 3(1).
+<a id="DLM2007484"></a>
 
-<a id="DLM110599"></a>
+#### Finance Act (No 3) 1990 (1990 No 115)
 
-###### [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) (1951 No 79)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/115-finance-act-no-3-1990.md).*
 
-Omit from Schedule [1](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264983) the item relating to the New Zealand Milk Board.
+<a id="DLM2007485"></a>
 
-<a id="DLM110900"></a>
+#### Finance Act 1993 (1993 No 49)
 
-###### [Finance Act 1988](../1988/107-finance-act-1988.md#DLM133221) (1988 No 107)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/49-finance-act-1993.md).*
 
-Repeal section [5](../1988/107-finance-act-1988.md#DLM133232).
+<a id="DLM2007486"></a>
 
-<a id="DLM110901"></a>
+#### Hawke’s Bay Earthquake Act 1931 (1931 No 6)
 
-###### [Finance Act (No 3) 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/115-finance-act-no-3-1990.md) (1990 No 115)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/6-hawkes-bay-earthquake-act-1931.md).*
 
-Repeal section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/115-finance-act-no-3-1990.md).
+<a id="DLM2007487"></a>
 
-<a id="DLM110902"></a>
+#### Marketing Act 1936 (1936 No 5)
 
-###### [Finance Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/49-finance-act-1993.md) (1993 No 49)
+*Amendment(s) incorporated in the Act(s).*
 
-Repeal Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/49-finance-act-1993.md).
+<a id="DLM2007488"></a>
 
-<a id="DLM110903"></a>
+#### Marketing Amendment Act 1937 (1937 No 21)
 
-###### [Hawke's Bay Earthquake Act 1931](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/6-hawkes-bay-earthquake-act-1931.md) (1931 No 6)
+*Amendment(s) incorporated in the Act(s).*
 
-Repeal section [59(2)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/6-hawkes-bay-earthquake-act-1931.md).
+<a id="DLM2007489"></a>
 
-<a id="DLM110904"></a>
+#### Marketing Amendment Act 1939 (1939 No 40)
 
-###### Income Tax Act 1994 (1994 No 164)
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2007490"></a>
+
+#### Meat Board Act 1997 (1997 No 105)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2007491"></a>
+
+#### Official Information Act 1982 (1982 No 156)
+
+*Amendment(s) incorporated in the [Act(s)](../1982/156-official-information-act-1982.md#DLM65921).*
+
+<a id="DLM2007492"></a>
+
+#### Wool Board Act 1997 (1997 No 107)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <details><summary>Amendment history</summary>
 
-- The item relating to the Income Tax Act 1994 was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Schedule 7 **Income Tax Act 1994**: repealed, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
-
-<a id="DLM110906"></a>
-
-###### Marketing Act 1936 (1936 No 5)
-
-Repeal Part 2.
-
-<a id="DLM110907"></a>
-
-###### Marketing Amendment Act 1937 (1937 No 21)
-
-Repeal sections 12, 16, 17, and 18.
-
-<a id="DLM110908"></a>
-
-###### Marketing Amendment Act 1939 (1939 No 40)
-
-Repeal sections 4 to 7.
-
-<a id="DLM110909"></a>
-
-###### Meat Board Act 1997 (1997 No 105)
-
-Repeal section 79(3).
-
-Repeal so much of Schedule 4 as relates to the Dairy Board Act 1961.
-
-<a id="DLM110910"></a>
-
-###### [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (1982 No 156)
-
-Omit from Schedule [1](../1982/156-official-information-act-1982.md#DLM65921) the items relating to the New Zealand Dairy Board and the New Zealand Milk Authority.
-
-<a id="DLM110911"></a>
-
-###### Wool Board Act 1997 (1997 No 107)
-
-Repeal so much of Schedule 5 as relates to the Dairy Board Act 1961.
 
 <a id="DLM110912"></a>
 
 ## Schedule 8 Orders amended
 
-s [165(5)](#DLM110110)
+[s 165(5)](#DLM110110)
 
-<a id="DLM110913"></a>
+<a id="DLM2007494"></a>
 
-###### [Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998](../../../secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251983) (SR 1998/179)
+#### Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998 (SR 1998/457)
 
-Revoke regulation [18(2)(b)(i)](../../../secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM252691) and substitute:
+*Amendment(s) incorporated in the [order(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md).*
 
-> - (i) determined by such organisation as is recognised by the responsible Minister as an appropriate representative of the dairy industry in the case of a beast raised for dairy farming; or
+<a id="DLM2007493"></a>
 
-.
+#### Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998 (SR 1998/179)
 
-Revoke regulation [19(b)](../../../secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM252693) and substitute:
+*Amendment(s) incorporated in the [order(s)](../../../secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM252691).*
 
-> - (b) by a payment made at the discretion of such organisation as is recognised by the responsible Minister as an appropriate representative of the dairy industry:
+<a id="DLM2007495"></a>
 
-.
+#### Co-operative Dairy Companies Income Tax Regulations 1955 (SR 1955/55)
 
-<a id="DLM110914"></a>
+*Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/55-co-operative-dairy-companies-income-tax-regulations-1955.md).*
 
-###### [Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) (SR 1998/457
+<a id="DLM2007496"></a>
 
-Revoke regulation [17(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) and substitute:
+#### Co-operative Milk Marketing Companies Income Tax Regulations 1960 (SR 1960/1)
 
-> - (a) such organisation as is recognised by the responsible Minister as an appropriate representative of the dairy industry:
+*Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/1-cooperative-milk-marketing-companies-income-tax-regulations-1960.md).*
 
-.
+<a id="DLM2007497"></a>
 
-<a id="DLM110915"></a>
+#### Dairy Industry Regulations 1990 (SR 1990/290)
 
-###### [Co-operative Dairy Companies Income Tax Regulations 1955](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/55-co-operative-dairy-companies-income-tax-regulations-1955.md) (SR 1955/55)
-
-Revoke regulation [10(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/55-co-operative-dairy-companies-income-tax-regulations-1955.md) and substitute:
-
-> - (c) one must be a person nominated by the Governor-General on the recommendation of the responsible Minister under the Dairy Industry Restructuring Act 2001.
-
-Omit from regulation [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/55-co-operative-dairy-companies-income-tax-regulations-1955.md) the words “on the nomination of the New Zealand Dairy Board” and substitute the words “under regulation 10(2)(c), if not a Crown employee,”.
-
-<a id="DLM110916"></a>
-
-###### [Co-operative Milk Marketing Companies Income Tax Regulations 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/1-cooperative-milk-marketing-companies-income-tax-regulations-1960.md) (SR 1960/1)
-
-Revoke regulation [10(2)(c](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/1-cooperative-milk-marketing-companies-income-tax-regulations-1960.md)) and substitute the following paragraph:
-
-> - (c) one must be a person nominated by the Governor-General on the recommendation of the responsible Minister under the Dairy Industry Restructuring Act 2001.
-
-Omit from regulation [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/1-cooperative-milk-marketing-companies-income-tax-regulations-1960.md) the words “on the nomination of the New Zealand Milk Board” and substitute the words “under regulation 10(2)(c), if not a Crown employee,”.
-
-<a id="DLM110917"></a>
-
-###### Dairy Industry Regulations 1990 (SR 1990/290
-
-Revoke regulation 42.
+*Amendment(s) incorporated in the regulations.*
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Dairy Industry Restructuring Act 2001. It incorporates all the amendments to the Dairy Industry Restructuring Act 2001 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Dairy Industry Restructuring Act 2001. The reprint incorporates all the amendments to the Act as at 24 November 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 [Dairy Industry Restructuring Amendment Act 2007](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062940) (2007 No 107)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
+
+[Dairy Industry Restructuring Amendment Act 2005](../2005/99-dairy-industry-restructuring-amendment-act-2005.md#DLM361196) (2005 No 99)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+Supreme Court Act 2003 (2003 No 53): [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
+
+Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
