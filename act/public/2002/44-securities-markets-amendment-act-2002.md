@@ -9,9 +9,17 @@ assent: "2002-11-26"
 
 # Securities Markets Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/44-securities-markets-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/44-securities-markets-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/44/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/44-securities-markets-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/44-securities-markets-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/44/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 November 2009
 
 **Assent:** 26 November 2002
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Commerce.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1570,7 +1578,13 @@ Unless the context otherwise requires, every reference to the principal Act in a
 
 (1) Unless the context otherwise requires, every reference to a stock exchange registered under the [Sharebrokers Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md) in any enactment, document, or other thing must be read as a reference to a registered exchange (within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the principal Act).
 
-(2) Unless the context otherwise requires, every reference to a member of a stock exchange registered under the [Sharebrokers Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md) in any enactment, document, or other thing must be read as a reference to a person authorised to undertake trading activities on a registered exchange's market (within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the principal Act).
+(2) Unless the context otherwise requires, every reference to a member of a stock exchange registered under the [Sharebrokers Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md) in any enactment, document, or other thing must be read as a reference to a person authorised to undertake trading activities on a registered exchange's securities market (within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the principal Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+
+</details>
 
 <a id="DLM162601"></a>
 
@@ -2037,6 +2051,18 @@ Omit from paragraph (a) of the definition of annual report in clause [18(6)](../
 
 Omit from paragraph (a) of the definition of half-yearly report in clause [18(6)](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10760) of Schedule 2 of the Schedule the words “of the Stock Exchange” and substitute the words “of the registered exchange”.
 
-**Legislative history**
+**Notes**
 
-19 November 2002 Divided from Securities Markets and Institutions Bill (Bill 170-2), third reading
+### 1 General
+
+This is an eprint of the Securities Markets Amendment Act 2002. It incorporates all the amendments to the Act as at 24 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
