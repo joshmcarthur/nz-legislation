@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2008-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2008
+**Version as at:** 24 November 2009
 
 **Assent:** 14 October 1999
 
@@ -309,7 +309,16 @@ A computer for home use.
 - (a) that covers goods in the bailee's possession that are identified or are fungible portions of an identified mass; and
 - (b) in which it is stated that the goods identified in it will be delivered to a named person, or to the transferee of that person, or to bearer, or to the order of a named person
 
-**emissions unit** means a unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
+**emissions units** means—
+
+- (a) units as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002; and
+- (b) personal property that—
+  - (i) is created by, or in accordance with, any enactment (whether of New Zealand, another country, or any jurisdiction of any country), rule of law, contractual provision, or international treaty or protocol as—
+    - (A) one of a fixed number of units issued by reference to a specified amount of greenhouse gas; or
+    - (B) evidence of a specified amount of reductions, removals, avoidance, storage, sequestration, or any other form of mitigation of greenhouse gas emissions; and
+  - (ii) can be surrendered, retired, cancelled, or otherwise used to—
+    - (A) offset greenhouse gas emissions under, or otherwise comply with, any enactment (whether of New Zealand, another country, or any jurisdiction of any country), rule of law, contractual provision, or international treaty or protocol; or
+    - (B) enable a person who surrenders, retires, cancels, or otherwise uses it to claim an environmental benefit
 
 **equipment** means goods that are held by a debtor other than as inventory or consumer goods
 
@@ -339,6 +348,8 @@ An office computer.
 - (a) means tangible personal property; and
 - (b) includes crops, the unborn young of animals, trees that have been severed, and petroleum or minerals that have been extracted; but
 - (c) does not include chattel paper, a document of title, a negotiable instrument, an investment security, or money
+
+**greenhouse gas** has the meaning set out in [section 31](../2002/40-climate-change-response-act-2002.md#DLM159573) of the Climate Change Response Act 2002
 
 **intangible** means personal property other than chattel paper, a document of title, goods, an investment security, money, or a negotiable instrument
 
@@ -541,8 +552,9 @@ A loan by a bank for the purchase of a car where the loan is secured over the ca
 
 - Section 16(1) **Court** or **court**: inserted, on 15 December 2005, by [section 3](../2005/110-personal-property-securities-amendment-act-2005.md#DLM362254) of the Personal Property Securities Amendment Act 2005 (2005 No 110).
 - Section 16(1) **dealer**: repealed, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
-- Section 16(1) **emissions unit**: inserted, on 26 September 2008, by [section 81(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131412) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 16(1) **emissions unit**: substituted, on 24 November 2009, by [section 4](../2009/55-personal-property-securities-amendment-act-2009.md#DLM2498318) of the Personal Property Securities Amendment Act 2009 (2009 No 55).
 - Section 16(1) **futures contract**: amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 16(1) **greenhouse gas**: inserted, on 24 November 2009, by [section 4(2)](../2009/55-personal-property-securities-amendment-act-2009.md#DLM2498318) of the Personal Property Securities Amendment Act 2009 (2009 No 55).
 - Section 16(1) **investment security** paragraph (a): substituted, on 26 September 2008, by [section 81(3)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131412) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 16(1) **registered trader**: inserted, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 16(1) **related company**: inserted, on 15 April 2004, by [section 5](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244539) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
@@ -595,11 +607,13 @@ For the avoidance of doubt, a beneficial interest in personal property held by a
 - (c) in the case of an investment security that is not evidenced by a security certificate and that is not traded or settled through a clearing house or securities depository, the records maintained by the issuer, or on behalf of the issuer, record the interest of the person in the investment security; or
 - (d) in the case of an investment security that is held by a nominee, the records of the nominee record the interest of the person in the investment security.
 
-(1A) For the purposes of this Act, a person takes possession of an investment security that is an emissions unit if the emissions unit is, in the ordinary course of business,—
+(1A) For the purposes of this Act, a person (**person A**) takes possession of an investment security that is an emissions unit if,—
 
-- (a) traded or settled through a clearing house or securities depository, if the clearing house or securities depository, as the case may be, records the interest of the person in the emissions unit:
-- (b) not traded or settled through a clearing house or securities depository, if the unit register established under [section 18](../2002/40-climate-change-response-act-2002.md#DLM159540) of the Climate Change Response Act 2002 records the name of the person as the possessor of the unit:
-- (c) held by a nominee, if the records of the nominee record the interest of the person in the emissions unit.
+- (a) in the case of an emissions unit that is evidenced by an emissions unit certificate, person A takes physical possession of that certificate:
+- (b) in the case of an emissions unit that is, in the ordinary course of business, traded or settled through a clearing house or securities depository, the clearing house or securities depository, as the case may be, records the interest of person A in the emissions unit:
+- (c) in the case of an emissions unit that is, in the ordinary course of business, held by a nominee, the records of the nominee record the interest of person A in the emissions unit:
+- (d) in the case of an emissions unit that is a unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002 and to which neither paragraph (b) nor (c) applies, the unit register established under [section 18](../2002/40-climate-change-response-act-2002.md#DLM159540) of the Climate Change Response Act 2002 records person A as the possessor of the unit:
+- (e) in the case of an emissions unit that is not a unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002 and to which none of paragraphs (a), (b), or (c) apply, a person who is responsible for recording the holders of emissions units (whether by entry in a register or by any other means) records the interest of person A in the emissions unit.
 
 (2) For the purposes of this Act, a person takes possession of a negotiable instrument if—
 
@@ -608,10 +622,13 @@ For the avoidance of doubt, a beneficial interest in personal property held by a
 
 (3) For the purposes of this Act, a secured party is not in possession of collateral that is in the actual or apparent possession or control of the debtor or the debtor's agent.
 
+(4) For the purposes of subsection (1A)(a), **emissions unit certificate** does not include a printed search result, or a copy of a printed search result, that purports to be issued by a registrar.
+
 <details><summary>Amendment history</summary>
 
 - Section 18(1): amended, on 26 September 2008, by [section 81(4)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131412) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 18(1A): inserted, on 26 September 2008, by [section 81(5)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131412) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18(1A): substituted, on 24 November 2009, by [section 5(1)](../2009/55-personal-property-securities-amendment-act-2009.md#DLM2498324) of the Personal Property Securities Amendment Act 2009 (2009 No 55).
+- Section 18(4): added, on 24 November 2009, by [section 5(2)](../2009/55-personal-property-securities-amendment-act-2009.md#DLM2498324) of the Personal Property Securities Amendment Act 2009 (2009 No 55).
 
 </details>
 
@@ -1672,7 +1689,7 @@ Personal Property Security Act 1993 s 35(5) (Saskatchewan)
 
 #### 73 Priority of purchase money security interest in collateral or its proceeds, other than inventory or intangibles
 
-A purchase money security interest in collateral or its proceeds, other than inventory or intangibles, has priority over a non-purchase money security interest in the same collateral given by the same debtor if the purchase money security interest in the collateral or its proceeds is perfected not later than 10 working days after the day on which the debtor, or another person at the request of the debtor, obtained possession of the collateral, whichever is earlier.
+(1) A purchase money security interest in collateral or its proceeds, other than inventory or intangibles, has priority over a non-purchase money security interest in the same collateral given by the same debtor if the purchase money security interest in the collateral or its proceeds is perfected not later than 10 working days after the day on which the debtor, or another person at the request of the debtor, obtained possession of the collateral, whichever is earlier.
 
 **Example**
 
@@ -1686,7 +1703,15 @@ Person C registers a financing statement in respect of person B's car 5 working 
 
 Person C's security interest in person B's car has priority over person A's security interest in person B's car.
 
+(2) However, [section 103A](#DLM2589604) overrides this section.
+
 Personal Property Security Act 1993 s 34(2)(a) (Saskatchewan)
+
+<details><summary>Amendment history</summary>
+
+- Section 73(2): added, on 24 November 2009, by [section 21](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498406) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+
+</details>
 
 <a id="DLM46737"></a>
 
@@ -2323,6 +2348,63 @@ Personal Property Security Act 1993 s 20(1) (Saskatchewan)
 
 - Section 103(1): amended, on 15 April 2004, by [section 18(1)](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244564) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 103(1A): inserted, on 15 April 2004, by [section 18(2)](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244564) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+
+</details>
+
+### Priority of interests of certain operators of designated settlement system
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 24 November 2009, by [section 22](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474124) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+
+</details>
+
+<a id="DLM2589604"></a>
+
+#### 103A Priority of interests of certain operators of designated settlement system
+
+(1) The interest of an operator in personal property has priority over any security interest (including a purchase money security interest) in the same personal property if a participant in a designated settlement system has, in accordance with the rules of that designated settlement system,—
+
+- (a) either—
+  - (i) granted a security interest in that personal property in favour of the operator; or
+  - (ii) transferred that personal property, or the operator's interest in that personal property, to the operator; and
+- (b) taken that action for the purpose of, or in connection with, either—
+  - (i) effecting a settlement in accordance with the rules of that designated settlement system; or
+  - (ii) mitigating a loss that may be incurred by the operator if the participant defaults.
+
+(2) Subsection (3) applies if—
+
+- (a) the interest of an operator in personal property has priority under subsection (1); and
+- (b) that interest is a security interest; and
+- (c) the relevant participant has defaulted.
+
+(3) If this subsection applies, the operator—
+
+- (a) does not have to comply with [section 114(1)](#DLM47109) in respect of that personal property; and
+- (b) may immediately apply the personal property, in accordance with the rules of the designated settlement system,—
+  - (i) to satisfy the participant's obligations in respect of which the participant is in default; or
+  - (ii) to mitigate any loss incurred by the operator as a result of the participant's default.
+
+(4) Whether a loss has been incurred and whether a participant has defaulted, for the purposes of this section, must be determined by reference to, and in accordance with, the rules of the designated settlement system.
+
+(5) This section overrides anything in this Act to the contrary.
+
+(6) In this section,—
+
+**operator** means an operator of a designated settlement system who is (and at the time in question remains) specified under [section 156N(3)(c)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Reserve Bank of New Zealand Act 1989 as being an operator to whom this section applies
+
+**participant**—
+
+- (a) means a person who has agreed to participate in a settlement system in accordance with the rules of that system; and
+- (b) includes an operator of a designated settlement system if the designation under [section 156N(3)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Reserve Bank of New Zealand Act 1989 so provides
+
+**rules** means the rules of a designated settlement system, as that term is defined in paragraph (b) of the definition of rules in [section 156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989.
+
+(7) In this section, **designated settlement system** and **settlement** have the meanings given to them by [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) or [156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 103A: added, on 24 November 2009, by [section 22](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474124) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -4239,7 +4321,7 @@ During the transitional period,—
 
 ### 1 General
 
-This is a reprint of the Personal Properties Securities Act 1999. The reprint incorporates all the amendments to the Act as at 26 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Personal Properties Securities Act 1999. The reprint incorporates all the amendments to the Act as at 24 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -4251,7 +4333,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4279,6 +4361,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Personal Property Securities Amendment Act 2009](../2009/55-personal-property-securities-amendment-act-2009.md#DLM2498313) (2009 No 55)
+
+Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53): [sections 21](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498406), [22](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474124)
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): [section 81](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131412)
 
