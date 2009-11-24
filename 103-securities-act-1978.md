@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2009-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2009
+**Version as at:** 24 November 2009
 
 **Assent:** 20 October 1978
 
@@ -100,13 +100,7 @@ An Act to establish a Securities Commission; and to consolidate and amend the la
 
 **Building society** has the same meaning as in section 2(1) of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767)
 
-**chattel** includes livestock, but does not include a book debt or negotiable instrument
-
-<details><summary>Amendment history</summary>
-
-- chattel: this definition was substituted, as from 15 April 2004, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
-
-</details>
+**chattel** includes livestock and emissions units, but does not include a book debt or negotiable instrument
 
 **civil liability event** has the meaning set out in section [55B](#DLM29150)
 
@@ -283,6 +277,17 @@ but does not include—
 
 </details>
 
+**emissions units** means—
+
+- (a) units as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002; and
+- (b) personal property that—
+  - (i) is created by, or in accordance with, any enactment (whether of New Zealand, another country, or any jurisdiction of any country), rule of law, contractual provision, or international treaty or protocol as—
+    - (A) one of a fixed number of units issued by reference to a specified amount of greenhouse gas; or
+    - (B) evidence of a specified amount of reductions, removals, avoidance, storage, sequestration, or any other form of mitigation of greenhouse gas emissions; and
+  - (ii) can be surrendered, retired, cancelled, or otherwise used to—
+    - (A) offset greenhouse gas emissions under, or otherwise comply with, any enactment (whether of New Zealand, another country, or any jurisdiction of any country), rule of law, contractual provision, or international treaty or protocol; or
+    - (B) enable a person who surrenders, retires, cancels, or otherwise uses it to claim an environmental benefit
+
 **Equity security** means any interest in or right to a share in, or in the share capital of, a company; and includes—
 
 - (a) A preference share, and company stock; and
@@ -318,6 +323,8 @@ but does not include any such interest or right or a security referred to in par
 - Government department: this definition was substituted, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
 
 </details>
+
+**greenhouse gas** has the meaning set out in [section 31](../2002/40-climate-change-response-act-2002.md#DLM159573) of the Climate Change Response Act 2002
 
 **Interest in a superannuation scheme** means an interest or right to participate in any capital, assets, earnings, or other property of a superannuation scheme; and includes—
 
@@ -709,6 +716,8 @@ and **written** has a corresponding meaning.
 - Associated persons or persons associated with each other: this definition was inserted, as from 1 October 1997, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 - Associated persons: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Section 2(1) **associated persons** or **persons associated with each other** paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- chattel: this definition was substituted, as from 15 April 2004, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
+- Section 2(1) **chattel**: amended, on 24 November 2009, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/56-securities-amendment-act-2009.md) of the Securities Amendment Act 2009 (2009 No 56).
 - Section 2(1) **convertible note**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Convertible note: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section FZ 2 of the Income Tax Act 1994” for the words “section 196 of the Income Tax Act 1976”.
 - Convertible note: this definition was amended, as from 15 April 2004, by section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by substituting the expression “section OB 1” for the expression “section FZ 2”.
@@ -719,6 +728,8 @@ and **written** has a corresponding meaning.
 - Section 2(1) **director** paragraph (c): amended, on 2 May 2008, by [section 121(3)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) **director** paragraph (d): amended, on 2 May 2008, by [section 121(3)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) **disclosure obligation**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 2(1) **emissions units**: inserted, on 24 November 2009, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/56-securities-amendment-act-2009.md) of the Securities Amendment Act 2009 (2009 No 56).
+- Section 2(1) **greenhouse gas**: inserted, on 24 November 2009, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/56-securities-amendment-act-2009.md) of the Securities Amendment Act 2009 (2009 No 56).
 - Section 2(1) **local authority**: inserted, on 9 April 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Local authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Local authority: this definition was repealed, as from 15 April 2004, by section [3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
@@ -1430,6 +1441,7 @@ This Act shall bind the Crown.
 - (caa) to keep under review activities on securities markets, and to comment on those activities to the appropriate body; and
 - (cab) on the Minister's request, to advise the Minister on the conduct rules, or amendments to those rules, proposed by securities exchanges; and.
 - (d) To promote public understanding of the law and practice relating to securities and the law and practice relating to financial advisers; and
+- (da) to keep under review the law and practices relating to settlement systems (as defined in [Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Reserve Bank of New Zealand Act 1989, but not including any designated settlement system that is declared to be a pure payment system in accordance with [section 156N(3)(d)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025)) and to perform the functions and duties, and exercise the powers, given to it under that Part; and
 - (e) by agreement with the Takeovers Panel, to provide administrative and support services to the Panel.
 
 (2) Except as expressly provided otherwise in this or any other Act, the Commission must act independently in performing its statutory functions and duties, and exercising its statutory powers, under—
@@ -1447,6 +1459,7 @@ This Act shall bind the Crown.
 - Subsection (1)(caa) and (cb) were inserted, as from 1 December 2002, by section [8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) Securities Amendment Act 2002 (2002 No 43).
 - Section 10(1)(d): amended, on 5 December 2008, by [section 163(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Subsection (1)(d) was amended, as from 1 June 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/29-securities-amendment-act-no-2-2001.md) Securities Amendment Act (No 2) 2001 (2001 No 29) by inserting the expression “; and”.
+- Section 10(1)(da): inserted, on 24 November 2009, by [section 9](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474121) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Subsection (1)(e) was inserted, as from 1 June 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/29-securities-amendment-act-no-2-2001.md) Securities Amendment Act (No 2) 2001 (2001 No 29).
 - Subsection (2) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
@@ -4073,15 +4086,22 @@ Nothing in sections [53 to 53E](#DLM29112) of this Act derogates from the [Compa
 
 Provided that it shall be sufficient compliance with the provisions of this subsection requiring a security or certificate to be executed by any person if a facsimile of the required signature and seal (if any) is reproduced on the security or certificate.
 
-(3) In this section, the term **certificate** means a certificate or other document that properly evidences the nature, ownership, terms, and conditions of the security.
+(3) Nothing in this section applies to an issuer in respect of securities that are approved for transfer under, or in accordance with the rules of, a system that does not require a certificate for the transfer of securities.
 
-(4) Nothing in this section applies to a company to which section [95(2)](../1993/105-companies-act-1993.md#DLM320457) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) applies.
+(4) In this section,—
+
+**certificate** means a certificate or any other document that properly evidences the nature, ownership, terms, and conditions of a security
+
+**system** means—
+
+- (a) a system authorised or approved under the [Securities Transfer Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md):
+- (b) a designated settlement system (as defined in [section 156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989).
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 1 October 1997, by section [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100) by substituting the words “an equity security, a debt security, a unit, or a participatory security” for the words “a security”. *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
-- Subsection (4) was inserted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Subsection (4) was amended, as from 15 April 2004, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by substituting the words “section 95(2) of the Companies Act 1993” for the words “section 90(2) of the Companies Act 1955 or section 95(2) of the Companies Act 1993, as the case may be,”.
+- Section 54(3): substituted, on 24 November 2009, by [section 10](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166004) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 54(4): substituted, on 24 November 2009, by [section 10](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166004) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -6433,6 +6453,12 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 Section [67](#DLM29720)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 24 November 2009, by [section 11](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474122) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+
+</details>
+
 - The [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767).
 - The [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795).
 - The [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
@@ -6440,6 +6466,7 @@ Section [67](#DLM29720)
 - The [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md).
 - The [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405).
 - The [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+- [Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Reserve Bank of New Zealand Act 1989
 - Securities Markets Act 1988 [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md).
 - The [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179).
 - The [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md).
@@ -6665,13 +6692,19 @@ This Act is the Securities Amendment Act 2006.
 
 ### 1 General
 
-This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Act as at 28 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Act as at 24 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/56-securities-amendment-act-2009.md) (2009 No 56)
+
+Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53): [sections 9–11](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474121)
 
 [Securities (Disclosure) Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) (2009 No 23)
 
