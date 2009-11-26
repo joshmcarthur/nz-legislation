@@ -2,6 +2,7 @@
 title: "Diplomatic Privileges (Customs Co-operation Council) Order 1963"
 work: "secondary-legislation/pco-drafted/1963/69"
 number: "SR 1963/69"
+made: "1963-05-15"
 gazetted: "1963-05-16"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1963-05-16"
 
 # Diplomatic Privileges (Customs Co-operation Council) Order 1963
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1963/69-diplomatic-privileges-customs-co-operation-council-order-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1963/69-diplomatic-privileges-customs-co-operation-council-order-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1963/69-diplomatic-privileges-customs-co-operation-council-order-1963.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1963/69/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1963/69-diplomatic-privileges-customs-co-operation-council-order-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1963/69-diplomatic-privileges-customs-co-operation-council-order-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1963/69-diplomatic-privileges-customs-co-operation-council-order-1963.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1963/69/en/2009-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of External Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Diplomatic Privileges (Customs Co-operation Council) Order 1963: revoked, on 26 November 2009, by [clause 17](../2009/329-diplomatic-privileges-customs-co-operation-council-order-2009.md#DLM2466535) of the Diplomatic Privileges (Customs Co-operation Council) Order 2009 (SR 2009/329).
+
+</details>
 
 PURSUANT to the Diplomatic Immunities and Privileges Act 1957, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
@@ -114,7 +127,7 @@ The Council shall have the right to avail itself, for telegraphic communications
 
 #### 13
 
-Except in so far as in any particular case any immunity or privilege is waived by the Secretary-General of the Council, all officials of the Council (other than those referred to in clause [12](#DLM18853) hereof) shall enjoy
+Except in so far as in any particular case any immunity or privilege is waived by the Secretary-General of the Council, all officials of the Council (other than those referred to in [clause 12](#DLM18853) hereof) shall enjoy
 
 - (a) Immunity from suit and legal process in respect of words spoken or written and all things done or omitted to be done by them in the course of the performance of their official duties:
 - (b) Exemption from ordinary income tax and social security income tax in respect of emoluments received by them as officers or servants of the Council:
@@ -147,20 +160,26 @@ This order shall be in force in the Cook Islands and the Tokelau Islands.
 
 #### 16
 
-This order is hereby declared to be a reserved enactment for the purposes of sections [39](../../../act/public/1957/103-cook-islands-amendment-act-1957.md#DLM316844) and [70](../../../act/public/1957/103-cook-islands-amendment-act-1957.md#DLM316914) of the [Cook Islands Amendment Act 1957](../../../act/public/1957/103-cook-islands-amendment-act-1957.md#DLM316550).
+This order is hereby declared to be a reserved enactment for the purposes of [sections 39](../../../act/public/1957/103-cook-islands-amendment-act-1957.md#DLM316844) and [70](../../../act/public/1957/103-cook-islands-amendment-act-1957.md#DLM316914) of the Cook Islands Amendment Act 1957.
 
-T J SHERRARD,
-
-Clerk of the Executive Council.
-
-<a id="DLM18862"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order specifies the immunities and privileges that are conferred on the Customs Co-operation Council and on representatives to and officials of that Council. The Council was set up pursuant to the Convention establishing a Customs Co-operation Council signed at Brussels on 15 December 1950.
+T J SHERRARD,<br>Clerk of the Executive Council.
 
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 16 May 1963.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Diplomatic Privileges (Customs Co-operation Council) Order 1963. It incorporates all the amendments to the order as at 26 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Diplomatic Privileges (Customs Co-operation Council) Order 2009](../2009/329-diplomatic-privileges-customs-co-operation-council-order-2009.md#DLM2466507) (SR 2009/329)
