@@ -10,9 +10,9 @@ gazetted: "1995-03-02"
 
 # Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/41/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/41/en/2009-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 27 November 2009
 
 Catherine A. Tizard, Governor-General
 
@@ -111,8 +111,13 @@ The following regulations are revoked:
 | Quarter commencing 1 January 2009, and subsequent quarters | 8.05 |
 | Quarter commencing 1 July 2009, and subsequent quarters | 6.41 |
 
+|  |  |
+| --- | --- |
+| Quarter commencing 1 October 2009, and subsequent quarters | 6.00 |
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 27 November 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/366-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-3-2009.md) of the Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 3) 2009 (SR 2009/366).
 - Schedule 1: amended, on 31 August 1995, by regulation 2 of the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995, Amendment No 1 (SR 1995/177).
 - Schedule 1: amended, on 26 February 1996, by regulation 2 of the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995, Amendment No 2 (SR 1996/25).
 - Schedule 1: amended, on 1 July 1996, by rule 2 of the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995, Amendment No 3,.
@@ -196,16 +201,6 @@ The following regulations are revoked:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM199148"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations are made under the new [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), and replace the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1985 and their amendments.
-
-The one substantive effect of the regulations is to increase from 9.20% to 11.00% the rate of interest which is to apply for fringe benefit tax purposes to employment related loans for the quarter commencing on 1 April 1995 and subsequent quarters.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 2 March 1995.
@@ -214,13 +209,17 @@ Date of notification in *Gazette*: 2 March 1995.
 
 ### 1 General
 
-This is an eprint of the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995. It incorporates all the amendments to the regulations as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995. It incorporates all the amendments to the regulations as at 27 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 3) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/366-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-3-2009.md) (SR 2009/366)
 
 [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/182-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2009.md) (SR 2009/182)
 
