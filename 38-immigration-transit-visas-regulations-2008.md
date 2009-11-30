@@ -10,9 +10,9 @@ gazetted: "2008-02-28"
 
 # Immigration (Transit Visas) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/38-immigration-transit-visas-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/38-immigration-transit-visas-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/38-immigration-transit-visas-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/38/en/2008-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/38-immigration-transit-visas-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/38-immigration-transit-visas-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/38-immigration-transit-visas-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/38/en/2009-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 May 2008
+**Version as at:** 30 November 2009
 
 Anand Satyanand, Governor-General
 
@@ -69,24 +69,42 @@ Despite [regulation 3](#DLM1142806), a person need not apply for or obtain a tra
 
 - (a) Bahamas:
 - (b) Bermuda:
+- (baa) Bolivia:
 - (ba) Colombia:
+- (bb) Costa Rica:
+- (bc) Ecuador:
 - (c) Federated States of Micronesia:
+- (ca) Indonesia:
 - (d) Kiribati:
 - (e) Nauru:
 - (f) Palau:
+- (fa) Panama:
 - (g) Papua New Guinea:
+- (gaa) Paraguay:
 - (ga) Peru:
+- (gb) Philippines:
 - (h) Marshall Islands:
 - (i) Samoa:
 - (j) Solomon Islands:
+- (ja) Thailand:
 - (k) Tonga:
 - (l) Tuvalu:
-- (m) Vanuatu.
+- (m) Vanuatu:
+- (n) Venezuela.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5(baa): inserted, on 30 November 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/319-immigration-transit-visas-amendment-regulations-2009.md) of the Immigration (Transit Visas) Amendment Regulations 2009 (SR 2009/319).
 - Regulation 5(ba): inserted, on 4 April 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/94-immigration-transit-visas-amendment-regulations-2008.md) of the Immigration (Transit Visas) Amendment Regulations 2008 (SR 2008/94).
+- Regulation 5(bb): inserted, on 30 November 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/319-immigration-transit-visas-amendment-regulations-2009.md) of the Immigration (Transit Visas) Amendment Regulations 2009 (SR 2009/319).
+- Regulation 5(bc): inserted, on 30 November 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/319-immigration-transit-visas-amendment-regulations-2009.md) of the Immigration (Transit Visas) Amendment Regulations 2009 (SR 2009/319).
+- Regulation 5(ca): inserted, on 30 November 2009, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/319-immigration-transit-visas-amendment-regulations-2009.md) of the Immigration (Transit Visas) Amendment Regulations 2009 (SR 2009/319).
+- Regulation 5(fa): inserted, on 30 November 2009, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/319-immigration-transit-visas-amendment-regulations-2009.md) of the Immigration (Transit Visas) Amendment Regulations 2009 (SR 2009/319).
+- Regulation 5(gaa): inserted, on 30 November 2009, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/319-immigration-transit-visas-amendment-regulations-2009.md) of the Immigration (Transit Visas) Amendment Regulations 2009 (SR 2009/319).
 - Regulation 5(ga): inserted, on 4 April 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/94-immigration-transit-visas-amendment-regulations-2008.md) of the Immigration (Transit Visas) Amendment Regulations 2008 (SR 2008/94).
+- Regulation 5(gb): inserted, on 30 November 2009, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/319-immigration-transit-visas-amendment-regulations-2009.md) of the Immigration (Transit Visas) Amendment Regulations 2009 (SR 2009/319).
+- Regulation 5(ja): inserted, on 30 November 2009, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/319-immigration-transit-visas-amendment-regulations-2009.md) of the Immigration (Transit Visas) Amendment Regulations 2009 (SR 2009/319).
+- Regulation 5(n): added, on 30 November 2009, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/319-immigration-transit-visas-amendment-regulations-2009.md) of the Immigration (Transit Visas) Amendment Regulations 2009 (SR 2009/319).
 
 </details>
 
@@ -110,7 +128,7 @@ Date of notification in *Gazette*: 28 February 2008.
 
 ### 1 General
 
-This is a reprint of the Immigration (Transit Visas) Regulations 2008. The reprint incorporates all the amendments to the Immigration (Transit Visas) Regulations 2008 as at 6 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration (Transit Visas) Regulations 2008. The reprint incorporates all the amendments to the Immigration (Transit Visas) Regulations 2008 as at 30 November 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -122,7 +140,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -150,5 +168,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration (Transit Visas) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/319-immigration-transit-visas-amendment-regulations-2009.md) (SR 2009/319)
 
 [Immigration (Transit Visas) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/94-immigration-transit-visas-amendment-regulations-2008.md) (SR 2008/94)
