@@ -10,9 +10,9 @@ gazetted: "1999-08-26"
 
 # Immigration Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2009-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2009-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2009
+**Version as at:** 30 November 2009
 
 Michael Hardie Boys, Governor-General
 
@@ -1178,10 +1178,14 @@ Despite the revocation by [regulation 49](#DLM292474) of these regulations of th
 - 3. Persons travelling on a United Nations laissez-passer who are seeking a visitor's permit current for no longer than 3 months, being a laissez-passer issued by the Secretariat of the United Nations pursuant to either—
   - (a) the United Nations Convention on the Privileges and Immunities of the United Nations, done at New York on 13 February 1946; or
   - (b) the United Nations Convention on the Privileges and Immunities of the Specialised Agencies of the United Nations, done at New York on 21 November 1947.
+- 4. Permanent residents of Taiwan travelling on Taiwanese passports where—
+  - (a) any such person is seeking a visitor's permit for no longer than 3 months; and
+  - (b) the purpose of the visit is not for medical consultation or treatment.
 
 <details><summary>Amendment history</summary>
 
 - Part 1 clause B 3 was inserted, as from 1 October 2001, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/222-immigration-amendment-regulations-no-3-2001.md) Immigration Amendment Regulations (No 3) 2001 (SR 2001/222).
+- Schedule 1 subpart B clause 4: added, on 30 November 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/363-immigration-amendment-regulations-no-2-2009.md) of the Immigration Amendment Regulations (No 2) 2009 (SR 2009/363).
 
 </details>
 
@@ -1814,25 +1818,6 @@ Reg [47(1)](#DLM292470)
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM292795"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 October 1999, revoke and replace the Immigration Regulations 1991 and the various amendments to those regulations.
-
-The main purpose of the substantive changes incorporated in the new regulations is to cater for the amendments to the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) enacted in the [Immigration Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md). Due to the relatively widespread nature of these changes, the opportunity has been taken to consolidate them with the existing 1991 regulations into a new set of Immigration Regulations.
-
-Substantive changes to the existing regulations are made in the following areas:
-
-- (a) *Limited purpose visas and permits*: Provision is made for applications for limited purpose visas and permits in *[regulations 7](#DLM291972), [14](#DLM291987), and [15](#DLM291988),* and *regulations [21](#DLM292412), [22](#DLM292413), and [26](#DLM292418)* deal with conditions of limited purpose permits.
-- (b) *New removal provisions*: The former provisions relating to appeals are rewritten to reflect and incorporate references to the new removal regime (*[regulation 30](#DLM292424)*), and appropriate forms for this regime are now prescribed in *[Schedule 2](#DLM292705)* of the regulations. Special provision is made for persons unlawfully in New Zealand as at 1 October 1999, when the [Immigration Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) comes into force (*regulation 51*). A savings provision preserves the current removal appeal procedures in respect of persons served with a removal order before 1 October 1999 (*regulation 52*).
-- (c) *Bonds: [Regulations 47 to 49](#DLM292470) and [Schedule 4](#DLM292789)* prescribe matters in relation to bonds. Different levels of bond are prescribed in relation to visa applicants having regard to the general location of their country of citizenship, reflecting the differing costs of repatriation to different areas.
-- (d) *Fees*: The regulations contain a new schedule of fees in *[Schedule 3](#DLM292748)*. In addition to the inclusion of fees concerning limited purpose visas and permits, a number of new fees have been added (such as urgency, call-out, and transfer fees) and a number of existing fees are now differentiated according to immigration policy categories of visa or permit and, more notably, according to the location of the office that has responsibility for receiving the relevant application or matter. When compared with existing fee levels, fees will be lower for matters to be processed in New Zealand or the Pacific (Sydney, Apia, Nuku'alofa, and Suva), approximately the same for matters to be processed in London or The Hague, and slightly higher for matters to be processed at an office in any other location.
-
-Apart from the matters referred to above, provisions of the existing regulations have been consolidated in these new regulations with little change apart from renumbering, cross-references, matters of style, and minor changes of detail.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in the *Gazette*: 26 August 1999.
@@ -1841,13 +1826,17 @@ Date of notification in the *Gazette*: 26 August 1999.
 
 ### 1 General
 
-This is an eprint of the Immigration Regulations 1999. It incorporates all the amendments to the regulations as at 27 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Immigration Regulations 1999. It incorporates all the amendments to the regulations as at 30 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Immigration Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/363-immigration-amendment-regulations-no-2-2009.md) (SR 2009/363)
 
 [Immigration Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) (SR 2009/179)
 
