@@ -10,7 +10,9 @@ gazetted: "2009-05-14"
 
 # Criminal Proceedings (Access to Court Documents) Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/134/en/2009-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/134/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2009
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 11th day of May 2009
 
 Present<br>His Excellency the Governor-General in Council.
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These rules are administered by the Ministry of Justice.
 
 Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, [section 409](../../../act/public/1961/43-crimes-act-1961.md#DLM332190) of the Crimes Act 1961, [section 211](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM314097) of the Summary Proceedings Act 1957, and [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice, the Chief District Court Judge, and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court and at least 1 was a District Court Judge), makes the following rules.
 
@@ -57,7 +65,7 @@ In these rules, unless the context otherwise requires,—
 - (b) includes any of the following stages of a criminal proceeding within the meaning of paragraph (a):
   - (i) any committal proceedings within the meaning of [section 146](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313133) of the Summary Proceedings Act 1957 (as enacted by [section 12](../../../act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008):
   - (ii) the trial of the defendant:
-  - (iii) the sentencing of the defendant:
+  - (iii) the sentencing of the defendant (including, without limitation, any proceedings of the kind specified in paragraph (c)(vii)):
   - (iv) any application made to the court in relation to the criminal proceeding; and
 - (c) includes any proceeding under the following enactments:
   - (i) [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903):
@@ -66,7 +74,7 @@ In these rules, unless the context otherwise requires,—
   - (iv) [Parts 4 to 6](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64191) of the International Crimes and International Criminal Court Act 2000:
   - (v) Mutual Assistance in Criminal Matters Act 1992:
   - (vi) Parole Act 2002:
-  - (vii) Proceeds of Crime Act 1991:
+  - (vii) [sections 142A to 142Q](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601243) of the Sentencing Act 2002:
   - (viii) any other enactment that provides for orders by a court (not being orders made in the course of a criminal proceeding within the meaning of paragraph (a)) in respect of a criminal investigation of an offence that has been, or is believed to have been, committed (whether or not any person has been charged with, convicted of, or acquitted of that offence); and
 - (d) includes any appeal or originating application to the High Court under the Summary Proceedings Act 1957 or the Bail Act 2000
 
@@ -104,6 +112,13 @@ In these rules, unless the context otherwise requires,—
 **trial** means a trial governed by [Part 12](../../../act/public/1961/43-crimes-act-1961.md#DLM331214) of the Crimes Act 1961
 
 **working day** has the same meaning as in the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+
+<details><summary>Amendment history</summary>
+
+- Rule 3 **criminal proceeding** paragraph (b)(iii): amended, on 1 December 2009, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/310-criminal-proceedings-access-to-court-documents-amendment-rules-2009.md) of the Criminal Proceedings (Access to Court Documents) Amendment Rules 2009 (SR 2009/310).
+- Rule 3 **criminal proceeding** paragraph (c)(vii): substituted, on 1 December 2009, by [rule 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/310-criminal-proceedings-access-to-court-documents-amendment-rules-2009.md) of the Criminal Proceedings (Access to Court Documents) Amendment Rules 2009 (SR 2009/310).
+
+</details>
 
 <a id="DLM2017933"></a>
 
@@ -329,65 +344,53 @@ In determining an application under [rule 13](#DLM2017945), or a request for per
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM2017951"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 12 June 2009, govern the access to court documents relating to the criminal jurisdiction of District Courts and of the High Court.
-
-The rules apply to documents that relate to criminal proceedings other than summary proceedings. They also apply to documents that relate to proceedings under certain statutes that are linked to criminal matters, such as the [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md#DLM25627). Those statutes are listed in the definition of criminal proceeding in *[rule 3](#DLM2017906)*.
-
-*[Rule 4](#DLM2017933)* clarifies that court documents may be accessed only if they are in existence and while they are in the custody or control of the court and until they are transferred to Archives New Zealand.
-
-*[Rule 5](#DLM2017934)* clarifies that orders made under these rules are civil in character and are accordingly appealable as civil orders.
-
-*[Rule 6](#DLM2017935)* gives every person the right to access the formal court record kept in a registry of a court. The term formal court record, which is defined in *[rule 3](#DLM2017906)*, includes certain registers, such as the register of persons committed for trial or sentence, the counts or charges set out in an information or in an indictment, a judgment or order of the court, and the Judge’s sentencing notes. However, a Judge may direct that judgments, orders, or sentencing notes not be accessed without the permission of the court.
-
-*[Rule 7](#DLM2017936)* gives the prosecutor and the defendant in a criminal proceeding the right to access the court file or any documents relating to the criminal proceeding. The parties or their counsel may search and inspect the court file or related documents without payment of a fee, but copying is subject to any prescribed fee. However, a Judge may direct that the court file or specified documents not be accessed by the parties or their counsel without the permission of the court. The permission of the court is also required for access by a defendant or his or her counsel in any case where there are several defendants.
-
-*[Rules 8 to 10](#DLM2017937)* provide for a simplified form of access to certain documents during the committal stage and the trial stage of a criminal proceeding. These stages last throughout the committal hearing or trial and for a further period of 20 working days after the conclusion of the committal hearing or trial. In cases where a committal proceeding takes place without a hearing, the period starts with the day of committal and lasts for 20 working days after that day.
-
-The documents that may be accessed under *[rule 8](#DLM2017937) or [9](#DLM2017939)* are—
-
-- written statements or other documents admitted into evidence for the purposes of the committal hearing or trial:
-- if any evidence given orally at the committal hearing or the trial has been transcribed, a transcript of that evidence:
-- in the case of a committal proceeding, any documents filed for the purpose of that proceeding.
-
-Access to those documents is subject to a judicial direction that any document not be accessed without the permission of a Judge.
-
-A requester must make the request by letter to the Registrar. The request must identify the requested document and the reasons for the request. The Registrar must promptly give the parties or their counsel a copy of the request. A party who wishes to object must, before the relevant deadline, give the written objection to the Registrar, to the requester, and to the other parties. If a party receives a copy of the request when the committal hearing or the trial is proceeding, the relevant deadline for objecting is 3 pm on the first working day after receipt of the copy of the request. In any other case, the relevant deadline is 3 pm on the third working day after receipt of the copy of the request. *[Rule 10(2)](#DLM2017941)* sets out when a party is deemed to receive a copy of a request. If no objection is received by the relevant deadline or if the parties accede to the request before that deadline, the Registrar must promptly give the requester access to the requested document unless the document is subject to a specific restriction directed by the court or subject to a general restriction stated in *[rule 12](#DLM2017944)*. If there is an objection or if the document is subject to a restriction, the Registrar must promptly refer the matter to a Judge for determination. The court may determine an objection or a request for permission in any manner the court considers just.
-
-In the case of a committal hearing presided over by Justices or Community Magistrates, the Registrar may refer an objection to those presiding officers if the committal hearing is currently in progress. Decisions by judicial officers other than a Judge are subject to review by a Judge.
-
-*[Rule 11](#DLM2017943)* allows a person who is not eligible to access court documents under any of the previous rules to access those documents with the permission of the court, given on an application made under *[rule 13](#DLM2017945)*.
-
-*[Rule 12](#DLM2017944)* clarifies that access is subject to certain restrictions. These restrictions are contained in enactments, court orders, or directions limiting or prohibiting access or publication. Where regulations prescribe fees for accessing court documents, access is subject to the payment of those fees.
-
-The rule specifies certain classes of document that may be accessed only with the permission of a Judge. These are—
-
-- in the case of offences of a sexual nature, written statements, records of interviews, transcripts of evidence, or images of complainants or propensity witnesses:
-- videotaped records or records in any electronic form of interviews with a defendant:
-- documents that identify, or enable the identification of, persons protected by name suppression under an enactment or by a court order:
-- any written statement or document received, or any record of anything said, in a proceeding while members of the public are excluded from the proceeding by an enactment or by a court order.
-
-*[Rules 13 to 15](#DLM2017945)* provide for applications for the court’s permission to access documents that cannot be accessed under any of the previous rules. Application is made informally to the Registrar by a letter that identifies the document and the reasons for the application. The application is heard and determined by a Judge or by the Registrar if a Judge so directs. The applicant may be directed to file an interlocutory application or originating application. Applications can be dealt with on the papers or at an oral hearing or in any other manner the Judge or Registrar considers just. The Judge or Registrar may refuse an application or grant it in whole or in part without conditions or subject to any conditions that the Judge or Registrar thinks appropriate. Any decision by a Registrar is subject to review by a Judge.
-
-*[Rule 16](#DLM2017948)* provides for the matters that have to be taken account when decisions on access are made under these rules. The Judge or other judicial officers or Registrar must consider the nature of, and the reasons for, the application or request and take into account the following matters:
-
-- the right of the defendant to a fair hearing:
-- the orderly and fair administration of justice:
-- the protection of confidentiality, privacy interests (including those of children and other vulnerable members of the community), and any privilege held by, or available to, any person:
-- the principle of open justice, namely, encouraging fair and accurate reporting of, and comment on, trials and decisions:
-- the freedom to seek, receive, and impart information:
-- whether a document to which the application or request relates is subject to any restriction under *[rule 12](#DLM2017944)*:
-- any other matter that the Judge, other judicial officer, or Registrar thinks just.
-
-*[Rule 17](#DLM2017949)* revokes the [Criminal Proceedings (Search of Court Records) Rules 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/58-criminal-proceedings-search-of-court-records-rules-1974.md) and provides that any application or appeal under the revoked rules that is pending on the commencement of these rules must be dealt with under the revoked rules.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 14 May 2009.
 
-These rules are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Criminal Proceedings (Access to Court Documents) Rules 2009. The reprint incorporates all the amendments to the rules as at 1 December 2009, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Criminal Proceedings (Access to Court Documents) Amendment Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/310-criminal-proceedings-access-to-court-documents-amendment-rules-2009.md) (SR 2009/310)
