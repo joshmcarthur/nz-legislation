@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 1 December 2009
 
 Michael Hardie Boys, Governor-General
 
@@ -159,13 +159,16 @@ For the purposes of the definition of the term **overloading offence** in [secti
 
 <a id="DLM280146"></a>
 
-#### 4A Proceedings under clause 8.9(1) of Land Transport (Road User) Rule 2004
+#### 4A Certain proceedings not permitted
 
-Despite anything in these regulations, a person may not be subject to proceedings with respect to a breach of clause 8.9(1) of the [Land Transport (Road User) Rule 2004](../2004/427-land-transport-road-user-rule-2004.md#DLM302187) if that person is, with respect to the same facts, being proceeded against for a breach of another provision of a rule.
+Despite anything in these regulations, a person may not be subject to proceedings with respect to a breach of—
+
+- (a) [clause 16(1)(a), (c)(ii), or (d)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) of the Land Transport (Driver Licensing) Rule 1999 if that person is, with respect to the same facts, being proceeded against for a breach of [section 31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) of the Act:
+- (b) [clause 8.9(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303653) of the Land Transport (Road User) Rule 2004 if that person is, with respect to the same facts, being proceeded against for a breach of another provision of a rule.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4A: inserted, on 27 February 2005, by [regulation 7](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306120) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
+- Regulation 4A: substituted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
 </details>
 
@@ -268,6 +271,8 @@ A notice acknowledging the seizure and impoundment of a motor vehicle that is to
 | **Provision** | **Brief description** | **Maximum penalty on summary conviction for individual**<br>**($)** | **Maximum penalty on summary conviction for body corporate**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for body**<br>**corporate**<br>**($)** |
 | --- | --- | --- | --- | --- | --- |
 | *Land Transport Act 1998:* |  |  |  |  |  |
+| [22A(3A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) | Contravention, without reasonable excuse, of a bylaw made under [section 22AB](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609705) or [22AC](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609707) | 1,000 | – | 150 | – |
+| [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Driving contrary to conditions of driver licence | – | – | 400 | 400 |
 | 79R | Person produces logbook with 1–5 omissions | – | – | 150 | – |
 | 79R | Person produces logbook with 6–10 omissions | – | – | 300 | – |
 | 79R | Person produces logbook with 11 or more omissions | – | – | 500 | – |
@@ -369,7 +374,15 @@ A notice acknowledging the seizure and impoundment of a motor vehicle that is to
 | 4.4 | Responsibilities of certifiers | 500 | 500 | 370 | 370 |
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
 | *[Land Transport (Driver Licensing) Rule 1999](100-land-transport-driver-licensing-rule-1999.md#DLM280561) (91001):* |  |  |  |  |  |
+| [16(1)(a)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives without being properly accompanied | – | – | 100 | – |
+| [16(1)(b)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Fails to display L plate as required for car | – | – | 100 | – |
+| [16(1)(c)(i)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Fails to display L plate as required for moped | – | – | 100 | – |
+| [16(1)(c)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives between hours of 10 pm and 5 am | – | – | 100 | – |
+| [16(1)(d)(i)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Fails to display L plate as required for motorcycle | – | – | 100 | – |
+| [16(1)(d)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives in breach of various specified conditions | – | – | 100 | – |
+| [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353) | Drives in breach of various specified conditions | – | – | 100 | – |
 | 37(2) | Person must surrender driver identification card as and when required under the Driver Licensing rule | 500 | - | - | - |
+| [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) | Drives in breach of automatic transmission condition |  | – | 100 | – |
 | 105 | Person must not deface, alter, or tamper with the characteristics, or features of, or information displayed on, a driver licence or driver identification card | 500 | - | - | - |
 | *[Land Transport (Road User) Rule 2004](../2004/427-land-transport-road-user-rule-2004.md#DLM302187) (61001):* |  |  |  |  |  |
 | 2.1(1) | Fail to drive as near as practicable to the left of the roadway | 1,000 | - | 150 | - |
@@ -843,6 +856,9 @@ A notice acknowledging the seizure and impoundment of a motor vehicle that is to
 | 8.3 | Responsibilities of inspectors and inspecting organisations | 1,000 | 1,000 | 370 | 370 |
 | 8.4 | Responsibilities of manufacturers | 1,000 | 1,000 | 370 | 370 |
 | *Vehicle Equipment 2004 (32017):* |  |  |  |  |  |
+| 2.7(1) | Failure to fit motor vehicle with an exhaust system that is in good working order | 500 | 500 | 150 | 150 |
+| 2.7(8) | Failure to comply with relevant noise output standards | 500 | 500 | 50 | 50 |
+| 3.1(3) | Failure to comply with relevant noise output standards | 500 | 500 | 50 | 50 |
 | 4.1 | Responsibilities of operators | 500 | 500 | 150 | 150 |
 | 4.2 | Responsibilities of repairers | 500 | 500 | 370 | 370 |
 | 4.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
@@ -896,6 +912,7 @@ A notice acknowledging the seizure and impoundment of a motor vehicle that is to
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - The Provisions, brief descriptions, penalties and infringement fees relating to Passenger Service Vehicles 1999 (31001): inserted, on 1 September 1999, by clause 2 of the Land Transport (Offences and Penalties) Amendment Regulations 1999 (SR 1999/241).
 - The Provisions, brief descriptions, penalties and infringement fees relating to Glazing 1999 (32012/1): substituted for the references to Glazing 1996 (32012), on 25 October 1999, by clause 2 of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 1999.
 - Schedule 1: substituted, on 25 January 2001, by [regulation 4](../2000/285-land-transport-offences-and-penalties-amendment-regulations-2000.md#DLM18267) of the Land Transport (Offences and Penalties) Amendment Regulations 2000 (SR 2000/283).
@@ -1209,6 +1226,9 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 |  |  | 79R | Person produces logbook with 6–10 omissions | 20 |
 |  |  | 79R | Person produces logbook with 11 or more omissions | 30 |
 |  |  | 79R | Person fails to produce logbook | 35 |
+| 1A. | [Land Transport (Driver Licensing) Rule 1999](100-land-transport-driver-licensing-rule-1999.md#DLM280561) (91001) | [16(1)(a), (c)(ii) or (iii), or (d)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) | Drives motor vehicle contrary to the conditions of his or her driver licence (other than conditions relating to display of L plate) in a manner that breaches [clause 16(1)(a), (c)(ii) or (iii), or (d)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) | 35 |
+|  |  | [16(1)(b), (c)(i), or (d)(i)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Failure to display L plate as required | 25 |
+| 1B. | [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | Use of unauthorised, deceptive, or obscured plates | 25 |
 | 2 | [Land Transport (Road User) Rule 2004](../2004/427-land-transport-road-user-rule-2004.md#DLM302187) (61001) | 2.1(1) | Fail to drive as near as practicable to the left of the roadway | 20 |
 |  |  | 2.1(2) | Fail to allow impeded traffic to pass | 20 |
 |  |  | 2.6(1) | Unsafe passing | 35 |
@@ -1251,9 +1271,11 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 | 3 | Land Transport Rule: Work Time and Logbooks 2007 (62001) | 3.4(7) | Requirement to produce approved alternative record to an enforcement officer on demand | 35 |
 |  |  | 4.5(2) | Vehicle recovery service vehicles (requirement to complete and retain tow authorities) | 35 |
 |  |  | 6.6(6) | Requirement on driver or contractor working within an alternative fatigue management scheme to keep records | 35 |
+| 4. | Land Transport Rule: Vehicle Equipment 2004 (32017/2) | 2.7(8) or 3.1(3) | Failure to operate a motor vehicle with an exhaust system that complies with relevant noise output standards | 25 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Schedule 2 Part 1 *Land Transport Act 1998*: amended, on 1 October 2007, by [regulation 8(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 2 Part 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 26 June 2008, by [regulation 5(1)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340813) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 2 Part 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 26 June 2008, by [regulation 5(2)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340813) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
@@ -1455,19 +1477,29 @@ Notice No:
 
 ###### Part 1
 
-Driver's name: \[*first names*\] \[*family name*\]
+Driver's full name: \[*first names*\] \[*family name*\]
 
-Address:
+Full address:
 
 DOB:
 
 Occupation:
 
+Telephone number:
+
 Dlic. No:
 
 Owner's name:
 
-Address:
+Full address:
+
+DOB:
+
+Occupation:
+
+Telephone number:
+
+Dlic. No:
 
 Time of seizure:
 
@@ -1489,7 +1521,7 @@ I am required to seize and impound, or seize and authorise the impoundment of, t
 
   - \*(a) you were disqualified from holding or obtaining a driver licence authorising you to drive that vehicle; or
   - \*(b) your driver licence was for the time being suspended or was revoked; or
-  - \*(c) ou did not hold a driver licence and you were previously forbidden to drive on  \_\_\_\_ / \_\_\_\_ / \_\_\_\_  because you were unlicensed or your driver licence had expired; or
+  - \*(c) you did not hold a driver licence and you were previously forbidden to drive on  \_\_\_\_ / \_\_\_\_ / \_\_\_\_  because you were unlicensed or your driver licence had expired; or
   - \*(d) you had a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath or a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years; or
   - \*(e) you failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [section 73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years.
 
@@ -1497,9 +1529,11 @@ I am required to seize and impound, or seize and authorise the impoundment of, t
 
 - I am seizing and impounding, or seizing and authorising the impoundment of, the motor vehicle described below for 28 days because I believe, on reasonable grounds, that—
   - \*(a) you operated that vehicle in a race, or in an unnecessary exhibition of speed or acceleration, on a road in contravention of [section 22A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act; or
-  - \*(b) without reasonable excuse, you operated that vehicle on a road in a manner that caused the vehicle to undergo sustained loss of traction in contravention of [section 22A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act.
+  - \*(b) without reasonable excuse, you operated that vehicle on a road in a manner that caused the vehicle to undergo sustained loss of traction in contravention of [section 22A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act; or
+  - \*(c) you failed to stop in the circumstances referred to in [section 96(1AA)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act; or
+  - \*(d) you failed to stop in the circumstances referred to in [section 96(1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act.
 
-THE VEHICLE DRIVEN OR OPERATOR BY YOU
+THE VEHICLE DRIVEN OR OPERATED BY YOU
 
 Reg. No or V.I.N.:
 
@@ -1523,8 +1557,9 @@ An outline of rights (including an outline of the rights of appeal given to the 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 Part 1: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Schedule 4 Part 1: amended, on 2 May 2003, by [section 11](../../../act/public/2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Schedule 4 Part 1paragraph (c): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule 4 Part 1 paragraph (c): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Schedule 4 Part 1 paragraph (d): inserted, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Schedule 4 Part 1 paragraph (e): inserted, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Schedule 4 Part 1 paragraph (e): amended, on 16 January 2006, by [regulation 3](../2005/335-land-transport-offences-and-penalties-amendment-regulations-no-3-2005.md#DLM363623) of the Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2005 (SR 2005/335).
@@ -1536,7 +1571,13 @@ An outline of rights (including an outline of the rights of appeal given to the 
 
 **What about personal property in the vehicle?**
 
-- (1) Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner's consent to the release.
+- (1) Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner's consent to the release or released to a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2 paragraph 1: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+
+</details>
 
 **Will my trailer be impounded?**
 
@@ -1544,7 +1585,13 @@ An outline of rights (including an outline of the rights of appeal given to the 
 
 **What are my appeal rights?**
 
-- (3) If you are the owner of the motor vehicle which has been seized and impounded, you may appeal against the seizure and impoundment of the vehicle. In the first instance you may appeal to the Police and, if that appeal is unsuccessful, to the District Court. These appeal rights are set out in full in [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act.
+- (3) If you are the owner of the motor vehicle which has been seized and impounded, you may appeal against the seizure and impoundment of the vehicle. In the first instance you may appeal to the Police and, if that appeal is unsuccessful, to the District Court. If you decide to appeal to the Police, you must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded. After that time, you may appeal to the District Court only with the agreement of the Police, who must be satisfied that exceptional circumstances exist for not appealing to the Police within the 14-day period. These appeal rights are set out in full in [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2 paragraph 3: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+
+</details>
 
 **What are the grounds for appeal?**
 
@@ -1563,24 +1610,32 @@ An outline of rights (including an outline of the rights of appeal given to the 
   - (d) the owner did not know and could not reasonably have been expected to know that the driver was not permitted to drive; or
   - (e) the owner took all reasonable steps to prevent the driver from driving the vehicle; or
   - (f) the driver drove the vehicle in a serious medical emergency (including carrying a person who was about to give birth to a child); or
-  - (g) if [section 96(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the owner did not know and could not reasonably be expected to know that the operator of the vehicle would contravene [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act (whichever applies); or
-  - (h) if [section 96(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the owner took all reasonable steps to prevent the operator of the vehicle from contravening [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act (whichever applies).
+  - (g) if [section 96(1A) or (1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the owner did not know and could not reasonably be expected to know that the operator of the vehicle would contravene [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act (whichever applies); or
+  - (h) if [section 96(1A) or (1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the owner took all reasonable steps to prevent the operator of the vehicle from contravening [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act (whichever applies).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 2 clause 4(b): amended, on 2 May 2003, by [regulation 3(1)](../2003/82-land-transport-offences-and-penalties-amendment-regulations-2003.md#DLM188667) of the Land Transport (Offences and Penalties) Amendment Regulations 2003 (SR 2003/82).
-- Schedule 4 Part 2 clause 4(b)(iv): inserted, on 2 May 2003, by [regulation 3(2)](../2003/82-land-transport-offences-and-penalties-amendment-regulations-2003.md#DLM188667) of the Land Transport (Offences and Penalties) Amendment Regulations 2003 (SR 2003/82).
-- Schedule 4 Part 2 clause 4(b)(v): inserted, on 2 May 2003, by [regulation 3(2)](../2003/82-land-transport-offences-and-penalties-amendment-regulations-2003.md#DLM188667) of the Land Transport (Offences and Penalties) Amendment Regulations 2003 (SR 2003/82).
-- Schedule 4 Part 2 clause 4(b)(vi): inserted, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 4 Part 2 clause 4(f): amended, on 2 May 2003, by [section 11](../../../act/public/2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Schedule 4 Part 2 clause 4(g): inserted, on 2 May 2003, by [section 11](../../../act/public/2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Schedule 4 Part 2 clause 4(h): inserted, on 2 May 2003, by [section 11](../../../act/public/2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Schedule 4 Part 2 paragraph 4(b): amended, on 2 May 2003, by [regulation 3(1)](../2003/82-land-transport-offences-and-penalties-amendment-regulations-2003.md#DLM188667) of the Land Transport (Offences and Penalties) Amendment Regulations 2003 (SR 2003/82).
+- Schedule 4 Part 2 paragraph 4(b)(iv): inserted, on 2 May 2003, by [regulation 3(2)](../2003/82-land-transport-offences-and-penalties-amendment-regulations-2003.md#DLM188667) of the Land Transport (Offences and Penalties) Amendment Regulations 2003 (SR 2003/82).
+- Schedule 4 Part 2 paragraph 4(b)(v): inserted, on 2 May 2003, by [regulation 3(2)](../2003/82-land-transport-offences-and-penalties-amendment-regulations-2003.md#DLM188667) of the Land Transport (Offences and Penalties) Amendment Regulations 2003 (SR 2003/82).
+- Schedule 4 Part 2 paragraph 4(b)(vi): inserted, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule 4 Part 2 paragraph 4(f): amended, on 2 May 2003, by [section 11](../../../act/public/2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Schedule 4 Part 2 paragraph 4(g): inserted, on 2 May 2003, by [section 11](../../../act/public/2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Schedule 4 Part 2 paragraph 4(g): amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Schedule 4 Part 2 paragraph 4(h): inserted, on 2 May 2003, by [section 11](../../../act/public/2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Schedule 4 Part 2 paragraph 4(h): amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
 </details>
 
 **How do I lodge an appeal?**
 
-- (5) If you believe you have grounds for appealing against the impoundment of the vehicle, you should go to the Police Station nearest to where the vehicle was impounded and pick up a copy of the appeal documents. The appeal must be in writing and set out in a statutory declaration. It must clearly state the grounds for the appeal. The declaration must be taken in front of someone entitled to take statutory declarations.
+- (5) If you believe you have grounds for appealing against the impoundment of the vehicle, you should go to the Police Station nearest to where the vehicle was impounded and pick up a copy of the appeal documents. The appeal must be in writing and set out in a statutory declaration. It must clearly state the grounds for the appeal. The declaration must be taken in front of someone entitled to take statutory declarations. You must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2 paragraph 5: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+
+</details>
 
 **Who will determine your appeal?**
 
@@ -1612,22 +1667,28 @@ An outline of rights (including an outline of the rights of appeal given to the 
   - (a) Shows proof of identity and either proof of ownership of the vehicle or the owner's copy of this notice; and
   - (b) Pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that a registered owner may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
 
+  In addition, the vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957 or by a Registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
+
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 2 clause 12: amended, on 2 May 2003, by [section 11](../../../act/public/2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Schedule 4 Part 2 paragraph 12: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Schedule 4 Part 2 paragraph 12: amended, on 2 May 2003, by [section 11](../../../act/public/2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 
 </details>
 
-**Vehicle may be sold by storage provider**
+**Vehicle and personal property may be sold by storage provider**
 
-- (13) The storage provider may apply to an enforcement officer authorised by the Commissioner of Police for approval to dispose of the impounded vehicle if—
+- (13) The storage provider may apply to an enforcement officer authorised by the Commissioner of Police for approval to dispose of the impounded vehicle, and any personal property found in the vehicle, if—
   - (a) 10 days have elapsed since the close of the impoundment period; and
   - (b) The vehicle owner or a person authorised by the owner has not claimed the vehicle and has not paid the towage and storage fees and charges or entered into an arrangement to pay those fees and charges; and
-  - (c) No other person has established to the satisfaction of the authorised officer that the person is entitled to possession of the vehicle.
+  - (c) No other person has established to the satisfaction of the authorised officer that the person is entitled to possession of the vehicle or any personal property found in the vehicle.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 2 clause 13(a): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule 4 Part 2 paragraph 13 heading: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Schedule 4 Part 2 paragraph 13: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Schedule 4 Part 2 paragraph 13(a): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule 4 Part 2 paragraph 13(c): amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
 </details>
 
@@ -1653,7 +1714,7 @@ Notice No:
 
 Driver's full name:
 
-Address:
+Full address:
 
 \_\_\_\_
 
@@ -1661,13 +1722,17 @@ Date of birth:
 
 Occupation:
 
+Telephone number:
+
 Driver licence No:
 
-Transport Service Operator's name:
+Transport Service Operator's full name:
 
-Address:
+Full address:
 
 \_\_\_\_
+
+Date of birth:
 
 Time of seizure:
 
@@ -1676,6 +1741,8 @@ Date:
 Street:
 
 Location:
+
+Telephone number:
 
 Time of offence:
 
@@ -1711,7 +1778,7 @@ An outline of rights (including an outline of the rights of appeal given to the 
 
 ###### What about personal property in the vehicle?
 
-Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner's consent to the release.
+Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner's consent to the release or to a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957.
 
 ###### Will my trailer be impounded?
 
@@ -1736,7 +1803,7 @@ The grounds for appeal are that—
 
 ###### How do I lodge an appeal?
 
-If you believe you have grounds for appealing against the impoundment of the vehicle, you should go to the Police Station nearest to where the vehicle was impounded and pick up a copy of the appeal documents. The appeal must be in writing and set out in a statutory declaration. It must clearly state the grounds for the appeal. The declaration must be taken in front of someone entitled to take statutory declarations.
+If you believe you have grounds for appealing against the impoundment of the vehicle, you should go to the Police Station nearest to where the vehicle was impounded and pick up a copy of the appeal documents. The appeal must be in writing and set out in a statutory declaration. It must clearly state the grounds for the appeal. The declaration must be taken in front of someone entitled to take statutory declarations. You must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded.
 
 ###### Who will determine your appeal?
 
@@ -1769,35 +1836,23 @@ The storage provider must release the impounded vehicle to the owner or a person
 - (a) shows proof of identity and either proof of ownership of the vehicle or the owner's copy of this notice; and
 - (b) pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that a registered owner may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
 
-###### Vehicle may be sold by storage provider
+If you decide to appeal to the Police, you must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded. After that time, you may only appeal to the District Court with the agreement of the Police, who must be satisfied that exceptional circumstances exist for not appealing to the Police within the 14-day period. In addition, the vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957 or by a Registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
 
-The storage provider may apply to an enforcement officer authorised by the Commissioner of Police for approval to dispose of the impounded vehicle if—
+###### Vehicle and personal property may be sold by storage provider
+
+The storage provider may apply to an enforcement officer authorised by the Commissioner of Police for approval to dispose of the impounded vehicle if, and any personal property found in the vehicle,—
 
 - (a) 10 days have elapsed since the close of the impoundment period; and
 - (b) the vehicle owner or a person authorised by the owner has not claimed the vehicle and has not paid the towage and storage fees and charges or entered into an arrangement to pay those fees and charges; and
-- (c) no other person has established to the satisfaction of the authorised officer that the person is entitled to possession of the vehicle.
+- (c) no other person has established to the satisfaction of the authorised officer that the person is entitled to possession of the vehicle or any personal property found in the vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
-
-<a id="DLM280560"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 3 May 1999, prescribe the breaches of the Land Transport Rules that are summary offences and the breaches of those rules that are infringement offences, and prescribe the fines and infringement fees in respect of those offences.
-
-The regulations also prescribe a defence to a prosecution for an offence involving a breach of Land Transport Rule: Dangerous Goods 1999.
-
-*[Schedule 1](#DLM280158)* lists the provisions of the rules the breach of which constitutes an offence. A breach of any such provision constitutes a summary offence and any charge may be commenced by laying an information under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742). The maximum fine that may be imposed is set out in the third and fourth columns of *[Schedule 1](#DLM280158)*. The highest fine is $10,000 for an individual and $50,000 for a body corporate.
-
-*[Schedule 1](#DLM280158)* also sets out those breaches of the rules that are infringement offences. If a person is alleged to have committed an infringement offence that person may either be proceeded against summarily for the alleged offence (by laying an information or where appropriate by filing a notice of prosecution) or be served with an infringement notice. The infringement fee is set out in the fifth and sixth columns of *[Schedule 1](#DLM280158)*. The highest fee is $2,000 for an individual and $10,000 for a body corporate.
-
-*[Schedule 2](#DLM280512)* prescribes the number of demerit points to be recorded by the Director of the Land Transport Safety Authority in respect of any person convicted of an offence described in *[Schedule 2](#DLM280512)* that was committed on or after 3 May 1999. The highest number of demerit points that may be imposed for any offence is 50.
-
-*[Schedule 3](#DLM280520)* prescribes the form of notice to be given to a person whose driver licence is suspended for 28 days under [section 95](../../../act/public/1998/110-land-transport-act-1998.md#DLM435024) of the Land Transport Act 1998.
-
-*[Schedule 4](#DLM280543)* prescribes the form of notice to be given to the driver and registered owner of a vehicle impounded under [section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Land Transport Act 1998 and to the storage provider of the vehicle.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -1807,13 +1862,17 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is an eprint of the Land Transport (Offences and Penalties) Regulations 1999. It incorporates all the amendments to the regulations as at 1 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport (Offences and Penalties) Regulations 1999. It incorporates all the amendments to the regulations as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36): [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2009](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379434) (SR 2009/290)
 
