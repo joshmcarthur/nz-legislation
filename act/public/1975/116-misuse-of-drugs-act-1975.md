@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2009-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2009
+**Version as at:** 1 December 2009
 
 **Assent:** 10 October 1975
 
@@ -799,7 +799,7 @@ for the purpose of—
 (6) It is a defence to a charge under this section if the act to which the charge relates was done by that person, in good faith, for the purpose of or in connection with—
 
 - (a) the enforcement or intended enforcement of this section or any other provision of this Act or any other enactment relating to a specified drug offence or any other serious offence; or
-- (b) the enforcement or intended enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md); or
+- (b) the enforcement or intended enforcement of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
 - (ba) the enforcement or intended enforcement of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700); or
 - (c) the enforcement or intended enforcement of the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
 
@@ -820,6 +820,7 @@ for the purpose of—
 - Section 12B(1) **specified drug offence** paragraph (a): amended, on 22 June 2005, by [section 11](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356240) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 12B(2): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 12B(3): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 12B(6)(b): amended, on 1 December 2009, by [section 212](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451464) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 12B(6)(ba): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
@@ -5487,12 +5488,12 @@ This Act comes into force on 1 April 2008.
 
 #### 6 Amnesty in relation to use and possession for personal use of BZP
 
-(1) Despite section 4 of this Act and [section 7](#DLM436239) of the principal Act, it is not an offence for a person, in relation to any of the controlled drugs added by section 4 of this Act to [Part 1](#DLM436723) of Schedule 3 of the principal Act, to do either or both of the following before 1 October 2008:
+(1) Despite [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of this Act and [section 7](#DLM436239) of the principal Act, it is not an offence for a person, in relation to any of the controlled drugs added by section 4 of this Act to [Part 1](#DLM436723) of Schedule 3 of the principal Act, to do either or both of the following before 1 October 2008:
 
-- (a) to possess for his or her own use an amount of that controlled drug that is less than the amount, level, or quantity at and over which that controlled drug is presumed to be for supply, as specified in [Schedule 5](#DLM436784) of the principal Act (as amended by section 5 of this Act):
+- (a) to possess for his or her own use an amount of that controlled drug that is less than the amount, level, or quantity at and over which that controlled drug is presumed to be for supply, as specified in [Schedule 5](#DLM436784) of the principal Act (as amended by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of this Act):
 - (b) to use that controlled drug.
 
-(2) This section is subject to [section 6](#DLM436222) of the principal Act and to section 5 of this Act.
+(2) This section is subject to [section 6](#DLM436222) of the principal Act and to [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of this Act.
 
 (3) This section expires at the close of 30 September 2008.
 
@@ -5500,7 +5501,7 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 17 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 1 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -5542,6 +5543,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
+
+Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [section 212](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451464)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(i), (ii), (iv), (b)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
