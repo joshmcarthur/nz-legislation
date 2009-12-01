@@ -10,9 +10,9 @@ gazetted: "1958-03-20"
 
 # Summary Proceedings Regulations 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2009
+**Version as at:** 1 December 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -1363,10 +1363,62 @@ If you intend to give evidence of an alibi (by showing that you were not at the 
 
 ### 25 Warrant to seize property for unpaid fine
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_396_end_sch_frm.25_gph.4_v1.jpg)
+[Sections 87(1)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312228), [88(3)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312264), [93](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312531), and [100F](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2603832), Summary Proceedings Act 1957
+
+District Court:
+
+PPN:
+
+###### Defendant's date of birth:
+
+Defendant's gender:
+
+###### **To** every bailiff or constable
+
+- (1) \[*Full name, address, telephone number(s)*\] (the defendant) was ordered to pay the fines specified in the Schedule to this warrant.
+
+  The fines have not been paid.
+
+  Unless the total amount stated below is paid, you are authorised to seize any property that apparently belongs to the defendant. This includes any motor vehicle that is jointly owned by the defendant and another person or persons.
+
+  Amount unpaid: $
+
+  Enforcement fee: $
+
+  **Total: $**
+
+- (2) *Omit this paragraph if it does not apply.*
+
+  \[*Full name, address, telephone number(s), date of birth*\] (the substitute) was served with a written caution on \[*date*\] that a motor vehicle belonging to the substitute could be seized if the defendant defaults in paying another fine for a traffic offence committed using a motor vehicle belonging to the substitute.
+
+  The amount of overdue fines arising out of the defendant's use of the substitute’s motor vehicle(s), excluding seizure costs, is: $\[*amount*\].
+
+  Unless those fines are paid, you are authorised to seize any motor vehicle that apparently belongs to the substitute. This includes any motor vehicle that is jointly owned by the substitute and another person or persons.
+
+- (3) You may do any of the following:
+  - (a) if you have reasonable cause to believe that any property belonging to the defendant is on premises occupied by or under the control of the defendant, you may, after producing the warrant to any person apparently in charge of those premises, enter those premises, by force if necessary:
+  - (b) if you have reasonable cause to believe that a motor vehicle in which the defendant or the substitute appears to have an ownership interest or other interest is on any premises, you may, after producing the warrant to any person apparently in charge of the premises, enter those premises, by force if necessary:
+  - (c) you may seize a motor vehicle in which the defendant or the substitute appears to have an ownership interest or other interest, regardless of the likely resale value of the motor vehicle or the extent of the defendant’s or the substitute’s interest in the motor vehicle:
+  - (d) if the motor vehicle in which the defendant or the substitute appears to have an ownership interest or other interest has been impounded for 14 days, you may seize the motor vehicle from an impoundment yard:
+  - (e) you may immobilise a motor vehicle prior to, or instead of, seizing it.
+- (4) You must deliver seized property to the Registrar of the District Court at \[*place*\] or to a person or place specified by the Registrar.
+
+Date:
+
+Signature:
+
+(Registrar)
+
+###### Schedule of unpaid fines
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| **CR No** | **Offencedate** | **Offencedetails** | **Fineimposed** | **Offencetype** |
+| \[*specify*\] | \[*specify*\] | \[*specify*\] | \[*specify*\] | \[*specify if offence is traffic offence committed in substitute's motor vehicle*\] |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 25: substituted, on 1 December 2009, by [regulation 4(1)](../2009/361-summary-proceedings-amendment-regulations-no-2-2009.md#DLM2543046) of the Summary Proceedings Amendment Regulations (No 2) 2009 (SR 2009/361).
 - Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 - Form 25 was substituted, as from 1 March 2007, by regulation [8](../2006/396-summary-proceedings-amendment-regulations-no-2-2006.md#DLM423960) Summary Proceedings Amendment Regulations (No 2) 2006 (SR 2006/396).
 
@@ -1526,7 +1578,7 @@ If you intend to give evidence of an alibi (by showing that you were not at the 
 
 <a id="DLM11901"></a>
 
-### 32 Notice of property seized under warrant
+### 32 Notice of property other than motor vehicle seized under warrant
 
 ![Notice of property seized under warrant p1](38-summary-proceedings-regulations-1958/summarysch1form32g1.jpg) Section 94(4), Summary Proceedings Act 1957 District Court: PPN: To \[Defendant’s full name\] \[Defendant’s address\] You have not paid the fine(s) listed in the attached Schedule. Because of this, a warrant to seize property has been executed against your property. The seized property is listed below and/or in the attachment. You must, within 7 days after the date on this notice,— •notify the Registrar as to whether the seized property is yours; and •supply the name and address of any other person who has an interest in any of the property (as owner or otherwise). The seized property will be returned if, within 7 days after the date on this notice, you pay the total amount stated below and the costs of removing and storing the property. Payment must be made to this District Court. The seized property may be sold without further notice if, after 7 days from the date of this notice,— •the fine remains unpaid; and •no claim in respect of the property has been made by a person other than yourself. The money received from the sale of the property will be used to pay your fine(s) and the costs of seizing, storing, and selling the property.\* Any remaining money will be paid to you unless a court orders otherwise. If you do not understand this notice, you should consult a lawyer or a Registrar at the Court immediately. Amount unpaid: $ Enforcement fee(s): $ Total (excluding expenses\*): $ \*The Court will tell you these costs. List of property seized \[Describe each item seized, giving an identification number if possible.\] Date: ...................................................... Bailiff, \[place\] District Court or Constable, \[location\] Warning If you interfere with, rescue, or attempt to rescue seized property, you could be arrested and prosecuted. You could be imprisoned for up to 3 months or fined up to $2,000. Schedule of unpaid fines CRN \[specify\] Offence date \[specify\] Offence details \[specify\] Fine imposed \[specify\]
 
@@ -1536,6 +1588,7 @@ If you intend to give evidence of an alibi (by showing that you were not at the 
 
 - Schedule 1 form 32: substituted, on 1 March 2008, by [regulation 7(1)](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061613) of the Summary Proceedings Amendment Regulations (No 2) 2007 (SR 2007/385).
 - Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Schedule 1 form 32 heading: amended, on 1 December 2009, by [regulation 4(2)](../2009/361-summary-proceedings-amendment-regulations-no-2-2009.md#DLM2543046) of the Summary Proceedings Amendment Regulations (No 2) 2009 (SR 2009/361).
 
 </details>
 
@@ -1568,13 +1621,233 @@ If you intend to give evidence of an alibi (by showing that you were not at the 
 
 <a id="DLM1170121"></a>
 
-### 32B Claim to seized property by person other than defendant
+### 32B Claim to seized property
 
-![Claim to seized property by person other than defendant](38-summary-proceedings-regulations-1958/summarysch1form32b.jpg) Sections 96 and 97, Summary Proceedings Act 1957 PPN: To the Registrar District Court \[specify\] This claim relates to property seized under a warrant to seize property executed against \[defendant’s full name\] of \[defendant’s address\] on \[date of seizure\]. I, \[name of claimant\] of \[address, occupation\], claim the following interest in respect of— \*• the seized property: \*• the value of the seized property: \*• the proceeds of the sale of the seized property. \*Delete if inapplicable. \[Describe property including nature (and, if relevant, amount) of interest claimed.\] The grounds of my claim are: \[state grounds here and continue on a separate page if necessary\]. Date: . Claimant Warning To prevent the sale of the seized property, the claimant must deposit with the Court the amount specified by a Registrar as the estimated value of that property, or provide other satisfactory security. If not, the seized property may be sold as if no claim had been made. However, the money from the sale will be held until a District Court Judge has considered all claims to the seized property and has decided how the money is to be distributed. If the claim is for an interest in the property as an owner under a hire purchase agreement or under a bill of sale or otherwise as security for a debt, a District Court Judge may in any case order the sale of the property, and may direct that the proceeds be applied as the Judge sees fit.
+[Sections 96](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312551), [97](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312554), [100Q](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2603844), [100T](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2603847), and [100U](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2603848), Summary Proceedings Act 1957
+
+PPN:
+
+###### To the Registrar
+
+District Court \[*specify*\]
+
+This claim relates to property seized under a warrant to seize property executed against \[*full name, address*\] on \[*date of seizure*\].
+
+I, \[*name of claimant*\] of \[*address, occupation*\], claim the following interest in respect of—
+
+- (\*•) the seized property:
+- (\*•) the value of the seized property:
+- (\*•) the proceeds of the sale of the seized property.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+\[*Describe property including nature (and, if relevant, amount) of interest claimed.*\]
+
+The grounds of my claim are: \[*state grounds here and continue on a separate page if necessary*\].
+
+Date:
+
+Claimant
+
+###### Warning
+
+To prevent the sale of the seized property, the claimant must deposit with the Court the amount specified by a Registrar as the estimated value of that property, or provide other satisfactory security.
+
+If not, the seized property may be sold as if no claim had been made.
+
+However, the money from the sale will be held until a District Court Judge has considered all claims to the seized property and has decided how the money is to be distributed.
+
+If the claim is for an interest in the property as an owner under a hire purchase agreement or under a bill of sale or otherwise as security for a debt, a District Court Judge may in any case order the sale of the property, and may direct that the proceeds be applied as the Judge sees fit.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 first form 32B: inserted, on 1 March 2008, by [regulation 7(2)](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061613) of the Summary Proceedings Amendment Regulations (No 2) 2007 (SR 2007/385).
+- Schedule 1 first form 32B heading: amended, on 1 December 2009, by [regulation 4(3)](../2009/361-summary-proceedings-amendment-regulations-no-2-2009.md#DLM2543046) of the Summary Proceedings Amendment Regulations (No 2) 2009 (SR 2009/361).
+- Schedule 1 first form 32B: amended, on 1 December 2009, by [regulation 4(4)(a)](../2009/361-summary-proceedings-amendment-regulations-no-2-2009.md#DLM2543046) of the Summary Proceedings Amendment Regulations (No 2) 2009 (SR 2009/361).
+- Schedule 1 first form 32B: amended, on 1 December 2009, by [regulation 4(4)(b)](../2009/361-summary-proceedings-amendment-regulations-no-2-2009.md#DLM2543046) of the Summary Proceedings Amendment Regulations (No 2) 2009 (SR 2009/361).
+
+</details>
+
+<a id="DLM2600110"></a>
+
+### 32BA Notice of motor vehicle seized under warrant
+
+[Section 100F(6)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2603832), Summary Proceedings Act 1957
+
+District Court:
+
+PPN:
+
+###### To \[*full name, address*\] (the defendant/substitute\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+- (1) *For this paragraph, select the statement that applies.*
+
+**Statement A (Select this statement if notice given to defendant.)**
+
+- You have not paid the fines listed in the attached Schedule. The total amount you owe is stated below.
+
+  Amount unpaid: $
+
+  Enforcement fee: $
+
+  **Total: $**
+
+**Statement B (Select this statement if notice given to substitute.)**
+
+- You were served with a written caution on \[*date*\] that a motor vehicle owned by you could be seized if \[*full name, address*\] (the defendant) defaulted, within 4 years after that caution, in paying another fine for a traffic offence committed while using a motor vehicle belonging to you. This has happened.
+
+  The defendant has not paid the fines listed in the attached Schedule. The total amount of overdue fines arising out of the defendant's use of your motor vehicle(s), excluding seizure costs, is $\[*amount*\].
+
+- (2) Because of these unpaid fines, a warrant to seize property for unpaid fines has been executed against a motor vehicle/motor vehicles\* in which you have an ownership interest or other interest.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (3) The following motor vehicle/vehicles\* belonging to you has/have\* been seized under this warrant: \[*describe each motor vehicle seized, giving the make and model, year of first registration, and registration number*\].
+- (4) You must, within 7 days after the date of this notice, notify the Registrar of the District Court at \[*place*\]—
+  - (a) whether you own or have an interest in the motor vehicle/vehicles\*; and
+  - (b) of the name and address of any other person who owns or has an interest (including any encumbrance) in the motor vehicle/vehicles\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Date:
+
+Place:
+
+Signature:
+
+(bailiff/constable\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Contact number for queries
+
+If you have any queries, phone this court on \[*telephone number*\].
+
+###### Warning
+
+If you interfere with, rescue, or attempt to rescue seized property, you could be arrested and prosecuted. You could be imprisoned for up to 3 months or fined up to $2,000.
+
+###### Notes to the defendant/substitute\*
+
+|  |
+| --- |
+| \*Select one. |
+
+- (1) Within 7 days after the date on this notice,—
+  - (a) the seized motor vehicle/vehicles\* will be returned if you pay the total amount stated in paragraph 1 of this form, and the costs of removing and storing the motor vehicle/vehicles\*, to the District Court. (The court will tell you the amount of these costs.)
+
+    The seized motor vehicle/vehicles\* will be returned to the person it was/they were\* seized from.
+
+    If any seized motor vehicle was seized from an impoundment yard, you will also have to pay the impoundment costs. The motor vehicle will be released at the end of the impoundment period. If these costs are not paid by the date set by the court, the motor vehicle may be sold to recover these costs:
+
+    |  |
+    | --- |
+    | \*Select one. |
+
+  - (b) if any seized motor vehicle is financed or leased, you must tell the finance company or the leasing company that it has been seized by the court. If you do not do so, and a person with a financial interest in that motor vehicle loses money through its sale, you may have to compensate them for their loss:
+  - (c) a person who owns or has an interest in any seized motor vehicle (other than you or a joint owner) can claim that motor vehicle by submitting a written application to this District Court. The claim form is available from the District Court. If the claim is successful, and the motor vehicle has not already been sold, it will be returned. If the motor vehicle has been sold, the money from the sale will be returned instead.
+
+    You can prevent the sale of any seized motor vehicle before a claim is considered by the court by paying the costs for at least 8 days' storage, and any recurring storage costs.
+
+- (2) After those 7 days, the seized motor vehicle/vehicles\* will be sold.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (3) *For this paragraph, select the statement that applies.*
+
+**Statement A (select this statement if motor vehicle(s) seized from defendant)**
+
+- The money received from the sale will be used to pay the fines and the seizure and sale costs, including any motor vehicle impoundment costs. Any remaining money will be paid to you or the motor vehicle owner(s) unless a court decides otherwise.
+
+**Statement B (select this paragraph if motor vehicle(s) seized from substitute)**
+
+- The money received from the sale will be used to pay the fines incurred for traffic offences committed by the defendant in your motor vehicle(s) and the seizure and sale costs and any impoundment costs. Any remaining money will be paid to you or the motor vehicle owner(s) unless a court decides otherwise.
+
+###### Notes to substitute only
+
+- (1) You can challenge the seizure of a motor vehicle within 7 days after the date on this notice on any of the following grounds:
+  - (a) at any time when the traffic offences specified in the attached Schedule were committed by the defendant,—
+    - (i) you did not own or have an interest in the motor vehicle; or
+    - (ii) the motor vehicle was stolen or converted; or
+    - (iii) the motor vehicle had been let on hire in accordance with a rental service licence under the Land Transport Act 1998; or
+  - (b) you took all reasonable steps to prevent the defendant from committing the traffic offence(s); or
+  - (c) you had not been served with a written caution that your motor vehicle(s) could be seized and sold to pay the defendant’s fines if the defendant defaulted in paying another fine for a traffic offence committed in your motor vehicle(s); or
+  - (d) you were a party to an encumbrance such as a hire purchase agreement relating to the motor vehicle and had no other relationship with the defendant.
+- (2) If your challenge is successful, the motor vehicle will be returned. The challenge form is available from the District Court.
+- (3) If a motor vehicle was seized from an impoundment yard, the impoundment costs will have to be paid. The motor vehicle will be released at the end of the impoundment period. If these costs are not paid by the date set by the court, the motor vehicle may be sold to recover these costs.
+
+###### Notes to towage provider
+
+You are authorised to tow a seized motor vehicle that appears not to be registered, warranted, or licensed under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
+
+###### Notes to auctioneer
+
+- (1) You are authorised to sell a seized motor vehicle that appears not to be registered, warranted, or licensed under the Land Transport Act 1998.
+- (2) You must advise—
+  - (a) potential purchasers that they will need to register and licence an unregistered motor vehicle before it can be driven on a public road and tell them the fees charged for reregistration and licensing; and
+  - (b) the purchaser that an unregistered motor vehicle must be towed. It must not be driven on a public road until it has been registered, warranted, and licensed under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
+- (3) If the court has deregistered a motor vehicle because it is unroadworthy, you must sell it only as parts or as scrap metal.
+
+###### Schedule of unpaid fines
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| **CR No** | **Offence date** | **Offence details** | **Fine imposed** | **Offencetype** |
+| \[*specify*\] | \[*specify*\] | \[*specify*\] | \[*specify*\] | \[*specify if offence is traffic offence committed in substitute's motor vehicle*\] |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 32BA: inserted, on 1 December 2009, by [regulation 4(5)](../2009/361-summary-proceedings-amendment-regulations-no-2-2009.md#DLM2543046) of the Summary Proceedings Amendment Regulations (No 2) 2009 (SR 2009/361).
+
+</details>
+
+<a id="DLM2600114"></a>
+
+### 32BB Warrant to recover motor vehicle from creditor
+
+[Section 100X](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2603851), Summary Proceedings Act 1957
+
+District Court:
+
+PPN:
+
+###### To every bailiff or constable
+
+- (1) On \[*date*\], the District Court at \[*place*\] released the following motor vehicle to \[*full name, address, telephone number(s)*\] (the creditor):
+
+  Make and model:
+
+  Year of first registration:
+
+  Registration number:
+
+- (2) The court ordered the creditor to sell the motor vehicle to recover money owed by \[*full name, address, and date of birth of defendant or substitute*\].
+- (3) As at the date of this warrant, the creditor had not sold the motor vehicle.
+- (4) Unless the motor vehicle has now been sold, I direct you to recover the motor vehicle from the creditor and to deliver it to the Registrar of the District Court at \[*place*\] or to a person or place specified by the Registrar.
+
+Date:
+
+Signature:
+
+(Registrar)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 32BB: inserted, on 1 December 2009, by [regulation 4(5)](../2009/361-summary-proceedings-amendment-regulations-no-2-2009.md#DLM2543046) of the Summary Proceedings Amendment Regulations (No 2) 2009 (SR 2009/361).
 
 </details>
 
@@ -2861,13 +3134,17 @@ Date of notification of principal regulations in *Gazette*: 20 March 1958.
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Regulations 1958. It incorporates all the amendments to the regulations as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Regulations 1958. It incorporates all the amendments to the regulations as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Summary Proceedings Amendment Regulations (No 2) 2009](../2009/361-summary-proceedings-amendment-regulations-no-2-2009.md#DLM2543039) (SR 2009/361)
 
 [Summary Proceedings Amendment Regulations 2009](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986100) (SR 2009/131)
 
