@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2009-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2009
+**Version as at:** 1 December 2009
 
 **Assent:** 17 October 2002
 
@@ -423,7 +423,7 @@ This Act binds the Crown.
 (3) Subsection (1) does not apply—
 
 - (a) if the Prime Minister has, under [section 11](#DLM152719), authorised the dealing with the property; or
-- (b) if the property concerned is the subject of a direction under [section 48](#DLM153316) and the dealing concerned forms part of the exercise by the Official Assignee of his or her powers under [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 (as modified and applied by [section 51(a)](#DLM153319)).
+- (b) if the property concerned is the subject of a direction under [section 48](#DLM153316) and the dealing concerned forms part of the exercise by the Official Assignee of his or her powers under [section 80](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451225) of the Criminal Proceeds (Recovery) Act 2009 (as modified and applied by [section 51(a)](#DLM153319)).
 
 (4) A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
 
@@ -438,6 +438,7 @@ SR 2001/26 [rr 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - Section 9 heading: amended, on 20 November 2007, by [section 8(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034435) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 9(1)(a): amended, on 20 November 2007, by [section 8(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034435) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 9(2): substituted, on 20 November 2007, by [section 8(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034435) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 9(3)(b): amended, on 1 December 2009, by [section 219](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451477) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 9(5): repealed, on 20 November 2007, by [section 8(4)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034435) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 9(6): amended, on 20 November 2007, by [section 8(5)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034435) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
@@ -1421,12 +1422,13 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 - (ab) [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
 - (b) [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md):
 - (c) [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
-- (d) [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md).
+- (d) [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242).
 
 <details><summary>Amendment history</summary>
 
 - Section 47C: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 47C(5)(ab): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 47C(5)(d): substituted, on 1 December 2009, by [section 220](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451478) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
 </details>
 
@@ -1584,11 +1586,12 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 - (a) on the entity ceasing to be subject to the designation under [section 22](#DLM152753); or
 - (ab) on the entity ceasing to be a United Nations listed terrorist entity; or
-- (b) on a forfeiture order being made under [section 55](#DLM153324) in relation to the property concerned, in which case [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 (as modified and applied by [section 57(c)](#DLM153326) of this Act) applies.
+- (b) on a forfeiture order being made under [section 55](#DLM153324) in relation to the property concerned, in which case [section 85](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451234) of the Criminal Proceeds (Recovery) Act 2009 (as modified and applied by [section 57(b)](#DLM153326) of this Act) applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 50(3)(ab): inserted, on 20 November 2007, by [section 28](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034459) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 50(3)(b): substituted, on 1 December 2009, by [section 221](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451479) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
 </details>
 
@@ -1596,15 +1599,22 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 #### 51 Further provisions on management of property subject to section 9
 
-The following sections of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) apply, with the following (and all other necessary) modifications, to property that is the subject of a direction under [section 48](#DLM153316), as if that direction were a restraining order and a direction under [section 42(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act:
+The following sections of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) apply, with the following (and any other necessary) modifications, to property that is the subject of a direction under [section 48](#DLM153316), as if the direction were a restraining order under that Act:
 
-- (a) [section 50](#DLM153318) (which relates to powers of the Official Assignee to preserve the property):
-- (b) [sections 57](#DLM153326) and [58](#DLM153327) (which relate to registration of directions, and make it an offence to dispose of or deal with the property in contravention of a direction, knowing that the direction has been made in respect of the property):
-- (c) [section 59](#DLM153329) (which relates to applications to the High Court for orders that certain dispositions or dealings be set aside, except that the applications must be made by the Attorney-General, not by the Solicitor-General):
-- (d) [section 61](#DLM153331) (which relates to the Official Assignee's liability for payment of rates, etc, on the property):
-- (e) [section 62](#DLM153334) (which relates to an indemnity for the Official Assignee, except that the indemnity must relate only to the exercise or performance, or purported exercise or performance, or omission to exercise or perform, functions, duties, and powers of the Official Assignee under this Act):
-- (f) [section 63](#DLM153337), except subsection (1)(b)(i) (which section relates to costs recoverable by the Official Assignee, and any regulations made under that Act for the purposes of that section apply, with all necessary modifications, accordingly):
-- (g) [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) and [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (which relate to the Official Assignee making and revoking delegations, except that the delegations must relate only to functions, duties, and powers of the Official Assignee under this Act).
+- (a) [section 27](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451144) (which relates to the registration of restraining orders):
+- (b) [section 32](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451154) (which relates to applications for orders that certain dispositions or dealings be set aside, except that the applications must be made by the Attorney-General):
+- (c) [section 80](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451225) (which relates to powers of the Official Assignee to preserve the value of property):
+- (d) [section 81](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451227) (which relates to the Official Assignee’s liability for payment of rates, etc, on the property):
+- (e) [section 87](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451238) (which relates to costs recoverable by the Official Assignee, and any regulations made under that Act for the purposes of that section apply, with any necessary modifications, accordingly):
+- (f) [sections 88 to 90](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451240) (which relate to the Official Assignee making and revoking delegations, except that the delegations must relate only to functions and powers of the Official Assignee under this Act):
+- (g) [section 150](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451361) (which makes it an offence to dispose of or deal with the property in contravention of a restraining order, knowing that the restraining order has been made in respect of the property):
+- (h) [section 157](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451372) (which relates to an indemnity for enforcement officers, except that the indemnity must relate only to the exercise or performance, or purported exercise or performance, or omission to exercise or perform, functions and powers of the Official Assignee under this Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 51: substituted, on 1 December 2009, by [section 222](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451480) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+
+</details>
 
 ### Relief for third parties if property is subject to section 9 or application for forfeiture, or is forfeited
 
@@ -1723,15 +1733,21 @@ The following sections of the [Proceeds of Crime Act 1991](https://github.com/jo
 
 #### 57 Further provisions relating to orders under section 55
 
-The following sections of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) apply, with the following (and all other necessary) modifications, to the making, effect, operation, and discharge of an order under [section 55](#DLM153324), as if the order were a forfeiture order under [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act:
+The following sections of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) and the [Sentencing Act 2002](9-sentencing-act-2002.md#DLM135341) apply, with the following (and all other necessary) modifications, to the making, effect, operation, and discharge of an order under [section 55](#DLM153324), as if the order were an instrument forfeiture order under [section 142N](9-sentencing-act-2002.md#DLM2601262) of the Sentencing Act 2002:
 
-- (a) [section 15(3)(a) and (4) to (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (which relate to the terms of the order and to any directions that are necessary and convenient for giving effect to it, including the issue of warrants authorising officers of court to enter and search any place or thing and to seize any document required to effect the transfer of the property):
-- (b) [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (which relates to the effect of the order, except that the reference in subsection (4)(b) to the Minister must be read as a reference to the Attorney-General, and references in subsections (5) and (6) to the making of a forfeiture order or the entering of a person's conviction must be read as references to the making of an order under [section 55](#DLM153324) and to the making of an order under [section 35(2)](#DLM152772)):
-- (c) [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (which relates to the Official Assignee discharging the order, except that—
-  - (i) the reference to a restraining order must be read as a reference to a direction under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
-  - (ii) the direction to discharge must be given by the Attorney-General, not by the Minister:
-  - (iii) in determining the relevant appeal period referred to in [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act, references in section 16(5) and (6) of that Act to the making of a forfeiture order or the entering of a person's conviction must be read as references to the making of an order under [section 55](#DLM153324) and to the making of an order under [section 35(2)](#DLM152772):
-  - (iv) the reference to [sections 17 to 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act must be read as a reference to [sections 52 to 61](#DLM153320) of this Act).
+- (a) [sections 70](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451210), [72](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451212), and [73](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451214) of the Criminal Proceeds (Recovery) Act 2009 (which relate to the effect of the order) except that—
+  - (i) the reference in section 73(2) to the Official Assignee must be read as a reference to the Attorney-General, and the property may be disposed of or otherwise dealt with in accordance with any direction of the Attorney-General; and
+  - (ii) references in section 73 to an instrument forfeiture order must be read as reference to an order under [section 35(2)](#DLM152772) or [section 55](#DLM153324) of this Act:
+- (b) [section 85](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451234) of the Criminal Proceeds (Recovery) Act 2009 (which relates to the Official Assignee discharging the order), except that the relevant appeal period in relation to the making of an order under [section 35(2)](#DLM152772) or [section 55](#DLM153324) of this Act means the period ending—
+  - (i) when the time for bringing an appeal against the decision of the court expires, if no such appeal has been brought; or
+  - (ii) if an appeal against the decision of the court has been brought, when the appeal is finally determined or withdrawn, whichever occurs first:
+- (c) [section 142N(3)(a), (4), and (5)](9-sentencing-act-2002.md#DLM2601262) of the Sentencing Act 2002 (which relate to the terms of the order and to any directions that are necessary and convenient for giving effect to it).
+
+<details><summary>Amendment history</summary>
+
+- Section 57: substituted, on 1 December 2009, by [section 223](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451482) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+
+</details>
 
 <a id="DLM153327"></a>
 
@@ -1984,9 +2000,15 @@ If a person is prosecuted for terrorist bombing or financing of terrorism, the A
 
 <a id="DLM153360"></a>
 
-#### 71 Proceeds of Crime Act 1991 not affected
+#### 71 Criminal Proceeds (Recovery) Act 2009 not affected
 
-Nothing in this Act affects the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md).
+Nothing in this Act affects the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242).
+
+<details><summary>Amendment history</summary>
+
+- Section 71: substituted, on 1 December 2009, by [section 224](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451484) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+
+</details>
 
 <a id="DLM153361"></a>
 
@@ -2070,11 +2092,23 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 ### Amendment to Proceeds of Crime Act 1991
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 December 2009, pursuant to [section 225](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451486) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+
+</details>
+
 <a id="DLM2456111"></a>
 
 #### 81 Amendment to Proceeds of Crime Act 1991
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)*.
+<details><summary>Amendment history</summary>
+
+- Section 81: repealed, on 1 December 2009, by [section 225](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451486) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM153382"></a>
 
@@ -4121,7 +4155,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Terrorism Suppression Act 2002. The reprint incorporates all the amendments to the Act as at 17 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Terrorism Suppression Act 2002. The reprint incorporates all the amendments to the Act as at 1 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -4163,6 +4197,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
+
+Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 219–225](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451477)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
