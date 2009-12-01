@@ -9,9 +9,9 @@ assent: "1986-04-30"
 
 # Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/6/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/6/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 December 2009
 
 **Assent:** 30 April 1986
 
@@ -1052,12 +1052,15 @@ Any person to whom section [30](#DLM91632) of this Act applies may use on any ro
 - (e) Provide that exemptions from the requirement in section [5(1A)(a)](#DLM91421), whether conferred by or under the regulations, have no effect while a vehicle is being used on a road:
 - (f) Provide for the renewal and revocation of exemptions referred to in subsection [(1)(a)](#DLM91647) that are granted by the Secretary.
 
+(3) The Governor-General may, by Order in Council, make regulations setting the number of demerit points to be recorded in respect of an offence under [section 17](#DLM91492) that concerns the driving of a motor vehicle.
+
 <details><summary>Amendment history</summary>
 
 - The original section 35A and the preceding heading were inserted, as from 5 November 1993, by section 19 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110). *See* regulation [2](../../../secondary-legislation/pco-drafted/1993/328-transport-vehicle-and-driver-registration-and-licensing-amendment-act.md#DLM182233) [Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order (No 2) 1993](../../../secondary-legislation/pco-drafted/1993/328-transport-vehicle-and-driver-registration-and-licensing-amendment-act.md#DLM182228) (SR 1993/328).
 - Paragraph (a) of the original section 35A was amended, as from 29 July 1995, by section [8](../1995/45-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1995.md#DLM368541) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1995 (1995 No 45) by inserting the words “any motor vehicles or”.
 - This section was substituted, as from 30 April 1997, by section [11](../1997/2-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1997.md#DLM407903) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).
 - Subsections (1)(b), (c), (d), and (i) were repealed, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
+- Section 35A(3): added, on 1 December 2009, by [section 39(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
 </details>
 
@@ -1573,12 +1576,16 @@ Section [58(1)](#DLM92157)
 
 ### 1 General
 
-This is an eprint of the Transport (Vehicle and Driver Registration and Licensing) Act 1986. It incorporates all the amendments to the Transport (Vehicle and Driver Registration and Licensing) Act 1986 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Transport (Vehicle and Driver Registration and Licensing) Act 1986. It incorporates all the amendments to the Act as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36): [section 39(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
