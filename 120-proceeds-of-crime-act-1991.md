@@ -9,9 +9,9 @@ assent: "1991-12-09"
 
 # Proceeds of Crime Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/120/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/120/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 December 2009
 
 **Assent:** 9 December 1991
 
@@ -20,6 +20,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Proceeds of Crime Act 1991: repealed, on 1 December 2009, by [section 171](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451400) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+
+</details>
 
 An Act—
 
@@ -2415,13 +2421,17 @@ Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1 to 
 
 ### 1 General
 
-This is an eprint of the Proceeds of Crime Act 1991. It incorporates all the amendments to the Proceeds of Crime Act 1991 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Proceeds of Crime Act 1991. It incorporates all the amendments to the Act as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [section 171](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451400)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
