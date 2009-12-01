@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 December 2009
 
 **Assent:** 4 August 1908
 
@@ -25,8 +25,8 @@ An Act to consolidate certain enactments of the Parliament of New Zealand relati
 
 <details><summary>Amendment history</summary>
 
-- The words “Parliament of New Zealand” were substituted for the words “General Assembly”, as from 1 January 1987, pursuant to section [29(2)](../1986/114-constitution-act-1986.md#DLM94263) Constitution Act 1986 (1986 No 114).
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Title: amended, on 1 January 1987, pursuant to [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263) of the Constitution Act 1986 (1986 No 114).
+- Title: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -40,18 +40,18 @@ An Act to consolidate certain enactments of the Parliament of New Zealand relati
 
 (3) Without affecting the specific saving provisions of this Act, it is hereby declared as follows:
 
-- (a) All Proclamations, Orders in Council, districts, offices, appointments, commissions, patents, scales of fees, rules, regulations, orders, registers, records, instruments, and generally all acts of authority which originated under any of the enactments mentioned in Schedule [1](#DLM147652) hereto or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated:
+- (a) All Proclamations, Orders in Council, districts, offices, appointments, commissions, patents, scales of fees, rules, regulations, orders, registers, records, instruments, and generally all acts of authority which originated under any of the enactments mentioned in [Schedule 1](#DLM147652) hereto or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated:
 - (b) All actions, matters, and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
 
 (4) This Act is divided into Parts, as follows:
 
-- Part 1 The High Court. (Sections [3 to 56](#DLM145540)).
-- Part 2 The Court of Appeal. (Sections [57 to 75](#DLM146928).)
-- Part 3 Rules and Provisions of Law in Judicial Matters Generally. (Sections [76 to 101](#DLM147356).)
+- Part 1 The High Court. ([Sections 3 to 56](#DLM145540)).
+- Part 2 The Court of Appeal. ([Sections 57 to 75](#DLM146928).)
+- Part 3 Rules and Provisions of Law in Judicial Matters Generally. ([Sections 76 to 101](#DLM147356).)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124) by substituting the words “High Court” for the words “Supreme Court”.
+- Section 1(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -63,30 +63,24 @@ In this Act, unless the context otherwise requires,
 
 **Chief High Court Judge**
 
-- (a) means the person holding that office under section [4A](#DLM145567); and
-- (b) includes a Judge of the High Court acting in place of the Chief High Court Judge under section [4A(5)](#DLM145567)
+- (a) means the person holding that office under [section 4A](#DLM145567); and
+- (b) includes a Judge of the High Court acting in place of the Chief High Court Judge under [section 4A(5)](#DLM145567)
 
-<details><summary>Amendment history</summary>
-
-- Chief High Court Judge: this definition was inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-
-</details>
-
-**Civil proceedings** means any proceedings in the Court, other than criminal proceedings
+**civil proceedings** means any proceedings in the Court, other than criminal proceedings
 
 **Court** means the High Court of New Zealand
 
-**Court of Appeal Rules** means rules which are made under section [51C](#DLM146607) of this Act and which regulate the practice and procedure of the Court of Appeal (including the practice and procedure on civil appeals from any Court or person to the Court of Appeal); and includes the Court of Appeal Rules 1955
+**Court of Appeal Rules** means rules which are made under [section 51C](#DLM146607) of this Act and which regulate the practice and procedure of the Court of Appeal (including the practice and procedure on civil appeals from any Court or person to the Court of Appeal); and includes the Court of Appeal Rules 1955
 
-**Defendant** means a person served or intended to be served with any application to the Court for the exercise of its civil or criminal jurisdiction
+**defendant** means a person served or intended to be served with any application to the Court for the exercise of its civil or criminal jurisdiction
 
-**Existing** means existing on the coming into operation of this Act
+**existing** means existing on the coming into operation of this Act
 
-**High Court Rules** means the rules from time to time set out in Schedule [2](#DLM147653) to this Act
+**High Court Rules** means the rules from time to time set out in [Schedule 2](#DLM147653) to this Act
 
-**Inferior Court** means any Court of judicature within New Zealand of inferior jurisdiction to the High Court
+**inferior Court** means any Court of judicature within New Zealand of inferior jurisdiction to the High Court
 
-**Interlocutory application**
+**interlocutory application**
 
 - (a) Means any application to the Court in any civil proceedings or criminal proceedings or intended civil proceedings or intended criminal proceedings for an order or a direction relating to a matter of procedure or, in the case of civil proceedings, for some relief ancillary to that claimed in a pleading; and
 - (b) Includes an application for a new trial; and
@@ -94,38 +88,23 @@ In this Act, unless the context otherwise requires,
 
 **Judge** means a Judge of the High Court
 
-**Judgment** includes decree
+**judgment** includes decree
 
 **Master** means a Master of the High Court
 
-<details><summary>Amendment history</summary>
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
-- Master: this definition was inserted, as from 6 November 1986, by section 2 Judicature Amendment Act 1986 (1986 No 93).
+**plaintiff** means a person who makes an application (other than an interlocutory application) to the Court for the exercise of its civil or criminal jurisdiction.
 
-</details>
-
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of medicine.
+**Supreme Court** means the Supreme Court of New Zealand established by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003.
 
 <details><summary>Amendment history</summary>
 
-- medical practitioner: this definition was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-
-</details>
-
-**Plaintiff** means a person who makes an application (other than an interlocutory application) to the Court for the exercise of its civil or criminal jurisdiction.
-
-**Supreme Court** means the Supreme Court of New Zealand established by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md).
-
-<details><summary>Amendment history</summary>
-
-- Supreme Court: this definition was inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-
-</details>
-
-<details><summary>Amendment history</summary>
-
-- District: this definition was repealed, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130).
-- Section 2 was substituted, as from 1 January 1986, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 2: substituted, on 1 January 1986, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 2 **Chief High Court Judge**: inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 2 **Master**: inserted, on 6 November 1986, by section 2 of the Judicature Amendment Act 1986 (1986 No 93).
+- Section 2 **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2 **Supreme Court**: inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -141,11 +120,11 @@ In this Act, unless the context otherwise requires,
 
 (1) There shall continue to be in and for New Zealand a Court of record, for the administration of justice throughout New Zealand, henceforth to be called the High Court of New Zealand.
 
-(2) The High Court is hereby declared to be the same Court as that established by this Act, and called, before the commencement of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the [Judicature Amendment Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md), the Supreme Court.
+(2) The High Court is hereby declared to be the same Court as that established by this Act, and called, before the commencement of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979, the Supreme Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 3 was substituted, as from 1 April 1980, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 3: substituted, on 1 April 1980, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -158,17 +137,17 @@ In this Act, unless the context otherwise requires,
 - (a) a Judge called the Chief Justice of New Zealand; and
 - (b) the other Judges, up to a maximum of 55, who are from time to time appointed.
 
-(1A) For the purposes of subsection [(1)(b)](#DLM145542),
+(1A) For the purposes of subsection (1)(b),
 
 - (a) a Judge who is acting on a full-time basis counts as 1:
 - (b) a Judge who is acting on a part-time basis counts as an appropriate fraction of 1:
 - (c) the aggregate number (for example, 54.5) must not exceed the maximum number of Judges that is for the time being permitted.
 
-(1B) Subsection [(1)](#DLM145542) is subject to subsections [(1C)](#DLM145542) and [(1D)](#DLM145542) and the other provisions of this Act
+(1B) Subsection (1) is subject to subsections (1C) and (1D) and the other provisions of this Act
 
 (1C) An additional Judge or additional Judges may be appointed whenever the Governor-General thinks it necessary because of the absence or anticipated absence of any of the Judges on leave preliminary to retirement.
 
-(1D) Every appointment made under subsection [(1C)](#DLM145542) must be a permanent appointment from the time when it is made, and must fill the vacancy next occurring in the office of Judge, not being a vacancy filled by an earlier appointment under subsection [(1C)](#DLM145542).
+(1D) Every appointment made under subsection (1C) must be a permanent appointment from the time when it is made, and must fill the vacancy next occurring in the office of Judge, not being a vacancy filled by an earlier appointment under subsection (1C).
 
 (2) The Judges of the High Court shall be appointed by the Governor-General in the name and on behalf of Her Majesty.
 
@@ -184,36 +163,24 @@ In this Act, unless the context otherwise requires,
 
 (3A) Permanent Judges have seniority over temporary Judges.
 
-(3B) Subsection [(3A)](#DLM145542) overrides subsection [(3)](#DLM145542).
+(3B) Subsection (3A) overrides subsection (3).
 
 (4) The jurisdiction of the High Court shall not be affected by any vacancy in the number of the Judges of that Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 4 was repealed, as from 1 February 1914, by section 2(6) Judicature Amendment Act 1913 (1913 No 41).
-- A new section 4 was inserted, as from 26 September 1957, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) Judicature Amendment Act 1957 (1957 No 9).
-- Subsection (1) was amended, as from 9 April 1959, by section 2(1) Judicature Amendment Act 1969 (1959 No 20) by substituting the expression “14” for the expression “13”.
-- Subsection (1) was amended, as from 24 March 1961, by section 2(1) Judicature Amendment Act 1961 (1961 No 11) by substituting the expression “15” for the expression “13”
-- Subsection (1) was amended, as from 23 October 1969, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/86-judicature-amendment-act-1969.md) Judicature Amendment Act 1969 (1969 No 86) by substituting the expression “16” for the expression “15”
-- Subsection (1) was amended, as from 20 October 1972, by section [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130) by substituting the expression “17” for the expression “16”
-- Subsection (1) was amended, as from 21 October 1974, by section 2(1) Judicature Amendment Act 1974 (1974 No 57) by substituting the expression “19” for the expression “17”
-- Subsection (1) was amended, as from 8 December 1976, by section 2(1) Judicature Amendment Act 1976 (1976 No 134) by substituting the expression “21” for the expression “19”
-- Subsection (1) was amended, as from 7 October 1977, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32) by substituting the expression “22” for the expression “21”
-- Subsection (1) was amended, as from 11 October 1978, by section 2(1) Judicature Amendment Act 1978 (1978 No 55) by substituting the expression “25” for the expression “22”
-- Subsection (1) was amended, as from 13 December 1979, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1979 (1979 No 124) by substituting the expression “26” for the expression “25”
-- Subsection (1) was amended, as from 16 December 1983, by section 2(1) Judicature Amendment Act 1983 (1983 No 103) by substituting the expression “27” for the expression “26”
-- Subsection (1) was amended, as from 11 June 1985, by section 2(1) Judicature Amendment Act 1985 (1985 No 88) by substituting the expression “29” for the expression “27”
-- Subsection (1) was amended, as from 6 November 1986, by section 3(1) Judicature Amendment Act 1986 (1986 No 93) by substituting the expression “31” for the expression “29”
-- Subsection (1) was amended, as from 16 December 1988, by section 2(1) Judicature Amendment Act (No 2) 1988 (1988 No 194) by substituting the expression “32” for the expression “31”
-- Subsection (1) was amended, as from 13 December 1995, by section 2(1) Judicature Amendment Act 1995 (1995 No 70) by substituting the expression “36” for the expression “32”
-- Subsection (1) was amended, as from 30 June 2002, by section [181(1)](../2002/9-sentencing-act-2002.md#DLM137258) Sentencing Act 2002 (2002 No 9) by substituting the expression “37” for the expression “36”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
-- Subsection (1) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the number “42” for the number “37”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (1) was substituted, as from 20 May 2004, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45).
-- Subsections (1A) to (D) were inserted, as from 20 May 2004, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45).
-- Subsection (2A) was inserted, as from 20 May 2004, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45).
-- Subsection (3) was substituted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsections (3A) and (3B) were inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- The words “High Court” and “Judges of the High Court” were substituted for the words “Supreme Court” and “Judges of the Supreme Court” respectively, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 4: substituted, on 26 September 1957, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
+- Section 4(1): substituted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 4(1A): inserted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 4(1B): inserted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 4(1C): inserted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 4(1D): inserted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 4(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 4(2A): inserted, on 20 May 2004, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 4(3): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 4(3A): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 4(3B): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 4(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -245,7 +212,7 @@ In this Act, unless the context otherwise requires,
 
 <details><summary>Amendment history</summary>
 
-- Sections 4A and 4B were inserted, as from 1 January 2004, by section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 4A: inserted, on 1 January 2004, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -259,7 +226,7 @@ The Chief High Court Judge may make all the arrangements that are necessary for 
 
 <details><summary>Amendment history</summary>
 
-- Sections 4A and 4B were inserted, as from 1 January 2004, by section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 4B: inserted, on 1 January 2004, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 4B(2): added, on 1 February 2009, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 
 </details>
@@ -270,26 +237,26 @@ The Chief High Court Judge may make all the arrangements that are necessary for 
 
 (1) A person acts as a Judge of the High Court on a full-time basis unless he or she is authorised by the Attorney-General to act on a part-time basis.
 
-(2) The Attorney-General may, in accordance with subsection [(4)](#DLM145571), authorise a Judge appointed under section [4](#DLM145542) or section [4A](#DLM145567) to act on a part-time basis for any specified period.
+(2) The Attorney-General may, in accordance with subsection (4), authorise a Judge appointed under [section 4](#DLM145542) or [section 4A](#DLM145567) to act on a part-time basis for any specified period.
 
-(3) To avoid doubt, an authorisation under subsection [(2)](#DLM145571) may take effect as from a Judge's appointment or at any other time, and may be made more than once in respect of the same Judge.
+(3) To avoid doubt, an authorisation under subsection (2) may take effect as from a Judge's appointment or at any other time, and may be made more than once in respect of the same Judge.
 
 (4) The Attorney-General may authorise a Judge to act on a part-time basis only
 
 - (a) on the request of the Judge; and
 - (b) with the concurrence of the Chief High Court Judge.
 
-(5) In considering whether to concur under subsection [(4)](#DLM145571), the Chief High Court Judge must have regard to the ability of the Court to discharge its obligations in an orderly and expeditious way.
+(5) In considering whether to concur under subsection (4), the Chief High Court Judge must have regard to the ability of the Court to discharge its obligations in an orderly and expeditious way.
 
 (6) A Judge who is authorised to act on a part-time basis must resume acting on a full-time basis at the end of the authorised part-time period.
 
-(7) The basis on which a Judge acts must not be altered during the term of the Judge's appointment without the Judge's consent, but consent under this subsection is not necessary if the alteration is required by subsection [(6)](#DLM145571).
+(7) The basis on which a Judge acts must not be altered during the term of the Judge's appointment without the Judge's consent, but consent under this subsection is not necessary if the alteration is required by subsection (6).
 
-(8) An authorisation may not be granted under subsection [(2)](#DLM145571) for any person appointed as a Judge of the Court of Appeal or Supreme Court.
+(8) An authorisation may not be granted under subsection (2) for any person appointed as a Judge of the Court of Appeal or Supreme Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 4C was inserted, as from 20 May 2004, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45).
+- Section 4C: inserted, on 20 May 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -299,8 +266,7 @@ The Chief High Court Judge may make all the arrangements that are necessary for 
 
 <details><summary>Amendment history</summary>
 
-- Section 5 was substituted, as from 1 January 1958, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) Judicature Amendment Act 1957 (1957 No 9).
-- Section 5 was repealed, as from 1 January 2004, by section [48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 5: repealed, on 1 January 2004, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -314,8 +280,7 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 <details><summary>Amendment history</summary>
 
-- Section 6 was amended, as from 1 January 1958, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) Judicature Amendment Act 1957 (1957 No 9), by substituting the word “practice” for the word “standing”.
-- Section 6 was substituted, as from 13 December 1979, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 6: substituted, on 13 December 1979, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -325,7 +290,7 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 <details><summary>Amendment history</summary>
 
-- Sections 7, 8, 9 and 10 were repealed, as from 1 January 1987, by section [27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114).
+- Section 7: repealed, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
 
 </details>
 
@@ -337,8 +302,7 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 <details><summary>Amendment history</summary>
 
-- Section 8 was amended, as from 1 January 1951, pursuant to section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3) by substituting the words “the House of Representatives” for the words “both Houses of the General Assembly”.
-- Sections 7, 8, 9 and 10 were repealed, as from 1 January 1987, by section [27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114).
+- Section 8: repealed, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
 
 </details>
 
@@ -350,7 +314,7 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 <details><summary>Amendment history</summary>
 
-- Sections 7, 8, 9 and 10 were repealed, as from 1 January 1987, by section [27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114).
+- Section 9: repealed, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
 
 </details>
 
@@ -366,21 +330,22 @@ No person shall be appointed a Judge unless he has held a practising certificate
 - (b) Such allowances as are from time to time determined by the Remuneration Authority; and
 - (c) Such additional allowances, being travelling allowances or other incidental or minor allowances, as may be determined from time to time by the Governor-General.
 
-(2) Subject to the [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636), any determination made under subsection [(1)](#DLM145586) of this section, and any provision of any such determination, may be made so as to come into force on a date to be specified in that behalf in the determination, being the date of the making of the determination or any other date, whether before or after the date of the making of the determination or the date of the commencement of this section.
+(2) Subject to the [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636), any determination made under subsection (1) of this section, and any provision of any such determination, may be made so as to come into force on a date to be specified in that behalf in the determination, being the date of the making of the determination or any other date, whether before or after the date of the making of the determination or the date of the commencement of this section.
 
 (3) Every such determination, and every provision of any such determination, in respect of which no date is specified as aforesaid shall come into force on the date of the making of the determination.
 
 (4) The salary and allowances payable for a period during which a Judge acts on a part-time basis must be calculated and paid as a pro-rata proportion of the salary and allowances for a full-time equivalent position.
 
-(5) For the purpose of section [24](../1986/114-constitution-act-1986.md#DLM94256) of the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the payment of salary and allowances on a pro-rata basis under subsection [(4)](#DLM145586) is not a reduction of salary.
+(5) For the purpose of [section 24](../1986/114-constitution-act-1986.md#DLM94256) of the Constitution Act 1986, the payment of salary and allowances on a pro-rata basis under subsection (4) is not a reduction of salary.
 
 <details><summary>Amendment history</summary>
 
-- Section 9A was inserted, as from 1 April 1985, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/136-judicature-amendment-act-no-3-1985.md) Judicature Amendment Act (No 3) 1985 (1985 No 136).
-- Section 9A was amended, as from 1 April 2003, by section [4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the words “Remuneration Authority” for the words “Higher Salaries Commission” in every place where they appear.
-- Subsection (1) was amended, as from 1 July 1989, by section [86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “public money” for the words “the Consolidated Account”.
-- Subsection (1) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “the other Judges of the Supreme Court, to the President of the Court of Appeal, to the other” for the words “the President of the Court of Appeal, to the”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsections (4) and (5) were inserted, as from 20 May 2004, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45).
+- Section 9A: inserted, on 1 April 1985, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/136-judicature-amendment-act-no-3-1985.md) of the Judicature Amendment Act (No 3) 1985 (1985 No 136).
+- Section 9A: amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 9A(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 9A(1): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
+- Section 9A(4): inserted, on 20 May 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 9A(5): inserted, on 20 May 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -390,7 +355,7 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 <details><summary>Amendment history</summary>
 
-- Sections 7, 8, 9 and 10 were repealed, as from 1 January 1987, by section [27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114).
+- Section 10: repealed, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
 
 </details>
 
@@ -400,7 +365,7 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 #### 11 Temporary Judges
 
-(1) Subject to section [11B](#DLM145705) of this Act, at any time during the illness or absence of any Judge, or for any other temporary purpose, the Governor-General may, in the name and on behalf of Her Majesty, appoint any person (including a former Judge) to be a Judge for such term, not exceeding 12 months, as the Governor-General may specify.
+(1) Subject to [section 11B](#DLM145705) of this Act, at any time during the illness or absence of any Judge, or for any other temporary purpose, the Governor-General may, in the name and on behalf of Her Majesty, appoint any person (including a former Judge) to be a Judge for such term, not exceeding 12 months, as the Governor-General may specify.
 
 (2) Any person appointed a Judge under this section may be re-appointed, but no Judge shall hold office under this section for more than 2 years in the aggregate.
 
@@ -408,12 +373,9 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 29 August 1923, by section 2(a) Judicature Amendment Act 1923 (1923 No 36), by substituting the words “as hereinafter provided” for the words “during His Excellency's pleasure”.
-- Subsections (2) and (3) were inserted, as from 29 August 1923, by section 2(b) Judicature Amendment Act 1923 (1923 No 36).
-- Subsection (4) was inserted, as from 29 September 1961, by section 6 Judicature Amendment Act 1961 (1961 No 11).
-- Section 11 was substituted, as from 14 October 1981, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) Judicature Amendment Act 1981 (1981 No 40).
-- Subsection (3) was amended, as from 1 April 1985, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/136-judicature-amendment-act-no-3-1985.md) Judicature Amendment Act (No 3) 1985 (1985 No 136) by inserting the words “or the President of the Court of Appeal or a Judge of the Court of Appeal”.
-- Subsection (3) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “the other Judges of the Supreme Court, the President of the Court of Appeal, the other Judges of the Court of Appeal, or the Chief High Court Judge” for the words “or the President of the Court of Appeal or a Judge of the Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 11: substituted, on 14 October 1981, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) of the Judicature Amendment Act 1981 (1981 No 40).
+- Section 11(3): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 11(3): amended, on 1 April 1985, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/136-judicature-amendment-act-no-3-1985.md) of the Judicature Amendment Act (No 3) 1985 (1985 No 136).
 
 </details>
 
@@ -421,7 +383,7 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 #### 11A Former Judges
 
-(1) Subject to section [11B](#DLM145705) of this Act, the Governor-General may, in the name and on behalf of Her Majesty, appoint any former Judge to be an acting Judge for such term not exceeding 2 years or, if the former Judge has attained the age of 72 years, not exceeding one year, as the Governor-General may specify.
+(1) Subject to [section 11B](#DLM145705) of this Act, the Governor-General may, in the name and on behalf of Her Majesty, appoint any former Judge to be an acting Judge for such term not exceeding 2 years or, if the former Judge has attained the age of 72 years, not exceeding one year, as the Governor-General may specify.
 
 (2) During the term of his appointment, the former Judge may act as a Judge during such period or periods only and in such place or places only as the Chief High Court Judge may determine.
 
@@ -431,9 +393,9 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 <details><summary>Amendment history</summary>
 
-- Sections 11A and 11B were inserted, as from 14 October 1981, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) Judicature Amendment Act 1981 (1981 No 40).
-- Subsection (2) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “High Court Judge” for the word “Justice”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (3) was amended, as from 1 April 1985, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/136-judicature-amendment-act-no-3-1985.md) Judicature Amendment Act (No 3) 1985 (1985 No 136) by inserting the words “or the President of the Court of Appeal or a Judge of the Court of Appeal”.
+- Section 11A: inserted, on 14 October 1981, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) of the Judicature Amendment Act 1981 (1981 No 40).
+- Section 11A(2): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 11A(3): amended, on 1 April 1985, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/136-judicature-amendment-act-no-3-1985.md) of the Judicature Amendment Act (No 3) 1985 (1985 No 136).
 
 </details>
 
@@ -441,12 +403,11 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 #### 11B Certificate by Chief Justice and Chief High Court Judge
 
-No appointment may be made under section [11](#DLM145594) or section [11A](#DLM145701) except on a certificate signed by the Chief Justice and the Chief High Court Judge to the effect that, in their opinion, it is necessary for the due conduct of the Court's business that one or more temporary Judges, or (as the case may require) for one or more acting Judges, to be appointed.
+No appointment may be made under [section 11](#DLM145594) or [section 11A](#DLM145701) except on a certificate signed by the Chief Justice and the Chief High Court Judge to the effect that, in their opinion, it is necessary for the due conduct of the Court's business that one or more temporary Judges, or (as the case may require) for one or more acting Judges, to be appointed.
 
 <details><summary>Amendment history</summary>
 
-- Sections 11A and 11B were inserted, as from 14 October 1981, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) Judicature Amendment Act 1981 (1981 No 40).
-- Section 11B was substituted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 11B: substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -456,7 +417,7 @@ No appointment may be made under section [11](#DLM145594) or section [11A](#DLM1
 
 <details><summary>Amendment history</summary>
 
-- Section 12 was repealed, as from 28 October 1955, by section 18(1) Superannuation Amendment Act 1955 (1955 No 107).
+- Section 12: repealed, on 28 October 1955, by section 18(1) of the Superannuation Amendment Act 1955 (1955 No 107).
 
 </details>
 
@@ -466,16 +427,12 @@ No appointment may be made under section [11](#DLM145594) or section [11A](#DLM1
 
 #### 13 Age of retirement
 
-Every Judge, other than a former Judge appointed under section [11](#DLM145594) or section [11A](#DLM145701) of this Act or a person who is deemed by section [58(10)](#DLM146949) of this Act to be a Judge, shall retire from office on attaining the age of 70 years.
+Every Judge, other than a former Judge appointed under [section 11](#DLM145594) or [section 11A](#DLM145701) of this Act or a person who is deemed by [section 58(10)](#DLM146949) of this Act to be a Judge, shall retire from office on attaining the age of 70 years.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 28 October 1955, by section 18(2) Superannuation Amendment Act 1955 (1955 No 107) by omitting “and on such retirement shall, if he has held office for any term as mentioned in section twelve hereof, be entitled to the superannuation allowance provided by that section”.
-- Subsection (1) was amended, as from 29 September 1961, by section 7 Judicature Amendment Act 1961 (1961 No 11) by inserting “(other than a Judge appointed under section 11 of this Act)”.
-- Subsection (1) was amended, as from 24 December 1980, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/88-judicature-amendment-act-1980.md) Judicature Amendment Act 1980 (1980 No 88) by substituting “68” for “seventy-two”.
-- Subsection (2) was repealed, as from 28 October 1955, by section 18(1) Superannuation Amendment Act 1955 (1955 No 107).
-- Section 13 was substituted, as from 14 October 1981, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) Judicature Amendment Act 1981 (1981 No 40). *See* section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) of that Act.
-- Section 13 was amended, as from 6 March 2007, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/3-judicature-amendment-act-2007.md) Judicature Amendment Act 2007 (2007 No 3) by substituting “70” for “68”.
+- Section 13: substituted, on 14 October 1981, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) of the Judicature Amendment Act 1981 (1981 No 40).
+- Section 13: amended, on 6 March 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/3-judicature-amendment-act-2007.md) of the Judicature Amendment Act 2007 (2007 No 3).
 
 </details>
 
@@ -487,13 +444,12 @@ If the Chief Justice or the President of the Court of Appeal resigns from office
 
 <details><summary>Amendment history</summary>
 
-- Section 14 was repealed, as from 28 October 1955, by section 18(1) Superannuation Amendment Act 1955 (1955 No 1).
-- A new section 14 was inserted, as from 25 October 1963, by section 3 Judicature Amendment Act 1963 (1963 No 133).
-- Section 14 was amended, as from 1 January 1981, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/88-judicature-amendment-act-1980.md) Judicature Amendment Act 1980 (1980 No 88) by substituting “68” for “seventy-two”.
-- Section 14 was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or her” after “his” wherever it appears.
-- Section 14 was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or she” after “he” wherever it appears.
-- Section 14 was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting “surviving wife, husband, civil union partner, or de facto partner” for “widow”.
-- Section 14 was amended, as from 6 March 2007, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/3-judicature-amendment-act-2007.md) Judicature Amendment Act 2007 (2007 No 3) by substituting “70” for “68” in each place it appears.
+- Section 14: substituted, on 25 October 1963, by section 3 of the Judicature Amendment Act 1963 (1963 No 133).
+- Section 14: amended, on 1 January 1981, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/88-judicature-amendment-act-1980.md) of the Judicature Amendment Act 1980 (1980 No 88).
+- Section 14: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 14: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 14: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 14: amended, on 6 March 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/3-judicature-amendment-act-2007.md) of the Judicature Amendment Act 2007 (2007 No 3).
 
 </details>
 
@@ -503,7 +459,7 @@ If the Chief Justice or the President of the Court of Appeal resigns from office
 
 <details><summary>Amendment history</summary>
 
-- Section 15 was repealed, as from 28 October 1955, by section 18(1) Superannuation Amendment Act 1955 (1955 No 107).
+- Section 15: repealed, on 28 October 1955, by section 18(1) of the Superannuation Amendment Act 1955 (1955 No 107).
 
 </details>
 
@@ -525,11 +481,11 @@ The Court shall continue to have all the jurisdiction which it had on the coming
 
 Where the Court has jurisdiction to entertain an application for an injunction or specific performance, it may award damages in addition to, or in substitution for, an injunction or specific performance.
 
-21 and 22 Vict, c 27The Chancery Amendment Act 1858 (UK); the Supreme Court Act 1981 s 50 (UK)
+21 and 22 Vict, c 27 The Chancery Amendment Act 1858 (UK); the Supreme Court Act 1981 s 50 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 16A was inserted, as from 1 January 1989, by section 2 Judicature Amendment Act 1988 (1988 No 117).
+- Section 16A: inserted, on 1 January 1989, by section 2 of the Judicature Amendment Act 1988 (1988 No 117).
 
 </details>
 
@@ -543,10 +499,9 @@ The Court shall also have within New Zealand all the jurisdiction and control ov
 
 <details><summary>Amendment history</summary>
 
-- Section 17 was amended, as from 1 January 1970, by section 36(1)(b) Guardianship Amendment Act 1968 (1968 No 63) by omitting the word “infants”.
-- Section 17 was amended, as from 1 January 1970, by section 36(1)(b) Guardianship Act 1968 (1968 No 63) by omitting the words “guardians and”.
-- The words “mentally defective persons” were substituted for the words “lunatics”, as from 1 March 1912, pursuant to section 134 Mental Health Act 1911 (1911 No 6). Those words were in turn substituted by the words “mentally disordered persons”, as from 1 April 1970, pursuant to section 129(4) Mental Health Act 1969 (1969 No 16).
-- The word “managers” was substituted for the word “committees”, as from 1 April 1970, pursuant to section 129(7) Mental Health Act 1969 (1969 No 16). *See* now section [117(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (1988 No 4).
+- Section 17: amended, on 1 April 1970, pursuant to section 129(4) of the Mental Health Act 1969 (1969 No 16).
+- Section 17: amended, on 1 April 1970, pursuant to section 129(7) of the Mental Health Act 1969 (1969 No 16).
+- Section 17: amended, on 1 January 1970, by section 36(1)(b) of the Guardianship Act 1968 (1968 No 63).
 
 </details>
 
@@ -556,7 +511,7 @@ The Court shall also have within New Zealand all the jurisdiction and control ov
 
 (1) In this section, **association** includes any partnership, company, or other body corporate, or unincorporated body of persons other than
 
-- (a) A company or an overseas company, as defined in section 2 of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
+- (a) A company or an overseas company, as defined in section 2 of the Companies Act 1993; or
 - (b) A company as defined in section 2 of the Companies Act 1955; or
 - (c) A body corporate that may be put into liquidation in accordance with the provisions of any Act under which it is constituted.
 
@@ -572,7 +527,7 @@ The Court shall also have within New Zealand all the jurisdiction and control ov
 
 <details><summary>Amendment history</summary>
 
-- Sections 17A to 17E were inserted, as from 1 July 1994, by section 2 Judicature Amendment Act 1993 (1993 No 117).
+- Section 17A: inserted, on 1 July 1994, by section 2 of the Judicature Amendment Act 1993 (1993 No 117).
 
 </details>
 
@@ -580,7 +535,7 @@ The Court shall also have within New Zealand all the jurisdiction and control ov
 
 #### 17B Application of Companies Act 1993
 
-Part [16](../1993/105-companies-act-1993.md#DLM321666) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (except sections [241(1) to (4)](../1993/105-companies-act-1993.md#DLM321678) and [268](../1993/105-companies-act-1993.md#DLM321932)) shall apply, with such modifications as may be necessary, in relation to the liquidation of an association and as if references to
+[Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 (except [sections 241(1) to (4)](../1993/105-companies-act-1993.md#DLM321678) and [268](../1993/105-companies-act-1993.md#DLM321932)) shall apply, with such modifications as may be necessary, in relation to the liquidation of an association and as if references to
 
 - (a) A company registered under that Act included a reference to an association:
 - (b) A director included references to any person occupying the position of director by whatever name called:
@@ -588,7 +543,7 @@ Part [16](../1993/105-companies-act-1993.md#DLM321666) of the [Companies Act 199
 
 <details><summary>Amendment history</summary>
 
-- Sections 17A to 17E were inserted, as from 1 July 1994, by section 2 Judicature Amendment Act 1993 (1993 No 117).
+- Section 17B: inserted, on 1 July 1994, by section 2 of the Judicature Amendment Act 1993 (1993 No 117).
 
 </details>
 
@@ -596,7 +551,7 @@ Part [16](../1993/105-companies-act-1993.md#DLM321666) of the [Companies Act 199
 
 #### 17C Meaning of **inability to pay debts**
 
-For the purposes of section [17A](#DLM145736) of this Act, an association is unable to pay its debts
+For the purposes of [section 17A](#DLM145736) of this Act, an association is unable to pay its debts
 
 - (a) If
   - (i) A creditor who is owed an amount exceeding $100 by the association has served on the association a demand for payment of that amount by leaving it at the principal office of the association in New Zealand, or delivering it to the secretary or a director or manager or principal officer of the association; and
@@ -610,7 +565,7 @@ For the purposes of section [17A](#DLM145736) of this Act, an association is una
 
 <details><summary>Amendment history</summary>
 
-- Sections 17A to 17E were inserted, as from 1 July 1994, by section 2 Judicature Amendment Act 1993 (1993 No 117).
+- Section 17C: inserted, on 1 July 1994, by section 2 of the Judicature Amendment Act 1993 (1993 No 117).
 
 </details>
 
@@ -628,7 +583,7 @@ to pay or contribute accordingly and every such person is liable to pay or contr
 
 <details><summary>Amendment history</summary>
 
-- Sections 17A to 17E were inserted, as from 1 July 1994, by section 2 Judicature Amendment Act 1993 (1993 No 117).
+- Section 17D: inserted, on 1 July 1994, by section 2 of the Judicature Amendment Act 1993 (1993 No 117).
 
 </details>
 
@@ -636,11 +591,11 @@ to pay or contribute accordingly and every such person is liable to pay or contr
 
 #### 17E Actions stayed on liquidation
 
-Where the Court appoints a liquidator of an association, no action or proceeding shall be commenced or continued against any person referred to in section [17D](#DLM145744) of this Act in respect of any debt of the association, except with the leave of the Court, and subject to such terms as the Court may impose.
+Where the Court appoints a liquidator of an association, no action or proceeding shall be commenced or continued against any person referred to in [section 17D](#DLM145744) of this Act in respect of any debt of the association, except with the leave of the Court, and subject to such terms as the Court may impose.
 
 <details><summary>Amendment history</summary>
 
-- Sections 17A to 17E were inserted, as from 1 July 1994, by section 2 Judicature Amendment Act 1993 (1993 No 117).
+- Section 17E: inserted, on 1 July 1994, by section 2 of the Judicature Amendment Act 1993 (1993 No 117).
 
 </details>
 
@@ -648,9 +603,7 @@ Where the Court appoints a liquidator of an association, no action or proceeding
 
 #### 18 No jurisdiction in cases of felonies or misdemeanours committed before 14 January 1840
 
-The Court shall not have jurisdiction to try any felony or misdemeanour committed before the 14th day of January 1840.
-
-1882 No 29 s 18
+*\[Spent\]*
 
 <a id="DLM145749"></a>
 
@@ -658,12 +611,12 @@ The Court shall not have jurisdiction to try any felony or misdemeanour committe
 
 (1) Each Judge or any 2 or more Judges may in any part of New Zealand exercise all the powers of the Court, except such powers as may by any statute be required to be exercised by the full Court or by any specified number of Judges.
 
-(2) Subsection [(1)](#DLM145749) of this section shall be read subject to the provisions of any enactment that provides for the appointment of persons other than Judges to sit with the Court or as members of the Court in respect of any specified proceedings or class of proceedings.
+(2) Subsection (1) of this section shall be read subject to the provisions of any enactment that provides for the appointment of persons other than Judges to sit with the Court or as members of the Court in respect of any specified proceedings or class of proceedings.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 15 August 1991, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991 (1991 No 60).
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 19(2) heading: amended, on 15 August 1991, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 19(2): inserted, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -675,12 +628,12 @@ The Court shall not have jurisdiction to try any felony or misdemeanour committe
 
 (2) If the debt or damages or the value of the chattels claimed in any civil proceedings to which this section applies exceeds $3,000, either party may have the civil proceedings tried before a Judge and a jury on giving notice to the Court and to the other party, within the time and in the manner prescribed by the High Court Rules, that he requires the civil proceedings to be tried before a jury.
 
-(3) Notwithstanding anything in subsection [(2)](#DLM145752) of this section, in any case where, after notice has been given pursuant to that subsection but before the trial has commenced, the debt or damages or the value of the chattels claimed is reduced to $3,000 or less, the civil proceedings shall be tried before a Judge without a jury.
+(3) Notwithstanding anything in subsection (2) of this section, in any case where, after notice has been given pursuant to that subsection but before the trial has commenced, the debt or damages or the value of the chattels claimed is reduced to $3,000 or less, the civil proceedings shall be tried before a Judge without a jury.
 
 (4) If, in any civil proceedings to which this section applies, the defendant sets up a counterclaim, then, unless pursuant to this section the civil proceedings and the counterclaim are both to be tried before a Judge without a jury, the following provisions shall apply:
 
 - (a) On the application of either party made with the consent in writing of the other party, both the civil proceedings and counterclaim shall be tried before a Judge without a jury, or before a Judge with a jury, whichever is specified in the application:
-- (b) If no such application is made, the civil proceedings and the counterclaim shall, subject to any direction of the Court or a Judge under section [19B](#DLM145760) of this Act, be tried in accordance with the foregoing provisions of this section:
+- (b) If no such application is made, the civil proceedings and the counterclaim shall, subject to any direction of the Court or a Judge under [section 19B](#DLM145760) of this Act, be tried in accordance with the foregoing provisions of this section:
 
   Provided that if the Court or a Judge orders that the civil proceedings and the counterclaim be tried together, they shall be tried before a Judge with a jury.
 
@@ -695,13 +648,15 @@ the Judge may, on the application of either party, order that the civil proceedi
 
 <details><summary>Amendment history</summary>
 
-- Sections 19A and 19B were inserted, as from 7 October 1977, by section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32).
-- Subsection (1) was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “civil proceedings” for the word “actions”.
-- Subsection (2) was amended, as from 1 April 1980, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124) by substituting the expression “$3,000” for the expression “$1,000”.
-- Subsection (2) was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “HIgh Court Rules” for the words “rules of the High Court”.
-- Subsection (2) was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “civil proceedings” for the word “action”.
-- Subsection (3) was amended, as from 1 April 1980, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124) by substituting the expression “$3,000” for the expression “$1,000”.
-- Subsections (3) to (6) were amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “civil proceedings” for the word “action”.
+- Section 19A: inserted, on 7 October 1977, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 19A(1): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 19A(2): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 19A(2): amended, on 1 April 1980, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 19A(3): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 19A(3): amended, on 1 April 1980, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 19A(4): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 19A(5): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 19A(6): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -709,15 +664,15 @@ the Judge may, on the application of either party, order that the civil proceedi
 
 #### 19B All other civil proceedings to be tried before Judge alone, unless Court otherwise orders
 
-(1) Except as provided in section [19A](#DLM145752) of this Act, civil proceedings shall be tried before a Judge alone.
+(1) Except as provided in [section 19A](#DLM145752) of this Act, civil proceedings shall be tried before a Judge alone.
 
-(2) Notwithstanding subsection [(1)](#DLM145760) of this section, if it appears to the Court at the trial, or to a Judge before the trial, that the civil proceedings or any issue therein can be tried more conveniently before a Judge with a jury the Court or Judge may order that the civil proceedings or issue be so tried.
+(2) Notwithstanding subsection (1) of this section, if it appears to the Court at the trial, or to a Judge before the trial, that the civil proceedings or any issue therein can be tried more conveniently before a Judge with a jury the Court or Judge may order that the civil proceedings or issue be so tried.
 
 <details><summary>Amendment history</summary>
 
-- Sections 19A and 19B were inserted, as from 7 October 1977, by section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32).
-- Subsection (1) was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “civil proceedings” for the words “every action”.
-- Subsection (2) was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “civil proceedings” for the word “action”.
+- Section 19B: inserted, on 7 October 1977, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 19B(1): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 19B(2): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -727,11 +682,11 @@ the Judge may, on the application of either party, order that the civil proceedi
 
 (1) Where, for the purpose of disposing of any civil proceedings or any criminal proceedings which are being tried by a Judge of the High Court with a jury, it is necessary to ascertain the law of any other country which is applicable to the facts of the case, any question as to the effect of the evidence given with respect to that law shall, instead of being submitted to the jury, be decided by the Judge alone.
 
-(2) This section has effect notwithstanding anything in section [19A](#DLM145752) or section [19B](#DLM145760) of this Act.
+(2) This section has effect notwithstanding anything in [section 19A](#DLM145752) or [section 19B](#DLM145760) of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 19C was inserted, as from 1 January 1986, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 19C: inserted, on 1 January 1986, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -741,7 +696,7 @@ the Judge may, on the application of either party, order that the civil proceedi
 
 <details><summary>Amendment history</summary>
 
-- Section 20 was repealed, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
+- Section 20: repealed, on 1 April 1973, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
 
 </details>
 
@@ -753,7 +708,7 @@ the Judge may, on the application of either party, order that the civil proceedi
 
 <details><summary>Amendment history</summary>
 
-- Section 21 was repealed, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
+- Section 21: repealed, on 1 April 1973, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
 
 </details>
 
@@ -765,7 +720,7 @@ the Judge may, on the application of either party, order that the civil proceedi
 
 <details><summary>Amendment history</summary>
 
-- Section 22 was repealed, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
+- Section 22: repealed, on 1 April 1973, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
 
 </details>
 
@@ -804,14 +759,12 @@ The Governor-General in Council may from time to time appoint special sittings o
 
 <details><summary>Amendment history</summary>
 
-- Section 23A was inserted, as from 16 October 1952, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/24-judicature-amendment-act-1952.md) Judicature Amendment Act 1952 (1952 No 24).
-- Subsection (1) was amended, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130) by omitting the words “in any district”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
-- Subsection (1A) was inserted, as from 20 October 1972, by section [19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130).
-- Subsection (1A) was repealed, as from 1 May 2002, by section [192(1)](../1999/126-personal-property-securities-act-1999.md#DLM47640) Personal Property Securities Act 1999 (1999 No 126). *See* Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115713) [Personal Properties Securities Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115708) (SR 2002/60).
-- Subsection (2) was amended, as from 20 October 1972, by section [19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130) by inserting the words “or revoke any direction given pursuant to subsection (1A) of this section”.
-- Subsection (2) was repealed, as from 1 May 2002, by section [192(1)](../1999/126-personal-property-securities-act-1999.md#DLM47640) Personal Property Securities Act 1999 (1999 No 126). *See* Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115713) [Personal Properties Securities Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115708) (SR 2002/60).
-- Subsection (3) was amended, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130) by omitting the words “in the same district”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
-- Subsection (3) was amended, as from 1 July 1995, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Minister of the Crown who is responsible for the Department for Courts” for the words “Minister of Justice”.
+- Section 23A: inserted, on 16 October 1952, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/24-judicature-amendment-act-1952.md) of the Judicature Amendment Act 1952 (1952 No 24).
+- Section 23A(1): amended, on 1 April 1973, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
+- Section 23A(1A): repealed, on 1 May 2002, by [section 192(1)](../1999/126-personal-property-securities-act-1999.md#DLM47640) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 23A(2): repealed, on 1 May 2002, by [section 192(1)](../1999/126-personal-property-securities-act-1999.md#DLM47640) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 23A(3): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 23A(3): amended, on 1 April 1973, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
 
 </details>
 
@@ -821,7 +774,7 @@ The Governor-General in Council may from time to time appoint special sittings o
 
 <details><summary>Amendment history</summary>
 
-- Section 24 was repealed, as from 27 November 1947, by section [28(7)](../1947/60-statutes-amendment-act-1947.md#DLM246285) Statutes Amendment Act 1947 (1947 No 60).
+- Section 24: repealed, on 27 November 1947, by [section 28(7)](../1947/60-statutes-amendment-act-1947.md#DLM246285) of the Statutes Amendment Act 1947 (1947 No 60).
 
 </details>
 
@@ -831,7 +784,7 @@ The Governor-General in Council may from time to time appoint special sittings o
 
 <details><summary>Amendment history</summary>
 
-- The heading “Commercial List” was inserted, as from 6 November 1986, by section 4 Judicature Amendment Act 1986 (1986 No 93).
+- Heading: inserted, on 6 November 1986, by section 4 of the Judicature Amendment Act 1986 (1986 No 93).
 
 </details>
 
@@ -843,18 +796,18 @@ The Governor-General in Council may from time to time appoint special sittings o
 
 (2) The first commercial list shall be established at the office of the High Court at Auckland for a period to be specified in the notice (which period shall not be less than 4 years).
 
-(3) The Governor-General may, on or before the expiration of the period specified under subsection [(2)](#DLM145786) of this section, either
+(3) The Governor-General may, on or before the expiration of the period specified under subsection (2) of this section, either
 
 - (a) Extend that period by notice in the *Gazette*; or
 - (b) Declare by notice in the *Gazette* that the commercial list at the office of the High Court at Auckland shall continue indefinitely.
 
-(4) Where the Governor-General exercises the power given by subsection [(3)(a)](#DLM145786) of this section, the Governor-General may, on or before the expiration of the extended period, declare by notice in the *Gazette* that the commercial list established at the office of the High Court at Auckland shall continue indefinitely.
+(4) Where the Governor-General exercises the power given by subsection (3)(a) of this section, the Governor-General may, on or before the expiration of the extended period, declare by notice in the *Gazette* that the commercial list established at the office of the High Court at Auckland shall continue indefinitely.
 
-(5) Where the commercial list established at the office of the High Court at Auckland ceases to be established upon the expiration of the period specified under subsection [(2)](#DLM145786) of this section or the extended period specified under subsection [(3)(a)](#DLM145786) of this section, the commercial list shall be deemed to continue for the purpose of completing any proceeding entered on the commercial list at the expiration of that period.
+(5) Where the commercial list established at the office of the High Court at Auckland ceases to be established upon the expiration of the period specified under subsection (2) of this section or the extended period specified under subsection (3)(a) of this section, the commercial list shall be deemed to continue for the purpose of completing any proceeding entered on the commercial list at the expiration of that period.
 
 <details><summary>Amendment history</summary>
 
-- Sections 24A to 24G were inserted, as from 6 November 1986, by section 4 Judicature Amendment Act 1986 (1986 No 93).
+- Section 24A: inserted, on 6 November 1986, by section 4 of the Judicature Amendment Act 1986 (1986 No 93).
 
 </details>
 
@@ -873,22 +826,22 @@ The Governor-General in Council may from time to time appoint special sittings o
   - (vi) Disputes arising out of intellectual property rights between parties engaged in commerce:
 - (b) Applications to the Court under the Arbitration Act 1908:
 - (c) Appeals against determinations of the Commerce Commission:
-- (d) Proceedings under any of the provisions of sections [80](../1986/5-commerce-act-1986.md#DLM89442), [81](../1986/5-commerce-act-1986.md#DLM89466), [82](../1986/5-commerce-act-1986.md#DLM89467), and [89](../1986/5-commerce-act-1986.md#DLM89495) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622):
-- (e) Cases stated by the Securities Commission and civil proceedings under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the Securities Markets Act 1988:
+- (d) Proceedings under any of the provisions of [sections 80](../1986/5-commerce-act-1986.md#DLM89442), [81](../1986/5-commerce-act-1986.md#DLM89466), [82](../1986/5-commerce-act-1986.md#DLM89467), and [89](../1986/5-commerce-act-1986.md#DLM89495) of the Commerce Act 1986:
+- (e) Cases stated by the Securities Commission and civil proceedings under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
 - (f) The following proceedings in relation to companies registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be:
   - (i) Applications for directions by liquidators and receivers:
-  - (ii) Defended applications under section 209ZG of the Companies Act 1955 or section [174](../1993/105-companies-act-1993.md#DLM320835) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+  - (ii) Defended applications under section 209ZG of the Companies Act 1955 or [section 174](../1993/105-companies-act-1993.md#DLM320835) of the Companies Act 1993:
   - (iii) Disputes relating to takeovers:
   - (iv) Disputes between shareholders or classes of shareholders of companies (other than companies registered under Part 8 of the Companies Act 1955 and companies registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and having not more than 25 shareholders):
-- (g) Proceedings of a commercial nature required or permitted to be entered on a commercial list by or under any Act or by or under the High Court Rules or any rules made under section [51C](#DLM146607) of this Act.
+- (g) Proceedings of a commercial nature required or permitted to be entered on a commercial list by or under any Act or by or under the High Court Rules or any rules made under [section 51C](#DLM146607) of this Act.
 
-(2) Where any appeal belonging to the class of appeals described in subsection [(1)(c)](#DLM145788) of this section is entered on a commercial list,
+(2) Where any appeal belonging to the class of appeals described in subsection (1)(c) of this section is entered on a commercial list,
 
-- (a) That appeal shall, notwithstanding section [75(2)](../1986/5-commerce-act-1986.md#DLM89417) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622), be heard and determined by the Court; and
-- (b) Any lay member appointed pursuant to section [77](../1986/5-commerce-act-1986.md#DLM89425) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) shall, for the purpose of the hearing and determination of that appeal by the Court, be deemed to be a lay member of the Court; and
-- (c) Section [77](../1986/5-commerce-act-1986.md#DLM89425) and sections [91 to 97](../1986/5-commerce-act-1986.md#DLM89498) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) shall, subject to section [24E](#DLM145799) of this Act, apply with all necessary modifications to that appeal.
+- (a) That appeal shall, notwithstanding [section 75(2)](../1986/5-commerce-act-1986.md#DLM89417) of the Commerce Act 1986, be heard and determined by the Court; and
+- (b) Any lay member appointed pursuant to [section 77](../1986/5-commerce-act-1986.md#DLM89425) of the Commerce Act 1986 shall, for the purpose of the hearing and determination of that appeal by the Court, be deemed to be a lay member of the Court; and
+- (c) [Section 77](../1986/5-commerce-act-1986.md#DLM89425) and [sections 91 to 97](../1986/5-commerce-act-1986.md#DLM89498) of the Commerce Act 1986 shall, subject to [section 24E](#DLM145799) of this Act, apply with all necessary modifications to that appeal.
 
-(3) Rules made under section [51C](#DLM146607) of this Act shall make provision for
+(3) Rules made under [section 51C](#DLM146607) of this Act shall make provision for
 
 - (a) The manner in which proceedings eligible for entry on a commercial list are to be entered on a commercial list:
 - (b) Orders for the removal of proceedings entered on a commercial list:
@@ -896,10 +849,10 @@ The Governor-General in Council may from time to time appoint special sittings o
 
 <details><summary>Amendment history</summary>
 
-- Sections 24A to 24G were inserted, as from 6 November 1986, by section 4 Judicature Amendment Act 1986 (1986 No 93).
+- Section 24B: inserted, on 6 November 1986, by section 4 of the Judicature Amendment Act 1986 (1986 No 93).
 - Section 24B(1)(e): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Subsection (1)(f) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Subsection (2) was substituted, as from 10 July 1987, by section 2 Judicature Amendment Act (No 2) 1987 (1987 No 147).
+- Section 24B(1)(f): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 24B(2): substituted, on 10 July 1987, by section 2 of the Judicature Amendment Act (No 2) 1987 (1987 No 147).
 
 </details>
 
@@ -907,13 +860,13 @@ The Governor-General in Council may from time to time appoint special sittings o
 
 #### 24C Commercial list Judges
 
-(1) A commercial list established under section [24A](#DLM145786) is supervised by a Judge nominated from time to time by the Chief Justice after consulting the Chief High Court Judge.
+(1) A commercial list established under [section 24A](#DLM145786) is supervised by a Judge nominated from time to time by the Chief Justice after consulting the Chief High Court Judge.
 
-(1A) The Chief High Court Judge can be nominated under subsection [(1)](#DLM145792).
+(1A) The Chief High Court Judge can be nominated under subsection (1).
 
-(2) After consulting the Chief High Court Judge, the Chief Justice may nominate one or more Judges to help the Judge nominated under subsection [(1)](#DLM145792) and to supervise the list when that Judge is absent from duty.
+(2) After consulting the Chief High Court Judge, the Chief Justice may nominate one or more Judges to help the Judge nominated under subsection (1) and to supervise the list when that Judge is absent from duty.
 
-(3) Every interlocutory application in any proceeding entered on a commercial list shall be determined by a Judge nominated under subsection [(1)](#DLM145792) or subsection [(2)](#DLM145792) of this section.
+(3) Every interlocutory application in any proceeding entered on a commercial list shall be determined by a Judge nominated under subsection (1) or subsection (2) of this section.
 
 (4) Where
 
@@ -921,14 +874,14 @@ The Governor-General in Council may from time to time appoint special sittings o
 - (b) The dispute could be determined in a proceeding eligible for entry on a commercial list; and
 - (c) No proceeding has been commenced in respect of the dispute,
 
-any party to the dispute may apply to a Judge nominated under subsection [(1)](#DLM145792) or subsection [(2)](#DLM145792) of this section for the determination of the questions involved in the dispute.
+any party to the dispute may apply to a Judge nominated under subsection (1) or subsection (2) of this section for the determination of the questions involved in the dispute.
 
 <details><summary>Amendment history</summary>
 
-- Sections 24A to 24G were inserted, as from 6 November 1986, by section 4 Judicature Amendment Act 1986 (1986 No 93).
-- Subsection (1) was substituted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (1A) was inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (2) was substituted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 24C: inserted, on 6 November 1986, by section 4 of the Judicature Amendment Act 1986 (1986 No 93).
+- Section 24C(1): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 24C(1A): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 24C(2): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -936,11 +889,11 @@ any party to the dispute may apply to a Judge nominated under subsection [(1)](#
 
 #### 24D Directions for speedy determination of real questions in proceedings on commercial list
 
-The Court may from time to time give such directions as the Court thinks fit (whether or not inconsistent with the High Court Rules or any rules made under section [51C](#DLM146607) of this Act) for the speedy and inexpensive determination of the real questions between the parties to proceedings entered on a commercial list.
+The Court may from time to time give such directions as the Court thinks fit (whether or not inconsistent with the High Court Rules or any rules made under [section 51C](#DLM146607) of this Act) for the speedy and inexpensive determination of the real questions between the parties to proceedings entered on a commercial list.
 
 <details><summary>Amendment history</summary>
 
-- Sections 24A to 24G were inserted, as from 6 November 1986, by section 4 Judicature Amendment Act 1986 (1986 No 93).
+- Section 24D: inserted, on 6 November 1986, by section 4 of the Judicature Amendment Act 1986 (1986 No 93).
 
 </details>
 
@@ -952,7 +905,7 @@ The parties to any proceedings entered on a commercial list may agree that the d
 
 <details><summary>Amendment history</summary>
 
-- Sections 24A to 24G were inserted, as from 6 November 1986, by section 4 Judicature Amendment Act 1986 (1986 No 93).
+- Section 24E: inserted, on 6 November 1986, by section 4 of the Judicature Amendment Act 1986 (1986 No 93).
 
 </details>
 
@@ -960,11 +913,11 @@ The parties to any proceedings entered on a commercial list may agree that the d
 
 #### 24F Proceedings not to be tried by jury
 
-Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding entered on a commercial list shall be tried before a jury.
+Notwithstanding anything in [section 19A](#DLM145752) of this Act, no proceeding entered on a commercial list shall be tried before a jury.
 
 <details><summary>Amendment history</summary>
 
-- Sections 24A to 24G were inserted, as from 6 November 1986, by section 4 Judicature Amendment Act 1986 (1986 No 93).
+- Section 24F: inserted, on 6 November 1986, by section 4 of the Judicature Amendment Act 1986 (1986 No 93).
 
 </details>
 
@@ -978,7 +931,7 @@ Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding
 
 <details><summary>Amendment history</summary>
 
-- Sections 24A to 24G were inserted, as from 6 November 1986, by section 4 Judicature Amendment Act 1986 (1986 No 93).
+- Section 24G: inserted, on 6 November 1986, by section 4 of the Judicature Amendment Act 1986 (1986 No 93).
 
 </details>
 
@@ -986,7 +939,7 @@ Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding
 
 <details><summary>Amendment history</summary>
 
-- The heading “Administrative Division of the Court” was substituted, as from 31 October 1968, by section 2 Judicature Amendment Act 1968 (1968 No 18).
+- Heading: substituted, on 31 October 1968, by section 2 of the Judicature Amendment Act 1968 (1968 No 18).
 
 </details>
 
@@ -996,10 +949,7 @@ Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding
 
 <details><summary>Amendment history</summary>
 
-- Sections 25 to 26B were substituted, as from 31 October 1968, by section 2 Judicature Amendment Act 1968 (1968 No 18).
-- Subsection (2) was amended, as from 1 January 1981, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/88-judicature-amendment-act-1980.md) Judicature Amendment Act 1980 (1980 No 88), by substituting the number “6” for the word “four”.
-- Subsection (2) was amended, as from 17 December 1985, by section 2(1) Judicature Amendment Act (No 4) 1985 (1985 No 180), by substituting the number “7” for the number “6”.
-- Sections 25 to 26B were repealed, as from 15 August 1991, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991, following the abolition of the Administrative Division of the High Court by section 3(1) of that Act. *See* also section [3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of that Act as to every reference to the Administrative Division of the High Court in any enactment or document executed before 15 August 1991 being read as a reference to the High Court.
+- Section 25: repealed, on 15 August 1991, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 
 </details>
 
@@ -1011,10 +961,7 @@ Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding
 
 <details><summary>Amendment history</summary>
 
-- Sections 25 to 26B were substituted, as from 31 October 1968, by section 2 Judicature Amendment Act 1968 (1968 No 18).
-- Subsection (1)(c) was amended, as from 1 January 1973, by section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130) by inserting the words “and such applications or classes of applications to the Court for review under Part 1 of the Judicature Amendment Act 1872,”.
-- Subsection (1)(c) was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the word “orders” for the word “writs”.
-- Sections 25 to 26B were repealed, as from 15 August 1991, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991, following the abolition of the Administrative Division of the High Court by section 3(1) of that Act. *See* also section [3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of that Act as to every reference to the Administrative Division of the High Court in any enactment or document executed before 15 August 1991 being read as a reference to the High Court.
+- Section 26: repealed, on 15 August 1991, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 
 </details>
 
@@ -1026,8 +973,7 @@ Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding
 
 <details><summary>Amendment history</summary>
 
-- Sections 25 to 26B were substituted, as from 31 October 1968, by section 2 Judicature Amendment Act 1968 (1968 No 18).
-- Sections 25 to 26B were repealed, as from 15 August 1991, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991, following the abolition of the Administrative Division of the High Court by section 3(1) of that Act. *See* also section [3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of that Act as to every reference to the Administrative Division of the High Court in any enactment or document executed before 15 August 1991 being read as a reference to the High Court.
+- Section 26A: repealed, on 15 August 1991, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 
 </details>
 
@@ -1039,8 +985,7 @@ Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding
 
 <details><summary>Amendment history</summary>
 
-- Sections 25 to 26B were substituted, as from 31 October 1968, by section 2 Judicature Amendment Act 1968 (1968 No 18).
-- Sections 25 to 26B were repealed, as from 15 August 1991, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991, following the abolition of the Administrative Division of the High Court by section 3(1) of that Act. *See* also section [3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of that Act as to every reference to the Administrative Division of the High Court in any enactment or document executed before 15 August 1991 being read as a reference to the High Court.
+- Section 26B: repealed, on 15 August 1991, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 
 </details>
 
@@ -1050,8 +995,8 @@ Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding
 
 <details><summary>Amendment history</summary>
 
-- The heading “Masters of the High Court” was inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- This heading was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judges” for the word “Masters”.
+- Heading: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
+- Heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1063,7 +1008,7 @@ Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding
 
 (2) The maximum number of Associate Judges is 6.
 
-(3) For the purposes of subsection [(2)](#DLM146026),
+(3) For the purposes of subsection (2),
 
 - (a) an Associate Judge who is acting on a full-time basis counts as 1:
 - (b) an Associate Judge who is acting on a part-time basis counts as an appropriate fraction of 1:
@@ -1073,18 +1018,16 @@ Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding
 
 (5) An Associate Judge must not undertake any other paid employment or hold any other office (whether paid or not) unless the Chief High Court Judge is satisfied that the employment or other office is compatible with judicial office.
 
-(6) An Associate Judge holds office until, in accordance with section [26E](#DLM146034), he or she retires or resigns or is removed from office.
+(6) An Associate Judge holds office until, in accordance with [section 26E](#DLM146034), he or she retires or resigns or is removed from office.
 
-(7) Subsection [(6)](#DLM146026) applies to
+(7) Subsection (6) applies to
 
 - (a) every Associate Judge appointed after the commencement of this section; and
-- (b) every person deemed by section [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the [Judicature Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) to have been appointed as an Associate Judge at the commencement of this section (despite any provision to the contrary in any enactment or warrant of appointment).
+- (b) every person deemed by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 to have been appointed as an Associate Judge at the commencement of this section (despite any provision to the contrary in any enactment or warrant of appointment).
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- Subsection (2) was amended, as from 15 August 1991, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991 (1991 No 60) by substituting the expression “6” for the expression “4”.
-- Sections 26C and 26D were substituted, as from 20 May 2004, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45).
+- Section 26C: substituted, on 20 May 2004, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1094,26 +1037,24 @@ Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding
 
 (1) A person acts as an Associate Judge on a full-time basis unless he or she is authorised by the Attorney-General to act on a part-time basis.
 
-(2) The Attorney-General may, in accordance with subsection [(4)](#DLM146030), authorise an Associate Judge appointed under section [26C](#DLM146026) to act on a part-time basis for a specified period.
+(2) The Attorney-General may, in accordance with subsection (4), authorise an Associate Judge appointed under [section 26C](#DLM146026) to act on a part-time basis for a specified period.
 
-(3) To avoid doubt, an authorisation under subsection [(2)](#DLM146030) may take effect as from an Associate Judge's appointment or at any other time, and may be made more than once in respect of the same Associate Judge.
+(3) To avoid doubt, an authorisation under subsection (2) may take effect as from an Associate Judge's appointment or at any other time, and may be made more than once in respect of the same Associate Judge.
 
 (4) The Attorney-General may authorise an Associate Judge to act on a part-time basis only
 
 - (a) on the request of the Associate Judge; and
 - (b) with the concurrence of the Chief High Court Judge.
 
-(5) In considering whether to concur under subsection [(4)](#DLM146030), the Chief High Court Judge must have regard to the ability of the Court to discharge its obligations in an orderly and expeditious way.
+(5) In considering whether to concur under subsection (4), the Chief High Court Judge must have regard to the ability of the Court to discharge its obligations in an orderly and expeditious way.
 
 (6) An Associate Judge who is authorised to act on a part-time basis must resume acting on a full-time basis at the end of the authorised part-time period.
 
-(7) The basis on which an Associate Judge acts must not be altered during the term of the Associate Judge's appointment without the Associate Judge's consent, but consent under this subsection is not necessary if the alteration is required by subsection [(6)](#DLM146030).
+(7) The basis on which an Associate Judge acts must not be altered during the term of the Associate Judge's appointment without the Associate Judge's consent, but consent under this subsection is not necessary if the alteration is required by subsection (6).
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- Subsection (2) was substituted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Sections 26C and 26D were substituted, as from 20 May 2004, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45).
+- Section 26D: substituted, on 20 May 2004, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1125,17 +1066,16 @@ Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding
 
 (2) An Associate Judge may resign the office of Associate Judge by notice in writing addressed to the Attorney-General.
 
-(3) Subject to section [26H](#DLM146059) of this Act, every Associate Judge shall retire from office on attaining the age of 70 years.
+(3) Subject to [section 26H](#DLM146059) of this Act, every Associate Judge shall retire from office on attaining the age of 70 years.
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- Subsection (1) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting “an Associate Judge” for “a Master”.
-- Subsection (2) was amended, as from 20 May 2004, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting “Attorney-General” for “Minister of Justice”.
-- Subsection (2) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting “An Associate Judge” for “A Master”.
-- Subsection (2) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting “office of Associate Judge” for “office of Master”.
-- Subsection (3) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting “every Associate Judge” for “every Master”.
-- Subsection (3) was amended, as from 6 March 2007, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/3-judicature-amendment-act-2007.md) Judicature Amendment Act 2007 (2007 No 3) by substituting “70” for “68”.
+- Section 26E: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
+- Section 26E(1): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26E(2): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26E(2): amended, on 20 May 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26E(3): amended, on 6 March 2007, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/3-judicature-amendment-act-2007.md) of the Judicature Amendment Act 2007 (2007 No 3).
+- Section 26E(3): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1143,33 +1083,35 @@ Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding
 
 #### 26F Salaries and allowances of Associate Judges
 
-(1) Subject to subsection [(5)](#DLM146042) of this section, there shall be paid to every Associate Judge, out of public money, without further appropriation than this section,
+(1) Subject to subsection (5) of this section, there shall be paid to every Associate Judge, out of public money, without further appropriation than this section,
 
 - (a) A salary at such rate as the Remuneration Authority from time to time determines; and
 - (b) Such allowances as are from time to time determined by the Remuneration Authority; and
 - (c) Such additional allowances, being travelling allowances or other incidental or minor allowances, as may be determined from time to time by the Governor-General.
 
-(2) Subject to subsection [(5)](#DLM146042) of this section, the salary of an Associate Judge shall not be diminished during the continuance of the Associate Judge's appointment.
+(2) Subject to subsection (5) of this section, the salary of an Associate Judge shall not be diminished during the continuance of the Associate Judge's appointment.
 
-(3) Subject to the [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636), any determination made under subsection [(1)](#DLM146042) of this section, and any provision of any such determination, may be made so as to come into force on a date to be specified in that behalf in the determination, being the date of the making of the determination or any other date, whether before or after the date of the making of the determination or the date of the commencement of this section.
+(3) Subject to the [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636), any determination made under subsection (1) of this section, and any provision of any such determination, may be made so as to come into force on a date to be specified in that behalf in the determination, being the date of the making of the determination or any other date, whether before or after the date of the making of the determination or the date of the commencement of this section.
 
 (4) Every such determination, and every provision of any such determination, in respect of which no date is specified as aforesaid shall come into force on the date of the making of the determination.
 
 (5) The salary and allowances payable for a period during which an Associate Judge acts on a part-time basis must be calculated and paid as a pro-rata proportion of the salary and allowances for a full-time equivalent position.
 
-(6) For the purpose of subsection [(2)](#DLM146042), the payment of salary and allowances on a pro-rata basis under subsection [(5)](#DLM146042) is not a diminution of salary.
+(6) For the purpose of subsection (2), the payment of salary and allowances on a pro-rata basis under subsection (5) is not a diminution of salary.
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- The heading to section 26F was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judges” for the word “Masters”.
-- Section 26F was amended, as from 1 April 2003, by section [4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the words “Remuneration Authority” for the words “Higher Salaries Commission” in every place where they appear.
-- Subsection (1) was amended, as from 1 July 1989, by section [86](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “public money” for the words “the Consolidated Account”.
-- Subsection (1) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “every Associate Judge” for the words “every Master”.
-- Subsection (2) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “an Associate Judge” for the words “a Master”.
-- Subsection (2) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “the Associate Judge's” for the words “the Master's”.
-- Subsection (5) was substituted, as from 20 May 2004, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45).
-- Subsection (6) was inserted, as from 20 May 2004, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45).
+- Section 26F: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
+- Section 26F heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26F(1): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26F(1): amended, on 1 July 1989, by [section 86](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
+- Section 26F(1)(a): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 26F(1)(b): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 26F(2): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26F(2): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26F(3): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 26F(5): substituted, on 20 May 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26F(6): inserted, on 20 May 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1177,16 +1119,14 @@ Notwithstanding anything in section [19A](#DLM145752) of this Act, no proceeding
 
 #### 26G Superannuation or retiring allowances of Associate Judges
 
-For the purpose of providing a superannuation fund or retiring allowance for persons appointed as Associate Judges, sums by way of subsidy or contribution may from time to time be paid under Part [5B](../1956/47-superannuation-act-1956.md#DLM447512) of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or to any registered superannuation scheme in accordance with a determination of the Remuneration Authority.
+For the purpose of providing a superannuation fund or retiring allowance for persons appointed as Associate Judges, sums by way of subsidy or contribution may from time to time be paid under [Part 5B](../1956/47-superannuation-act-1956.md#DLM447512) of the Government Superannuation Fund Act 1956 or to any registered superannuation scheme in accordance with a determination of the Remuneration Authority.
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- Subsections (2) to (4) were repealed, as from 25 December 1986, by section [21](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100522) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Section 26G was substituted, as from 4 June 1998, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52).
-- The heading to section 26G was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judges” for the word “Masters”.
-- Section 26G was amended, as from 1 April 2003, by section [4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the words “Remuneration Authority” for the words “Higher Salaries Commission”.
-- Section 26G was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judges” for the word “Masters”.
+- Section 26G: substituted, on 4 June 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 26G heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26G: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26G: amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -1198,11 +1138,11 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 
 (2) The period so specified shall not exceed 12 months; but any person appointed under this section may from time to time be reappointed.
 
-(3) No person shall be appointed as an Associate Judge under this section unless that person is eligible for appointment as an Associate Judge pursuant to section [26C](#DLM146026) of this Act, save that, subject to subsection [(4)](#DLM146059) of this section, a person otherwise qualified who has attained the age of 70 years (including an Associate Judge who has retired after attaining that age) may be appointed as an Associate Judge under this section.
+(3) No person shall be appointed as an Associate Judge under this section unless that person is eligible for appointment as an Associate Judge pursuant to [section 26C](#DLM146026) of this Act, save that, subject to subsection (4) of this section, a person otherwise qualified who has attained the age of 70 years (including an Associate Judge who has retired after attaining that age) may be appointed as an Associate Judge under this section.
 
 (4) No person shall be appointed or reappointed as an Associate Judge under this section who has attained the age of 72 years.
 
-(5) Subject to section [26F(5)](#DLM146042) of this Act, every person appointed as an Associate Judge under this section shall, during the term of that Associate Judge's appointment, be paid the salary and allowances payable by law to an Associate Judge.
+(5) Subject to [section 26F(5)](#DLM146042) of this Act, every person appointed as an Associate Judge under this section shall, during the term of that Associate Judge's appointment, be paid the salary and allowances payable by law to an Associate Judge.
 
 (6) No appointment may be made under this section otherwise than on a certificate signed by the Chief Justice to the effect that, in the opinion of the Chief Justice, it is necessary for the due conduct of the business of the Court that a temporary Associate Judge be appointed.
 
@@ -1210,16 +1150,17 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- The heading to section 26H was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting “Associate Judges” for “Masters”.
-- Section 26H was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting “an Associate Judge” for “a Master” wherever it appears.
-- Subsection (1) was substituted, as from 15 August 1991, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991 (1991 No 60).
-- Subsection (1) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting “former Associate Judge” for “former Master”.
-- Subsection (2) was amended, as from 20 May 2004, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting “12” for “3”.
-- Subsection (3) was amended, as from 6 March 2007, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/3-judicature-amendment-act-2007.md) Judicature Amendment Act 2007 (2007 No 3) by substituting “70” for “68”.
-- Subsection (5) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting “that Associate Judge's” for “that Master's”.
-- Subsection (6) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting “temporary Associate Judge” for “temporary Master”.
-- Subsection (7) was inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 26H: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
+- Section 26H heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26H(1): substituted, on 15 August 1991, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 26H(1): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26H(2): amended, on 20 May 2004, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26H(3): amended, on 6 March 2007, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/3-judicature-amendment-act-2007.md) of the Judicature Amendment Act 2007 (2007 No 3).
+- Section 26H(3): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26H(4): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26H(5): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45.
+- Section 26H(6): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26H(7): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -1231,7 +1172,7 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 
 - (a) Any application for summary judgment:
 - (b) Any application to stay or dismiss an application for the appointment of a liquidator under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be:
-- (c) Any proceedings under which relief is claimed solely under any of the provisions of sections [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) (which provisions relate to caveats):
+- (c) Any proceedings under which relief is claimed solely under any of the provisions of [sections 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (which provisions relate to caveats):
 - (d) The assessment of damages where liability has been determined, or the trial of proceedings in which only the amount of the debt or damages is disputed:
 - (e) The entry of any judgment by consent, or the making of any other order by consent:
 - (ea) the making of any order (other than an arrest order or an order relating to an arrest order) that may be made under rules of court against a judgment debtor who has been ordered to attend court for examination:
@@ -1240,24 +1181,24 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 
 (2) An Associate Judge shall have and may exercise all the jurisdiction and powers which are vested in the Court or a Judge by the following enactments:
 
-- (a) Article [11](../1996/99-arbitration-act-1996.md#DLM405731) of Schedule 1 to the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276):
+- (a) [Article 11](../1996/99-arbitration-act-1996.md#DLM405731) of Schedule 1 to the Arbitration Act 1996:
 - (b) Sections 205 to 207 of the Companies Act 1955, as applied to compromises and arrangements by section 35 of the Companies Amendment Act 1993:
 - (c) Sections 220 to 222, 226, 231(4), 233 to 237, 239, 240(1)(a), 246 to 249, 250 to 263, 265 to 267, 311A, 311B, 312, and 332 of the Companies Act 1955, as applied in relation to the winding up of a company by section 42(1) of the Companies Amendment Act 1993:
-- (d) Sections 139, 168, 209N to 209P, 209R to 209T, 209X to 209ZA, 209ZF, 211, 213, 216 to 218, 220, 231(2), 235(5), 240, 243, 258, 260, 264, 265, 268 to 270, 281, 288, and 467 of the Companies Act 1955, as continued in force by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) of the [Companies Act Repeal Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md):
+- (d) Sections 139, 168, 209N to 209P, 209R to 209T, 209X to 209ZA, 209ZF, 211, 213, 216 to 218, 220, 231(2), 235(5), 240, 243, 258, 260, 264, 265, 268 to 270, 281, 288, and 467 of the Companies Act 1955, as continued in force by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) of the Companies Act Repeal Act 1993:
 - (e) [Sections 123](../1993/105-companies-act-1993.md#DLM320623), [154](../1993/105-companies-act-1993.md#DLM320697), [165 to 168](../1993/105-companies-act-1993.md#DLM320825), [173](../1993/105-companies-act-1993.md#DLM320834), [179](../1993/105-companies-act-1993.md#DLM320842), [232 to 234](../1993/105-companies-act-1993.md#DLM321175), [236 to 238](../1993/105-companies-act-1993.md#DLM321187), [Part 15A](../1993/105-companies-act-1993.md#DLM321191), and [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993:
 - (f) Rules 39, 41, 71, 87 to 89, 91, 94, 95, 96, 111, 125(3), 136, 137, 141 to 143, 190, and 191 of the Companies (Winding Up) Rules 1956, as continued in force by section 42(7) of the Companies Amendment Act 1993:
-- (g) Section [42(2)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144948) of the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263):
-- (h) Section [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), Part [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), section [119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), and Part [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md):
-- (ha) the Insolvency Act 2006 (except [sections 150](../2006/55-insolvency-act-2006.md#DLM386480), [166(3)](../2006/55-insolvency-act-2006.md#DLM386907), [180](../2006/55-insolvency-act-2006.md#DLM386924), and [236(2)](../2006/55-insolvency-act-2006.md#DLM387217)):
-- (hb) any regulations or rules made under the Insolvency Act 2006:
+- (g) [Section 42(2)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144948) of the Corporations (Investigation and Management) Act 1989:
+- (h) [Section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), [section 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), and [Part 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Insolvency Act 1967:
+- (ha) the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) (except [sections 150](../2006/55-insolvency-act-2006.md#DLM386480), [166(3)](../2006/55-insolvency-act-2006.md#DLM386907), [180](../2006/55-insolvency-act-2006.md#DLM386924), and [236(2)](../2006/55-insolvency-act-2006.md#DLM387217)):
+- (hb) any regulations or rules made under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298):
 - (i) Rules 41 and 43 of the Insolvency Rules 1970:
 - (j) Any regulations relating to liquidations made under the Companies Act 1955 or under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
-- (k) sections [118](../1999/126-personal-property-securities-act-1999.md#DLM47113), [128](../1999/126-personal-property-securities-act-1999.md#DLM47125), [131](../1999/126-personal-property-securities-act-1999.md#DLM47128), [167](../1999/126-personal-property-securities-act-1999.md#DLM47195), [168](../1999/126-personal-property-securities-act-1999.md#DLM47197), [170](../1999/126-personal-property-securities-act-1999.md#DLM47603), [179](../1999/126-personal-property-securities-act-1999.md#DLM47624), [181](../1999/126-personal-property-securities-act-1999.md#DLM47626), [182](../1999/126-personal-property-securities-act-1999.md#DLM47627), and [186](../1999/126-personal-property-securities-act-1999.md#DLM47633) of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
+- (k) [sections 118](../1999/126-personal-property-securities-act-1999.md#DLM47113), [128](../1999/126-personal-property-securities-act-1999.md#DLM47125), [131](../1999/126-personal-property-securities-act-1999.md#DLM47128), [167](../1999/126-personal-property-securities-act-1999.md#DLM47195), [168](../1999/126-personal-property-securities-act-1999.md#DLM47197), [170](../1999/126-personal-property-securities-act-1999.md#DLM47603), [179](../1999/126-personal-property-securities-act-1999.md#DLM47624), [181](../1999/126-personal-property-securities-act-1999.md#DLM47626), [182](../1999/126-personal-property-securities-act-1999.md#DLM47627), and [186](../1999/126-personal-property-securities-act-1999.md#DLM47633) of the Personal Property Securities Act 1999.
 - (l) “the Model Law on Cross-Border Insolvency as set out in [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Insolvency (Cross-border) Act 2006.”
 
-(3) An Associate Judge shall have and may exercise all the jurisdiction and powers of the Court to deal with costs and other matters incidental to the matters over which an Associate Judge has jurisdiction pursuant to subsection [(1)](#DLM146070) or subsection [(2)](#DLM146070) of this section.
+(3) An Associate Judge shall have and may exercise all the jurisdiction and powers of the Court to deal with costs and other matters incidental to the matters over which an Associate Judge has jurisdiction pursuant to subsection (1) or subsection (2) of this section.
 
-(4) Rules made under section [51C](#DLM146607) of this Act or rules made under any other Act in the manner provided in that section may contain such provisions as may be necessary
+(4) Rules made under [section 51C](#DLM146607) of this Act or rules made under any other Act in the manner provided in that section may contain such provisions as may be necessary
 
 - (a) To enable the proper exercise by Associate Judges of the jurisdiction and powers conferred by this section; and
 - (b) To regulate the practice and procedure of the Court on appeals against the exercise by Associate Judges of the jurisdiction and powers so conferred.
@@ -1266,26 +1207,27 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- The heading to section 26I was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judge” for the word “Master”.
-- Section 26I was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “An Associate Judge” for the words “A Master” wherever they appear.
-- Section 26I was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “an Associate Judge” for the words “a Master” wherever they appear.
-- Subsection (1)(b) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Subsection (1)(c) was amended, as from 17 May 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/57-judicature-amendment-act-2005.md) Judicature Amendment Act 2005 (2005 No 57) by inserting the expression “145A,” after the expression “145,”.
+- Section 26I: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
+- Section 26I heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26I(1)(b): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 26I(1)(c): amended, on 17 May 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/57-judicature-amendment-act-2005.md) of the Judicature Amendment Act 2005 (2005 No 57).
 - Section 26I(1)(ea): inserted, on 1 February 2009, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 - Section 26I(1)(eb): inserted, on 1 February 2009, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
-- Subsection (2) was substituted, as from 1 July 1994, by section 2 Judicature Amendment Act 1994 (1994 No 42).
-- Subsection (2)(a) was substituted, as from 1 July 1997, by section [17](../1996/99-arbitration-act-1996.md#DLM405707) Arbitration Act 1996 (1996 No 99).
-- Subsection (2)(c) was amended, as from 8 May 1999, by section [2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) Judicature Amendment Act 1999 (1999 No 36) by inserting the expression “311A, 311B,”.
-- Subsection (2)(d) was amended, as from 8 May 1999, by sections [2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) and [(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) Judicature Amendment Act 1999 (1999 No 36) by inserting the expression “268 to 270,”, and by adding the words “, as continued in force by section 3 of the Companies Act Repeal Act 1993:”.
+- Section 26I(2): substituted, on 1 July 1994, by section 2 of the Judicature Amendment Act 1994 (1994 No 42).
+- Section 26I(2): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26I(2)(a): substituted, on 1 July 1997, by [section 17](../1996/99-arbitration-act-1996.md#DLM405707) of the Arbitration Act 1996 (1996 No 99).
+- Section 26I(2)(c): amended, on 8 May 1999, by [section 2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) of the Judicature Amendment Act 1999 (1999 No 36).
+- Section 26I(2)(d): amended, on 8 May 1999, by [section 2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) of the Judicature Amendment Act 1999 (1999 No 36).
+- Section 26I(2)(d): amended, on 8 May 1999, by [section (2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) of the Judicature Amendment Act 1999 (1999 No 36).
 - Section 26I(2)(e): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Subsection (2)(e) was amended, as from 8 May 1999, by section [2(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) Judicature Amendment Act 1999 (1999 No 36) by inserting the expression “294 to 296, 299,”.
 - Section 26I(2)(ha): inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 26I(2)(hb): inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Subsection (2)(k) was inserted, as from 15 December 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) Judicature Amendment Act (No 2) 2005 (2005 No 107).
+- Section 26I (2)(k): inserted, on 15 December 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
 - Section 26I(2)(l): added, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
-- Subsection (4)(a) and (b) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judges” for the word “Masters”.
-- Subsection (5) was repealed, as from 4 June 1998, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52).
+- Section 26I(3): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26I(4)(a): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26I(4)(b): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26I(5): repealed, on 4 June 1998, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 
 </details>
 
@@ -1293,16 +1235,16 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 
 #### 26IA Ancillary powers of Associate Judge
 
-(1) Subject to subsection [(2)](#DLM146085) of this section, an Associate Judge shall have, in all proceedings (including proceedings on an interlocutory application) properly before the Associate Judge, jurisdiction to make any order or to exercise any authority or jurisdiction that might be made or exercised by a Judge of the High Court.
+(1) Subject to subsection (2) of this section, an Associate Judge shall have, in all proceedings (including proceedings on an interlocutory application) properly before the Associate Judge, jurisdiction to make any order or to exercise any authority or jurisdiction that might be made or exercised by a Judge of the High Court.
 
-(2) Nothing in subsection [(1)](#DLM146085) of this section confers on an Associate Judge any jurisdiction or power of a kind described in subsection [(3)](#DLM146092) or subsection [(4)](#DLM146092) of section 26J of this Act.
+(2) Nothing in subsection (1) of this section confers on an Associate Judge any jurisdiction or power of a kind described in subsection (3) or subsection (4) of [section 26J](#DLM146092) of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 26IA was inserted, as from 1 July 1994, by section 3 Judicature Amendment Act 1994 (1994 No 42).
-- The heading to section 26IA was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judge” for the word “Master”.
-- Section 26IA was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “an Associate Judge” for the words “a Master” in both places where they appear.
-- Subsection (1) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “the Associate Judge” for the words “the Master”.
+- Section 26IA: inserted, on 1 July 1994, by section 3 of the Judicature Amendment Act 1994 (1994 No 42).
+- Section 26IA heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26IA(1): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26IA(2): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1312,22 +1254,22 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 
 (1) A Judge or Associate Judge may, by video link, preside at the hearing of any matter
 
-- (a) over which an Associate Judge has jurisdiction under section [26I](#DLM146070); and
-- (b) that is specified in rules made under section [51C](#DLM146607) for the purposes of this section.
+- (a) over which an Associate Judge has jurisdiction under [section 26I](#DLM146070); and
+- (b) that is specified in rules made under [section 51C](#DLM146607) for the purposes of this section.
 
-(2) A hearing conducted under the authority of subsection [(1)](#DLM146090)
+(2) A hearing conducted under the authority of subsection (1)
 
 - (a) has effect as if the Judge or Associate Judge were physically present:
 - (b) does not affect the privileges and immunities of the Judge or Associate Judge or of any witnesses, counsel, or parties appearing at the hearing.
 
-(3) Rules made under section [51C](#DLM146607) may
+(3) Rules made under [section 51C](#DLM146607) may
 
-- (a) specify a class or classes of matters in respect of which hearings authorised by subsection [(1)](#DLM146090) may be conducted:
-- (b) regulate the manner in which hearings authorised by subsection [(1)](#DLM146090) are conducted.
+- (a) specify a class or classes of matters in respect of which hearings authorised by subsection (1) may be conducted:
+- (b) regulate the manner in which hearings authorised by subsection (1) are conducted.
 
 <details><summary>Amendment history</summary>
 
-- Section 26IB was inserted, as from 1 September 2006, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) Judicature Amendment Act 2006 (2006 No 16). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/210-judicature-amendment-act-2006-commencement-order-no-2-2006.md) [Judicature Amendment Act 2006 Commencement Order (No 2) 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/210-judicature-amendment-act-2006-commencement-order-no-2-2006.md) (SR 2006/210).
+- Section 26IB: inserted, on 1 September 2006, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
 
 </details>
 
@@ -1335,14 +1277,14 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 
 #### 26J Power to make rules conferring specified jurisdiction and powers of Judge in Chambers on Associate Judges
 
-(1) Notwithstanding anything contained in any other provision of this Act or of any other Act but subject to the provisions of this section, rules made under section [51C](#DLM146607) of this Act or rules made under any other Act in the manner provided in that section may confer on Associate Judges, subject to such limitations and restrictions as may be specified in the rules, such of the jurisdiction and powers of a Judge sitting in Chambers, conferred by this Act or any other Act, as may be specified in the rules.
+(1) Notwithstanding anything contained in any other provision of this Act or of any other Act but subject to the provisions of this section, rules made under [section 51C](#DLM146607) of this Act or rules made under any other Act in the manner provided in that section may confer on Associate Judges, subject to such limitations and restrictions as may be specified in the rules, such of the jurisdiction and powers of a Judge sitting in Chambers, conferred by this Act or any other Act, as may be specified in the rules.
 
 (2) Any such rules may contain such other provisions as may be necessary
 
 - (a) To enable the proper exercise by Associate Judges of the jurisdiction and powers so conferred; and
-- (b) To regulate the practice and procedure of the Court on any application to the Court under section [26P(1)](#DLM146424) of this Act to review the exercise by an Associate Judge of the jurisdiction and powers so conferred.
+- (b) To regulate the practice and procedure of the Court on any application to the Court under [section 26P(1)](#DLM146424) of this Act to review the exercise by an Associate Judge of the jurisdiction and powers so conferred.
 
-(3) Nothing in subsection [(1)](#DLM146092) or subsection [(2)](#DLM146092) of this section authorises the making of any rule which confers on Associate Judges any jurisdiction or power in respect of any of the following matters:
+(3) Nothing in subsection (1) or subsection (2) of this section authorises the making of any rule which confers on Associate Judges any jurisdiction or power in respect of any of the following matters:
 
 - (a) Any criminal proceeding, other than an uncontested application for bail, or an application for the setting aside of a witness summons:
 - (b) Any application for a writ of *habeas corpus*:
@@ -1351,23 +1293,25 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 - (e) Any action *in rem* under or by virtue of the [Admiralty Act 1973](../1973/119-admiralty-act-1973.md#DLM411612):
 - (f) Any application to review, or any appeal against, the exercise, or the refusal to exercise, by any Registrar or Deputy Registrar, of any jurisdiction or power conferred on any Registrar or Deputy Registrar by or under this Act or any other Act.
 
-(4) Nothing in subsection [(1)](#DLM146092) or subsection [(2)](#DLM146092) of this section authorises the making of any rule which confers on Associate Judges any jurisdiction or power
+(4) Nothing in subsection (1) or subsection (2) of this section authorises the making of any rule which confers on Associate Judges any jurisdiction or power
 
 - (a) To grant an Anton Piller order, or an injunction (whether interlocutory or otherwise):
-- (b) To grant any relief on an application for review under section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md):
+- (b) To grant any relief on an application for review under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972:
 - (c) To grant any relief in any proceedings for a writ or order of or in the nature of mandamus, prohibition, or certiorari, or for a declaration or injunction:
 - (d) To grant any application to remove any person from public office:
 - (e) To try the right of any person to hold any public office.
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- The heading to section 26J was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judges” for the word “Masters”.
-- Section 26J was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “on Associate Judges” for the words “on Masters” wherever they occur.
-- Subsection (2)(a) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “by Associate Judges” for the words “by Masters”.
-- Subsection (2)(b) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “an Associate Judge” for the words “a Master”.
-- Subsection (3)(a) was amended, as from 1 February 2001, by section [128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) Legal Services Act 2000 (2000 No 42) by omitting the words “, an application for offenders legal aid,”.
-- Subsection (3)(d) was amended, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90) by substituting the words “Care of Children Act 2004” for the words “Guardianship Act 1968”.
+- Section 26J: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
+- Section 26J heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26J(1): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26J(2)(a): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26J(2)(b): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26J(3): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26J(3)(a): amended, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
+- Section 26J(3)(d): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 26J(4): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1375,13 +1319,13 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 
 #### 26K Power of Associate Judge to deal with witnesses and to punish for contempt
 
-Sections [56A](#DLM146664), [56B](#DLM146670), and [56C](#DLM146679) of this Act shall apply in respect of any proceedings before an Associate Judge, and an Associate Judge shall have and may exercise all the jurisdiction and powers which, pursuant to those sections, are vested in the Court or a Judge.
+[Sections 56A](#DLM146664), [56B](#DLM146670), and [56C](#DLM146679) of this Act shall apply in respect of any proceedings before an Associate Judge, and an Associate Judge shall have and may exercise all the jurisdiction and powers which, pursuant to those sections, are vested in the Court or a Judge.
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- The heading to section 26K was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judge” for the word “Master”.
-- Section 26K was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “an Associate Judge” for the words “a Master” in both places where they appear.
+- Section 26K: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
+- Section 26K heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26K: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1389,13 +1333,13 @@ Sections [56A](#DLM146664), [56B](#DLM146670), and [56C](#DLM146679) of this Act
 
 #### 26L Associate Judge to have no power to make order for committal, attachment, or arrest
 
-Except as provided by section [26K](#DLM146400) of this Act, an Associate Judge shall have no jurisdiction or power to make an order for the committal, attachment, or arrest of any person.
+Except as provided by [section 26K](#DLM146400) of this Act, an Associate Judge shall have no jurisdiction or power to make an order for the committal, attachment, or arrest of any person.
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- The heading to section 26L was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judge” for the word “Master”.
-- Section 26L was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “an Associate Judge” for the words “a Master”.
+- Section 26L: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
+- Section 26L heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26L: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1407,10 +1351,9 @@ An Associate Judge may act as a referee under the High Court Rules in respect of
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- Section 26M was substituted, as from 1 July 1997, by section [17](../1996/99-arbitration-act-1996.md#DLM405707) Arbitration Act 1996 (1996 No 99).
-- The heading to section 26M was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judge” for the word “Master”.
-- Section 26M was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “An Associate Judge” for the words “A Master”.
+- Section 26M: substituted, on 1 July 1997, by [section 17](../1996/99-arbitration-act-1996.md#DLM405707) of the Arbitration Act 1996 (1996 No 99).
+- Section 26M heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26M: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1422,18 +1365,18 @@ An Associate Judge may act as a referee under the High Court Rules in respect of
 
 (2) Where any proceedings are to be dealt with or are being dealt with by an Associate Judge, a Judge may, at any time before the conclusion of those proceedings, on application made on notice by any party to the proceedings, order that the proceedings or any part thereof be transferred to a Judge if that Judge is satisfied that it is desirable that the proceedings or that part thereof be dealt with by a Judge.
 
-(3) Upon the reference of any proceedings, or any matter arising therein, to a Judge under subsection [(1)](#DLM146413) of this section, or the transfer of any proceedings or any part thereof to a Judge under subsection [(2)](#DLM146413) of this section, the Judge may
+(3) Upon the reference of any proceedings, or any matter arising therein, to a Judge under subsection (1) of this section, or the transfer of any proceedings or any part thereof to a Judge under subsection (2) of this section, the Judge may
 
 - (a) Dispose of the proceedings; or
 - (b) Refer the proceedings or the matter back to the Associate Judge with such directions as the Judge thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- The heading to section 26N was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judge” for the word “Master”.
-- Section 26N was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “an Associate Judge” for the words “a Master” wherever they appear.
-- Subsection (1) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “the Associate Judge's” for the words “the Master's”.
-- Subsections (1) and (3)(b) were amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “the Associate Judge” for the words “the Master”.
+- Section 26N: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
+- Section 26N heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26N(1): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26N(2): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26N(3)(b): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1445,10 +1388,9 @@ An Associate Judge shall have power to order the adjournment of any proceedings,
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- The heading to section 26O was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judge” for the word “Master”.
-- Section 26O was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “An Associate Judge” for the words “A Master”.
-- Section 26O was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “an Associate Judge” for the words “a Master”.
+- Section 26O: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
+- Section 26O heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26O: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1461,28 +1403,27 @@ An Associate Judge shall have power to order the adjournment of any proceedings,
 - (a) Must review the order or decision in accordance with the High Court Rules; and
 - (b) May make such order as may be just.
 
-(1AA) The determination of the High Court on a review under subsection [(1)](#DLM146424) is final, unless the High Court gives leave (or the High Court refuses leave, but the Court of Appeal gives special leave) to appeal from it to the Court of Appeal.
+(1AA) The determination of the High Court on a review under subsection (1) is final, unless the High Court gives leave (or the High Court refuses leave, but the Court of Appeal gives special leave) to appeal from it to the Court of Appeal.
 
-(1A) Rules under section [51C](#DLM146607) may
+(1A) Rules under [section 51C](#DLM146607) may
 
-- (a) specify the nature and extent of reviews or classes of review under subsection [(1)](#DLM146424):
-- (b) regulate the procedure for hearing applications or classes of application under subsection [(1)](#DLM146424):
-- (c) regulate the procedure for hearing applications or classes of application for leave under subsection [(1AA)](#DLM146424).
+- (a) specify the nature and extent of reviews or classes of review under subsection (1):
+- (b) regulate the procedure for hearing applications or classes of application under subsection (1):
+- (c) regulate the procedure for hearing applications or classes of application for leave under subsection (1AA).
 
 (2) Any party to any proceedings may appeal to the Court of Appeal against any order or decision of an Associate Judge in those proceedings (other than an order or decision made in Chambers).
 
-(3) Section [66](#DLM147320) of this Act shall apply to any appeal under subsection [(2)](#DLM146424) of this section.
+(3) [Section 66](#DLM147320) of this Act shall apply to any appeal under subsection (2) of this section.
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- The heading to section 26P was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judges” for the word “Masters”.
-- Subsection (1) was substituted, as from 1 January 2000, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/431-judicature-amendment-act-1998-commencement-order-1999.md) [Judicature Amendment Act 1998 Commencement Order 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/431-judicature-amendment-act-1998-commencement-order-1999.md) (SR 1999/431).
-- Subsection (1) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “an Associate Judge” for the words “a Master”.
-- Subsection (1A) was inserted, as from 1 January 2000, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/431-judicature-amendment-act-1998-commencement-order-1999.md) [Judicature Amendment Act 1998 Commencement Order 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/431-judicature-amendment-act-1998-commencement-order-1999.md) (SR 1999/431).
-- Subsection (1AA) was inserted, as from 19 December 2002, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/68-judicature-amendment-act-2002.md) Judicature Amendment Act 2002 (2002 No 68).
-- Subsection (1A) was substituted, as from 19 December 2002, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/68-judicature-amendment-act-2002.md) Judicature Amendment Act 2002 (2002 No 68).
-- Subsection (2) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “an Associate Judge” for the words “a Master”.
+- Section 26P: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
+- Section 26P heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26P(1): substituted, on 1 January 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 26P(1): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26P(1A): substituted, on 19 December 2002, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/68-judicature-amendment-act-2002.md) of the Judicature Amendment Act 2002 (2002 No 68).
+- Section 26P(1AA): inserted, on 19 December 2002, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/68-judicature-amendment-act-2002.md) of the Judicature Amendment Act 2002 (2002 No 68).
+- Section 26P(2): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1494,8 +1435,7 @@ Every Associate Judge has the same immunities as a Judge of the High Court.
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- Section 26Q was substituted, as from 20 May 2004, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45).
+- Section 26Q: substituted, on 20 May 2004, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1503,12 +1443,12 @@ Every Associate Judge has the same immunities as a Judge of the High Court.
 
 #### 26R Jurisdiction of Judge not affected
 
-Nothing in this Act or in any rules made under section [51C](#DLM146607) of this Act or in any rules made under any other Act in the manner provided in that section shall prevent the exercise by any Judge of any jurisdiction or power conferred on an Associate Judge by this Act or by any such rules.
+Nothing in this Act or in any rules made under [section 51C](#DLM146607) of this Act or in any rules made under any other Act in the manner provided in that section shall prevent the exercise by any Judge of any jurisdiction or power conferred on an Associate Judge by this Act or by any such rules.
 
 <details><summary>Amendment history</summary>
 
-- Sections 26C to 26R were inserted, as from 6 November 1986, by section 5 Judicature Amendment Act 1986 (1986 No 93).
-- Section 26R was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “an Associate Judge” for the words “a Master”.
+- Section 26R: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
+- Section 26R: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1524,7 +1464,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 <details><summary>Amendment history</summary>
 
-- Section 27 was substituted, as from 22 May 1997, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md) Judicature Amendment Act 1997 (1997 No 10). *See* sections [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md) of that Act for the validations and savings provisions.
+- Section 27: substituted, on 22 May 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md) of the Judicature Amendment Act 1997 (1997 No 10).
 
 </details>
 
@@ -1538,13 +1478,14 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 (2) Each Deputy Registrar has the same powers and privileges, performs the same duties, and is subject to the same provisions and penalties under this Act and under any other Act as if he or she were the Registrar for the time being, whether or not those powers, privileges, duties, provisions, or penalties are conferred, imposed, or enacted under this Act or that other Act.
 
-(3) Subsection [(2)](#DLM146443) is subject to any provision to the contrary in any other enactment.
+(3) Subsection (2) is subject to any provision to the contrary in any other enactment.
 
 1882 No 29 s 36
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (3) were inserted, as from 15 December 2005, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) Judicature Amendment Act (No 2) 2005 (2005 No 107).
+- Section 28(2): inserted, on 15 December 2005, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
+- Section 28(3): inserted, on 15 December 2005, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
 
 </details>
 
@@ -1562,9 +1503,9 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 <details><summary>Amendment history</summary>
 
-- Section 29 was substituted, and sections 30 and 31 were repealed, as from 1 April 1973, by section [20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
-- The words “High Court” in subsection (1) were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- The reference to the State Sector Act 1988 in subsection (2) was substituted, as from 1 April 1988, for a reference to the State Services Act 1962 pursuant to section [90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
+- Section 29: substituted, on 1 April 1973, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
+- Section 29(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 29(2): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
 
@@ -1574,7 +1515,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 <details><summary>Amendment history</summary>
 
-- Section 29 was substituted, and sections 30 and 31 were repealed, as from 1 April 1973, by section [20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
+- Section 30: repealed, on 1 April 1973, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
 
 </details>
 
@@ -1586,7 +1527,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 <details><summary>Amendment history</summary>
 
-- Section 29 was substituted, and sections 30 and 31 were repealed, as from 1 April 1973, by section [20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
+- Section 31: repealed, on 1 April 1973, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
 
 </details>
 
@@ -1610,7 +1551,7 @@ In addition to his powers and privileges, duties and responsibilities, as a mini
 
 <details><summary>Amendment history</summary>
 
-- Section 33 was amended, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130) by omitting the words “within his district”. *See* clause 2 Judicature Amendment Act Commencement Order 1973 (SR 1973/36).
+- Section 33: amended, on 1 April 1973, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
 
 </details>
 
@@ -1632,7 +1573,7 @@ Where any process issues which the Sheriff ought not by law to execute, the High
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 35: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -1652,7 +1593,7 @@ Where any Sheriff, Sheriff's officer, bailiff, or other person employed under th
 
 <details><summary>Amendment history</summary>
 
-- Sections 37 to 39 were repealed, as from 11 October 1978, by section 4(1) Judicature Amendment Act 1978 (1978 No 55).
+- Section 37: repealed, on 11 October 1978, by section 4(1) of the Judicature Amendment Act 1978 (1978 No 55).
 
 </details>
 
@@ -1664,7 +1605,7 @@ Where any Sheriff, Sheriff's officer, bailiff, or other person employed under th
 
 <details><summary>Amendment history</summary>
 
-- Sections 37 to 39 were repealed, as from 11 October 1978, by section 4(1) Judicature Amendment Act 1978 (1978 No 55).
+- Section 38: repealed, on 11 October 1978, by section 4(1) of the Judicature Amendment Act 1978 (1978 No 55).
 
 </details>
 
@@ -1676,7 +1617,7 @@ Where any Sheriff, Sheriff's officer, bailiff, or other person employed under th
 
 <details><summary>Amendment history</summary>
 
-- Sections 37 to 39 were repealed, as from 11 October 1978, by section 4(1) Judicature Amendment Act 1978 (1978 No 55).
+- Section 39: repealed, on 11 October 1978, by section 4(1) of the Judicature Amendment Act 1978 (1978 No 55).
 
 </details>
 
@@ -1688,7 +1629,7 @@ Where any Sheriff, Sheriff's officer, bailiff, or other person employed under th
 
 <details><summary>Amendment history</summary>
 
-- Sections 40 and 41 were repealed, as from 1 January 1969, by section 3(4) Judicature Amendment Act (No 2) 1968 (1968 No 59).
+- Section 40: repealed, on 1 January 1969, by section 3(4) of the Judicature Amendment Act (No 2) 1968 (1968 No 59).
 
 </details>
 
@@ -1700,7 +1641,7 @@ Where any Sheriff, Sheriff's officer, bailiff, or other person employed under th
 
 <details><summary>Amendment history</summary>
 
-- Sections 40 and 41 were repealed, as from 1 January 1969, by section 3(4) Judicature Amendment Act (No 2) 1968 (1968 No 59).
+- Section 41: repealed, on 1 January 1969, by section 3(4) of the Judicature Amendment Act (No 2) 1968 (1968 No 59).
 
 </details>
 
@@ -1714,10 +1655,7 @@ All fees taken by a Sheriff under this Act must be paid immediately into a Crown
 
 <details><summary>Amendment history</summary>
 
-- Section 42 was amended, as from 11 October 1978 when Sheriff's poundage was abolished, by section 4(2) Judicature Amendment Act 1978 (1978 No 55) by omitting the words “and all poundage levied as aforesaid”.
-- The words “Consolidated Revenue Account” were substituted for the words “Consolidated Fund”, as from 1 April 1964, pursuant to section 4(4) Public Revenues Amendment Act 1963 (1963 No 46). Those words were in turn substituted by the words “Consolidated Account”, as from 1 April 1978, pursuant to section 114(6) Public Finance Act 1977 (1977 No 65). These words were in turn substituted by the words “Crown Bank Account”, as from 1 July 1989, pursuant to section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
-- The words “Crown Bank Account” were substituted for the words “Public Account”, as from 1 July 1989, pursuant to section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
-- Section 42 was substituted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 42: substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -1727,7 +1665,7 @@ All fees taken by a Sheriff under this Act must be paid immediately into a Crown
 
 <details><summary>Amendment history</summary>
 
-- Sections 43 to 46 were repealed, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
+- Section 43: repealed, on 1 April 1973, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
 
 </details>
 
@@ -1739,7 +1677,7 @@ All fees taken by a Sheriff under this Act must be paid immediately into a Crown
 
 <details><summary>Amendment history</summary>
 
-- Sections 43 to 46 were repealed, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
+- Section 44: repealed, on 1 April 1973, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
 
 </details>
 
@@ -1751,7 +1689,7 @@ All fees taken by a Sheriff under this Act must be paid immediately into a Crown
 
 <details><summary>Amendment history</summary>
 
-- Sections 43 to 46 were repealed, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
+- Section 45: repealed, on 1 April 1973, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
 
 </details>
 
@@ -1763,7 +1701,7 @@ All fees taken by a Sheriff under this Act must be paid immediately into a Crown
 
 <details><summary>Amendment history</summary>
 
-- Sections 43 to 46 were repealed, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
+- Section 46: repealed, on 1 April 1973, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
 
 </details>
 
@@ -1785,7 +1723,7 @@ All fees taken by a Sheriff under this Act must be paid immediately into a Crown
 
 <details><summary>Amendment history</summary>
 
-- Section 47 was substituted, as from 1 January 1986, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 47: substituted, on 1 January 1986, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -1821,7 +1759,7 @@ Every oath, affidavit, or affirmation taken or made before any such Commissioner
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was repealed, as from 1 May 1981, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/88-judicature-amendment-act-1980.md) Judicature Amendment Act 1980 (1980 No 88).
+- Section 50(2): repealed, on 1 May 1981, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/88-judicature-amendment-act-1980.md) of the Judicature Amendment Act 1980 (1980 No 88).
 
 </details>
 
@@ -1829,35 +1767,32 @@ Every oath, affidavit, or affirmation taken or made before any such Commissioner
 
 #### 51 High Court Rules
 
-(1) Subject to subsections [(2) to (4)](#DLM146493) of this section and to sections [51A](#DLM146496) to [56C](#DLM146679) of this Act, the practice and procedure of the Court in all civil proceedings shall be regulated by the High Court Rules.
+(1) Subject to subsections (2) to (4) of this section and to sections [51A to 56C](#DLM146496) of this Act, the practice and procedure of the Court in all civil proceedings shall be regulated by the High Court Rules.
 
-(2) The High Court Rules shall be subject to any other rules which are made pursuant to section [51C](#DLM146607) of this Act and which prescribe the procedure applicable in respect of any class of civil proceedings or in respect of the practice or procedure of the Court of Appeal.
+(2) The High Court Rules shall be subject to any other rules which are made pursuant to [section 51C](#DLM146607) of this Act and which prescribe the procedure applicable in respect of any class of civil proceedings or in respect of the practice or procedure of the Court of Appeal.
 
-(3) Where any provision of the High Court Rules or of any rules made under section [51C](#DLM146607) of this Act restricts or excludes the application of the High Court Rules or any provisions of the High Court Rules, the provision that effects the restriction or exclusion shall have effect according to its tenor.
+(3) Where any provision of the High Court Rules or of any rules made under [section 51C](#DLM146607) of this Act restricts or excludes the application of the High Court Rules or any provisions of the High Court Rules, the provision that effects the restriction or exclusion shall have effect according to its tenor.
 
-(4) If in any civil proceedings any question arises as to the application of any provision of the High Court Rules or of any rules made under section [51C](#DLM146607) of this Act, the Court may, either on the application of any party or of its own motion, determine the question and give such directions as it thinks fit.
+(4) If in any civil proceedings any question arises as to the application of any provision of the High Court Rules or of any rules made under [section 51C](#DLM146607) of this Act, the Court may, either on the application of any party or of its own motion, determine the question and give such directions as it thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was repealed, as from 1 January 1931, by section 4 Judicature Amendment Act 1930 (1930 No 14).
-- Section 51 was substituted, as from 1 January 1986, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 51: substituted, on 1 January 1986, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM146496"></a>
 
-#### 51A Publication of High Court Rules under [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
+#### 51A Publication of High Court Rules under Acts and Regulations Publication Act 1989
 
-(1) The [High Court Rules](#DLM147655), and any reprint of the High Court Rules, may be printed and published under section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) as if the [High Court Rules](#DLM147655) were regulations within the meaning of that Act; and that section applies accordingly.
+(1) The [High Court Rules](#DLM147655), and any reprint of the High Court Rules, may be printed and published under [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) as if the [High Court Rules](#DLM147655) were regulations within the meaning of that Act; and that section applies accordingly.
 
-(2) Sections [16B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md), [16C(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md), and [16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) apply accordingly.
+(2) [Sections 16B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md), [16C(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md), and [16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) apply accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Sections 51A to 51G were inserted, as from 1 January 1986, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
-- Section 51A was substituted, as from 19 December 1989, by section [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) Acts and Regulations Publication Act 1989 (1989 No 142).
-- Section 51A was substituted, as from 1 January 2000, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/111-acts-and-regulations-publication-amendment-act-1999.md) Acts and Regulations Publication Amendment Act 1999 (1999 No 111).
-- Subsection (2) was substituted, as from 1 August 2007, by section [216](../2006/69-evidence-act-2006.md#DLM394552) Evidence Act 2006 (2006 No 69). *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+- Section 51A: substituted, on 1 January 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/111-acts-and-regulations-publication-amendment-act-1999.md) of the Acts and Regulations Publication Amendment Act 1999 (1999 No 111).
+- Section 51A(2): substituted, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
 
 </details>
 
@@ -1879,7 +1814,7 @@ Every oath, affidavit, or affirmation taken or made before any such Commissioner
 
 (2) The Chief Justice may appoint any other person to be a member for a special purpose. That person holds office during the pleasure of the Chief Justice.
 
-(3) The members referred to in paragraphs [(b)](#DLM146601), [(d)](#DLM146601), and [(h)](#DLM146601) of subsection (1)
+(3) The members referred to in paragraphs (b), (d), and (h) of subsection (1)
 
 - (a) Must be appointed for terms not exceeding 3 years:
 - (b) May be reappointed:
@@ -1887,14 +1822,12 @@ Every oath, affidavit, or affirmation taken or made before any such Commissioner
 
 (4) The Rules Committee is a **statutory Board** within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
-(5) The members referred to in subsections [(1)(h)](#DLM146601) and [(2)](#DLM146601) may be paid, out of money appropriated by Parliament, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+(5) The members referred to in subsections (1)(h) and (2) may be paid, out of money appropriated by Parliament, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
 <details><summary>Amendment history</summary>
 
-- Sections 51A to 51G were inserted, as from 1 January 1986, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
-- Subsection (1)(d) was amended, as from 1 July 1995 by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the Department for Courts” for the words “Secretary for Justice”.
-- Section 51B was substituted, as from 31 August 1999, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/88-judicature-rules-committee-and-technical-advisers-amendment-act-1999.md) Judicature (Rules Committee and Technical Advisers) Amendment Act 1999 (1999 No 88).
-- Subsection (1)(ab) was inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 51B: substituted, on 31 August 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/88-judicature-rules-committee-and-technical-advisers-amendment-act-1999.md) of the Judicature (Rules Committee and Technical Advisers) Amendment Act 1999 (1999 No 88).
+- Section 51B(1)(ab): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -1904,12 +1837,12 @@ Every oath, affidavit, or affirmation taken or made before any such Commissioner
 
 (1) The Governor-General in Council, with the concurrence of the Chief Justice and any 2 or more of the members of the Rules Committee, of whom at least one shall be a Judge, may, for the purposes of facilitating the expeditious, inexpensive, and just dispatch of the business of the Court, or of otherwise assisting in the due administration of justice, from time to time make rules regulating the practice and procedure of the High Court and of the Court of Appeal and of the Supreme Court (including the practice and procedure on appeals from any court or person to the Supreme Court, the Court of Appeal, or the High Court).
 
-(2) Rules made pursuant to subsection [(1)](#DLM146607) of this section may
+(2) Rules made pursuant to subsection (1) of this section may
 
-- (a) Repeal the High Court Rules set out in Schedule [2](#DLM147653) to this Act, and substitute a new set of High Court Rules:
+- (a) Repeal the High Court Rules set out in [Schedule 2](#DLM147653) to this Act, and substitute a new set of High Court Rules:
 - (b) Alter or revoke any of the rules contained in the High Court Rules:
 - (c) Add to the High Court Rules any further rules touching the practice and procedure of the High Court in all or any of the civil proceedings within its jurisdiction:
-- (cc) Add to the High Court Rules any rules made for the purposes of Part [1A](#DLM146686) of this Act:
+- (cc) Add to the High Court Rules any rules made for the purposes of [Part 1A](#DLM146686) of this Act:
 - (d) Alter or revoke any rules regulating the practice or procedure of the Court of Appeal (including those contained in the Court of Appeal Rules 1955):
 - (e) Revoke the Court of Appeal Rules 1955:
 - (f) Alter or revoke any other rules of the High Court, the Court of Appeal, or the Supreme Court that are now or may hereafter be in force:
@@ -1917,10 +1850,10 @@ Every oath, affidavit, or affirmation taken or made before any such Commissioner
 
 <details><summary>Amendment history</summary>
 
-- Sections 51A to 51G were inserted, as from 1 January 1986, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
-- Subsection (1) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “and of the Supreme Court (including the practice and procedure on appeals from any court or person to the Supreme Court, the Court of Appeal, or the High Court)” for the words “(including the practice and procedure on appeals from any court or person to the Court of Appeal or the High Court)”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (2)(cc) was inserted, as from 1 July 1990, by section 2 Judicature Amendment Act 1990 (1990 No 44).
-- Subsection (2)(f) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “High Court, the Court of Appeal, or the Supreme Court” for the words “High Court or the Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 51C: inserted, on 1 January 1986, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 51C(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 51C(2)(cc): inserted, on 1 July 1990, by section 2 of the Judicature Amendment Act 1990 (1990 No 44).
+- Section 51C(2)(f): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -1928,11 +1861,11 @@ Every oath, affidavit, or affirmation taken or made before any such Commissioner
 
 #### 51D Rules of Court under other Acts to be made in manner provided by this Act
 
-Where any other Act confers power to make rules of procedure in relation to civil proceedings, that power shall be exercised by the Governor-General in Council in the manner prescribed by section [51C](#DLM146607) of this Act, and not otherwise.
+Where any other Act confers power to make rules of procedure in relation to civil proceedings, that power shall be exercised by the Governor-General in Council in the manner prescribed by [section 51C](#DLM146607) of this Act, and not otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Sections 51A to 51G were inserted, as from 1 January 1986, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 51D: inserted, on 1 January 1986, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -1940,15 +1873,15 @@ Where any other Act confers power to make rules of procedure in relation to civi
 
 #### 51E Power to prescribe procedure on applications to High Court, Court of Appeal, or Supreme Court
 
-(1) Notwithstanding anything to the contrary in any Act or in any Imperial Act in force in New Zealand, rules may be made under section [51C](#DLM146607) of this Act prescribing the form and manner in which any class or classes of applications to the High Court or a Judge thereof or to the Court of Appeal or to the Supreme Court shall be made.
+(1) Notwithstanding anything to the contrary in any Act or in any Imperial Act in force in New Zealand, rules may be made under [section 51C](#DLM146607) of this Act prescribing the form and manner in which any class or classes of applications to the High Court or a Judge thereof or to the Court of Appeal or to the Supreme Court shall be made.
 
-(2) So far as the provisions of any Act prescribing the form or manner in which any such applications are to be made, whether by petition, motion, summons, or otherwise, are inconsistent with or repugnant to the High Court Rules or the Court of Appeal Rules or to any rules made under section [51C](#DLM146607) of this Act, the Act prescribing that form or manner shall be deemed to be subject to the Rules.
+(2) So far as the provisions of any Act prescribing the form or manner in which any such applications are to be made, whether by petition, motion, summons, or otherwise, are inconsistent with or repugnant to the High Court Rules or the Court of Appeal Rules or to any rules made under [section 51C](#DLM146607) of this Act, the Act prescribing that form or manner shall be deemed to be subject to the Rules.
 
 <details><summary>Amendment history</summary>
 
-- Sections 51A to 51G were inserted, as from 1 January 1986, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
-- The heading to section 51E was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “, Court of Appeal, or Supreme Court” for the words “or Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (1) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by inserting the words “or to the Supreme Court” after the words “Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 51E: inserted, on 1 January 1986, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 51E heading: amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 51E(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -1956,7 +1889,7 @@ Where any other Act confers power to make rules of procedure in relation to civi
 
 #### 51F Power to make rules conferring specified jurisdiction and powers of Judge on Registrars or Deputy Registrars
 
-(1) Notwithstanding anything contained in any other provision of this Act or of any other Act, but subject to the provisions of this section, rules made under section [51C](#DLM146607) of this Act or rules made under any other Act in the manner provided in that section may confer on Registrars and Deputy Registrars (whether of the High Court, the Court of Appeal, or the Supreme Court), subject to such limitations and restrictions as may be specified in the rules, such of the jurisdiction and powers of a Judge sitting in Chambers, conferred by this Act or any other Act, as may be specified in the rules, and may contain such other provisions as may be necessary to enable the proper exercise by Registrars and Deputy Registrars of the jurisdiction and powers so conferred.
+(1) Notwithstanding anything contained in any other provision of this Act or of any other Act, but subject to the provisions of this section, rules made under [section 51C](#DLM146607) of this Act or rules made under any other Act in the manner provided in that section may confer on Registrars and Deputy Registrars (whether of the High Court, the Court of Appeal, or the Supreme Court), subject to such limitations and restrictions as may be specified in the rules, such of the jurisdiction and powers of a Judge sitting in Chambers, conferred by this Act or any other Act, as may be specified in the rules, and may contain such other provisions as may be necessary to enable the proper exercise by Registrars and Deputy Registrars of the jurisdiction and powers so conferred.
 
 (2) Any jurisdiction and any powers conferred under this section may be conferred on specified Registrars or Deputy Registrars or on any specified class or classes of Registrars or Deputy Registrars.
 
@@ -1964,12 +1897,12 @@ Where any other Act confers power to make rules of procedure in relation to civi
 
 (4) Any party to any proceedings or any intended proceedings who is affected by any order or decision made by any Registrar or Deputy Registrar under any rules of Court may apply to the Court to review that order or decision, and where a party so applies the Court may make such order as may be just.
 
-(5) Nothing in this section or in the High Court Rules or in any rules made under section [51C](#DLM146607) of this Act or in any rules made under any other Act shall prevent the exercise by any Judge of any jurisdiction or powers conferred on any Registrar or Deputy Registrar by any such rules.
+(5) Nothing in this section or in the High Court Rules or in any rules made under [section 51C](#DLM146607) of this Act or in any rules made under any other Act shall prevent the exercise by any Judge of any jurisdiction or powers conferred on any Registrar or Deputy Registrar by any such rules.
 
 <details><summary>Amendment history</summary>
 
-- Sections 51A to 51G were inserted, as from 1 January 1986, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
-- Subsection (1) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by inserting the words “(whether of the High Court, the Court of Appeal, or the Supreme Court)” after the words “Deputy Registrars”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 51F: inserted, on 1 January 1986, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 51F(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -1983,7 +1916,7 @@ Where any other Act confers power to make rules of procedure in relation to civi
 
 <details><summary>Amendment history</summary>
 
-- Sections 51A to 51G were inserted, as from 1 January 1986, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 51G: inserted, on 1 January 1986, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -2000,9 +1933,6 @@ Where any other Act confers power to make rules of procedure in relation to civi
 <details><summary>Amendment history</summary>
 
 - Section 52: substituted, on 1 February 2009, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
-- The first proviso was amended, as from 1 January 1958, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) Judicature Amendment Act 1957 (1957 No 9), by omitting the words “shall be subject to the approval of the Governor-General in Council, and”.
-- Section 52 was amended, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130) by substituting the words “each place where an office of the Supreme Court is established” for the words “each district”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
-- Section 52 was substituted, as from 1 January 1986, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -2014,10 +1944,7 @@ All fees received under this Act must be paid into a Crown Bank Account.
 
 <details><summary>Amendment history</summary>
 
-- Section 53 was amended, as from 1 January 1969, by section 3(3) Judicature Amendment Act (No 2) 1968 (1968 No 59), by inserting the words “or by regulations made under this Act”.
-- Section 53 was substituted, as from 1 January 1986, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
-- The words “Crown Bank Account” were substituted for the words “Public Account” and “Consolidated Account”, as from 1 July 1989, pursuant to section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
-- Section 53 was substituted, as from 9 October 2001, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) Judicature Amendment Act 2001 (2001 No 83).
+- Section 53: substituted, on 9 October 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
 
 </details>
 
@@ -2027,20 +1954,16 @@ All fees received under this Act must be paid into a Crown Bank Account.
 
 (1) Subject to any rule of Court, no person shall serve or execute, or cause to be served or executed, on Sunday any statement of claim, application, writ, process, warrant, order, or judgment of the High Court or Court of Appeal (except in cases of crime or of breach of the peace), and such service or execution shall be void to all intents and purposes whatsoever.
 
-(2) Nothing in subsection [(1)](#DLM146632) of this section shall apply to
+(2) Nothing in subsection (1) of this section shall apply to
 
 - (a) The service of any writ *in rem* or warrant of arrest in respect of any proceedings heard or to be heard in the High Court in its admiralty jurisdiction; or
 - (b) The service of any subpoena or interlocutory injunction.
 
-(3) Nothing in this section shall be construed to annul, repeal, or in any way affect the common law, or the provisions of any statute or rule of practice or procedure, now or hereafter in force, authorising the service of any statement of claim, application, writ, process, or warrant, in cases other than those excepted in subsection [(1)](#DLM146632) of this section.
+(3) Nothing in this section shall be construed to annul, repeal, or in any way affect the common law, or the provisions of any statute or rule of practice or procedure, now or hereafter in force, authorising the service of any statement of claim, application, writ, process, or warrant, in cases other than those excepted in subsection (1) of this section.
 
 <details><summary>Amendment history</summary>
 
-- The proviso to subsection (1) was inserted, as from 21 October 1974, by section 5 Judicature Amendment Act 1974 (1974 No 57).
-- Subsection (1) was amended, as from 7 October 1977, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32), by substituting the words “Subject to any rule of Court, no” for the word “No”.
-- Subsection (1) proviso was amended by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32) by omitting the words “, or when sitting as a Prize Court”.
-- Subsection (2) was repealed, as from 7 October 1977, by section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32).
-- Section 54 was substituted, as from 1 January 1986, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 54: substituted, on 1 January 1986, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -2065,11 +1988,6 @@ Nothing in this Act affects the powers of a Court or Judge to discharge a juror 
 <details><summary>Amendment history</summary>
 
 - Section 54B: substituted, on 25 December 2008, by [section 16(2)](../2008/40-juries-amendment-act-2008.md#DLM1379238) of the Juries Amendment Act 2008 (2008 No 40).
-- Sections 54A and 54B were inserted, as from 1 May 1981, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/88-judicature-amendment-act-1980.md) Judicature Amendment Act 1980 (1980 No 88).
-- Subsection (3) was amended, as from 1 January 2002, by section [56(a)](../2001/96-human-rights-amendment-act-2001.md#DLM122544) Human Rights Amendment Act 2001 (2001 No 96), by inserting the words “, de facto partner (whether of the same or different sex),” after the word “spouse” in the first place it appears.
-- Subsection (3) was amended, as from 1 January 2002, by section [56(b)](../2001/96-human-rights-amendment-act-2001.md#DLM122544) Human Rights Amendment Act 2001 (2001 No 96), by inserting the words “or de facto partner of the same or different sex” after the word “spouse” in the second place it appears.
-- Subsection (3) was substituted, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
-- Subsection (3A) was inserted, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -2077,14 +1995,19 @@ Nothing in this Act affects the powers of a Court or Judge to discharge a juror 
 
 ### Habeas corpus
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 1986, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+
+</details>
+
 <a id="DLM146649"></a>
 
 #### 54C Procedure in respect of habeas corpus
 
 <details><summary>Amendment history</summary>
 
-- Section 54C and the heading “Habeas Corpus” were inserted, as from 1 January 1986, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
-- Section 54C was repealed, as from 26 May 2001, by section [22(1)](../2001/31-habeas-corpus-act-2001.md#DLM92209) Habeas Corpus Act 2001 (2001 No 31).
+- Section 54C: repealed, on 26 May 2001, by [section 22(1)](../2001/31-habeas-corpus-act-2001.md#DLM92209) of the Habeas Corpus Act 2001 (2001 No 31).
 
 </details>
 
@@ -2110,11 +2033,12 @@ Provided that such powers shall be exercised by the said Registrar only in the a
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “civil proceedings” for the word “action”.
-- In subsection (2) the expression “$100” was substituted for the expression “50 pounds”, as from 10 July 1967, pursuant to section [7(1)(a)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27). *See* clause [2](../../../secondary-legislation/pco-drafted/1967/67-decimal-currency-act-commencement-order-1967.md#DLM26118) [Decimal Currency Act Commencement Order 1967](../../../secondary-legislation/pco-drafted/1967/67-decimal-currency-act-commencement-order-1967.md#DLM26110) (SR 1967/67).
-- Subsection (2) was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “any civil proceedings”, “those proceedings” and “in those proceedings” for the words “any action”, “his action”, and “in the action”, respectively.
-- Subsection (3) was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “the civil proceedings are”, “those proceedings” and “in those proceedings” for the words “the action is”, “his action” and “in the action”, respectively.
-- The words “High Court” in subsections (1) and (2) were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 55(1): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 55(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 55(2): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 55(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 55(2): amended, on 10 July 1967, pursuant to [section 7(1)(a)](../1964/27-decimal-currency-act-1964.md#DLM351265) of the Decimal Currency Act 1964 (1964 No 27).
+- Section 55(3): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -2138,7 +2062,7 @@ Provided that such powers shall be exercised by the said Registrar only in the a
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” in subsection (1) were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 56(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -2146,7 +2070,7 @@ Provided that such powers shall be exercised by the said Registrar only in the a
 
 <details><summary>Amendment history</summary>
 
-- The heading “Witnesses” was inserted, as from 25 October 1960, by section 2 Judicature Amendment Act 1960 (1960 No 109).
+- Heading: inserted, on 25 October 1960, by section 2 of the Judicature Amendment Act 1960 (1960 No 109).
 
 </details>
 
@@ -2162,11 +2086,12 @@ Provided that such powers shall be exercised by the said Registrar only in the a
 
 <details><summary>Amendment history</summary>
 
-- Sections 56A and 56B were inserted, as from 25 October 1960, by section 2 Judicature Amendment Act 1960 (1960 No 109).
-- Subsection (2) was amended, as from 1 March 1978, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32) by substituting the expression “$500” for the expression “$100”. *See* clause [2](../../../secondary-legislation/pco-drafted/1977/328-judicature-amendment-act-commencement-order-1977.md#DLM59349) [Judicature Amendment Act Commencement Order 1977](../../../secondary-legislation/pco-drafted/1977/328-judicature-amendment-act-commencement-order-1977.md#DLM59344) (SR 1977/328).
-- Subsection (3) was inserted, as from 29 September 1961, by section 10 Judicature Amendment Act 1961 (1961 No 11).
-- Subsection (3) was amended, as from 1 March 1978, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32) by substituting the words “order of subpoena” for the words “writ of subpoena”. *See* section [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of [that Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) and clause [2](../../../secondary-legislation/pco-drafted/1977/328-judicature-amendment-act-commencement-order-1977.md#DLM59349) [Judicature Amendment Act Commencement Order 1977](../../../secondary-legislation/pco-drafted/1977/328-judicature-amendment-act-commencement-order-1977.md#DLM59344) (SR 1977/328).
-- The words “High Court” in subsections (1) and (3) were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 56A: inserted, on 25 October 1960, by section 2 of the Judicature Amendment Act 1960 (1960 No 109).
+- Section 56A(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 56A(2): amended, on 1 March 1978, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 56A(3): inserted, on 29 September 1961, by section 10 of the Judicature Amendment Act 1961 (1961 No 11).
+- Section 56A(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 56A(3): amended, on 1 March 1978, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 
 </details>
 
@@ -2182,8 +2107,8 @@ Provided that such powers shall be exercised by the said Registrar only in the a
 
 <details><summary>Amendment history</summary>
 
-- Sections 56A and 56B were inserted, as from 25 October 1960, by section 2 Judicature Amendment Act 1960 (1960 No 109).
-- The words “High Court” in subsection (1) were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 56B: inserted, on 25 October 1960, by section 2 of the Judicature Amendment Act 1960 (1960 No 109).
+- Section 56B(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -2193,9 +2118,7 @@ Provided that such powers shall be exercised by the said Registrar only in the a
 
 <details><summary>Amendment history</summary>
 
-- Section 56BB was inserted, as from 29 September 1961, by section 11 Judicature Amendment Act 1961 (1961 No 11).
-- Section 56BB was amended, as 7 October 1977, by section [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32) by substituting the words “order or subpoena” for the words “writ or subpoena”.
-- Section 56BB was repealed, as from 14 October 1981, by section [5(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) Judicature Amendment Act 1981 (1981 No 40).
+- Section 56BB: repealed, on 14 October 1981, by [section 5(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) of the Judicature Amendment Act 1981 (1981 No 40).
 
 </details>
 
@@ -2205,7 +2128,7 @@ Provided that such powers shall be exercised by the said Registrar only in the a
 
 <details><summary>Amendment history</summary>
 
-- The heading “Contempt of Court” was inserted, as from 25 October 1960, by section 3 Judicature Amendment Act 1960 (1960 No 109).
+- Heading: inserted, on 25 October 1960, by section 3 of the Judicature Amendment Act 1960 (1960 No 109).
 
 </details>
 
@@ -2227,8 +2150,8 @@ any constable or officer of the Court, with or without the assistance of any oth
 
 <details><summary>Amendment history</summary>
 
-- Section 56C was inserted, as from 25 October 1960, by section 3 Judicature Amendment Act 1960 (1960 No 109).
-- Subsection (2) was amended, as from 16 December 1983, by section 3 Judicature Amendment Act 1983 (1983 No 103) by substituting the expression “$1,000” for the expression “$200”.
+- Section 56C: inserted, on 25 October 1960, by section 3 of the Judicature Amendment Act 1960 (1960 No 109).
+- Section 56C(2): amended, on 16 December 1983, by section 3 of the Judicature Amendment Act 1983 (1983 No 103).
 
 </details>
 
@@ -2236,7 +2159,7 @@ any constable or officer of the Court, with or without the assistance of any oth
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 1 April 1999, by section [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) Immigration Amendment Act 1999 (1999 No 16).
+- Heading: inserted, on 1 April 1999, by [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) of the Immigration Amendment Act 1999 (1999 No 16).
 
 </details>
 
@@ -2244,11 +2167,11 @@ any constable or officer of the Court, with or without the assistance of any oth
 
 #### 56CA Judicial review of decisions under Immigration Act 1987
 
-The provisions of this Act are to be read subject to section [146A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) (as inserted by section [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) of the [Immigration Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md)) in relation to any proceedings reviewing a statutory power of decision arising out of or under that Act.
+The provisions of this Act are to be read subject to [section 146A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (as inserted by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) of the Immigration Amendment Act 1999) in relation to any proceedings reviewing a statutory power of decision arising out of or under that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 56CA was inserted, as from 1 April 1999, by section [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) Immigration Amendment Act 1999 (1999 No 16).
+- Section 56CA: inserted, on 1 April 1999, by [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) of the Immigration Amendment Act 1999 (1999 No 16).
 
 </details>
 
@@ -2258,7 +2181,7 @@ The provisions of this Act are to be read subject to section [146A](https://gith
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Part 1A: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2279,14 +2202,14 @@ whether or not any other matter arises for determination; and includes an interl
 
 **New Zealand proceeding** means a proceeding in which a matter for determination arises under
 
-- (a) Any of sections [36A](../1986/5-commerce-act-1986.md#DLM88284), [98H](../1986/5-commerce-act-1986.md#DLM89934), or [99A](../1986/5-commerce-act-1986.md#DLM89941) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622); or
-- (b) A provision of Part [6](../1986/5-commerce-act-1986.md#DLM89401) or Part [7](../1986/5-commerce-act-1986.md#DLM89916) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) in so far as it relates to any of sections [36A](../1986/5-commerce-act-1986.md#DLM88284), [98H](../1986/5-commerce-act-1986.md#DLM89934), or [99A](../1986/5-commerce-act-1986.md#DLM89941) of that Act,
+- (a) Any of [sections 36A](../1986/5-commerce-act-1986.md#DLM88284), [98H](../1986/5-commerce-act-1986.md#DLM89934), or [99A](../1986/5-commerce-act-1986.md#DLM89941) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622); or
+- (b) A provision of [Part 6](../1986/5-commerce-act-1986.md#DLM89401) or [Part 7](../1986/5-commerce-act-1986.md#DLM89916) of the Commerce Act 1986 in so far as it relates to any of [sections 36A](../1986/5-commerce-act-1986.md#DLM88284), [98H](../1986/5-commerce-act-1986.md#DLM89934), or [99A](../1986/5-commerce-act-1986.md#DLM89941) of that Act,
 
 whether or not any other matter arises for determination; and includes an interlocutory proceeding related to such a proceeding and an application for the issue of execution or enforcement of a judgment or order or injunction given or made or granted in such a proceeding.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56D: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2306,7 +2229,7 @@ whether or not any other matter arises for determination; and includes an interl
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56E: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2322,7 +2245,7 @@ A person who is entitled to practise as a barrister, or solicitor, or both, in t
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56F: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2332,19 +2255,19 @@ A person who is entitled to practise as a barrister, or solicitor, or both, in t
 
 (1) The High Court may set aside an order of subpoena issued by the High Court requiring the attendance of a person in Australia to testify or to produce documents to the High Court for the purposes of a New Zealand proceeding.
 
-(2) An application under subsection [(1)](#DLM146900) of this section shall be made by the person served with the order of subpoena and may be made ex parte.
+(2) An application under subsection (1) of this section shall be made by the person served with the order of subpoena and may be made ex parte.
 
 (3) Without limiting the grounds on which the order of subpoena may be set aside, the High Court may set the order aside on any of the following grounds:
 
 - (a) That the witness does not have, and could not reasonably be expected to obtain, the necessary travel documents:
 - (b) That the witness is liable to be detained for the purpose of serving a sentence:
 - (c) That the witness is liable to prosecution for an offence:
-- (d) That the witness is liable to the imposition of a penalty in civil proceedings, not being proceedings for a pecuniary penalty under section [80](../1986/5-commerce-act-1986.md#DLM89442) or section [83](../1986/5-commerce-act-1986.md#DLM89473) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622):
+- (d) That the witness is liable to the imposition of a penalty in civil proceedings, not being proceedings for a pecuniary penalty under [section 80](../1986/5-commerce-act-1986.md#DLM89442) or [section 83](../1986/5-commerce-act-1986.md#DLM89473) of the Commerce Act 1986:
 - (e) That the evidence of the witness could be obtained without significantly greater expense by other means:
 - (f) That compliance with the order of subpoena would cause hardship or serious inconvenience to the witness:
 - (g) In the case of an order of subpoena that requires a witness to produce documents, whether or not it also requires the witness to testify, that the Court is satisfied that the documents should not be taken out of Australia and that evidence of the contents of the documents can be given by other means.
 
-(4) Every application to set aside an order of subpoena under subsection [(1)](#DLM146900) of this section shall be made by affidavit.
+(4) Every application to set aside an order of subpoena under subsection (1) of this section shall be made by affidavit.
 
 (5) The affidavit shall
 
@@ -2356,7 +2279,7 @@ A person who is entitled to practise as a barrister, or solicitor, or both, in t
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56G: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2368,7 +2291,7 @@ Notwithstanding any rule of law, the High Court may, in a New Zealand proceeding
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56H: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2382,7 +2305,7 @@ Notwithstanding any rule of law, the High Court may, in a New Zealand proceeding
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56I: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2395,25 +2318,25 @@ Notwithstanding any rule of law, the High Court may, in a New Zealand proceeding
 - (a) At a sitting of that Court in New Zealand held for the purposes of an Australian proceeding:
 - (b) At a sitting of that Court in Australia held for the purposes of an Australian proceeding at which the evidence of a witness in New Zealand is taken by video link or telephone conference or at which submissions are made in New Zealand by a barrister, or solicitor, or both or a party to the proceedings by video link or telephone conference.
 
-(2) Without limiting subsection [(1)](#DLM146906) of this section, the Federal Court of Australia Act 1976 and the Rules of Court made under that Act that are applicable in relation to Australian proceedings generally shall apply to the practice and procedure of the Federal Court at any sitting of that Court of the kind referred to in that subsection.
+(2) Without limiting subsection (1) of this section, the Federal Court of Australia Act 1976 and the Rules of Court made under that Act that are applicable in relation to Australian proceedings generally shall apply to the practice and procedure of the Federal Court at any sitting of that Court of the kind referred to in that subsection.
 
-(3) Without limiting subsection [(1)](#DLM146906) of this section, the Federal Court may, at any such sitting of the Court in New Zealand or in Australia, by order
+(3) Without limiting subsection (1) of this section, the Federal Court may, at any such sitting of the Court in New Zealand or in Australia, by order
 
 - (a) Direct that the hearing or any part of the hearing be held in private:
 - (b) Require any person to leave the Court:
 - (c) Prohibit or restrict the publication of evidence or the name of any party or any witness.
 
-(4) Nothing in subsection [(1)](#DLM146906) or subsection [(2)](#DLM146906) of this section applies in relation to
+(4) Nothing in subsection (1) or subsection (2) of this section applies in relation to
 
 - (a) The power of the Court to punish any person for contempt; or
 - (b) The prosecution of any person for an offence committed as a witness; or
 - (c) The enforcement or execution of any judgment, order, injunction, writ, or declaration given, made, or granted by the Court.
 
-(5) An order made under subsection [(3)](#DLM146906) of this section may be enforced by a Judge of the High Court who, for that purpose, shall have and may exercise the powers, including the power to punish for contempt, that would be available to enforce the order if it had been made by that Judge.
+(5) An order made under subsection (3) of this section may be enforced by a Judge of the High Court who, for that purpose, shall have and may exercise the powers, including the power to punish for contempt, that would be available to enforce the order if it had been made by that Judge.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56J: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2423,11 +2346,11 @@ Notwithstanding any rule of law, the High Court may, in a New Zealand proceeding
 
 (1) An order of subpoena that is issued by the Federal Court with the leave of a Judge of that Court requiring the attendance of a person in New Zealand to testify or to produce documents for the purposes of an Australian proceeding may be served on that person in New Zealand by leaving a sealed copy of the subpoena with that person personally together with a statement setting out the rights and obligations of that person, including information as to the manner in which application may be made to that Court to have the subpoena set aside.
 
-(2) A person who has been served with an order of subpoena under subsection [(1)](#DLM146908) of this section is not compellable to comply with the order unless, at the time of service of the order or at some other reasonable time before the hearing, allowances and travelling expenses or vouchers sufficient to enable that person to comply with the order are tendered or paid to that person.
+(2) A person who has been served with an order of subpoena under subsection (1) of this section is not compellable to comply with the order unless, at the time of service of the order or at some other reasonable time before the hearing, allowances and travelling expenses or vouchers sufficient to enable that person to comply with the order are tendered or paid to that person.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56K: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2446,7 +2369,7 @@ Notwithstanding any rule of law, the High Court may, in a New Zealand proceeding
   - (ii) The failure to bring those matters to the attention of the Federal Court was not due to any fault on the part of the person alleged to have failed to comply with the order of subpoena or was due to an omission by that person that should be excused; and
 - (b) Any matters to which the High Court would have regard if the order of subpoena had been issued by the High Court.
 
-(4) For the purposes of this section, but subject to subsection [(3)](#DLM146910) of this section, a certificate under the seal of the Federal Court stating
+(4) For the purposes of this section, but subject to subsection (3) of this section, a certificate under the seal of the Federal Court stating
 
 - (a) That the order of subpoena was issued by that Court:
 - (b) That the witness failed to comply with the order of subpoena:
@@ -2454,11 +2377,11 @@ Notwithstanding any rule of law, the High Court may, in a New Zealand proceeding
 
 shall be conclusive evidence of the matters stated in it.
 
-(5) Subject to subsection [(3)](#DLM146910) of this section, no findings of fact made by the Federal Court on an application to that Court to have the order of subpoena set aside may be challenged by any person alleged to have failed to comply with the order unless the Court was deliberately misled in making those findings of fact.
+(5) Subject to subsection (3) of this section, no findings of fact made by the Federal Court on an application to that Court to have the order of subpoena set aside may be challenged by any person alleged to have failed to comply with the order unless the Court was deliberately misled in making those findings of fact.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56L: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2473,11 +2396,11 @@ shall be conclusive evidence of the matters stated in it.
 
 administer an oath or affirmation in accordance with the practice and procedure of that Court.
 
-(2) Evidence given by a person on oath or affirmation administered by the Federal Court under subsection [(1)](#DLM146912) of this section shall, for the purposes of section [108](../1961/43-crimes-act-1961.md#DLM328793) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (which relates to perjury), be deemed to have been given as evidence in a judicial proceeding on oath.
+(2) Evidence given by a person on oath or affirmation administered by the Federal Court under subsection (1) of this section shall, for the purposes of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury), be deemed to have been given as evidence in a judicial proceeding on oath.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56M: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2485,11 +2408,11 @@ administer an oath or affirmation in accordance with the practice and procedure 
 
 #### 56N Orders made by Federal Court of Australia not subject to review
 
-No application for review under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) and no application for an order of mandamus or prohibition or certiorari or for a declaration or injunction may be brought in respect of any judgment or order or determination of the Federal Court made or given at a sitting of that Court in New Zealand in an Australian proceeding.
+No application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 and no application for an order of mandamus or prohibition or certiorari or for a declaration or injunction may be brought in respect of any judgment or order or determination of the Federal Court made or given at a sitting of that Court in New Zealand in an Australian proceeding.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56N: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2511,7 +2434,7 @@ No application for review under Part [1](https://github.com/joshmcarthur/nz-legi
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56O: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2521,7 +2444,7 @@ No application for review under Part [1](https://github.com/joshmcarthur/nz-legi
 
 (1) The Chief Justice of New Zealand may make arrangements with the Chief Justice of the Federal Court for the purposes of giving effect to this Part of this Act.
 
-(2) Without limiting subsection [(1)](#DLM146918) of this section arrangements may be made
+(2) Without limiting subsection (1) of this section arrangements may be made
 
 - (a) To enable the High Court to sit in Australia in New Zealand proceedings in the courtrooms of the Federal Court or in other places in Australia:
 - (b) To enable the Federal Court to sit in New Zealand in the courtrooms of the High Court or in other places in New Zealand:
@@ -2530,7 +2453,7 @@ No application for review under Part [1](https://github.com/joshmcarthur/nz-legi
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56P: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2556,7 +2479,7 @@ has all the privileges and immunities of counsel in the High Court.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56Q: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2568,7 +2491,7 @@ has all the privileges and immunities of counsel in the High Court.
 
 (2) An order may require a specified person to take such steps the High Court considers appropriate for taking the evidence.
 
-(3) Without limiting subsections [(2)](#DLM146922) and [(3)](#DLM146922) of this section, an order may, in particular, make provision
+(3) Without limiting subsections (2) and (3) of this section, an order may, in particular, make provision
 
 - (a) For the examination of witnesses, either orally or in writing; or
 - (b) For the production of documents or things; or
@@ -2583,7 +2506,7 @@ has all the privileges and immunities of counsel in the High Court.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56R: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2591,9 +2514,9 @@ has all the privileges and immunities of counsel in the High Court.
 
 #### 56S Power to make rules for purposes of this Part
 
-(1) Rules may be made under section [51C](#DLM146607) of this Act, for or in relation to, Australian proceedings and New Zealand proceedings.
+(1) Rules may be made under [section 51C](#DLM146607) of this Act, for or in relation to, Australian proceedings and New Zealand proceedings.
 
-(2) Without limiting subsection [(1)](#DLM146924) of this section, rules may be made that make provision for, or in relation to,
+(2) Without limiting subsection (1) of this section, rules may be made that make provision for, or in relation to,
 
 - (a) The giving of evidence and the making of submissions in New Zealand proceedings by video link or telephone conference:
 - (b) Receiving, for the purposes of the [Evidence Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/46-evidence-amendment-act-1990.md), facsimiles as evidence of documents or things:
@@ -2601,16 +2524,16 @@ has all the privileges and immunities of counsel in the High Court.
 - (d) The payment of witnesses required to comply with orders of subpoena served in Australia for the purposes of New Zealand proceedings of amounts in respect of expenses and loss of income occasioned by compliance with those orders:
 - (e) The lodging of documents or things with the Federal Court in compliance with orders of subpoena issued in New Zealand proceedings that require only the production of documents or things by witnesses:
 - (f) The transmission of documents or things lodged with the High Court in Australian proceedings in compliance with orders of subpoena issued by the Federal Court or certified copies of such documents to the Federal Court:
-- (g) The hearing of applications for orders under section [56G](#DLM146900) of this Act:
+- (g) The hearing of applications for orders under [section 56G](#DLM146900) of this Act:
 - (h) Sittings of the High Court in Australia:
-- (i) Giving effect to arrangements made under section [56P](#DLM146918) of this Act:
+- (i) Giving effect to arrangements made under [section 56P](#DLM146918) of this Act:
 - (j) The form of certification of judgments, orders, and injunctions in New Zealand proceedings:
-- (k) The taking of evidence under section [56R](#DLM146922) of this Act:
+- (k) The taking of evidence under [section 56R](#DLM146922) of this Act:
 - (l) Such other matters as are contemplated by or necessary for giving effect to this Part of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 56D to 56S) was inserted, as from 1 July 1990, by section 3 Judicature Amendment Act 1990 (1990 No 44).
+- Section 56S: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
 
 </details>
 
@@ -2659,24 +2582,22 @@ Provided that, with the prior approval of the Governor-General, any Judge of the
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 January 1958, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) Judicature Amendment Act 1957 (1957 No 9).
-- Subsection (2)(c) was amended, as from 13 December 1979, by section [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124) by substituting the word “Four” for the word “Three”.
-- Subsection (2)(c) was amended, as from 6 November 1986, by section 6(1) Judicature Amendment Act 1986 (1986 No 93) by substituting the word “Five” for the word “Four”.
-- Subsection (2)(c) was amended, as from 30 March 1987, by section 2(1) Judicature Amendment Act 1987 (1987 No 34) by substituting the word “Six” for the word “Five”.
-- Subsection (2) was substituted, as from 1 January 2004, by section [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (2)(b) was amended, as from 10 April 2006, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) Judicature Amendment Act 2006 (2006 No 16) by substituting the expression “8” for the expression “6”.
-- Subsections (3) and (4) were repealed, as from 1 February 1914, by section 7(4) Judicature Amendment Act 1913 (1913 No 41).
-- Subsections (3) to (6) were inserted, as from 1 January 1958, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) Judicature Amendment Act 1957 (1957 No 9).
-- Subsection (6) was amended, as from 25 October 1963, by section 4 Judicature Amendment Act 1963 (1963 No 133) by inserting the words “the dates of their appointments as Judges of the Court of Appeal or, if they are so appointed on the same day, according to”.
-- Subsection (6) was amended, as from 13 December 1979, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124) by substituting the expression “4 Judges” for the expression “3 Judges”.
-- Subsection (6) was amended, as from 6 November 1986, by section 6(2) Judicature Amendment Act 1986 (1986 No 93) by substituting the expression “5 Judges” for the expression “4 Judges”.
-- Subsection (6) was amended, as from 30 March 1987, by section 2(2) Judicature Amendment Act 1987 (1987 No 34) by substituting the expression “6 Judges” for the expression “5 Judges”.
-- Subsection (6) was substituted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsections (6A) to (6D) were inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (7) was inserted, as from 1 January 1958, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) Judicature Amendment Act 1957 (1957 No 9).
-- Subsection (7) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by omitting the words “, not being the Chief Justice,”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (8) was inserted, as from 1 January 1958, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) Judicature Amendment Act 1957 (1957 No 9).
-- In subsections (2) to (6) the words “Judges of the High Court” were substituted for the words “Judges of the Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 57(2): substituted, on 1 January 2004, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 57(2)(b): amended, on 10 April 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
+- Section 57(3): substituted, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
+- Section 57(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 57(4): substituted, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
+- Section 57(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 57(5): inserted, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
+- Section 57(5): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 57(6): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 57(6A): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 57(6B): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 57(6C): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 57(6D): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 57(7): inserted, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
+- Section 57(7): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 57(8): inserted, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
 
 </details>
 
@@ -2686,26 +2607,26 @@ Provided that, with the prior approval of the Governor-General, any Judge of the
 
 (1) A person acts as a Judge of the Court of Appeal on a full-time basis unless he or she is authorised by the Attorney-General to act on a part-time basis.
 
-(2) The Attorney-General may, in accordance with subsection [(4)](#DLM146947), authorise a Judge to act on a part-time basis for any specified period.
+(2) The Attorney-General may, in accordance with subsection (4), authorise a Judge to act on a part-time basis for any specified period.
 
-(3) To avoid doubt, an authorisation under subsection [(2)](#DLM146947) may take effect as from a Judge's appointment or at any other time, and may be made more than once in respect of the same Judge.
+(3) To avoid doubt, an authorisation under subsection (2) may take effect as from a Judge's appointment or at any other time, and may be made more than once in respect of the same Judge.
 
 (4) The Attorney-General may authorise a Judge to act on a part-time basis only
 
 - (a) on the request of the Judge; and
 - (b) with the concurrence of the President of the Court of Appeal.
 
-(5) In considering whether to concur under subsection [(4)](#DLM146947), the President of the Court of Appeal must have regard to the ability of the Court to discharge its obligations in an orderly and expeditious way.
+(5) In considering whether to concur under subsection (4), the President of the Court of Appeal must have regard to the ability of the Court to discharge its obligations in an orderly and expeditious way.
 
 (6) A Judge who is authorised to act on a part-time basis must resume acting on a full-time basis at the end of the authorised part-time period.
 
-(7) The basis on which a Judge acts must not be altered during the term of the Judge's appointment without the Judge's consent, but consent under this subsection is not necessary if the alteration is required by subsection [(6)](#DLM146947).
+(7) The basis on which a Judge acts must not be altered during the term of the Judge's appointment without the Judge's consent, but consent under this subsection is not necessary if the alteration is required by subsection (6).
 
 (8) This section applies only to Judges who are appointed as Judges of the Court of Appeal.
 
 <details><summary>Amendment history</summary>
 
-- Section 57A was inserted, as from 20 May 2004, by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45).
+- Section 57A: inserted, on 20 May 2004, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -2713,7 +2634,7 @@ Provided that, with the prior approval of the Governor-General, any Judge of the
 
 #### 58 Court of Appeal to sit in divisions
 
-(1) Except as provided in sections [58D](#DLM146975) and [61A](#DLM147301), for the purposes of any proceedings in the Court of Appeal, the Court sits in divisions comprising 3 Judges.
+(1) Except as provided in [sections 58D](#DLM146975) and [61A](#DLM147301), for the purposes of any proceedings in the Court of Appeal, the Court sits in divisions comprising 3 Judges.
 
 (2) *\[Repealed\]*
 
@@ -2736,17 +2657,9 @@ for the consideration of a Full Court of the Court of Appeal, and in that case a
 
 <details><summary>Amendment history</summary>
 
-- Section 58 was substituted, as from 1 January 1958, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) Judicature Amendment Act 1957 (1957 No 9).
-- Subsection (1A) was inserted, as from 27 June 1973, by section 2 Judicature Amendment Act 1973 (1973 No 8).
-- Subsection (1A) was amended, as from 21 October 1974, by section 6(1) Judicature Amendment Act 1974 (1974 No 57) by substituting the expression “6” for the expression “12”.
-- Subsection (1B) was inserted, as from 21 October 1974, by section 6(2) Judicature Amendment Act 1974 (1974 No 57).
-- Subsections (1C) and (1D) were inserted, as from 7 October 1977, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32).
-- Section 58 was substituted, as from 13 December 1979, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Subsections (9) to (11) were inserted, as from 14 October 1981, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) Judicature Amendment Act 1981 (1981 No 40).
-- Sections 58 to 58B were substituted, as from 1 August 1998, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
-- Subsection (1) was amended, as from 7 August 2006, by section [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) Judicature Amendment Act 2006 (2006 No 16) by omitting the words “in subsection (2) and”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/184-judicature-amendment-act-2006-commencement-order-2006.md) [Judicature Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/184-judicature-amendment-act-2006-commencement-order-2006.md) (SR 2006/184).
-- Subsection (2)(b) was repealed, as from 1 January 2004, by section [48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (2) was repealed, as from 7 August 2006, by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) Judicature Amendment Act 2006 (2006 No 16). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/184-judicature-amendment-act-2006-commencement-order-2006.md) [Judicature Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/184-judicature-amendment-act-2006-commencement-order-2006.md) (SR 2006/184).
+- Section 58: substituted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 58(1): amended, on 7 August 2006, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
+- Section 58(2): repealed, on 7 August 2006, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
 
 </details>
 
@@ -2756,28 +2669,26 @@ for the consideration of a Full Court of the Court of Appeal, and in that case a
 
 (1) For the purposes of any criminal proceeding that is heard by a division, the Court of Appeal comprises
 
-- (a) Three Judges of the Court of Appeal holding office under section [57(2)](#DLM146928); or
-- (b) Two Judges of the Court of Appeal holding office under section [57(2)](#DLM146928) and 1 Judge of the High Court nominated by the Chief Justice under subsection [(2)](#DLM146961); or
-- (c) One Judge of the Court of Appeal holding office under section [57(2)](#DLM146928) and 2 Judges of the High Court nominated by the Chief Justice under subsection [(2)](#DLM146961).
+- (a) Three Judges of the Court of Appeal holding office under [section 57(2)](#DLM146928); or
+- (b) Two Judges of the Court of Appeal holding office under [section 57(2)](#DLM146928) and 1 Judge of the High Court nominated by the Chief Justice under subsection (2); or
+- (c) One Judge of the Court of Appeal holding office under [section 57(2)](#DLM146928) and 2 Judges of the High Court nominated by the Chief Justice under subsection (2).
 
-(2) Except where the work of the High Court renders it impracticable for the Chief Justice to do so, the Chief Justice must from time to time, after consulting the President of the Court of Appeal and the Chief High Court Judge, nominate the Judges of the High Court who may comprise members of the Court of Appeal for the purposes of any proceeding or proceedings to which subsection [(1)](#DLM146961) relates.
+(2) Except where the work of the High Court renders it impracticable for the Chief Justice to do so, the Chief Justice must from time to time, after consulting the President of the Court of Appeal and the Chief High Court Judge, nominate the Judges of the High Court who may comprise members of the Court of Appeal for the purposes of any proceeding or proceedings to which subsection (1) relates.
 
-(3) Every nomination under subsection [(2)](#DLM146961) must be made either
+(3) Every nomination under subsection (2) must be made either
 
 - (a) In respect of a specified case or specified cases; or
 - (b) In respect of every case to be heard by the Court of Appeal during a specified period not exceeding 3 months.
 
 (4) For the purposes of this section, the term **criminal proceeding** means
 
-- (a) Any appeal or application to the Court of Appeal under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (other than under section [406](../1961/43-crimes-act-1961.md#DLM332183) of that Act) or under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742):
+- (a) Any appeal or application to the Court of Appeal under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (other than under [section 406](../1961/43-crimes-act-1961.md#DLM332183) of that Act) or under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742):
 - (b) Any case stated for the opinion of the Court of Appeal under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
 <details><summary>Amendment history</summary>
 
-- Section 58A was inserted, as from 1 April 1980, by section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Section 58A was substituted, as from 1 October 1991, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991 (1991 No 60).
-- Sections 58 to 58B were substituted, as from 1 August 1998, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
-- Subsection (2) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by inserting the words “and the Chief High Court Judge” after the words “President of the Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 58A: substituted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 58A(2): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -2787,13 +2698,13 @@ for the consideration of a Full Court of the Court of Appeal, and in that case a
 
 (1) For the purposes of any civil proceeding that is heard by a division of the Court, the Court of Appeal comprises
 
-- (a) Three Judges of the Court of Appeal holding office under section [57(2)](#DLM146928); or
-- (b) Two Judges of the Court of Appeal holding office under section [57(2)](#DLM146928) and 1 Judge of the High Court nominated by the Chief Justice under subsection [(2)](#DLM146967); or
-- (c) One Judge of the Court of Appeal holding office under section [57(2)](#DLM146928) and 2 Judges of the High Court nominated by the Chief Justice under subsection [(2)](#DLM146967).
+- (a) Three Judges of the Court of Appeal holding office under [section 57(2)](#DLM146928); or
+- (b) Two Judges of the Court of Appeal holding office under [section 57(2)](#DLM146928) and 1 Judge of the High Court nominated by the Chief Justice under subsection (2); or
+- (c) One Judge of the Court of Appeal holding office under [section 57(2)](#DLM146928) and 2 Judges of the High Court nominated by the Chief Justice under subsection (2).
 
-(2) Except where the work of the High Court renders it impracticable for the Chief Justice to do so, the Chief Justice must from time to time, after consulting the President of the Court of Appeal and the Chief High Court Judge, nominate the Judges of the High Court who may comprise members of the Court of Appeal for the purposes of any proceeding or proceedings to which subsection [(1)](#DLM146967) relates.
+(2) Except where the work of the High Court renders it impracticable for the Chief Justice to do so, the Chief Justice must from time to time, after consulting the President of the Court of Appeal and the Chief High Court Judge, nominate the Judges of the High Court who may comprise members of the Court of Appeal for the purposes of any proceeding or proceedings to which subsection (1) relates.
 
-(3) Every nomination under subsection [(2)](#DLM146967) must be made either
+(3) Every nomination under subsection (2) must be made either
 
 - (a) In respect of a specified case or specified cases; or
 - (b) In respect of every case to be heard by the Court of Appeal during a specified period not exceeding 3 months.
@@ -2801,15 +2712,14 @@ for the consideration of a Full Court of the Court of Appeal, and in that case a
 (4) For the purposes of this section, the term **civil proceeding** means
 
 - (a) Any appeal to the Court of Appeal against any judgment or order given or made in a proceeding other than a criminal proceeding:
-- (b) Any application relating to an appeal of the kind mentioned in paragraph [(a)](#DLM146967):
-- (c) Any application for leave to bring an appeal of the kind mentioned in paragraph [(a)](#DLM146967):
-- (d) Any proceeding transferred to the Court of Appeal under section [64](#DLM147313).
+- (b) Any application relating to an appeal of the kind mentioned in paragraph (a):
+- (c) Any application for leave to bring an appeal of the kind mentioned in paragraph (a):
+- (d) Any proceeding transferred to the Court of Appeal under [section 64](#DLM147313).
 
 <details><summary>Amendment history</summary>
 
-- Section 58B was inserted, as from 1 October 1991, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991 (1991 No 60).
-- Sections 58 to 58B were substituted, as from 1 August 1998, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
-- Subsection (2) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by inserting the words “and the Chief High Court Judge” after the words “President of the Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 58B: substituted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 58B(2): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -2817,16 +2727,16 @@ for the consideration of a Full Court of the Court of Appeal, and in that case a
 
 #### 58C Assignment of Judges to divisions
 
-(1) Judges are assigned to act as members of a criminal or civil division of the Court of Appeal in accordance with a procedure adopted from time to time by Judges of the Court of Appeal holding office under section [57(2)](#DLM146928).
+(1) Judges are assigned to act as members of a criminal or civil division of the Court of Appeal in accordance with a procedure adopted from time to time by Judges of the Court of Appeal holding office under [section 57(2)](#DLM146928).
 
-(2) The President of the Court of Appeal must publish in the *Gazette* any procedure adopted under subsection [(1)](#DLM146972).
+(2) The President of the Court of Appeal must publish in the *Gazette* any procedure adopted under subsection (1).
 
-(3) A Judge of the High Court who is eligible to act as a Judge of a division of the Court of Appeal because of a nomination made under section [58A(2)](#DLM146961) or section [58B(2)](#DLM146967) may not be assigned to a division without the concurrence of the Chief Justice and the Chief High Court Judge.
+(3) A Judge of the High Court who is eligible to act as a Judge of a division of the Court of Appeal because of a nomination made under [section 58A(2)](#DLM146961) or [section 58B(2)](#DLM146967) may not be assigned to a division without the concurrence of the Chief Justice and the Chief High Court Judge.
 
 <details><summary>Amendment history</summary>
 
-- Sections 58C to 58G were inserted, as from 1 August 1998, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
-- Subsection (3) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by adding the words “and the Chief High Court Judge”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 58C: inserted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 58C(3): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -2834,9 +2744,9 @@ for the consideration of a Full Court of the Court of Appeal, and in that case a
 
 #### 58D Court of Appeal to Sit as Full Court in certain cases
 
-(1) Subject to subsection [(3)](#DLM146975), a Full Court consists of 5 Judges.
+(1) Subject to subsection (3), a Full Court consists of 5 Judges.
 
-(2) Subject to section [58F](#DLM146980), a Full Court is constituted only by Judges of the Court of Appeal holding office under section [57(2)](#DLM146928).
+(2) Subject to [section 58F](#DLM146980), a Full Court is constituted only by Judges of the Court of Appeal holding office under [section 57(2)](#DLM146928).
 
 (3) Where, pending the determination of any proceeding, 1 or more of the members of a Full Court before whom the proceeding is being heard or was heard
 
@@ -2848,14 +2758,14 @@ it is not necessary for that proceeding to be reheard, and the remaining members
 
 (4) The Court of Appeal must sit as a Full Court to hear and determine
 
-- (a) Cases that are considered, in accordance with the procedure adopted under section [58E](#DLM146978), to be of sufficient significance to warrant the consideration of a Full Court:
-- (b) Any proceeding, case, or question referred under section [58(6)](#DLM146949) for hearing and determination by a Full Court:
-- (c) Any appeal from a decision of the Court Martial Appeal Court under section [10](../1953/100-courts-martial-appeals-act-1953.md#DLM283262) of the [Court Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966).
+- (a) Cases that are considered, in accordance with the procedure adopted under [section 58E](#DLM146978), to be of sufficient significance to warrant the consideration of a Full Court:
+- (b) Any proceeding, case, or question referred under [section 58(6)](#DLM146949) for hearing and determination by a Full Court:
+- (c) Any appeal from a decision of the Court Martial Appeal Court under [section 10](../1953/100-courts-martial-appeals-act-1953.md#DLM283262) of the Court Martial Appeals Act 1953.
 
 <details><summary>Amendment history</summary>
 
-- Sections 58C to 58G were inserted, as from 1 August 1998, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
-- Subsection (1) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by omitting the words “or 7”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 58D: inserted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 58D(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 58D(4)(c): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 
 </details>
@@ -2864,13 +2774,13 @@ it is not necessary for that proceeding to be reheard, and the remaining members
 
 #### 58E Cases of sufficient significance for Full Court
 
-(1) The question whether a case is of sufficient significance to warrant the consideration of a Full Court must be determined in accordance with the procedure which those Judges of the Court of Appeal holding office under section [57(2)](#DLM146928) from time to time adopt.
+(1) The question whether a case is of sufficient significance to warrant the consideration of a Full Court must be determined in accordance with the procedure which those Judges of the Court of Appeal holding office under [section 57(2)](#DLM146928) from time to time adopt.
 
-(2) The President of the Court of Appeal must publish in the *Gazette* any procedure adopted by the Judges of the Court of Appeal under subsection [(1)](#DLM146978).
+(2) The President of the Court of Appeal must publish in the *Gazette* any procedure adopted by the Judges of the Court of Appeal under subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Sections 58C to 58G were inserted, as from 1 August 1998, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
+- Section 58E: inserted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 
 </details>
 
@@ -2880,17 +2790,17 @@ it is not necessary for that proceeding to be reheard, and the remaining members
 
 (1) Whenever the President of the Court of Appeal certifies in writing that due to
 
-- (a) The illness or absence on leave of any of the Judges holding office under section [57(2)](#DLM146928); or
+- (a) The illness or absence on leave of any of the Judges holding office under [section 57(2)](#DLM146928); or
 - (b) The need for the expertise of a specific Judge of the High Court in a particular case; or
 - (c) Any other exceptional circumstances,
 
-it is necessary for a specified Judge who has been assigned to a division of the Court under section [58C](#DLM146972) to sit as a member of the Full Court, that Judge may sit as a member of the Full Court.
+it is necessary for a specified Judge who has been assigned to a division of the Court under [section 58C](#DLM146972) to sit as a member of the Full Court, that Judge may sit as a member of the Full Court.
 
 (2) No more than 1 Judge of the High Court may sit as a member of the Full Court at any one time.
 
 <details><summary>Amendment history</summary>
 
-- Sections 58C to 58G were inserted, as from 1 August 1998, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
+- Section 58F: inserted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 
 </details>
 
@@ -2904,7 +2814,7 @@ it is necessary for a specified Judge who has been assigned to a division of the
 
 <details><summary>Amendment history</summary>
 
-- Sections 58C to 58G were inserted, as from 1 August 1998, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
+- Section 58G: inserted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 
 </details>
 
@@ -2916,16 +2826,13 @@ it is necessary for a specified Judge who has been assigned to a division of the
 
 (2) If the Judges present are equally divided in opinion, the judgment or order appealed from or under review is taken to be affirmed.
 
-(3) The delivery of the judgment of the Court of Appeal may be effected in any manner provided by rules made under section [51C](#DLM146607).
+(3) The delivery of the judgment of the Court of Appeal may be effected in any manner provided by rules made under [section 51C](#DLM146607).
 
 <details><summary>Amendment history</summary>
 
-- Section 59 was repealed, as from 1 February 1914, by section 8(5) Judicature Amendment Act 1913 (1913 No 41).
-- A new section 59 was inserted, as from 1 January 1958, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) Judicature Amendment Act 1957 (1957 No 9).
-- Subsection (1) was amended, as from 1 October 1991, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991 (1991 No 60) by substituting the words “Subject to sections 58A and 58B of this Act,” for the words “Subject to section 58A of this Act,”.
-- Sections 59 and 60 were substituted, as from 1 August 1998, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
-- Subsection (1) was substituted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (3) was inserted, as from 7 August 2006, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) Judicature Amendment Act 2006 (2006 No 16). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/184-judicature-amendment-act-2006-commencement-order-2006.md) [Judicature Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/184-judicature-amendment-act-2006-commencement-order-2006.md) (SR 2006/184).
+- Section 59: substituted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 59(1): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 59(3): inserted, on 7 August 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
 
 </details>
 
@@ -2943,9 +2850,9 @@ it is necessary for a specified Judge who has been assigned to a division of the
 
 <details><summary>Amendment history</summary>
 
-- Section 60 was substituted, as from 1 January 1958, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) Judicature Amendment Act 1957 (1957 No 9).
-- Sections 59 and 60 were substituted, as from 1 August 1998, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
-- Subsections (2) and (3) were substituted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 60: substituted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 60(2): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 60(3): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -2955,10 +2862,7 @@ it is necessary for a specified Judge who has been assigned to a division of the
 
 <details><summary>Amendment history</summary>
 
-- Section 60A was inserted, as from 7 October 1977, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32).
-- Subsection (4) was amended, as from 1 April 1980, by section [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124) by substituting the words “sections 58A and” for the word “section”.
-- Subsection (4) was amended, as from 1 October 1991, by section [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991 (1991 No 60) by substituting the words “sections 58A, 58B, and” for the words “sections 58A and”.
-- Section 60A was repealed, as from 1 August 1998, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
+- Section 60A: repealed, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 
 </details>
 
@@ -2978,21 +2882,20 @@ Where, by reason of the absence of all or any one or more of the Judges of the C
 
 (1) In any civil appeal or in any civil proceeding before the Court of Appeal, any Judge of that Court, sitting in Chambers, may make such incidental orders and give such incidental directions as he thinks fit, not being an order or a direction that determines the appeal or disposes of any question or issue that is before the Court in the appeal or proceeding.
 
-(2) Every order or direction made or given by a Judge of the Court of Appeal under subsection [(1)](#DLM147301) of this section may be discharged or varied by any Judges of that Court who together have jurisdiction, in accordance with section [58A](#DLM146961) or section [58B](#DLM146967) or section [58D](#DLM146975), as the case may be, to hear and determine the proceeding.
+(2) Every order or direction made or given by a Judge of the Court of Appeal under subsection (1) of this section may be discharged or varied by any Judges of that Court who together have jurisdiction, in accordance with [section 58A](#DLM146961) or [section 58B](#DLM146967) or [section 58D](#DLM146975), as the case may be, to hear and determine the proceeding.
 
 (3) Any Judge of the Court of Appeal may review a decision of the Registrar made within the civil jurisdiction of the Court under a power conferred on the Registrar by any rule of Court, and may confirm, modify, or revoke that decision as he thinks fit.
 
-(4) The provisions of this section shall apply notwithstanding anything in section [58](#DLM146949).
+(4) The provisions of this section shall apply notwithstanding anything in [section 58](#DLM146949).
 
 (5) This section shall have effect from a date to be appointed by the Governor-General by Order in Council.
 
 <details><summary>Amendment history</summary>
 
-- Section 61A was inserted, as from 31 January 1978, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32). *See* clause [3](../../../secondary-legislation/pco-drafted/1977/328-judicature-amendment-act-commencement-order-1977.md#DLM59350) [Judicature Amendment Act Commencement Order 1977](../../../secondary-legislation/pco-drafted/1977/328-judicature-amendment-act-commencement-order-1977.md#DLM59344) (SR 1977/328).
-- Subsection (1) was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the word “proceeding” for the words “cause or matter pending”.
-- Subsection (1) was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “the appeal or proceeding” for the words “such appeal, cause, or matter”.
-- Subsection (2) was amended, as from 1 August 1998, by section [7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52) by substituting the words “section 58A or section 58B or section 58D, as the case may be,” for the words “section 59 of this Act”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
-- Subsection (4) was amended, as from 1 August 1998, by section [7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52) by substituting the words “section 58” for the words “section 59 of this Act”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
+- Section 61A: inserted, on 31 January 1978, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 61A(1): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 61A(2): amended, on 1 August 1998, by [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 61A(4): amended, on 1 August 1998, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 
 </details>
 
@@ -3006,7 +2909,7 @@ The Court of Appeal shall have power to remit any proceedings in any cause pendi
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 62: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -3020,7 +2923,7 @@ All judgments, decrees, and orders of the Court of Appeal may be enforced by the
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 63: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -3034,13 +2937,13 @@ All judgments, decrees, and orders of the Court of Appeal may be enforced by the
 
 (1) If the circumstances of a civil proceeding pending before the High Court are exceptional, the High Court may order that the proceeding be transferred to the Court of Appeal.
 
-(2) Without limiting the generality of subsection [(1)](#DLM147313), the circumstances of a proceeding may be exceptional if
+(2) Without limiting the generality of subsection (1), the circumstances of a proceeding may be exceptional if
 
 - (a) A party to the proceeding intends to submit that a relevant decision of the Court of Appeal should be overruled by the Court of Appeal:
 - (b) The proceeding raises 1 or more issues of considerable public importance that need to be determined urgently, and those issues are unlikely to be determined urgently if the proceeding is heard and determined by both the High Court and the Court of Appeal:
 - (c) The proceeding does not raise any question of fact or any significant question of fact, but does raise 1 or more questions of law that are the subject of conflicting decisions of the High Court.
 
-(3) In deciding whether to transfer a proceeding under subsection [(1)](#DLM147313), a Judge must have regard to the following matters:
+(3) In deciding whether to transfer a proceeding under subsection (1), a Judge must have regard to the following matters:
 
 - (a) The primary purpose of the Court of Appeal as an appellate court:
 - (b) The desirability of obtaining a determination at first instance and a review of that determination on appeal:
@@ -3051,12 +2954,11 @@ All judgments, decrees, and orders of the Court of Appeal may be enforced by the
 
 (4) The fact that the parties to a proceeding agree to the transfer of the proceeding to the Court of Appeal is not in itself a sufficient ground for an order transferring the proceeding.
 
-(5) If the High Court transfers a proceeding under subsection [(1)](#DLM147313), the Court of Appeal has the jurisdiction of the High Court to hear and determine the proceeding.
+(5) If the High Court transfers a proceeding under subsection (1), the Court of Appeal has the jurisdiction of the High Court to hear and determine the proceeding.
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Section 64 was substituted, as from 4 June 1998, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52).
+- Section 64: substituted, on 4 June 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 
 </details>
 
@@ -3066,8 +2968,7 @@ All judgments, decrees, and orders of the Court of Appeal may be enforced by the
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Section 65 was repealed, as from 10 April 2006, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) Judicature Amendment Act 2006 (2006 No 16).
+- Section 65: repealed, on 10 April 2006, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
 
 </details>
 
@@ -3085,7 +2986,7 @@ The Court of Appeal shall have jurisdiction and power to hear and determine appe
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 66: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -3098,21 +2999,19 @@ The Court of Appeal shall have jurisdiction and power to hear and determine appe
 (1) The decision of the High Court on appeal from an inferior court is final, unless a party, on application, obtains leave to appeal against that decision
 
 - (a) to the Court of Appeal; or
-- (b) directly to the Supreme Court (in exceptional circumstances as provided for in section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)).
+- (b) directly to the Supreme Court (in exceptional circumstances as provided for in [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003).
 
-(2) An application under subsection [(1)](#DLM147323) for leave to appeal to the Court of Appeal must be made to the High Court or, if the High Court refuses leave, to the Court of Appeal.
+(2) An application under subsection (1) for leave to appeal to the Court of Appeal must be made to the High Court or, if the High Court refuses leave, to the Court of Appeal.
 
-(3) An application under subsection [(1)](#DLM147323) for leave to appeal directly to the Supreme Court must be made to the Supreme Court.
+(3) An application under subsection (1) for leave to appeal directly to the Supreme Court must be made to the Supreme Court.
 
-(4) If leave to appeal referred to in subsection [(1)(a)](#DLM147323) is obtained, the decision of the Court of Appeal on appeal from the High Court is final unless a party, on application, obtains leave to appeal against that decision to the Supreme Court.
+(4) If leave to appeal referred to in subsection (1)(a) is obtained, the decision of the Court of Appeal on appeal from the High Court is final unless a party, on application, obtains leave to appeal against that decision to the Supreme Court.
 
-(5) Subsections [(1)](#DLM147323), [(3)](#DLM147323), and [(4)](#DLM147323) are subject to the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md).
+(5) Subsections (1), (3), and (4) are subject to the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 67 was amended, as from 1 April 1980, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124) by inserting the words “by the High Court or, where such leave is refused by the Court, then by the Court of Appeal”.
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Section 67 was substituted, as from 10 April 2006, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) Judicature Amendment Act 2006 (2006 No 16).
+- Section 67: substituted, on 10 April 2006, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
 
 </details>
 
@@ -3122,9 +3021,7 @@ The Court of Appeal shall have jurisdiction and power to hear and determine appe
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “any civil proceedings or criminal proceedings” for the words “any cause”, and by substituting the words “the proceedings” for the words “the cause”.
-- The words “the High Court” in subsection (2) were substituted for the words “the Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Section 68 was repealed, as from 10 April 2006, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) Judicature Amendment Act 2006 (2006 No 16).
+- Section 68: repealed, on 10 April 2006, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
 
 </details>
 
@@ -3146,8 +3043,8 @@ The Court of Appeal shall have jurisdiction and power to hear and determine appe
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicial Amendment Act 1972 (1972 No 130) by substituting the words “such jury district as the Court directs” for the words “the judicial district in which the alleged offence was committed or the accused was apprehended, or from the judicial district in which such sitting of the Court of Appeal takes place (or from some other judicial district if sufficient reason is shown to the Court),”. *See* clause 2 Judicature Amendment Act Commencement Order 1972 (SR 1972/36).
-- The words “High Court” in subsection (1) were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 69(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 69(1): amended, on 1 April 1973, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicial Amendment Act 1972 (1972 No 130).
 
 </details>
 
@@ -3159,7 +3056,7 @@ The Court of Appeal shall have jurisdiction and power to hear and determine appe
 
 <details><summary>Amendment history</summary>
 
-- Section 70 was repealed, as from 1 April 1958, by section [214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) Summary Proceedings Act 1957 (1957 No 87).
+- Section 70: repealed, on 1 April 1958, by [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
 
 </details>
 
@@ -3173,8 +3070,7 @@ The Court of Appeal shall have jurisdiction and power to hear and determine appe
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (3) were repealed, as from 11 October 1930, by section 4 Judicature Amendment Act 1930 (1930 No 14).
-- Section 71 was repealed, as from 1 January 1986, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 71: repealed, on 1 January 1986, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -3186,8 +3082,7 @@ The Court of Appeal shall have jurisdiction and power to hear and determine appe
 
 <details><summary>Amendment history</summary>
 
-- Section 71A was inserted, as from 22 October 1965, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/62-judicature-amendment-act-1965.md) Judicature Amendment Act 1965 (1965 No 62).
-- Section 71A was renumbered as section 88A, as from 19 October 1966, by section 3(1) Judicature Amendment Act 1966 (1966 No 67).
+- Section 71A: repealed on 19 October 1966, by section 3(1) of the Judicature Amendment Act 1966 (1966 No 67).
 
 </details>
 
@@ -3203,9 +3098,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 April 1973, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130) by omitting the words “within his district”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36)
-- The words “High Court” in subsection (2) were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Section 72 was substituted, as from 22 May 1997, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md) Judicature Amendment Act 1997 (1997 No 10). *See* sections [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md) of that Act for the validations and savings provisions.
+- Section 72: substituted, on 22 May 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md) of the Judicature Amendment Act 1997 (1997 No 10).
 
 </details>
 
@@ -3231,7 +3124,7 @@ The Court of Appeal shall have in the custody of the Registrar a seal for the se
 
 <details><summary>Amendment history</summary>
 
-- Section 75 was repealed, as from 1 January 1931, by section 4 Judicature Amendment Act 1930 (1930 No 14).
+- Section 75: repealed, on 1 January 1931, by section 4 of the Judicature Amendment Act 1930 (1930 No 14).
 
 </details>
 
@@ -3249,7 +3142,7 @@ The Court of Appeal shall have in the custody of the Registrar a seal for the se
 
 <details><summary>Amendment history</summary>
 
-- Section 76 was repealed, as from 1 January 1910, by section [15](../1909/13-inferior-courts-procedure-act-1909.md#DLM176913) Inferior Courts Procedure Act 1909 (1909 No 13).
+- Section 76: repealed, on 1 January 1910, by [section 15](../1909/13-inferior-courts-procedure-act-1909.md#DLM176913) of the Inferior Courts Procedure Act 1909 (1909 No 13).
 
 </details>
 
@@ -3263,7 +3156,7 @@ The Court of Appeal shall have in the custody of the Registrar a seal for the se
 
 <details><summary>Amendment history</summary>
 
-- Sections 77 to 82 were repealed, as from 1 January 1952, by section [35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) Limitation Act 1950 (1950 No 65).
+- Section 77: repealed, on 1 January 1952, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) of the Limitation Act 1950 (1950 No 65).
 
 </details>
 
@@ -3275,7 +3168,7 @@ The Court of Appeal shall have in the custody of the Registrar a seal for the se
 
 <details><summary>Amendment history</summary>
 
-- Sections 77 to 82 were repealed, as from 1 January 1952, by section [35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) Limitation Act 1950 (1950 No 65).
+- Section 78: repealed, on 1 January 1952, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) of the Limitation Act 1950 (1950 No 65).
 
 </details>
 
@@ -3287,7 +3180,7 @@ The Court of Appeal shall have in the custody of the Registrar a seal for the se
 
 <details><summary>Amendment history</summary>
 
-- Sections 77 to 82 were repealed, as from 1 January 1952, by section [35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) Limitation Act 1950 (1950 No 65).
+- Section 79: repealed, on 1 January 1952, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) of the Limitation Act 1950 (1950 No 65).
 
 </details>
 
@@ -3299,7 +3192,7 @@ The Court of Appeal shall have in the custody of the Registrar a seal for the se
 
 <details><summary>Amendment history</summary>
 
-- Sections 77 to 82 were repealed, as from 1 January 1952, by section [35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) Limitation Act 1950 (1950 No 65).
+- Section 80: repealed, on 1 January 1952, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) of the Limitation Act 1950 (1950 No 65).
 
 </details>
 
@@ -3311,7 +3204,7 @@ The Court of Appeal shall have in the custody of the Registrar a seal for the se
 
 <details><summary>Amendment history</summary>
 
-- Sections 77 to 82 were repealed, as from 1 January 1952, by section [35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) Limitation Act 1950 (1950 No 65).
+- Section 81: repealed, on 1 January 1952, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) of the Limitation Act 1950 (1950 No 65).
 
 </details>
 
@@ -3323,7 +3216,7 @@ The Court of Appeal shall have in the custody of the Registrar a seal for the se
 
 <details><summary>Amendment history</summary>
 
-- Sections 77 to 82 were repealed, as from 1 January 1952, by section [35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) Limitation Act 1950 (1950 No 65).
+- Section 82: repealed, on 1 January 1952, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) of the Limitation Act 1950 (1950 No 65).
 
 </details>
 
@@ -3337,7 +3230,7 @@ The Court of Appeal shall have in the custody of the Registrar a seal for the se
 
 <details><summary>Amendment history</summary>
 
-- Section 83 was repealed, as from 19 October 1956, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/23-contracts-enforcement-act-1956.md) Contracts Enforcement Act 1956 (1956 No 23).
+- Section 83: repealed, on 19 October 1956, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/23-contracts-enforcement-act-1956.md) of the Contracts Enforcement Act 1956 (1956 No 23).
 
 </details>
 
@@ -3363,7 +3256,7 @@ Every person who, being surety for the debt or duty of another, or being liable 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “civil proceedings” for the words “action or other proceeding”.
+- Section 85(1): amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -3397,12 +3290,14 @@ Law Reform (Miscellaneous Provisions) Act 1934 s 3 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 87 was substituted, as from 16 October 1952, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/24-judicature-amendment-act-1952.md) Judicature Amendment Act 1952 (1952 No 24), the new section being based on section 3 Law Reform (Miscellaneous Provisions) Act 1934 (UK).
-- Subsections (1) and (2) were amended, as from 21 October 1974, by section 7(1) Judicature Amendment Act 1974 (1974 No 57) by substituting the words “the prescribed rate”, for the words “five per cent per annum”.
-- Subsections (1) and (2) were amended, as from 13 January 1983, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md) District Courts Amendment Act (No 2) 1982 (1982 No 130) by substituting the words “the High Court or the Court of Appeal” for the words “any Court”.
-- Subsection (1) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “, the Court of Appeal, or the Supreme Court” for the words “or the Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (2) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “, the Court of Appeal, or the Supreme Court” for the words “or the Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (3) was inserted, as from 21 October 1974, by section 7(2) Judicature Amendment Act 1974 (1974 No 57).
+- Section 87: substituted, on 16 October 1952, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/24-judicature-amendment-act-1952.md) of the Judicature Amendment Act 1952 (1952 No 24).
+- Section 87(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 87(1): amended, on 13 January 1983, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md) of the District Courts Amendment Act (No 2) 1982 (1982 No 130).
+- Section 87(1): amended, on 21 October 1974, by section 7(1) of the Judicature Amendment Act 1974 (1974 No 57).
+- Section 87(2): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 87(2): amended, on 13 January 1983, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md) of the District Courts Amendment Act (No 2) 1982 (1982 No 130).
+- Section 87(2): amended, on 21 October 1974, by section 7(1) of the Judicature Amendment Act 1974 (1974 No 57).
+- Section 87(3): inserted, on 21 October 1974, by section 7(2) of the Judicature Amendment Act 1974 (1974 No 57).
 
 </details>
 
@@ -3417,6 +3312,12 @@ In case of any action founded on any negotiable instrument, the Court may order 
 1856 No 3 s 17
 
 ### Continued exercise of powers by judicial officers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 November 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/87-judicature-amendment-act-no-2-1999.md) of the Judicature Amendment Act (No 2) 1999 (1999 No 87).
+
+</details>
 
 <a id="DLM147390"></a>
 
@@ -3436,7 +3337,7 @@ In case of any action founded on any negotiable instrument, the Court may order 
 
 <details><summary>Amendment history</summary>
 
-- Section 88A and the heading “Continued Exercise of Powers by Judicial Officers” were inserted, as from 1 November 1999, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/87-judicature-amendment-act-no-2-1999.md) Judicature Amendment Act (No 2) 1999 (1999 No 87).
+- Section 88A: inserted, on 1 November 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/87-judicature-amendment-act-no-2-1999.md) of the Judicature Amendment Act (No 2) 1999 (1999 No 87).
 
 </details>
 
@@ -3454,10 +3355,7 @@ In case of any action founded on any negotiable instrument, the Court may order 
 
 <details><summary>Amendment history</summary>
 
-- Section 88A was first inserted, as section 71A, as from 22 October 1965, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/62-judicature-amendment-act-1965.md) Judicature Amendment Act 1965 (1965 No 62).
-- Section 71A was renumbered as section 88A, as from 19 October 1966, by section 3 Judicature Amendment Act 1966 (1966 No 67).
-- Section 88A was renumbered as section 88B, as from 15 December 2005, by section [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) Judicature Amendment Act (No 2) 2005 (2005 No 107).
-- The words “High Court” in subsection (1) were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 88B: inserted, as section 88A, on 15 December 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
 
 </details>
 
@@ -3467,7 +3365,7 @@ In case of any action founded on any negotiable instrument, the Court may order 
 
 <details><summary>Amendment history</summary>
 
-- Section 89 was repealed, as from 1 January 1953, by section 79(1) Administration Act 1952 (1952 No 56).
+- Section 89: repealed, on 1 January 1953, by section 79(1) of the Administration Act 1952 (1952 No 56).
 
 </details>
 
@@ -3483,7 +3381,7 @@ Stipulations in contracts as to time or otherwise which would not, before the 13
 
 <details><summary>Amendment history</summary>
 
-- Section 90 was amended, as from 1 January 1986, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “13th day of September 1882 (the date of the coming into force of the Law Amendment Act 1882)” for the words “date mentioned in the last preceding section”.
+- Section 90: amended, on 1 January 1986, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -3493,7 +3391,7 @@ Stipulations in contracts as to time or otherwise which would not, before the 13
 
 <details><summary>Amendment history</summary>
 
-- Section 91 was repealed, as from 1 May 1913, by section 10 Shipping and Seamen Amendment Act 1912 (1912 No 53).
+- Section 91: repealed, on 1 May 1913, by section 10 of the Shipping and Seamen Amendment Act 1912 (1912 No 53).
 
 </details>
 
@@ -3513,7 +3411,7 @@ An acknowledgement in writing by a creditor, or by any person authorised by him 
 
 <details><summary>Amendment history</summary>
 
-- Section 93 was repealed, as from 1 January 1952, by section [35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) Limitation Act 1950 (1950 No 65).
+- Section 93: repealed, on 1 January 1952, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) of the Limitation Act 1950 (1950 No 65).
 
 </details>
 
@@ -3529,7 +3427,7 @@ A judgment against one or more of several persons jointly liable shall not opera
 
 <details><summary>Amendment history</summary>
 
-- Section 94 was amended, as from 1 January 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “civil proceedings” for the words “an action or other proceeding”.
+- Section 94: amended, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -3543,8 +3441,8 @@ A judgment against one or more of several persons jointly liable shall not opera
 
 <details><summary>Amendment history</summary>
 
-- Sections 94A and 94B were inserted, as from 28 September 1958, by section 2 Judicature Amendment Act 1958 (1958 No 40).
-- Section 94A was amended, as from 1 January 1986, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112) by substituting the words “civil proceedings” for the words “an action or other proceeding”.
+- Section 94A: inserted, on 28 September 1958, by section 2 of the Judicature Amendment Act 1958 (1958 No 40).
+- Section 94A: amended, on 1 January 1986, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -3552,11 +3450,11 @@ A judgment against one or more of several persons jointly liable shall not opera
 
 #### 94B Payments made under mistake of law or fact not always recoverable
 
-Relief, whether under section [94A](#DLM147610) of this Act or in equity or otherwise, in respect of any payment made under mistake, whether of law or of fact, shall be denied wholly or in part if the person from whom relief is sought received the payment in good faith and has so altered his position in reliance on the validity of the payment that in the opinion of the Court, having regard to all possible implications in respect of other persons, it is inequitable to grant relief, or to grant relief in full, as the case may be.
+Relief, whether under [section 94A](#DLM147610) of this Act or in equity or otherwise, in respect of any payment made under mistake, whether of law or of fact, shall be denied wholly or in part if the person from whom relief is sought received the payment in good faith and has so altered his position in reliance on the validity of the payment that in the opinion of the Court, having regard to all possible implications in respect of other persons, it is inequitable to grant relief, or to grant relief in full, as the case may be.
 
 <details><summary>Amendment history</summary>
 
-- Sections 94A and 94B were inserted, as from 28 September 1958, by section 2 Judicature Amendment Act 1958 (1958 No 40).
+- Section 94B: inserted, on 28 September 1958, by section 2 of the Judicature Amendment Act 1958 (1958 No 40).
 
 </details>
 
@@ -3566,7 +3464,7 @@ Relief, whether under section [94A](#DLM147610) of this Act or in equity or othe
 
 <details><summary>Amendment history</summary>
 
-- Section 95 was repealed, as from 1 January 1952, by section [35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) Limitation Act 1950 (1950 No 65).
+- Section 95: repealed, on 1 January 1952, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) of the Limitation Act 1950 (1950 No 65).
 
 </details>
 
@@ -3578,7 +3476,7 @@ Relief, whether under section [94A](#DLM147610) of this Act or in equity or othe
 
 <details><summary>Amendment history</summary>
 
-- Section 96 was repealed, as from 1 January 1953, by section 79(1) Administration Act 1952 (1952 No 56).
+- Section 96: repealed, on 1 January 1953, by section 79(1) of the Administration Act 1952 (1952 No 56).
 
 </details>
 
@@ -3590,7 +3488,7 @@ Relief, whether under section [94A](#DLM147610) of this Act or in equity or othe
 
 <details><summary>Amendment history</summary>
 
-- Section 97 was repealed, as from 18 September 1950, by section 3(2) Property Law Amendment Act 1950 (1950 No 27).
+- Section 97: repealed, on 18 September 1950, by section 3(2) of the Property Law Amendment Act 1950 (1950 No 27).
 
 </details>
 
@@ -3602,7 +3500,7 @@ Relief, whether under section [94A](#DLM147610) of this Act or in equity or othe
 
 <details><summary>Amendment history</summary>
 
-- Section 98 was repealed, as from 1 January 1970, by section 35(1) Guardianship Act 1968 (1968 No 63).
+- Section 98: repealed, on 1 January 1970, by section 35(1) of the Guardianship Act 1968 (1968 No 63).
 
 </details>
 
@@ -3632,7 +3530,7 @@ then, after the commencement of that Act,
 
 <details><summary>Amendment history</summary>
 
-- Section 98A was inserted, as from 1 January 1986, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 98A: inserted, on 1 January 1986, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -3658,9 +3556,8 @@ Generally in all matters in which there is any conflict or variance between the 
 
 <details><summary>Amendment history</summary>
 
-- Section 99A was inserted, as from 20 October 1972, by section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130).
-- Section 99A was substituted, as from 1 January 1986, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
-- Subsection (2) was amended, as from 1 July 1995 by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the Department for Courts” for the words “Secretary for Justice”.
+- Section 99A: substituted, on 1 January 1986, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 99A(2): amended, on 1 July 1995 by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
 
@@ -3681,10 +3578,10 @@ Generally in all matters in which there is any conflict or variance between the 
 
 <details><summary>Amendment history</summary>
 
-- Sections 99B to 99D were inserted, as from 31 August 1999, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/88-judicature-rules-committee-and-technical-advisers-amendment-act-1999.md) Judicature (Rules Committee and Technical Advisers) Amendment Act 1999 (1999 No 88).
-- Subsection (1) was amended, as from 1 January 2004, by section [45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by omitting the word “civil”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (1) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by inserting the words “or the Supreme Court” after the words “Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
-- Subsection (4) was repealed, as from 1 January 2004, by section [45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 99B: inserted, on 31 August 1999, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/88-judicature-rules-committee-and-technical-advisers-amendment-act-1999.md) of the Judicature (Rules Committee and Technical Advisers) Amendment Act 1999 (1999 No 88).
+- Section 99B(1): amended, on 1 January 2004, by [section 45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 99B(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 99B(4): repealed, on 1 January 2004, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -3703,11 +3600,11 @@ Generally in all matters in which there is any conflict or variance between the 
 - (a) Be fixed by the Court of Appeal; and
 - (b) Include a daily fee for any day on which the technical adviser is required to assist the Court.
 
-(5) Civil or criminal proceedings may not be commenced against a technical adviser in relation to advice given to the Court of Appeal in good faith under section [99B](#DLM147630).
+(5) Civil or criminal proceedings may not be commenced against a technical adviser in relation to advice given to the Court of Appeal in good faith under [section 99B](#DLM147630).
 
 <details><summary>Amendment history</summary>
 
-- Sections 99B to 99D were inserted, as from 31 August 1999, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/88-judicature-rules-committee-and-technical-advisers-amendment-act-1999.md) Judicature (Rules Committee and Technical Advisers) Amendment Act 1999 (1999 No 88).
+- Section 99C: inserted, on 31 August 1999, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/88-judicature-rules-committee-and-technical-advisers-amendment-act-1999.md) of the Judicature (Rules Committee and Technical Advisers) Amendment Act 1999 (1999 No 88).
 
 </details>
 
@@ -3715,9 +3612,9 @@ Generally in all matters in which there is any conflict or variance between the 
 
 #### 99D Procedure and rules relating to technical advisers
 
-(1) The Court of Appeal may adopt any procedures and practices in relation to the advice of a technical adviser as it considers just, but those procedures and practices are subject to any rules referred to in subsection [(2)](#DLM147637).
+(1) The Court of Appeal may adopt any procedures and practices in relation to the advice of a technical adviser as it considers just, but those procedures and practices are subject to any rules referred to in subsection (2).
 
-(2) Rules may be made under section [51C](#DLM146607) relating to
+(2) Rules may be made under [section 51C](#DLM146607) relating to
 
 - (a) The appointment of technical advisers, including (without limitation)
   - (i) The information to be given to the parties to an appeal, before a technical adviser is appointed for the appeal,
@@ -3728,7 +3625,7 @@ Generally in all matters in which there is any conflict or variance between the 
 
 <details><summary>Amendment history</summary>
 
-- Sections 99B to 99D were inserted, as from 31 August 1999, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/88-judicature-rules-committee-and-technical-advisers-amendment-act-1999.md) Judicature (Rules Committee and Technical Advisers) Amendment Act 1999 (1999 No 88).
+- Section 99D: inserted, on 31 August 1999, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/88-judicature-rules-committee-and-technical-advisers-amendment-act-1999.md) of the Judicature (Rules Committee and Technical Advisers) Amendment Act 1999 (1999 No 88).
 
 </details>
 
@@ -3738,13 +3635,13 @@ Generally in all matters in which there is any conflict or variance between the 
 
 (1) Where the physical or mental condition of a person who is a party to any civil proceedings is relevant to any matter in question in those proceedings, the High Court may order that that person submit himself to examination at a time and place specified in the order by one or more medical practitioners named in the order.
 
-(2) A person required by an order under subsection [(1)](#DLM147639) of this section to submit to examination may have a medical practitioner chosen by that person attend that person's examination.
+(2) A person required by an order under subsection (1) of this section to submit to examination may have a medical practitioner chosen by that person attend that person's examination.
 
 (3) The Court may order that the party seeking the order pay to the person to be examined a reasonable sum to meet that person's travelling and other expenses of and incidental to the examination, including the expenses of having a medical practitioner chosen by that person attend that person's examination.
 
-(4) Where an order is made under subsection [(1)](#DLM147639) of this section, the person required by that order to submit to examination shall do all things reasonably requested, and answer all questions reasonably asked of that person, by the medical practitioner for the purposes of the examination.
+(4) Where an order is made under subsection (1) of this section, the person required by that order to submit to examination shall do all things reasonably requested, and answer all questions reasonably asked of that person, by the medical practitioner for the purposes of the examination.
 
-(5) If a person ordered under subsection [(1)](#DLM147639) of this section to submit to examination fails, without reasonable excuse, to comply with the order, or in any way obstructs the examination, the Court may, on terms, stay the proceedings or strike out the pleading of that person.
+(5) If a person ordered under subsection (1) of this section to submit to examination fails, without reasonable excuse, to comply with the order, or in any way obstructs the examination, the Court may, on terms, stay the proceedings or strike out the pleading of that person.
 
 (6) This section applies to the Crown and every Department of the public service.
 
@@ -3752,7 +3649,7 @@ Generally in all matters in which there is any conflict or variance between the 
 
 <details><summary>Amendment history</summary>
 
-- Section 100 was substituted, as from 1 January 1986, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 100: substituted, on 1 January 1986, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -3760,36 +3657,37 @@ Generally in all matters in which there is any conflict or variance between the 
 
 #### 100A Regulations
 
-(1) Notwithstanding anything in sections [51](#DLM146493) and [51C](#DLM146607) of this Act, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) Notwithstanding anything in [sections 51](#DLM146493) and [51C](#DLM146607) of this Act, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) Prescribing the matters in respect of which fees are payable under this Act:
 - (b) Prescribing scales of fees for the purposes of this Act and for the purposes of any proceedings before the High Court or the Court of Appeal, whether under this Act or any other enactment:
 - (c) Prescribing the fees, travelling allowances, and expenses payable to interpreters and to persons giving evidence in proceedings to which this Act applies:
-- (d) in order to promote access to justice, empowering Registrars or Deputy Registrars of the High Court and the Court of Appeal to waive, reduce, or postpone the payment of a fee required in connection with a proceeding or an intended proceeding, or to refund, in whole or in part, such a fee that has already been paid, if satisfied on the basis of criteria specified under paragraph [(da)](#DLM147641) that
+- (d) in order to promote access to justice, empowering Registrars or Deputy Registrars of the High Court and the Court of Appeal to waive, reduce, or postpone the payment of a fee required in connection with a proceeding or an intended proceeding, or to refund, in whole or in part, such a fee that has already been paid, if satisfied on the basis of criteria specified under paragraph (da) that
   - (i) the person otherwise responsible for payment of the fee is unable to pay or absorb the fee in whole or in part; or
   - (ii) unless 1 or more of those powers are exercised in respect of a proceeding that concerns a matter of genuine public interest, the proceeding is unlikely to be commenced or continued:
-- (da) prescribing, for the purposes of the exercise of a power under paragraph [(d)](#DLM147641), the criteria
+- (da) prescribing, for the purposes of the exercise of a power under paragraph (d), the criteria
   - (i) for assessing a person's ability to pay a fee; and
   - (ii) for identifying proceedings that concern matters of genuine public interest:
 - (db) empowering Registrars or Deputy Registrars of the High Court and the Court of Appeal to postpone the payment of a fee pending the determination of
-  - (i) an application for the exercise of a power specified in paragraph [(d)](#DLM147641); or
-  - (ii) an application for review under section [100B](#DLM147648):
+  - (i) an application for the exercise of a power specified in paragraph (d); or
+  - (ii) an application for review under [section 100B](#DLM147648):
 - (dc) making provision in relation to the postponement, under the regulations, of the payment of any fee, which provision may (without limitation) include provision
   - (i) for the recovery of the fee after the expiry of the period of postponement; and
   - (ii) for restrictions to apply (after the expiry of the period of postponement and so long as the fee remains unpaid) on the steps that may be taken in the proceedings in respect of which the fee is payable:
-- (dd) providing for the manner in which an application for the exercise of a power specified in paragraph [(d)](#DLM147641) or paragraph [(db)](#DLM147641) is to be made, including, without limitation, requiring such an application to be in a form approved for the purpose by the chief executive of the Department for Courts:
+- (dd) providing for the manner in which an application for the exercise of a power specified in paragraph (d) or paragraph (db) is to be made, including, without limitation, requiring such an application to be in a form approved for the purpose by the chief executive of the Department for Courts:
 - (e) Altering or revoking any rules relating to fees contained in the High Court Rules or the Court of Appeal Rules or any other rules of Court.
 
-(2) No fee is payable for an application for the exercise of a power specified in subsection [(1)(d)](#DLM147641) or [(db)](#DLM147641).
+(2) No fee is payable for an application for the exercise of a power specified in subsection (1)(d) or (db).
 
 <details><summary>Amendment history</summary>
 
-- Section 100A was inserted, as from 1 January 1969, by section 3(1) Judicature Amendment Act (No 2) 1968 (1968 No 59).
-- Paragraph (ba) was inserted, as from 14 October 1981, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) Judicature Amendment Act 1981 (1981 No 40).
-- Section 100A was substituted, as from 1 January 1986, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
-- Subsection (1)(d) was substituted, as from 9 October 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) Judicature Amendment Act 2001 (2001 No 83).
-- Subsection (1)(da) to (dd) were inserted, as from 9 October 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) Judicature Amendment Act 2001 (2001 No 83).
-- Subsection (2) was inserted, as from 9 October 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) Judicature Amendment Act 2001 (2001 No 83).
+- Section 100A: substituted, on 1 January 1986, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 100A(1)(d): substituted, on 9 October 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
+- Section 100A(1)(da): inserted, on 9 October 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
+- Section 100A(1)(db): inserted, on 9 October 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
+- Section 100A(1)(dc): inserted, on 9 October 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
+- Section 100A(1)(dd): inserted, on 9 October 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
+- Section 100A(2): inserted, on 9 October 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
 
 </details>
 
@@ -3797,12 +3695,12 @@ Generally in all matters in which there is any conflict or variance between the 
 
 #### 100B Reviews of decisions of Registrars concerning fees
 
-(1) Any person who is aggrieved by any decision of a Registrar or Deputy Registrar under regulations made under section [100A(d)](#DLM147641) may apply for a review,
+(1) Any person who is aggrieved by any decision of a Registrar or Deputy Registrar under regulations made under [section 100A(d)](#DLM147641) may apply for a review,
 
 - (a) in the case of a decision by the Registrar or a Deputy Registrar of the Court of Appeal, to a Judge of that Court:
 - (b) in the case of a decision by a Registrar or Deputy Registrar of the High Court, to a Judge or a Master of that Court.
 
-(2) An application under subsection [(1)](#DLM147648) may be made within 20 working days after the date on which the applicant is notified of the decision of the Registrar or Deputy Registrar, or within any further time that the Judge or Master allows on application made for that purpose either before or after the expiration of those 20 working days.
+(2) An application under subsection (1) may be made within 20 working days after the date on which the applicant is notified of the decision of the Registrar or Deputy Registrar, or within any further time that the Judge or Master allows on application made for that purpose either before or after the expiration of those 20 working days.
 
 (3) Applications under this section may be made on an informal basis.
 
@@ -3819,7 +3717,7 @@ Generally in all matters in which there is any conflict or variance between the 
 
 <details><summary>Amendment history</summary>
 
-- Section 100B was inserted, as from 9 October 2001, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) Judicature Amendment Act 2001 (2001 No 83).
+- Section 100B: inserted, on 9 October 2001, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
 
 </details>
 
@@ -3829,7 +3727,7 @@ Generally in all matters in which there is any conflict or variance between the 
 
 <details><summary>Amendment history</summary>
 
-- Section 101 was repealed, as from 29 September 1954, by section 23(1) Defamation Act 1954 (1954 No 46).
+- Section 101: repealed, on 29 September 1954, by section 23(1) of the Defamation Act 1954 (1954 No 46).
 
 </details>
 
@@ -3839,7 +3737,7 @@ Generally in all matters in which there is any conflict or variance between the 
 
 ## Schedule 1 Enactments consolidated
 
-Section [1(2)](#DLM144699)
+[s 1(2)](#DLM144699)
 
 - 1856, No 3-The Law Amendment Act 1856.
 - 1874, No 14-The Imprisonment for Debt Abolition Act 1874: Section 15.
@@ -3870,7 +3768,6 @@ High Court Rules substituted by section 8(1) of 2008 No 90. Section 8(2) of that
 <details><summary>Amendment history</summary>
 
 - Schedule 2: substituted, on 1 February 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
-- Schedule 2 was substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -3960,7 +3857,7 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 **hearing in chambers** means a hearing that takes place in circumstances in which the general public is not admitted, except with the leave of the Judge, and includes any conference held under these rules
 
-**interlocutory application** means an application made in accordance with [rule 7.19](#DLM1818877) or [7.41](#DLM1818901)
+**interlocutory application** means an application made in accordance with [rule 7.19](#DLM1818877) or 7.41
 
 **interlocutory order**—
 
@@ -4200,7 +4097,7 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 A failure to comply with [rule 1.11](#DLM1818550) does not prevent a person speaking Māori at a case management conference or pre-trial conference or hearing, but—
 
-- (a) the court may adjourn the conference or hearing to enable the Registrar to arrange for a person who holds a certificate of competency under [section 15(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) or (c) of the Maori Language Act 1987 or some other person competent to interpret Māori to be available at the adjourned case management conference or hearing:
+- (a) the court may adjourn the conference or hearing to enable the Registrar to arrange for a person who holds a certificate of competency under [section 15(2)(a) or (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md)of the Maori Language Act 1987 or some other person competent to interpret Māori to be available at the adjourned case management conference or hearing:
 - (b) the court may treat the failure to comply as a relevant consideration in an award of costs.
 
 1908 No 89 Schedule 2 r 65B
@@ -4209,7 +4106,7 @@ A failure to comply with [rule 1.11](#DLM1818550) does not prevent a person spea
 
 #### 1.14 Translation may be ordered by court
 
-(1) The court may at any time order that a translation into the Māori language, complying with [rule 1.12(2)](#DLM1818551) to (7), of any document served, before or after the making of the order, upon a Māori concerned in a proceeding be served on that Māori, whether or not he or she has applied for it under rule 1.12(1).
+(1) The court may at any time order that a translation into the Māori language, complying with [rule 1.12(2) to (7)](#DLM1818551), of any document served, before or after the making of the order, upon a Māori concerned in a proceeding be served on that Māori, whether or not he or she has applied for it under rule 1.12(1).
 
 (2) An order may be made subject to such terms and conditions as the court thinks just.
 
@@ -4353,7 +4250,7 @@ When the time for doing any act at a registry of the court expires on a day on w
 
 (3) Despite subclause (1), an Associate Judge does not have jurisdiction or powers in respect of the matters specified in—
 
-- (a) [section 26J(3)](#DLM146092) and (4) of the Act; or
+- (a) [section 26J(3) and (4)](#DLM146092)of the Act; or
 - (b) [section 26P(1)](#DLM146424) of the Act.
 
 1908 No 89 Schedule 2 r 61A
@@ -4562,6 +4459,20 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 
 1908 No 89 Schedule 2 r 21
 
+<a id="DLM2604304"></a>
+
+#### 3.3A Vacations
+
+(1) There is to be a long vacation beginning on 20 December and ending with the close of 31 January.
+
+(2) There is to be an Easter vacation beginning on the day before Good Friday and ending with the close of the Saturday following Easter.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 3.3A: inserted, on 1 December 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486510) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+
+</details>
+
 <a id="DLM1818588"></a>
 
 #### 3.4 Epidemics and emergencies
@@ -4578,7 +4489,7 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 subpart 2: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 Part 3 subpart 2: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -4861,7 +4772,7 @@ In determining an application under [rule 3.13](#DLM1818603), or a request for p
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 subpart 3: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 Part 3 subpart 3: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -5219,7 +5130,7 @@ If a defendant claims against another defendant in circumstances in which (had t
 
 (2) The statement of claim—
 
-- (a) must comply with the requirements of [subpart 6 of Part 5](#DLM1818732); and
+- (a) must comply with the requirements of [subpart 6](#DLM1818732) of Part 5; and
 - (b) in particular, must state the nature of the question or issue sought to be determined and the nature and extent of any relief or remedy claimed against the other defendant.
 
 1908 No 89 Schedule 2 r 164
@@ -5768,7 +5679,7 @@ In this rule and [rules 4.58 to 4.64](#DLM1818694), unless the context otherwise
 
 (1) When a claimant has issued a proceeding against the applicant in respect of the debt or money or chattels referred to in [rule 4.58(1)](#DLM1818694), and in cases within rule 4.58(2), the application must be an interlocutory application in the proceeding.
 
-(2) Subject to [rules 4.61 to 4.64](#DLM1818697), [subpart 2 of Part 7](#DLM1818876) of these rules applies to the application.
+(2) Subject to [rules 4.61 to 4.64](#DLM1818697), [subpart 2](#DLM1818876) of Part 7 of these rules applies to the application.
 
 (3) In other cases the application must be made by filing and serving a statement of claim and notice of proceeding under [Part 5](#DLM1818701).
 
@@ -7101,7 +7012,7 @@ A document is treated as served on a person on the date on which the solicitor f
 
 (1) A statement of claim must not be served on Christmas Day, New Year’s Day, or Good Friday.
 
-(2) [Section 54 of the Act](#DLM146632) is not affected.
+(2) [Section 54](#DLM146632) of the Act is not affected.
 
 1908 No 89 Schedule 2 r 207
 
@@ -9126,10 +9037,16 @@ If a Judge considers that a party has impeded the process of discovery and inspe
 (2) If the Judge does not specify the person or the group or class of persons, the affidavit of documents may be made as follows:
 
 - (a) by the person required to make discovery:
-- (b) if the person required to make discovery is a corporation or a body of persons empowered by law to sue or be sued (whether in the name of the body or in the name of the holder of a registry), by a person who meets the requirements of [rule 9.82](#DLM1819113):
+- (b) if the person required to make discovery is a corporation or a body of persons empowered by law to sue or be sued (whether in the name of the body or in the name of the holder of an office), by a person who meets the requirements of [rule 9.82](#DLM1819113):
 - (c) if the person required to make discovery is the Crown, an officer of the Crown who sues or is sued in an official capacity, or as representing a government department, by an officer of the Crown.
 
 1908 No 89 Schedule 2 r 306
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 8.30(2)(b): amended, on 1 December 2009, by [rule 5](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486512) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+
+</details>
 
 <a id="DLM1818995"></a>
 
@@ -10001,13 +9918,21 @@ Unless otherwise directed by the court or required or authorised by these rules 
 
 (3) The names of more than 1 witness may be included in an order of subpoena, but it is not necessary to show the names on the written request.
 
+(4) Upon receiving a written request under this rule the Registrar must forthwith issue the order or orders of subpoena requested.
+
 1908 No 89 Schedule 2 r 497
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 9.52(4): added, on 1 December 2009, by [rule 6](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486517) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+
+</details>
 
 <a id="DLM1819079"></a>
 
 #### 9.53 Service of subpoena
 
-The order of subpoena must be served on the witness personally, by leaving a sealed copy of it with the witness, together with any allowances and travelling expenses required by [section 56A(3) of the Act](#DLM146664).
+The order of subpoena must be served on the witness personally, by leaving a sealed copy of it with the witness, together with any allowances and travelling expenses required by [section 56A(3)](#DLM146664) of the Act.
 
 1908 No 89 Schedule 2 r 498
 
@@ -10462,8 +10387,8 @@ If it appears to the taker that the person making the affidavit is wholly or par
 
 **Registrar** includes—
 
-- (a) a Deputy Registrar of the High Court:
-- (b) a Registrar of a District Court:
+- (a) a Deputy Registrar of the High Court
+- (b) a Registrar of a District Court
 - (c) a Deputy Registrar of a District Court
 
 **solicitor** means a person enrolled as a barrister and solicitor of the High Court.
@@ -10794,6 +10719,94 @@ If a case stated does not state the facts and documents sufficiently to enable t
 At the request of the court, the Solicitor-General must appoint counsel to appear and be heard as counsel assisting the court.
 
 1908 No 89 Schedule 2 r 438A
+
+<a id="DLM2604308"></a>
+
+### Subpart 6 Hearings by video link
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 6: added, on 1 December 2009, by [rule 7](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486523) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+
+</details>
+
+<a id="DLM2604309"></a>
+
+#### 10.23 Interpretation
+
+In this subpart,—
+
+**eligible persons** means the persons that the Judge considers should be treated as eligible persons for the purposes of a hearing by video link
+
+**judicial location** means the courtroom or other place where the Judge hearing a matter by video link is located
+
+**remote location** means the courtroom or other place, outside the judicial location, where a party, witness, counsel, or other person participating in the hearing of a matter by video link is located
+
+**video link** means facilities that enable audio and visual communication between persons at a judicial location and persons at a remote location.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 10.23: added, on 1 December 2009, by [rule 7](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486523) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+
+</details>
+
+<a id="DLM2604318"></a>
+
+#### 10.24 Judge may preside at hearing of certain matters by video link
+
+(1) For the purposes of [section 26IB](#DLM146090) of the Act, a Judge may, by video link, preside at the hearing of any matter referred to in [section 26I](#DLM146070) of the Act.
+
+(2) A Judge may direct that a matter be heard by video link on the application of 1 or more parties or on the Judge's own initiative.
+
+(3) This rule is subject to [rule 10.25](#DLM2604319).
+
+(4) This rule does not limit or affect the inherent jurisdiction of the court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 10.24: added, on 1 December 2009, by [rule 7](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486523) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+
+</details>
+
+<a id="DLM2604319"></a>
+
+#### 10.25 Requirements for hearing by video link
+
+A Judge must not preside at the hearing of a matter by video link under [rule 10.24](#DLM2604318) unless he or she is satisfied that—
+
+- (a) the judicial location and every remote location is equipped with facilities that will—
+  - (i) enable all eligible persons at every remote location to see and hear the Judge and all eligible persons at the judicial location; and
+  - (ii) enable the Judge and all eligible persons at the judicial location to see and hear all eligible persons at every remote location; and
+  - (iii) enable any document necessary for the purposes of the hearing to be viewed at both the judicial location and every remote location; and
+- (b) use of a video link is, in all the circumstances, consistent with fairness and the interests of justice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 10.25: added, on 1 December 2009, by [rule 7](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486523) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+
+</details>
+
+<a id="DLM2604320"></a>
+
+#### 10.26 Incidental directions
+
+(1) A Judge presiding at the hearing of a matter by video link under [rule 10.24](#DLM2604318) may give directions concerning the procedure for the hearing as he or she thinks fit.
+
+(2) Without limiting subclause (1), the Judge may—
+
+- (a) direct that an officer of the court, or other person approved by the court, be present to operate video equipment:
+- (b) direct that an officer of the court, or other person approved by the court, be present to assist in the hearing, and in particular to—
+  - (i) introduce persons appearing or witnesses giving evidence:
+  - (ii) assist with the administration of oaths and affirmations:
+  - (iii) assist with the implementation of any directions or requests given or made by the Judge:
+- (c) direct seating arrangements at a remote location to ensure all participants in the hearing can be seen and heard:
+- (d) direct when the video link must be operational in relation to his or her own entry to, or rising from, the judicial location.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 10.26: added, on 1 December 2009, by [rule 7](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486523) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+
+</details>
 
 <a id="DLM1819155"></a>
 
@@ -11856,7 +11869,7 @@ The court may, on the application of a party dissatisfied with the Registrar's d
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 Part 15: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -11870,12 +11883,12 @@ In this Part, unless the context otherwise requires,
 
 **Act** means the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
 
-**Petition**
+**petition**
 
-- (a) Means an election petition presented under section [229(3)](../1993/87-electoral-act-1993.md#DLM310428) of the Act (that is, an election petition relating to either
+- (a) Means an election petition presented under [section 229(3)](../1993/87-electoral-act-1993.md#DLM310428) of the Act (that is, an election petition relating to either
   - (i) The return of a member of Parliament representing an electoral district; or
   - (ii) A failure to present a return at an election for a member of Parliament representing an electoral district); and
-- (b) Includes a petition complaining of no return that the Court, under section [229(2)](../1993/87-electoral-act-1993.md#DLM310428) of the Act, allows to be heard as provided with respect to an ordinary petition under section [229(3)](../1993/87-electoral-act-1993.md#DLM310428) of the Act:
+- (b) Includes a petition complaining of no return that the Court, under [section 229(2)](../1993/87-electoral-act-1993.md#DLM310428) of the Act, allows to be heard as provided with respect to an ordinary petition under [section 229(3)](../1993/87-electoral-act-1993.md#DLM310428) of the Act:
 
 **Registrar of Electors** means, in relation to an electoral district, the Registrar of Electors appointed under the Act for that district
 
@@ -11885,7 +11898,7 @@ SR 1996/218 r 3
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 796: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -11893,11 +11906,11 @@ SR 1996/218 r 3
 
 #### 797 Application of this Part
 
-This Part applies to the determination, under sections [230 to 257](../1993/87-electoral-act-1993.md#DLM310429) of the Act, of a petition.
+This Part applies to the determination, under [sections 230 to 257](../1993/87-electoral-act-1993.md#DLM310429) of the Act, of a petition.
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 797: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -11905,30 +11918,30 @@ This Part applies to the determination, under sections [230 to 257](../1993/87-e
 
 #### 798 Application of other rules and practice of Court
 
-(1) The other Parts of these rules (except the rules referred to in subclause [(2)](#DLM157792)), and the general practice of the Court, apply where this Part applies except so far as they are modified by or inconsistent with the Act or this Part.
+(1) The other Parts of these rules (except the rules referred to in subclause (2)), and the general practice of the Court, apply where this Part applies except so far as they are modified by or inconsistent with the Act or this Part.
 
 (2) The following rules do not apply where this Part applies:
 
-- (a) Rule [16](#DLM147780) (How security to be given):
-- (b) Rule [60](#DLM148170) (Power to make order for security for costs):
-- (c) Rules [98 to 104](#DLM148785) (Change of parties by death, etc):
-- (d) Rule [106](#DLM148903) (Proceeding commenced by filing statement of claim):
-- (e) Rule [107](#DLM148905) (Proper office of the Court):
-- (f) Rule [120](#DLM148937) (Notice of proceeding to be filed with statement of claim):
-- (g) Rule [121](#DLM148939) (Requirements as to notice of proceeding):
-- (h) Rule [122](#DLM148941) (Place and time for filing statement of defence):
-- (i) Rule [123](#DLM148943) (Place of trial):
-- (j) Rule [129](#DLM148959) (Filing and service of statement of defence):
-- (k) Rule [130](#DLM148962) (Requirements as to statement of defence):
-- (l) Rules [135 to 144](#DLM149302) (Summary judgment procedure):
-- (m) rules [433 to 438AA](#DLM152837) (allocation of hearing dates and setting down date):
-- (n) Rule [474](#DLM154230) (Discontinuance of cause of action):
-- (o) Rule [481](#DLM154264) (Mode of trial).
+- (a) [Rule 16](#DLM147780) (How security to be given):
+- (b) [Rule 60](#DLM148170) (Power to make order for security for costs):
+- (c) [Rules 98 to 104](#DLM148785) (Change of parties by death, etc):
+- (d) [Rule 106](#DLM148903) (Proceeding commenced by filing statement of claim):
+- (e) [Rule 107](#DLM148905) (Proper office of the Court):
+- (f) [Rule 120](#DLM148937) (Notice of proceeding to be filed with statement of claim):
+- (g) [Rule 121](#DLM148939) (Requirements as to notice of proceeding):
+- (h) [Rule 122](#DLM148941) (Place and time for filing statement of defence):
+- (i) [Rule 123](#DLM148943) (Place of trial):
+- (j) [Rule 129](#DLM148959) (Filing and service of statement of defence):
+- (k) [Rule 130](#DLM148962) (Requirements as to statement of defence):
+- (l) [Rules 135 to 144](#DLM149302) (Summary judgment procedure):
+- (m) [Rules 433 to 438AA](#DLM152837) (allocation of hearing dates and setting down date):
+- (n) [Rule 474](#DLM154230) (Discontinuance of cause of action):
+- (o) [Rule 481](#DLM154264) (Mode of trial).
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
-- Subclause (2)(m) was substituted, as from 24 November 2003, by rule [18](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219214) High Court Amendment Rules 2003 (SR 2003/280). *See* rule [19](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219215) of those Rules as to the transitional provisions.
+- Schedule 2 rule 798: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 798(2)(m): substituted, on 24 November 2003, by [rule 18](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219214) of the High Court Amendment Rules 2003 (SR 2003/280).
 
 </details>
 
@@ -11940,7 +11953,7 @@ This Part applies to the determination, under sections [230 to 257](../1993/87-e
 
 (1) A petition must
 
-- (a) Be in form [83](#DLM160757), and contain the information required by that form; and
+- (a) Be in [form 83](#DLM160757), and contain the information required by that form; and
 - (b) Be signed by the petitioner or, if there are 2 or more petitioners, each petitioner; and
 - (c) Be presented to the Court by being filed in the registry of the Court nearest to the place where the election was held.
 
@@ -11948,7 +11961,7 @@ This Part applies to the determination, under sections [230 to 257](../1993/87-e
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 799: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -11962,7 +11975,7 @@ A petition must be served as nearly as may be in the manner in which a statement
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 800: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -11974,13 +11987,13 @@ A petition must be served as nearly as may be in the manner in which a statement
 
 (1) Within 7 days of the filing of a petition, a petitioner must, at his or her own expense, publish the petition in a newspaper circulating in the district to which the petition relates.
 
-(2) On an application made by a petitioner for the purpose, the Court may order that a petition need not be advertised in accordance with subclause [(1)](#DLM158302).
+(2) On an application made by a petitioner for the purpose, the Court may order that a petition need not be advertised in accordance with subclause (1).
 
 SR 1996/218 r 17
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 801: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12004,7 +12017,7 @@ SR 1996/218 r 16
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 802: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12020,7 +12033,7 @@ SR 1996/218 r 23
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 803: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12039,7 +12052,7 @@ SR 1996/218 r 24
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 804: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12060,7 +12073,7 @@ SR 1996/218 r 24
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 805: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12085,13 +12098,13 @@ SR 1996/218 r 24
 - (a) To the Registrar of the Court; and
 - (b) To any other party to the proceeding at that party's address for service.
 
-(4) A petitioner must also deliver to the Registrar of the Court enough copies of that list to enable the Registrar to supply the copies required to be supplied under rule [808](#DLM158319).
+(4) A petitioner must also deliver to the Registrar of the Court enough copies of that list to enable the Registrar to supply the copies required to be supplied under [rule 808](#DLM158319).
 
 SR 1996/218 r 29
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 806: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12102,7 +12115,7 @@ SR 1996/218 r 29
 (1) This rule applies if
 
 - (a) A petitioner in a petition complains of an unlawful election or return and claims the seat for some person; and
-- (b) A respondent to the petition intends to give evidence, under section [236(8)](../1993/87-electoral-act-1993.md#DLM310439) of the Act, to prove that that person was not duly elected.
+- (b) A respondent to the petition intends to give evidence, under [section 236(8)](../1993/87-electoral-act-1993.md#DLM310439) of the Act, to prove that that person was not duly elected.
 
 (2) If this rule applies, the respondent must prepare a list of
 
@@ -12114,13 +12127,13 @@ SR 1996/218 r 29
 - (a) To the Registrar of the Court; and
 - (b) To any other party to the proceeding at that party's address for service.
 
-(4) The respondent must also deliver to the Registrar of the Court enough copies of that list to enable the Registrar to supply the copies required to be supplied under rule [808](#DLM158319).
+(4) The respondent must also deliver to the Registrar of the Court enough copies of that list to enable the Registrar to supply the copies required to be supplied under [rule 808](#DLM158319).
 
 SR 1996/218 r 30
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 807: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12128,13 +12141,13 @@ SR 1996/218 r 30
 
 #### 808 Inspection and supply of lists
 
-On a request for the purpose by any person at the office of the Court, the Registrar of the Court must allow the person to inspect, or supply the person with a copy of, a list delivered to the Registrar under rule [806](#DLM158315) or rule [807](#DLM158317).
+On a request for the purpose by any person at the office of the Court, the Registrar of the Court must allow the person to inspect, or supply the person with a copy of, a list delivered to the Registrar under [rule 806](#DLM158315) or [rule 807](#DLM158317).
 
 SR 1996/218 r 32
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 808: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12142,7 +12155,7 @@ SR 1996/218 r 32
 
 <a id="DLM158322"></a>
 
-#### 809 Notice of time and place appointed for trial of petition under section [236](../1993/87-electoral-act-1993.md#DLM310439) of the Act
+#### 809 Notice of time and place appointed for trial of petition under section 236 of the Act
 
 (1) The Court must appoint a time at or after which the petition is to be tried.
 
@@ -12153,13 +12166,13 @@ SR 1996/218 r 32
 - (a) Give a notice of the time and place appointed for the trial to each party to the proceeding at that party's address for service; and
 - (b) Publish a notice of the time and place appointed for the trial in a newspaper circulating in the district to which the petition relates.
 
-(4) A notice of the time and place appointed for the trial must be in form [85](#DLM160764).
+(4) A notice of the time and place appointed for the trial must be in [form 85](#DLM160764).
 
 SR 1996/218 rr 35, 36, 37
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 809: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12174,13 +12187,13 @@ SR 1996/218 rr 35, 36, 37
 - (a) Serve a copy of a notice of intention to apply for leave to withdraw the petition on each respondent to the petition; and
 - (b) Publish a notice of intention to apply for leave to withdraw the petition at least once in a newspaper circulating in the district to which the petition relates.
 
-(2) A notice of intention to apply for leave to withdraw a petition must be in form [86](#DLM160767) and contain the information required by that form.
+(2) A notice of intention to apply for leave to withdraw a petition must be in [form 86](#DLM160767) and contain the information required by that form.
 
 SR 1996/218 r 40
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 810: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12188,13 +12201,13 @@ SR 1996/218 r 40
 
 #### 811 Form of application for leave to withdraw petition
 
-An application for leave to withdraw a petition must be in form [87](#DLM160770).
+An application for leave to withdraw a petition must be in [form 87](#DLM160770).
 
 SR 1996/218 r 42
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 811: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12209,13 +12222,13 @@ SR 1996/218 r 42
 (3) The Registrar of the Court must, in such manner as the Court may direct, give notice of the time and place of the hearing to
 
 - (a) Each respondent; and
-- (b) Each person who, under rule [813(b)](#DLM158331), gives notice of an intention to apply to be substituted as a petitioner.
+- (b) Each person who, under [rule 813(b)](#DLM158331), gives notice of an intention to apply to be substituted as a petitioner.
 
 SR 1996/218 r 41
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 812: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12225,14 +12238,14 @@ SR 1996/218 r 41
 
 A person may, at a hearing of an application for leave to withdraw a petition, apply to be substituted as a petitioner in respect of the petition, if (and only if)
 
-- (a) The person would, under section [230(1)](../1993/87-electoral-act-1993.md#DLM310429) of the Act, have been entitled to have presented the petition; and
+- (a) The person would, under [section 230(1)](../1993/87-electoral-act-1993.md#DLM310429) of the Act, have been entitled to have presented the petition; and
 - (b) The person has given the Registrar of the Court, within 7 days after the publication of the notice of intention to apply for leave to withdraw the petition, written notice that the person intends to apply to be substituted as a petitioner in respect of the petition.
 
 SR 1996/218 r 44
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 813: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12240,20 +12253,20 @@ SR 1996/218 r 44
 
 <a id="DLM158334"></a>
 
-#### 814 Notice of abatement of petition under section [255(3)](../1993/87-electoral-act-1993.md#DLM310461) of the Act
+#### 814 Notice of abatement of petition under section 255(3) of the Act
 
-(1) If a petition abates under section [255(1)](../1993/87-electoral-act-1993.md#DLM310461) of the Act (because of the death of a sole petitioner or of the survivor of several petitioners), the Registrar of the Court must, on learning of the death,
+(1) If a petition abates under [section 255(1)](../1993/87-electoral-act-1993.md#DLM310461) of the Act (because of the death of a sole petitioner or of the survivor of several petitioners), the Registrar of the Court must, on learning of the death,
 
 - (a) Serve a notice of the abatement on each respondent; and
 - (b) Publish the notice of the abatement at least once in a newspaper circulating in the district to which the petition relates.
 
-(2) A notice of the abatement must be in form [88](#DLM160773).
+(2) A notice of the abatement must be in [form 88](#DLM160773).
 
 SR 1996/218 r 45
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 814: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12261,13 +12274,13 @@ SR 1996/218 r 45
 
 #### 815 Application to be substituted as petitioner on abatement
 
-An application under section [255(3)](../1993/87-electoral-act-1993.md#DLM310461) of the Act (to be substituted as petitioner on the abatement of a petition) must be made by written notice given to the Registrar of the Court.
+An application under [section 255(3)](../1993/87-electoral-act-1993.md#DLM310461) of the Act (to be substituted as petitioner on the abatement of a petition) must be made by written notice given to the Registrar of the Court.
 
 SR 1996/218 r 46
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 815: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12275,7 +12288,7 @@ SR 1996/218 r 46
 
 <a id="DLM158339"></a>
 
-#### 816 Notice of respondent's death or loss of seat before trial of petition under section [256(1)(a)](../1993/87-electoral-act-1993.md#DLM310463) or [(c)](../1993/87-electoral-act-1993.md#DLM310463) of the Act
+#### 816 Notice of respondent's death or loss of seat before trial of petition under section 256(1)(a) or (c) of the Act
 
 (1) This rule applies if, before the trial of a petition, a respondent (other than a Returning Officer or a Registrar of Electors) dies or loses his or her seat because the House of Representatives resolves that his or her seat is vacant.
 
@@ -12291,13 +12304,13 @@ SR 1996/218 r 47
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 816: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
 <a id="DLM158341"></a>
 
-#### 817 Notice of intention not to oppose petition under section [256(1)(b)](../1993/87-electoral-act-1993.md#DLM310463) of the Act
+#### 817 Notice of intention not to oppose petition under section 256(1)(b) of the Act
 
 (1) A respondent to a petition (other than a Returning Officer or a Registrar of Electors) who does not intend to oppose the petition must give written notice of that intention to the Registrar of the Court at least 10 days before the time appointed for the trial of the petition.
 
@@ -12311,7 +12324,7 @@ SR 1996/218 r 48
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 817: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12319,13 +12332,13 @@ SR 1996/218 r 48
 
 #### 818 Notice of application to be admitted as respondent to oppose petition
 
-An application under section [256(1)](../1993/87-electoral-act-1993.md#DLM310463) of the Act (to be admitted as a respondent to oppose a petition) must be made by written notice given to the Registrar of the Court.
+An application under [section 256(1)](../1993/87-electoral-act-1993.md#DLM310463) of the Act (to be admitted as a respondent to oppose a petition) must be made by written notice given to the Registrar of the Court.
 
 SR 1996/218 r 49
 
 <details><summary>Amendment history</summary>
 
-- Part 15, comprising rr 796 to 818, was inserted, as from 1 December 1998, by rule [2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 rule 818: inserted, on 1 December 1998, by [rule 2](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM262897) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -12802,7 +12815,7 @@ A party who alleges that any item in an accounting party’s account is erroneou
 
 #### 16.13 Admission of items
 
-Except to the extent shown in a notice given under [rule 16.11 or 16.12](#DLM1819307), all items in the account must be treated as correct.
+Except to the extent shown in a notice given under [rule 16.11](#DLM1819307) or [16.12](#DLM1819308), all items in the account must be treated as correct.
 
 1908 No 89 Schedule 2 r 395
 
@@ -12889,7 +12902,7 @@ A court ordering an account of the debts of a deceased person may order—
 
 A court ordering an account of legacies may order interest to be paid—
 
-- (a) at the rate prescribed by or under [section 39](../1969/52-administration-act-1969.md#DLM392858)of the Administration Act 1969 from the end of 1 year after the death of the deceased; or
+- (a) at the rate prescribed by or under [section 39](../1969/52-administration-act-1969.md#DLM392858) of the Administration Act 1969 from the end of 1 year after the death of the deceased; or
 - (b) at any rate of interest and time of payment directed by the will.
 
 1908 No 89 Schedule 2 r 403
@@ -14344,7 +14357,7 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 
 #### 17.88 Arrest of absconding debtor
 
-(1) The plaintiff may make an application without notice for an order to arrest and imprison a defendant under [section 55 of the Act](#DLM146653).
+(1) The plaintiff may make an application without notice for an order to arrest and imprison a defendant under [section 55](#DLM146653) of the Act.
 
 (2) The defendant may at any time before or after arrest apply to the court to rescind or vary the order or to be discharged from custody, or for other relief.
 
@@ -14356,10 +14369,10 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 
 #### 17.89 Process for order to arrest and imprison defendant
 
-(1) An order to arrest and imprison a defendant under [section 55 of the Act](#DLM146653) must be—
+(1) An order to arrest and imprison a defendant under [section 55](#DLM146653) of the Act must be—
 
 - (a) in [form E 11](#DLM1817664); or
-- (b) if [section 55(3) of the Act](#DLM146653) applies, in [form E 12](#DLM1817665).
+- (b) if [section 55(3)](#DLM146653) of the Act applies, in [form E 12](#DLM1817665).
 
 (2) Concurrent orders may be issued for arrest in different places.
 
@@ -14373,7 +14386,7 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 
 #### 17.90 Security by absconding debtor
 
-(1) The security to be given by a defendant to discharge an order to arrest and imprison him or her under [section 55 of the Act](#DLM146653) may be—
+(1) The security to be given by a defendant to discharge an order to arrest and imprison him or her under [section 55](#DLM146653) of the Act may be—
 
 - (a) a deposit in court of the amount mentioned in the order; or
 - (b) a bond to the plaintiff by the defendant and 2 sufficient sureties; or
@@ -14709,7 +14722,7 @@ Applications to the court under the following enactments must be made by origina
 - (o) [section 12(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors’ Contracts Act 1969:
 - (p) [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 (subject to [Part 22](#DLM1819574) of these rules):
 - (q) [sections 128](../1999/126-personal-property-securities-act-1999.md#DLM47125), [131](../1999/126-personal-property-securities-act-1999.md#DLM47128), [167](../1999/126-personal-property-securities-act-1999.md#DLM47195), [168](../1999/126-personal-property-securities-act-1999.md#DLM47197), [179](../1999/126-personal-property-securities-act-1999.md#DLM47624), [181](../1999/126-personal-property-securities-act-1999.md#DLM47626), [182](../1999/126-personal-property-securities-act-1999.md#DLM47627), and [186](../1999/126-personal-property-securities-act-1999.md#DLM47633) of the Personal Property Securities Act 1999:
-- (r) the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
+- (r) the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
 - (s) [sections 126](../2007/91-property-law-act-2007.md#DLM969297), [136](../2007/91-property-law-act-2007.md#DLM969307), [244](../2007/91-property-law-act-2007.md#DLM969451), [248](../2007/91-property-law-act-2007.md#DLM969455), [253](../2007/91-property-law-act-2007.md#DLM969460), [254](../2007/91-property-law-act-2007.md#DLM969461), [258](../2007/91-property-law-act-2007.md#DLM969465), [261](../2007/91-property-law-act-2007.md#DLM969469), and 357 of the Property Law Act 2007:
 - (t) the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
 - (u) the [Reciprocal Enforcement of Judgments Act 1934](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216422):
@@ -14722,6 +14735,12 @@ Applications to the court under the following enactments must be made by origina
   - (ii) the enactment continues to apply to the applicant.
 
 1908 No 89 Schedule 2 r 458D(1)(a)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 19.2(r): substituted, on 1 December 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md#DLM2439513) of the High Court (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/313).
+
+</details>
 
 <a id="DLM1819490"></a>
 
@@ -14863,6 +14882,20 @@ The following office holders may seek the directions of the court by originating
 (3) The affidavit filed in support of an originating application under [section 294(5)](../1993/105-companies-act-1993.md#DLM322302) or [295](../1993/105-companies-act-1993.md#DLM322303) of the Companies Act 1993 must have attached to it a copy of the notice under section 294(1) of that Act.
 
 1908 No 89 Schedule 2 r 458EA
+
+<a id="DLM2604331"></a>
+
+#### 19.12A Special provisions for service of applications to remove caveats or set aside statutory demands
+
+(1) An originating application under [section 143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 for the removal of a caveat may be served, in accordance with [rule 6.5](#DLM1818818), at the address for service stated in the caveat.
+
+(2) An originating application under [section 290](../1993/105-companies-act-1993.md#DLM321971) of the Companies Act 1993 to set aside a statutory demand may be served, in accordance with [rule 6.5](#DLM1818818), at the address shown in the statutory demand as the creditor's address or the address for payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 19.12A: inserted, on 1 December 2009, by [rule 8](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486525) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+
+</details>
 
 <a id="DLM1819502"></a>
 
@@ -15388,8 +15421,8 @@ In this Part, unless the context otherwise requires,—
 
 **tribunal** includes any—
 
-- (a) Minister of the Crown:
-- (b) government department or officer:
+- (a) Minister of the Crown
+- (b) government department or officer
 - (c) any other person or body that may be required, or is authorised, by or under any Act to state or refer a case for the opinion of the court.
 
 1908 No 89 Schedule 2 r 721
@@ -16059,7 +16092,7 @@ In a proceeding for infringement of a patent, no costs are allowed to the partie
 - (a) the enforcement of judgments at common law by a proceeding commenced under [Part 5](#DLM1818701) or [12](#DLM1819195); or
 - (b) the filing of memorials, and subsequent enforcement, of judgments obtained out of New Zealand ([section 56](#DLM146660) of the Judicature Act 1908).
 
-(3) An application to the court or a Judge under [section 56(4) of the Judicature Act 1908](#DLM146660) for an order that the person against whom the judgment was obtained show cause why enforcement process should not issue must be made by originating application under [Part 19](#DLM1819485).
+(3) An application to the court or a Judge under [section 56(4)](#DLM146660) of the Judicature Act 1908 for an order that the person against whom the judgment was obtained show cause why enforcement process should not issue must be made by originating application under [Part 19](#DLM1819485).
 
 (4) In this Part, unless the context otherwise requires,—
 
@@ -18480,7 +18513,7 @@ The grounds of the appeal may be subsequently amended by leave of the court.
 
 #### 26.14 Leave to appeal to Court of Appeal
 
-An application to the High Court under [clause 5(5) of Schedule 2](../1996/99-arbitration-act-1996.md#DLM405767) for leave to appeal to the Court of Appeal must be filed within 20 working days of the High Court’s determining the appeal under clause 5(4) of Schedule 2.
+An application to the High Court under [clause 5(5)](../1996/99-arbitration-act-1996.md#DLM405767) of Schedule 2 for leave to appeal to the Court of Appeal must be filed within 20 working days of the High Court’s determining the appeal under clause 5(4) of Schedule 2.
 
 1908 No 89 Schedule 2 r 890
 
@@ -22314,7 +22347,7 @@ Signature:
 - (1) You are ordered to attend the High Court at \[*place, date, time*\] and, on each subsequent day until you are discharged from attendance, to give evidence on behalf of the \[*party*\] in this proceeding.
 - (2) *Omit this paragraph if it does not apply.*
 - You are ordered to bring with you and produce at the same time and place \[*details of documents and things to be produced*\].
-- (3) This order of subpoena is issued by \[*full name*\], the party/solicitor for the party\*, with the leave of the Honourable Justice \[*name*\].
+- (3) This order of subpoena is issued by \[*full name*\], the party/solicitor for the party.\*
 
   |  |
   | --- |
@@ -22343,6 +22376,12 @@ Sealed: \[*date*\]
 
 - (3) If, having been tendered or paid allowances and travelling expenses at the appropriate rate, you fail to attend, the court may issue a warrant to arrest you and bring you before the court.
 - (4) The penalty for failing to attend without just excuse is a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 schedule 1 form G25: amended, on 1 December 2009, by [rule 9](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486519) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+
+</details>
 
 <a id="DLM1817636"></a>
 
@@ -26557,7 +26596,7 @@ Signature:
 
 Definition of working day ([Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569))
 
-**Working day** means a day of the week other than—
+**working day** means a day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
@@ -26619,7 +26658,7 @@ Signature:
 
 Definition of working day ([Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569))
 
-**Working day** means a day of the week other than—
+**working day** means a day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
@@ -26703,7 +26742,7 @@ This notice is issued by \[*name and address of judgment creditor*\] in person b
 | --- |
 | \*Select one. |
 
-**Note**: The amount claimed for costs in paragraph 2 must be determined as if the proceeding were a category 2 proceeding specified in Schedule 2 of the High Court Rules and the time allocation were the time allocation for item 18 and band B specified in Schedule 3 of the High Court Rules.
+**Note**: The amount claimed for costs in paragraph 2 must be determined as if the proceeding were a category 2 proceeding specified in [Schedule 2](#DLM1817932) of the High Court Rules and the time allocation were the time allocation for item 18 and band B specified in [Schedule 3](#DLM1817936) of the High Court Rules.
 
 <a id="DLM1817919"></a>
 
@@ -27227,7 +27266,7 @@ The notice filed and served under [section 206(2)](../2006/55-insolvency-act-200
 
 ### B 15 Originating application to order retransfer of property or payment of value under section 207 of Insolvency Act 2006
 
-[nr 24.35(3)](#DLM1819735)
+[r 24.35(3)](#DLM1819735)
 
 *Insert a heading that conforms with [rule 24.5](#DLM1819699).*
 
@@ -27278,9 +27317,9 @@ Signature:
 
 ### 83 Constituency Election Petition
 
-Rule [799(1)(a](#DLM157796)
+[r 799(1)(a)](#DLM157796)
 
-###### Part [8](../1993/87-electoral-act-1993.md#DLM310427), [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
+###### Part 8, Electoral Act 1993
 
 ![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.83_parag.2003_gph.2005_v1.jpg) In the High Court of New Zealand No...................Registry. In the matter of an Election Petition relating to the \[Name of electoral district\] Electoral District Between AB \[and others\], Petitioner(s), and CD \[and others\], Respondent(s) Election This petition relates to the election of a member of Parliament for the Electoral District of: .................. Polling day: .................. Candidate(s): .................. Candidate returned as duly elected by Returning Officer: .................. Day on which the Returning Officer publicly notified result of poll: .................. Petitioner(s) Note: See section 230(1) of the Electoral Act 1993 for the persons who may present a constituency election petition. Name(s): .................. Respondent(s) Name(s): \[Insert the name of the member whose election or return this petition complains of, and, if the petition complains of the conduct of the Returning Officer, the name of the Returning Officer, and, if the petition complains of the conduct of the Registrar of Electors, the name of the Registrar of Electors.\] Grounds The petition is based on the following grounds: .................. .................. .................. .................. .................. Facts The petition relies on the following facts: .................. .................. .................. .................. ..................
 
@@ -27288,7 +27327,7 @@ Rule [799(1)(a](#DLM157796)
 
 <details><summary>Amendment history</summary>
 
-- Forms 83 to 88 were inserted, as from 1 December 1998, by rule [4](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM263342) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 schedule 1 form 83: inserted, on 1 December 1998, by [rule 4](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM263342) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -27296,13 +27335,13 @@ Rule [799(1)(a](#DLM157796)
 
 ### 84 Bond for Security
 
-Rule [805(1)](#DLM158312)
+[r 805(1)](#DLM158312)
 
 ![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.84_gph.2006_v1.jpg) In the High Court of New Zealand No .................. .................. Registry. In the matter of an Election Petition relating to the \[Name of electoral district\] Electoral District Between AB \[and others\], Petitioner(s), and CD \[and others\], Respondent(s) I (or We): \[Insert the full name, residence, and occupation of the, or each, surety\] am (or are jointly and severally) bound to pay to Her Majesty in respect of the Government of New Zealand any amount not exceeding $\[Insert sum\], unless the petitioner(s) pays (or pay) all costs that in proceedings to determine the petition may become payable by the petitioner(s) (a) To any witness summoned on the petitioner's (or s') behalf; and (b) To the respondent(s). The Common Seal etc, or This bond was signed by \[Insert name of the, or each, surety\] at this day of 19 \[Insert signature(s) or seal(s)\] before me Signature: .................. A Solicitor of the High Court of New Zealand (or A Registrar, or Deputy Registrar, of the High Court of New Zealand) (or A Notary Public).
 
 <details><summary>Amendment history</summary>
 
-- Forms 83 to 88 were inserted, as from 1 December 1998, by rule [4](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM263342) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 schedule 1 form 84: inserted, on 1 December 1998, by [rule 4](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM263342) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -27310,13 +27349,13 @@ Rule [805(1)](#DLM158312)
 
 ### 85 Notice of Time and Place Appointed for the Trial of a Constituency Election Petition
 
-Rule [809(4)](#DLM158322)
+[r 809(4)](#DLM158322)
 
 ![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.85_gph.2007_v1.jpg) In the High Court of New Zealand No .................. .................. Registry. In the matter of an Election Petition relating to the \[Name of electoral district\] Electoral District Between AB \[and others\], Petitioner(s), and CD \[and others\], Respondent(s) The petition will be tried at .................. on the .................. day of .................. 19...., at .................. am (or pm), or as soon after that time as the parties may be heard. Dated this .................. day of .................. 19..... Signature: .................. (Deputy) Registrar of the High Court at ..................
 
 <details><summary>Amendment history</summary>
 
-- Forms 83 to 88 were inserted, as from 1 December 1998, by rule [4](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM263342) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 schedule 1 form 86: inserted, on 1 December 1998, by [rule 4](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM263342) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -27324,13 +27363,13 @@ Rule [809(4)](#DLM158322)
 
 ### 86 Notice of Intention to Apply for Leave to Withdraw a Constituency Election Petition
 
-Rule [810(2)](#DLM158325)
+[r 810(2)](#DLM158325)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.86_gph.1923_v1.jpg) In the High Court of New ZealandNo Registry. In the matter of an Election Petition relating to the \[Name of electoral district\] Electoral District Between AB \[and others\], Petitioner(s), and CD \[and others\], Respondent(s) The petitioner(s) will at such time and place as the Court may appoint for the purpose, being at least 7 days after the day of 19, apply to the High Court for leave to withdraw the petition on the grounds that: At the hearing of the application for leave to withdraw the petition, a person may apply to be substituted as a petitioner, if (and only if) (a) The person might in the first instance have presented the petition; and (b) The person has given the Registrar of the Court, within 7 days after the publication of this notice, written notice that the person intends to apply to be substituted. Dated this ..... day of ...... 19.. Signature(s) of Petitioner(s):
+![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.86_gph.1923_v1.jpg) In the High Court of New Zealand No Registry. In the matter of an Election Petition relating to the \[Name of electoral district\] Electoral District Between AB \[and others\], Petitioner(s), and CD \[and others\], Respondent(s) The petitioner(s) will at such time and place as the Court may appoint for the purpose, being at least 7 days after the day of 19, apply to the High Court for leave to withdraw the petition on the grounds that: At the hearing of the application for leave to withdraw the petition, a person may apply to be substituted as a petitioner, if (and only if) (a) The person might in the first instance have presented the petition; and (b) The person has given the Registrar of the Court, within 7 days after the publication of this notice, written notice that the person intends to apply to be substituted. Dated this ..... day of ...... 19.. Signature(s) of Petitioner(s):
 
 <details><summary>Amendment history</summary>
 
-- Forms 83 to 88 were inserted, as from 1 December 1998, by rule [4](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM263342) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 schedule 1 form 86: inserted, on 1 December 1998, by [rule 4](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM263342) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -27338,13 +27377,13 @@ Rule [810(2)](#DLM158325)
 
 ### 87 Application for Leave to Withdraw a Constituency Election Petition
 
-Rule [811](#DLM158327)
+[r 811](#DLM158327)
 
 ![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.87_gph.1925_v1.jpg) In the High Court of New Zealand No .......... .......... Registry. In the matter of an Election Petition relating to the \[Name of electoral district\] Electoral District Between AB \[and others\], Petitioner(s), and CD \[and others\], Respondent(s) The petitioner(s) will on the ..... day of ..... 19.., at ..... am (or pm) (the time and place appointed for the purpose by the Court), or as soon after that time as the petitioner(s) may be heard, apply to the Court for leave to withdraw the petition on the grounds that: .......... and on the grounds that the prescribed notice of the petitioner's (or s') intention to make this application has been duly served and published. Dated this ..... day of ..... 19.. Signature(s) of Petitioner(s): ..........
 
 <details><summary>Amendment history</summary>
 
-- Forms 83 to 88 were inserted, as from 1 December 1998, by rule [4](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM263342) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 schedule 1 form 87: inserted, on 1 December 1998, by [rule 4](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM263342) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -27352,13 +27391,13 @@ Rule [811](#DLM158327)
 
 ### 88 Notice of Abatement of a Constituency Election Petition
 
-Rule [814(2)](#DLM158334)
+[r 814(2)](#DLM158334)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.88_gph.1927_v1.jpg) In the High Court of New Zealand No .......... .......... Registry. In the matter of an Election Petition relating to the \[Name of electoral district\] Electoral District BetweenAB \[and others\], Petitioner(s), and CD \[and others\], Respondent(s) AB \[and others\], Petitioner(s), and CD \[and others\], Respondent(s) This petition has abated because the petitioner (or the survivor of the petitioners) has died. Any person who might in the first instance have presented the petition may apply to the High Court to be substituted as a petitioner, by giving notice to the Registrar of the Court within 28 days from the date of publication of this notice. Dated this ..... day of ..... 19.. Signature: .......... (Deputy) Registrar of the High Court at ..........
+![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.88_gph.1927_v1.jpg) In the High Court of New Zealand No .......... .......... Registry. In the matter of an Election Petition relating to the \[Name of electoral district\] Electoral District Between AB \[and others\], Petitioner(s), and CD \[and others\], Respondent(s) AB \[and others\], Petitioner(s), and CD \[and others\], Respondent(s) This petition has abated because the petitioner (or the survivor of the petitioners) has died. Any person who might in the first instance have presented the petition may apply to the High Court to be substituted as a petitioner, by giving notice to the Registrar of the Court within 28 days from the date of publication of this notice. Dated this ..... day of ..... 19.. Signature: .......... (Deputy) Registrar of the High Court at ..........
 
 <details><summary>Amendment history</summary>
 
-- Forms 83 to 88 were inserted, as from 1 December 1998, by rule [4](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM263342) High Court Amendment Rules (No 2) 1998 (SR 1998/325).
+- Schedule 2 schedule 1 form 88: inserted, on 1 December 1998, by [rule 4](../../../secondary-legislation/pco-drafted/1998/325-high-court-amendment-rules-no-2-1998.md#DLM263342) of the High Court Amendment Rules (No 2) 1998 (SR 1998/325).
 
 </details>
 
@@ -27512,7 +27551,13 @@ Rule [814(2)](#DLM158334)
 |  | (a) | confer with another expert witness: |
 |  | (b) | try to reach agreement with the other expert witness on matters within the field of expertise of the expert witnesses: |
 |  | (c) | prepare and sign a joint witness statement stating the matters on which the expert witnesses agree and the matters on which they do not agree, including the reasons for their disagreement. |
-| 7 | In conferring with another expert witness, the expert witness must exercise independent and professional judgement and must not act on the instructions or directions of any person to withhold or avoid disagreement. |  |
+| 7 | In conferring with another expert witness, the expert witness must exercise independent and professional judgment, and must not act on the instructions or directions of any person to withhold or avoid agreement. |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 schedule 4: amended, on 1 December 2009, by [rule 10](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486514) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+
+</details>
 
 <a id="DLM1817949"></a>
 
@@ -27630,11 +27675,11 @@ The agenda for each pre-trial conference must include—
 
 ## Schedule 3 Rules of the Court of Appeal
 
-Section [71](#DLM147340)
+[s 71](#DLM147340)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 was repealed, as from 21 October 1974, by section 4(2)(a) of the Judicature Amendment Act 1974 (1974 No 57).
+- Schedule 3: repealed, on 21 October 1974, by section 4(2)(a) of the Judicature Amendment Act 1974 (1974 No 57).
 
 </details>
 
@@ -27688,9 +27733,7 @@ Rule 651 is revoked and the following rule substituted:
 >
 > (3) [Rules 272 to 276](#DLM150668) apply to a registrar acting under subclause (2). For this purpose, references in them to “[rule 270](#DLM150657) or [rule 271](#DLM150661)” must be read as references to “rule 651(2)”.
 
-Diane Morcom,
-
-Clerk of the Executive Council.
+Diane Morcom,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 18 October 2007.
 
@@ -27754,7 +27797,7 @@ OIC
 
 (1) *Amendment incorporated in the principal Act.*
 
-(2) Despite subsection (1), [Part 15](#DLM157777) and forms [83 to 88](#DLM160757) of the High Court Rules (which relate to constituency election petitions) as in force immediately before the commencement of this section continue in force until they are revoked by rules made under [section 51C](#DLM146607).
+(2) Despite subsection (1), [Part 15](#DLM157777) and [forms 83 to 88](#DLM160757) of the High Court Rules (which relate to constituency election petitions) as in force immediately before the commencement of this section continue in force until they are revoked by rules made under [section 51C](#DLM146607).
 
 ## Part 2 Transitional provisions and consequential amendments
 
@@ -27829,13 +27872,19 @@ Date of notification in *Gazette*: 14 May 2009.
 
 ### 1 General
 
-This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Act as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[High Court Amendment Rules (No 2) 2009](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486529) (SR 2009/334)
+
+[High Court (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009](../../../secondary-legislation/pco-drafted/2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md#DLM2439506) (SR 2009/313)
 
 [High Court (Access to Court Documents) Amendment Rules 2009](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034220) (SR 2009/133)
 
