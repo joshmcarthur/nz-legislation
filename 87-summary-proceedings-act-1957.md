@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 November 2009
+**Version as at:** 1 December 2009
 
 **Assent:** 24 October 1957
 
@@ -3452,6 +3452,18 @@ A warrant of commitment issued under section [83(2)(b)](#DLM311891) or section [
 
 </details>
 
+<a id="DLM2603800"></a>
+
+#### 93A Seizure and disposal of motor vehicles: application of sections 100A to 100Y instead of sections 94 to 100
+
+[Sections 94 to 100](#DLM312535) do not apply to any property that is a motor vehicle; [sections 100A to 100Y](#DLM2603807) apply instead.
+
+<details><summary>Amendment history</summary>
+
+- Section 93A: inserted, on 1 December 2009, by [section 5](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471708) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
 <a id="DLM312535"></a>
 
 #### 94 Seizure and delivery of property
@@ -3460,7 +3472,7 @@ A warrant of commitment issued under section [83(2)(b)](#DLM311891) or section [
 
 (2) Where the fine is paid on the production of a warrant to seize property, the payment shall be recorded on the warrant and the warrant shall be of no further effect.
 
-(3) Without limiting anything in section [94B](#DLM312543) of this Act, any bailiff or constable seizing a motor vehicle under a warrant to seize property may in the first place immobilise the vehicle by attaching to the vehicle any device designed for that purpose.
+(3) *\[Repealed\]*
 
 (4) Where property is seized under a warrant to seize property, the bailiff or constable shall forthwith deliver to the defendant, or leave for the defendant in a conspicuous place at the premises from which the property is seized, a notice in the prescribed form—
 
@@ -3471,9 +3483,8 @@ A warrant of commitment issued under section [83(2)(b)](#DLM311891) or section [
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by section [14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (3) was amended, as from 1 September 1993, by section [17](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302501) Summary Proceedings Amendment Act 1993 (1993 No 47) by substituting the words “Without limiting anything in section 94B of this Act, any” for the word “Any”.
+- Section 94(3): repealed, on 1 December 2009, by [section 6](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471710) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
 - Subsection (5) was amended, as from 9 October 2006, by section [21](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372282) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting the words “or to any person or place specified for the purpose by the Registrar, and the Registrar must ensure that the property is retained” for the words “who shall retain the property”.
 
 </details>
@@ -3482,48 +3493,25 @@ A warrant of commitment issued under section [83(2)(b)](#DLM311891) or section [
 
 #### 94A Personal property securities register to be checked
 
-(1) If a motor vehicle is seized under a warrant to seize property, the Registrar must, on the day after the vehicle is seized, check whether a financing statement has been registered in respect of the vehicle on the personal property securities register kept under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
-
-(2) If a financing statement has been registered, the Registrar must forthwith notify the person named as the secured party in the financing statement—
-
-- (a) that the Registrar may, under section [95](#DLM312546), sell the vehicle after the expiration of 7 days from the date of seizure, if the fine remains unpaid and no claim has been made by a person other than the defendant in respect of the property:
-- (b) of that person's rights under sections [96](#DLM312551) and [97](#DLM312554).
-
 <details><summary>Amendment history</summary>
 
-- Section 94A was inserted, as from 1 April 1990, by section 67 Motor Vehicle Securities Act 1989 (1989 No 14).
-- Section 94A was substituted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+- Section 94A: repealed, on 1 December 2009, by [section 7](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471711) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM312543"></a>
 
 #### 94B Immobilisation of motor vehicles
 
-(1) Any bailiff or constable executing a warrant to seize property may, instead of seizing any motor vehicle, immobilise the vehicle by attaching to the vehicle any device designed for the purpose, pending the payment of the unpaid fine.
-
-(2) No vehicle shall be immobilised pursuant to subsection [(1)](#DLM312543) of this section unless—
-
-- (a) At the time of its immobilisation, it is on private property; or
-- (b) At the time of its immobilisation, it is in a public place and the bailiff or constable is satisfied that immobilising the vehicle will not cause undue inconvenience to other persons.
-
-(3) Where any motor vehicle is immobilised pursuant to subsection [(1)](#DLM312543) of this section, any bailiff or constable—
-
-- (a) May at any time seize the vehicle:
-- (b) Shall, on the direction of a Registrar, seize the vehicle—
-
-and section [94(5)](#DLM312535) of this Act shall apply accordingly.
-
-(4) Where, 14 days after the date of the immobilisation of any motor vehicle pursuant to subsection [(1)](#DLM312543) of this section, the fine remains unpaid, the Registrar shall direct a bailiff or constable to seize the vehicle.
-
-(5) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse, tampers with, removes, or attempts to remove a device attached to a vehicle pursuant to subsection [(1)](#DLM312543) of this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 94B was inserted, as from 1 September 1993, by section [18](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302502) Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Subsection (2)(b) was amended, as from 1 April 1996, by section [14](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371200) Summary Proceedings Amendment Act 1995 (1995 No 64) by inserting the words “or constable”. *See* clause [2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) [Summary Proceedings Amendment Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208477) (SR 1996/27).
+- Section 94B: repealed, on 1 December 2009, by [section 7](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471711) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM312546"></a>
 
@@ -3637,6 +3625,629 @@ Where any property is seized under a warrant to seize property and not sold, it 
 - Subsection (8) was amended, as from 1 April 1981, by section 8(1) Criminal Justice Amendment Act 1975 (1975 No 47) by substituting the words “corrective training for a term of 3 months” for the words “detention in a detention centre”.
 - Subsection (8) of the previous section 100 was amended, as from 1 April 1981, by section 11(2) Criminal Justice Amendment Act (No 2) 1980 (1980 No 76) by substituting the words “corrective training” for the words “corrective training for a term of 3 months”.
 - Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by section [14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+
+</details>
+
+### Seizure, release, and sale of motor vehicles
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603807"></a>
+
+#### 100A Interpretation
+
+(1) In this section and in [sections 100C to 100Y](#DLM2603829), unless the context otherwise requires,—
+
+**encumbrance**, in relation to a motor vehicle, includes—
+
+- (a) a hire purchase agreement:
+- (b) a leasing agreement:
+- (c) any other agreement entered into between the defendant and another party under which the other party obtains or retains any interest in the motor vehicle
+
+**hire purchase agreement** means a hire purchase agreement within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**impoundment costs**, in relation to a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, means the fees and charges for towage and storage that are prescribed or assessed in the manner specified by regulations made under [section 167](../1998/110-land-transport-act-1998.md#DLM435407) of that Act, and, where those fees and charges have already been paid by the chief executive of the Ministry of Justice, means the amount required to reimburse the chief executive for that payment
+
+**interest** means any proprietary interest, whether legal or equitable, and whether vested or contingent
+
+**leasing agreement** does not include any agreement entered into between the defendant and the holder of a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
+
+**person who is registered**, in relation to a motor vehicle, means the person who is registered under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in respect of the vehicle, and where several persons are so registered, means any one of those persons
+
+**traffic offence** means—
+
+- (a) any offence against the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or against any regulation or bylaw made under any of those Acts:
+- (b) any offence against any regulation or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
+
+**use**, in relation to a motor vehicle, includes driving, drawing, towing, or propelling by means of another vehicle, and permitting to be on any road
+
+**written caution** means a caution issued under [section 100C](#DLM2603829).
+
+(2) For the purposes of [sections 100C to 100Y](#DLM2603829), a person is, in relation to a defendant, a **substitute for the defendant** or a **substitute** if—
+
+- (a) the person is served with a written caution, under [section 100C](#DLM2603829), about the defendant's default in paying a fine for a traffic offence; and
+- (b) within 4 years after the date of service of that written caution, the defendant defaults, and continues to be in default, on a further fine for a traffic offence committed while using a motor vehicle that, at the time of the commission of that offence, the person owned or had an interest in.
+
+(3) For the purposes of [sections 100C to 100Y](#DLM2603829), a motor vehicle is owned by a person whether the person owns it solely or as a joint tenant or tenant in common with any other person.
+
+(4) For the purposes of the exercise of any power, or the performance of any duty or function, under this Part, the person who is registered in respect of a motor vehicle is taken to be the owner of the motor vehicle unless the person exercising the power or performing the duty or function is satisfied that the person who is registered is not the owner of that motor vehicle.
+
+(5) A reference in [sections 100C to 100Y](#DLM2603829) to a person holding a motor vehicle as nominee for a defendant or for a substitute for the defendant is a reference to a person who purports to be the owner or who is the person who is registered in respect of the motor vehicle but whose purported ownership or registration is subject to an understanding or arrangement that the person—
+
+- (a) is not to acquire any rights, or only limited rights, in the motor vehicle; and
+- (b) will, in relation to the motor vehicle, act on behalf of the defendant or the substitute for the defendant.
+
+<details><summary>Amendment history</summary>
+
+- Section 100A: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603828"></a>
+
+#### 100B Purpose of sections 100C to 100Y
+
+The purpose of [sections 100C to 100Y](#DLM2603829) is—
+
+- (a) to enable fines in default to be collected more effectively through the seizure of motor vehicles; and
+- (b) in cases where the fines in default relate to traffic offending, to reduce opportunities for offending of that kind.
+
+<details><summary>Amendment history</summary>
+
+- Section 100B: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603829"></a>
+
+#### 100C Written caution to person holding interest in motor vehicle
+
+(1) If a defendant defaults in paying any fine for a traffic offence committed while using a motor vehicle in which the defendant does not appear to have an interest, the Registrar may order that a written caution be served on any person who appears to own or to have an interest in the motor vehicle.
+
+(2) Despite subsection (1), a written caution is not to be served—
+
+- (a) on anyone if the Registrar is satisfied that the motor vehicle—
+  - (i) was stolen or converted at the material time; or
+  - (ii) was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
+- (b) on a person who the Registrar is satisfied is a party to an encumbrance relating to the motor vehicle but has no relationship of another kind with the offender.
+
+(3) The written caution must state that any motor vehicle in which the person has an interest is liable to be seized if the defendant defaults in paying a fine for any further traffic offence committed—
+
+- (a) while using a motor vehicle in which the person has an interest as owner or otherwise; and
+- (b) within 4 years after the date on which the written caution is served on the person.
+
+(4) A written caution must provide the following information:
+
+- (a) the name and identifying details of the defendant:
+- (b) the relevant traffic fine that the defendant has defaulted in paying:
+- (c) the identifying details of the motor vehicle in which the relevant traffic offence or traffic offences were committed:
+- (d) that the recipient is believed to have owned or to have had an interest in the motor vehicle at the material time and that none of the reasons stated in subsection (2) has been established to the satisfaction of the Registrar:
+- (e) the recipient’s right to seek a review of the Registrar’s decision to order the service of the written caution on the recipient.
+
+(5) A written caution ordered to be served on a person must be served on the person in one of the following ways:
+
+- (a) by being delivered to the person personally or by being brought to the person's notice if the person refuses to accept it:
+- (b) by being left for the person at the person's place of residence with another person (other than the defendant) who appears to be of or over the age of 14 years.
+
+(6) A written caution may be served by one of the following persons:
+
+- (a) a Police employee:
+- (b) an officer of the court:
+- (c) any person who is authorised to serve the written caution under a general or particular authority given by a District Court Judge or Registrar:
+- (d) any officer or employee of a corporation that is authorised by the Secretary for Justice to serve the written caution.
+
+(7) An endorsement on a copy of a written caution stating the fact, the date, and the time of service and purporting to be signed by a person of the kind described in subsection (6) is, in the absence of evidence to the contrary, sufficient proof of service of the written caution in accordance with this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 100C: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603830"></a>
+
+#### 100D Review of written caution
+
+(1) A person served with a written caution under [section 100C](#DLM2603829) may, within 20 working days after the date of service, apply to the court for a review by a District Court Judge of the decision to serve the person, on 1 or more of the following grounds:
+
+- (a) the motor vehicle was stolen or converted at the material time:
+- (b) the person did not own or have an interest in the motor vehicle at the material time:
+- (c) the person is a party to an encumbrance relating to the motor vehicle but has no relationship of another kind with the defendant:
+- (d) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
+
+(2) Every application must include a statutory declaration that specifies a ground stated in subsection (1) and why that ground applies.
+
+(3) The Judge must conduct the review on the papers unless the Judge considers that a hearing is necessary.
+
+(4) If satisfied that a ground stated in subsection (1) applies, the following provisions apply:
+
+- (a) the court must cancel the written caution served on the applicant:
+- (b) if the ground for cancelling the applicant's written caution is that stated in subsection (1)(a) or (d), the court must also cancel the written caution served on any other person under the same order that required service of the written caution on the applicant:
+- (c) the Registrar must advise, by ordinary post, facsimile, email, or other electronic means, every person (including the applicant) whose written caution is cancelled of that outcome:
+- (d) if a written caution served on a person is cancelled, the written caution is deemed not to have been served on the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 100D: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603831"></a>
+
+#### 100E Written caution of no effect if fine quashed or set aside
+
+(1) If the fine in respect of which a written caution has been served on a person is quashed or set aside, the written caution ceases to have effect and is deemed not to have been served.
+
+(2) If a written caution ceases to have effect under subsection (1), the Registrar must send, by ordinary post, facsimile, email, or other electronic means, a notice advising every person served with the written caution of that outcome.
+
+<details><summary>Amendment history</summary>
+
+- Section 100E: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603832"></a>
+
+#### 100F Seizure of motor vehicles
+
+(1) In addition to the matters provided for by [section 93(1)](#DLM312531), a warrant to seize property issued under [section 83(2)(a)](#DLM311891), [87(1)(a)](#DLM312228), or [88(3)(a)](#DLM312264) also authorises the seizure of any motor vehicle in which the defendant or a substitute for the defendant appears to have an ownership interest or other interest.
+
+(2) For the purpose of executing any warrant to seize property, the bailiff or constable executing it may enter on any premises, by force if necessary, if that bailiff or constable has reasonable cause to believe that a motor vehicle is on the premises, being a motor vehicle in which the defendant or a substitute for the defendant appears to have an ownership interest or other interest.
+
+(3) If any person is in actual occupation of the premises, the bailiff or constable must, on entering, produce the warrant to that person.
+
+(4) Where the fine is paid on the production of a warrant to seize property, the payment must be recorded on the warrant and the warrant is then of no further effect.
+
+(5) Without limiting anything in [section 100J](#DLM2603836), any bailiff or constable seizing a motor vehicle under a warrant to seize property may, instead of or while seizing the vehicle, immobilise the vehicle by attaching to the vehicle any device designed for that purpose.
+
+(6) When a motor vehicle is seized, under a warrant to seize property, the bailiff or constable must forthwith give the defendant or the substitute a notice in the prescribed form—
+
+- (a) identifying the motor vehicle seized; and
+- (b) directing the defendant or the substitute for the defendant to notify the Registrar, within 7 days after the date of the seizure, whether the defendant or the substitute owns or has an interest in the motor vehicle and the name and address of any other person who owns or has an interest (including any encumbrance) in the motor vehicle.
+
+(7) The notice required to be given by subsection (6) must be delivered to the defendant or the substitute, or left for the defendant or the substitute in a conspicuous place at the premises from which the motor vehicle is seized, or sent to the defendant or the substitute by ordinary post, facsimile, email, or other electronic means.
+
+<details><summary>Amendment history</summary>
+
+- Section 100F: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603833"></a>
+
+#### 100G Seizure of motor vehicles impounded under Land Transport Act 1998
+
+(1) Any motor vehicle in which the defendant or a substitute for the defendant appears to have an ownership interest or other interest may be seized under a warrant to seize property even if it is impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, as long as it has been impounded under that Act for at least 14 days.
+
+(2) The power to seize a motor vehicle described in subsection (1) is not limited by any appeal pending under [section 102](../1998/110-land-transport-act-1998.md#DLM435070) or [110](../1998/110-land-transport-act-1998.md#DLM435089) of the Land Transport Act 1998.
+
+<details><summary>Amendment history</summary>
+
+- Section 100G: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603834"></a>
+
+#### 100H Seizure not precluded by low value or low interest
+
+Consistent with the purpose stated in [section 100B](#DLM2603828), a motor vehicle may be seized in accordance with this Part even though the value of the vehicle, or the value of the interest that the defendant or any substitute for the defendant has, or appears to have, in the vehicle, is, or is likely to be, less than the fine in default.
+
+<details><summary>Amendment history</summary>
+
+- Section 100H: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603835"></a>
+
+#### 100I Seized motor vehicle to be retained by or for Registrar
+
+(1) The bailiff or constable executing a warrant to seize property must ensure that a motor vehicle seized under the warrant is—
+
+- (a) taken to the Registrar; or
+- (b) if the Registrar so directs, taken to, or retained by, any person or at any place specified for the purpose by the Registrar.
+
+(2) If any motor vehicle that is seized under a warrant to seize property fails to comply in any respect with section 242 of the Land Transport Act 1998, then—
+
+- (a) the vehicle may, despite that Act or any other enactment, be towed to any place specified by the Registrar; and
+- (b) no person who seizes, retains, or disposes of the vehicle in accordance with this Act is under any criminal or civil liability merely because of the failure of the vehicle to comply with that section.
+
+(3) The Registrar must ensure the seized motor vehicle is retained until the motor vehicle is sold or released in accordance with a determination of the Registrar or a District Court Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 100I: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603836"></a>
+
+#### 100J Immobilisation of motor vehicles
+
+(1) Any bailiff or constable executing a warrant to seize property may, while seizing or instead of seizing any motor vehicle, immobilise the vehicle by attaching to the vehicle any device designed for the purpose, pending the payment of the fine in default.
+
+(2) No motor vehicle may be immobilised under subsection (1) unless, at the time of its immobilisation, it is—
+
+- (a) on private property; or
+- (b) in a public place and the bailiff or constable is satisfied that immobilising the vehicle will not cause undue inconvenience to other persons.
+
+(3) Where any motor vehicle is immobilised under subsection (1), any bailiff or constable—
+
+- (a) may at any time seize the vehicle:
+- (b) must, on the direction of a Registrar, seize the vehicle.
+
+(4) When the motor vehicle is seized under subsection (3), [section 100I](#DLM2603835) applies accordingly.
+
+(5) If, 14 days after the date of the immobilisation of any motor vehicle under subsection (1), the fine remains unpaid, the Registrar must direct a bailiff or constable to seize the vehicle.
+
+(6) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
+
+- (a) tampers with, removes, or attempts to remove a device attached to a motor vehicle under subsection (1); or
+- (b) removes, or attempts to remove,—
+  - (i) a motor vehicle to which a device is, or has been, attached; or
+  - (ii) any part of that vehicle; or
+  - (iii) any other property from that vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Section 100J: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603837"></a>
+
+#### 100K Personal property securities register to be checked
+
+(1) If a motor vehicle is seized under a warrant to seize property, the Registrar must, on the next working day after the vehicle is seized, check whether a financing statement has been registered in respect of the vehicle on the personal property securities register kept under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
+
+(2) If a financing statement has been registered, the Registrar must forthwith notify the person named as the secured party in the financing statement of the following:
+
+- (a) that the Registrar may, under [section 100M](#DLM2603839), sell the motor vehicle after the expiration of 7 days from the date of seizure, if the fine remains unpaid and no claim has been made in respect of the vehicle by a person other than—
+  - (i) the defendant; or
+  - (ii) a substitute for the defendant; or
+  - (iii) a nominee for the defendant or the substitute:
+- (b) of the rights that may be available to the person under [sections 100N](#DLM2603840), [100T](#DLM2603847), and [100U](#DLM2603848).
+
+<details><summary>Amendment history</summary>
+
+- Section 100K: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603838"></a>
+
+#### 100L Release of vehicles if fine and other costs paid or if certain appeals successful
+
+(1) A motor vehicle that has been seized and is retained by the Registrar may be returned to the person from whom it was seized or to the person apparently lawfully entitled to it if the following are paid:
+
+- (a) the fine:
+- (b) if the motor vehicle has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, any impoundment costs:
+- (c) all costs incurred in seizing, towing, and storing the motor vehicle.
+
+(2) Subsection (1) applies even though claims under any of [sections 100Q](#DLM2603844), [100T](#DLM2603847), and [100U](#DLM2603848) are pending in respect of the motor vehicle.
+
+(3) If the motor vehicle has been seized from a substitute for the defendant, the only type of fines required to be paid under subsection (1)(a) are ones imposed in respect of traffic offences committed by the defendant in a motor vehicle that, at the time of the commission of the offence, was owned by the substitute or in which the substitute had an interest.
+
+(4) If the motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle may not be released under subsection (1) before the day after the close of the 28-day period for which the vehicle would otherwise be required to be impounded under that Act.
+
+(5) Subsection (4) is subject to [section 100U(1)(a) and (2)](#DLM2603848).
+
+(6) Despite subsection (1), [section 100M](#DLM2603839), and [sections 100Q to 100U](#DLM2603844), if an appeal, under [section 102](../1998/110-land-transport-act-1998.md#DLM435070) or [110](../1998/110-land-transport-act-1998.md#DLM435089) of the Land Transport Act 1998, against the impoundment of the motor vehicle is allowed before the expiry of the 28-day period for which the vehicle would otherwise be required to be impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the Registrar must release the vehicle to the person who is registered in respect of the vehicle.
+
+(7) Subsection (6) does not apply if the motor vehicle has already been released to a lessor or creditor under [section 100T](#DLM2603847) or [100U(1)(a)](#DLM2603848) or been sold under section 100U(1)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 100L: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603839"></a>
+
+#### 100M Sale of motor vehicle seized
+
+(1) If any fine remains unpaid, any motor vehicle seized under a warrant to seize property may, after the expiry of the relevant period specified in subsection (2), be sold at public auction or in any other manner directed by a District Court Judge or the Registrar, and the purchaser of the motor vehicle so sold obtains, by virtue of this section, good title to the motor vehicle despite the interests of the owner or any other person in the motor vehicle before the sale.
+
+(2) The relevant period referred to in subsection (1) is 7 days after the day on which the motor vehicle was seized or, if the motor vehicle was seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the later of—
+
+- (a) the day after the close of the 28-day period for which the motor vehicle would otherwise be required to be impounded under that Act; or
+- (b) the expiry of 8 days after the day on which the motor vehicle was seized.
+
+(3) A motor vehicle may be sold under this section even though it fails to comply in any respect with section 242 of the Land Transport Act 1998, and the purchaser of that motor vehicle—
+
+- (a) is, despite that Act or any other enactment, entitled to tow the motor vehicle to any appropriate place; and
+- (b) in so towing the vehicle, is under no criminal or civil liability merely because of the failure of the vehicle to comply with that section; and
+- (c) must comply in all respects with that Act as soon as the motor vehicle has been towed to that place.
+
+(4) If the Registrar considers that a motor vehicle is not roadworthy and that it would be uneconomic to render it roadworthy, the Registrar must, before the motor vehicle is sold under this section, seek to have the registration of the motor vehicle cancelled by taking, so far as practicable, any steps required to be taken, under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), for that purpose by the owner of, or by the person who is registered in respect of, the motor vehicle.
+
+(5) The sale of a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998 is not affected by any appeal that is pending after the 28-day period for which the motor vehicle would otherwise be required to be impounded under that Act or by any appeal that is determined after that period.
+
+(6) In any case where a motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the vehicle may be sold under this section (even if the fine and all costs incurred in seizing, towing, and storing the vehicle have been paid) if any impoundment costs are not paid within—
+
+- (a) 10 days after the close of the 28-day period for which the vehicle would otherwise be required to be impounded under that Act; or
+- (b) any longer period specified by the Registrar in writing.
+
+(7) The sale of a motor vehicle by the Registrar is deferred by a pending claim in respect of the motor vehicle only if the costs of storage have been paid under [section 100N](#DLM2603840) or a deposit has been paid, or security has been provided, under [section 100Q](#DLM2603844).
+
+<details><summary>Amendment history</summary>
+
+- Section 100M: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603840"></a>
+
+#### 100N Registrar must defer sale if storage costs paid
+
+Any person may pay into court the costs incurred by the court in storing a motor vehicle for at least 8 days and as long as those costs, and any recurring storage costs, are paid, the Registrar must defer the sale of the motor vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Section 100N: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603841"></a>
+
+#### 100O Application of proceeds of sale
+
+(1) When a motor vehicle is sold under [section 100M](#DLM2603839), the proceeds of the sale must be applied in the following manner and order of priority:
+
+- (a) if the motor vehicle has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, in payment of any impoundment costs:
+- (b) in payment of the costs of the sale (including all costs incurred in seizing, towing, and storing the motor vehicle, and complying with the provisions of this Part preliminary to sale):
+- (c) in satisfaction of any amount owed under any encumbrance established, before the proceeds of the sale are fully applied, to the satisfaction of the Registrar or a District Court Judge:
+- (d) in payment of any sentence or order of reparation payable by the defendant:
+- (e) in payment of any levy payable by the defendant under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341):
+- (f) in payment of the fine specified in the warrant:
+- (g) to the defendant or, as the case requires, to the substitute for the defendant.
+
+(2) If the proceeds arise out of the sale of a motor vehicle owned by a substitute for the defendant or in which the substitute had an interest, the proceeds must be applied in the manner and order of priority specified in subsection (1), except that the payments described in paragraph (d) or (f) of that subsection are limited to amounts imposed in respect of traffic offences committed by the defendant in a motor vehicle that, at the time of the commission of the offence, was owned by the substitute or in which the substitute had an interest.
+
+(3) The Judge may, on application or on his or her own initiative, give any directions as to the application of the proceeds of sale under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 100O: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603842"></a>
+
+#### 100P Remission of fine and costs of sale in certain cases
+
+(1) This section applies where a sale of a motor vehicle under [section 100M](#DLM2603839) (other than a sale ordered under [section 100U(1)(a) or (b)](#DLM2603848)) does not result in a reduction of the defendant's fine by more than $100.
+
+(2) If this section applies, the Registrar—
+
+- (a) must remit the costs of the sale of the motor vehicle, as described in [section 100O(1)(a) and (b)](#DLM2603841); and
+- (b) must remit—
+  - (i) the entire fine in default, in any case where the amount of that fine is $100 or smaller:
+  - (ii) $100 less any proceeds of that sale that have been applied towards paying the fine, in any case where the fine in default is greater than $100.
+
+(3) The reference to **fine** in subsection (2)(b) does not include any reparation that the defendant is liable to pay, but includes any court costs and other costs that have been added to that reparation.
+
+<details><summary>Amendment history</summary>
+
+- Section 100P: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603844"></a>
+
+#### 100Q Release of motor vehicle to certain owners
+
+(1) If satisfied that the defendant does not own the seized motor vehicle, the Registrar or a District Court Judge must release the motor vehicle to a person who satisfies the Registrar or the Judge that the person—
+
+- (a) is the owner of the motor vehicle; and
+- (b) is not a substitute for the defendant; and
+- (c) is not a nominee for the defendant or the substitute.
+
+(2) If a person other than the defendant claims to own the motor vehicle and the Registrar is not satisfied of the matters specified in subsection (1), the Registrar must issue a summons calling before the court the claimant and the defendant, and, in that event, any action brought in respect of the claim is stayed.
+
+(3) Where a summons has been, or is to be, issued under subsection (2), the Registrar may release the motor vehicle to the defendant or to the substitute for the defendant if a deposit is paid or security is provided for whichever is the lesser of—
+
+- (a) the value of the seized motor vehicle; or
+- (b) the fine in default, including the costs incurred in seizing, towing, and storing the motor vehicle, and any impoundment costs.
+
+(4) If, on the determination of the claim, the claim is dismissed, the amount of the deposit or the amount obtained from the security may be applied as if it were the proceeds of the sale of the motor vehicle.
+
+(5) In any case where a motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle—
+
+- (a) may not be released under this section unless—
+  - (i) the 28-day period for which the vehicle would otherwise be required to be impounded under that Act has expired; and
+  - (ii) any impoundment costs have been paid into court within 10 days after the close of that period or within any longer period specified by the Registrar in writing; and
+- (b) may be sold under [section 100M](#DLM2603839) if those costs are not paid in accordance with paragraph (a)(ii).
+
+<details><summary>Amendment history</summary>
+
+- Section 100Q: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603845"></a>
+
+#### 100R Challenge of seizure by persons treated as substitutes
+
+(1) If a motor vehicle is seized on the basis that the person who owns, or appears to own, it, or has, or appears to have, an interest in it, is a substitute for the defendant, that person may, within 7 days after the date of the seizure, apply to a District Court Judge to challenge the seizure on 1 or more of the following grounds:
+
+- (a) the person did not own or have an interest in the motor vehicle at the material time:
+- (b) the motor vehicle was stolen or converted at the material time:
+- (c) the person took all reasonable steps to prevent the defendant from committing the traffic offence or traffic offences:
+- (d) the person had not, prior to the commission of the relevant traffic offence, been served with a written caution under [section 100C](#DLM2603829) in relation to the defendant:
+- (e) the person is a party to an encumbrance relating to the motor vehicle but has no relationship of another kind with the defendant:
+- (f) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
+
+(2) Every application must include a statutory declaration that specifies a ground stated in subsection (1) and why that ground applies.
+
+(3) The Judge must consider the application on the papers unless the Judge considers that a hearing is necessary.
+
+(4) The Judge may order the return of the motor vehicle if satisfied that—
+
+- (a) a ground stated in subsection (1)(b) or (f) applies; or
+- (b) another ground stated in that subsection applies to the applicant and to every other person who is treated as a substitute for the defendant.
+
+<details><summary>Amendment history</summary>
+
+- Section 100R: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603846"></a>
+
+#### 100S Determination of claim by owners
+
+(1) In determining a claim under [section 100Q(3)](#DLM2603844), a District Court Judge may, if the motor vehicle has not yet been sold, release the motor vehicle to the claimant if satisfied that—
+
+- (a) the defendant does not have an interest in the motor vehicle; and
+- (b) the claimant is not a substitute for the defendant; and
+- (c) the claimant owns the motor vehicle neither as nominee for the defendant nor for the substitute.
+
+(2) The Judge may, if the motor vehicle has not yet been sold, release the motor vehicle to a person whose motor vehicle was seized because the person was taken to be a substitute for the defendant if satisfied that 1 or more of the following grounds apply:
+
+- (a) the person did not own or have an interest in the motor vehicle at the material time:
+- (b) the motor vehicle was stolen or converted at the material time:
+- (c) the person is a party to an encumbrance relating to the motor vehicle but has no relationship of another kind with the defendant:
+- (d) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
+
+(3) The Judge may ask any claimant to satisfy the Judge that any agreement, transfer, or change in registration or ownership is genuine if the Judge has reason to question whether the claimant is a nominee for the defendant or any substitute for the defendant.
+
+(4) A person who claims to have acquired a motor vehicle from the defendant after the commission of any offence or after the taking of any enforcement action against the defendant must satisfy the Judge that the transaction on which the acquisition was based was genuine.
+
+(5) In any case where the motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle—
+
+- (a) may not be released under this section unless—
+  - (i) the 28-day period for which the vehicle would otherwise be required to be impounded under that Act has expired; and
+  - (ii) any impoundment costs have been paid into court within 10 days after the close of that period or within any longer period specified by the Registrar in writing; and
+- (b) may be sold under [section 100M](#DLM2603839) if those costs are not paid in accordance with paragraph (a)(ii).
+
+(6) If the claimant succeeds in the claim to the motor vehicle,—
+
+- (a) any deposit paid or security provided by the claimant must be returned to the claimant; and
+- (b) a District Court Judge may order the defendant to reimburse the claimant for any costs the claimant has paid into court under [section 100N](#DLM2603840).
+
+<details><summary>Amendment history</summary>
+
+- Section 100S: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603847"></a>
+
+#### 100T Lessor under leasing agreement may apply to Registrar
+
+(1) The lessor (not being the defendant or a substitute for the defendant or a nominee for the defendant or the substitute) under a leasing agreement of a seized motor vehicle may apply to the court, at any time before the Registrar has sold the motor vehicle, for the release of the motor vehicle to the lessor as if the defendant or the substitute for the defendant or the nominee for the defendant or the substitute had breached the terms of the agreement.
+
+(2) If subsection (1) applies, the Registrar or a District Court Judge may release the motor vehicle to the lessor.
+
+(3) A motor vehicle may also be released under subsection (2) if it has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998 even though the 28-day period of impoundment for which the motor vehicle would otherwise be required to be impounded under that Act has not yet expired.
+
+(4) This section is subject to [section 100V](#DLM2603849).
+
+2002 No 9 [s 140](../2002/9-sentencing-act-2002.md#DLM136869)
+
+<details><summary>Amendment history</summary>
+
+- Section 100T: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603848"></a>
+
+#### 100U Claims by creditors
+
+(1) Where, on an application or on his or her own initiative, the Registrar or a District Court Judge is satisfied that a person (not being the defendant or a substitute for the defendant) is a creditor under an encumbrance (other than a leasing agreement) over the seized motor vehicle, the Registrar or Judge may, if the motor vehicle has not yet been sold,—
+
+- (a) release the motor vehicle to the creditor and direct the creditor to sell the motor vehicle and account for the proceeds of sale in accordance with [section 100W](#DLM2603850); or
+- (b) order the sale of the motor vehicle under [section 100M](#DLM2603839).
+
+(2) A motor vehicle may also be released under subsection (1)(a) if it has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act even though the 28-day period of impoundment for which the motor vehicle would otherwise be required to be impounded under that Act has not yet expired.
+
+(3) A purchaser of a motor vehicle that is sold to the purchaser in compliance with a direction under subsection (1)(a) obtains, by virtue of this section, good title to the motor vehicle despite the interests of the owner or any other person in the motor vehicle before the sale.
+
+(4) This section is subject to [section 100V](#DLM2603849).
+
+<details><summary>Amendment history</summary>
+
+- Section 100U: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603849"></a>
+
+#### 100V Certain payments required before release to lessor or creditor takes effect
+
+(1) An order for the release of a motor vehicle under [section 100T(2)](#DLM2603847) or [100U(1)(a)](#DLM2603848) does not take effect unless the following costs have been paid into court:
+
+- (a) if the motor vehicle has been impounded under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), any impoundment costs:
+- (b) any costs incurred in seizing the motor vehicle, towing, and storing the motor vehicle, and complying with the provisions of this Part.
+
+(2) Any costs required to be paid by subsection (1) must be paid within 10 working days after the day on which the lessor or creditor is notified of the decision to release the vehicle, or within any longer period specified by the Registrar in writing.
+
+(3) If the costs specified in subsection (1) are not paid in accordance with subsection (2), the motor vehicle may be sold under [section 100M](#DLM2603839).
+
+<details><summary>Amendment history</summary>
+
+- Section 100V: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603850"></a>
+
+#### 100W Application of proceeds of sale by creditor
+
+(1) Every person to whom a motor vehicle is released under [section 100U(1)(a)](#DLM2603848) must, on disposing of the motor vehicle,—
+
+- (a) account to the Registrar for the proceeds of the sale:
+- (b) pay into court the proceeds of the sale, less any costs paid under [section 100V](#DLM2603849), and—
+  - (i) if the encumbrance is a hire purchase agreement and the motor vehicle is used or was acquired for use primarily for personal, domestic, or household purposes, the amount of the costs and expenses of, and incidental to, the sale within the meaning of [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of the Credit (Repossession) Act 1997 and the amount required to settle the agreement under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of that Act; or
+  - (ii) in any other case, the amount of the costs and expenses of, and incidental to, the sale within the meaning of [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of the Credit (Repossession) Act 1997 and the amount owed by the offender under the encumbrance.
+
+(2) The Registrar must then apply the balance remaining in accordance with [section 100O(1)(d) to (g)](#DLM2603841) with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 100W: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603851"></a>
+
+#### 100X Failure by creditor to sell or account for proceeds
+
+(1) If the creditor fails to comply with a direction under [section 100U(1)(a)](#DLM2603848), the Registrar must issue, in the prescribed form, a warrant to recover property and the motor vehicle may be recovered under that warrant as property of the defendant or the substitute for the defendant, and [section 100F](#DLM2603832) applies in respect of the motor vehicle with all necessary modifications.
+
+(2) As soon as practicable after a motor vehicle is delivered into a Registrar’s custody under subsection (1), the Registrar must arrange for the sale of the motor vehicle and apply the proceeds of sale in accordance with section [100O(1)](#DLM2603841) or, as the case requires, in accordance with a direction under section 100O(3).
+
+(3) A creditor who fails, in whole or in part, to pay into court the money required under [section 100W(1)](#DLM2603850) is liable to the Crown for any amount not paid, and that amount may be recovered from the creditor as a debt due to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 100X: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+
+</details>
+
+<a id="DLM2603852"></a>
+
+#### 100Y Compensation to person with interest in motor vehicle sold
+
+(1) This section applies if—
+
+- (a) a person (other than the defendant or a substitute for the defendant or a nominee for the defendant or the substitute) suffers loss through the sale under [section 100M](#DLM2603839) of a motor vehicle in which the person had an interest; and
+- (b) the defendant or the substitute had not before the sale notified the Registrar of the person's interest in the property.
+
+(2) If this section applies, a Judge may, on the application of that person, order the defendant to pay to the person compensation in respect of the loss.
+
+(3) Subsection (1) does not limit or affect any other remedy that a person may have in respect of loss referred to in that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 100Y: inserted, on 1 December 2009, by [section 8](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471712) of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
 
 </details>
 
@@ -5354,6 +5965,7 @@ The following provisions of [Part 2](#DLM311185), as far as they are applicable 
 <details><summary>Amendment history</summary>
 
 - Section 158: substituted, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 158(2)(b): amended, on 29 June 2009, pursuant to [section 215](../2006/69-evidence-act-2006.md#DLM394551) of the Evidence Act 2006 (2006 No 69).
 
 </details>
 
@@ -8099,6 +8711,13 @@ Section [6](#DLM311147)
 
 ### Part 2 Indictable offences under other enactments
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: amended, on 1 December 2009, by [section 214(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451467) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Schedule 1 Part 2: amended, on 1 December 2009, by [section 214(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451467) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+
+</details>
+
 | Title of Act | Section of Act | Offence |
 | --- | --- | --- |
 | The Accident Compensation Act 1972 |  |  |
@@ -8177,6 +8796,11 @@ Section [6](#DLM311147)
 | The Coroners Act 1988 | [43(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) | False statement |
 | [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) | [103(2)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213185) | Dealing with land without leave of the High Court |
 | [Criminal Investigations (Bodily Samples) Act 1995](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) | 77(2) | Offences in respect of DNA profile databank |
+| [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) | [150](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451361) | Contravention of restraining orders or foreign restraining orders |
+|  | [151](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451362) | Contravention of forfeiture orders or foreign forfeiture orders |
+|  | [152](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451363) | Failing to comply with orders and search warrants |
+|  | [154](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451366) | Offence to disclose existence or operation of search order |
+|  | [155](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451367) | Offence of obstruction |
 | [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | 182 | Unauthorised access to or improper use of Customs computerised entry processing system |
 |  | 183 | Interference with Customs computerised entry processing system |
 |  | 205(5) | Offences in relation to records |
@@ -8293,8 +8917,6 @@ Section [6](#DLM311147)
 | The Plant Varieties Act 1973 |  |  |
 | The Police Offences Act 1927 |  |  |
 | The Post Office Act 1959 |  |  |
-| The [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) | 58 | Contravention of restraining orders |
-|  | 84 | Dealings with forfeited property. |
 | The [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814) | 23 | Offence to breach prohibitions on use in prostitution of persons under 18 years |
 | The Protection of Personal and Property Rights Act 1988 | [45(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127046) | False statement |
 | The [Public Service Investment Society Management Act (No 2) 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) | 22 | Destroying or altering records |
@@ -8918,23 +9540,65 @@ This Act is the Summary Proceedings Amendment Act (No 2) 2008.
 - (a) it was conducted in accordance with subsection (1) when it ought to have been conducted in accordance with subsection (2); or
 - (b) it was conducted in accordance with subsection (2) when it ought to have been conducted in accordance with subsection (1).
 
+**Summary Proceedings (Vehicle Seizure) Amendment Act 2009**
+
+2009-10-27
+
+see section 2
+
+<a id="DLM2620201"></a>
+
+#### 1 Title
+
+This Act is the [Summary Proceedings (Vehicle Seizure) Amendment Act 2009](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471702).
+
+<a id="DLM2620202"></a>
+
+#### 2 Commencement
+
+This Act comes into force on 1 December 2009.
+
+<a id="DLM2620204"></a>
+
+#### 9 Transitional provisions relating to Transport (Vehicle and Driver Registration and Licensing) Act 1986
+
+In the period commencing on the commencement of this Act and ending immediately before the commencement of section 32(2) of the Land Transport Amendment Act 2009—
+
+- (a) any reference to a person who is registered in respect of a motor vehicle in sections 100A to 100Y of the principal Act (as inserted by this Act) must (despite the definition of that term in section 100A(1) of the principal Act) be read as a reference to a registered owner within the meaning of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+- (b) the reference in section 100I(2) and 100M(3) of the principal Act (as inserted by this Act) to section 242 of the Land Transport Act 1998 is taken to be a reference to section 5 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+- (c) the reference in section 100M(4) of the principal Act (as inserted by this Act) to the Land Transport Act 1998 is taken to be a reference to the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+
+<a id="DLM2620205"></a>
+
+#### 10 Transitional provisions relating to pre-commencement fines and warrants
+
+(1) The principal Act as amended by sections 5 to 8 of this Act applies to the enforcement of any fine whether adjudged, ordered, or deemed to be ordered, to be paid before or after the commencement of this Act.
+
+(2) Despite subsection (1), any motor vehicle seized under a warrant issued, before the commencement of this Act, under section 83(2)(a), 87(1)(a), or 88(3)(a) of the principal Act must be dealt with as if this Act (other than this subsection) had not been enacted.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 16 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36): [section 39(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710)
-
 Domestic Violence Amendment Act 2009 (2009 No 43): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md)
 
+[Summary Proceedings (Vehicle Seizure) Amendment Act 2009](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471702) (2009 No 38)
+
+Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36): [section 39(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710)
+
 Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19): [section 11](../2009/19-climate-change-response-emissions-trading-forestry-sector-amendment-act-2009.md#DLM2155120)
+
+Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [section 214](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451467)
 
 Electoral Amendment Act 2009 (2009 No 1): [section 16](../2009/1-electoral-amendment-act-2009.md#DLM1833700)
 
