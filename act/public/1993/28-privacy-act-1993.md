@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2009-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2009
+**Version as at:** 1 December 2009
 
 **Assent:** 17 May 1993
 
@@ -3308,6 +3308,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 <details><summary>Amendment history</summary>
 
 - Schedule 5: substituted, on 27 June 1997, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/86-privacy-fifth-schedule-order-1997.md) of the Privacy (Fifth Schedule) Order 1997 (SR 1997/86).
+- Schedule 5: amended, on 1 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/39-privacy-amendment-act-2009.md) of the Privacy Amendment Act 2009 (2009 No 39).
 - Schedule 5 *Ministry of Justice records* Details of hearings: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 5 *Ministry of Justice records* Suspended sentences: repealed, on 20 September 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
 - Schedule 5 *Ministry of Justice Records* Non-performance of bail conditions: inserted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
@@ -3468,6 +3469,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 |  |  | Legal Services Agency (access is limited to obtaining information for the purpose of processing cases before a court, and for determining an application for a grant of legal aid relating to a criminal matter) |
 | Vehicles of interest | Particulars of motor vehicles stolen, unlawfully taken, missing, abandoned, or found, or where location is for other reasons required to be known by the Police | Ministry of Transport (access is limited so as to exclude such particulars as the Police may determine in any case) |
 |  |  |  |
+| Vehicles impounded under [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) | Particulars of an impounded vehicle, including make, model, type, registration plate number, vehicle identification number; the section of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) under which it is impounded, the date on which it was impounded, and the place where it is impounded; whether any appeals are yet to be determined; particulars of the person who was driving the vehicle immediately before its impoundment, including the full name, full address, telephone number, occupation, driver licence number, and date of birth of that person and the same particulars also for every person, other than that driver, who is registered in respect of the vehicle | Ministry of Justice (access is limited to giving effect to action taken, under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957, to enforce the payment of fines, reparation, and related payments) |
 | Wanted persons | Particulars concerning persons wanted for arrest | New Zealand Transport Agency |
 |  |  | Ministry of Justice (access is limited to obtaining information for the purposes of— |
 |  |  | (a) subpart 2 of [Part 4A](../1998/110-land-transport-act-1998.md#DLM434587) of the Land Transport Act 1998: |
@@ -3738,7 +3740,7 @@ Section 1
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Act as at 17 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Act as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3749,6 +3751,8 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Insolvency Amendment Act 2009 (2009 No 52): [section 21(2)](../2009/52-insolvency-amendment-act-2009.md#DLM2098106)
+
+[Privacy Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/39-privacy-amendment-act-2009.md) (2009 No 39)
 
 Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97): [section 81](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109606)
 
