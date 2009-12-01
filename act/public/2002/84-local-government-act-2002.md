@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2009-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2009
+**Version as at:** 1 December 2009
 
 **Assent:** 24 December 2002
 
@@ -4444,18 +4444,26 @@ In [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093), unless the c
 
 #### 213 Application of District Courts Rules to removal orders
 
-(1) Despite [section 247](#DLM174061), an application made under [section 215](#DLM173891) must be made in accordance with [Part 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 and any rules made under subsection (2) or [section 214](#DLM173889).
+(1) Despite [section 247](#DLM174061), an application made under [section 215](#DLM173891) must be made in accordance with [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 and any rules made under subsection (2) or [section 214](#DLM173889).
 
 (2) In addition to all the powers conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the Governor-General may, from time to time, by Order in Council, make rules under that Act—
 
 - (a) regulating the practice and procedure of the District Court in proceedings relating to an application for a removal order; and
 - (b) providing for the matters contemplated by, or necessary for giving full effect to, [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093).
 
-(3) Rules made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) in accordance with this section are part of the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
+(3) Rules made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) in accordance with this section are part of the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
 
-(4) In the absence of rules made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) in accordance with this section, or in a situation not covered by such rules, the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) apply, with all necessary modifications, to proceedings relating to [sections 215 to 221](#DLM173891).
+(4) In the absence of rules made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) in accordance with this section, or in a situation not covered by such rules, the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) apply, with all necessary modifications, to proceedings relating to [sections 215 to 221](#DLM173891).
 
 1974 No 66 [ss 692ZD(6)](../1974/66-local-government-act-1974.md#DLM424211), [692ZN](../1974/66-local-government-act-1974.md#DLM424245)
+
+<details><summary>Amendment history</summary>
+
+- Section 213(1): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+- Section 213(3): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+- Section 213(4): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 <a id="DLM173889"></a>
 
@@ -4473,9 +4481,15 @@ Without limiting [section 213(2)](#DLM173888), rules made in accordance with tha
   - (iii) if an order made under the rules is not complied with; or
   - (iv) unless an order made under the rules is complied with:
 - (f) prescribe the forms necessary for the purposes of [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093):
-- (g) apply, with or without modification, provisions of the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
+- (g) apply, with or without modification, provisions of the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
 
 1974 No 66 [s 692ZN(2)](../1974/66-local-government-act-1974.md#DLM424245)
+
+<details><summary>Amendment history</summary>
+
+- Section 214(g): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 ### Application for removal order
 
@@ -4483,7 +4497,7 @@ Without limiting [section 213(2)](#DLM173888), rules made in accordance with tha
 
 #### 215 Application for removal order
 
-(1) A territorial authority or constable may, without notice, apply to a District Court in the form prescribed in [Part 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 for a removal order requiring an owner or occupier of any property to remove or alter a fence, structure (whether or not forming part of a dwellinghouse or other building), or vegetation.
+(1) A territorial authority or constable may, without notice, apply to a District Court in the form prescribed in [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 for a removal order requiring an owner or occupier of any property to remove or alter a fence, structure (whether or not forming part of a dwellinghouse or other building), or vegetation.
 
 (2) [Schedule 14](#DLM176093) applies to applications made under this section.
 
@@ -4491,6 +4505,7 @@ Without limiting [section 213(2)](#DLM173888), rules made in accordance with tha
 
 <details><summary>Amendment history</summary>
 
+- Section 215(1): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
 - Section 215(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -4509,9 +4524,17 @@ The District Court may make a removal order if—
     - (A) the concealment on the property of an unauthorised weapon, controlled drug, tainted property, or property that is stolen or obtained by a crime involving dishonesty; or
     - (B) the avoidance of detection or arrest of a person believed or reasonably suspected to have committed an offence; or
     - (C) the commission of an offence by a person on or from the property; or
-  - (ii) is intended to injure a person.
+  - (ii) is intended to injure a person; or
+  - (iii) is such that the court is satisfied that it may reasonably be regarded as intimidating.
 
 1974 No 66 [s 692ZD(2)](../1974/66-local-government-act-1974.md#DLM424211)
+
+<details><summary>Amendment history</summary>
+
+- Section 216(b)(ii): amended, on 1 December 2009, by [section 4](../2009/48-local-government-amendment-act-2009.md#DLM2491205) of the Local Government Amendment Act 2009 (2009 No 48).
+- Section 216(b)(iii): added, on 1 December 2009, by [section 4](../2009/48-local-government-amendment-act-2009.md#DLM2491205) of the Local Government Amendment Act 2009 (2009 No 48).
+
+</details>
 
 ### Objection to making of removal order
 
@@ -6025,7 +6048,7 @@ Despite the repeal by this Act of provisions of the [Local Government Act 1974](
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 2 Tauranga City Council: amended, on 1 March 2004, by [clause 5](../../../secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md#DLM216811) of the Local Government (Tauranga City Council) Order 2003 (SR 2003/275).
+- Schedule 2 Part 2: amended, on 1 March 2004, by [clause 5](../../../secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md#DLM216811) of the Local Government (Tauranga City Council) Order 2003 (SR 2003/275).
 
 </details>
 
@@ -6283,7 +6306,7 @@ A reorganisation proposal is initiated if a copy of the proposal is filed at the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 1 clause 10(1)(c): amended, on 28 June 2006, by [section 27(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373964) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Schedule 3 clause 10(1)(c): amended, on 28 June 2006, by [section 27(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373964) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 
 </details>
 
@@ -7070,7 +7093,7 @@ The Governor-General may, by Order in Council, make regulations under [section 2
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 1 clause 57(3): amended, on 7 July 2004, by [section 24](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303929) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 3 clause 57(3): amended, on 7 July 2004, by [section 24](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303929) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -7113,7 +7136,7 @@ The Governor-General may, by Order in Council, make regulations under [section 2
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 2 clause 59(2): substituted, on 28 June 2006, by [section 27(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373964) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Schedule 3 clause 59(2): substituted, on 28 June 2006, by [section 27(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373964) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 
 </details>
 
@@ -7305,7 +7328,7 @@ The following provisions apply to each reorganisation scheme unless amended or d
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 4 clause 69(6): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 3 clause 69(6): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -7334,8 +7357,8 @@ The following provisions apply to each reorganisation scheme unless amended or d
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 4 clause 70 heading: amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Schedule 3 Part 4 clause 70(1)(a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Schedule 3 clause 70 heading: amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Schedule 3 clause 70(1)(a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 
 </details>
 
@@ -8091,7 +8114,7 @@ In deciding whether or not to constitute a community, the territorial authority 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 4A: inserted, on 10 September 2008, by [section 7(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404037) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Schedule 7 clause 4A: inserted, on 10 September 2008, by [section 7(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404037) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -8113,8 +8136,8 @@ In deciding whether or not to constitute a community, the territorial authority 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 5(1)(b): substituted, on 10 September 2008, by [section 7(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404037) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Schedule 7 Part 1 clause 5(1)(d): amended, on 7 July 2004, by [section 26(1)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 5(1)(b): substituted, on 10 September 2008, by [section 7(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404037) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Schedule 7 clause 5(1)(d): amended, on 7 July 2004, by [section 26(1)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -8159,8 +8182,8 @@ In deciding whether or not to constitute a community, the territorial authority 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 6(1)(e): added, on 23 September 2009, by [section 36](../2009/32-local-government-auckland-council-act-2009.md#DLM2044958) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
-- Schedule 7 Part 1 clause 6(1)(f): added, on 23 September 2009, by [section 36](../2009/32-local-government-auckland-council-act-2009.md#DLM2044958) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+- Schedule 7 clause 6(1)(e): added, on 23 September 2009, by [section 36](../2009/32-local-government-auckland-council-act-2009.md#DLM2044958) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+- Schedule 7 clause 6(1)(f): added, on 23 September 2009, by [section 36](../2009/32-local-government-auckland-council-act-2009.md#DLM2044958) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
 
 </details>
 
@@ -8215,7 +8238,7 @@ The Remuneration Authority must—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 10: substituted, on 7 July 2004, by [section 26(2)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 10: substituted, on 7 July 2004, by [section 26(2)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -8236,7 +8259,7 @@ The Remuneration Authority must—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 10A: inserted, on 7 July 2004, by [section 26(2)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 10A: inserted, on 7 July 2004, by [section 26(2)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -8351,7 +8374,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 16(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 7 clause 16(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -8441,9 +8464,9 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 19(4): amended, on 7 July 2004, by [section 26(3)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 7 Part 1 clause 19(5): amended, on 7 July 2004, by [section 26(4)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 7 Part 1 clause 19(6): amended, on 7 July 2004, by [section 26(5)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 19(4): amended, on 7 July 2004, by [section 26(3)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 19(5): amended, on 7 July 2004, by [section 26(4)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 19(6): amended, on 7 July 2004, by [section 26(5)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -8490,7 +8513,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 21(5)(d): amended, on 7 July 2004, by [section 26(6)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 21(5)(d): amended, on 7 July 2004, by [section 26(6)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -8565,7 +8588,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 24: substituted, on 7 July 2004, by [section 26(7)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 24: substituted, on 7 July 2004, by [section 26(7)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -8605,9 +8628,9 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 25(2): substituted, on 7 July 2004, by [section 26(8)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 7 Part 1 clause 25(3): substituted, on 7 July 2004, by [section 26(8)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 7 Part 1 clause 25(4): added, on 7 July 2004, by [section 26(8)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 25(2): substituted, on 7 July 2004, by [section 26(8)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 25(3): substituted, on 7 July 2004, by [section 26(8)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 25(4): added, on 7 July 2004, by [section 26(8)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -8631,8 +8654,8 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 26(6): amended, on 7 July 2004, by [section 26(9)(a)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 7 Part 1 clause 26(6): amended, on 7 July 2004, by [section 26(9)(b)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 26(6): amended, on 7 July 2004, by [section 26(9)(a)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 26(6): amended, on 7 July 2004, by [section 26(9)(b)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -8721,9 +8744,9 @@ An act or proceeding of a local authority or committee, or of a person acting as
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 30(8): amended, on 7 July 2004, by [section 26(10)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 7 Part 1 clause 30(9): substituted, on 7 July 2004, by [section 26(11)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 7 Part 1 clause 30(10): substituted, on 7 July 2004, by [section 26(11)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 30(8): amended, on 7 July 2004, by [section 26(10)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 30(9): substituted, on 7 July 2004, by [section 26(11)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 30(10): substituted, on 7 July 2004, by [section 26(11)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -8766,7 +8789,7 @@ For the purposes of [clauses 32](#DLM176007), [32A](#DLM176010), and [32B](#DLM1
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 32AA: inserted, on 28 June 2006, by [section 28(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373965) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Schedule 7 clause 32AA: inserted, on 28 June 2006, by [section 28(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373965) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 
 </details>
 
@@ -8802,8 +8825,8 @@ For the purposes of [clauses 32](#DLM176007), [32A](#DLM176010), and [32B](#DLM1
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 32(1)(g): repealed, on 7 July 2004, by [section 26(12)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 7 Part 1 clause 32(3): amended, on 7 July 2004, by [section 26(13)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 32(1)(g): repealed, on 7 July 2004, by [section 26(12)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 32(3): amended, on 7 July 2004, by [section 26(13)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -8825,7 +8848,7 @@ For the purposes of [clauses 32](#DLM176007), [32A](#DLM176010), and [32B](#DLM1
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 32A: inserted, on 7 July 2004, by [section 26(14)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 32A: inserted, on 7 July 2004, by [section 26(14)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -8847,8 +8870,8 @@ For the purposes of [clauses 32](#DLM176007), [32A](#DLM176010), and [32B](#DLM1
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1 clause 32B: inserted, on 7 July 2004, by [section 26(14)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 7 Part 1 clause 32B(1)(a): amended, on 28 June 2006, by [section 28(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373965) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Schedule 7 clause 32B: inserted, on 7 July 2004, by [section 26(14)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 32B(1)(a): amended, on 28 June 2006, by [section 28(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373965) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 
 </details>
 
@@ -9245,9 +9268,9 @@ A long-term council community plan must, to the extent determined appropriate by
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 Part 1 clause 3(1)(b): amended, on 26 September 2008, by [section 63(1)](../2008/89-waste-minimisation-act-2008.md#DLM1235834) of the Waste Minimisation Act 2008 (2008 No 89).
-- Schedule 10 Part 1 clause 3(2): amended, on 26 September 2008, by [section 63(2)](../2008/89-waste-minimisation-act-2008.md#DLM1235834) of the Waste Minimisation Act 2008 (2008 No 89).
-- Schedule 10 Part 1 clause 3(3): amended, on 26 September 2008, by [section 63(3)](../2008/89-waste-minimisation-act-2008.md#DLM1235834) of the Waste Minimisation Act 2008 (2008 No 89).
+- Schedule 10 clause 3(1)(b): amended, on 26 September 2008, by [section 63(1)](../2008/89-waste-minimisation-act-2008.md#DLM1235834) of the Waste Minimisation Act 2008 (2008 No 89).
+- Schedule 10 clause 3(2): amended, on 26 September 2008, by [section 63(2)](../2008/89-waste-minimisation-act-2008.md#DLM1235834) of the Waste Minimisation Act 2008 (2008 No 89).
+- Schedule 10 clause 3(3): amended, on 26 September 2008, by [section 63(3)](../2008/89-waste-minimisation-act-2008.md#DLM1235834) of the Waste Minimisation Act 2008 (2008 No 89).
 
 </details>
 
@@ -9265,7 +9288,7 @@ A long-term council community plan must, in relation to each council-controlled 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 Part 1 clause 4: amended, on 7 July 2004, by [section 27(1)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303939) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 10 clause 4: amended, on 7 July 2004, by [section 27(1)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303939) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -9295,7 +9318,7 @@ A long-term council community plan must contain a summary of the local authority
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 Part 1 clause 7A: inserted, on 17 September 2008, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
+- Schedule 10 clause 7A: inserted, on 17 September 2008, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
 
 </details>
 
@@ -9350,10 +9373,10 @@ If the local authority has resolved, under [section 100(2)](#DLM172357), not to 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 Part 1 clause 10(1)(c)(ii): substituted, on 28 June 2006, by [section 29(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373968) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-- Schedule 10 Part 1 clause 10(1)(c)(iii): repealed, on 28 June 2006, by [section 29(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373968) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-- Schedule 10 Part 1 clause 10(1)(d)(iii): substituted, on 28 June 2006, by [section 29(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373968) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-- Schedule 10 Part 1 clause 10(1)(d)(v): added, on 28 June 2006, by [section 15(5)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Schedule 10 clause 10(1)(c)(ii): substituted, on 28 June 2006, by [section 29(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373968) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Schedule 10 clause 10(1)(c)(iii): repealed, on 28 June 2006, by [section 29(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373968) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Schedule 10 clause 10(1)(d)(iii): substituted, on 28 June 2006, by [section 29(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373968) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Schedule 10 clause 10(1)(d)(v): added, on 28 June 2006, by [section 15(5)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 
 </details>
 
@@ -9411,11 +9434,11 @@ An annual plan must include, for the year to which the plan relates, a funding i
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 Part 2 clause 13(c)(ii): substituted, on 28 June 2006, by [section 29(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373968) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-- Schedule 10 Part 2 clause 13(c)(iii): repealed, on 28 June 2006, by [section 29(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373968) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-- Schedule 10 Part 2 clause 13(d)(iii): substituted, on 28 June 2006, by [section 29(4)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373968) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-- Schedule 10 Part 2 clause 13(d)(iv): amended, on 28 June 2006, by [section 15(6)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
-- Schedule 10 Part 2 clause 13(d)(v): added, on 28 June 2006, by [section 15(6)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Schedule 10 clause 13(c)(ii): substituted, on 28 June 2006, by [section 29(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373968) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Schedule 10 clause 13(c)(iii): repealed, on 28 June 2006, by [section 29(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373968) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Schedule 10 clause 13(d)(iii): substituted, on 28 June 2006, by [section 29(4)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373968) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Schedule 10 clause 13(d)(iv): amended, on 28 June 2006, by [section 15(6)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Schedule 10 clause 13(d)(v): added, on 28 June 2006, by [section 15(6)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 
 </details>
 
@@ -9459,7 +9482,7 @@ An annual report must include, in relation to each council-controlled organisati
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 Part 3 clause 16: amended, on 7 July 2004, by [section 27(2)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303939) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 10 clause 16: amended, on 7 July 2004, by [section 27(2)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303939) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -9658,7 +9681,7 @@ If a removal order is made under [section 216](#DLM173893), the Judge may, on ap
 
 A removal order does not take effect unless—
 
-- (a) a copy of the order is served in accordance with [Part 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 or in accordance with any directions given under [clause 2](#DLM176095) on—
+- (a) a copy of the order is served in accordance with [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 or in accordance with any directions given under [clause 2](#DLM176095) on—
   - (i) the respondent; and
   - (ii) if the respondent is not the owner of the property to which the order relates, the owner of the property; and
   - (iii) any mortgagee of the property to which the order relates; and
@@ -9669,6 +9692,12 @@ A removal order does not take effect unless—
   - (ii) if an objection is made, the court, after considering the objection, confirms the order under [section 218(1)](#DLM173896) with or without variation.
 
 1974 No 66 [s 692ZD(5)](../1974/66-local-government-act-1974.md#DLM424211)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 3(a): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 <a id="DLM176097"></a>
 
@@ -9709,11 +9738,17 @@ A removal order may be made under [section 216](#DLM173893) even if the fence, s
 
 #### 6 Form of removal order
 
-(1) Subject to subclause (2), a removal order must be in the form prescribed in [Part 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992.
+(1) Subject to subclause (2), a removal order must be in the form prescribed in [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009.
 
 (2) If an objection is lodged under [section 217(1)](#DLM173895) and the removal order is subsequently confirmed with or without variation, the Registrar must, without delay, issue a copy of the confirmed order with the date specified by the court in accordance with [clause 8(2)](#DLM176402) as the date by which compliance is required.
 
 1974 No 66 [s 692ZF](../1974/66-local-government-act-1974.md#DLM424217)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 6(1): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 <a id="DLM176401"></a>
 
@@ -9721,7 +9756,7 @@ A removal order may be made under [section 216](#DLM173893) even if the fence, s
 
 (1) A notice of objection under [section 217(1)](#DLM173895) must—
 
-- (a) be in the form prescribed in [Part 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992; and
+- (a) be in the form prescribed in [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009; and
 - (b) be lodged with the court and served on the applicant and, if the objector is not the respondent, the respondent, within 15 working days from the date on which the removal order was served on the objector, or within any further time that the court allows.
 
 (2) Subject to subclause (4), the Registrar must assign a date for an oral hearing of any objection as soon as practicable if the respondent or, if the respondent is not the owner of the property to which the order relates, the owner of the property—
@@ -9737,6 +9772,12 @@ A removal order may be made under [section 216](#DLM173893) even if the fence, s
 (4) If an oral hearing is to be held in accordance with subclause (2), or if the court decides under subclause (3) that there should be an oral hearing, the court may assign a date for the objections to be heard together.
 
 1974 No 66 [s 692ZG(2)–(5)](../1974/66-local-government-act-1974.md#DLM424221)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 7(1)(a): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+
+</details>
 
 <a id="DLM176402"></a>
 
@@ -10009,9 +10050,9 @@ A person appointed under [clause 12(2)(a)](#DLM176419)—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 15 Part 1 clause 17(1)(b): amended, on 7 July 2004, by [section 28(1)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 15 Part 1 clause 17(2): repealed, on 7 July 2004, by [section 28(2)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 15 Part 1 clause 17(4): amended, on 7 July 2004, by [section 28(3)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 15 clause 17(1)(b): amended, on 7 July 2004, by [section 28(1)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 15 clause 17(2): repealed, on 7 July 2004, by [section 28(2)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 15 clause 17(4): amended, on 7 July 2004, by [section 28(3)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -10109,9 +10150,9 @@ The function of a Commissioner is—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 15 Part 2 clause 24(4): repealed, on 7 July 2004, by [section 28(4)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 15 Part 2 clause 24(5): amended, on 7 July 2004, by [section 28(5)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 15 Part 2 clause 24(6): amended, on 7 July 2004, by [section 28(6)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 15 clause 24(4): repealed, on 7 July 2004, by [section 28(4)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 15 clause 24(5): amended, on 7 July 2004, by [section 28(5)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 15 clause 24(6): amended, on 7 July 2004, by [section 28(6)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -14673,7 +14714,7 @@ This Act is the [Local Government Act 2002 Amendment Act 2006](../2006/26-local-
 
 #### 2 Commencement
 
-(1) [Section 7](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373923) comes into force on 14 October 2007.
+(1) Section 7 comes into force on 14 October 2007.
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
@@ -14685,8 +14726,8 @@ This Act is the [Local Government Act 2002 Amendment Act 2006](../2006/26-local-
 
 Any amendments made by this Act that have the effect of requiring an amendment to a long-term council community plan (to ensure that it complies with the requirements of the principal Act, as amended by this Act)—
 
-- (a) do not apply to a long-term council community plan to which [section 280](#DLM174208) of the principal Act applies, whether it is adopted before or after the commencement of this Act; but
-- (b) do apply to any amendment made to a long-term council community plan to which [section 280](#DLM174208) of the principal Act applies that is adopted after the commencement of this Act.
+- (a) do not apply to a long-term council community plan to which section 280 of the principal Act applies, whether it is adopted before or after the commencement of this Act; but
+- (b) do apply to any amendment made to a long-term council community plan to which section 280 of the principal Act applies that is adopted after the commencement of this Act.
 
 **Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008**
 
@@ -14718,9 +14759,9 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 23 September 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 1 December 2009, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -14730,7 +14771,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -14759,15 +14800,19 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Local Government Amendment Act 2009](../2009/48-local-government-amendment-act-2009.md#DLM2491200) (2009 No 48)
+
 Local Government (Auckland Council) Act 2009 (2009 No 32): [section 36](../2009/32-local-government-auckland-council-act-2009.md#DLM2044958)
+
+District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 Waste Minimisation Act 2008 (2008 No 89): [sections 62](../2008/89-waste-minimisation-act-2008.md#DLM1235832), [63](../2008/89-waste-minimisation-act-2008.md#DLM1235834)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
-Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67): [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
+Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67): [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
 
-Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 7(2), (3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404037)
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 7](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404037)
 
 Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
