@@ -10,7 +10,9 @@ gazetted: "2009-09-03"
 
 # District Courts Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2009-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2009
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 31st day of August 2009
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These Rules are administered by the Ministry of Justice.
 
 Pursuant to [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, [section 11](../../../act/public/1973/119-admiralty-act-1973.md#DLM411666) of the Admiralty Act 1973, [section 16](../../../act/public/1996/99-arbitration-act-1996.md#DLM405706) of the Arbitration Act 1996, [section 42](../../../act/public/1997/92-harassment-act-1997.md#DLM417794) of the Harassment Act 1997, [section 81](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163488) of the Construction Contracts Act 2002, and [section 213](../../../act/public/2002/84-local-government-act-2002.md#DLM173888) of the Local Government Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and (in relation to jurisdiction conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the [Admiralty Act 1973](../../../act/public/1973/119-admiralty-act-1973.md#DLM411612), or the [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058)) with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a District Court Judge), makes the following rules.
 
@@ -3669,7 +3677,7 @@ SR 1992/109 [rr 440](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (q) [section 18(2)(c)](../../../act/public/1955/92-marriage-act-1955.md#DLM292097) of the Marriage Act 1955:
 - (r) [section 14(4)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263018) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 - (s) [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors’ Contracts Act 1969:
-- (t) [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
+- (t) [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
 - (u) [sections 313](../../../act/public/2007/91-property-law-act-2007.md#DLM969549) to 318, [332](../../../act/public/2007/91-property-law-act-2007.md#DLM969590) to 343, and [357](../../../act/public/2007/91-property-law-act-2007.md#DLM969630) of the Property Law Act 2007:
 - (v) [Secondhand Dealers and Pawnbrokers Act 2004](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111):
 - (w) [Sharebrokers Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md):
@@ -3685,6 +3693,12 @@ SR 1992/109 [rr 440](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (6.1.5) Despite rule 6.1.1(c), a second or subsequent application to the court under the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) concerning the same arbitration, whether brought by the plaintiff or the defendant, must be made by interlocutory application in the same proceeding as the first application.
 
 SR 1992/109 [r 452](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.1.1(t): substituted, on 1 December 2009, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/312-district-courts-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md) of the District Courts (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/312).
+
+</details>
 
 <a id="DLM2300505"></a>
 
@@ -13869,9 +13883,13 @@ The court makes this removal order because it is satisfied that—
 
 - The fence/structure/vegetation\* described below is intended to injure any person \[*specify reasons why this ground applies*\].
 
-  |  |
-  | --- |
-  | \*Select one or more. |
+**Statement C**
+
+- The fence/structure/vegetation\* described below is such that the court is satisfied that it may reasonably be regarded as intimidating.
+
+|  |
+| --- |
+| \*Select one or more. |
 
 ###### Action required to be taken
 
@@ -13930,6 +13948,12 @@ If you need help, consult a lawyer or contact a District Court office immediatel
 ###### Office hours
 
 The office of the District Court is open from 9 am to 5 pm on Mondays to Fridays inclusive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 28: amended, on 1 December 2009, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/359-district-courts-amendment-rules-2009.md) of the District Courts Amendment Rules 2009 (SR 2009/359).
+
+</details>
 
 <a id="DLM2300934"></a>
 
@@ -17624,234 +17648,57 @@ Signature:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM2301022"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 November 2009, replace the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) with updated rules that significantly change the front end of the process for starting a civil proceeding under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) (the **1947 Act**).
-
-### Notable changes
-
-The most notable changes are—
-
-- the rules are numbered using the decimal system used in the new High Court Rules (HCR) but with decimal points indicating subclauses (so that subclause (2) of rule 1.6 is expressed as rule 1.6.2 rather than as 1.6(2)):
-- civil claims under the 1947 Act (other than claims in admiralty or defamation or claims relating to arbitral awards) will be started by filing a notice of claim, but a party can at the same time apply for leave to file a statement of claim or originating application:
-- the notice of claim procedure involves the following additional documents: a response, a plaintiff’s information capsule, a defendant’s information capsule, and a notice of pursuit of claim:
-- High Court Rules that are common to both the High Court and District Courts are generally incorporated by reference rather than replicated in full:
-- time periods are expressed in working days:
-- the usual test for exercise of discretion by a Judge will be “in the interests of justice”:
-- new [Part 11](#DLM2300641) sets out a procedure for the entry of an arbitral award as a judgment under article 35 of [Schedule 1](../../../act/public/1996/99-arbitration-act-1996.md#DLM405711) of the Arbitration Act 1996.
-
-### Part 1—Preliminary provisions
-
-*Part 1* contains preliminary provisions and carries over much of [rules 2 to 44B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992.
-
-*Rule 1.3* provides that the objective of the rules is to secure the just, speedy, and inexpensive determination of proceeding and interlocutory applications (which mirrors [HCR 1.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)). Some illustrative guidance drawn from Vanuatu’s Civil Procedure Rules 2002 (the Vanuatu Rules) and from rule 1.1 of the Civil Procedure Rules (UK) is included.
-
-*Rule 1.4* requires District Courts to give effect to the objective of the rules. It follows the style of rule 1.3 of the Vanuatu Rules, and former rule 4 had a similar purpose.
-
-*Rule 1.5* describes the proceedings to which the rules apply. As can be seen from the enacting statement on the front page, these rules are an amalgam of rules made under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the 1947 Act and rules made under other Acts. It is further complicated because there are 2 independent rule making processes under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md): rules made by Order in Council that are made with the concurrence of certain members of the Rules Committee (subsection (1)), and rules made by Order in Council that are made independently of the Rules Committee (subsection (1A)). To explain further,—
-
-- admiralty rules are made under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the 1947 Act (see [section 11(2)](../../../act/public/1973/119-admiralty-act-1973.md#DLM411666), Admiralty Act 1973, which does not specify which subsection of section 122 the rules are made under):
-- arbitration rules are also made under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) (see [section 16(b)](../../../act/public/1996/99-arbitration-act-1996.md#DLM405706), Arbitration Act 1996, which also does not specify the relevant subsection of section 122):
-- construction contracts rules are made under [section 81](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163488) of the Construction Contracts Act 2002 in the same manner as rules under section 122(1) (through the Rules Committee):
-- harassment rules are made by Order in Council under [section 42](../../../act/public/1997/92-harassment-act-1997.md#DLM417794) of the Harassment Act 1997, but do not involve the Rules Committee:
-- removal order rules are made by Order in Council under [section 213](../../../act/public/2002/84-local-government-act-2002.md#DLM173888) of the Local Government Act 2002, but do not involve the Rules Committee.
-
-The result is that these rules apply to civil proceedings under the 1947 Act and to those proceedings under the specialty jurisdictions mentioned above. Proceeding specifically excluded from coverage in these rules are Family Court proceedings, proceedings under [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989, and proceedings under [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Courts Act 1980.
-
-*Rule 1.6* governs the application of HCR that are incorporated by reference in these rules. This method of incorporating HCR is a novel feature of these rules and is a departure from the previous full text replication of rules common to District Courts and the High Court. The HCR that apply in this way have to be read with the necessary modifications for District Courts (as indicated in [rules 1.6.2 to 1.6.5](#DLM2300110)), and, where necessary, the parties can apply for directions (*see* [section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the 1947 Act and [rule 1.12](#DLM2300204)). As can be seen from the table at the beginning of [Schedule 1](#DLM2300896) (forms), some HCR forms are to be used for proceedings in District Courts and they too will need to be modified to suit District Courts.
-
-Most of the cross-references to specific High Court Rules are in [rules 2.8](#DLM2300250), [3.30 to 3.76](#DLM2300381), [5.3](#DLM2300502), [6.3](#DLM2300506), [7.5](#DLM2300523), and [12.1 to 12.20](#DLM2300659) of these rules. In most cases, no modifications are specified for the purposes of applying those rules because their text needs no substantive change for District Courts.
-
-A cross-reference to an HCR is a cross-reference to the latest version of that HCR (*see* the definition of High Court Rules). From time to time, HCRs will be amended and the amendments will apply for the purposes of these rules unless these rules provide otherwise.
-
-*Rule 1.7* provides for mediation or alternative dispute resolution, as an alternative to proceedings. This rule appears early on to give it some prominence and replaces provisions that were buried in former [rule 433](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
-
-*Rule 1.8* defines terms used throughout the rules. The main changes are—
-
-- the definitions of new terms such as full trial, information capsule, notice of claim, notice of pursuit of claim, response, short trial, simplified trial, and will say statement:
-- the definition of working day is aligned with the HCR, that is to say it does not include a day between 25 December in one year and 15 January in the following year:
-- the definitions of document, incapacitated person, and litigation guardian are aligned to HCR.
-
-*Rule 1.9*  carries over further interpretive provisions in former [rule 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)–(4).
-
-*Rule 1.10* relates to non-compliance with rules and redrafts former [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) so that it is more akin to [rule 17](../2002/261-family-courts-rules-2002.md#DLM144167) of the Family Courts Rules 2002.
-
-*Rule 1.11* relates to directions in the case of doubt and is a new version of former [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
-
-*Rule 1.12* provides for a court to give directions as to the application of the rules should the need arise. Similar provisions were in former [rule 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and are in [HCR 1.4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md). While this rule covers much of the same ground as new [section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the 1947 Act, it is still needed for rules not made under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
-
-*Rule 1.13* relates to cases not provided for and carries over former [rule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
-
-*Rule 1.14* relates to the amendment of pleadings to correct errors or defects. It largely carries over former [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md). It is not affected by [rule 3.51.5](#DLM2300426) (which applies [HCR 7.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—no steps after the setting down without leave) and [rule 2.49.3](#DLM2300318) allows such applications to be made at any time after the proceeding starts (see item 9 in the table in that provision).
-
-*Rule 1.15* relates to the correction of accidental slips or omissions and carries over former [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
-
-*Rules 1.16 to 1.18* group together provisions about the calculation, and the extension or shortening, of time for the purposes of the rules. These rules carry over former [rules 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), and [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), and mirror [HCR 1.17 to 1.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
-
-*Rules 1.19 to 1.22* group together provisions about court office hours, court holidays, and the closing of courts. These rules carry over former rules 17 to 20. The period 25 December to 2 January is a traditional holiday period for District Courts, but the period 25 December to 15 January must be excluded when reckoning working days.
-
-*Rule 1.23* relates to filing by post follows [HCR 7.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
-
-*Rules 1.24 to 1.38* relate to forms and documents. These rules largely carry over former [rules 21 to 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md). Similar provisions can be found in [HCR 5.2 to 5.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md). The main changes are that—
-
-- forms carried over from the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) have been updated in the style of HCR forms:
-- some HCR forms are being directly incorporated by reference by these rules:
-- the chief executive of the Ministry of Justice may provide reformatted paper copies and electronic copies of prescribed [forms 2 to 6A](#DLM2300900) for use by the general public.
-
-### Part 2—General procedure for civil claims where no other procedure provided
-
-*Part 2* contains the procedure for starting and pursuing a civil claim under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
-
-*Rule 2.1* states when this Part applies. Essentially, [Part 2](#DLM2300236) applies except where a specialty procedure is provided elsewhere in these rules. The specialty procedures covered elsewhere relate to special cases ([Part 5](#DLM2300499)), originating applications ([Part 6](#DLM2300503)), the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) ([Part 7](#DLM2300508)), the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872) ([Part 8](#DLM2300576)), the [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058) ([Part 9](#DLM2300598)), admiralty ([Part 10](#DLM2300625)), and the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) (Part 11).
-
-*Rule 2.2* provides a diagrammatic overview of the new notice of claim procedure under [Part 2](#DLM2300236).
-
-*Rule 2.3* provides guidance about starting a proceeding under [Part 2](#DLM2300236). In summary,—
-
-- proceedings in admiralty, proceedings to enforce an arbitral awards, and proceedings in defamation are started in the traditional way by filing a statement of claim (without a notice of claim):
-- all other proceedings under [Part 2](#DLM2300236) are started by filing a notice of claim:
-- when filing a notice of claim, the plaintiff can also make an interlocutory application for leave to file a statement of claim or originating application.
-
-*Rule 2.4* is a sign post provision about the service of documents. Specific rules are applied by, or set out in, [rules 2.38](#DLM2300299) and [3.40 to 3.44](#DLM2300408).
-
-*Rule 2.5* specifies who has to sign documents in proceedings under [Part 2](#DLM2300236).
-
-*Rule 2.6* applies the former [rule 136(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) to the new procedure, so that a defendant is treated as having admitted any facts stated in the plaintiff’s notice of claim that the defendant does not dispute. For proceedings following the statement of claim route, [HCR 5.48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is to the same effect.
-
-*Rule 2.7* sets out the procedure for applying for leave to file a statement of claim or originating application and to follow the traditional statement of claim route or originating application route, instead of the new information capsule procedure. The application is an interlocutory application, which initially can be made without notice, and must be made contemporaneously with the plaintiff’s notice of claim. Leave is discretionary and the court is guided by the objective of the rules and the factors listed in rule 2.7.4.
-
-*Rule 2.8* indicates HCR that apply once leave is granted under [rule 2.7](#DLM2300249). Essentially, the proceeding follows the relevant HCR procedure rather than the procedure in [rules 2.12 to 2.37](#DLM2300257).
-
-*Rule 2.9* provides that proceedings in admiralty and defamation may be started by filing a statement of claim without leave. A notice of claim is not required in these cases. The rule also provides that proceedings relating to the entry of arbitral awards as judgments are to be taken in the manner set out in [Part 11](#DLM2300641), and prior leave to file a statement of claim to enforce an award will not be required.
-
-*Rules 2.10 to 2.17* set out the new procedure for notices of claim, responses, the exchange of information capsules, and notices of pursuit of claim. [Rule 2.10](#DLM2300254) contains provisions about service of a notice of claim like those in former [rules 133](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and [134](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), and provision is made for discontinuance. An overview diagram is set out in [rule 2.16](#DLM2300264).
-
-*Rules 2.18 to 2.26* relate to third and subsequent party notices under the new procedure. These rules are based on former [rules 177 to 185](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md). If the proceeding is following the traditional statement of claim route, the corresponding HCR apply.
-
-*Rules 2.27 to 2.29* relate to counterclaims. Unless the proceeding is following the High Court Rules procedure, a counterclaim will be started by the defendant filing and serving [form 2CC](#DLM2300901) (either on the plaintiff only or on the plaintiff and any counterclaim defendant) and then the procedure will follow that in rules [2.12 to 2.17](#DLM2300257) but with separate [forms 3CC](#DLM2300903), [4CC](#DLM2300905), [5CC](#DLM2300907), and [6CC](#DLM2300909).
-
-*Rules 2.30 to 2.34* relate to claims between defendants and adapt former [rules 186 to 191](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) for the purposes of the new procedure.
-
-*Rules 2.35 to 2.37* relate to a plaintiff’s reply to affirmative defences or positive allegations contained in a defendant’s response. These rules adapt former [rules 192 to 194](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) for the purposes of the new procedure.
-
-*Rule 2.38* indicates HCR and other rules that apply to the service of documents under [Part 2](#DLM2300236).
-
-*Rule 2.39* provides for judgment by default or on formal proof. This is available regardless of which procedure is being followed, so that the plaintiff may proceed to judgment if—
-
-- the defendant fails within the time allowed to respond to the plaintiff’s notice of claim or to serve the defendant’s information capsule:
-- the defendant fails within the time allowed to file a statement of defence.
-
-The actual procedure for judgment by default is in [rules 12.22 to 12.35](#DLM2300690), which replace former [rules 462 to 474](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md). If the proceeding is following the notice of claim procedure, new [form 6A](#DLM2300910) must be used. These provisions are modified for counterclaims and [form 6CCA](#DLM2300911) is to be used if the counterclaim is started by [form 2CC](#DLM2300901).
-
-*Rules 2.40 and 2.41* relate to the process of deciding the mode of trial for a proceeding. The first step is for the court or Registrar to decide whether to allocate a short trial. The possibilities are—
-
-- a short trial is allocated and, subject to the right of review of that decision, a short trial is held:
-- the matter goes to a judicial settlement conference, where the proceeding may be settled or the conference will be transformed into a judicial directions conference and a simplified trial or full trial is allocated.
-
-*Rules 2.42 and 2.43* relate to summary judgment. The actual procedure follows that in the High Court, as set out in [rule 12.17](#DLM2300681). The purpose of [rules 2.42](#DLM2300307) and [2.43](#DLM2300308) is to state when summary judgment is available, so that its relationship with the new modes of trial can be understood. Under these rules, summary judgment will continue to be available in a broad range of proceedings and will be available to enforce a settlement. Excluded are appeals under [Part 14](#DLM2300709) and cases where a short trial is allocated.
-
-*Rules 2.44 to 2.46* relate to short trials. The key features of a short trial, apart from its summary nature, are—
-
-- interlocutory steps are confined to exchanging will say statements and other documents, and examining witnesses under [rule 3.24](#DLM2300375):
-- no bundles of documents are required:
-- a judicial settlement conference is not required:
-- there are time restrictions on the parties when presenting their case:
-- a party can apply to the court under [rule 2.46](#DLM2300314) for a review of the decision to allocate a short trial.
-
-*Rule 2.47* relates to judicial settlement conferences. The former [rule 438](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) is carried over and provision for discontinuance following settlement is added.
-
-*Rule 2.48* relates to judicial directions conferences, which are akin to case management conferences in the High Court and will follow much of the procedure for case management conferences. If the parties in a judicial settlement conference fail to settle their dispute, the conference is transformed into a judicial directions conference at which outstanding interlocutory matters will be dealt with and a simplified or full trial allocated.
-
-*Rule 2.49* sets out provisions as to when various interlocutory applications can be made. The main change is that the following kinds of applications cannot be made before the start of a judicial directions conference:
-
-- summary judgment:
-- pre-trial disclosure for simplified trial:
-- interrogatories:
-- discovery:
-- inspection or testing of property:
-- other specified kinds of applications.
-
-*Rule 2.50* combines former [rules 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and [481](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) about strike outs, stays, and dismissals of proceedings, and provides for applications for indemnity costs where a plaintiff does not pursue a claim.
-
-*Rules 2.51 to 2.53* relate to simplified trials, which have separate provisions about pre-trial disclosure by the parties and set time limits for presenting a party’s case and examining witnesses.
-
-*Rule 2.54* relates to full trials, which generally follow the HCR trial procedure but are subject to the restrictions in [rule 2.49](#DLM2300318) relating to interlocutory proceedings.
-
-The following scenario illustrates aspects of the new procedure:
-
-**Example**
-
-Company A lent Company B $350,000 for the purposes of B’s motor vehicle sales business. The loan was guaranteed by C under a deed of guarantee and A’s interest was registered in the Personal Property Securities Register. Subsequently, B defaulted under the loan agreement and went into receivership. Company A has demanded that C pay A the balance of $180,000 remaining under the loan agreement. C has refused to pay. Company A decides to start a proceeding against C to recover the outstanding $180,000 plus costs.
-
-**Starting a proceeding**
-
-As the proceeding does not involve admiralty, arbitration, or defamation, it has to be started under rule 2.10 by a notice of claim containing the details required by rule 2.11. The notice of claim has to be filed in court and served on C. This is the case even if A wants to proceed in the traditional manner with a statement of claim rather than follow the new information capsule procedure. A is advised that there is no advantage in A following the traditional route, which would require A to make an interlocutory application seeking leave under rule 2.7 to file a statement of claim, and A elects to follow the new procedure. The next steps (the response and exchange of information capsules) are not supervised by the court and no documents have to be filed while these steps are being pursued. Company A now has to wait up to 30 working days for C’s response under rule 2.12.
-
-**Response**
-
-C wishes to avoid the possibility of judgment by default being entered under rule 2.39 and Part 12 and so serves a response on A under rule 2.12 with a day to spare. In his response, C partially admits liability and offers $100,000 plus costs in full settlement. After mulling it over for a week, A rejects the offer and decides to carry on with the proceeding.
-
-**Exchanging information capsules**
-
-Company A must take the next step within 30 working days after being served with C’s response. This step is to serve on C an information capsule under rule 2.14. Company A does this and another 30-working day period starts while C considers his options. In order to preserve his position, C serves an information capsule on A under rule 2.15 within the stated period.
-
-**Pursuing claim before the court**
-
-Company A now needs to decide whether it should carry on with the proceeding or accept C’s earlier offer (assuming it is still on the table). Company A has 90 working days after the date of service of C’s information capsule in which to take the next step and keep the proceeding alive. It is at this point that the court comes back into the picture. In order to put the claim before the court, A must, within the stated period, file C’s response, file copies of the 2 information capsules, serve a notice of pursuit of claim under rule 2.17, and file the completed notice after it has been served.
-
-**Court takes charge**
-
-No other parties are involved, so the court must, as soon as practicable after the expiry of 15 working days after proof of service of the notice of pursuit of claim, decide whether a short trial ought to be held. In this case, a Registrar decides not to allocate a short trial, so a judicial settlement conference will have to be convened under rule 2.47. There will be at least 30 working days before this happens and in this case a Judge is able to schedule the conference 32 working days after the allocation decision was made. At this settlement conference, the parties are unable to settle their dispute and so the conference is automatically transformed into a judicial directions conference. At this directions conference, the Judge allocates a simplified trial and sets a date for the trial. Company A is not excited at the prospect of any kind of trial and is particularly concerned about the costs of going to trial. Company A then changes tack and files an interlocutory application under rule 2.42 for summary judgment. C opposes A's application for summary judgment, and the court sets it down for a defended hearing. Three working days after the hearing, the Judge gives judgment in favour of A for the full amount of $180,000 together with costs.
-
-### Part 3—Rules about particular aspects of proceedings
-
-*Part 3* relates to particular aspects of proceedings.
-
-*Subpart 1* includes rules about the proper court, transferred proceedings, and translations.
-
-*Subpart 2* contains lists of High Court Rules that apply to matters such as a solicitor’s authority to sign documents, the investment of funds in court, parties, incapacitated persons and litigation guardians, relators and change of parties, summary judgment, interpleader, and service.
-
-*Subpart 3* relates to interlocutory matters that apply if a full trial is allocated. Basically, the procedure in the High Court Rules will apply and the specific rules applied are listed in this subpart.
-
-### Parts 4 to 17
-
-*Part 4* relates to costs and largely carries over [rules 45 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and [61 to 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992. [Rule 4.6.4(f)](#DLM2300473) is new and provides for indemnity costs where a plaintiff does not pursue a claim. *Schedules 2 and 3* also relate to costs.
-
-*Part 5* relates to the procedure in special cases and replaces [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992. The corresponding High Court Rules are applied in such cases.
-
-*Part 6* relates to originating applications and replaces [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992. The corresponding High Court Rules are applied in such cases.
-
-*Part 7* relates to proceedings under the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) and carries over [Part 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992.
-
-*Part 8* relates to proceedings under [subpart 6](../../../act/public/2002/84-local-government-act-2002.md#DLM173858) of Part 8 of the Local Government Act 2002 and carries over [Part 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992.
-
-*Part 9* relates to proceedings under the [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058) and carries over [Part 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992.
-
-*Part 10* relates to proceedings in admiralty and largely carries over [Part 6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992.
-
-*Part 11*, which is new, relates to the entry of arbitral awards under article 35 of [Schedule 1](../../../act/public/1996/99-arbitration-act-1996.md#DLM405711) of the Arbitration Act 1996 as judgments and is based on [rules 26.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [26.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) to [26.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
-
-*Part 12* relates to the disposal of proceedings and replaces [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992. Relevant High Court Rules are applied where practicable, most notably those provisions relating to discontinuance, hearings, evidence, and judgment.
-
-*Part 13* relates to appeals to the High Court from a District Court and largely carries over [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992, with the exception of the rule relating to security for appeal.
-
-*Part 14* relates to appeals to District Courts and largely carries over [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 with the following changes:
-
-- new *rule 14.4* provides that a Judge may give directions on how evidence is to be brought before the court:
-- new *rule 14.12.1* provides that the time for filing a cross appeal is now 30 working days rather than 10.
-
-*Part 15* relates to enforcement of judgments and largely carries over [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992.
-
-*Part 16* relates to penal and disciplinary provisions and largely carries over [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992.
-
-*Part 17* revokes the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and provides for the transition to the new rules.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 3 September 2009.
 
 These rules are administered by the Ministry of Justice.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 1 December 2009, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[District Courts Amendment Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/359-district-courts-amendment-rules-2009.md) (SR 2009/359)
+
+[District Courts (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/312-district-courts-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md) (SR 2009/312)
