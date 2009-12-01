@@ -9,9 +9,9 @@ assent: "1992-09-25"
 
 # Mutual Assistance in Criminal Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2009-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2009
+**Version as at:** 1 December 2009
 
 **Assent:** 25 September 1992
 
@@ -43,7 +43,11 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) In this Act, unless the context otherwise requires,—
 
+**assets forfeiture order** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
+
 **Central Authority**, in relation to any foreign country, means the person or authority for the time being designated by that country for the purposes of transmitting or receiving requests made under or pursuant to this Act
+
+**Commissioner** means the Commissioner of Police
 
 **Convention country** means any foreign country that is a party to a convention referred to in column 1 of the table in the [Schedule](#DLM275002)
 
@@ -66,22 +70,30 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - (a) In Part [2](#DLM274046) of this Act, proceedings certified by the Attorney-General to have been instituted in respect of an offence committed, or suspected on reasonable grounds to have been committed, against the law of New Zealand; and includes the trial of a person for the offence and any proceedings to determine whether or not a person should be tried for the offence:
 - (b) In Part [3](#DLM274075) of this Act, proceedings certified by the Central Authority of the requesting country to have been instituted in respect of an offence committed, or suspected on reasonable grounds to have been committed, against the law of the country; and includes the trial of a person for the offence and any proceedings to determine whether or not a person should be tried for the offence:
 
-**Document** has the same meaning as in section [2(1)](../1982/156-official-information-act-1982.md#DLM64790) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)
+**document** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
 
-**financial institution** means either a person within the meaning of financial institution as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 or as defined in [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009
+**examination order** means an order issued under [section 107](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451302) of the Criminal Proceeds (Recovery) Act 2009
+
+**financial institution** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996
 
 **Foreign country** means any country other than New Zealand
 
-**Foreign drug-dealing offence** means a foreign serious offence that consists of or includes conduct which, if it occurred in New Zealand, would be a drug-dealing offence within the meaning of the [Proceeds of Crime Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+**foreign forfeiture order** means—
 
-**Foreign forfeiture order** means an order, made under the law of a foreign country by any court or other judicial authority, for the forfeiture of property that is tainted property in respect of an offence against the law of that country
+- (a) an order made under the law of a foreign country by a court or other judicial authority for the forfeiture of property that is—
+  - (i) tainted property (as defined in relation to [Part 3](#DLM274075)); or
+  - (ii) property of a person who has unlawfully benefited from significant foreign criminal activity; or
+  - (iii) an instrument of crime (as defined in relation to [Part 3](#DLM274075)); or
+- (b) a foreign pecuniary penalty order
 
 **Foreign law immunity certificate** means a certificate given, or a declaration made, by a foreign country or under the law of a foreign country, certifying or declaring that, under the law of the foreign country, persons generally or a specified person could or could not, either generally or in specified proceedings and either generally or in specified circumstances, be required—
 
 - (a) To answer a specified question; or
 - (b) To provide a specified document:
 
-**Foreign pecuniary penalty order** means an order, made under the law of a foreign country by any court or other judicial authority, imposing a pecuniary penalty in respect of benefits derived by a person from the commission of an offence against the law of that country; but does not include an order for the payment of a sum of money by way of compensation, restitution, or damages to an injured person
+**foreign order** means a foreign forfeiture order or a foreign restraining order
+
+**foreign pecuniary penalty order** means an order, made under the law of a foreign country by any court or other judicial authority, imposing a pecuniary penalty in respect of benefits derived by a person from significant foreign criminal activity (whether proved to a civil or criminal standard); but does not include an order for the payment of a sum of money by way of compensation, restitution, or damages to an injured person
 
 **Foreign prisoner** means a person who is being held in legal custody in a foreign country—
 
@@ -90,27 +102,30 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 an offence against the law of that foreign country
 
-**Foreign restraining order** means an order—
+**foreign qualifying forfeiture offence** means—
 
-- (a) That is made under the law of a foreign country by any court or other judicial authority in respect of—
-  - (i) Property that is or may be tainted property in respect of an offence against the law of that country; or
-  - (ii) Benefits that have been derived, or may have been derived, by a person from the commission of such an offence; and
-- (b) That restrains a particular person, or all persons, from dealing with property:
-
-**Foreign serious offence**—
-
-- (a) means an offence under the law of a foreign country punishable by imprisonment for a term of 5 years or more; and
-- (b) after the commencement of section [15](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146249) of the [Mutual Assistance in Criminal Matters Amendment Act 2002](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146223), includes an offence under the law of a foreign country that is a party to the United Nations Convention against Transnational Organised Crime, done at New York on 15 November 2000 if—
+- (a) an offence in a foreign country that is punishable in that country by a maximum term of imprisonment of 5 years or more (including an attempt to commit, conspiring to commit, or being an accessory to an offence if the maximum term of imprisonment for that attempt, conspiracy, or activity is 5 years or more); and
+- (b) an offence under the law of a foreign country that is a party to the United Nations Convention against Transnational Organised Crime, done at New York on 15 November 2000, if—
   - (i) it is punishable by imprisonment for a term of 4 years or more; and
-  - (ii) there are reasonable grounds to suspect that it is transnational in nature (as defined in articles 3(2) and 18(1) of that convention) and involves an organised criminal group (as defined in article 2(a) of that convention).
+  - (ii) there are reasonable grounds to suspect that it is transnational in nature (as defined in articles 3(2) and 18(1) of that convention) and involves an organised criminal group (as defined in article 2(a) of that convention)
 
-<details><summary>Amendment history</summary>
+**foreign restraining order** means an order made under the law of a foreign country by a court or other judicial authority that—
 
-- Foreign serious offence: this definition was substituted, as from 18 June 2002, by section [3(2)](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146230) Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
+- (a) restrains a particular person, or all persons, from dealing with the property specified in the order; and
+- (b) relates to—
+  - (i) tainted property (as defined in relation to [Part 3](#DLM274075)); or
+  - (ii) property of a person who has, or who may have, unlawfully benefited from significant foreign criminal activity; or
+  - (iii) an instrument of crime (as defined in relation to [Part 3](#DLM274075)); or
+  - (iv) property that will satisfy some or all of a foreign pecuniary penalty order
 
-</details>
+**forfeiture order** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
 
-**Forfeiture order** means an order made under section [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act
+**instrument forfeiture order** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
+
+**instrument of crime**,—
+
+- (a) in relation to [Part 2](#DLM274046), has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009; and
+- (b) in relation to [Part 3](#DLM274075), means any property used, wholly or in part, to commit or facilitate the commission of a foreign qualifying forfeiture offence
 
 **Judge** means a Judge of the High Court
 
@@ -118,11 +133,7 @@ an offence against the law of that foreign country
 
 **Minister** means the Minister of Justice
 
-**Monitoring order** means an order made under section [77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act
-
 **Official records** means documents held by Government departments or agencies or prosecution authorities
-
-**Pecuniary penalty order** means an order made under section [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act
 
 **Penal institution**
 
@@ -150,8 +161,6 @@ an offence against the law of that foreign country
 
 </details>
 
-**Proceeds of Crime Act** means the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
-
 **Process** means any summons, warrant, order, or other document issued out of any court, or by any Judge, Master, District Court Judge, Justice, Community Magistrate, or Registrar
 
 <details><summary>Amendment history</summary>
@@ -160,29 +169,54 @@ an offence against the law of that foreign country
 
 </details>
 
-**Production order** means an order made under section [69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act
+**production order** means an order made under [section 105](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451299) of the Criminal Proceeds (Recovery) Act 2009
 
-**Property** has the same meaning as in section 2(1) of the [Proceeds of Crime Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+**profit forfeiture order** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
 
-**Property-tracking document** has the same meaning as in section [67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act
+**property** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
+
+**qualifying instrument forfeiture offence** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
 
 **Requesting country**, in relation to a request for assistance made under Part [3](#DLM274075) of this Act, means the foreign country that made the request
 
-**Restraining order** means an order made under section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act
+**restraining order** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
 
-**Serious offence** means an offence against the law of New Zealand punishable by imprisonment for a term of 5 years or more
+**significant criminal activity** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
 
-**Tainted property** has the same meaning as in section 2(1) of the [Proceeds of Crime Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md).
+**significant foreign criminal activity**—
 
-(2) A reference in this Act to criminal proceedings or a criminal investigation includes proceedings or investigations into matters—
+- (a) means an activity engaged in by a person in a foreign country that if proceeded against as a criminal offence in that country—
+  - (i) would amount to offending—
+    - (A) that consists of, or includes, 1 or more offences punishable by a maximum term of imprisonment of 5 years or more; or
+    - (B) from which property, proceeds, or benefits of a value of $30,000 or more have, directly or indirectly, been acquired or derived; and
+  - (ii) whether or not—
+    - (A) the person has been charged with or convicted of the offending; or
+    - (B) the person has been acquitted of the offending; or
+    - (C) the person’s conviction for the offending has been quashed or set aside; and
+- (b) includes an offence under the law of a foreign country that is a party to the United Nations Convention against Transnational Organised Crime, done at New York on 15 November 2000, if—
+  - (i) it is punishable by imprisonment for a term of 4 years or more; and
+  - (ii) there are reasonable grounds to suspect that it is transnational in nature (as defined in articles 3(2) and 18(1) of that convention) and involves an organised criminal group (as defined in article 2(a) of that convention)
 
-- (a) Relating to revenue (including taxation and customs and excise duties); or
-- (b) Relating to foreign exchange control; or
-- (c) Relating to the forfeiture or confiscation of property in respect of an offence; or
-- (d) Relating to the imposition or recovery of a pecuniary penalty in respect of an offence; or
-- (e) Relating to the restraining of dealings in property, or the freezing of assets, that may be forfeited or confiscated, or that may be needed to satisfy a pecuniary penalty imposed in respect of an offence,—
+**tainted property**,—
 
-whether arising under New Zealand law or the law of a foreign country.
+- (a) in relation to [Part 2](#DLM274046), has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009; and
+- (b) in relation to [Part 3](#DLM274075),—
+  - (i) means any property that has, wholly or in part, been—
+    - (A) acquired as a result of significant foreign criminal activity; or
+    - (B) directly or indirectly derived from significant foreign criminal activity; and
+  - (ii) includes any property that has been—
+    - (A) acquired as a result of more than 1 activity if at least 1 of those activities is a significant foreign criminal activity; or
+    - (B) directly or indirectly derived from more than 1 activity if at least 1 of those activities is a significant foreign criminal activity
+
+**unlawfully benefited from significant foreign criminal activity** means a person has knowingly, directly or indirectly, derived a benefit from significant foreign criminal activity (whether or not the person deriving the benefit undertook or was involved in the significant foreign criminal activity)
+
+(2) A reference in this Act to criminal proceedings or a criminal investigation includes proceedings or investigations into the following matters:
+
+- (a) revenue (including taxation and customs and excise duties):
+- (b) foreign exchange control:
+- (c) the forfeiture of property as a result of the commission of an offence:
+- (d) the restraint of dealings with property or the freezing of assets that may be forfeited as a result of the commission of an offence:
+- (e) imposing or recovering pecuniary penalties under, and restraining dealing with property needed to satisfy, a foreign pecuniary penalty order imposed as a result of the commission of an offence.
 
 (3) A reference in this Act to a benefit derived by a person includes a reference to—
 
@@ -207,8 +241,93 @@ a reference in this Act to the Central Authority of that foreign country, in rel
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **financial institution**: substituted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 2(1) **assets forfeiture order**: inserted, on 1 December 2009, by [section 5(1)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **Commissioner**: inserted, on 1 December 2009, by [section 5(2)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **document**: substituted, on 1 December 2009, by [section 5(2)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **examination order**: inserted, on 1 December 2009, by [section 5(2)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **financial institution**: substituted, on 1 December 2009, by [section 5(2)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **foreign drug-dealing offence**: repealed, on 1 December 2009, by [section 5(3)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **foreign forfeiture order**: substituted, on 1 December 2009, by [section 5(4)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **foreign order**: inserted, on 1 December 2009, by [section 5(5)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **foreign pecuniary penalty order**: substituted, on 1 December 2009, by [section 5(5)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **foreign qualifying forfeiture offence**: inserted, on 1 December 2009, by [section 5(7)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **foreign restraining order**: substituted, on 1 December 2009, by [section 5(6)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **foreign serious offence**: repealed, on 1 December 2009, by [section 5(7)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **forfeiture order**: substituted, on 1 December 2009, by [section 5(9)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **instrument forfeiture order**: inserted, on 1 December 2009, by [section 5(9)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **instrument of crime**: inserted, on 1 December 2009, by [section 5(9)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **monitoring order**: repealed, on 1 December 2009, by [section 5(10)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **pecuniary penalty order**: repealed, on 1 December 2009, by [section 5(11)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **Proceeds of Crime Act**: repealed, on 1 December 2009, by [section 5(12)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **production order**: substituted, on 1 December 2009, by [section 5(13)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **profit forfeiture order**: inserted, on 1 December 2009, by [section 5(13)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **property**: substituted, on 1 December 2009, by [section 5(14)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **property-tracking document**: repealed, on 1 December 2009, by [section 5(14)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **qualifying instrument forfeiture offence**: inserted, on 1 December 2009, by [section 5(14)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **restraining order**: substituted, on 1 December 2009, by [section 5(15)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **serious offence**: repealed, on 1 December 2009, by [section 5(15)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **significant criminal activity**: inserted, on 1 December 2009, by [section 5(15)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **significant foreign criminal activity**: inserted, on 1 December 2009, by [section 5(15)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **tainted property**: substituted, on 1 December 2009, by [section 5(15)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **unlawfully benefited from significant foreign criminal activity**: inserted, on 1 December 2009, by [section 5(15)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(2): substituted, on 1 December 2009, by [section 5(16)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Subsection (6) was inserted, as from 18 June 2002, by section [3(3)](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146230) Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
+
+</details>
+
+<a id="DLM2611588"></a>
+
+#### 2A Certain investigations relating to civil proceedings deemed to be criminal investigations
+
+(1) An investigation certified by the Attorney-General to have commenced in New Zealand relating to the restraint or forfeiture of property that is, or is suspected on reasonable grounds to be or to be likely to be, any of the things in subsection (2) must be treated as a criminal investigation for the purposes of [Part 2](#DLM274046) despite the related proceedings being civil in nature.
+
+(2) The things referred to in subsection (1) are—
+
+- (a) tainted property (as defined in relation to [Part 2](#DLM274046)); or
+- (b) property of a person who has unlawfully benefited from significant criminal activity.
+
+(3) An investigation in a foreign country certified by the Central Authority for that country to have commenced in that country relating to the restraint or forfeiture of property that is, or is suspected on reasonable grounds to be or to be likely to be, any of the things referred to in subsection (4) must be treated as a criminal investigation for the purposes of [Part 3](#DLM274075) despite the related proceedings being civil in nature.
+
+(4) The things referred to in subsection (3) are—
+
+- (a) tainted property (as defined in relation to [Part 3](#DLM274075)); or
+- (b) property of a person who has unlawfully benefited from significant criminal activity; or
+- (c) an instrument of crime (as defined in relation to [Part 3](#DLM274075)); or
+- (d) property that will satisfy all or part of a pecuniary penalty order.
+
+(5) Investigations treated as criminal investigations under this section are criminal matters for the purposes of [Parts 2](#DLM274046) and [3](#DLM274075).
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 1 December 2009, by [section 6](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935972) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+</details>
+
+<a id="DLM2611589"></a>
+
+#### 2B Certain civil proceedings deemed to be criminal proceedings
+
+(1) A proceeding certified by the Attorney-General to have been instituted in respect of the forfeiture or restraint of property that is, or is suspected on reasonable grounds to be or to be likely to be, any of the things referred to in subsection (2) must be treated as a criminal proceeding for the purposes of [Part 2](#DLM274046) despite being civil in nature.
+
+(2) The things referred to in subsection (1) are—
+
+- (a) tainted property (as defined in relation to [Part 2](#DLM274046)); or
+- (b) property of a person who has unlawfully benefited from significant criminal activity.
+
+(3) A proceeding certified by the Central Authority of the requesting country to have been instituted in respect of the forfeiture or restraint of property that is, or is suspected on reasonable grounds to be or to be likely to be, any of the things referred to in subsection (4) must be treated as a criminal proceeding despite being civil in nature.
+
+(4) The things referred to in subsection (3) are—
+
+- (a) tainted property (as defined in relation to [Part 3](#DLM274075)); or
+- (b) property of a person who has unlawfully benefited from significant foreign criminal activity; or
+- (c) an instrument of crime (as defined in relation to [Part 3](#DLM274075)); or
+- (d) property that will satisfy all or part of a foreign pecuniary penalty order.
+
+(5) Proceedings treated as criminal proceedings under this section are criminal matters for the purposes of [Parts 2](#DLM274046) and [3](#DLM274075).
+
+<details><summary>Amendment history</summary>
+
+- Section 2B: inserted, on 1 December 2009, by [section 6](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935972) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 </details>
 
@@ -230,12 +349,25 @@ The object of this Act is to facilitate the provision and obtaining, by New Zeal
 - (d) The making of arrangements for persons to give evidence or assist investigations:
 - (e) The service of documents:
 - (f) The execution of requests for search and seizure:
-- (g) The forfeiture or confiscation of tainted property:
-- (h) The recovery of pecuniary penalties in respect of offences:
-- (i) The restraining of dealings in property, or the freezing of assets, that may be forfeited or confiscated, or that may be needed to satisfy pecuniary penalties imposed, in respect of offences:
-- (j) The location of property that may be forfeited, or that may be needed to satisfy pecuniary penalties imposed, in respect of offences.
+- (g) the forfeiture of—
+  - (i) tainted property; and
+  - (ii) property of persons who have unlawfully benefited from significant criminal activity or significant foreign criminal activity; and
+  - (iii) instruments of crime; and
+  - (iv) property that will satisfy all or part of a foreign pecuniary penalty order:
+- (h) the location of property that may be forfeited:
+- (i) the recovery of property to satisfy foreign pecuniary penalty orders:
+- (j) the restraining of dealings with property, or the freezing of assets, that may be forfeited.
 
 Mutual Assistance in Criminal Matters Act 1987 (Aust), s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 4(g): substituted, on 1 December 2009, by [section 7](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935975) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 4(h): substituted, on 1 December 2009, by [section 7](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935975) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 4(i): substituted, on 1 December 2009, by [section 7](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935975) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 4(j): substituted, on 1 December 2009, by [section 7](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935975) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+</details>
 
 <a id="DLM274044"></a>
 
@@ -449,30 +581,63 @@ The Attorney-General may request a foreign country to assist in effecting servic
 
 (2) No request may be made under this section for assistance in obtaining an article or thing by search and seizure unless the Attorney-General is satisfied that there are reasonable grounds for believing that the article or thing would, if produced, be relevant to any criminal matter in respect of an offence against the law of New Zealand punishable by imprisonment for a term of 2 years or more.
 
-### Requests for enforcement of orders made under Proceeds of Crime Act
+### Request to enforce orders under Criminal Proceeds (Recovery) Act 2009
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 December 2009, by [section 8](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935976) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+</details>
 
 <a id="DLM274070"></a>
 
-#### 21 Request for enforcement of orders made under Proceeds of Crime Act
+#### 21 Request to enforce orders under Criminal Proceeds (Recovery) Act 2009
 
-The Attorney-General may request a foreign country to make arrangements for the enforcement of a forfeiture order, a pecuniary penalty order, or a restraining order, where there are reasonable grounds for believing that some or all of the property in respect of which the order is made is located in that foreign country.
+(1) The Attorney-General may, if the circumstances in subsection (2) exist, request a foreign country to make arrangements to enforce any of the following in that country:
 
-Mutual Assistance in Criminal Matters Act 1987 (Aust), s 32
+- (a) an assets forfeiture order:
+- (b) a profit forfeiture order:
+- (c) an instrument forfeiture order:
+- (d) a restraining order.
 
-### Requests for issue of warrants or orders in foreign country
+(2) The circumstances are that the Attorney-General has reasonable grounds to believe that some or all of the property to which the order relates is located in the foreign country.
+
+<details><summary>Amendment history</summary>
+
+- Section 21: substituted, on 1 December 2009, by [section 8](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935976) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+</details>
+
+### Request to issue warrant or order in foreign country
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 December 2009, by [section 8](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935976) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+</details>
 
 <a id="DLM274072"></a>
 
-#### 22 Request for issue of warrants or orders in foreign country
+#### 22 Request to issue warrant or order in foreign country
 
-Where any criminal matter arises in New Zealand in respect of a serious offence, the Attorney-General may request a foreign country to assist in obtaining the issue in that foreign country, in respect of the offence, of a warrant, order, or other instrument similar in nature to any of the following warrants or orders under the Proceeds of Crime Act:
+(1) The Attorney-General may, if a criminal matter has arisen in New Zealand in respect of any of the things referred to in subsection (2), request a foreign country to issue a warrant or order similar to the following warrants or orders made under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) in that country:
 
-- (a) A restraining order:
-- (b) A search warrant for tainted property:
-- (c) A production order:
-- (d) A monitoring order.
+- (a) a restraining order:
+- (b) a search warrant of the kind issued under [section 101](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451289), [102](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451292), or [110](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451307) of that Act:
+- (c) a production order:
+- (d) an examination order.
 
-Mutual Assistance in Criminal Matters Act 1987 (Aust), s 33
+(2) The things referred to in subsection (1) are—
+
+- (a) tainted property (as defined in relation to [Part 2](#DLM274046)); or
+- (b) property of a person who has unlawfully benefited from significant criminal activity; or
+- (c) an instrument of crime (as defined in relation to [Part 2](#DLM274046)).
+
+<details><summary>Amendment history</summary>
+
+- Section 22: substituted, on 1 December 2009, by [section 8](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935976) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -646,8 +811,11 @@ Mutual Assistance in Criminal Matters Act 1987 (Aust), s 11(2)
 (1) A request by a foreign country for assistance under this Part of this Act shall be refused if, in the opinion of the Attorney-General,—
 
 - (a) The request relates to the prosecution or punishment of a person for an offence that is, or is by reason of the circumstances in which it is alleged to have been committed or was committed, an offence of a political character; or
+- (ab) the request relates to the bringing of proceedings of the kind described in [section 2B(3)](#DLM2611589) that relate to an activity of a political character; or
 - (b) There are substantial grounds for believing that the request has been made with a view to prosecuting or punishing a person for an offence of a political character; or
+- (ba) there are substantial grounds for believing that the request has been made with a view to bringing proceedings of the kind described in [section 2B(3)](#DLM2611589) that are of a political character; or
 - (c) There are substantial grounds for believing that the request was made for the purpose of prosecuting, punishing, or otherwise causing prejudice to a person on account of the person's colour, race, ethnic origin, sex, religion, nationality, or political opinions; or
+- (ca) there are substantial grounds for believing that the request has been made for the purpose of bringing proceedings of the kind described in [section 2B(3)](#DLM2611589) on account of a person’s colour, race, ethnic origin, sex, religion, nationality, or political opinions; or
 - (d) The request relates to the prosecution of a person for an offence in a case where the person—
   - (i) Has been acquitted, convicted, or pardoned by a competent tribunal or authority; or
   - (ii) Has undergone the punishment provided by law,—
@@ -663,7 +831,10 @@ Mutual Assistance in Criminal Matters Act 1987 (Aust), s 11(2)
 (2) Subject to subsections [(3)](#DLM274406) and [(4)](#DLM274406) of this section, a request by a foreign country for assistance under this Part of this Act may be refused if, in the opinion of the Attorney-General,—
 
 - (a) The request relates to the prosecution or punishment of a person in respect of conduct that, if it had occurred in New Zealand, would not have constituted an offence against New Zealand law; or
+- (ab) the request relates to proceedings of the kind described in [section 2B(3)](#DLM2611589) in respect of conduct that, if it had occurred in New Zealand, would not have constituted significant criminal activity in New Zealand; or
 - (b) The request relates to the prosecution or punishment of a person in respect of conduct that occurred, or is alleged to have occurred, outside the foreign country and similar conduct occurring outside New Zealand in similar circumstances would not have constituted an offence against New Zealand law; or
+- (ba) the request relates to proceedings of the kind described in [section 2B(3)](#DLM2611589) in respect of conduct that occurred, or is alleged to have occurred, outside the foreign country and similar conduct occurring outside New Zealand in similar circumstances would not have constituted significant criminal activity; or
+- (bb) the request relates to proceedings of the kind described in [section 2B(3)](#DLM2611589) in respect of conduct that, if it had occurred in New Zealand at the same time, could not have been the subject of proceedings of that kind because of lapse of time or for any other reason; or
 - (c) The request relates to the prosecution or punishment of a person in respect of conduct where, if it had occurred in New Zealand at the same time and had constituted an offence against New Zealand law, the person responsible could no longer be prosecuted by reason of lapse of time or for any other reason; or
 - (ca) The request relates to the prosecution or punishment of a person for an offence in respect of which the person may be or has been sentenced to death by the appropriate authority in that requesting country, and that requesting country is unable to sufficiently assure the Attorney-General that—
   - (i) The person will not be sentenced to death; or
@@ -671,9 +842,13 @@ Mutual Assistance in Criminal Matters Act 1987 (Aust), s 11(2)
 - (d) In the case of a request made pursuant to section [38](#DLM274427) of this Act in respect of a person who is a prisoner in New Zealand, the granting of the request—
   - (i) Would not be in the public interest; or
   - (ii) Would not be in the interests of the person to whom the request relates; or
-- (e) The provision of the assistance requested could prejudice a criminal investigation or criminal proceedings in New Zealand; or
+- (e) the provision of the assistance requested could prejudice—
+  - (i) a criminal investigation or criminal proceeding in New Zealand; or
+  - (ii) a proceeding of any kind under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) or [sections 142A to 142Q](../2002/9-sentencing-act-2002.md#DLM2601243) of the Sentencing Act 2002; or
 - (f) The provision of the assistance would prejudice, or would be likely to prejudice, the safety of any person (whether that person is in New Zealand or not); or
-- (g) The provision of the assistance would impose an excessive burden on the resources of New Zealand; or
+- (g) the provision of assistance—
+  - (i) would impose an excessive burden on the resources of New Zealand; or
+  - (ii) relates to a matter that is trivial in nature; or
 - (h) The request does not comply with the requirements of section [26](#DLM274403) of this Act.
 
 (3) No request shall be refused solely on the grounds contained in subsection [(2)(g)](#DLM274406) of this section unless—
@@ -689,8 +864,16 @@ Mutual Assistance in Criminal Matters Act 1987 (Aust), s 8
 
 <details><summary>Amendment history</summary>
 
+- Section 27(1)(ab): inserted, on 1 December 2009, by [section 9(1)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935981) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 27(1)(ba): inserted, on 1 December 2009, by [section 9(2)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935981) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 27(1)(ca): inserted, on 1 December 2009, by [section 9(3)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935981) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Subsection (1)(i) was repealed, as from 1 March 1999, by section [9](../1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md#DLM425348) Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15). *See* clause [2](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273251) [Mutual Assistance in Criminal Matters Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273246) (SR 1999/10)
+- Section 27(2)(ab): inserted, on 1 December 2009, by [section 9(4)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935981) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 27(2)(ba): inserted, on 1 December 2009, by [section 9(5)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935981) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 27(2)(bb): inserted, on 1 December 2009, by [section 9(5)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935981) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Subsection (2)(ca) was inserted, as from 2 September 1996, by section 2 Mutual Assistance in Criminal Matters Amendment Act 1996 (1996 No 135).
+- Section 27(2)(e): substituted, on 1 December 2009, by [section 9(6)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935981) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 27(2)(g): substituted, on 1 December 2009, by [section 9(7)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935981) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 </details>
 
@@ -1199,194 +1382,235 @@ Where, pursuant to section [51](#DLM274468) of this Act, a foreign country reque
 
 Where, pursuant to section [51](#DLM274468) of this Act, a foreign country requests the assistance of the Attorney-General in effecting the service, on any person, of a summons to appear as a witness in that foreign country, the person to whom the request relates shall not be subject to any penalty or liability or otherwise prejudiced in law by reason only of that person's refusal or failure to comply with the summons, notwithstanding any contrary statement in the summons.
 
-### Requests for enforcement of foreign confiscation orders and foreign restraining orders
-
-<a id="DLM274473"></a>
-
-#### 54 Request for enforcement of foreign confiscation order
-
-(1) A foreign country may request the Attorney-General to assist with the enforcement of—
-
-- (a) A foreign forfeiture order, made in respect of a foreign serious offence, against property that is reasonably believed to be located in New Zealand; or
-- (b) A foreign pecuniary penalty order, made in respect of a foreign serious offence, where some or all of the property available to satisfy the order is reasonably believed to be located in New Zealand.
-
-(2) Where, on receipt of a request made under subsection [(1)](#DLM274473) of this section by a foreign country in respect of a foreign forfeiture order or a foreign pecuniary penalty order, the Attorney-General is satisfied—
-
-- (a) That a person has been convicted of the offence in respect of which the foreign order was made; and
-- (b) That the conviction and the order are not subject to further appeal in the foreign country,—
-
-the Attorney-General may authorise the Solicitor-General, in writing, to apply to the High Court for the registration of the order.
-
-Mutual Assistance in Criminal Matters Act 1987 (Aust), s 34(1)
+### Requests to enforce foreign restraining orders and foreign forfeiture orders
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 March 1999, by section [9](../1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md#DLM425348) Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15) by omitting “prescribed”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273251) [Mutual Assistance in Criminal Matters Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273246) (SR 1999/10).
+- Heading: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+</details>
+
+<a id="DLM274473"></a>
+
+#### 54 Request to enforce foreign restraining order
+
+(1) A foreign country may request the Attorney-General to assist in enforcing a foreign restraining order that relates to property that is believed to be located in New Zealand.
+
+(2) The Attorney-General may authorise the Commissioner to apply to the High Court to register a foreign restraining order in New Zealand if satisfied—
+
+- (a) that the request from the foreign country relates to—
+  - (i) tainted property (as defined in relation to [Part 3](#DLM274075)); or
+  - (ii) property of a person who has unlawfully benefited from significant foreign criminal activity; or
+  - (iii) an instrument of crime (as defined in relation to [Part 3](#DLM274075)); or
+  - (iv) property that will satisfy some or all of a foreign pecuniary penalty order; and
+- (b) that there are reasonable grounds to believe some or all of the property that is able to be restrained under the foreign restraining order is located in New Zealand.
+
+(3) An authority issued under subsection (2) must be in writing.
+
+<details><summary>Amendment history</summary>
+
+- Section 54: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 </details>
 
 <a id="DLM274475"></a>
 
-#### 55 Request for enforcement of foreign restraining order
+#### 55 Request to enforce foreign forfeiture order
 
-(1) A foreign country may request the Attorney-General to assist with the enforcement of a foreign restraining order in respect of property that is believed to be located in New Zealand.
+(1) A foreign country may request the Attorney-General to assist in enforcing a foreign forfeiture order that relates to property that is reasonably believed to be located in New Zealand.
 
-(2) Where, on receipt of a request made under subsection [(1)](#DLM274475) of this section, the Attorney-General is satisfied—
+(2) The Attorney-General may authorise the Commissioner to apply to the High Court to register the foreign forfeiture order in New Zealand if satisfied—
 
-- (a) That the request relates to a criminal investigation, or criminal proceedings, in respect of a foreign serious offence; and
-- (b) That there are reasonable grounds for believing that some or all of the property to which the order relates is located in New Zealand,—
+- (a) that the request from the foreign country relates to property that may be forfeited under the foreign forfeiture order and is specific property that—
+  - (i) is tainted property (as defined in relation to [Part 3](#DLM274075)); or
+  - (ii) belongs to a person who has unlawfully benefited from significant foreign criminal activity; or
+  - (iii) is an instrument of crime (as defined in relation to [Part 3](#DLM274075)); or
+  - (iv) will satisfy some or all of a foreign pecuniary penalty order; and
+- (b) that there are reasonable grounds to believe that some or all of the property to which the order relates is located in New Zealand.
 
-the Attorney-General may authorise the Solicitor-General, in writing, to apply to the High Court for the registration of the order.
-
-Mutual Assistance in Criminal Matters Act 1987 (Aust), s 34(2)
+(3) An authority issued under subsection (2) must be in writing.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 March 1999, by section [9](../1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md#DLM425348) Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15) by omitting “prescribed”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273251) [Mutual Assistance in Criminal Matters Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273246) (SR 1999/10).
+- Section 55: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 </details>
 
 <a id="DLM274477"></a>
 
-#### 56 Method of registration of foreign orders
+#### 56 Method for registering foreign orders in New Zealand
 
-(1) Where the Solicitor-General applies to the High Court for the registration of a foreign order in accordance with an authorisation given under section [54](#DLM274473) or section [55](#DLM274475) of this Act, the Court shall, subject to subsections [(3) to (5)](#DLM274477) of this section, if it is satisfied that the order is in force, order that the order be registered.
+(1) If the High Court is satisfied that a foreign order that the Commissioner has applied to register under [section 54](#DLM274473) or [55](#DLM274475) is in force in a foreign country, the High Court must make an order that it be registered in New Zealand.
 
-(2) On registering a foreign forfeiture order in accordance with this section, the Court shall comply with section [23B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act.
+(3) A foreign order, or an amendment to a foreign order (an **amendment**), may be registered in the High Court in New Zealand by registering either of the following under the prescribed procedure:
 
-(3) An order, or an amendment of an order, shall be registered in the Court by the registration, in accordance with the prescribed procedure, of—
+- (a) a copy of the foreign order or amendment sealed by the court or other judicial authority who made it; or
+- (b) a copy of the foreign order or amendment authenticated in accordance with [section 63](#DLM274491).
 
-- (a) A copy of the appropriate order or amendment sealed by the Court or other authority making that order or amendment; or
-- (b) A copy of that order or amendment duly authenticated in accordance with section [63](#DLM274491) of this Act.
+(4) A copy of an amendment (whether made before or after registration) may be registered in the same way as a foreign order.
 
-(4) Where an order is registered in the High Court in accordance with this section, a copy of any amendments made to the order (whether before or after registration) may be registered in the same way as the order, but the amendments do not, for the purposes of this Act and of the Proceeds of Crime Act, have effect until they are so registered.
+(5) A foreign order or an amendment to a foreign order does not have effect under this Act or the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) until it is registered.
 
-(5) A facsimile copy of a sealed or authenticated copy of an order or an amendment of an order shall be regarded for the purposes of this Act as the same as the sealed or authenticated copy, but registration effected by means of the facsimile copy shall cease to have effect on the expiry of the period of 21 days commencing on the date of registration unless, before the expiry of that period, the sealed or authenticated copy is registered.
+(6) An exact copy of a sealed or authenticated copy of a foreign order or an amendment must for the purposes of this Act be treated as if it is the sealed or authenticated copy.
 
-Mutual Assistance in Criminal Matters Act 1987 (Aust), s 34(4), (8)-(10)
-
-<a id="DLM274478"></a>
-
-#### 57 Effect of registration of foreign orders
-
-(1) Subject to sections [23B to 23D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act, a foreign forfeiture order registered in accordance with section [56](#DLM274477) of this Act has effect, and may be enforced, as if it were a forfeiture order made by the High Court under that Act and entered on the date of registration.
-
-(2) A foreign pecuniary penalty order registered in accordance with section [56](#DLM274477) of this Act has effect, and may be enforced, as if it were a pecuniary penalty order made by the High Court under the Proceeds of Crime Act and entered on the date of registration.
-
-(3) Subject to section [66B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act, a foreign restraining order registered in accordance with section [56](#DLM274477) of this Act has effect, and may be enforced, as if it were a restraining order made by the High Court under that Act and entered on the date of registration.
-
-Mutual Assistance in Criminal Matters Act 1987 (Aust), s 34(5)-(7)
-
-<a id="DLM274479"></a>
-
-#### 58 Cancellation of registration of foreign orders
-
-(1) Where—
-
-- (a) A foreign forfeiture order; or
-- (b) A foreign pecuniary penalty order; or
-- (c) A foreign restraining order—
-
-has been registered in accordance with section [56](#DLM274477) of this Act, the Attorney-General may direct the Solicitor-General to apply to the High Court for cancellation of the registration of the order.
-
-(2) Without limiting the generality of subsection [(1)](#DLM274479) of this section, the Attorney-General may give a direction under that subsection in relation to an order if the Attorney-General is satisfied—
-
-- (a) That the order has, since its registration in New Zealand, ceased to have effect in the foreign country in which the order was made; or
-- (b) That cancellation of the order is appropriate having regard to the arrangements entered into between New Zealand and the foreign country in relation to the enforcement of orders of that kind; or
-- (c) That the order was registered in contravention of section [56](#DLM274477) of this Act.
-
-(3) Where, in accordance with a direction given under subsection [(1)](#DLM274479) of this section, the Solicitor-General applies to the High Court for cancellation of the registration of an order, the Court shall cancel the registration accordingly.
-
-(4) Where, pursuant to the Proceeds of Crime Act, a foreign forfeiture order or a foreign pecuniary penalty order or a foreign restraining order registered in accordance with section [56](#DLM274477) of this Act is discharged (in whole or in part) or is revoked, that discharge or revocation may be a ground for an application for cancellation of the order under this section.
-
-Mutual Assistance in Criminal Matters Act 1987 (Aust), s 34(11)-(13)
-
-### Requests by foreign countries for orders or warrants in New Zealand
-
-<a id="DLM274481"></a>
-
-#### 59 Request for search warrant in respect of tainted property
-
-(1) A foreign country may request the Attorney-General to obtain the issue of a search warrant in respect of tainted property believed to be located in New Zealand.
-
-(2) Where, on receipt of a request made under subsection [(1)](#DLM274481) of this section, the Attorney-General is satisfied—
-
-- (a) That the request relates to a criminal investigation, or criminal proceedings, in respect of a foreign serious offence; and
-- (b) That there are reasonable grounds for believing that tainted property in respect of the offence is in New Zealand,—
-
-the Attorney-General may authorise a commissioned officer of the Police to make an application under section [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act for the search warrant requested.
-
-Mutual Assistance in Criminal Matters Act 1987 (Aust), s 35
+(7) However, registration of an exact copy ceases to have effect on the expiry of the period of 21 days commencing on the date of registration unless, before the expiry of that period, the sealed or authenticated copy is registered.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 March 1999, by section [9](../1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md#DLM425348) Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15) by omitting “prescribed”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273251) [Mutual Assistance in Criminal Matters Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273246) (SR 1999/10).
+- Section 56: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+</details>
+
+<a id="DLM274478"></a>
+
+#### 57 Effect of registering foreign orders in New Zealand
+
+(1) A foreign restraining order registered in New Zealand under [section 56](#DLM274477) has effect, and may be enforced, as if it is a restraining order—
+
+- (a) made by the High Court under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); and
+- (b) entered on the date it is registered.
+
+(2) Subsection (1) is subject to [sections 136 to 139](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451340) of the Criminal Proceeds (Recovery) Act 2009.
+
+(3) A foreign forfeiture order registered in New Zealand under [section 56](#DLM274477) has effect, and may be enforced, as if it is a forfeiture order—
+
+- (a) made by the High Court under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); and
+- (b) entered on the date it is registered.
+
+(4) Subsection (3) is subject to [sections 140 to 149](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451348) of the Criminal Proceeds (Recovery) Act 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 57: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+</details>
+
+<a id="DLM274479"></a>
+
+#### 58 Cancelling registration of foreign orders in New Zealand
+
+(1) The Attorney-General may at any time direct the Commissioner to apply to the High Court to cancel the registration in New Zealand of—
+
+- (a) a foreign restraining order; or
+- (b) a foreign forfeiture order.
+
+(2) Without limiting subsection (1), the Attorney-General may give a direction of that kind if the Attorney-General is satisfied—
+
+- (a) that the order has, since being registered in New Zealand, ceased to have effect in the foreign country in which it was made; or
+- (b) that cancelling the order is appropriate having regard to arrangements entered into between New Zealand and the foreign country in relation to the enforcing of orders of that kind; or
+- (c) that the registration of the order in New Zealand contravened [section 56](#DLM274477); or
+- (d) that, in the case of a foreign restraining order registered in New Zealand, 1 year has passed since the foreign country made the order; or
+- (e) that, after consultation with the foreign country where the order was made, it is desirable that the registration of the foreign order be cancelled; or
+- (f) that the foreign order has been discharged, wholly or in part.
+
+(3) The High Court must cancel the registration of a foreign order in New Zealand if the Commissioner applies, under a direction under subsection (1), to the High Court to cancel the registration.
+
+<details><summary>Amendment history</summary>
+
+- Section 58: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+</details>
+
+### Requests by foreign countries for orders or warrants in New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+</details>
+
+<a id="DLM274481"></a>
+
+#### 59 Request for search warrant in New Zealand
+
+(1) A foreign country may request the Attorney-General to obtain the issue of a search warrant in New Zealand in respect of a criminal investigation or criminal proceedings relating to—
+
+- (a) tainted property (as defined in relation to [Part 3](#DLM274075)); or
+- (b) property that belongs to a person who has unlawfully benefited from significant foreign criminal activity; or
+- (c) an instrument of crime (as defined in relation to [Part 3](#DLM274075)); or
+- (d) property that will satisfy some or all of a foreign pecuniary penalty order.
+
+(2) After a request is made, the Attorney-General may, if satisfied of the matters in subsection (3), do any of the following:
+
+- (a) authorise a member of the police to apply under [section 124](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451324) of the Criminal Proceeds (Recovery) Act 2009 for a search warrant under [section 101](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451289) of that Act in relation to that property:
+- (b) authorise the Commissioner to apply under [section 125](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451325) of the Criminal Proceeds (Recovery) Act 2009 for a search warrant under [section 102](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451292) of that Act in relation to that property:
+- (c) authorise the Official Assignee to apply under [section 126](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451326) of the Criminal Proceeds (Recovery) Act 2009 for a search warrant under [section 110](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451307) of that Act in relation to that property.
+
+(3) The matters referred to in subsection (2) are—
+
+- (a) that the request relates to a criminal investigation or criminal proceedings relating to—
+  - (i) tainted property (as defined in relation to [Part 3](#DLM274075)); or
+  - (ii) property that belongs to a person who has unlawfully benefited from significant foreign criminal activity; or
+  - (iii) an instrument of crime (as defined in relation to [Part 3](#DLM274075)); or
+  - (iv) property that will satisfy some or all of a foreign pecuniary penalty order; and
+- (b) that there are reasonable grounds for believing the property is located in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 59: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 </details>
 
 <a id="DLM274483"></a>
 
-#### 60 Request for restraining order
+#### 60 Interim foreign restraining order
 
-(1) A foreign country may request the Attorney-General to obtain the issue of a restraining order in respect of property that is believed to be located in New Zealand.
+(1) A foreign country may request the Attorney-General to obtain the issue of an interim foreign restraining order in respect of property that is believed to be located in New Zealand.
 
-(2) Where, on receipt of a request made under subsection [(1)](#DLM274483) of this section by a foreign country, the Attorney-General is satisfied—
+(2) After a request is made, the Attorney-General may authorise the Commissioner to make an application under [section 128](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451330) of the Criminal Proceeds (Recovery) Act 2009 for an interim foreign restraining order if the Attorney-General is satisfied that—
 
-- (a) That criminal proceedings have been commenced in the foreign country in respect of a foreign serious offence; and
-- (b) That there are reasonable grounds for believing that property that may be made, or is, the subject of a foreign restraining order is located in New Zealand,—
-
-the Attorney-General may authorise the Solicitor-General to make an application under section [66A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act for the order requested.
-
-Mutual Assistance in Criminal Matters Act 1987 (Aust), s 36
+- (a) there is a criminal investigation in relation to—
+  - (i) tainted property (as defined in relation to [Part 3](#DLM274075)); or
+  - (ii) property that belongs to a person who has unlawfully benefited from significant foreign criminal activity; or
+  - (iii) an instrument of crime (as defined in relation to [Part 3](#DLM274075)); or
+  - (iv) property that will satisfy some or all of a foreign pecuniary penalty order; and
+- (b) there are reasonable grounds to believe all or part of the property to which the criminal investigation relates is located in New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 March 1999, by section [9](../1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md#DLM425348) Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15) by omitting “prescribed”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273251) [Mutual Assistance in Criminal Matters Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273246) (SR 1999/10).
+- Section 60: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 </details>
 
 <a id="DLM274485"></a>
 
-#### 61 Request for production order
+#### 61 Request for production order in New Zealand
 
-(1) A foreign country may request the Attorney-General to obtain the issue of a production order in respect of one or more property-tracking documents.
+(1) A foreign country may request the Attorney-General to make an application for a production order in New Zealand.
 
-(2) Where, on receipt of a request made under subsection [(1)](#DLM274485) of this section by a foreign country, the Attorney-General is satisfied—
+(2) After a request is made, the Attorney-General may authorise the Commissioner to make an application to a Judge under [section 104](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451298) of the Criminal Proceeds (Recovery) Act 2009 if the Attorney-General is satisfied that—
 
-- (a) that the request—
-  - (i) relates to a criminal matter in the foreign country in respect of a foreign drug-dealing offence; or
-  - (ii) is made after the commencement of section [15](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146249) of the [Mutual Assistance in Criminal Matters Amendment Act 2002](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146223), and relates to a foreign serious offence within the meaning of paragraph (b) of the definition of that term in section 2(1); and
-- (b) That there are reasonable grounds for believing that 1 or more property-tracking documents in relation to the offence are located in New Zealand,—
-
-the Attorney-General may authorise a commissioned officer of the Police to make an application under section [76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act for the order requested.
-
-Mutual Assistance in Criminal Matters Act 1987 (Aust), s 37(1)
+- (a) the request relates to a criminal investigation that relates to—
+  - (i) tainted property (as defined in relation to [Part 3](#DLM274075)); or
+  - (ii) property that belongs to a person who has unlawfully benefited from significant foreign criminal activity; or
+  - (iii) an instrument of crime (as defined in relation to [Part 3](#DLM274075)); or
+  - (iv) property that will satisfy some or all of a foreign pecuniary penalty order; and
+- (b) there are reasonable grounds to believe that all or part of the property to which the criminal investigation relates is located in New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 March 1999, by section [9](../1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md#DLM425348) Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15) by omitting “prescribed”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273251) [Mutual Assistance in Criminal Matters Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273246) (SR 1999/10).
-- Subsection (2)(a) was substituted, as from 18 June 2002, by section [11](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146245) Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
+- Section 61: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 </details>
 
 <a id="DLM274488"></a>
 
-#### 62 Request for monitoring order
+#### 62 Request for examination order in New Zealand
 
-(1) A foreign country may request the Attorney-General to obtain the issue of a monitoring order.
+(1) A foreign country may request the Attorney-General to make an application for the issue of an examination order in New Zealand.
 
-(2) Where, on receipt of a request made under subsection [(1)](#DLM274488) of this section by a foreign country, the Attorney-General is satisfied—
+(2) After a request is made, the Attorney-General may authorise the Commissioner to make an application under [section 106](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451300) of the Criminal Proceeds (Recovery) Act 2009 if the Attorney-General is satisfied—
 
-- (a) That the request relates to a criminal matter in the foreign country in respect of a foreign drug-dealing offence; and
-- (b) That there are reasonable grounds for believing that information about transactions conducted through an account held by a particular person with a financial institution in New Zealand is relevant to the matter,—
-
-the Attorney-General may authorise a commissioned officer of the Police to make an application under section [81A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act for the order requested.
-
-Mutual Assistance in Criminal Matters Act 1987 (Aust), s 37(3)
+- (a) that the request relates to a criminal investigation that relates to—
+  - (i) tainted property (as defined in relation to [Part 3](#DLM274075)); or
+  - (ii) property that belongs to a person who has unlawfully benefited from significant foreign criminal activity; or
+  - (iii) an instrument of crime (as defined in relation to [Part 3](#DLM274075)); or
+  - (iv) property that will satisfy some or all of a foreign pecuniary penalty order; and
+- (b) that there are reasonable grounds to believe that all or part of the property to which the criminal investigation relates is located in New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 March 1999, by section [9](../1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md#DLM425348) Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15) by omitting “prescribed”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273251) [Mutual Assistance in Criminal Matters Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/10-mutual-assistance-in-criminal-matters-amendment-act-1998-commencement-order-1999.md#DLM273246) (SR 1999/10).
+- Section 62: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 </details>
 
@@ -1427,7 +1651,13 @@ Mutual Assistance in Criminal Matters Act 1987 (Aust), s 43
 - (b) That the request meets the requirements of this Act:
 - (c) That the acceptance of the request has been duly made under and in accordance with this Act.
 
-(2) In any proceedings under this Act, or any proceedings under or pursuant to the Proceeds of Crime Act that arise directly or indirectly from a request made under this Act, a certificate purporting to have been given under subsection [(1)](#DLM274493) of this section shall, in the absence of proof to the contrary, be sufficient evidence of the matters certified by the certificate.
+(2) In any proceedings under this Act, or any proceedings under or pursuant to the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) that arise directly or indirectly from a request made under this Act, a certificate purporting to have been given under subsection [(1)](#DLM274493) of this section shall, in the absence of proof to the contrary, be sufficient evidence of the matters certified by the certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 64(2): amended, on 1 December 2009, by [section 11](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935995) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+
+</details>
 
 <a id="DLM274494"></a>
 
@@ -1695,19 +1925,52 @@ Section [24A](#DLM274080)
 
 </details>
 
+**Mutual Assistance in Criminal Matters Amendment Act 2009**
+
+21 April 2009
+
+see section 2
+
+<a id="DLM2611688"></a>
+
+#### 1 Title
+
+This Act is the [Mutual Assistance in Criminal Matters Amendment Act 2009](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935903).
+
+<a id="DLM2611689"></a>
+
+#### 2 Commencement
+
+This Act comes into force on 1 December 2009.
+
+<a id="DLM2611690"></a>
+
+#### 12 Savings and transitional provisions
+
+The Mutual Assistance in Criminal Matters Act 1992 continues in force as it did before the commencement of this Act for the purpose of completing any request or any matter relating to or arising from a request made under that Act before the commencement of this Act, including, without limitation,—
+
+- (a) taking action in relation to any matter relating to an application under the Mutual Assistance in Criminal Matters Act 1992; and
+- (b) continuing or completing any proceedings or other matter commenced under that Act; and
+- (c) enforcing orders made or registered under that Act; and
+- (d) the exercise of any power or function under the Act in relation to any matter in paragraph (a).
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Mutual Assistance in Criminal Matters Act 1992. It incorporates all the amendments to the Mutual Assistance in Criminal Matters Act 1992 as at 17 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Mutual Assistance in Criminal Matters Act 1992. It incorporates all the amendments to the Act as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
+
+[Mutual Assistance in Criminal Matters Amendment Act 2009](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935903) (2009 No 9)
 
 Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 48(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034488)
 
