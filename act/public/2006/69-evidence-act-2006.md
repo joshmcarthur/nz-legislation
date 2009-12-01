@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2009
+**Version as at:** 1 December 2009
 
 **Assent:** 4 December 2006
 
@@ -146,7 +146,7 @@ This Act binds the Crown.
 
 **investigative questioning** means questioning in connection with the investigation of an offence or a possible offence by, or in the presence of,—
 
-- (a) a constable; or
+- (a) a member of the Police; or
 - (b) a person whose functions include the investigation of offences
 
 **Judge** includes a Justice of the Peace, a community magistrate, and any tribunal
@@ -210,12 +210,6 @@ This Act binds the Crown.
 **witness** means a person who gives evidence and is able to be cross-examined in a proceeding.
 
 (2) A hearing commences for the purposes of this Act when at the substantive hearing of the issues that are the subject of proceedings the party having the right to begin commences to state that party’s case or, having waived the right to make an opening address, calls that party’s first witness.
-
-<details><summary>Amendment history</summary>
-
-- Section 4(1) **investigative questioning**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-
-</details>
 
 <a id="DLM393564"></a>
 
@@ -645,12 +639,11 @@ A witness may state an opinion in evidence in a proceeding if that opinion is ne
 - (b) in consequence of a statement made by a defendant that is or would be inadmissible if it were offered in evidence by the prosecution; or
 - (c) unfairly.
 
-(6) Without limiting subsection (5)(c), in deciding whether a statement obtained by a “constable” has been obtained unfairly for the purposes of that provision, the Judge must take into account guidelines set out in practice notes on that subject issued by the Chief Justice.
+(6) Without limiting subsection (5)(c), in deciding whether a statement obtained by a member of the Police has been obtained unfairly for the purposes of that provision, the Judge must take into account guidelines set out in practice notes on that subject issued by the Chief Justice.
 
 <details><summary>Amendment history</summary>
 
 - Section 30(1)(a): amended, on 4 July 2007, by [section 9](../2007/24-evidence-amendment-act-2007.md#DLM410025) of the Evidence Amendment Act 2007 (2007 No 24).
-- Section 30(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1197,7 +1190,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
 - (a) a person is (apart from this section) required to provide specific information—
   - (i) in the course of a proceeding; or
   - (ii) by a person exercising a statutory power or duty; or
-  - (iii) by a constable or other person holding a public office in the course of an investigation into a criminal offence or possible criminal offence; and
+  - (iii) by a Police officer or other person holding a public office in the course of an investigation into a criminal offence or possible criminal offence; and
 - (b) the information would, if so provided, be likely to incriminate the person under New Zealand law for an offence punishable by a fine or imprisonment.
 
 (2) The person—
@@ -1218,12 +1211,6 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 (5) This section is subject to [section 63](#DLM393675).
 
-<details><summary>Amendment history</summary>
-
-- Section 60(1)(a)(iii): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-
-</details>
-
 <a id="DLM393673"></a>
 
 #### 61 Discretion as to incrimination under foreign law
@@ -1233,7 +1220,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
 - (a) that a person is (apart from this section) required to provide—
   - (i) in the course of a proceeding; or
   - (ii) by a person exercising a statutory power or duty; or
-  - (iii) by a constable or other person holding a public office in the course of an investigation into a criminal offence or possible criminal offence; and
+  - (iii) by a Police officer or other person holding a public office in the course of an investigation into a criminal offence or possible criminal offence; and
 - (b) that would, if so provided, be likely to incriminate the person under foreign law for an offence punishable by—
   - (i) capital punishment; or
   - (ii) corporal punishment or imprisonment, or both.
@@ -1245,12 +1232,6 @@ In a proceeding for defamation that is based on a statement to the effect that a
 - (a) a body corporate; or
 - (b) any person other than the person required to provide the information (except by a legal adviser on behalf of a client who is so required); or
 - (c) a defendant in a criminal proceeding when giving evidence about the matter for which the defendant is being tried.
-
-<details><summary>Amendment history</summary>
-
-- Section 61(1)(a)(iii): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-
-</details>
 
 <a id="DLM393674"></a>
 
@@ -1286,13 +1267,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
 - (a) has supplied, gratuitously or for reward, information to an enforcement agency, or to a representative of an enforcement agency, concerning the possible or actual commission of an offence in circumstances in which the person has a reasonable expectation that his or her identity will not be disclosed; and
 - (b) is not called as a witness by the prosecution to give evidence relating to that information.
 
-(3) An informer may be a constable working undercover.
-
-<details><summary>Amendment history</summary>
-
-- Section 64(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-
-</details>
+(3) An informer may be a member of the Police working undercover.
 
 <a id="DLM393677"></a>
 
@@ -1905,14 +1880,8 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 [Sections 103 to 106](#DLM393936) (which provide for alternative ways of giving evidence) are subject to the following provisions (which deal with specific situations):
 
 - (a) [section 107](#DLM393941) (which relates to child complainants):
-- (b) [sections 108](#DLM393943) and [109](#DLM393945) (which relate to undercover constables):
+- (b) [sections 108](#DLM393943) and [109](#DLM393945) (which relate to undercover Police officers):
 - (c) [sections 110 to 119](#DLM393947) (which relate to anonymous witnesses).
-
-<details><summary>Amendment history</summary>
-
-- Section 102(b): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-
-</details>
 
 ### General
 
@@ -2032,17 +2001,11 @@ If an application for directions is made under [section 103](#DLM393936), before
   - (ii) the need to promote the recovery of the complainant from the alleged offence; and
 - (c) any other factor that is relevant to the just determination of the proceeding.
 
-### Giving of evidence by undercover constables
-
-<details><summary>Amendment history</summary>
-
-- Heading: amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-
-</details>
+### Giving of evidence by undercover Police officers
 
 <a id="DLM393943"></a>
 
-#### 108 Undercover constables
+#### 108 Undercover Police officers
 
 (1) This section and [section 109](#DLM393945) apply in any case where a person is being, or is to be, proceeded against by indictment—
 
@@ -2051,9 +2014,9 @@ If an application for directions is made under [section 103](#DLM393936), before
 - (c) for an offence against [section 98A](../1961/43-crimes-act-1961.md#DLM328596) of the Crimes Act 1961; or
 - (d) for conspiracy to commit, or for attempting to commit, an offence described in paragraph (a) or (b).
 
-(2) If, in any proceeding to which this section applies, it is intended to call an undercover constable as a witness for the prosecution, the Commissioner of Police may, at any time before an indictment is presented, file in the court in which the proceedings are to be held a certificate signed by the Commissioner stating, in respect of that witness, the following particulars:
+(2) If, in any proceeding to which this section applies, it is intended to call an undercover Police officer as a witness for the prosecution, the Commissioner of Police may, at any time before an indictment is presented, file in the court in which the proceedings are to be held a certificate signed by the Commissioner stating, in respect of that witness, the following particulars:
 
-- (a) that during the period specified in the certificate the witness was a constable and acted as an undercover constable:
+- (a) that during the period specified in the certificate the witness was a member of the Police and acted as an undercover Police officer:
 - (b) that the witness has not been convicted of any offence or (as the case may require) that the witness has not been convicted of any offence other than the offence, or offences, described in the certificate:
 - (c) that the witness has not been found guilty of a breach of the code of conduct prescribed under [section 20](../2008/72-policing-act-2008.md#DLM1102202) of the Policing Act 2008, or (as the case may require) that the witness has not been found guilty of any breach of that kind, other than a breach described in the certificate.
 
@@ -2061,19 +2024,19 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 (4) It is sufficient for the purposes of subsections (2) and (3) if the certificate includes a statement of the nature of any offence or comment referred to in the certificate and the year in which the offence was committed or the comment was made, and it is not necessary to include the venue or precise date of the proceedings or any other particulars that might enable the true name or true address of the witness to be discovered.
 
-(5) In this section and in [section 109](#DLM393945), **undercover constable**, in relation to any proceeding to which this section applies, means a constable whose identity was concealed for the purpose of any investigation relevant to the proceedings.
+(5) In this section and in [section 109](#DLM393945), **undercover Police officer**, in relation to any proceeding to which this section applies, means a member of the Police whose identity was concealed for the purpose of any investigation relevant to the proceedings.
+
+(6) This section also applies, with any necessary modifications, in any case where a person is being, or is to be, proceeded against under—
+
+- (a) the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
+- (b) [sections 142A to 142Q](../2002/9-sentencing-act-2002.md#DLM2601243) of the Sentencing Act 2002.
 
 1908 No 56 [s 13A(1)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 108 heading: amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 108(2): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 108(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 108(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 108(2)(c): substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 108(5): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 108(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 108(6): added, on 1 December 2009, by [section 184](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451423) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
 </details>
 
@@ -2083,8 +2046,8 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 (1) If, in any proceeding to which [section 108](#DLM393943) applies, the Commissioner of Police files a certificate under section 108 relating to any witness, the following provisions apply:
 
-- (a) if a witness is subsequently called for the prosecution and states that, during the period specified in the certificate, he or she was a constable and acted as an undercover constable under the name specified in the certificate, it must be presumed, in the absence of proof to the contrary, that the certificate has been given in respect of that witness:
-- (b) it is sufficient if the witness is identified by the name by which the witness was known while acting as an undercover constable, and, except if leave is given under paragraph (d), the witness must not be required to state his or her true name or address, or to give any particulars likely to lead to the discovery of that name or address:
+- (a) if a witness is subsequently called for the prosecution and states that, during the period specified in the certificate, he or she was a member of the Police and acted as an undercover Police officer under the name specified in the certificate, it must be presumed, in the absence of proof to the contrary, that the certificate has been given in respect of that witness:
+- (b) it is sufficient if the witness is identified by the name by which the witness was known while acting as an undercover Police officer, and, except if leave is given under paragraph (d), the witness must not be required to state his or her true name or address, or to give any particulars likely to lead to the discovery of that name or address:
 - (c) except if leave is given under paragraph (d), no lawyer, officer of the court, or other person involved in the proceeding may state in court the true name or the address of the witness, or give any particulars likely to lead to the discovery of that name or address:
 - (d) no evidence may be given, and no question may be put to the witness, or to any other witness, relating directly or indirectly to the true name or the address of the witness, except by leave of the Judge:
 - (e) on an application for leave under paragraph (d), the certificate is, in the absence of evidence to the contrary, sufficient evidence of the particulars stated in it.
@@ -2104,14 +2067,6 @@ If an application for directions is made under [section 103](#DLM393936), before
 (4) If the Commissioner of Police gives a certificate under [section 108](#DLM393943) in respect of any witness, the Commissioner must serve a copy of the certificate on the defendant, or on any lawyer acting for the defendant, at least 14 days before the witness is to give evidence.
 
 1908 No 56 [s 13A(6)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 109(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 109(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 109(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-
-</details>
 
 ### Giving of evidence by anonymous witnesses
 
@@ -2335,19 +2290,13 @@ If, at any time after the events that are the subject of a charge, a witness und
 
 #### 120 Persons who may sign statements by assumed name
 
-(1) A deposition or other written statement of evidence given by an undercover constable may be given and signed in the name by which the officer was known during the relevant investigation.
+(1) A deposition or other written statement of evidence given by an undercover Police officer may be given and signed in the name by which the officer was known during the relevant investigation.
 
 (2) A deposition or other written statement given by a witness who is the subject of an application for an anonymity order made under [section 112](#DLM393949), or who is the subject of an anonymity order made under [section 110](#DLM393947) or 112, may be given and signed by the witness using the term “witness” followed by an initial or mark.
 
 (3) This section overrides any contrary provision in this Act or any other enactment.
 
 1957 No 87 [s 178A](../1957/87-summary-proceedings-act-1957.md#DLM313599)
-
-<details><summary>Amendment history</summary>
-
-- Section 120(1): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-
-</details>
 
 <a id="DLM393959"></a>
 
@@ -2661,18 +2610,12 @@ In a civil proceeding, wherever a party is permitted under rules of court to ins
 
 (6) In this section, **fingerprint examiner** means a fingerprint examiner who is—
 
-- (a) a constable or employee of the Police; or
-- (b) a member or employee of a police force in the United Kingdom; or
-- (c) a member or employee of a police force of Australia or the Police force of a State or territory of Australia; or
-- (d) a member or employee of a police force of Canada or the Police force of a Province or territory of Canada.
+- (a) a member or employee of the Police; or
+- (b) a member or employee of a Police force in the United Kingdom; or
+- (c) a member or employee of a Police force of Australia or the Police force of a State or territory of Australia; or
+- (d) a member or employee of a Police force of Canada or the Police force of a Province or territory of Canada.
 
 (7) [Subpart 1](#DLM393580) of Part 2 (which relates to hearsay evidence) and [subpart 2](#DLM393597) of Part 2 (which relates to opinion and expert evidence) do not apply to evidence offered under this section.
-
-<details><summary>Amendment history</summary>
-
-- Section 140(6)(a): amended, on 1 October 2008, pursuant to [section 116(a)(i)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-
-</details>
 
 <a id="DLM393984"></a>
 
@@ -3120,7 +3063,7 @@ Nothing in [sections 154 to 161](#DLM394243) limits or affects any other powers 
 
 #### 165 Failure of witness to comply with Australian subpoena
 
-(1) The High Court may, on receiving from the Australian court which issued the Australian subpoena a certificate stating that the witness has failed to comply with the subpoena, issue a warrant requiring any constable to arrest the witness and to bring him or her before the High Court.
+(1) The High Court may, on receiving from the Australian court which issued the Australian subpoena a certificate stating that the witness has failed to comply with the subpoena, issue a warrant requiring any member of the Police to arrest the witness and to bring him or her before the High Court.
 
 (2) The High Court may, on the appearance of the witness before the court, impose a fine not exceeding $10,000 unless the court is satisfied that the failure to comply with the subpoena should be excused.
 
@@ -3141,12 +3084,6 @@ is sufficient evidence of the matters stated in it unless the witness establishe
 (5) Without limiting subsection (3), no finding of fact made by the Federal Court or by the Family Court of Australia or by a Supreme Court of an Australian State or a territory on an application to have the subpoena set aside may be challenged by any person alleged to have failed to comply with the subpoena unless the court was deliberately misled in making those findings of fact.
 
 1994 No 31 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 165(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-
-</details>
 
 <a id="DLM394259"></a>
 
@@ -4233,7 +4170,7 @@ Repeal [section 3(5)](../1996/69-united-nations-convention-on-the-law-of-the-sea
 
 ### 1 General
 
-This is a reprint of the Evidence Act 2006. The reprint incorporates all the amendments to the Act as at 29 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Evidence Act 2006. The reprint incorporates all the amendments to the Act as at 1 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -4245,7 +4182,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4274,7 +4211,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Policing Act 2008 (2008 No 72): [sections 116(a)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [section 184](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451423)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
 
