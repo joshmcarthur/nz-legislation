@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2009-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2009
+**Version as at:** 1 December 2009
 
 **Assent:** 1 November 1961
 
@@ -306,7 +306,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 - (c) if a person in respect of whom the offence is alleged to have been committed—
   - (i) is a New Zealand citizen; or
   - (ii) is ordinarily resident in New Zealand; or
-- (d) in the case of an offence against [section 98A](#DLM328596), if the group of people in which the person to be charged is alleged to have participated are alleged to have as their objective or one of their objectives the obtaining of material benefits by the commission in New Zealand of offences or conduct referred to in paragraph (a) or paragraph (b) of section 98A(2).
+- (d) in the case of an offence against [section 98A](#DLM328596), if the group of people with or in which the person to be charged is alleged to have participated are alleged to have as their objective or one of their objectives the obtaining of material benefits by the commission in New Zealand of offences or conduct referred to in paragraph (a) or paragraph (b) of section 98A(2).
 
 (2) Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for an offence against [section 98C](#DLM328720) or [section 98D](#DLM328722),—
 
@@ -344,6 +344,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 - Section 7A(1): amended, on 20 May 2005, by [section 4(1)(b)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7A(1): amended, on 17 November 2003, by [section 3(a)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219416) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
 - Section 7A(1): amended, on 17 November 2003, by [section 3(b)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219416) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
+- Section 7A(1)(d): amended, on 1 December 2009, by [section 4](../2009/47-crimes-amendment-act-2009.md#DLM2237701) of the Crimes Amendment Act 2009 (2009 No 47).
 - Section 7A(2A): inserted, on 20 May 2005, by [section 4(2)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
 
 </details>
@@ -2208,17 +2209,18 @@ Slave Trade Act 1824 ss 2, 3, 10 (UK); Slave Trade Act 1843 s 1 (UK)
 
 #### 98A Participation in organised criminal group
 
-(1) Every one is liable to imprisonment for a term not exceeding 5 years who participates (whether as a member or an associate member or prospective member) in an organised criminal group, knowing that it is an organised criminal group, and—
+(1) Every person commits an offence and is liable to imprisonment for a term not exceeding 10 years who participates in an organised criminal group—
 
-- (a) knowing that his or her participation contributes to the occurrence of criminal activity; or
-- (b) reckless as to whether his or her participation may contribute to the occurrence of criminal activity.
+- (a) knowing that 3 or more people share any 1 or more of the objectives (the **particular objective or particular objectives**) described in paragraphs (a) to (d) of subsection (2) (whether or not the person himself or herself shares the particular objective or particular objectives); and
+- (b) either knowing that his or her conduct contributes, or being reckless as to whether his or her conduct may contribute, to the occurrence of any criminal activity; and
+- (c) either knowing that the criminal activity contributes, or being reckless as to whether the criminal activity may contribute, to achieving the particular objective or particular objectives of the organised criminal group.
 
 (2) For the purposes of this Act, a group is an organised criminal group if it is a group of 3 or more people who have as their objective or one of their objectives—
 
 - (a) obtaining material benefits from the commission of offences that are punishable by imprisonment for a term of 4 years or more; or
 - (b) obtaining material benefits from conduct outside New Zealand that, if it occurred in New Zealand, would constitute the commission of offences that are punishable by imprisonment for a term of 4 years or more; or
-- (c) the commission of serious violent offences (within the meaning of [section 312A(1)](#DLM330902)) that are punishable by imprisonment for a term of 10 years or more; or
-- (d) conduct outside New Zealand that, if it occurred in New Zealand, would constitute the commission of serious violent offences (within the meaning of [section 312A(1)](#DLM330902)) that are punishable by imprisonment for a term of 10 years or more.
+- (c) the commission of serious violent offences (within the meaning of [section 312A(1)](#DLM330902)); or
+- (d) conduct outside New Zealand that, if it occurred in New Zealand, would constitute the commission of serious violent offences (within the meaning of [section 312A(1)](#DLM330902)).
 
 (3) A group of people is capable of being an organised criminal group for the purposes of this Act whether or not—
 
@@ -2229,6 +2231,9 @@ Slave Trade Act 1824 ss 2, 3, 10 (UK); Slave Trade Act 1843 s 1 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 98A: substituted, on 18 June 2002, by [section 5](../2002/20-crimes-amendment-act-2002.md#DLM145431) of the Crimes Amendment Act 2002 (2002 No 20).
+- Section 98A(1): substituted, on 1 December 2009, by [section 5(1)](../2009/47-crimes-amendment-act-2009.md#DLM1815415) of the Crimes Amendment Act 2009 (2009 No 47).
+- Section 98A(2)(c): amended, on 1 December 2009, by [section 5(2)](../2009/47-crimes-amendment-act-2009.md#DLM1815415) of the Crimes Amendment Act 2009 (2009 No 47).
+- Section 98A(2)(d): amended, on 1 December 2009, by [section 5(2)](../2009/47-crimes-amendment-act-2009.md#DLM1815415) of the Crimes Amendment Act 2009 (2009 No 47).
 
 </details>
 
@@ -6052,7 +6057,7 @@ Every one who is guilty of obtaining by deception or causing loss by deception i
 It is a defence to a charge under [section 243](#DLM330289) if the person charged proves that the act to which the charge relates was done by that person, in good faith, for the purpose of, or in connection with,—
 
 - (a) the enforcement or intended enforcement of this section, any other provision of this Act, or any other enactment relating to a serious offence; or
-- (b) the enforcement or intended enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md); or
+- (b) the enforcement or intended enforcement of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
 - (ba) the enforcement or intended enforcement of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700); or
 - (c) the enforcement or intended enforcement of the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
 
@@ -6061,6 +6066,7 @@ It is a defence to a charge under [section 243](#DLM330289) if the person charge
 <details><summary>Amendment history</summary>
 
 - Section 244: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 244(b): amended, on 1 December 2009, by [section 176](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451409) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 244(ba): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
 </details>
@@ -7329,12 +7335,12 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 
 **specified offence** means any of the following offences:
 
-- (a) an offence punishable by a period of imprisonment for a term of 10 years or more:
-- (b) an offence against [section 116](#DLM329005) (which relates to conspiring to defeat justice):
-- (c) an offence against [section 117](#DLM329007) (which relates to corrupting juries and witnesses):
-- (d) an offence punishable under [section 223(b)](#DLM330209) (theft of an object exceeding $1,000 in value):
-- (e) an offence against [section 243](#DLM330289) (which relates to money laundering):
-- (f) an offence punishable under [section 247](#DLM330413) (which relates to receiving property dishonestly obtained)
+- (a) an offence punishable by a period of imprisonment for a term of 7 years or more:
+- (b) an offence against [section 243(3)](#DLM330289) (which relates to certain money laundering offences):
+- (c) an offence punishable under [section 247(b) or (c)](#DLM330413) (which relate to certain offences in respect of receiving property dishonestly obtained)
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
 
 **terrorist offence** means an offence against any of [sections 6A to 13E](../2002/34-terrorism-suppression-act-2002.md#DLM1106564) of the Terrorism Suppression Act 2002.
 
@@ -7351,9 +7357,12 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 - Section 312A(1) **interception device**: inserted, on 1 October 2003, by [section 18(3)](../2003/39-crimes-amendment-act-2003.md#DLM200410) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312A(1) **listening device**: repealed, on 1 October 2003, by [section 18(2)](../2003/39-crimes-amendment-act-2003.md#DLM200410) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312A(1) **private communication**: substituted, on 1 October 2003, by [section 18(1)](../2003/39-crimes-amendment-act-2003.md#DLM200410) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 312A(1) **specified offence** paragraph (d): substituted, on 1 October 2003, by [section 18(4)](../2003/39-crimes-amendment-act-2003.md#DLM200410) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 312A(1) **specified offence** paragraph (e): substituted, on 1 October 2003, by [section 18(4)](../2003/39-crimes-amendment-act-2003.md#DLM200410) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 312A(1) **specified offence** paragraph (f): substituted, on 1 October 2003, by [section 18(4)](../2003/39-crimes-amendment-act-2003.md#DLM200410) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 312A(1) **specified offence** paragraph (a): amended, on 1 December 2009, by [section 6(1)](../2009/47-crimes-amendment-act-2009.md#DLM1815416) of the Crimes Amendment Act 2009 (2009 No 47).
+- Section 312A(1) **specified offence** paragraph (b): substituted, on 1 December 2009, by [section 6(2)](../2009/47-crimes-amendment-act-2009.md#DLM1815416) of the Crimes Amendment Act 2009 (2009 No 47).
+- Section 312A(1) **specified offence** paragraph (c): substituted, on 1 December 2009, by [section 6(2)](../2009/47-crimes-amendment-act-2009.md#DLM1815416) of the Crimes Amendment Act 2009 (2009 No 47).
+- Section 312A(1) **specified offence** paragraph (d): repealed, on 1 December 2009, by [section 6(2)](../2009/47-crimes-amendment-act-2009.md#DLM1815416) of the Crimes Amendment Act 2009 (2009 No 47).
+- Section 312A(1) **specified offence** paragraph (e): repealed, on 1 December 2009, by [section 6(2)](../2009/47-crimes-amendment-act-2009.md#DLM1815416) of the Crimes Amendment Act 2009 (2009 No 47).
+- Section 312A(1) **specified offence** paragraph (f): repealed, on 1 December 2009, by [section 6(2)](../2009/47-crimes-amendment-act-2009.md#DLM1815416) of the Crimes Amendment Act 2009 (2009 No 47).
 - Section 312A(1) **terrorist offence**: added, on 31 October 2003, by [section 7](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219423) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
 - Section 312A(1) **terrorist offence**: amended, on 20 November 2007, by [section 47(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034486) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
@@ -7371,18 +7380,22 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 
 #### 312B Application by Police for warrant to intercept private communications
 
-(1) An application may be made in accordance with this section to a Judge of the High Court for a warrant for any constable to intercept a private communication by means of an interception device in any case where there are reasonable grounds for believing that—
+(1) An application may be made in accordance with this section to a Judge of the High Court for a warrant for any Police employee to intercept a private communication by means of an interception device in any case where there are reasonable grounds for believing—
 
-- (a) any member of an organised criminal enterprise is planning, participating in, or committing, or has planned, participated in, or committed, criminal offences of which at least 1 is a specified offence, as part of a continuing course of criminal conduct planned, organised, or undertaken by members of that enterprise; and
-- (b) it is unlikely that the Police investigation of the case could be brought to a successful conclusion without the grant of such a warrant.
+- (a) either that—
+  - (i) a person has committed, or is committing, an offence under [section 98A(1)](#DLM328596); or
+  - (ii) a member of an organised criminal enterprise is planning, participating in, or committing, or has planned, participated in, or committed, criminal offences of which at least 1 is a specified offence, as part of a continuing course of criminal conduct planned, organised, or undertaken by members of the enterprise; and
+- (b) it is unlikely that the Police investigation of the case could be brought to a successful conclusion without the grant of the warrant.
 
 (2) Every application under subsection (1) shall be made by a constable who is of or above the level of position of inspector, in writing, and on oath, and shall set out the following particulars:
 
-- (a) the facts relied upon to show that there are reasonable grounds for believing that—
-  - (i) there is an organised criminal enterprise; and
-  - (ii) any member of that enterprise is planning, participating in, or committing, or has planned, participated in, or committed, criminal offences of which at least 1 is a specified offence as part of a continuing course of criminal conduct planned, organised, or undertaken by members of that enterprise; and
+- (a) the facts relied upon to show that there are reasonable grounds for believing either—
+  - (i) that a person has committed, or is committing, an offence under [section 98A(1)](#DLM328596); or
+  - (ii) that—
+    - (A) there is an organised criminal enterprise; and
+    - (B) a member of the organised criminal enterprise is planning, participating in, or committing, or has planned, participated in, or committed, criminal offences of which at least 1 is a specified offence, as part of a continuing course of criminal conduct planned, organised, or undertaken by members of the enterprise; and
 - (b) a description of the manner in which it is proposed to intercept private communications; and
-- (c) the name and address, if known, of the suspect whose private communications there are reasonable grounds for believing will assist the Police investigation of the case, or, if the name and address of the suspect are not known, a general description of the premises, place, thing, or type of facility in respect of which it is proposed to intercept private communications, being premises or a place, thing, or type of facility believed to be used for any purpose by any member of the organised criminal enterprise; and
+- (c) the name and address, if known, of the suspect whose private communications there are reasonable grounds for believing will assist the Police investigation of the case, or, if the name and address of the suspect are not known, a general description of the premises, place, thing, or type of facility in respect of which it is proposed to intercept private communications, being premises or a place, thing, or type of facility believed to be used for any purpose by any member of the organised criminal enterprise or by the person who is believed to have committed, or be committing, an offence under [section 98A(1)](#DLM328596) (as the case may be); and
 - (d) the period for which a warrant is requested; and
 - (e) whichever of the following is applicable:
   - (i) the other investigative procedures and techniques that have been tried but have failed to facilitate the successful conclusion of the Police investigation of the case, and the reasons why they have failed in that respect; or
@@ -7392,12 +7405,11 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 <details><summary>Amendment history</summary>
 
 - Section 312B: inserted, on 1 August 1987, by section 4 of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
-- Section 312B(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 312B(1): amended, on 1 October 2003, by [section 19(1)](../2003/39-crimes-amendment-act-2003.md#DLM200419) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 312B(1)(a): substituted, on 1 February 1998, by [section 9(1)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418017) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 312B(1): substituted, on 1 December 2009, by [section 7(1)](../2009/47-crimes-amendment-act-2009.md#DLM1815418) of the Crimes Amendment Act 2009 (2009 No 47).
 - Section 312B(2): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 312B(2)(a)(ii): amended, on 1 February 1998, by [section 9(2)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418017) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 312B(2)(a): substituted, on 1 December 2009, by [section 7(2)](../2009/47-crimes-amendment-act-2009.md#DLM1815418) of the Crimes Amendment Act 2009 (2009 No 47).
 - Section 312B(2)(c): substituted, on 1 October 2003, by [section 19(2)](../2003/39-crimes-amendment-act-2003.md#DLM200419) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 312B(2)(c): amended, on 1 December 2009, by [section 7(3)](../2009/47-crimes-amendment-act-2009.md#DLM1815418) of the Crimes Amendment Act 2009 (2009 No 47).
 
 </details>
 
@@ -7407,9 +7419,11 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 
 (1) On an application made in accordance with [section 312B](#DLM330932), the Judge may grant an interception warrant if the Judge is satisfied that it would be in the best interests of the administration of justice to do so, and that—
 
-- (a) there are reasonable grounds for believing that—
-  - (i) there is an organised criminal enterprise; and
-  - (ii) any member of that organised criminal enterprise is planning, participating in, or committing, or has planned, participated in, or committed, criminal offences of which at least 1 is a specified offence, as part of the continuing course of criminal conduct planned, organised, or undertaken by members of that enterprise; and
+- (a) there are reasonable grounds for believing either—
+  - (i) that a person has committed, or is committing, an offence under [section 98A(1)](#DLM328596); or
+  - (ii) that—
+    - (A) there is an organised criminal enterprise; and
+    - (B) a member of the organised criminal enterprise is planning, participating in, or committing, or has planned, participated in, or committed, criminal offences of which at least 1 is a specified offence, as part of a continuing course of criminal conduct planned, organised, or undertaken by members of the enterprise; and
 - (b) there are reasonable grounds for believing that evidence relevant to the investigation of the case will be obtained through the use of an interception device to intercept private communications; and
 - (c) whichever of the following is applicable:
   - (i) other investigative procedures and techniques have been tried but have failed to facilitate the successful conclusion of the Police investigation of the case; or
@@ -7422,7 +7436,7 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 <details><summary>Amendment history</summary>
 
 - Section 312C: inserted, on 1 August 1987, by section 4 of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
-- Section 312C(1)(a)(ii): amended, on 1 February 1998, by [section 10(1)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418018) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 312C(1)(a): substituted, on 1 December 2009, by [section 8](../2009/47-crimes-amendment-act-2009.md#DLM1815419) of the Crimes Amendment Act 2009 (2009 No 47).
 - Section 312C(1)(b): amended, on 1 October 2003, by [section 20](../2003/39-crimes-amendment-act-2003.md#DLM200420) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312C(2): added, on 1 February 1998, by [section 10(2)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418018) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 
@@ -7589,7 +7603,7 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 
 - (a) state the offence or offences in respect of which the warrant is granted; and
 - (b) state,—
-  - (i) in the case of a warrant granted under [section 312C](#DLM330938), the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect's name and address are not known, the premises, place, thing, or type of facility believed to be used for any purpose by any member of the organised criminal enterprise; or
+  - (i) in the case of a warrant granted under [section 312C](#DLM330938), the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect's name and address are not known, the premises, place, thing, or type of facility believed to be used for any purpose by any member of the organised criminal enterprise or by the person who is believed to have committed, or be committing, an offence under [section 98A(1)](#DLM328596) (as the case may be); or
   - (ii) in the case of a warrant granted under [section 312CB](#DLM330949), the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect's name and address are not known, the premises, place, thing, or type of facility in respect of which private communications may be intercepted, being premises or a place, thing, or type of facility believed to be used for any purpose by any person—
     - (A) whom it is believed has committed or is committing or is about to commit a serious violent offence; or
     - (B) whom it is believed was involved or is involved or will be involved in the commission of a serious violent offence; and
@@ -7606,6 +7620,7 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 - Section 312D: inserted, on 1 August 1987, by section 4 of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
 - Section 312D(1): amended, on 1 February 1998, by [section 13(1)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418021) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 - Section 312D(1)(b): substituted, on 1 October 2003, by [section 23(2)](../2003/39-crimes-amendment-act-2003.md#DLM200423) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 312D(1)(b)(i): amended, on 1 December 2009, by [section 9](../2009/47-crimes-amendment-act-2009.md#DLM1815420) of the Crimes Amendment Act 2009 (2009 No 47).
 - Section 312D(1)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312D(1)(c): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312D(1)(d): amended, on 1 October 2003, by [section 23(1)](../2003/39-crimes-amendment-act-2003.md#DLM200423) of the Crimes Amendment Act 2003 (2003 No 39).
@@ -7762,6 +7777,8 @@ Every interception warrant shall have effect, according to its terms, to authori
 
 is destroyed as soon as it appears that no proceedings, or no further proceedings, will be taken in which the information would be likely to be required to be produced in evidence.
 
+(1A) In subsection (1), **proceedings** includes proceedings under [sections 142A to 142Q](../2002/9-sentencing-act-2002.md#DLM2601243) of the Sentencing Act 2002 and any proceedings under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242).
+
 (2) Nothing in subsection (1) shall apply to—
 
 - (a) any record of any information adduced in proceedings in any court, or (in any case where the defendant pleads guilty) of any record of any information that, in the opinion of the Judge to whom the report referred to in subsection (3) is made, would have been adduced had the matter come to trial:
@@ -7774,6 +7791,7 @@ is destroyed as soon as it appears that no proceedings, or no further proceeding
 - Section 312J: inserted, on 1 August 1987, by section 4 of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
 - Section 312J heading: amended, on 1 October 2003, by [section 27](../2003/39-crimes-amendment-act-2003.md#DLM200427) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312J(1): substituted, on 1 February 1998, by [section 17](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418025) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 312J(1A): inserted, on 1 December 2009, by [section 177](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451410) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
 </details>
 
@@ -7858,11 +7876,14 @@ Even if the communication was intercepted under an interception warrant or an em
 - (f) a conspiracy to commit a serious violent offence; or
 - (g) a drug dealing offence (as that term is defined in [section 10](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23089) of the Misuse of Drugs Amendment Act 1978); or
 - (h) a prescribed cannabis offence (as that term is defined in [section 10](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23089) of the Misuse of Drugs Amendment Act 1978); or
-- (i) offences of 2 or more of those kinds.
+- (i) offences of 2 or more of those kinds specified in paragraphs (a) to (h); or
+- (j) an offence specified in paragraphs (a) to (h) and the evidence is relevant to a proceeding under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) or a proceeding under [sections 142A to 142Q](../2002/9-sentencing-act-2002.md#DLM2601243) of the Sentencing Act 2002.
 
 <details><summary>Amendment history</summary>
 
 - Section 312N: substituted, on 31 October 2003, by [section 9](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219429) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
+- Section 312N(i): substituted, on 1 December 2009, by [section 178](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451412) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 312N(j): added, on 1 December 2009, by [section 178](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451412) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
 </details>
 
@@ -12619,7 +12640,7 @@ Despite [section 384A](#DLM1402138) of the Crimes Act 1961, every appeal filed b
 
 ### 1 General
 
-This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 17 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 1 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -12659,6 +12680,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crimes Amendment Act 2009](../2009/47-crimes-amendment-act-2009.md#DLM1815400) (2009 No 47)
+
+Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 176–178](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451409)
 
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
 
