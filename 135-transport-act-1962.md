@@ -9,9 +9,9 @@ assent: "1962-12-14"
 
 # Transport Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/135-transport-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/135-transport-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/135/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/135-transport-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/135-transport-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/135/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 December 2009
 
 **Assent:** 14 December 1962
 
@@ -6676,12 +6676,11 @@ Section [42A](#DLM342910)
 
 <a id="DLM345172"></a>
 
-### 9 Offences against [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
+### Part 9 Offences against [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
 | Section | Brief Description of Offence | Infringement Fee $ |
 | --- | --- | --- |
 | 31(1)(a) | Driving without appropriate current driver licence | 400 |
-| 31(1)(b) | Driving contrary to the conditions of driver licence | 400 |
 | 31(1)(c) | Failing to produce driver licence | 55 |
 | 34(1)(b) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is a heavy motor vehicle or is used in a transport service | 600 |
 | 34(1)(b) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is not a heavy motor vehicle or is not used in a transport service | 200 |
@@ -6700,6 +6699,7 @@ Section [42A](#DLM342910)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 9: amended, on 1 December 2009, by [section 39(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - The second item in Part 9, relating to section 17 Transport (Vehicle and Driver Registration and Licensing) Act 1986, was inserted, as from 1 April 1993, by section 39(4) Transport Amendment Act (No 3) 1992 (1992 No 108).
 - The Infringement Fee in respect of the final item in Part 9 was amended from “50” to “500”, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
 - Parts 1, 2, 5, 7, 8, 9, and 10 were substituted, as from 1 March 1999, by section [215(2)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
@@ -6891,13 +6891,17 @@ The Transport Licensing Regulations 1960, Amendment No 4: Regulation 2 (SR 1961/
 
 ### 1 General
 
-This is an eprint of the Transport Act 1962. It incorporates all the amendments to the Transport Act 1962 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Transport Act 1962. It incorporates all the amendments to the Act as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36): [section 39(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
