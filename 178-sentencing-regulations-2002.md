@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Sentencing Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 December 2009
 
 Silvia Cartwright, Governor-General
 
@@ -70,20 +70,65 @@ In these regulations, unless the context otherwise requires,—
 - (a) issue to the Registrar of the court a duplicate certificate of registration in respect of the motor vehicle; and
 - (b) make an appropriate entry in the appropriate register, and endorse a memorandum of that entry on the duplicate certificate of registration.
 
-(3) In addition to complying with subclause (1), the Registrar of the court must, on the day after the motor vehicle is surrendered in accordance with [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Act or seized under a warrant issued under section 132 of the Act, take all lawful and reasonable steps to check whether any security interest is registered in respect of the vehicle.
+(3) *\[Revoked\]*
 
-(4) If a security interest is found to be registered, the Registrar must immediately notify the person entered in the register as the secured party—
+(4) *\[Revoked\]*
 
-- (a) that the Registrar may sell the motor vehicle under [section 137](../../../act/public/2002/9-sentencing-act-2002.md#DLM136866) of the Act or dispose of it under [section 138](../../../act/public/2002/9-sentencing-act-2002.md#DLM136867) of the Act:
-- (b) of the effect of [sections 137](../../../act/public/2002/9-sentencing-act-2002.md#DLM136866) and [139 to 142](../../../act/public/2002/9-sentencing-act-2002.md#DLM136868) of the Act.
+(5) *\[Revoked\]*
 
-(5) In addition to complying with subsections (1) to (4), the Registrar of the court must ensure that notice of the order is published in the *Gazette*, and in any newspaper or newspapers circulating in the district that the Registrar considers appropriate.
+<details><summary>Amendment history</summary>
+
+- Regulation 4(3): revoked, on 1 December 2009, by [regulation 4](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544477) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+- Regulation 4(4): revoked, on 1 December 2009, by [regulation 4](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544477) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+- Regulation 4(5): revoked, on 1 December 2009, by [regulation 4](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544477) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+
+</details>
+
+<a id="DLM2606114"></a>
+
+#### 4A Security interests in respect of confiscated vehicles
+
+(1) This regulation applies if a motor vehicle is confiscated under [section 128](../../../act/public/2002/9-sentencing-act-2002.md#DLM136850), [129](../../../act/public/2002/9-sentencing-act-2002.md#DLM136853), or [129A](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602502) of the Act and—
+
+- (a) surrendered in accordance with [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Act; or
+- (b) seized under a warrant issued under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Act.
+
+(2) The Registrar of the court must, on the day after the vehicle is surrendered or seized, take all lawful and reasonable steps to check whether any security interest is registered in respect of the vehicle.
+
+(3) If a security interest is found to be registered, the Registrar must immediately notify the person entered in the register as the secured party of the following matters:
+
+- (a) that the Registrar may—
+  - (i) sell the motor vehicle under [section 137](../../../act/public/2002/9-sentencing-act-2002.md#DLM136866) of the Act; or
+  - (ii) dispose of the motor vehicle under [section 138](../../../act/public/2002/9-sentencing-act-2002.md#DLM136867) of the Act:
+- (b) if the vehicle is confiscated under [section 128](../../../act/public/2002/9-sentencing-act-2002.md#DLM136850) or [129](../../../act/public/2002/9-sentencing-act-2002.md#DLM136853) of the Act, the effect of [sections 137](../../../act/public/2002/9-sentencing-act-2002.md#DLM136866) and [139 to 142](../../../act/public/2002/9-sentencing-act-2002.md#DLM136868) of the Act:
+- (c) if the vehicle is confiscated under [section 129A](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602502) of the Act, the effect of [sections 137](../../../act/public/2002/9-sentencing-act-2002.md#DLM136866), [137A](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602773), [139](../../../act/public/2002/9-sentencing-act-2002.md#DLM136868), and [142](../../../act/public/2002/9-sentencing-act-2002.md#DLM136872) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 1 December 2009, by [regulation 5](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544478) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+
+</details>
 
 <a id="DLM131782"></a>
 
 #### 5 Prescribed forms
 
-The forms in the [Schedule](#DLM131783), or forms to like effect, may be used, with or without additional information required for identification or other official purposes included, and with any variations that the circumstances may require, in connection with proceedings under the Act.
+(1) A reference in these regulations to a numbered form is a reference to that form as set out in the [Schedule](#DLM131783).
+
+(2) [Forms 1 to 12](#DLM131784), or forms to the same effect, may be used in connection with proceedings under the Act.
+
+(3) [Forms 13 to 27](#DLM2605605), or forms to the same effect, must be used in connection with proceedings under the Act that relate to instrument forfeiture orders.
+
+(4) A form specified in subclause (2) or (3) is used in accordance with that subclause even if the form is used with either or both of the following, so long as the form is not misleading:
+
+- (a) additional information included because it is required for identification or other official purposes:
+- (b) any variations that the circumstances may require.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: substituted, on 1 December 2009, by [regulation 4](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438747) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
 
 <a id="DLM131783"></a>
 
@@ -718,33 +763,1000 @@ Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
 
 </details>
 
+<a id="DLM2606132"></a>
+
+### 11A Warning notice to secured party
+
+[Section 129F](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602509), Sentencing Act 2002
+
+**Note**: In this form, illegal street racing offence means an offence against [section 36A(1)(a) or (c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434653) of the Land Transport Act 1998.
+
+###### To every party to an encumbrance relating to the following vehicle:
+
+Make and model:
+
+Year of first registration:
+
+Registration number:
+
+- (1) \[*Full name, address, occupation, date of birth*\] (the offender) was convicted on \[*date*\] of an offence against [section 36A(1)(a)/36A(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434653)\* of the Land Transport Act 1998 involving this vehicle by the High Court/District Court\* at \[*place*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) *Omit this paragraph if it does not apply.*
+
+  The following substitute/substitutes\* for the offender has/have\* an interest in the vehicle:
+
+  \[*For each substitute, specify full name, address, occupation, and date of birth.*\]
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (3) This is the second illegal street racing offence committed by the offender within 4 years.
+- (4) On \[*date*\], the High Court/District Court\* at \[*place*\] convicted the offender of an offence against [section 36A(1)(a)/36A(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434653)\* of the Land Transport Act 1998 (the previous offence).
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (5) The previous offence was committed on \[*date*\].
+- (6) You are warned that the court may, in accordance with [section 129A](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602502) of the Sentencing Act 2002, order that any vehicle that the offender/a substitute\* owns or in which the offender/a substitute\* has an interest (including a vehicle other than the vehicle involved in the current offence or the previous offence) be confiscated and destroyed if—
+  - (a) the offender commits another illegal street racing offence before the expiry of 4 years from the commission of the previous offence; and
+  - (b) the offender is driving or in charge of that vehicle at the material time.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Date:
+
+Place:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 11A: inserted, on 1 December 2009, by [regulation 6](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544480) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+
+</details>
+
+<a id="DLM2606133"></a>
+
+### 11B Written caution
+
+[Section 129B](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602505), Sentencing Act 2002
+
+**Note**: In this form, illegal street racing offence means an offence against [section 36A(1)(a) or (c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434653) of the Land Transport Act 1998.
+
+###### To \[*full name, address, occupation, date of birth*\] (being a person registered in respect of the motor vehicle described in paragraph 3 or believed to have an interest in that vehicle)
+
+- (1) \[*Full name, address, occupation, date of birth*\] (the offender) was convicted on \[*date*\] of \[*offence*\] (the current offence) by the High Court/District Court\* at \[*place*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) The current offence was committed on \[*date*\].
+- (3) At the material time, the offender was driving or in charge of the following vehicle that you are believed to own or have an interest in:
+
+  Make and model:
+
+  Year of first registration:
+
+  Registration number:
+
+- (4) The court is not satisfied that any of the exceptions from service of a written caution in [section 129B(3)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602505) of the Sentencing Act 2002 apply to you.\*
+
+  |  |
+  | --- |
+  | \*The exceptions in [section 129B(3)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602505) of the Sentencing Act 2002 are the same as grounds (a) to (d) outlined below under Right of review. |
+
+###### Part A Caution in respect of confiscation of vehicle
+
+- (5) You are warned that the court may order that any vehicle that you own or in which you have an interest (including a vehicle other than the vehicle involved in the current offence) be confiscated in accordance with [section 128](../../../act/public/2002/9-sentencing-act-2002.md#DLM136850) of the Sentencing Act 2002 if—
+  - (a) the offender commits another offence specified in [section 128(1)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136850) of the Sentencing Act 2002 (including an illegal street racing offence) within 4 years after the commission of the current offence; and
+  - (b) the offender is driving or in charge of that vehicle at the material time.
+
+###### Part B Caution in respect of confiscation and destruction of vehicle
+
+*Complete Part B only if the current offence is an illegal street racing offence.*
+
+- (6) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- The offence committed by the offender on this occasion is an illegal street racing offence.
+
+**Statement B**
+
+- The offence committed by the offender on this occasion is—
+  - (a) an illegal street racing offence; and
+  - (b) the second illegal street racing offence committed by the offender within 4 years.
+- On \[*date*\], the High Court/District Court\* at \[*place*\] convicted the offender of an offence against [section 36A(1)(a)/36A(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434653)\* of the Land Transport Act 1998 (the previous offence).
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- The previous offence was committed on \[*date*\].
+- (7) *For this paragraph select the statement that applies.*
+
+**Statement A (Select this statement if the current offence is the first illegal street racing offence committed by the offender within the last 4 years.)**
+
+- The offender will have committed 3 illegal street racing offences within 4 years if the offender commits 2 further illegal street racing offences within 4 years after \[*date of commission of current offence*\].
+
+**Statement B (Select this statement if the current offence is the second illegal street racing offence committed by the offender within the last 4 years.)**
+
+- The offender will have committed 3 illegal street racing offences within 4 years if the offender commits 1 further illegal street racing offence within 4 years after \[*date of commission of previous offence*\].
+- (8) You are warned that the court may order that any vehicle that you own or in which you have an interest (including a vehicle other than the vehicle involved in the current offence) may be confiscated and destroyed in accordance with [section 129A](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602502) of the Sentencing Act 2002 if—
+  - (a) the offender commits 3 illegal street racing offences within 4 years; and
+  - (b) at the material time (in respect of the third illegal street racing offence) the offender is driving or in charge of that vehicle.
+
+Date:
+
+Place:
+
+Signature:
+
+(Judge)
+
+###### Right of review
+
+You have the right to seek a review of the decision to serve you with this written caution on 1 or more of the following grounds:
+
+- (a) the motor vehicle was stolen or converted at the material time:
+- (b) you did not own or have an interest in the motor vehicle at the material time:
+- (c) you are a party to an encumbrance (eg, a hire purchase agreement) relating to the motor vehicle but have no other relationship to the offender:
+- (d) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
+
+To apply for a review, you must send an application to the court that issued this caution within 20 working days of the date that this written caution was served on you. Your application must include a statutory declaration stating why 1 or more of the grounds above applies. You may use [form 61](../1958/38-summary-proceedings-regulations-1958.md#DLM12123) of the Summary Proceedings Regulations 1958 as a guide on how to make your application. The [Summary Proceedings Regulations 1958](../1958/38-summary-proceedings-regulations-1958.md#DLM11295) are available online at www.legislation.govt.nz.
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 11B: inserted, on 1 December 2009, by [regulation 6](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544480) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+
+</details>
+
 <a id="DLM1116505"></a>
 
 ### 12 Warrant for confiscation of motor vehicle
 
 [Section 132(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861), Sentencing Act 2002
 
-**To** every constable and every bailiff, and to the Registrar of the \[*specify*\] Court at \[*place*\]
+**To** every constable and every bailiff, and to the Registrar of the High Court/District Court\* at \[*place*\]
 
-\[*Full name*\] of \[*address*\], \[*occupation*\] (the **offender**), was, on \[*date*\], convicted of \[*specify offence*\] by the \[*specify*\] Court at \[*place*\].
+|  |
+| --- |
+| \*Select one. |
 
-On \[*date*\], an order was made by the \[*specify*\] Court at \[*place*\] for the confiscation of the following motor vehicle in which the offender has an interest:
+- (1) \[*Full name, address, occupation, date of birth*\] (the offender) was convicted on \[*date*\] of \[*offence*\] by the High Court/District Court\* at \[*place*\].
 
-Make and model of vehicle: \[*specify*\].
+  |  |
+  | --- |
+  | \*Select one. |
 
-Year of first registration: \[*specify*\].
+- (2) *Omit this paragraph if it does not apply*.
 
-Registration number: \[*specify*\].
+  At the material time the offender was driving or in charge of a vehicle in which \[*full name, address, occupation, date of birth*\] (the substitute) has an interest.
 
-Under the confiscation order, the offender was required to surrender the motor vehicle to a constable or baliff or the Registrar at \[*place*\] on \[*date and time*\].
+- (3) On \[*date*\], an order was made by the High Court/District Court\* at \[*place*\] for the confiscation of the following motor vehicle in which the offender/substitute\* has an interest:
 
-The offender has failed to surrender the motor vehicle.
+  Make and model:
 
-I direct you, unless the motor vehicle is sooner surrendered to a constable or baliff or the Registrar, to seize the motor vehicle and to deliver it into the custody of the Registrar of the \[*specify*\] Court at \[*place*\].
+  Year of first registration:
 
-Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
+  Registration number:
 
-\_\_\_\_ <br>Judge
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (4) Under the confiscation order, the offender/substitute\* was required to surrender the motor vehicle to a constable or bailiff or the Registrar at \[*place, date, time*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (5) The offender/substitute\* has failed to surrender the motor vehicle.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (6) I direct you, unless the motor vehicle is sooner surrendered to a constable or bailiff or the Registrar, to seize the motor vehicle and to deliver it into the custody of the Registrar of the High Court/District Court\* at \[*place*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Date:
+
+Place:
+
+Signature:
+
+(Judge)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 12: substituted, on 1 December 2009, by [regulation 6](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544480) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+
+</details>
+
+<a id="DLM2606143"></a>
+
+### 13 Warrant for recovery of motor vehicle
+
+[Section 137B(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602774), Sentencing Act 2002
+
+**To** every constable and every bailiff, and to the Registrar of the High Court/District Court\* at \[*place*\]
+
+|  |
+| --- |
+| \*Select one. |
+
+- (1) On \[*date*\], an order was made by the High Court/District Court\* at \[*place*\] for the confiscation and destruction of the following motor vehicle:
+
+  Make and model:
+
+  Year of first registration:
+
+  Registration number:
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) The vehicle was sold to \[*full name, address, occupation, date of birth*\] (the purchaser) on \[*date*\].
+- (3) The sale was subject to a condition that the vehicle be dismantled for any saleable parts and the remainder destroyed to the satisfaction of the Registrar within 30 working days or any longer period specified in writing by the Registrar.
+- (4) The purchaser did not comply with this condition of sale and the person in possession of the vehicle was required to surrender the vehicle to a constable or bailiff or the Registrar at \[*place, date, time*\].
+- (5) The person has failed to surrender the motor vehicle.
+- (6) I direct you, unless the motor vehicle is sooner surrendered to a constable or bailiff or the Registrar, to seize the motor vehicle and to deliver it into the custody of the Registrar of the High Court/District Court\* at \[*place*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Date:
+
+Place:
+
+Signature:
+
+(Judge)
+
+<details><summary>Amendment history</summary>
+
+- Schedule first form 13: added, on 1 December 2009, by [regulation 6](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544480) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+
+</details>
+
+<a id="DLM2605605"></a>
+
+### 13 General heading for proceedings that relate to instrument forfeiture orders
+
+\*In the High Court of New Zealand, \[*name of registry*\] Registry
+
+\*In the District Court, \[*name of office*\] Office
+
+|  |
+| --- |
+| \*Select one. |
+
+CRI \[*number of proceeding*\]
+
+Under [sections 142A to 142Q](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601243) of the Sentencing Act 2002 and [subpart 4 of Part 2](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451208) of the Criminal Proceeds (Recovery) Act 2009
+
+In the matter of an instrument forfeiture order
+
+<details><summary>Amendment history</summary>
+
+- Schedule second form 13: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605606"></a>
+
+### 14 Prosecutor's notice that court should consider making instrument forfeiture order
+
+[Section 142B](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601248), Sentencing Act 2002
+
+*Complete and insert the heading as set out in [form 13](#DLM2605605).*
+
+###### To the Registrar
+
+###### This document notifies the court that—
+
+- (1) In the \[*specify*\] Court at \[*place, date*\], \[*offender's full name*\] was convicted of the following qualifying instrument forfeiture offence(s): \[*specify*\].
+- (2) \[*Prosecutor's name and description*\] is of the opinion that the court should consider whether to make an instrument forfeiture order in respect of the following property used to commit, or to facilitate the commission of, the above qualifying instrument forfeiture offence(s): \[*details of property, including its value if known to the prosecutor, the names and identifying details of any persons (including persons other than the offender) who, to the knowledge of the prosecutor, have an interest in that property, and the nature and extent of that interest, and summarising how the property was, in the prosecutor’s opinion, used to commit, or to facilitate the commission of, the above qualifying instrument forfeiture offence(s)*\].
+
+Date:
+
+Signature:
+
+Prosecutor: \[*name and description*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 14: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605607"></a>
+
+### 15 Notice of court's decision and directions in response to prosecutor's notice
+
+[Section 142C](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601249), Sentencing Act 2002
+
+*Complete and insert the heading as set out in [form 13](#DLM2605605).*
+
+###### To \[*prosecutor's name and description*\]
+
+###### This document notifies you that—
+
+- (1) The prosecutor's notice given under [section 142B](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601248) of the Sentencing Act 2002 by \[*prosecutor's name and description*\] on \[*date*\] was considered by the court on \[*date*\].
+- (2) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- The court will on \[*date*\] consider making an instrument forfeiture order in respect of the property specified in that prosecutor’s notice.
+
+**Statement B**
+
+- The court is not of the opinion that it should consider making an instrument forfeiture order in respect of the property specified in that prosecutor’s notice.
+- (3) *Omit this paragraph if statement B is selected for paragraph 2.*
+- You are directed—
+  - (a) to issue and serve any notice required by [section 142E](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601252) of the Sentencing Act 2002 as soon as practicable after the court gives, and in any event not later than 5 working days after the giving of, this direction.
+
+  *Omit this paragraph if it does not apply.*
+
+  - (b) to provide to the court before \[*deadline*\] further information about the following matter(s):
+
+    *Select the paragraph(s) that apply.*
+
+    - (i) the value of the property that constitutes the instrument of crime:
+    - (ii) the nature, extent, and value of the offender’s interest in the property that constitutes the instrument of crime:
+    - (iii) the name of any other person with an interest in the instrument of crime, the nature and extent of that person’s interest, and whether or not that person has been notified of the proceedings:
+    - (iv) the name of any person who may suffer undue hardship if the property is confiscated, and the nature of that hardship:
+    - (v) \[*any other matter specified by the court*\].
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 15: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605608"></a>
+
+### 16 Notice to interested persons that court to consider making instrument forfeiture order
+
+[Section 142E](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601252), Sentencing Act 2002
+
+*Complete and insert the heading as set out in [form 13](#DLM2605605).*
+
+###### To \[*every person (other than the offender) whose name was included in the prosecutor's notice given to the court under [section 142B](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601248) of the Sentencing Act 2002, and any other person who the prosecutor believes has an interest in the property in question*\]
+
+and
+
+**To** the Commissioner
+
+###### This document notifies you that—
+
+- (1) In the \[*specify*\] Court at \[*place, date*\], \[*offender's full name*\] was convicted of the following qualifying instrument forfeiture offence(s): \[*specify*\].
+- (2) The court, in a document signed on \[*date*\], directed the prosecutor to issue and serve this notice that the following property may be made the subject of an instrument forfeiture order: \[*details of property specified in the prosecutor’s notice given under [section 142B](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601248) of the Sentencing Act 2002, including the names of any persons having an interest in that property and the nature and extent of that interest*\].
+- (3) You may, within 10 working days of the date of this notice, apply to the court for relief.
+- (4) The grounds on which you may apply to the court for relief are set out in [section 77(1)(a) and (b)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451219) of the Criminal Proceeds (Recovery) Act 2009, and are that—
+  - (a) you claim an interest in any of the property described in this notice; or
+  - (b) having regard to all the circumstances, undue hardship is reasonably likely to be caused to you or another person (other than the person who has been convicted of the qualifying forfeiture offence to which this notice relates) by the operation of the instrument forfeiture order.
+
+Date:
+
+Signature:
+
+Prosecutor: \[*name and description*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 16: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605609"></a>
+
+### 17 Order to enter on register notice of possible instrument forfeiture order
+
+[Section 142D(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601250), Sentencing Act 2002
+
+*Complete and insert the heading as set out in [form 13](#DLM2605605).*
+
+###### To \[*the authority responsible for administering the New Zealand enactment that enables the registration of title to, or charges over, the specified property*\]
+
+- (1) The court on \[*date*\] gave a direction under [section 142C](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601249) of the Sentencing Act 2002 relating to, and will on \[*date*\] consider making an instrument forfeiture order under [section 142N](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601262) of the Sentencing Act 2002 against, the following property: \[*specify*\].
+- (2) The court by this order requires you to enter on the register a note of the fact that the court will consider whether an instrument forfeiture order may be made against that property.
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 17: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605610"></a>
+
+### 18 Order to cancel entry on register noting possible instrument forfeiture order
+
+[Section 142D(3)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601250), Sentencing Act 2002
+
+*Complete and insert the heading as set out in [form 13](#DLM2605605).*
+
+###### To \[*the authority responsible for administering the New Zealand enactment that enables the registration of title to, or charges over, the specified property*\]
+
+- (1) You were required by an order of the court made under [section 142D(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601250) of the Sentencing Act 2002 on \[*date*\] to make an entry on the register noting that the court was to consider whether an instrument forfeiture order under [section 142N](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601262) of the Sentencing Act 2002 may be made against the following property: \[*specify*\].
+- (2) The court by this order requires you to cancel any entry made on the register in accordance with that order.
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 18: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605611"></a>
+
+### 19 Direction to provide further information to court
+
+[Section 142F](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601253), Sentencing Act 2002
+
+*Complete and insert the heading as set out in [form 13](#DLM2605605).*
+
+###### To \[*prosecutor's full name, the offender, or any person who applies for relief*\]
+
+- (1) The court on \[*date*\] gave a direction under [section 142C(a)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601249) of the Sentencing Act 2002 relating to, and will on \[*date*\] consider whether an instrument forfeiture order under [section 142N](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601262) of that Act may be made against, the following property: \[*details of property specified in the prosecutor’s notice given under [section 142B](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601248) of the Sentencing Act 2002, including the names of any persons having an interest in that property and the nature and extent of that interest, and summarising how, in the prosecutor’s opinion, the particular property was used to commit, or to facilitate the commission of, the particular qualifying instrument forfeiture offence(s)*\].
+- (2) You are required by this direction to provide to the court before \[*deadline*\] further information about the following matter(s):
+- *Select the paragraph(s) that apply.*
+  - (a) the value of the property that constitutes the instrument of crime:
+  - (b) the nature, extent, and value of \[*offender's full name*\]'s interest in the property that constitutes the instrument of crime:
+  - (c) the name of any other person with an interest in the instrument of crime, the nature and extent of that person’s interest, and whether or not that person has been notified of the proceedings:
+  - (d) the name of any person who may suffer undue hardship if the property is confiscated, and the nature of that hardship:
+  - (e) \[*any other matter specified by the court*\].
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 19: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605612"></a>
+
+### 20 Order requiring offender or other person to complete declaration of ownership
+
+[Section 142H](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601255), Sentencing Act 2002
+
+*Complete and insert the heading as set out in [form 13](#DLM2605605).*
+
+###### To \[*full name of offender or other person ordered to complete declaration*\]
+
+- (1) The court on \[*date*\] gave a direction under [section 142C](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601249) of the Sentencing Act 2002 relating to, and will on \[*date*\] consider whether an instrument forfeiture order under [section 142N](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601262) of that Act may be made against, the following property: \[*details of property specified in the prosecutor’s notice given under [section 142B](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601248) of the Sentencing Act 2002*\].
+- (2) You are required by this order to complete a declaration of ownership specifying the following matters:
+  - (a) whether, at \[*date of offender's conviction for the qualifying instrument forfeiture offence*\], \[*offender's full name*\] owned, or had any interest in, the following property: \[*specify property*\]:
+  - (b) whether, at \[*date of offender's conviction for the qualifying instrument forfeiture offence*\] any other person owned, or had an interest in, \[*specify property*\], and, if so, the name of that person and the nature of that interest:
+  - (c) whether \[*offender's full name*\] ceased to be the owner of, or to have any interest in, the following property at any time subsequent to the commission of the offence but before \[*date of offender's conviction for the offence*\]: \[*specify property*\]:
+  - (d) if the offender disposed of his or her interest in the property in question during the period referred to in paragraph (c), to whom the ownership or interest in the property was disposed, the relationship of that person to \[*offender's full name*\], and the consideration received by \[*offender's full name*\].
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 20: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605613"></a>
+
+### 21 Declaration of ownership
+
+[Section 142H](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601255), Sentencing Act 2002
+
+*Complete and insert the heading as set out in [form 13](#DLM2605605).*
+
+###### To the Registrar
+
+and
+
+**To** \[*every person who has given an address for service*\]
+
+I, \[*full name, address, occupation*\], declare the following:
+
+- (1) *For this paragraph omit any statement that does not apply.*
+
+**Statement A**
+
+- At \[*date of offender's conviction for the qualifying instrument forfeiture offence*\] \[*offender's full name*\] owned, or had an interest in, the following property: \[*specify which, if any, of the property referred to in the order for declaration of ownership that the offender owned or had an interest in*\].
+
+**Statement B**
+
+- At \[*date of offender's conviction for the qualifying instrument forfeiture offence*\] \[*offender's full name*\] did not own or have an interest in the following property: \[*specify which, if any, of the property referred to in the order for declaration of ownership that the offender owned or had an interest in*\].
+- (2) *For this paragraph omit any statement that does not apply.*
+
+**Statement A (repeat for as many other people as have an interest)**
+
+- At \[*date of offender's conviction for the qualifying instrument forfeiture offence*\] \[*full name*\] owned, or had an interest in, the following property: \[*specify which, if any of the property referred to in the order for declaration of ownership that the person named owned or had an interest in and the nature of that interest*\].
+
+**Statement B**
+
+- At \[*date of offender's conviction for the qualifying instrument forfeiture offence*\] no other person owned, or had an interest in, the following property: \[*specify which, if any of the property referred to in the order for declaration of ownership that no other person owned or had an interest in*\].
+- (3) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- \[*Offender's full name*\] ceased to be the owner of, or to have an interest in, the following property at a time subsequent to the commission of the offence but before \[*date of offender's conviction for the qualifying instrument forfeiture offence*\]: \[*specify the relevant property, referred to in the order for declaration of ownership, the offender's ownership or interest in which was disposed of, the person to whom it was disposed of, the relationship of that person to the offender, and the consideration received by the offender*\].
+
+**Statement B**
+
+- There is no property that \[*offender's full name*\] ceased to be the owner of, or to have an interest in, at a time subsequent to the commission of the offence but before \[*date of offender's conviction for the qualifying instrument forfeiture offence*\].
+
+Sworn/Affirmed\* at \[*place, date*\]
+
+Before me: \[*name, signature*\]
+
+|  |
+| --- |
+| \*Select one. |
+
+(a solicitor of the High Court of New Zealand *or* Registrar/Deputy Registrar\* of a District/the High\* Court *or* Justice of the Peace)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 21: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605614"></a>
+
+### 22 Instrument forfeiture order
+
+[Section 142N](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601262), Sentencing Act 2002 and [sections 70](../../../act/public/2002/9-sentencing-act-2002.md#DLM136082) and [71](../../../act/public/2002/9-sentencing-act-2002.md#DLM136084), Criminal Proceeds (Recovery) Act 2009
+
+*Complete and insert the heading as set out in [form 13](#DLM2605605).*
+
+###### To \[*full name*\] (the prosecutor)
+
+and
+
+**To** \[*full name*\] (the offender)
+
+and
+
+**To** the Commissioner
+
+and
+
+**To** the Official Assignee
+
+and
+
+\***To** \[*every other person who has given an address for service, or who is named in the notice given to the court under [section 142B](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601248) of the Sentencing Act 2002, or who is or may be affected by the order, or who the court directs is to be served*\]
+
+|  |
+| --- |
+| \*Omit if it does not apply. |
+
+and
+
+**To** the Official Assignee
+
+- (1) At \[*place, date*\] the court made the following instrument forfeiture order under [section 142N](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601262) of the Sentencing Act 2002:
+
+  The following property is subject to this instrument forfeiture order and therefore, under [section 70(1)(a) and (b)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451210) of the Criminal Proceeds (Recovery) Act 2009, vests in the Crown absolutely (subject to the interests protected by section 70(2) of that Act), and is in the Official Assignee's custody and control: \[*specify the forfeited property in a comprehensive list, with a description adequate to identify each asset and, for property (other than money), specify (in accordance with [section 142N(4)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601262) of the Sentencing Act 2002) the amount that the court considers to be the value of that property at the time this order is made*\].
+
+- (2) *Include this paragraph only if the court, by this order, makes or gives any further declarations or directions under [section 142N(3)(a), (3)(b), or (5)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601262) of the Sentencing Act 2002 or [section 71(1)(a) or (b)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451211) of the Criminal Proceeds (Recovery) Act 2009.*
+
+  The court made or gave the following declarations or directions: \[*specify*\].
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 22: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605615"></a>
+
+### 23 Warrant authorising officer of court to search for and seize document(s) to effect transfer of property
+
+[Section 71(2) and (3)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451211), Criminal Proceeds (Recovery) Act 2009
+
+**To** \[*full name*\] (an officer of the court directed by the court)
+
+- (1) I am satisfied, on an application in writing made on oath under [section 71(2) and (3)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451211) of the Criminal Proceeds (Recovery) Act 2009 by \[*name of applicant for warrant*\], an officer of the court, that there are reasonable grounds for believing that there is in or on/will come into or onto\* \[*address or other description of the place of thing*\], while the warrant is in force, the following document(s) required to effect the transfer of property subject to an instrument forfeiture order: \[*specify*\].
+
+  |  |
+  | --- |
+  | \*Select one or include both if appropriate. |
+
+- (2) This warrant authorises you—
+  - (a) to enter and search the place or thing specified in the warrant, and any item or items found in that place or thing, at any time that is reasonable in the circumstances:
+  - (b) to request any person to assist in the execution of the warrant:
+  - (c) to use any force that is reasonable for the purpose of executing the warrant:
+  - (d) to seize any thing authorised by the warrant:
+  - (e) to bring and use in or on the place or thing searched any equipment, to use any equipment found on the place or thing, and to extract any electricity from the place or thing to operate the equipment that is reasonable to use in the circumstances, for the purposes of executing the warrant:
+  - (f) to copy any document, or part of a document, that may be seized under the warrant:
+  - (g) to require any person to reproduce, or to assist the person executing the warrant to reproduce, in useable form, any information recorded or stored in any document that may be seized under the warrant:
+  - (h) to take photographs or video recordings of the place or thing searched, and of any thing found in that place, if the person executing the warrant has reasonable grounds to believe that the photographs or video recordings may be relevant in any proceedings arising from the execution of the warrant.
+- (3) The power to enter and search pursuant to this warrant may be exercised \[*specify the number of times that, or the period over which, the warrant may be executed*\] within \[*specify a period not exceeding 14 days*\] from the date of issue of this warrant.
+- (4) *Omit this paragraph if it does not apply.*
+
+  This warrant is issued subject to the following condition(s): \[*specify any conditions specified by the Judge under [section 116(3)(b)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451314) of the Criminal Proceeds (Recovery) Act 2009 (as applied by [section 71(3)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451211) of that Act)*\].
+
+Date:
+
+Signature:
+
+(District/High Court Judge\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 23: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605616"></a>
+
+### 24 Application for relief from instrument forfeiture order
+
+[Section 142J](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601258), Sentencing Act 2002
+
+*Complete and insert the heading as set out in [form 13](#DLM2605605).*
+
+###### To the Registrar
+
+and
+
+**To** \[*full name*\] (the prosecutor)
+
+and
+
+**To** \[*full name*\] (the offender)
+
+and
+
+**To** the Commissioner
+
+and
+
+**To** the Official Assignee
+
+and
+
+\***To** \[*every other person who has given an address for service, or who is named in the notice given to the court under [section 142B](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601248) of the Sentencing Act 2002, or who is or may be affected by the order, or who the court directs is to be served*\]
+
+|  |
+| --- |
+| \*Omit if it does not apply. |
+
+- (1) \[*Full name*\] (the applicant) by this document applies to the court for an order for relief from an instrument forfeiture order that the court may make in respect of \[*specify property*\]/the court made on \[*date*\] in respect of \[*specify property*\]\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) *For this paragraph select the statement that applies.*
+
+  *Statement A*
+
+  This application for relief is made, in accordance with [section 142L](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601260) of the Sentencing Act 2002, on the ground set out in [section 77(1)(a)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451219) of the Criminal Proceeds (Recovery) Act 2009. If the court is satisfied, following a hearing under [section 142K](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601259) of the Sentencing Act 2002, that the applicant has established on the balance of probabilities that the applicant has an interest in the following property to which the instrument forfeiture order relates, namely, \[*specify the property and the applicant’s interest, including whether the interest is severable and, if it is not, its value*\], and was not involved in the qualifying instrument forfeiture offence to which the instrument forfeiture order relates, the applicant will seek an order—
+
+  - (a) declaring that \[*applicant's full name*\]'s interest in the property is as follows: \[*specify the nature, extent, and value of the interest*\]; and
+  - (b) *For this paragraph select the statement that applies.*
+
+    *Statement (i)*
+
+  - directing the Crown to transfer that interest to \[*applicant's full name*\]:
+  - *Statement (ii)*
+
+    declaring that there is payable by the Crown to \[*applicant's full name*\] \[*an amount equal to the value of the interest declared by the court*\]:
+
+  - *Statement (iii)*
+
+    directing that the interest not be included in any instrument forfeiture order made in respect of the proceedings that gave rise to this application: \[*specify the property and/or the severable interest in that property that is not to be included in the instrument forfeiture order*\]:
+
+  - *Statement (iv)*
+
+    determining, in accordance with [section 142N](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601262), not to make an instrument forfeiture order.
+
+- *Statement B*
+
+  This application for relief is made, in accordance with [section 142M](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601261) of the Sentencing Act 2002, on the ground (of undue hardship) set out in [section 77(1)(b)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451219) of the Criminal Proceeds (Recovery) Act 2009. If, following a hearing under [section 142K](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601259) of the Sentencing Act 2002, the court is satisfied that, having regard to all the circumstances, undue hardship is reasonably likely to be caused to \[*full name of applicant or of another person (other than the offender)*\] by the operation of an instrument forfeiture order if relief is not granted, the applicant will seek—
+
+  - (a) an order that \[*full name*\] is entitled to be paid $\[*amount*\] out of the proceeds of sale of the property:
+  - (b) *Omit this paragraph if it does not apply.*
+
+    \[*specify any additional orders made for the purpose of ensuring the proper application of an amount to be paid to a person under the age of 18 years*\].
+
+- (3) The application is also made in reliance on \[*specify any other enactment, principle of law, or judicial decision relied on*\].
+
+Date:
+
+Signature:
+
+(solicitor for applicant/counsel for applicant/applicant\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+This application is filed by \[*name of applicant if filing in person, or name of solicitor or counsel representing applicant*\].
+
+Address for service: \[*address*\].
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 24: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605617"></a>
+
+### 25 List of persons served with notice of application for relief from instrument forfeiture order
+
+[Section 142J(4](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601258)), Sentencing Act 2002
+
+*Complete and insert the heading as set out in [form 13](#DLM2605605).*
+
+###### To the Registrar
+
+and
+
+**To** \[*full name*\] (the prosecutor)
+
+Notice of \[*full name*\]'s application for an order for relief from an instrument forfeiture order has been served on the following persons: \[*specify persons, and whether (and, if so, why) served in accordance with [section 142J(3)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601258)*\].
+
+Date:
+
+Signature:
+
+(solicitor for applicant/counsel for applicant/applicant\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 25: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605618"></a>
+
+### 26 Order for relief from instrument forfeiture order
+
+[Sections 142L](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601260) and [142M](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601261), Sentencing Act 2002
+
+*Complete and insert the heading as set out in [form 13](#DLM2605605).*
+
+###### To \[*full name*\] (the applicant)
+
+and
+
+**To** \[*full name*\] (the prosecutor)
+
+and
+
+**To** \[*full name*\] (the offender)
+
+and
+
+**To** the Commissioner
+
+and
+
+**To** the Official Assignee
+
+and
+
+\***To** \[*every other person who has given an address for service, or who is named in the notice given to the court under [section 142B](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601248) of the Sentencing Act 2002, or who is or may be affected by the order, or who the court directs is to be served*\]
+
+|  |
+| --- |
+| \*Omit if it does not apply. |
+
+- (1) The application for an order for relief from an instrument forfeiture order made by \[*full name*\] on \[*date*\] was determined by the Honourable Justice/Judge\* \[*name*\] on \[*date*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) That application was determined, as required by [section 142K](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601259) of the Sentencing Act 2002, following a hearing concerning the instrument forfeiture order or a sentencing hearing held on \[*date(s)*\] at which the following people appeared: \[*List names of counsel or solicitors who represented the respective parties at the hearing and state whether any party appeared in person at the hearing.*\]
+- (3) *For this paragraph select the statement that applies.*
+
+  *Statement A*
+
+  The application was made, in accordance with [section 142L](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601260) of the Sentencing Act 2002, on the ground set out in [section 77(1)(a)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451219) of the Criminal Proceeds (Recovery) Act 2009. The court was satisfied that the applicant established on the balance of probabilities that the applicant has an interest in the following property to which the instrument forfeiture order relates, namely, \[*specify the property and the applicant’s interest, including whether the interest is severable and, if it is not, its value*\], and was not involved in the qualifying instrument forfeiture offence to which the instrument forfeiture order relates. The court therefore made the following order for relief from the instrument forfeiture order:
+
+  - (a) \[*applicant's full name*\]'s interest in the property is as follows: \[*specify the nature, extent, and value of the interest*\]; and
+  - (b) *For this paragraph select the statement that applies.*
+  - *Statement (i)*
+
+    the Crown is directed to transfer that interest to \[*applicant's name*\]:
+
+  - *Statement (ii)*
+
+    there is payable by the Crown to \[*applicant's name*\] \[*an amount equal to the value of the interest declared by the court*\]:
+
+  - *Statement (iii)*
+
+    the interest must not be included in any instrument forfeiture order made in respect of the proceedings that gave rise to this application: \[*specify the property and/or the severable interest in that property that is not to be included in the instrument forfeiture order*\]:
+
+  - *Statement (iv)*
+
+    the court has determined, in accordance with [section 142N](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601262) of the Sentencing Act 2002, not to make an instrument forfeiture order.
+
+- *Statement B*
+
+  The application was made, in accordance with [section 142M](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601261) of the Sentencing Act 2002, on the ground (of undue hardship) set out in [section 77(1)(b)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451219) of the Criminal Proceeds (Recovery) Act 2009. The court was satisfied that, having regard to all the circumstances, undue hardship was reasonably likely to be caused to \[*full name of applicant or of another person (other than the offender)*\] by the operation of an instrument forfeiture order if relief was not granted. The court therefore made the following order(s) granting relief from the instrument forfeiture order:
+
+  - (a) an order that \[*full name*\] is entitled to be paid $\[*amount*\] out of the proceeds of sale of the property:
+  - (b) *Omit this paragraph if it does not apply.*
+
+    \[*specify any additional orders made for the purpose of ensuring the proper application of an amount to be paid to a person under the age of 18 years*\].
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 26: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
+
+<a id="DLM2605619"></a>
+
+### 27 Notice of application for leave to apply out of time for relief from instrument forfeiture order
+
+[Section 142J(2)(c)(iii)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601258), Sentencing Act 2002
+
+*Complete and insert the heading as set out in [form 13](#DLM2605605).*
+
+###### To the Registrar
+
+and
+
+**To** \[*full name*\] (the prosecutor)
+
+and
+
+**To** \[*full name*\] (the offender)
+
+and
+
+**To** the Commissioner
+
+and
+
+**To** the Official Assignee
+
+and
+
+\***To** \[*every other person who has given an address for service, or who is named in the notice given to the court under [section 142B](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601248) of the Sentencing Act 2002, or who is or may be affected by the order, or who the court directs is to be served*\]
+
+|  |
+| --- |
+| \*Omit if it does not apply. |
+
+###### This document notifies you that—
+
+- (1) \[*Full name*\] will on \[*date*\] apply to the court under [section 142J(2)(c)(iii)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2601258) of the Sentencing Act 2002 for leave to apply out of time for relief from an instrument forfeiture order.
+- (2) The grounds on which the application is to be made are: \[*specify*\].
+
+Date:
+
+Signature:
+
+(solicitor for applicant/counsel for applicant/applicant\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+This notice of application is filed by \[*full name of applicant if filing in person, or name of solicitor or counsel representing applicant*\].
+
+Address for service: \[*address*\].
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 27: added, on 1 December 2009, by [regulation 5](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438702) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -756,7 +1768,7 @@ Date of notification in *Gazette*: 20 June 2002.
 
 ### 1 General
 
-This is a reprint of the Sentencing Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 December 2009 as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -796,6 +1808,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Sentencing Amendment Regulations 2009](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544470) (SR 2009/360)
+
+[Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438740) (SR 2009/315)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
