@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2009-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2009
+**Version as at:** 1 December 2009
 
 **Assent:** 4 June 1996
 
@@ -5098,7 +5098,7 @@ Where a document in a foreign language is presented to a Customs officer in rela
 
 <a id="DLM379246"></a>
 
-#### 166A Detention of goods suspected to be tainted property
+#### 166A Detention of goods suspected to be instrument of crime or tainted property
 
 A Customs officer or authorised person may, without warrant, seize and detain goods if—
 
@@ -5108,12 +5108,14 @@ A Customs officer or authorised person may, without warrant, seize and detain go
 - (b) the goods came to his or her attention, or into his or her possession, during a search, inspection, audit, or examination under—
   - (i) this Act; or
   - (ii) [subpart 6](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140932) of Part 2 and [sections 114](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140998) and [115](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353130) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; and
-- (c) he or she has good cause to suspect that the goods are tainted property (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991).
+- (c) he or she has good cause to suspect that the goods are an instrument of crime or tainted property (as those terms are defined in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009).
 
 <details><summary>Amendment history</summary>
 
 - Section 166A: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 166 heading: substituted, on 1 December 2009, by [section 180(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451415) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 166A(b)(ii): substituted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 166(c): substituted, on 1 December 2009, by [section 180(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451415) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
 </details>
 
@@ -5155,13 +5157,14 @@ A Customs officer or authorised person may, without warrant, seize and detain go
 - (b) [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md):
 - (ba) [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
 - (c) [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
-- (d) [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
+- (d) [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
 - (e) [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490).
 
 <details><summary>Amendment history</summary>
 
 - Section 166C: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 166C(4)(ba): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 166C(4)(d): amended, on 1 December 2009, by [section 181](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451416) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
 </details>
 
@@ -5181,14 +5184,16 @@ A Customs officer or authorised person may, without warrant, seize and detain go
 
 (3) However, the Customs need not return the goods as provided in subsection (2), and may continue to detain them until the relevant proceedings or requests (including any resulting applications) are determined if, on or before the expiry of the investigation period,—
 
-- (a) an information is laid in respect of the relevant serious offence (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991); or
+- (a) an information is laid in respect of the relevant qualifying instrument forfeiture offence (as defined in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009); or
 - (b) a foreign country makes a request to the Attorney-General under any of the following sections of the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
-  - (i) [section 55](#DLM378464) (which relates to registration of foreign restraining orders):
-  - (ii) [section 60](#DLM378495) (which relates to the issue in New Zealand of a restraining order).
+  - (i) [section 54](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274473) (relating to a request to enforce a foreign restraining order); and
+  - (ii) [section 60](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274483) (relating to an interim foreign restraining order).
 
 <details><summary>Amendment history</summary>
 
 - Section 166D: inserted, on 2 July 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 166D(3)(a): substituted, on 1 December 2009, by [section 182](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451417) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 166D(3)(b): substituted, on 1 December 2009, by [section 14](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935999) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 </details>
 
@@ -10238,7 +10243,7 @@ Sections 231 to 235 of the principal Act, as in force before the commencement of
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Act as at 17 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Act as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -10253,6 +10258,10 @@ Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35
 Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009 (SR 2009/221): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/221-excise-and-excise-equivalent-duties-motor-spirits-amendment-order-2009.md)
 
 [Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/146-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) (SR 2009/146)
+
+Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9): [section 14](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935999)
+
+Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 180–182](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451415)
 
 Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008 (SR 2008/441)
 
