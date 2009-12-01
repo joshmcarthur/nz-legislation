@@ -9,9 +9,9 @@ assent: "2000-10-14"
 
 # Legal Services Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/42-legal-services-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/42-legal-services-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/42/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/42-legal-services-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/42-legal-services-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/42/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 December 2009
 
 **Assent:** 14 October 2000
 
@@ -33,9 +33,9 @@ This Act is the Legal Services Act 2000.
 
 #### 2 Commencement
 
-(1) This Act (except section [116](#DLM72778)) comes into force on 1 February 2001.
+(1) This Act (except [section 116](#DLM72778)) comes into force on 1 February 2001.
 
-(2) Section [116](#DLM72778) comes into force on the day after the date on which this Act receives the Royal assent.
+(2) [Section 116](#DLM72778) comes into force on the day after the date on which this Act receives the Royal assent.
 
 <a id="DLM71812"></a>
 
@@ -57,121 +57,59 @@ The purpose of this Act is to promote access to justice by—
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Agency** means the Legal Services Agency established by section [91](#DLM72719)
+**Agency** means the Legal Services Agency established by [section 91](#DLM72719)
 
 **aided person**—
 
 - (a) means a person who is or has been granted legal aid under this Act or the former Act; and
-- (b) includes a person whose grant of legal aid has been withdrawn under section [27](#DLM71991) of this Act
-
-<details><summary>Amendment history</summary>
-
-- aided person: this definition was repealed, as from 1 March 2007, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-- aided person: a new definition was inserted, as from 1 March 2007, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-
-</details>
+- (b) includes a person whose grant of legal aid has been withdrawn under [section 27](#DLM71991) of this Act
 
 **approved scheme** means a scheme (other than the legal aid, duty solicitor, or PDLA schemes) that is administered by the Agency and approved by the Minister under a purchase agreement for the provision of particular legal services
 
 **auditor** means a person employed or appointed by the Agency for the purpose of conducting examinations, or audits, or both
 
-**Board** means the Board of the Agency referred to in section [94](#DLM72727)
+**Board** means the Board of the Agency referred to in [section 94](#DLM72727)
 
-**capital**, in relation to a person, means that person's capital as described in Schedule [1](#DLM73106)
-
-<details><summary>Amendment history</summary>
-
-- capital: this definition was inserted, as from 1 March 2007, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-
-</details>
+**capital**, in relation to a person, means that person's capital as described in [Schedule 1](#DLM73106)
 
 **civil proceedings** includes—
 
-- (a) proceedings under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027), the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660), the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), the [Domestic Actions Act 1975](../1975/53-domestic-actions-act-1975.md#DLM434467), the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944), the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), or subparts [5](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403994), [7](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404133), [8](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404150), and [9](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404170) of Part 1 of the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529) and
+- (a) proceedings under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027), the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660), the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), the [Domestic Actions Act 1975](../1975/53-domestic-actions-act-1975.md#DLM434467), the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944), the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), or [subparts 5](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403994), [7](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404133), [8](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404150), and [9](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404170) of Part 1 of the Weathertight Homes Resolution Services Act 2006 and
 - (b) proceedings under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), other than proceedings in respect of an offence; and
-- (c) despite paragraph (b), proceedings under Part [2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) on the ground specified in section [14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of that Act
-
-<details><summary>Amendment history</summary>
-
-- civil proceedings: paragraph (a) of this definition was amended, as from 1 February 2002, by section [64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) Property (Relationships) Amendment Act 2001 (2001 No 5) by substituting the expression “Property (Relationships) Act 1976” for the expression “Matrimonial Property Act 1976”.
-- civil proceedings: paragraph (a) of this definition was amended, as from 27 November 2002, by section [64(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) Weathertight Homes Resolution Services Act 2002 (2002 No 47) by substituting the words “the Domestic Violence Act 1995, or sections 22 to 55 of the Weathertight Homes Resolution Services Act 2002” for the words “or the Domestic Violence Act 1995”.
-- civil proceedings: paragraph (a) of this definition was amended, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90) by substituting the words “Care of Children Act 2004” for the words “Guardianship Act 1968”.
-- civil proceedings: paragraph (a) of this definition was amended, as from 1 April 2007, by section [127(4)(a)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) Weathertight Homes Resolution Services Act 2006 (2006 No 84) by substituting “subparts 5, 7, 8, and 9 of Part 1 of the Weathertight Homes Resolution Services Act 2006” for “sections 22 to 55 of the Weathertight Homes Resolution Services Act 2002”. *See* sections [128 to 160](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404186) of that Act for the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426343) [Weathertight Homes Resolution Services Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426338) (SR 2007/21).
-
-</details>
+- (c) despite paragraph (b), proceedings under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Children, Young Persons, and Their Families Act 1989 on the ground specified in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of that Act
 
 **community legal services** means services provided or funded under this Act other than through a scheme
 
-**contribution**
-
-<details><summary>Amendment history</summary>
-
-- contribution: this definition was repealed, as from 1 March 2007, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-
-</details>
-
 **cost of services** means the sum of the following
 
-- (a) the fees of, or charges attributable to, the lead provider, as approved for payment under section [75](#DLM72294) or prescribed by regulations; and
-- (b) the fees of, or charges attributable to, any other listed provider who acted on the matter, as approved for payment under section [75](#DLM72294) or prescribed by regulations; and
-- (c) the disbursements claimed by the lead provider and any other listed provider who acted on the matter, as approved for payment under section [75](#DLM72294)
-
-<details><summary>Amendment history</summary>
-
-- cost of services: this definition was inserted, as from 1 March 2007, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-
-</details>
+- (a) the fees of, or charges attributable to, the lead provider, as approved for payment under [section 75](#DLM72294) or prescribed by regulations; and
+- (b) the fees of, or charges attributable to, any other listed provider who acted on the matter, as approved for payment under section 75 or prescribed by regulations; and
+- (c) the disbursements claimed by the lead provider and any other listed provider who acted on the matter, as approved for payment under section 75
 
 **criminal proceedings** includes—
 
-- (a) proceedings on an application made under any of sections [54](../2002/9-sentencing-act-2002.md#DLM136028), [68](../2002/9-sentencing-act-2002.md#DLM136064), or [121](../2002/9-sentencing-act-2002.md#DLM136827) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341):
-- (b) proceedings before a District Court Judge under section [88](../1957/87-summary-proceedings-act-1957.md#DLM312264) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742):
-- (c) proceedings for contempt under section [84O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md):
+- (a) proceedings on an application made under any of [sections 54](../2002/9-sentencing-act-2002.md#DLM136028), [68](../2002/9-sentencing-act-2002.md#DLM136064), or [121](../2002/9-sentencing-act-2002.md#DLM136827) of the Sentencing Act 2002:
+- (b) proceedings before a District Court Judge under [section 88](../1957/87-summary-proceedings-act-1957.md#DLM312264) of the Summary Proceedings Act 1957:
+- (c) proceedings for contempt under [section 84O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
 - (d) proceedings before a District Court Judge under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) relating to the surrender to a foreign country of the person to whom the proceedings relate
 
-<details><summary>Amendment history</summary>
+**disposable capital**, in relation to a person, means that person's disposable capital as described in [Schedule 1](#DLM73106)
 
-- criminal proceedings: paragraph (a) of this definition was amended, as from 30 June 2002, by section [187](../2002/9-sentencing-act-2002.md#DLM137268) Sentencing Act 2002 (2002 No 9), by substituting the words “sections 54, 68, or 121 of the Sentencing Act 2002” for the words “sections 28H, 28I, 35, 44, 51, 57, or 64 of the Criminal Justice Act 1985”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
-
-</details>
-
-**disposable capital**, in relation to a person, means that person's disposable capital as described in Schedule [1](#DLM73106)
-
-**disposable income**
-
-<details><summary>Amendment history</summary>
-
-- disposable income: this definition was repealed, as from 1 March 2007, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-
-</details>
-
-**duty solicitor scheme** means the scheme of that name administered by the Agency under section [46](#DLM72234)
+**duty solicitor scheme** means the scheme of that name administered by the Agency under [section 46](#DLM72234)
 
 **former Act** means the Legal Services Act 1991
 
 **grant of legal aid**, and any similar expression, means a grant of legal aid under this Act or the former Act; and includes any amendments to that grant
 
-**income**, in relation to a person, means that person's income as described in Schedule [1](#DLM73106)
+**income**, in relation to a person, means that person's income as described in [Schedule 1](#DLM73106)
 
-<details><summary>Amendment history</summary>
-
-- income: this definition was inserted, as from 1 March 2007, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-
-</details>
-
-**interim repayment** means the amount that an aided person is required to pay to the Agency under section [15(1)](#DLM71958) as a condition of a grant of legal aid
-
-<details><summary>Amendment history</summary>
-
-- interim repayment: this definition was inserted, as from 1 March 2007, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-
-</details>
+**interim repayment** means the amount that an aided person is required to pay to the Agency under [section 15(1)](#DLM71958) as a condition of a grant of legal aid
 
 **lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **lead provider**, in relation to a grant of legal aid, means the listed provider identified in the grant as the lead provider for that matter
 
-**legal aid scheme** means the scheme of that name administered by the Agency under Part [2](#DLM71923)
+**legal aid scheme** means the scheme of that name administered by the Agency under [Part 2](#DLM71923)
 
 **legal service list** means the list of people approved by the Agency to provide legal services under 1 or more schemes
 
@@ -193,29 +131,17 @@ The purpose of this Act is to promote access to justice by—
 
 **maximum grant** means the maximum amount of legal aid granted under a grant of legal aid
 
-**mentally disordered** has the same meaning as it has in section [2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
+**mentally disordered** has the same meaning as it has in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
 **Minister** means the Minister of Justice
 
-**output agreement** has the same meaning as in section [10](../2004/115-crown-entities-act-2004.md#DLM329649) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+**output agreement** has the same meaning as in [section 10](../2004/115-crown-entities-act-2004.md#DLM329649) of the Crown Entities Act 2004
 
-<details><summary>Amendment history</summary>
-
-- output agreement: this definition was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-**PDLA scheme** means the police detention legal assistance scheme administered by the Agency under section [49](#DLM72238)
+**PDLA scheme** means the police detention legal assistance scheme administered by the Agency under [section 49](#DLM72238)
 
 **prescribed manner** means the manner prescribed by the Agency
 
-**prescribed repayment amount** is the amount, based on income and capital, set by regulations made under this Act for the purposes of sections [17(1)](#DLM71963) and [18](#DLM71965)
-
-<details><summary>Amendment history</summary>
-
-- prescribed repayment amount: this definition was inserted, as from 1 March 2007, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-
-</details>
+**prescribed repayment amount** is the amount, based on income and capital, set by regulations made under this Act for the purposes of [sections 17(1)](#DLM71963) and [18](#DLM71965)
 
 **proceeds of proceedings**, in relation to civil proceedings for which legal aid has been granted, means—
 
@@ -224,39 +150,13 @@ The purpose of this Act is to promote access to justice by—
 
 **property** includes real and personal property, any estate or interest in any real or personal property, and any debt, thing in action, and any other right or interest
 
-**proposed care recipient** has the meaning given to it by section [6(4)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225172) of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577)
+**proposed care recipient** has the meaning given to it by [section 6(4)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225172) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
-<details><summary>Amendment history</summary>
+**proposed patient** has the meaning given to it by [section 2A](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262779) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-- proposed care recipient: this definition was inserted, as from 1 March 2007, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+**repayment** means the amount of money that an aided person is required to pay to the Agency under [section 15(2)](#DLM71958) as a condition of a grant of legal aid
 
-</details>
-
-**proposed patient** has the meaning given to it by section [2A](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262779) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
-
-<details><summary>Amendment history</summary>
-
-- proposed patient: this definition was inserted, as from 1 March 2007, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-
-</details>
-
-**purchase agreement**
-
-<details><summary>Amendment history</summary>
-
-- purchase agreement: this definition was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-**repayment** means the amount of money that an aided person is required to pay to the Agency under section [15(2)](#DLM71958) as a condition of a grant of legal aid
-
-<details><summary>Amendment history</summary>
-
-- repayment: this definition was inserted, as from 1 March 2007, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-
-</details>
-
-**Review Panel** means the Legal Aid Review Panel established under section [62](#DLM72266)
+**Review Panel** means the Legal Aid Review Panel established under [section 62](#DLM72266)
 
 **scheme** means any one or more of the following
 
@@ -269,19 +169,7 @@ The purpose of this Act is to promote access to justice by—
 
 **transition date** means 1 February 2001
 
-<details><summary>Amendment history</summary>
-
-- transition date: this definition was amended, as from 4 June 2005, by section [66(1)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351709) Prisoners’ and Victims’ Claims Act 2005 (2005 No 74) by substituting the expression “2001” for the expression “2001.”.
-
-</details>
-
-**victims' claims proceedings** means proceedings of the kind specified in section [7(1)(q)](#DLM71928).
-
-<details><summary>Amendment history</summary>
-
-- victims' claims proceedings: this definition was inserted, as from 4 June 2005, by section [66(2)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351709) Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
-
-</details>
+**victims' claims proceedings** means proceedings of the kind specified in [section 7(1)(q)](#DLM71928).
 
 (2) In this Act, a reference to an application “by” a person, or a grant “to” a person includes a reference to an application made by one person on behalf of another, or a grant made in respect of a person other than the person to whom the grant is made.
 
@@ -291,8 +179,28 @@ The purpose of this Act is to promote access to justice by—
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **aided person**: substituted, on 1 March 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) **capital**: inserted, on 1 March 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) **civil proceedings** paragraph (a): amended, on 1 April 2007, by [section 127(4)(a)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
+- Section 4(1) **civil proceedings** paragraph (a): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 4(1) **civil proceedings** paragraph (a): amended, on 27 November 2002, by [section 64(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) of the Weathertight Homes Resolution Services Act 2002 (2002 No 47).
+- Section 4(1) **civil proceedings** paragraph (a): amended, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 4(1) **contribution**: repealed, on 1 March 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) **cost of services**: inserted, on 1 March 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) **criminal proceedings** paragraph (a): amended, on 30 June 2002, by [section 187](../2002/9-sentencing-act-2002.md#DLM137268) of the Sentencing Act 2002 (2002 No 9).
+- Section 4(1) **disposable income**: repealed, on 1 March 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) **income**: inserted, on 1 March 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) **interim repayment**: inserted, on 1 March 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 - Section 4(1) **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 4(1) **output agreement**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(1) **prescribed repayment amount**: inserted, on 1 March 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) **proposed care recipient**: inserted, on 1 March 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) **proposed patient**: inserted, on 1 March 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 4(1) **purchase agreement**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(1) **repayment**: inserted, on 1 March 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 - Section 4(1) **Special Fund**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 4(1) **transition date**: amended, on 4 June 2005, by [section 66(1)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351709) of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 4(1) **victims' claims proceedings**: inserted, on 4 June 2005, by [section 66(2)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351709) of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
 
 </details>
 
@@ -317,15 +225,15 @@ Legal aid may be granted in respect of the following criminal matters:
 - (a) criminal proceedings in a District Court, a Youth Court, the High Court, the Court of Appeal, or the Supreme Court:
 - (b) appeals to the Judicial Committee of the Privy Council in criminal proceedings, where the Attorney-General certifies that a question of law of exceptional public importance is involved and that the grant of criminal legal aid is desirable in the public interest:
 - (c) proceedings—
-  - (i) before the New Zealand Parole Board under section [27](../2002/10-parole-act-2002.md#DLM138493), section [65](../2002/10-parole-act-2002.md#DLM138890), or section [107](../2002/10-parole-act-2002.md#DLM139395) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) (which relate to postponement orders, recall orders, and orders under section [107](../2002/10-parole-act-2002.md#DLM139395) of that Act respectively):
-  - (ii) in the High Court on an application under section [68](../2002/10-parole-act-2002.md#DLM139303) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) (which relates to appeals against postponement orders, section [107](../2002/10-parole-act-2002.md#DLM139395) orders, and final recall orders).
+  - (i) before the New Zealand Parole Board under [section 27](../2002/10-parole-act-2002.md#DLM138493), [section 65](../2002/10-parole-act-2002.md#DLM138890), or [section 107](../2002/10-parole-act-2002.md#DLM139395) of the Parole Act 2002 (which relate to postponement orders, recall orders, and orders under section 107 of that Act respectively):
+  - (ii) in the High Court on an application under [section 68](../2002/10-parole-act-2002.md#DLM139303) of the Parole Act 2002 (which relates to appeals against postponement orders, section 107 orders, and final recall orders).
 
 1991 No 71 s 4
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “the Court of Appeal, or the Supreme Court” for the words “or the Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
-- Paragraph (c) was substituted, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (2002/177).
+- Section 6(a): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 6(c): substituted, on 30 June 2002, by [section 125](../2002/10-parole-act-2002.md#DLM140118) of the Parole Act 2002 (2002 No 10).
 
 </details>
 
@@ -340,58 +248,58 @@ Legal aid may be granted in respect of the following criminal matters:
 - (c) appeals to the Judicial Committee of the Privy Council in civil proceedings in any case where—
   - (i) the applicant has succeeded in the Court of Appeal and is the respondent in the appeal to the Privy Council, if the grant of aid is approved by the Minister; or
   - (ii) the Attorney-General certifies that a question of law of exceptional public importance is involved and that the grant of aid is desirable in the public interest:
-- (d) proceedings commenced by way of application in a Youth Court under Part [7](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154308) of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or in respect of any review of any determination of, or any order made in, a Youth Court in any such proceedings:
+- (d) proceedings commenced by way of application in a Youth Court under [Part 7](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154308) of the Children, Young Persons, and Their Families Act 1989 or in respect of any review of any determination of, or any order made in, a Youth Court in any such proceedings:
 - (e) in any case where the Agency considers that the case is one that requires legal representation (having regard to the nature of the proceedings and to the applicant's personal interest) and considers that the applicant would suffer substantial hardship if aid were not granted, proceedings in—
   - (i) the Maori Land Court; or
   - (ii) the Maori Appellate Court; or
   - (iii) the Employment Court; or
   - (iv) the Employment Relations Authority; or
-  - (v) any administrative tribunal or judicial authority (not being a tribunal or an authority in respect of any decision from which an appeal lies to any of the bodies referred to in any of paragraphs [(f) to (j)](#DLM71928)):
+  - (v) any administrative tribunal or judicial authority (not being a tribunal or an authority in respect of any decision from which an appeal lies to any of the bodies referred to in any of paragraphs (f) to (j)):
 - (f) proceedings before the Waitangi Tribunal:
 - (g) proceedings before the Social Security Appeal Authority:
 - (h) proceedings before the Tenancy Tribunal:
-- (i) proceedings before a body established under section [63(1)(a)(i)](../1992/76-housing-restructuring-act-1992.md#DLM269869) of the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) to hear appeals under section [62](../1992/76-housing-restructuring-act-1992.md#DLM269867) of that Act:
-- (j) proceedings before the Refugee Status Appeals Authority (whether as established by the government of New Zealand or as continued under section [129N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)) in respect of any claim for refugee status made before 1 April 1999 (being the date on which the [Immigration Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) received the Royal assent), or any other matter relating to refugee status that arose before that date:
-- (k) the processing, under Part [6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), of any claim for refugee status first made on or after 1 April 1999 (including proceedings on any appeal in relation to such a claim), and the processing of any other matter arising under section [129L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or section [129R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) that first arose on or after that date (including proceedings on any appeal in relation to such a matter):
-- (l) any judicial review proceedings (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)) in respect of proceedings or matters to which paragraph [(j)](#DLM71928) or paragraph [(k)](#DLM71928) applies:
-- (m) any application under section [114I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) for a review by the Inspector-General of Intelligence and Security of a decision of the Director of Security to make a security risk certificate:
+- (i) proceedings before a body established under [section 63(1)(a)(i)](../1992/76-housing-restructuring-act-1992.md#DLM269869) of the Housing Restructuring and Tenancy Matters Act 1992 to hear appeals under [section 62](../1992/76-housing-restructuring-act-1992.md#DLM269867) of that Act:
+- (j) proceedings before the Refugee Status Appeals Authority (whether as established by the government of New Zealand or as continued under [section 129N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987) in respect of any claim for refugee status made before 1 April 1999 (being the date on which the [Immigration Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) received the Royal assent), or any other matter relating to refugee status that arose before that date:
+- (k) the processing, under [Part 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, of any claim for refugee status first made on or after 1 April 1999 (including proceedings on any appeal in relation to such a claim), and the processing of any other matter arising under [section 129L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or [section 129R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 that first arose on or after that date (including proceedings on any appeal in relation to such a matter):
+- (l) any judicial review proceedings (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987) in respect of proceedings or matters to which paragraph (j) or paragraph (k) applies:
+- (m) any application under [section 114I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 for a review by the Inspector-General of Intelligence and Security of a decision of the Director of Security to make a security risk certificate:
 - (n) all applications, submissions, and appeals under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or to the Environment Court under any other Act:
 - (o) all applications, submissions, and appeals to any Council or body in any case where an appeal in relation to its decision lies to the Environment Court.
 - (p) proceedings before the tribunal under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529).
-- (q) proceedings before a Tribunal under subpart [2](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351434) of Part 2 of the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820) in respect of 1 or more victims' claims under that subpart.
+- (q) proceedings before a Tribunal under [subpart 2](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351434) of Part 2 of the Prisoners' and Victims' Claims Act 2005 in respect of 1 or more victims' claims under that subpart.
 
-(2) Paragraphs [(n)](#DLM71928) and [(o)](#DLM71928) of subsection (1) do not restrict any other paragraph of that subsection.
+(2) Paragraphs (n) and (o) of subsection (1) do not restrict any other paragraph of that subsection.
 
-(3) Despite subsection [(1)](#DLM71928), but subject to subsection [(4)(e)](#DLM71928), legal aid is not available in proceedings under Part [4](../1980/94-family-proceedings-act-1980.md#DLM40259) of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (which relates to proceedings relating to the status of marriage) unless the Agency is of the opinion—
+(3) Despite subsection (1), but subject to subsection (4)(e), legal aid is not available in proceedings under [Part 4](../1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act 1980 (which relates to proceedings relating to the status of marriage) unless the Agency is of the opinion—
 
 - (a) that the unusual complexity of the case requires that the applicant be legally represented; or
 - (b) that the applicant would suffer substantial hardship if aid were not granted.
 
-(4) Despite subsection [(1)](#DLM71928), legal aid is not available in any of the following proceedings:
+(4) Despite subsection (1), legal aid is not available in any of the following proceedings:
 
 - (a) relator actions:
 - (b) election petitions under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518):
 - (c) petitions for inquiry under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300):
-- (d) proceedings incidental to any proceedings mentioned in any of paragraphs [(a) to (c)](#DLM71928) of this subsection:
-- (e) proceedings under section [37](../1980/94-family-proceedings-act-1980.md#DLM40295) of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (which relates to dissolutions of marriage), or appeals in proceedings under that section:
-- (f) any appeal to the Residence Review Board under section [18C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
-- (g) any appeal to the Removal Review Authority under Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
-- (h) proceedings before a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) (other than a Commission of Inquiry established or appointed by or under another enactment but deemed to be a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130)).
+- (d) proceedings incidental to any proceedings mentioned in any of paragraphs (a) to (c) of this subsection:
+- (e) proceedings under [section 37](../1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 (which relates to dissolutions of marriage), or appeals in proceedings under that section:
+- (f) any appeal to the Residence Review Board under [section 18C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987:
+- (g) any appeal to the Removal Review Authority under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987:
+- (h) proceedings before a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) (other than a Commission of Inquiry established or appointed by or under another enactment but deemed to be a Commission of Inquiry under the Commissions of Inquiry Act 1908).
 
 1991 No 71 s 19
 
 <details><summary>Amendment history</summary>
 
+- Section 7(1)(b):amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 7(1)(i): amended, on 1 July 2006, by [section 5(2)(e)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 7(1)(p): added, on 27 November 2002, by [section 64(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) of the Weathertight Homes Resolution Services Act 2002 (2002 No 47).
+- Section 7(1)(p): amended, on 1 April 2007, by [section 127(4)(b)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
+- Section 7(1)(p): amended, on 1 April 2007, by [section 127(4)(c)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
+- Section 7(1)(q): added, on 4 June 2005, by [section 67](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351712) of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 7(4)(c): amended, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
 - Section 7(4)(f): amended, on 20 September 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/68-legal-services-amendment-act-2007.md) of the Legal Services Amendment Act 2007 (2007 No 68).
-- Subsection (1)(b) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting “, the Court of Appeal, or the Supreme Court” for “or the Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
-- Subsection (1)(i) was amended, as from 1 July 2006, by section [5(2)(e)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting “and Tenancy Matters” after “Restructuring”.
-- Subsection (1)(p) was inserted, as from 27 November 2002, by section [64(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) Weathertight Homes Resolution Services Act 2002 (2002 No 47).
-- Subsection (1)(p) was amended, as from 1 April 2007, by section [127(4)(b)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) Weathertight Homes Resolution Services Act 2006 (2006 No 84) by substituting “the tribunal” for “an adjudicator”. *See* sections [128 to 160](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404186) of that Act for the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426343) [Weathertight Homes Resolution Services Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426338) (SR 2007/21).
-- Subsection (1)(p) was amended, as from 1 April 2007, by section [127(4)(c)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) Weathertight Homes Resolution Services Act 2006 (2006 No 84) by substituting “2006” for “2002”. *See* sections [128 to 160](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404186) of that Act for the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426343) [Weathertight Homes Resolution Services Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426338) (SR 2007/21).
-- Subsection (1)(q) was inserted, as from 4 June 2005, by section [67](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351712) Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
-- Subsection (4)(c) was amended, as from 1 July 2001, by section [151](../2001/35-local-electoral-act-2001.md#DLM95330) Local Electoral Act 2001 (2001 No 35), by substituting “Local Electoral Act 2001” for “Local Elections and Polls Act 1976”. *See* sections [153 to 157](../2001/35-local-electoral-act-2001.md#DLM95332) of that Act as to the transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49290) [Local Electoral Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49285) (SR 2001/144).
-- Subsection (4)(f) was amended, as from 1 March 2007, by section [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5) by substituting “Residence Appeal Board” for “Residence Appeal Authority”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-- Subsection (4)(h) was inserted, as from 1 March 2007, by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 7(4)(f): amended, on 1 March 2007, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 7(4)(h): added, on 1 March 2007, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -399,7 +307,7 @@ Legal aid may be granted in respect of the following criminal matters:
 
 #### 8 When legal aid may be granted: criminal matters
 
-(1) The Agency may grant legal aid to an applicant in respect of proceedings to which section [6](#DLM71925) applies (criminal matters) if—
+(1) The Agency may grant legal aid to an applicant in respect of proceedings to which [section 6](#DLM71925) applies (criminal matters) if—
 
 - (a) the applicant is a natural person charged with or convicted of an offence; and
 - (b) it appears to the Agency that the applicant does not have sufficient means to enable him or her to obtain legal assistance; and
@@ -415,23 +323,23 @@ Legal aid may be granted in respect of the following criminal matters:
 - (d) whether the proceedings involve a substantial question of law; and
 - (e) whether there are complex factual, legal, or evidential matters that require the determination of a court; and
 - (f) whether the applicant is able to understand the proceedings or present his or her own case, whether orally or in writing; and
-- (g) in any proceeding to which section [6(c)](#DLM71925) applies, the consequences for the applicant if legal aid is not granted; and
+- (g) in any proceeding to which [section 6(c)](#DLM71925) applies, the consequences for the applicant if legal aid is not granted; and
 - (h) in respect of an appeal, the grounds of the appeal.
 
 (3) When considering whether or not the interests of justice require that the applicant be granted legal aid, the Agency may have regard to any other circumstances that, in the opinion of the Agency, are relevant.
 
 (4) When determining whether or not an applicant has sufficient means to enable him or her to obtain legal assistance, the Agency must have regard to the applicant's income and disposable capital.
 
-(5) Subsection [(1)(c)(i)](#DLM71938) does not apply in respect of—
+(5) Subsection (1)(c)(i) does not apply in respect of—
 
 - (a) an appeal; or
-- (b) a proceeding to which section [6(c)](#DLM71925) applies.
+- (b) a proceeding to which [section 6(c)](#DLM71925) applies.
 
-(6) Despite subsection [(1)(a)](#DLM71938), the Agency may not grant legal aid to a child or a young person (as those terms are defined in section [2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)) in respect of any proceedings against that child or young person for an offence, if these proceedings are heard in a Youth Court.
+(6) Despite subsection (1)(a), the Agency may not grant legal aid to a child or a young person (as those terms are defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) in respect of any proceedings against that child or young person for an offence, if these proceedings are heard in a Youth Court.
 
 <details><summary>Amendment history</summary>
 
-- Sections 8 and 9 were substituted, as from 1 March 2007, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 8: substituted, on 1 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -439,10 +347,10 @@ Legal aid may be granted in respect of the following criminal matters:
 
 #### 9 When legal aid may be granted: civil matters
 
-(1) The Agency must, subject to this section and sections [10](#DLM71943) and [11](#DLM71948), grant legal aid to an applicant in respect of proceedings to which section [7](#DLM71928) applies (civil proceedings) if the applicant is—
+(1) The Agency must, subject to this section and [sections 10](#DLM71943) and [11](#DLM71948), grant legal aid to an applicant in respect of proceedings to which [section 7](#DLM71928) applies (civil proceedings) if the applicant is—
 
 - (a) a natural person, whether resident in New Zealand or not; or
-- (b) a trustee corporation (as defined in section [2(1)](../1969/52-administration-act-1969.md#DLM392635) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629)) that applies for legal aid in connection with proceedings in which it is concerned in a representative, fiduciary, or official capacity.
+- (b) a trustee corporation (as defined in [section 2(1)](../1969/52-administration-act-1969.md#DLM392635) of the Administration Act 1969) that applies for legal aid in connection with proceedings in which it is concerned in a representative, fiduciary, or official capacity.
 
 (2) The Agency must refuse to grant legal aid to an applicant whose income or disposable capital exceed the relevant thresholds prescribed in regulations made under this Act, unless the Agency is satisfied that there are special circumstances having regard to—
 
@@ -462,9 +370,9 @@ Legal aid may be granted in respect of the following criminal matters:
   - (iii) for any other cause where it appears unreasonable or undesirable that the applicant should receive legal aid in the particular circumstances of the case:
 - (e) in the case of an appeal (whether or not in respect of proceedings in which the applicant has received legal aid), the Agency considers that for any reason the grant of legal aid or further legal aid is not justified.
 
-(5) The Agency may refuse to grant legal aid to an applicant in respect of any original proceeding under an enactment specified in Schedule [4](#DLM73178), if the Agency considers that the grant of legal aid is not justified.
+(5) The Agency may refuse to grant legal aid to an applicant in respect of any original proceeding under an enactment specified in [Schedule 4](#DLM73178), if the Agency considers that the grant of legal aid is not justified.
 
-(6) In determining under subsection [(5)](#DLM71940) whether a grant of legal aid is not justified, the Agency must have regard to—
+(6) In determining under subsection (5) whether a grant of legal aid is not justified, the Agency must have regard to—
 
 - (a) any previous proceedings in the matter to which the application relates; and
 - (b) any personal protection issues such as (without limitation) any orders relating to domestic violence, protection of personal property rights, compulsory treatment, or compulsory care; and
@@ -472,18 +380,29 @@ Legal aid may be granted in respect of the following criminal matters:
 - (d) whether there are any complex factual, legal, or evidential matters that require the determination of a court; and
 - (e) whether it is in the public interest that legal aid be granted.
 
-(7) To avoid doubt, legal aid in respect of civil proceedings is not available to any body of persons, whether corporate or unincorporate, except as provided in subsection [(1)](#DLM71940) and section [42](#DLM72227).
+(7) To avoid doubt, legal aid in respect of civil proceedings is not available to any body of persons, whether corporate or unincorporate, except as provided in subsection (1) and [section 42](#DLM72227).
 
-(8) Subsections [(2)](#DLM71940), [(4)(a)](#DLM71940) and [(b)](#DLM71940) do not apply to applications for legal aid in respect of victims' claims proceedings.
+(8) Subsections (2), (4)(a) and (b) do not apply to applications for legal aid in respect of victims' claims proceedings.
 
-(9) Subsections [(1)](#DLM71940), [(2)](#DLM71940), and [(4)(a)](#DLM71940) do not apply to applications for legal aid under section [42](#DLM72227) in respect of certain proceedings before the Waitangi Tribunal.
+(9) Subsections (1), (2), and (4)(a) do not apply to applications for legal aid under [section 42](#DLM72227) in respect of certain proceedings before the Waitangi Tribunal.
 
-(10) Subsection [(4)(d)(i)](#DLM71940) does not apply to original proceedings under an enactment specified in Schedule [4](#DLM73178).
+(10) Subsection (4)(d)(i) does not apply to original proceedings under an enactment specified in [Schedule 4](#DLM73178).
+
+(11) The Agency may grant legal aid to an applicant in respect of a civil proceeding under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) if the Agency considers that the interests of justice require that the applicant be granted legal aid.
+
+(12) In considering whether or not the interests of justice require that an applicant be granted legal aid under subsection (7), the Agency must have regard to—
+
+- (a) whether there are any serious consequences for the applicant if legal aid is not granted; and
+- (b) whether there are any complex factual, legal, or evidential matters in the proceeding that require the applicant to be legally represented.
+
+(13) Subsections (3) and (4) do not apply to an application for legal aid in respect of a civil proceeding under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4A) was inserted, as from 4 June 2005, by section [68](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351713) Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
-- Sections 8 and 9 were substituted, as from 1 March 2007, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 9: substituted, on 1 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 9(11): added, on 1 December 2009, by [section 209](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451460) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 9(12): added, on 1 December 2009, by [section 209](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451460) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 9(13): added, on 1 December 2009, by [section 209](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451460) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
 </details>
 
@@ -491,18 +410,18 @@ Legal aid may be granted in respect of the following criminal matters:
 
 #### 10 Other situations where legal aid refused or limited: civil matters
 
-(1) Subject to subsection [(2)](#DLM71943), the Agency may not grant legal aid in respect of proceedings involving a decision or matter under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to a person who—
+(1) Subject to subsection (2), the Agency may not grant legal aid in respect of proceedings involving a decision or matter under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to a person who—
 
-- (a) is unlawfully in New Zealand in terms of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
+- (a) is unlawfully in New Zealand in terms of the Immigration Act 1987; or
 - (b) is lawfully in New Zealand only by virtue of being the holder of a temporary permit or a limited purpose permit; or
 - (c) is not in New Zealand and—
   - (i) is not a New Zealand citizen; or
-  - (ii) does not hold a current returning resident's visa under section [14C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
+  - (ii) does not hold a current returning resident's visa under [section 14C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987.
 
-(2) Subsection [(1)](#DLM71943) does not apply in respect of—
+(2) Subsection (1) does not apply in respect of—
 
 - (a) proceedings referred to in that subsection for which a person was granted legal aid before 1 October 1999; or
-- (b) proceedings specified in section [7(1)(j) to (m)](#DLM71928).
+- (b) proceedings specified in [section 7(1)(j) to (m)](#DLM71928).
 
 (3) The Agency must refuse to grant legal aid to an applicant who applies for legal aid in connection with a civil proceeding in which he or she is concerned in a representative, fiduciary, or official capacity, unless it appears to the Agency that,—
 
@@ -522,10 +441,10 @@ Legal aid may be granted in respect of the following criminal matters:
 
 <details><summary>Amendment history</summary>
 
+- Section (1)(b): substituted, on 1 March 2007, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 - Section 10(1)(b): amended, on 20 September 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/68-legal-services-amendment-act-2007.md) of the Legal Services Amendment Act 2007 (2007 No 68).
-- Subsection (1)(b) was substituted, as from 1 March 2007, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-- Subsection (1)(c) was inserted, as from 1 March 2007, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-- Subsection (2) was substituted, as from 22 October 2003, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) Legal Services Amendment Act 2003 (2003 No 81).
+- Section 10(1)(c): added, on 1 March 2007, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 10(2): substituted, on 22 October 2003, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) of the Legal Services Amendment Act 2003 (2003 No 81).
 
 </details>
 
@@ -547,7 +466,7 @@ A person who has any form of indemnification or insurance in respect of the lega
 
 - (a) must be made in the prescribed manner to the Agency; and
 - (b) must include a statement of financial means in a form prescribed by the Agency; and
-- (c) must, subject to subsection [(2)](#DLM71950), be made before the final disposition.
+- (c) must, subject to subsection (2), be made before the final disposition.
 
 (2) An application for a grant of legal aid may be made after the final disposition only if—
 
@@ -560,7 +479,7 @@ A person who has any form of indemnification or insurance in respect of the lega
 
 <details><summary>Amendment history</summary>
 
-- Section 12 was substituted, as from 1 March 2007, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 12: substituted, on 1 March 2007, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -580,14 +499,14 @@ A person who has any form of indemnification or insurance in respect of the lega
 
 (4) An application for civil legal aid in respect of a person who is aged under 16 or is mentally disordered must be accompanied by an undertaking by the person making the application that he or she will pay any repayment required to be paid under the grant.
 
-(5) The Agency may waive any of the requirements or conditions set out in subsections [(2) to (4)](#DLM71953).
+(5) The Agency may waive any of the requirements or conditions set out in subsections (2) to (4).
 
 1991 No 71 ss 64-66, 68
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 1 March 2007, by section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5) by substituting “repayment” for “contribution”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-- Subsection (4) was amended, as from 1 March 2007, by section [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5) by substituting “repayment” for “contribution”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 13(1)(a): amended, on 1 March 2007, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 13(4): amended, on 1 March 2007, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -604,17 +523,17 @@ A person who has any form of indemnification or insurance in respect of the lega
 
 (2) When granting legal aid (other than on an interim basis), the Agency—
 
-- (a) must specify the conditions, as described in section [15](#DLM71958), attaching to the grant; and
+- (a) must specify the conditions, as described in [section 15](#DLM71958), attaching to the grant; and
 - (b) must identify the lead provider; and
 - (c) may specify a maximum grant.
 
-(3) This section does not apply to applications under section [42](#DLM72227) for legal aid in respect of certain proceedings before the Waitangi Tribunal.
+(3) This section does not apply to applications under [section 42](#DLM72227) for legal aid in respect of certain proceedings before the Waitangi Tribunal.
 
 1991 No 71 ss 7, 11(2), 17, 25, 33
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(b) was amended, as from 1 March 2007, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5) by omitting “and any other listed provider who may provide services under the grant”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 14(2)(b): amended, on 1 March 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -622,45 +541,44 @@ A person who has any form of indemnification or insurance in respect of the lega
 
 #### 15 Conditions on grant of legal aid
 
-(1) A grant of legal aid may be subject to a condition that the aided person must pay to the Agency an interim repayment of a specified amount calculated in accordance with section [17](#DLM71963).
+(1) A grant of legal aid may be subject to a condition that the aided person must pay to the Agency an interim repayment of a specified amount calculated in accordance with [section 17](#DLM71963).
 
-(2) Every grant of legal aid is subject to the condition that the aided person must pay to the Agency a repayment calculated in accordance with section [18](#DLM71965).
+(2) Every grant of legal aid is subject to the condition that the aided person must pay to the Agency a repayment calculated in accordance with [section 18](#DLM71965).
 
 (3) A grant of legal aid may be subject to a condition that the aided person must authorise a charge to be registered in favour of the Agency over specified property of the aided person as security for the interim repayment, repayment, or both.
 
-(4) The Agency may lodge a caveat under section [137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) on property over which a charge could be registered in favour of the Agency, regardless of whether the aided person has complied with any condition imposed under subsection [(3)](#DLM71958).
+(4) The Agency may lodge a caveat under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 on property over which a charge could be registered in favour of the Agency, regardless of whether the aided person has complied with any condition imposed under subsection (3).
 
-(5) Subsection [(1)](#DLM71958), the provisions of subsection [(3)](#DLM71958) relating to a charge as security for payment of an interim repayment required by a condition referred to in subsection [(1)](#DLM71958), and subsection [(4)](#DLM71958)—
+(5) Subsection (1), the provisions of subsection (3) relating to a charge as security for payment of an interim repayment required by a condition referred to in subsection (1), and subsection (4)—
 
-- (a) do not apply to the maximum grant under section [20(4)](#DLM71968) of legal aid in respect of victims' claims proceedings; but
-- (b) apply to an amendment under section [24(4)](#DLM71981) of the maximum grant under section [20(4)](#DLM71968) of legal aid in respect of proceedings of that kind.
+- (a) do not apply to the maximum grant under [section 20(4)](#DLM71968) of legal aid in respect of victims' claims proceedings; but
+- (b) apply to an amendment under [section 24(4)](#DLM71981) of the maximum grant under [section 20(4)](#DLM71968) of legal aid in respect of proceedings of that kind.
 
 (6) This section does not apply to—
 
-- (a) applications for legal aid under section [42](#DLM72227) in respect of certain proceedings before the Waitangi Tribunal; or
+- (a) applications for legal aid under [section 42](#DLM72227) in respect of certain proceedings before the Waitangi Tribunal; or
 - (b) applications for legal aid by the proposed patient in proceedings under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
 - (c) applications for legal aid by the proposed care recipient in proceedings under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3A) was inserted, as from 4 June 2005, by section [69](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351714) Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
-- Section 15 was substituted, as from 1 March 2007, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 15: substituted, on 1 March 2007, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
 <a id="DLM71961"></a>
 
-#### 16 Special provisions about conditions on grants to persons involved in proceedings under [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+#### 16 Special provisions about conditions on grants to persons involved in proceedings under Domestic Violence Act 1995
 
-(1) In this section, **person A** means a person who is a party to proceedings (which includes appeals) that in any way relate to, or arise out of, an application by or on behalf of, or a grant in favour of, the person for a protection order under Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), or an order relating to property under Part [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
+(1) In this section, **person A** means a person who is a party to proceedings (which includes appeals) that in any way relate to, or arise out of, an application by or on behalf of, or a grant in favour of, the person for a protection order under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), or an order relating to property under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), of the Domestic Violence Act 1995.
 
-(2) A grant of legal aid made to person A is not subject, and may not be made subject, to any of the conditions referred to in subsections [(1)](#DLM71958), [(2)](#DLM71958), or [(3)](#DLM71958) of section 15, unless subsection [(3)](#DLM71961) or subsection [(4)](#DLM71961) of this section applies.
+(2) A grant of legal aid made to person A is not subject, and may not be made subject, to any of the conditions referred to in subsections (1), (2), or (3) of [section 15](#DLM71958), unless subsection (3) or subsection (4) of this section applies.
 
-(3) The Agency may impose any of the conditions in subsections [(1)](#DLM71958), [(2)](#DLM71958), or [(3)](#DLM71958) of section 15 on a grant of legal aid made to person A if the Agency considers there are exceptional circumstances that justify the imposition of 1 or more of those conditions.
+(3) The Agency may impose any of the conditions in subsections (1), (2), or (3) of [section 15](#DLM71958) on a grant of legal aid made to person A if the Agency considers there are exceptional circumstances that justify the imposition of 1 or more of those conditions.
 
 (4) If a grant of legal aid to person A is in respect of proceedings that involve matters in addition to proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), then the Agency may impose conditions on the part of the grant that relates to those additional matters.
 
-(5) If the Agency proposes to impose conditions under subsection [(4)](#DLM71961), it must—
+(5) If the Agency proposes to impose conditions under subsection (4), it must—
 
 - (a) consider any representations by person A concerning the proportion of the grant that should not be subject to conditions; and
 - (b) determine what proportion of the grant is subject to conditions, and what those conditions are; and
@@ -678,7 +596,7 @@ A person who has any form of indemnification or insurance in respect of the lega
 
 <details><summary>Amendment history</summary>
 
-- Sections 17 and 18 were substituted, as from 1 March 2007, by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 17: substituted, on 1 March 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -686,12 +604,12 @@ A person who has any form of indemnification or insurance in respect of the lega
 
 #### 18 Amount of repayment payable
 
-(1) This section sets out the repayment payable by an aided person under section [15(2)](#DLM71958).
+(1) This section sets out the repayment payable by an aided person under [section 15(2)](#DLM71958).
 
 (2) The repayment payable if the proceeds of proceedings are less than the cost of services is determined by—
 
 - (a) adding the proceeds of proceedings and the prescribed repayment amount; and
-- (b) subtracting from the amount obtained under paragraph [(a)](#DLM71965)—
+- (b) subtracting from the amount obtained under paragraph (a)—
   - (i) the amount (if any) by which it exceeds the cost of services; and
   - (ii) any interim repayment paid by the aided person; and
   - (iii) any deductions allowed by the Agency in accordance with this Act or any regulations made under this Act.
@@ -706,15 +624,15 @@ A person who has any form of indemnification or insurance in respect of the lega
 - (a) the cost of services minus—
   - (i) any interim repayment paid by the aided person; and
   - (ii) any deductions allowed by the Agency in accordance with this Act or any regulations made under this Act:
-- (b) the prescribed repayment amount minus the amounts referred to in paragraph [(a)(i)](#DLM71965) and [(ii)](#DLM71965).
+- (b) the prescribed repayment amount minus the amounts referred to in paragraph (a)(i) and (ii).
 
-(5) The prescribed repayment amount referred to in subsection [(2)(a)](#DLM71965) is zero in respect of victims' claims proceedings.
+(5) The prescribed repayment amount referred to in subsection (2)(a) is zero in respect of victims' claims proceedings.
 
-(6) Subsection [(4)](#DLM71965) does not apply to victims' claims proceedings.
+(6) Subsection (4) does not apply to victims' claims proceedings.
 
 <details><summary>Amendment history</summary>
 
-- Sections 17 and 18 were substituted, as from 1 March 2007, by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 18: substituted, on 1 March 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -736,13 +654,13 @@ If more than 1 listed provider provides services under a grant of legal aid, any
 
 (3) When determining a maximum grant, the Agency may take into account any delay on the part of the applicant in applying for legal aid and the reason for the delay.
 
-(4) However, every grant of legal aid in respect of victims' claims proceedings (as defined in section [4(1)](#DLM71814)) must specify a maximum grant of the amount prescribed for the purposes of this subsection by regulations made under this Act.
+(4) However, every grant of legal aid in respect of victims' claims proceedings (as defined in [section 4(1)](#DLM71814)) must specify a maximum grant of the amount prescribed for the purposes of this subsection by regulations made under this Act.
 
 1991 No 71 ss 11, 22(3), 35
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was inserted, as from 4 June 2005, by section [70](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351715) Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 20(4): added, on 4 June 2005, by [section 70](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351715) of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
 
 </details>
 
@@ -776,11 +694,11 @@ SR 1991/293 reg 34
 
 (3) A person who is no longer an aided person, but who becomes aware that he or she, while an aided person, received an increase in his or her income or disposable capital that could have affected his or her eligibility for legal aid, must notify the Agency of that fact as soon as practicable.
 
-(4) For the purposes of subsection [(1)](#DLM71972), an aided person is deemed to have waived any legal professional privilege that might otherwise prevent a person acting for the aided person from complying with subsection [(1)](#DLM71972).
+(4) For the purposes of subsection (1), an aided person is deemed to have waived any legal professional privilege that might otherwise prevent a person acting for the aided person from complying with subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 22 was substituted, as from 1 March 2007, by section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 22: substituted, on 1 March 2007, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -793,25 +711,25 @@ SR 1991/293 reg 34
 - (a) when the grant is first made; and
 - (b) whenever the aided person asks for such a notice; and
 - (c) whenever any material change is made to the conditions; and
-- (d) when the repayment payable (as determined under section [18](#DLM71965)) is settled by the Agency; and
+- (d) when the repayment payable (as determined under [section 18](#DLM71965)) is settled by the Agency; and
 - (e) when an amendment is made to the maximum grant of legal aid.
 
-(2) Every notice under subsection [(1)](#DLM71974) must include—
+(2) Every notice under subsection (1) must include—
 
 - (a) a statement of any amounts currently owing by the aided person, whether as an interim repayment or a repayment; and
 - (b) details of any charges held, or to be taken, by the Agency over property of the aided person; and
 - (c) advice to the person about how to seek—
-  - (i) a reconsideration of the Agency's decision, under section [29](#DLM71996); and
-  - (ii) an examination of the cost of services, under section [38](#DLM72216); and
-  - (iii) a review of the Agency's decision, under section [54](#DLM72247).
+  - (i) a reconsideration of the Agency's decision, under [section 29](#DLM71996); and
+  - (ii) an examination of the cost of services, under [section 38](#DLM72216); and
+  - (iii) a review of the Agency's decision, under [section 54](#DLM72247).
 
 1991 No 71 s 81
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(d) was substituted, as from 1 March 2007, by section [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-- Subsection (1)(e) was inserted, as from 1 March 2007, by section [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-- Subsection (2)(a) was substituted, as from 1 March 2007, by section [14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 23(1)(d): substituted, on 1 March 2007, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 23(1)(e): added, on 1 March 2007, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 23(2)(a): substituted, on 1 March 2007, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -825,14 +743,14 @@ SR 1991/293 reg 34
 - (b) part of a court process or proceeding; or
 - (c) part of a dispute resolution process under any enactment.
 
-(2) The Agency may fund legal services related to private mediation in respect of any matter for which legal aid may be granted under section [7](#DLM71928) if the Agency is satisfied that—
+(2) The Agency may fund legal services related to private mediation in respect of any matter for which legal aid may be granted under [section 7](#DLM71928) if the Agency is satisfied that—
 
 - (a) the matter is suitable for private mediation; and
 - (b) there is a reasonable likelihood that private mediation will resolve the dispute or part of the dispute.
 
 <details><summary>Amendment history</summary>
 
-- Section 23A was inserted, as from 1 March 2007, by section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 23A: inserted, on 1 March 2007, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -844,7 +762,7 @@ SR 1991/293 reg 34
 
 - (a) must be made by either the aided person or the listed provider; and
 - (b) must be made in the prescribed manner to the Agency; and
-- (c) must, subject to subsection [(2)](#DLM71981), be made before the final disposition.
+- (c) must, subject to subsection (2), be made before the final disposition.
 
 (2) An application for an amendment to a grant of legal aid may be made after the final disposition only if—
 
@@ -855,9 +773,9 @@ SR 1991/293 reg 34
 
 (3) Following an application for amendment to a grant of legal aid, the Agency may confirm the grant or amend it in any manner consistent with this Act and any regulations made under it.
 
-(4) However, the Agency may, on an application under this section, amend the maximum grant under section [20(4)](#DLM71968) of legal aid in respect of victims' claims proceedings only if satisfied that the aided person would, if section [9(2)](#DLM71940) applied to his or her application for legal aid in respect of those proceedings, be granted legal aid.
+(4) However, the Agency may, on an application under this section, amend the maximum grant under [section 20(4)](#DLM71968) of legal aid in respect of victims' claims proceedings only if satisfied that the aided person would, if [section 9(2)](#DLM71940) applied to his or her application for legal aid in respect of those proceedings, be granted legal aid.
 
-(5) The Agency may, in either or both of the following circumstances, refuse to amend under subsection [(4)](#DLM71981) the maximum grant under section [20(4)](#DLM71968) of legal aid in respect of victims' claims proceedings:
+(5) The Agency may, in either or both of the following circumstances, refuse to amend under subsection (4) the maximum grant under [section 20(4)](#DLM71968) of legal aid in respect of victims' claims proceedings:
 
 - (a) the Agency is unable to obtain full information concerning the applicant's financial affairs, because of the default or failure to the applicant:
 - (b) if, in the opinion of the Agency, the prescribed repayment amount will exceed the likely cost of the proceedings.
@@ -866,8 +784,7 @@ SR 1991/293 reg 34
 
 <details><summary>Amendment history</summary>
 
-- Subsections (3) and (4) were inserted, as from 4 June 2005, by section [71](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351716) Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
-- Section 24 was substituted, as from 1 March 2007, by section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 24: substituted, on 1 March 2007, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -881,11 +798,11 @@ In relation to a criminal matter, the Agency may at any time—
   - (i) the Agency is satisfied that the aided person has sufficient means to enable the person to obtain legal assistance and representation; or
   - (ii) the Agency considers that the interests of justice no longer require that legal aid be given to the person; or
   - (iii) the aided person requests it; or
-- (b) amend the conditions on a grant of legal aid (other than the condition referred to in section [15(2)](#DLM71958)) if the Agency considers that the conditions of the grant of legal aid are no longer appropriate.
+- (b) amend the conditions on a grant of legal aid (other than the condition referred to in [section 15(2)](#DLM71958)) if the Agency considers that the conditions of the grant of legal aid are no longer appropriate.
 
 <details><summary>Amendment history</summary>
 
-- Section 25 was substituted, as from 1 March 2007, by section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 25: substituted, on 1 March 2007, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -899,11 +816,11 @@ In relation to a criminal matter, the Agency may at any time—
   - (i) more than 21 days in arrears; or
   - (ii) unpaid by any date to which the Agency has extended the time for paying the interim repayment:
 - (b) the grant of legal aid is subject to a condition that the aided person authorises a charge to be registered over specified property, and the aided person has not so authorised the charge within 15 working days of the date on which the Agency asked the person to do so:
-- (c) the Agency becomes aware that the aided person was not entitled to legal aid because subsection [(1)](#DLM71943) of section 10 applies, and subsection [(2)](#DLM71943) of that section does not.
+- (c) the Agency becomes aware that the aided person was not entitled to legal aid because subsection (1) of [section 10](#DLM71943) applies, and subsection (2) of that section does not.
 
 (2) In relation to a civil matter, the Agency may at any time withdraw legal aid from, or amend a grant of legal aid to, an aided person in any of the following circumstances:
 
-- (a) the aided person is no longer a person who would be entitled to that grant of legal aid, by virtue of any of the provisions of sections [9](#DLM71940), [10](#DLM71943), or [11](#DLM71948):
+- (a) the aided person is no longer a person who would be entitled to that grant of legal aid, by virtue of any of the provisions of [sections 9](#DLM71940), [10](#DLM71943), or [11](#DLM71948):
 - (b) the Agency is satisfied that the proceedings in respect of which legal aid was granted have been disposed of:
 - (c) the Agency is satisfied that the aided person has required the proceedings to be conducted unreasonably so as to incur an unjustifiable expense to the Agency, or has required unreasonably that the proceedings be continued:
 - (d) the Agency considers that the aided person no longer has reasonable grounds for taking, defending, or being a party to the proceedings, or that it is unreasonable or undesirable in the particular circumstances for the person to continue to receive legal aid:
@@ -912,15 +829,15 @@ In relation to a criminal matter, the Agency may at any time—
   - (ii) intentionally contravened or failed to comply in any respect with this Act or with regulations made under this Act:
 - (f) the aided person requests that the grant of legal aid be withdrawn.
 
-(3) In relation to a civil matter, the Agency may at any time amend the conditions on a grant of legal aid (other than the condition referred to in section [15(2)](#DLM71958)) if the Agency considers that the conditions of the grant of legal aid are no longer appropriate.
+(3) In relation to a civil matter, the Agency may at any time amend the conditions on a grant of legal aid (other than the condition referred to in [section 15(2)](#DLM71958)) if the Agency considers that the conditions of the grant of legal aid are no longer appropriate.
 
 1991 No 71 s 53
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was substituted, as from 1 March 2007, by section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-- Subsection (2) was amended, as from 1 March 2007, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5) by inserting “at any time” after “In relation to a civil matter, the Agency may”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-- Subsection (3) was inserted, as from 1 March 2007, by section [18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 26(1)(a): substituted, on 1 March 2007, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 26(2): amended, on 1 March 2007, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 26(3): added, on 1 March 2007, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -928,7 +845,7 @@ In relation to a criminal matter, the Agency may at any time—
 
 #### 27 Withdrawal of grant
 
-(1) This section applies when the Agency proposes (other than with the agreement, or at the request, of the aided person) to withdraw a grant of legal aid, under section [25](#DLM71985) or section [26](#DLM71987), in such a way that the aided person is likely to be detrimentally affected.
+(1) This section applies when the Agency proposes (other than with the agreement, or at the request, of the aided person) to withdraw a grant of legal aid, under [section 25](#DLM71985) or [section 26](#DLM71987), in such a way that the aided person is likely to be detrimentally affected.
 
 (2) A grant of legal aid must not be withdrawn until—
 
@@ -940,11 +857,11 @@ In relation to a criminal matter, the Agency may at any time—
 
 - (a) the date on which the withdrawal takes effect, which must be a date on or after the date on which the Agency reasonably believes the aided person will receive the notice; and
 - (b) the reasons for the withdrawal; and
-- (c) the aided person's rights to seek a reconsideration under section [29](#DLM71996) and a review under section [54](#DLM72247).
+- (c) the aided person's rights to seek a reconsideration under [section 29](#DLM71996) and a review under [section 54](#DLM72247).
 
 <details><summary>Amendment history</summary>
 
-- Section 27 was substituted, as from 1 March 2007, by section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 27: substituted, on 1 March 2007, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -963,7 +880,7 @@ In relation to a criminal matter, the Agency may at any time—
 - (a) beginning on or after the date on which the person first received the increase to the person's income or disposable capital that has affected entitlement to legal aid; and
 - (b) the date of withdrawal of legal aid.
 
-(3) Any amount recoverable by the Agency under subsection [(2)](#DLM71993) is to be treated for all purposes as if it were a repayment payable by the aided person to the Agency.
+(3) Any amount recoverable by the Agency under subsection (2) is to be treated for all purposes as if it were a repayment payable by the aided person to the Agency.
 
 (4) If legal aid is withdrawn from a person who was receiving aid from a listed provider, the listed provider has the right to recover from the aided person the difference between the amount paid or payable by the Agency under this Act and the full amount of that provider's fees and disbursements.
 
@@ -973,7 +890,8 @@ In relation to a criminal matter, the Agency may at any time—
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (3) were substituted, as from 1 March 2007, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 28(2): substituted, on 1 March 2007, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 28(3): substituted, on 1 March 2007, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1000,12 +918,12 @@ In relation to a criminal matter, the Agency may at any time—
 At any time, the total amount payable to the Agency by an aided person under the conditions of a grant is—
 
 - (a) the amount of interim repayments outstanding (if any); and
-- (b) if the proceedings have concluded, the amount of repayment payable (if any), determined in accordance with section [18](#DLM71965).
+- (b) if the proceedings have concluded, the amount of repayment payable (if any), determined in accordance with [section 18](#DLM71965).
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended, as from 1 March 2007, by section [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5) by substituting “interim repayments” for “contributions”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-- Paragraph (b) was amended, as from 1 March 2007, by section [21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5) by substituting “18” for “18(1)”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 30(a): amended, on 1 March 2007, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 30(b): amended, on 1 March 2007, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1015,20 +933,20 @@ At any time, the total amount payable to the Agency by an aided person under the
 
 (1) An amount payable to the Agency as a condition of a grant of legal aid (whether as an interim repayment or a repayment) is a debt due to the Agency, and may be recovered in any court or tribunal of competent jurisdiction.
 
-(2) Interest that is payable under section [35A](#DLM72210) is a debt due to the Agency, and may be recovered in any court or tribunal of competent jurisdiction.
+(2) Interest that is payable under [section 35A](#DLM72210) is a debt due to the Agency, and may be recovered in any court or tribunal of competent jurisdiction.
 
 (3) The Agency may, by agreement with the aided person, make whatever arrangements (including any adjustments to those arrangements) it considers appropriate for the payment by the aided person of any amount payable under a grant of legal aid, or any other debt payable to the Agency by the aided person.
 
-(4) In making any arrangements under subsection [(3)](#DLM72201), the Agency must have regard to the following principles:
+(4) In making any arrangements under subsection (3), the Agency must have regard to the following principles:
 
 - (a) any debt that is to be paid from the aided person's income should be paid by the aided person within 5 years from when the debt arises:
 - (b) any debt that is to be paid from the aided person's income and capital should be paid by the aided person within 7 years from when the debt arises.
 
-(5) Despite subsection [(4)](#DLM72201), the Agency may, after having regard to the principles in that subsection, make whatever arrangements it considers appropriate in the circumstances.
+(5) Despite subsection (4), the Agency may, after having regard to the principles in that subsection, make whatever arrangements it considers appropriate in the circumstances.
 
 <details><summary>Amendment history</summary>
 
-- Section 31 was substituted, as from 1 March 2007, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 31: substituted, on 1 March 2007, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1041,7 +959,7 @@ At any time, the total amount payable to the Agency by an aided person under the
 - (a) adjust the rate of payment of a debt by an aided person; or
 - (b) require an aided person to commence or recommence payment of a debt.
 
-(2) The Agency must not make a decision under subsection [(1)(a)](#DLM72203) or [(b)](#DLM72203) unless—
+(2) The Agency must not make a decision under subsection (1)(a) or (b) unless—
 
 - (a) the Agency considers, in light of new information, that the decision is justified; and
 - (b) reasonable efforts to reach agreement with the aided person have failed.
@@ -1063,12 +981,12 @@ At any time, the total amount payable to the Agency by an aided person under the
 (5) If the Agency decides to adjust the rate of payment of a debt or require an aided person to commence or recommence payment of a debt, the Agency must notify the aided person in writing of—
 
 - (a) its decision; and
-- (b) the aided person's right to seek a reconsideration under section [29](#DLM71996) or a review under section [54](#DLM72247); and
+- (b) the aided person's right to seek a reconsideration under [section 29](#DLM71996) or a review under [section 54](#DLM72247); and
 - (c) the date on which the decision takes place (which must be no earlier than the day after the date that the Agency reasonably believes the aided person will receive notice under this subsection).
 
 <details><summary>Amendment history</summary>
 
-- Section 31A was inserted, as from 1 March 2007, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 31A: inserted, on 1 March 2007, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1081,7 +999,7 @@ At any time, the total amount payable to the Agency by an aided person under the
 - (a) *\[Repealed\]*
 - (b) the repayment payable under the grant.
 
-(2) Subsection [(1)](#DLM72205) operates to create a charge even if the grant of legal aid in respect of the relevant proceedings has been withdrawn.
+(2) Subsection (1) operates to create a charge even if the grant of legal aid in respect of the relevant proceedings has been withdrawn.
 
 (3) A charge created by this section on any damages or costs does not prevent a court from allowing them to be set off against other damages or costs in a case where a solicitor's lien for costs would not prevent it.
 
@@ -1090,13 +1008,13 @@ At any time, the total amount payable to the Agency by an aided person under the
 - (a) in the case of land, against that land in accordance with the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md); or
 - (b) in the case of any other property, against that property in accordance with the Chattels Transfer Act 1924, the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), or the Motor Vehicle Securities Act 1989, as appropriate.
 
-(5) Subsection [(1)](#DLM72205) does not apply to property returned, transferred, or granted to an aided person as a result of proceedings before the Waitangi Tribunal.
+(5) Subsection (1) does not apply to property returned, transferred, or granted to an aided person as a result of proceedings before the Waitangi Tribunal.
 
 1991 No 71 ss 40, 41, 42, 59
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was repealed, as from 1 March 2007, by section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 32(1)(a): repealed, on 1 March 2007, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1104,16 +1022,16 @@ At any time, the total amount payable to the Agency by an aided person under the
 
 #### 33 Agency may exempt property from charge
 
-(1) The Agency may, on application by an aided person, exempt any property that is part of the proceeds of proceedings from being subject to a charge under section [32](#DLM72205).
+(1) The Agency may, on application by an aided person, exempt any property that is part of the proceeds of proceedings from being subject to a charge under [section 32](#DLM72205).
 
-(2) The Agency may exercise its power under subsection [(1)](#DLM72207) if it considers that, having regard to the value or nature of the property and all other relevant circumstances, it would be just and equitable to do so.
+(2) The Agency may exercise its power under subsection (1) if it considers that, having regard to the value or nature of the property and all other relevant circumstances, it would be just and equitable to do so.
 
 (3) Any application for exemption must be made within 20 working days (or such longer time as the Agency, on application, allows) of the date of the judgment or out-of-court settlement giving rise to the proceeds of proceedings.
 
 (4) On receipt of an application for exemption, the Agency must—
 
 - (a) decide whether to exempt the whole or any part of the property specified in the application, or any other property; and
-- (b) advise the aided person of the decision, and of the aided person's right to apply for a reconsideration under section [29](#DLM71996) and a review under section [54](#DLM72247).
+- (b) advise the aided person of the decision, and of the aided person's right to apply for a reconsideration under [section 29](#DLM71996) and a review under [section 54](#DLM72247).
 
 1991 No 71 s 45
 
@@ -1123,7 +1041,7 @@ At any time, the total amount payable to the Agency by an aided person under the
 
 (1) If any property of an aided person is subject to a charge, the Agency may, if it considers that it would be unjust or unreasonable to require immediate payment of the amount charged, enter into an agreement with the aided person for the release of all or part of the property from all or part of the charge.
 
-(2) An agreement under subsection [(1)](#DLM72208) may provide for all or part of the charge to attach to any other property of the aided person, and may be subject to conditions.
+(2) An agreement under subsection (1) may provide for all or part of the charge to attach to any other property of the aided person, and may be subject to conditions.
 
 (3) An agreement under this section has the effect of—
 
@@ -1138,10 +1056,10 @@ At any time, the total amount payable to the Agency by an aided person under the
 
 (1) In order to recover a debt due under a grant of legal aid, the Agency may enforce, in any manner that would be available if the charge had been given between the parties, a charge—
 
-- (a) registered in compliance with a condition of the grant imposed under section [15(3)](#DLM71958); or
-- (b) arising by operation of section [32](#DLM72205), whether it is registered or not.
+- (a) registered in compliance with a condition of the grant imposed under [section 15(3)](#DLM71958); or
+- (b) arising by operation of [section 32](#DLM72205), whether it is registered or not.
 
-(2) A transfer or act done with the intention, or having the effect, of defeating a charge referred to in subsection [(1)](#DLM72209) is void as against the Agency, except where the transfer or act is to or in favour of a purchaser in good faith for value who, at the time of the transfer or act, had no notice of the charge.
+(2) A transfer or act done with the intention, or having the effect, of defeating a charge referred to in subsection (1) is void as against the Agency, except where the transfer or act is to or in favour of a purchaser in good faith for value who, at the time of the transfer or act, had no notice of the charge.
 
 1991 No 71 s 43
 
@@ -1151,11 +1069,11 @@ At any time, the total amount payable to the Agency by an aided person under the
 
 (1) The Agency may require an aided person who defaults on the payment of a debt due to the Agency to pay interest on the entire unpaid debt in respect of the period during which the aided person is in default.
 
-(2) Any interest charged by the Agency under subsection [(1)](#DLM72210) must be at the rate specified in regulations made under this Act.
+(2) Any interest charged by the Agency under subsection (1) must be at the rate specified in regulations made under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 35A was inserted, as from 1 March 2007, by section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 35A: inserted, on 1 March 2007, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1187,7 +1105,7 @@ At any time, the total amount payable to the Agency by an aided person under the
 
 (5) The write-off of a debt does not affect the Agency's obligation to pay any person who provided legal services under the relevant grant of legal aid.
 
-(6) In subsection [(1)](#DLM72213), **serious hardship** means significant financial difficulties that arise because of—
+(6) In subsection (1), **serious hardship** means significant financial difficulties that arise because of—
 
 - (a) the aided person's inability to meet minimum living expenses according to normal community standards; or
 - (b) the cost of medical treatment of an illness or injury of the aided person or the aided person's dependant; or
@@ -1195,7 +1113,7 @@ At any time, the total amount payable to the Agency by an aided person under the
 
 <details><summary>Amendment history</summary>
 
-- Section 37 was substituted, as from 1 March 2007, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 37: substituted, on 1 March 2007, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1208,13 +1126,13 @@ At any time, the total amount payable to the Agency by an aided person under the
 - (a) has claimed in respect of more time than was actually spent providing services under the grant; or
 - (b) has claimed for disbursements that were not in fact used in providing those services.
 
-(2) The aided person may make a request under subsection [(1)](#DLM72216) at any time before the 20th day (or such longer time as the Agency, on application, allows) after the person has received notice of the cost of services.
+(2) The aided person may make a request under subsection (1) at any time before the 20th day (or such longer time as the Agency, on application, allows) after the person has received notice of the cost of services.
 
 1991 No 71 s 82
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 March 2007, by section [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5) by omitting “(as defined in section 18(2))”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 38(1): amended, on 1 March 2007, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1231,7 +1149,7 @@ The Agency must refund any amount paid by an aided person to the Agency that is�
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was amended, as from 1 March 2007, by section [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5) by omitting “as defined in section 18(2)”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 39(b): amended, on 1 March 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1245,7 +1163,7 @@ The Agency must refund any amount paid by an aided person to the Agency that is�
 
 (2) No order for costs may be made against an aided person in a civil proceeding unless the court is satisfied that there are exceptional circumstances.
 
-(3) In determining whether there are exceptional circumstances under subsection [(2)](#DLM72221), the court may take account of, but is not limited to, the following conduct by the aided person:
+(3) In determining whether there are exceptional circumstances under subsection (2), the court may take account of, but is not limited to, the following conduct by the aided person:
 
 - (a) any conduct that causes the other party to incur unnecessary cost:
 - (b) any failure to comply with the procedural rules and orders of the court:
@@ -1265,7 +1183,7 @@ The Agency must refund any amount paid by an aided person to the Agency that is�
 
 <details><summary>Amendment history</summary>
 
-- Sections 40 and 41 were substituted, as from 1 March 2007, by section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of that Act as to applications for legal aid and grants of legal aid made before the commencement of that Act. See clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 40: substituted, on 1 March 2007, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1273,27 +1191,27 @@ The Agency must refund any amount paid by an aided person to the Agency that is�
 
 #### 41 Costs of successful opponent of aided person
 
-(1) This section applies if an order is made under section [40](#DLM72221) that specifies that an aided person would have incurred a liability, or a greater liability, for costs if that section had not affected his or her liability.
+(1) This section applies if an order is made under [section 40](#DLM72221) that specifies that an aided person would have incurred a liability, or a greater liability, for costs if that section had not affected his or her liability.
 
-(2) If this section applies, the party to the proceedings who is prejudiced by the operation of section [40](#DLM72221) (in this section the **applicant**) may apply to the Agency in the prescribed manner for payment by the Agency of some or all of the difference between the costs (if any) actually awarded to that party against the aided person and those to which that party would have been entitled if section [40](#DLM72221) had not affected the aided person's liability.
+(2) If this section applies, the party to the proceedings who is prejudiced by the operation of [section 40](#DLM72221) (in this section the **applicant**) may apply to the Agency in the prescribed manner for payment by the Agency of some or all of the difference between the costs (if any) actually awarded to that party against the aided person and those to which that party would have been entitled if section 40 had not affected the aided person's liability.
 
 (3) In considering any such application, the Agency must have regard to the following matters:
 
 - (a) the conduct of the parties to the proceedings:
-- (b) the court's findings under section [40(2)](#DLM72221):
+- (b) the court's findings under [section 40(2)](#DLM72221):
 - (c) the hardship that would be caused to the applicant if the costs were not paid by the Agency.
 
-(4) For the purposes of subsection [(3)(c)](#DLM72223), the Agency may require any person to furnish information on the financial circumstances and needs of the applicant.
+(4) For the purposes of subsection (3)(c), the Agency may require any person to furnish information on the financial circumstances and needs of the applicant.
 
-(5) If, having regard to the matters specified in subsection [(3)](#DLM72223) and to any information received under subsection [(4)](#DLM72223), and to all relevant circumstances, the Agency considers that any payment should be made by the Agency to the applicant, it may determine accordingly and must make the payment.
+(5) If, having regard to the matters specified in subsection (3) and to any information received under subsection (4), and to all relevant circumstances, the Agency considers that any payment should be made by the Agency to the applicant, it may determine accordingly and must make the payment.
 
-(6) The Agency may recover any payment made under this section from the aided person as a debt due to the Agency, unless the payment relates to an order made under section [40(5)](#DLM72221).
+(6) The Agency may recover any payment made under this section from the aided person as a debt due to the Agency, unless the payment relates to an order made under [section 40(5)](#DLM72221).
 
 (7) The Agency may make a payment under this section to a lawyer who is not a listed provider under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Sections 40 and 41 were substituted, as from 1 March 2007, by section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of that Act as to applications for legal aid and grants of legal aid made before the commencement of that Act. See clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 41: substituted, on 1 March 2007, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1303,7 +1221,7 @@ The Agency must refund any amount paid by an aided person to the Agency that is�
 
 #### 42 Applications in respect of proceedings before Waitangi Tribunal
 
-(1) This section and sections [43 to 45](#DLM72228) apply to an application for legal aid made in respect of any proceedings before the Waitangi Tribunal where—
+(1) This section and [sections 43 to 45](#DLM72228) apply to an application for legal aid made in respect of any proceedings before the Waitangi Tribunal where—
 
 - (a) the application is made by a Maori; and
 - (b) the claim to which the application relates is submitted, or is to be submitted, by that Maori for the benefit of a group of Maori of which the applicant is a member.
@@ -1314,7 +1232,7 @@ The Agency must refund any amount paid by an aided person to the Agency that is�
 - (b) that the group of Maori would suffer substantial hardship if aid were not granted; and
 - (c) that the interest of that group of Maori is not sufficiently protected by any other claim.
 
-(3) The Agency must take into account the information supplied by the Waitangi Tribunal under section [44](#DLM72230) when determining whether or not to grant legal aid to the applicant and may, in the light of that information,—
+(3) The Agency must take into account the information supplied by the Waitangi Tribunal under [section 44](#DLM72230) when determining whether or not to grant legal aid to the applicant and may, in the light of that information,—
 
 - (a) grant legal aid to the applicant subject to such conditions as it thinks fit relating to the purposes for which that aid is granted, or the period for which that aid is granted, or both; or
 - (b) defer its determination of the application for any period it thinks fit; or
@@ -1330,20 +1248,20 @@ The Agency must refund any amount paid by an aided person to the Agency that is�
 
 (1) In determining whether the group of Maori for whose benefit the claim to which the application relates is made would suffer substantial hardship if aid were not granted, the Agency may take into account not only the financial resources of those members of the group who are immediately involved in making the claim, but also the extent to which other members of the group, or any incorporated body that represents the members of the group, or both, might reasonably be expected to contribute towards the costs of the proceedings.
 
-(2) The Agency may, in its discretion, refuse to grant the application if the applicant does not supply it with sufficient information concerning the financial resources of such persons and bodies as the Agency may specify for the purposes of making a determination referred to in subsection [(1)](#DLM72228).
+(2) The Agency may, in its discretion, refuse to grant the application if the applicant does not supply it with sufficient information concerning the financial resources of such persons and bodies as the Agency may specify for the purposes of making a determination referred to in subsection (1).
 
-(3) In determining whether or not to refuse to grant an application on the ground specified in subsection [(2)](#DLM72228), the Agency must consider and have regard to the following matters:
+(3) In determining whether or not to refuse to grant an application on the ground specified in subsection (2), the Agency must consider and have regard to the following matters:
 
 - (a) whether or not the applicant has made all reasonable endeavours to obtain the information required to be supplied to the Agency under that subsection:
 - (b) whether or not the matter in respect of which the application is made is of sufficient importance or complexity to warrant the granting of the application even though that information has not been supplied:
 - (c) whether or not it would be unjust to refuse to grant the application merely because that information has not been supplied.
 
-(4) In subsection [(1)](#DLM72228), **incorporated body** includes—
+(4) In subsection (1), **incorporated body** includes—
 
-- (a) a Maori Trust Board (within the meaning of section [2](../1955/37-maori-trust-boards-act-1955.md#DLM289320) of the [Maori Trust Boards Act 1955](../1955/37-maori-trust-boards-act-1955.md#DLM289314)):
-- (b) a Maori incorporation (within the meaning of section [4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)):
-- (c) a trust constituted under Part [12](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291869) or section [338](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881):
-- (d) a trust continued as an ahu whenua trust by section [354](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293012) of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881).
+- (a) a Maori Trust Board (within the meaning of [section 2](../1955/37-maori-trust-boards-act-1955.md#DLM289320) of the Maori Trust Boards Act 1955):
+- (b) a Maori incorporation (within the meaning of [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993):
+- (c) a trust constituted under [Part 12](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291869) or [section 338](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of Te Ture Whenua Maori Act 1993:
+- (d) a trust continued as an ahu whenua trust by [section 354](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293012) of Te Ture Whenua Maori Act 1993.
 
 1991 No 71 s 72
 
@@ -1357,7 +1275,7 @@ The Agency must refund any amount paid by an aided person to the Agency that is�
 - (b) the extent to which the claim might reasonably be dealt with by the Tribunal in conjunction with any other claim submitted to the Tribunal:
 - (c) whether or not, in the opinion of the Tribunal, the terms on which the applicant may be represented by a listed provider before the Tribunal in relation to the claim should be limited in any way and, if so, in what way.
 
-(2) The Tribunal must supply to the Agency the information referred to in subsection [(1)](#DLM72230).
+(2) The Tribunal must supply to the Agency the information referred to in subsection (1).
 
 1991 No 71 s 73
 
@@ -1365,11 +1283,11 @@ The Agency must refund any amount paid by an aided person to the Agency that is�
 
 #### 45 Repayment under grant of legal aid
 
-(1) A condition requiring repayment of an amount under a grant of legal aid made under section [42](#DLM72227) may be made only in accordance with this section.
+(1) A condition requiring repayment of an amount under a grant of legal aid made under [section 42](#DLM72227) may be made only in accordance with this section.
 
-(2) The applicant, or any person or body whose resources are taken into account for the purposes of making a determination referred to in section [43(1)](#DLM72228), or both, may be required to make a repayment towards the cost of legal services.
+(2) The applicant, or any person or body whose resources are taken into account for the purposes of making a determination referred to in [section 43(1)](#DLM72228), or both, may be required to make a repayment towards the cost of legal services.
 
-(3) The total of the repayment required to be paid under a grant of legal aid made under section [42](#DLM72227) must not exceed an amount that is fair and reasonable, having regard to—
+(3) The total of the repayment required to be paid under a grant of legal aid made under [section 42](#DLM72227) must not exceed an amount that is fair and reasonable, having regard to—
 
 - (a) the resources of the applicant and the financial resources of those persons and bodies whose resources are so taken into account; and
 - (b) the likely cost of the proceedings.
@@ -1378,7 +1296,7 @@ The Agency must refund any amount paid by an aided person to the Agency that is�
 
 <details><summary>Amendment history</summary>
 
-- Section 45 was substituted, as from 1 March 2007, by section [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 45: substituted, on 1 March 2007, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1445,7 +1363,7 @@ The object of the PDLA scheme is to ensure that there is available a sufficient 
 (1) The PDLA scheme applies to every unrepresented person who—
 
 - (a) is being questioned by the police, or who the police want to question, in relation to the commission or possible commission of an offence by that person, and who is advised by the police, before or in the course of questioning, that he or she may consult a lawyer; or
-- (b) is being detained by the police, with or without arrest, and is entitled, under section [23(1)(b)](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225525) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), to consult and instruct a lawyer without delay.
+- (b) is being detained by the police, with or without arrest, and is entitled, under [section 23(1)(b)](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225525) of the New Zealand Bill of Rights Act 1990, to consult and instruct a lawyer without delay.
 
 (2) Every person to whom the PDLA scheme applies is entitled (subject to this Act and any regulations made under it) to the services of 1 lawyer during the period for which the person is being questioned or is detained.
 
@@ -1477,7 +1395,7 @@ The Agency may establish and administer, in accordance with a current output agr
 
 <details><summary>Amendment history</summary>
 
-- Section 53 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the word “output” for the word “purchase”.
+- Section 53: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1491,7 +1409,7 @@ The Agency may establish and administer, in accordance with a current output agr
 
 #### 54 Grounds for review
 
-(1) An aided person or an applicant for legal aid may apply to the Review Panel for a review of a decision of the Agency referred to in subsection [(2)](#DLM72247) on the grounds that the decision is—
+(1) An aided person or an applicant for legal aid may apply to the Review Panel for a review of a decision of the Agency referred to in subsection (2) on the grounds that the decision is—
 
 - (a) manifestly unreasonable; or
 - (b) wrong in law.
@@ -1499,21 +1417,21 @@ The Agency may establish and administer, in accordance with a current output agr
 (2) The decisions that may be reviewed are decisions that affect the applicant for review and that relate to any 1 or more of the following:
 
 - (a) an application for legal aid:
-- (b) any conditions imposed under section [15](#DLM71958) or section [42](#DLM72227) on a grant of legal aid:
+- (b) any conditions imposed under [section 15](#DLM71958) or [section 42](#DLM72227) on a grant of legal aid:
 - (c) any amount payable by an aided person, whether as an interim repayment or repayment, under a grant of legal aid:
 - (d) the identity of any listed provider in a grant of legal aid:
 - (e) the maximum grant under a grant of legal aid:
 - (f) the withdrawal of, or amendment to, a grant of legal aid:
-- (g) the enforcement of any condition imposed under section [15](#DLM71958) or section [42](#DLM72227) on a grant of legal aid:
+- (g) the enforcement of any condition imposed under section 15 or section 42 on a grant of legal aid:
 - (h) any changes to, or dealings with, a charge on property arising out of a grant of legal aid:
-- (i) an application under section [41](#DLM72223).
+- (i) an application under [section 41](#DLM72223).
 
 (3) A listed provider or former listed provider may apply to the Review Panel for a review of a decision relating to the amount payable by the Agency to that provider, on the grounds that the decision is—
 
 - (a) manifestly unreasonable; or
 - (b) wrong in law.
 
-(4) A party who has applied to the Agency for payment of costs under section [41](#DLM72223) may apply to the Review Panel for a review of the Agency's decision under section [41](#DLM72223) on the grounds that the decision is—
+(4) A party who has applied to the Agency for payment of costs under [section 41](#DLM72223) may apply to the Review Panel for a review of the Agency's decision under section 41 on the grounds that the decision is—
 
 - (a) manifestly unreasonable; or
 - (b) wrong in law.
@@ -1524,9 +1442,9 @@ The Agency may establish and administer, in accordance with a current output agr
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(c) was substituted, as from 1 March 2007, by section [30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-- Subsection (4) was substituted, as from 10 April 2006, by section [30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5).
-- Subsection (5) was inserted, as from 10 April 2006, by section [30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5).
+- Section 54(2)(c): substituted, on 1 March 2007, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 54(4): substituted, on 10 April 2006, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 54(5): added, on 10 April 2006, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1556,8 +1474,8 @@ An application for review must be made in the prescribed manner to the Convenor 
 
 <details><summary>Amendment history</summary>
 
-- Section 55A was inserted, as from 22 October 2003, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) Legal Services Amendment Act 2003 (2003 No 81).
-- Subsection (3) was inserted, as from 10 April 2006, by section [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5).
+- Section 55A: inserted, on 22 October 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 55A(3): added, on 10 April 2006, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1582,8 +1500,10 @@ An application for review must be made in the prescribed manner to the Convenor 
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were repealed, as from 22 October 2003, by section [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) Legal Services Amendment Act 2003 (2003 No 81).
-- Subsections (3) and (4) were repealed, as from 22 October 2003, by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) Legal Services Amendment Act 2003 (2003 No 81) by substituting the words “A team assigned to a review” for the words “The team”.
+- Section 56(1): repealed, on 22 October 2003, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 56(2): repealed, on 22 October 2003, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 56(3): amended, on 22 October 2003, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 56(4): amended, on 22 October 2003, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) of the Legal Services Amendment Act 2003 (2003 No 81).
 
 </details>
 
@@ -1625,11 +1545,11 @@ If the Agency or an applicant considers that the Review Panel's determination is
 
 #### 60 Appeals to Court of Appeal and Supreme Court
 
-Sections [144 to 144B](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (which provide for appeals to the Court of Appeal and Supreme Court) apply to determinations of the High Court on an appeal under section [59](#DLM72261) of this Act as if they were determinations under section [107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of that Act.
+[Sections 144 to 144B](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957 (which provide for appeals to the Court of Appeal and Supreme Court) apply to determinations of the High Court on an appeal under [section 59](#DLM72261) of this Act as if they were determinations under [section 107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 60 was substituted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 60: substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -1675,11 +1595,12 @@ The Convenor of the Review Panel may state a case for the opinion of the High Co
 - (a) the member is reappointed; or
 - (b) the member's successor is appointed; or
 - (c) the Attorney-General informs the member by written notice (with a copy to the Convenor of the Review Panel) that the member is not to be reappointed and no successor is to be appointed at that time; or
-- (d) either subsection [(6)](#DLM72266) or subsection [(7)](#DLM72266) applies.
+- (d) either subsection (6) or subsection (7) applies.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (8) and (9) were inserted, as from 10 April 2006, by section [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5).
+- Section 62(8): added, on 10 April 2006, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 62(9): added, on 10 April 2006, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1702,7 +1623,7 @@ The Convenor of the Review Panel may state a case for the opinion of the High Co
 
 <details><summary>Amendment history</summary>
 
-- Section 62A was inserted, as from 22 October 2003, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) Legal Services Amendment Act 2003 (2003 No 81).
+- Section 62A: inserted, on 22 October 2003, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) of the Legal Services Amendment Act 2003 (2003 No 81).
 
 </details>
 
@@ -1712,14 +1633,14 @@ The Convenor of the Review Panel may state a case for the opinion of the High Co
 
 (1) A member of the Review Panel is entitled—
 
-- (a) to receive remuneration not within paragraph [(b)](#DLM72270) for services as a member at a rate and of a kind determined by the Attorney-General in accordance with the fees framework; and
+- (a) to receive remuneration not within paragraph (b) for services as a member at a rate and of a kind determined by the Attorney-General in accordance with the fees framework; and
 - (b) in accordance with the fees framework, to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out his or her office as a member.
 
-(2) For the purposes of subsection [(1)](#DLM72270), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+(2) For the purposes of subsection (1), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
 
 <details><summary>Amendment history</summary>
 
-- Section 63 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 63: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1742,7 +1663,7 @@ The Agency must provide the administrative support necessary to enable the Revie
 
 <details><summary>Amendment history</summary>
 
-- Section 64A was inserted, as from 10 April 2006, by section [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5).
+- Section 64A: inserted, on 10 April 2006, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1763,7 +1684,7 @@ The Agency must provide the administrative support necessary to enable the Revie
 - (a) his or her rights, obligations, responsibilities, or duties as a lawyer; or
 - (b) the relationship between, or the rights of, the lawyer and his or her client or any privilege arising out of that relationship.
 
-(3) Subsections [(1)](#DLM72278) and [(2)](#DLM72278) are subject to any express provisions of this Act or any regulations made under this Act.
+(3) Subsections (1) and (2) are subject to any express provisions of this Act or any regulations made under this Act.
 
 1991 No 71 s 89(a)
 
@@ -1779,7 +1700,7 @@ No listed provider may take payments from or in respect of a person to whom serv
 
 #### 67 Listed providers to pay legal aid disbursements
 
-Except as otherwise authorised by the Agency, listed providers must pay all disbursements relating to a legally aided matter, but may claim for reimbursement of those costs under section [74](#DLM72293).
+Except as otherwise authorised by the Agency, listed providers must pay all disbursements relating to a legally aided matter, but may claim for reimbursement of those costs under [section 74](#DLM72293).
 
 1991 No 71 s 78
 
@@ -1792,18 +1713,18 @@ Except as otherwise authorised by the Agency, listed providers must pay all disb
 (2) Every person to whom this section applies—
 
 - (a) must take all reasonable steps to protect the interests of the Agency under a charge in favour of the Agency, whether the charge—
-  - (i) is registered in accordance with a condition imposed under section [15(3)](#DLM71958); or
-  - (ii) arises by operation of section [32](#DLM72205); and
+  - (i) is registered in accordance with a condition imposed under [section 15(3)](#DLM71958); or
+  - (ii) arises by operation of [section 32](#DLM72205); and
 - (b) has a duty not to do or permit anything that would or might effect the transfer of property subject to a charge in favour of the Agency; and
 - (c) must advise the Agency if he or she is aware that the aided person has avoided, is avoiding, or is attempting to avoid making payments to the Agency from proceeds of proceedings.
 
-(3) For the purposes of subsection [(2)(c)](#DLM72281), an aided person is deemed to have waived any legal professional privilege that might otherwise prevent a person to whom this section applies from complying with subsection [(2)(c)](#DLM72281).
+(3) For the purposes of subsection (2)(c), an aided person is deemed to have waived any legal professional privilege that might otherwise prevent a person to whom this section applies from complying with subsection (2)(c).
 
 (4) If a person to whom this section applies fails to fulfil his or her duties under this section, the money that should have been paid to the Agency under a charge or from proceeds of proceedings, may be deducted from any money owing by the Agency to that person.
 
 <details><summary>Amendment history</summary>
 
-- Section 68 was substituted, as from 1 March 2007, by section [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of that Act as to transitional provisions in relation to providers of legal services, etc. See clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 68: substituted, on 1 March 2007, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1849,7 +1770,7 @@ Except as otherwise authorised by the Agency, listed providers must pay all disb
 - (b) the date on which the criteria will come into force; and
 - (c) details of how copies of the criteria may be obtained.
 
-(4) Subsection [(2)](#DLM72286) does not apply if the Agency intends to adopt listing criteria that are essentially the same as those that applied to a particular service or services immediately before the transition date.
+(4) Subsection (2) does not apply if the Agency intends to adopt listing criteria that are essentially the same as those that applied to a particular service or services immediately before the transition date.
 
 (5) For the purpose of this section, the withdrawal of listing criteria is to be treated as an amendment of the criteria.
 
@@ -1859,7 +1780,7 @@ Except as otherwise authorised by the Agency, listed providers must pay all disb
 
 (1) Every person applying for listing, or amendment to the approvals in his or her listing, must apply in the prescribed manner to the Agency.
 
-(2) If listing criteria that are relevant to all or part of the application have been adopted under section [71](#DLM72286), the application or relevant part of the application must be determined in accordance with those criteria.
+(2) If listing criteria that are relevant to all or part of the application have been adopted under [section 71](#DLM72286), the application or relevant part of the application must be determined in accordance with those criteria.
 
 (3) If the Agency accepts all or part of a person's application, the Agency must—
 
@@ -1873,7 +1794,7 @@ Except as otherwise authorised by the Agency, listed providers must pay all disb
 - (a) notify the person and invite submissions; and
 - (b) consider those submissions, and notify the applicant of its revised decision.
 
-(5) If the applicant accepts the Agency's revised decision, the Agency must take the steps set out in paragraphs [(a)](#DLM72287) and [(b)](#DLM72287) of subsection (3).
+(5) If the applicant accepts the Agency's revised decision, the Agency must take the steps set out in paragraphs (a) and (b) of subsection (3).
 
 (6) If the applicant does not accept all or part of the Agency's revised decision, he or she may request an opportunity to be heard by the Agency in relation to those parts of the decision that the applicant wants to challenge.
 
@@ -1904,7 +1825,7 @@ Except as otherwise authorised by the Agency, listed providers must pay all disb
 
 <details><summary>Amendment history</summary>
 
-- Section 72A was inserted, as from 1 March 2007, by section [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of that Act as to transitional provisions in relation to providers of legal services, etc. See clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 72A: inserted, on 1 March 2007, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1914,14 +1835,14 @@ Except as otherwise authorised by the Agency, listed providers must pay all disb
 
 (1) The Agency may cancel 1 or more of the approvals in a person's listing on any of the following grounds:
 
-- (a) the person has been convicted of an offence under section [111](#DLM72765) or section [112](#DLM72766):
+- (a) the person has been convicted of an offence under [section 111](#DLM72765) or [section 112](#DLM72766):
 - (b) the Agency is satisfied that the approval was given by mistake:
 - (c) the person, in relation to 1 or more approvals, does not meet the listing criteria for that approval, whether those criteria were adopted before or after the approval was given:
 - (d) the person is not providing, or has not provided, the service for which he or she is approved to a standard that is acceptable to the Agency:
 - (e) the person has filed for bankruptcy:
-- (f) the person has failed to comply with 1 or more of the conditions of approval imposed under section [69(2)](#DLM72284):
-- (g) the person has failed to comply with or fulfill requirements under any of sections [66](#DLM72279), [67](#DLM72280), [68](#DLM72281), or [79](#DLM72299):
-- (h) the person is convicted of an offence, or subject to an order made under section [106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) or section [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law [Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+- (f) the person has failed to comply with 1 or more of the conditions of approval imposed under [section 69(2)](#DLM72284):
+- (g) the person has failed to comply with or fulfill requirements under any of [sections 66](#DLM72279), [67](#DLM72280), [68](#DLM72281), or [79](#DLM72299):
+- (h) the person is convicted of an offence, or subject to an order made under [section 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) or [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982.
 
 (2) The effect of the cancellation of approval is that the person ceases to be approved to provide the relevant service, and the Agency is not obliged to pay for any services of that kind provided after the date on which the cancellation takes effect.
 
@@ -1935,7 +1856,7 @@ Except as otherwise authorised by the Agency, listed providers must pay all disb
 
 <details><summary>Amendment history</summary>
 
-- Section 73 was substituted, as from 1 March 2007, by section [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of that Act as to transitional provisions in relation to providers of legal services, etc. See clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 73: substituted, on 1 March 2007, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -1966,13 +1887,13 @@ Claims for payment in respect of legal services provided under the legal aid sch
 (2) A payment may be deferred and a claim, or part of a claim, examined if—
 
 - (a) the claim or part of the claim appears to the Agency to be excessive in light of the Agency's standard rates for payment or its experience with comparable claims; or
-- (b) an aided person has requested an examination of the cost of services, under section [38](#DLM72216).
+- (b) an aided person has requested an examination of the cost of services, under [section 38](#DLM72216).
 
 (3) The Agency may decline some or all of a claim on any one or more of the following grounds:
 
 - (a) the claim exceeds the maximum grant specified in the grant:
 - (b) the claim or part of a claim is for disbursements of a type not approved for payment by the Agency:
-- (c) an examination of the claim or part of a claim under subsection [(2)](#DLM72294) has determined that the claim is excessive or inaccurate.
+- (c) an examination of the claim or part of a claim under subsection (2) has determined that the claim is excessive or inaccurate.
 
 1991 No 71 ss 11(2)(b), 80, 82, 83
 
@@ -1992,7 +1913,7 @@ Claims for payment in respect of legal services provided under the legal aid sch
 
 #### 77 Agency may examine claims
 
-(1) The Agency may examine a claim, or part of a claim, by a listed provider on either or both of the grounds specified in section [75(2)](#DLM72294).
+(1) The Agency may examine a claim, or part of a claim, by a listed provider on either or both of the grounds specified in [section 75(2)](#DLM72294).
 
 (2) Every examination of a claim, or part of a claim, must be conducted by an auditor.
 
@@ -2018,13 +1939,13 @@ Claims for payment in respect of legal services provided under the legal aid sch
 - (b) use his or her best endeavours to ensure that questions relating to the claim being examined, or to any matter to which the audit relates, are answered fully, frankly, promptly, and in the form (written or oral) required by the auditor; and
 - (c) permit, and if necessary assist, the auditor to copy any document or to reproduce, in usable form, information recorded or stored in a document.
 
-(2) A listed provider is not obliged to comply with subsection [(1)](#DLM72299) until the auditor shows the provider a copy of the auditor's authority from the Agency to conduct the examination or audit.
+(2) A listed provider is not obliged to comply with subsection (1) until the auditor shows the provider a copy of the auditor's authority from the Agency to conduct the examination or audit.
 
-(3) If an auditor considers that a listed provider who is being examined or audited is not complying, or has not adequately complied, with subsection [(1)](#DLM72299), the auditor must notify the Agency and the provider.
+(3) If an auditor considers that a listed provider who is being examined or audited is not complying, or has not adequately complied, with subsection (1), the auditor must notify the Agency and the provider.
 
 (4) On receipt of a notice, the Agency may suspend payments of any claim currently lodged with it by the listed provider, and the payments may remain suspended until such time as the Agency is satisfied that the provider is co-operating with the auditor.
 
-(5) Continuing failure to co-operate may be an offence under section [112](#DLM72766).
+(5) Continuing failure to co-operate may be an offence under [section 112](#DLM72766).
 
 ### Pilot plans
 
@@ -2064,7 +1985,8 @@ No pilot plan may operate unless the terms of its operation are set out in the o
 
 <details><summary>Amendment history</summary>
 
-- Section 82 and the heading to that section were amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the word “output” for the word “purchase” in every case where it appears.
+- Section 82 heading: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 82: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2074,7 +1996,7 @@ No pilot plan may operate unless the terms of its operation are set out in the o
 
 (1) Every pilot plan must be evaluated, and the evaluation must address, in particular,—
 
-- (a) the extent to which the pilot complies with the principles set out in paragraphs [(a)](#DLM72702) and [(b)](#DLM72702) of section 81; and
+- (a) the extent to which the pilot complies with the principles set out in paragraphs (a) and (b) of [section 81](#DLM72702); and
 - (b) the effect of the pilot on other parts of the justice system, such as court processes, other schemes, and the legal profession.
 
 (2) The Minister must present a copy of every evaluation of a pilot to the House of Representatives within 6 months of the Minister's receipt of the evaluation.
@@ -2083,12 +2005,12 @@ No pilot plan may operate unless the terms of its operation are set out in the o
 
 #### 84 Continuation of employment of salaried officers
 
-(1) If the Minister is satisfied that the evaluation of a pilot plan involving the employment of salaried officers under section [100(1)](#DLM72739) indicates that the pilot should be extended, the Minister may, by notice in the *Gazette*, either—
+(1) If the Minister is satisfied that the evaluation of a pilot plan involving the employment of salaried officers under [section 100(1)](#DLM72739) indicates that the pilot should be extended, the Minister may, by notice in the *Gazette*, either—
 
 - (a) extend the pilot for a specified period, in which case the notice must specify the scope of the extended pilot; or
 - (b) authorise the Agency to employ salaried officers on a permanent basis, but only for the same or related purposes as were trialed in the pilot.
 
-(2) This section applies despite section [80(2)](#DLM72701), [(3)](#DLM72701), or [(4)](#DLM72701).
+(2) This section applies despite [section 80(2)](#DLM72701), (3), or (4).
 
 <a id="DLM72707"></a>
 
@@ -2104,7 +2026,7 @@ No pilot plan may operate unless the terms of its operation are set out in the o
 
 (2) Every community law centre must identify a particular community that it is intended primarily to serve, and the community can be defined geographically, or by reference to some common interest or characteristic, or both.
 
-(3) A body may, for the purposes of this Act, be a community law centre even if it performs functions in addition to those described in subsection [(1)](#DLM72709).
+(3) A body may, for the purposes of this Act, be a community law centre even if it performs functions in addition to those described in subsection (1).
 
 (4) In this Part, **community** includes the individuals who are part of it.
 
@@ -2114,7 +2036,7 @@ No pilot plan may operate unless the terms of its operation are set out in the o
 
 #### 86 Agency's role in setting up community law centres
 
-(1) In performing its function under section [92(b)](#DLM72722), the Agency may investigate the need for community law centres to service particular communities and, if it considers that a particular law centre is needed, may assist in setting it up.
+(1) In performing its function under [section 92(b)](#DLM72722), the Agency may investigate the need for community law centres to service particular communities and, if it considers that a particular law centre is needed, may assist in setting it up.
 
 (2) When investigating the need for a community law centre to serve a particular community, the Agency may do anything it considers necessary, including—
 
@@ -2142,7 +2064,7 @@ No pilot plan may operate unless the terms of its operation are set out in the o
 - (a) the Special Fund:
 - (b) any other money held by the Agency specifically for the support of community law centres.
 
-(4) Subsection [(1)](#DLM72713) does not prevent a community law centre obtaining money under any other kind of arrangement, including (for example)—
+(4) Subsection (1) does not prevent a community law centre obtaining money under any other kind of arrangement, including (for example)—
 
 - (a) obtaining money from the Agency for services provided under a scheme:
 - (b) obtaining money from sources other than the Agency.
@@ -2153,7 +2075,7 @@ No pilot plan may operate unless the terms of its operation are set out in the o
 
 #### 88 Allocation of funding between community law centres
 
-(1) If, in any year, there is a greater demand from community law centres for funding than there is money available, the Agency's funding contracts under section [87](#DLM72713) must be made on the basis of obtaining, for the amount of money available, the maximum access to community legal services by communities with insufficient means to pay for them.
+(1) If, in any year, there is a greater demand from community law centres for funding than there is money available, the Agency's funding contracts under [section 87](#DLM72713) must be made on the basis of obtaining, for the amount of money available, the maximum access to community legal services by communities with insufficient means to pay for them.
 
 (2) When considering the amount of money to be provided under a contract with a community law centre, the Agency must have regard to—
 
@@ -2198,7 +2120,7 @@ In order to promote access to justice, the Agency may provide or fund law-relate
 - (a) the body is named the Legal Services Agency; and
 - (b) the body is established by this section.
 
-(2) The Agency is a Crown entity for the purposes of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(2) The Agency is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
 (3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Agency except to the extent that this Act expressly provides otherwise.
 
@@ -2208,8 +2130,9 @@ In order to promote access to justice, the Agency may provide or fund law-relate
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (3) were substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (4) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 91(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 91(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 91(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2220,7 +2143,7 @@ In order to promote access to justice, the Agency may provide or fund law-relate
 The functions of the Agency are as follows:
 
 - (a) to administer schemes in as consistent, accountable, inexpensive, and efficient a manner as is consistent with the purpose of this Act:
-- (b) to fund, provide, and support community legal services for the public or any section of the public, as provided for in Part [5](#DLM72707):
+- (b) to fund, provide, and support community legal services for the public or any section of the public, as provided for in [Part 5](#DLM72707):
 - (c) to investigate and advise on any matter that is referred to it by the Minister and that relates to schemes or community legal services:
 - (d) to carry out any other functions that are conferred on it by this Act or any other enactment.
 
@@ -2232,11 +2155,11 @@ The functions of the Agency are as follows:
 
 (1) The Agency must from time to time review its rates of payment in respect of legal services provided under this Act by listed providers on a contract for services.
 
-(2) Subsection [(1)](#DLM72723) does not limit any function or power conferred on the Agency under this Act.
+(2) Subsection (1) does not limit any function or power conferred on the Agency under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 92A was inserted, as from 1 March 2007, by section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 92A: inserted, on 1 March 2007, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -2246,7 +2169,7 @@ The functions of the Agency are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Section 93 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 93: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2258,7 +2181,7 @@ The functions of the Agency are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Section 94 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 94: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2272,21 +2195,21 @@ The functions of the Agency are as follows:
 
 (2) *\[Repealed\]*
 
-(3) Before making appointments to the Board under section [28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the Minister must consult with the Ministers of Consumer Affairs, Maori Affairs, Pacific Island Affairs, and Women's Affairs.
+(3) Before making appointments to the Board under [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004, the Minister must consult with the Ministers of Consumer Affairs, Maori Affairs, Pacific Island Affairs, and Women's Affairs.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (2) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “Before making appointments to the Board under section 28(1)(a) of the Crown Entities Act 2004” for the words “In making appointments to the Board”.
+- Section 95(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 95(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 95(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 <a id="DLM72733"></a>
 
-#### 96 Schedule [2](#DLM73123) contains provisions applying to Board and members
+#### 96 Schedule 2 contains provisions applying to Board and members
 
-The provisions of Schedule [2](#DLM73123) apply to the Board and its members.
+The provisions of [Schedule 2](#DLM73123) apply to the Board and its members.
 
 <a id="DLM72734"></a>
 
@@ -2294,7 +2217,7 @@ The provisions of Schedule [2](#DLM73123) apply to the Board and its members.
 
 <details><summary>Amendment history</summary>
 
-- Section 97 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 97: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2306,7 +2229,7 @@ The provisions of Schedule [2](#DLM73123) apply to the Board and its members.
 
 <details><summary>Amendment history</summary>
 
-- Section 98 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 98: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2316,7 +2239,7 @@ The provisions of Schedule [2](#DLM73123) apply to the Board and its members.
 
 #### 99 Agency to have powers of Commission of Inquiry
 
-For the purposes of this Act, sections [4A to 9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139150) of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) apply to the Agency as if it were a Commission of Inquiry established under that Act.
+For the purposes of this Act, [sections 4A to 9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139150) of the Commissions of Inquiry Act 1908 apply to the Agency as if it were a Commission of Inquiry established under that Act.
 
 1991 No 71 s 153
 
@@ -2326,7 +2249,7 @@ For the purposes of this Act, sections [4A to 9](../1908/25-commissions-of-inqui
 
 (1) The Agency may employ listed providers as salaried officers of the Agency to provide legal services under any scheme.
 
-(2) The Agency may employ salaried officers under this section only in accordance with a pilot plan operating under section [80](#DLM72701), except to the extent authorised by the Minister under section [84](#DLM72706).
+(2) The Agency may employ salaried officers under this section only in accordance with a pilot plan operating under [section 80](#DLM72701), except to the extent authorised by the Minister under [section 84](#DLM72706).
 
 (3) The Agency may not employ salaried officers to work in a locality without first—
 
@@ -2352,7 +2275,7 @@ For the purposes of this Act, sections [4A to 9](../1908/25-commissions-of-inqui
 
 #### 102 Annual report
 
-(1) The annual report of the Agency under section [150](../2004/115-crown-entities-act-2004.md#DLM330552) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) must indicate—
+(1) The annual report of the Agency under [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 must indicate—
 
 - (a) the total amount paid out by the Agency during that year for each of the following:
   - (i) the legal aid scheme:
@@ -2373,9 +2296,9 @@ For the purposes of this Act, sections [4A to 9](../1908/25-commissions-of-inqui
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting “The annual report of the Agency under section 150 of the Crown Entities Act 2004” for “At the end of every financial year, the Board must give the Minister a report on the operation of this Act, which”.
-- Subsection (1)(c) was amended, as from 1 March 2007, by section [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5) by substituting “interim repayments” for “contributions”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
-- Subsection (2) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 102(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 102(1)(c): amended, on 1 March 2007, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 102(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2385,7 +2308,7 @@ For the purposes of this Act, sections [4A to 9](../1908/25-commissions-of-inqui
 
 <details><summary>Amendment history</summary>
 
-- Section 103 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 103: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2411,7 +2334,7 @@ For the purposes of this Act, sections [4A to 9](../1908/25-commissions-of-inqui
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 104(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2428,10 +2351,10 @@ For the purposes of this Act, sections [4A to 9](../1908/25-commissions-of-inqui
 - (e) to provide advice to the Agency on legal education programmes for the public or any section of the public; and
 - (f) to provide advice to the Agency on ways to make the information and forms relating to schemes understandable to, and usable by, as wide a range of people as possible; and
 - (g) to provide advice to the Agency on any other matters that the Agency asks it to provide advice on; and
-- (h) to carry out the functions of the Agency described in section [86](#DLM72712), but only if the Agency requires it to do so; and
+- (h) to carry out the functions of the Agency described in [section 86](#DLM72712), but only if the Agency requires it to do so; and
 - (i) to give reports to the Agency on any other matters that the Public Advisory Committee considers it should report on.
 
-(2) The Public Advisory Committee must perform its functions, other than the function described in subsection [(1)(i)](#DLM72750), in accordance with any directions given by the Agency.
+(2) The Public Advisory Committee must perform its functions, other than the function described in subsection (1)(i), in accordance with any directions given by the Agency.
 
 (3) The Agency may not ask for, and the Public Advisory Committee may not give, advice on individual applications for, or grants of, legal aid.
 
@@ -2450,14 +2373,14 @@ The Public Advisory Committee has all the powers necessary for it to carry out i
 
 (1) A member of the Public Advisory Committee or any subcommittee of the Public Advisory Committee is entitled—
 
-- (a) to receive remuneration not within paragraph [(b)](#DLM72752) for services as a member at a rate and of a kind determined by the Minister in accordance with the fees framework; and
+- (a) to receive remuneration not within paragraph (b) for services as a member at a rate and of a kind determined by the Minister in accordance with the fees framework; and
 - (b) in accordance with the fees framework, to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out his or her office as a member.
 
-(2) For the purposes of subsection [(1)](#DLM72752), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+(2) For the purposes of subsection (1), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
 
 <details><summary>Amendment history</summary>
 
-- Section 107 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 107: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2477,29 +2400,29 @@ The Agency must provide the administrative support necessary to enable the Publi
 
 #### 109 Disclosure of information
 
-(1) In relation to an application for legal aid for a civil matter, or for the payment of costs under section [41](#DLM72223), every person has the same privileges in relation to giving information, answering questions, and producing documents, papers, and things, as witnesses have in any court.
+(1) In relation to an application for legal aid for a civil matter, or for the payment of costs under [section 41](#DLM72223), every person has the same privileges in relation to giving information, answering questions, and producing documents, papers, and things, as witnesses have in any court.
 
 (2) Except as provided in this section, neither the Agency nor the Review Panel may require any person who is bound or privileged by an enactment or rule of law to maintain secrecy about a matter to breach secrecy by supplying information or answering questions about the matter, or producing documents or things relating to it.
 
-(3) Despite subsection [(2)](#DLM72758), the Agency and the Review Panel are both allowed to require a person who is bound or privileged by an enactment or rule of law to maintain secrecy to breach that secrecy if—
+(3) Despite subsection (2), the Agency and the Review Panel are both allowed to require a person who is bound or privileged by an enactment or rule of law to maintain secrecy to breach that secrecy if—
 
 - (a) the breach relates to an applicant for legal aid for a civil matter; and
 - (b) the applicant has given consent in writing to the breach.
 
-(4) A person required to breach secrecy under subsection [(3)](#DLM72758) must comply with the requirement made under that subsection.
+(4) A person required to breach secrecy under subsection (3) must comply with the requirement made under that subsection.
 
-(5) Despite subsection [(2)](#DLM72758), a person may disclose to the Agency any communication between the aided person and his or her lawyer, or sent to or by the aided person or his or her lawyer (whether or not the communication is marked “confidential” or “without prejudice”), if—
+(5) Despite subsection (2), a person may disclose to the Agency any communication between the aided person and his or her lawyer, or sent to or by the aided person or his or her lawyer (whether or not the communication is marked “confidential” or “without prejudice”), if—
 
 - (a) the aided person's grant of legal aid is in respect of a civil matter; and
-- (b) the purpose of the disclosure is to inform the Agency of matters relevant to the withdrawal or amendment of legal aid on the grounds set out in section [26(2)(d)](#DLM71987).
+- (b) the purpose of the disclosure is to inform the Agency of matters relevant to the withdrawal or amendment of legal aid on the grounds set out in [section 26(2)(d)](#DLM71987).
 
-(6) The Agency may advise any person who disclosed a communication under subsection [(5)](#DLM72758) of whether the grant has been withdrawn or amended.
+(6) The Agency may advise any person who disclosed a communication under subsection (5) of whether the grant has been withdrawn or amended.
 
 1991 No 71 ss 54, 91
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5) was substituted, as from 1 March 2007, by section [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 109(5): substituted, on 1 March 2007, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -2513,7 +2436,7 @@ The Agency must provide the administrative support necessary to enable the Publi
 
 <details><summary>Amendment history</summary>
 
-- Section 109A was inserted, as from 1 March 2007, by section [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 109A: inserted, on 1 March 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -2529,15 +2452,15 @@ The Agency must provide the administrative support necessary to enable the Publi
 - (b) knowingly provides false and misleading information, or knowingly answers any question in a false or misleading way; or
 - (c) intentionally avoids payment of the Agency's interest in any proceeds of proceedings.
 
-(2) If a person is convicted of an offence under subsection [(1)](#DLM72763), the Agency may recover from that person, as a debt due to the Agency, any amount paid under a grant of legal aid.
+(2) If a person is convicted of an offence under subsection (1), the Agency may recover from that person, as a debt due to the Agency, any amount paid under a grant of legal aid.
 
-(3) Despite section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an information for an offence under this section may be laid at any time within 2 years from the time when the matter of the information arose.
+(3) Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for an offence under this section may be laid at any time within 2 years from the time when the matter of the information arose.
 
 1991 No 71 s 92
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 1 March 2007, by section [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 112(1): substituted, on 1 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -2551,7 +2474,7 @@ Every listed provider commits an offence, and is liable on summary conviction to
 
 #### 112 Offences in relation to examination and audit
 
-Every listed provider or former listed provider commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who, having received a notice under section [79(3)](#DLM72299), fails to comply with section [79(1)](#DLM72299) to such a degree that the auditors conducting the examination or audit to which the notice relates are unable to satisfactorily conclude the examination or audit.
+Every listed provider or former listed provider commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who, having received a notice under [section 79(3)](#DLM72299), fails to comply with section 79(1) to such a degree that the auditors conducting the examination or audit to which the notice relates are unable to satisfactorily conclude the examination or audit.
 
 ### Regulations
 
@@ -2561,12 +2484,12 @@ Every listed provider or former listed provider commits an offence and is liable
 
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) determining the amount or amounts payable by an aided person (other than as a repayment under section [42](#DLM72227)) by—
+- (a) determining the amount or amounts payable by an aided person (other than as a repayment under [section 42](#DLM72227)) by—
   - (i) prescribing the amount or amounts, or a method of calculating an amount or amounts, payable by an aided person as an interim repayment:
   - (ii) prescribing the amount or amounts, based on income and capital, payable by an aided person as a repayment:
   - (iii) prescribing a method of calculating an amount or amounts, based on income and capital, payable by an aided person as a repayment:
 - (b) prescribing a method or methods for calculating what maximum grant, if any, should be set under a grant of legal aid in respect of proceedings other than victims' claims proceedings:
-- (c) prescribing for the purposes of section [20(4)](#DLM71968), the amount of the maximum grant to be specified for every grant of legal aid in respect of victims' claims proceedings:
+- (c) prescribing for the purposes of [section 20(4)](#DLM71968), the amount of the maximum grant to be specified for every grant of legal aid in respect of victims' claims proceedings:
 - (d) determining whether a person is eligible for legal aid by—
   - (i) prescribing maximum levels of income and disposable capital:
   - (ii) prescribing a method of assessing financial means:
@@ -2583,9 +2506,9 @@ Every listed provider or former listed provider commits an offence and is liable
   - (v) taking into account any benefit to which the applicant is entitled or which the applicant might receive in connection with property held on trust:
 - (k) prescribing matters relating to the way in which the Agency administers charges, including prescribing maximum rates of interest that may be charged:
 - (l) prescribing amounts or methods for calculating the cost of services:
-- (m) prescribing the rate of interest that may be charged for the purposes of section [35A](#DLM72210):
+- (m) prescribing the rate of interest that may be charged for the purposes of [section 35A](#DLM72210):
 - (n) increasing, or prescribing a method for increasing, the maximum amount of income or disposable capital for the purposes of determining a person's eligibility for legal aid:
-- (o) adjusting, or prescribing a method for adjusting, the maximum amount of repayments for the purposes of section [17](#DLM71963):
+- (o) adjusting, or prescribing a method for adjusting, the maximum amount of repayments for the purposes of [section 17](#DLM71963):
 - (p) providing for any other matters contemplated by the Act, necessary for its administration, or necessary for giving it full effect.
 
 (2) When prescribing amounts, or methods of calculating amounts, regulations made under this section may—
@@ -2600,20 +2523,18 @@ Every listed provider or former listed provider commits an offence and is liable
 - (a) a spouse or partner:
 - (b) any dependent children, and the number of dependent children.
 
-(5) If regulations made under subsection [(1)](#DLM72768) prescribe maximum levels of income and disposable capital for the purpose of determining an applicant's eligibility for legal aid, the limits so prescribed must be adjusted, by regulations made under subsection [(1)](#DLM72768), by an amount equal to the percentage movement referred to in paragraph [(a)](#DLM72768) or paragraph [(b)](#DLM72768), as the case requires, if—
+(5) If regulations made under subsection (1) prescribe maximum levels of income and disposable capital for the purpose of determining an applicant's eligibility for legal aid, the limits so prescribed must be adjusted, by regulations made under subsection (1), by an amount equal to the percentage movement referred to in paragraph (a) or paragraph (b), as the case requires, if—
 
 - (a) the total percentage increase in the movements in the quarterly all groups index number of the New Zealand Consumers Price Index from that applying on the date that the [Legal Services Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) comes into force is 5% or more:
 - (b) the total percentage increase in the movements in the quarterly all groups index number of the New Zealand Consumers Price Index from that applying on the date when the requirement to make the immediately preceding adjustment under this subsection arose is 5% or more.
 
-(6) For the purposes of any adjustment required under subsection [(5)](#DLM72768), the amount of any increase must be rounded up to the nearest whole dollar amount, but any subsequent adjustment must be calculated on the amount of the increase without the rounding.
+(6) For the purposes of any adjustment required under subsection (5), the amount of any increase must be rounded up to the nearest whole dollar amount, but any subsequent adjustment must be calculated on the amount of the increase without the rounding.
 
-(7) Any adjustment required by subsection [(5)](#DLM72768) contained in regulations made under subsection [(1)](#DLM72768) takes effect on the first day of April following the making of those regulations.
+(7) Any adjustment required by subsection (5) contained in regulations made under subsection (1) takes effect on the first day of April following the making of those regulations.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was substituted, as from 4 June 2005, by section [72](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351717) Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
-- Subsection (1)(ba) was inserted, as from 4 June 2005, by section [72](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351717) Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
-- Section 113 was substituted, as from 1 March 2007, by section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 113: substituted, on 1 March 2007, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -2681,19 +2602,22 @@ Any rights or liabilities of an aided person under this Act do not affect—
 
 (4) It is sufficient proof in the absence of evidence to the contrary, that a charge is vested in the Agency if a person presents to a registrar or any other person a document purporting to be a charge or copy of a charge created by or under the Legal Aid Act 1969.
 
-(5) A charge created by or under the Legal Aid Act 1969 must be treated as if it were a charge created by or under section [32](#DLM72205) of this Act.
+(5) A charge created by or under the Legal Aid Act 1969 must be treated as if it were a charge created by or under [section 32](#DLM72205) of this Act.
 
-(6) The provisions of this Act, so far as they are applicable and with any necessary modifications, apply to the charge; and the Agency may, for the purposes of subsection [(1)](#DLM72779),—
+(6) The provisions of this Act, so far as they are applicable and with any necessary modifications, apply to the charge; and the Agency may, for the purposes of subsection (1),—
 
-- (a) transfer the charge in accordance with section [34](#DLM72208); and
-- (b) enforce the charge in accordance with section [35](#DLM72209); and
-- (c) write off the amounts secured by the charge in accordance with section [37](#DLM72213).
+- (a) transfer the charge in accordance with [section 34](#DLM72208); and
+- (b) enforce the charge in accordance with [section 35](#DLM72209); and
+- (c) write off the amounts secured by the charge in accordance with [section 37](#DLM72213).
 
 <details><summary>Amendment history</summary>
 
-- Section 116A was inserted, as from 22 October 2003, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) Legal Services Amendment Act 2003 (2003 No 81).
-- Subsection (2) was substituted, as from 10 April 2006, by section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of that Act as to applications for legal aid and grants of legal aid made before the commencement of that Act.
-- Subsections (3) to (6) were inserted, as from 10 April 2006, by section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of that Act as to applications for legal aid and grants of legal aid made before the commencement of that Act.
+- Section 116A: inserted, on 22 October 2003, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 116A(2): substituted, on 10 April 2006, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 116A(3): added, on 10 April 2006, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 116A(4): added, on 10 April 2006, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 116A(5): added, on 10 April 2006, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
+- Section 116A(6): added, on 10 April 2006, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -2701,7 +2625,7 @@ Any rights or liabilities of an aided person under this Act do not affect—
 
 #### 117 Legal aid granted under former Act
 
-(1) Legal aid granted under the former Act is not affected by the repeal of that Act; but, subject to section [117A](#DLM72786), after the transition date, this Act applies to that aid as if it had been granted under this Act.
+(1) Legal aid granted under the former Act is not affected by the repeal of that Act; but, subject to [section 117A](#DLM72786), after the transition date, this Act applies to that aid as if it had been granted under this Act.
 
 (2) Every person providing services under a grant of legal aid approved before the transitional date is deemed, after that date and for the purposes of that grant only, to be a listed provider who is approved to provide the services provided under that grant.
 
@@ -2713,8 +2637,8 @@ Any rights or liabilities of an aided person under this Act do not affect—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 27 September 2001, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/70-legal-services-amendment-act-2001.md) Legal Services Amendment Act 2001 (2001 No 70) by inserting the words “subject to section 117A,” after the word “but,”.
-- Subsection (4) was repealed, as from 22 October 2003, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) Legal Services Amendment Act 2003 (2003 No 81).
+- Section 117(1): amended, on 27 September 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/70-legal-services-amendment-act-2001.md) of the Legal Services Amendment Act 2001 (2001 No 70).
+- Section 117(4): repealed, on 22 October 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) of the Legal Services Amendment Act 2003 (2003 No 81).
 
 </details>
 
@@ -2727,26 +2651,26 @@ Any rights or liabilities of an aided person under this Act do not affect—
 - (a) the proceedings were not commenced; or
 - (b) the proceedings were commenced but not completed; or
 - (c) there are no proceeds of the proceedings; or
-- (d) the proceeds of the proceedings are not enough to cover the repayment payable (by virtue of section [15(2)](#DLM71958)) calculated under section [18](#DLM71965).
+- (d) the proceeds of the proceedings are not enough to cover the repayment payable (by virtue of [section 15(2)](#DLM71958)) calculated under [section 18](#DLM71965).
 
 (2) The Agency may give the applicant concerned notice requiring the applicant to contribute a further amount if—
 
 - (a) this section applies; and
 - (b) a further contribution could have been required under the former Act.
 
-(3) The further amount required to be contributed under subsection [(2)](#DLM72786) must be no greater than the further contribution that could have been required under the former Act.
+(3) The further amount required to be contributed under subsection (2) must be no greater than the further contribution that could have been required under the former Act.
 
-(4) This Act applies to a further amount required to be contributed under subsection [(2)](#DLM72786) as if it were a contribution within the meaning of this Act (as it read before the commencement of the [Legal Services Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md)).
+(4) This Act applies to a further amount required to be contributed under subsection (2) as if it were a contribution within the meaning of this Act (as it read before the commencement of the [Legal Services Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md)).
 
 (5) This section applies in respect of completed proceedings—
 
 - (a) whether they were completed before or after the commencement of this section; and
-- (b) whether or not a repayment has previously been made or required to be made (before or after the commencement of this section) under section [15(2)](#DLM71958).
+- (b) whether or not a repayment has previously been made or required to be made (before or after the commencement of this section) under [section 15(2)](#DLM71958).
 
 <details><summary>Amendment history</summary>
 
-- Section 117A was inserted, as from 27 September 2001, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/70-legal-services-amendment-act-2001.md) Legal Services Amendment Act 2001 (2001 No 70).
-- Subsection (4) was amended, as from 1 March 2007, by section [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5) by adding “(as it read before the commencement of the Legal Services Amendment Act 2006)”. *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Section 117A: inserted, on 27 September 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/70-legal-services-amendment-act-2001.md) of the Legal Services Amendment Act 2001 (2001 No 70).
+- Section 117A(4): amended, on 1 March 2007, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -2762,7 +2686,7 @@ Any rights or liabilities of an aided person under this Act do not affect—
 
 <details><summary>Amendment history</summary>
 
-- Section 117B was inserted, as from 22 October 2003, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) Legal Services Amendment Act 2003 (2003 No 81).
+- Section 117B: inserted, on 22 October 2003, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) of the Legal Services Amendment Act 2003 (2003 No 81).
 
 </details>
 
@@ -2772,14 +2696,14 @@ Any rights or liabilities of an aided person under this Act do not affect—
 
 Any funding arrangement in place on the day before the transition date between the Legal Services Board and a community law centre established under the former Act continues, on and after the transition date, until the earlier of—
 
-- (a) the date of commencement of a contract entered into under section [87(1)](#DLM72713); and
+- (a) the date of commencement of a contract entered into under [section 87(1)](#DLM72713); and
 - (b) the date on which, in accordance with the terms of the arrangement, the funding arrangement ends.
 
 <a id="DLM72792"></a>
 
 #### 119 Instructions continue to apply
 
-Instructions issued by the Legal Services Board under section [96](#DLM72733) of the former Act continue to apply, with all necessary modifications, until they are revoked by the Agency by notice in the *Gazette*—
+Instructions issued by the Legal Services Board under [section 96](#DLM72733) of the former Act continue to apply, with all necessary modifications, until they are revoked by the Agency by notice in the *Gazette*—
 
 - (a) giving the date on which the revocation will take effect; and
 - (b) stating where copies of any advice or information that replaces the instructions may be inspected free of charge and purchased at a reasonable price.
@@ -2794,7 +2718,7 @@ Instructions issued by the Legal Services Board under section [96](#DLM72733) of
 
 (3) No person employed by the Legal Services Board on the day before the transition date is entitled to compensation as a result of the reconstitution and renaming of the Board by this Act.
 
-[1998 No 106](../1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md#DLM433409) s [3](../1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md#DLM433422)
+1998 No 106 [s 3](../1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md#DLM433422)
 
 <a id="DLM72794"></a>
 
@@ -2804,7 +2728,7 @@ Instructions issued by the Legal Services Board under section [96](#DLM72733) of
 
 (2) Except as expressly provided by this Act, the renaming and reconstituting of the Legal Services Board by this Act in no way affects any property, powers, authorities, or liabilities of the Legal Services Board, or any legal or other proceedings instituted or to be instituted by or against the Legal Services Board.
 
-[1990 No 126](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563) ss [20(2)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225887), [34](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226009)
+1990 No 126 [ss 20(2)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225887), [34](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226009)
 
 <a id="DLM72795"></a>
 
@@ -2816,9 +2740,9 @@ Instructions issued by the Legal Services Board under section [96](#DLM72733) of
 
 <a id="DLM72796"></a>
 
-#### 123 Appeals under section [63](#DLM72270) of former Act
+#### 123 Appeals under section 63 of former Act
 
-(1) Despite the repeal of the former Act, but subject to section [124](#DLM72797),—
+(1) Despite the repeal of the former Act, but subject to [section 124](#DLM72797),—
 
 - (a) the Legal Aid Review Authority established by the former Act continues after the transition date as if that Act had not been repealed; and
 - (b) the members of the Authority at the close of the day before the transition date remain members of the Authority unless or until they cease to be members in accordance with section 145(2) of the former Act.
@@ -2832,7 +2756,7 @@ Instructions issued by the Legal Services Board under section [96](#DLM72733) of
 - (a) the Authority must forward the file relating to the appeal to the Convenor of the Review Panel; and
 - (b) the Convenor must appoint a 3-person team to review the decision that is the subject of the appeal; and
 - (c) the decision is to be treated for all purposes as a decision of the Agency; and
-- (d) the Review Panel must deal with the appeal as if it were a review under Part [3](#DLM72245).
+- (d) the Review Panel must deal with the appeal as if it were a review under [Part 3](#DLM72245).
 
 <a id="DLM72797"></a>
 
@@ -2848,17 +2772,17 @@ Instructions issued by the Legal Services Board under section [96](#DLM72733) of
 
 #### 125 Applications for legal aid for certain criminal matters continue to be dealt with by Registrars
 
-(1) Despite section [12](#DLM71950), during the period starting on the transition date and ending with the close of 31 October 2001 (the **transition period**), applications for legal aid in relation to criminal matters must be made in the prescribed manner to,—
+(1) Despite [section 12](#DLM71950), during the period starting on the transition date and ending with the close of 31 October 2001 (the **transition period**), applications for legal aid in relation to criminal matters must be made in the prescribed manner to,—
 
 - (a) in the case of proceedings in the High Court, the Registrar of that Court; or
 - (b) in the case of proceedings in a District Court, the Registrar of the relevant District Court; or
-- (c) in the case of an application in respect of a matter referred to in section [6(c)](#DLM71925), the Registrar of the District Court nearest to the prison in which the applicant is detained, or place where the applicant resides, as the case may be.
+- (c) in the case of an application in respect of a matter referred to in [section 6(c)](#DLM71925), the Registrar of the District Court nearest to the prison in which the applicant is detained, or place where the applicant resides, as the case may be.
 
-(2) After the transition date, applications for legal aid in relation to criminal matters where the proceedings are to be held in the Court of Appeal or the Judicial Committee of the Privy Council must be made in accordance with section [12](#DLM71950). (This subsection is for the avoidance of doubt.)
+(2) After the transition date, applications for legal aid in relation to criminal matters where the proceedings are to be held in the Court of Appeal or the Judicial Committee of the Privy Council must be made in accordance with [section 12](#DLM71950). (This subsection is for the avoidance of doubt.)
 
-(3) A Registrar to whom an application is made under subsection [(1)](#DLM72798) has all the powers and duties of the Agency under Part [2](#DLM71923), and any obligation under Part [2](#DLM71923) that is owed by any person to the Agency in respect of an application for legal aid is owed to the Registrar.
+(3) A Registrar to whom an application is made under subsection (1) has all the powers and duties of the Agency under [Part 2](#DLM71923), and any obligation under Part 2 that is owed by any person to the Agency in respect of an application for legal aid is owed to the Registrar.
 
-(4) A Registrar exercising any power under Part [2](#DLM71923), or carrying out any duty under that Part, must, as far as possible, exercise the power or carry out the duty in the manner that the Agency would; and in order to assist Registrars in this, the Agency must provide Registrars with guidance on how to exercise their powers and carry out their duties during the transition period.
+(4) A Registrar exercising any power under [Part 2](#DLM71923), or carrying out any duty under that Part, must, as far as possible, exercise the power or carry out the duty in the manner that the Agency would; and in order to assist Registrars in this, the Agency must provide Registrars with guidance on how to exercise their powers and carry out their duties during the transition period.
 
 (5) If an application or grant of legal aid, whether made before or after the transition date, relates to a case that is, in the Agency's view, a complex case, then the Agency may, of its own motion or at the request of a Registrar, determine the maximum grant and any amendment to a maximum grant relating to that case.
 
@@ -2868,7 +2792,7 @@ Instructions issued by the Legal Services Board under section [96](#DLM72733) of
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(c) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 125(1)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -2893,10 +2817,10 @@ Instructions issued by the Legal Services Board under section [96](#DLM72733) of
 
 (1) The following sections are consequentially repealed:
 
-- (a) section [84P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md):
-- (b) section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/113-immigration-amendment-act-1991.md) of the [Immigration Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/113-immigration-amendment-act-1991.md):
-- (c) section [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/43-criminal-justice-amendment-act-1993.md) of the [Criminal Justice Amendment Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/43-criminal-justice-amendment-act-1993.md):
-- (d) section [64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) of the [Immigration Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md).
+- (a) [section 84P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
+- (b) [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/113-immigration-amendment-act-1991.md) of the Immigration Amendment Act 1991:
+- (c) [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/43-criminal-justice-amendment-act-1993.md) of the Criminal Justice Amendment Act 1993:
+- (d) [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) of the Immigration Amendment Act 1999.
 
 (2) The Legal Aid Districts Notice 1970 (SR 1970/54) is consequentially revoked.
 
@@ -2911,19 +2835,19 @@ Instructions issued by the Legal Services Board under section [96](#DLM72733) of
 
 <a id="DLM73105"></a>
 
-#### 128 Consequential amendments to other enactments in Schedule [3](#DLM73159)
+#### 128 Consequential amendments to other enactments in Schedule 3
 
-The Acts listed in Schedule [3](#DLM73159) are amended in the manner indicated in that schedule.
+The Acts listed in [Schedule 3](#DLM73159) are amended in the manner indicated in that schedule.
 
 <a id="DLM73106"></a>
 
 ## Schedule 1 Definition of income and disposable capital
 
-s [4(1)](#DLM71814)
+[s 4(1)](#DLM71814)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 was substituted, as from 1 March 2007, by section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Schedule 1: substituted, on 1 March 2007, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -2949,23 +2873,23 @@ In this schedule, unless the context otherwise requires,—
 (1) In relation to an applicant for legal aid, **income**—
 
 - (a) means the person's total gross income during the 12 months immediately before the application for legal aid, or during such other period of 12 months as the Agency considers appropriate in the circumstances; and
-- (b) has the meaning given to it in paragraphs (a) to (e) of the definition of income in section 3(1) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); and
-- (c) includes a benefit payable under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); but does not include—
-  - (i) an orphan's benefit payable under section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
-  - (ii) an unsupported child's benefit payable under section [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (iii) a child disability allowance payable under section [39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (iv) an emergency benefit payable under section [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (v) an accommodation supplement payable under section [61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (vi) a special benefit fixed under section [61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (vii) a disability allowance payable under section [69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
-- (d) excludes any payment payable under a welfare programme approved by the Minister under section [124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); but
-- (e) includes any tax credit or amount received under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976.
+- (b) has the meaning given to it in paragraphs (a) to (e) of the definition of income in section 3(1)of the Social Security Act 1964; and
+- (c) includes a benefit payable under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; but does not include—
+  - (i) an orphan's benefit payable under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+  - (ii) an unsupported child's benefit payable under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
+  - (iii) a child disability allowance payable under [section 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
+  - (iv) an emergency benefit payable under [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
+  - (v) an accommodation supplement payable under [section 61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
+  - (vi) a special benefit fixed under [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
+  - (vii) a disability allowance payable under [section 69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
+- (d) excludes any payment payable under a welfare programme approved by the Minister under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; but
+- (e) includes any tax credit or amount received under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976.
 
-(2) Subclause [(1)](#DLM73115) is subject to clauses [4](#DLM73119) and [5](#DLM73120).
+(2) Subclause (1) is subject to [clauses 4](#DLM73119) and [5](#DLM73120).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 2(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 1 clause 2(1)(e): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2980,9 +2904,17 @@ In this schedule, unless the context otherwise requires,—
 - (c) the amount of the value of the person's household furniture, household appliances, personal clothing, and tools of trade:
 - (d) the amount of the contingent liabilities of the person that may mature within the next 6 months:
 - (e) the amount of the actual debts of the person, other than those that are secured and have been taken into account in determining the amount of the person's assets:
-- (f) the value of the subject matter of the proceedings unless the Agency determines a proportion of that value that should be included in the assessment of the person's total assets.
+- (f) the value of the subject matter of the proceedings, unless the Agency determines a proportion of that value that should be included in the assessment of the person’s total assets:
+- (g) the value of any property that is the subject of a restraining order under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242).
 
-(2) This clause is subject to clauses [4](#DLM73119) and [5](#DLM73120).
+(2) This clause is subject to [clauses 4](#DLM73119) and [5](#DLM73120).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3(1)(f): substituted, on 1 December 2009, by [section 210](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451461) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Schedule 1 clause 3(1)(g): added, on 1 December 2009, by [section 210](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451461) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+
+</details>
 
 <a id="DLM73119"></a>
 
@@ -2994,7 +2926,7 @@ In this schedule, unless the context otherwise requires,—
 - (b) the person and his or her spouse or partner have contrary interests in the matter to which the proceedings relate; or
 - (c) regulations made under this Act provide otherwise.
 
-(2) Subject to subclauses [(3)](#DLM73119) and [(5)](#DLM73119), any resources of the parents of a minor who is under 16 years of age must be treated as that minor's resources, unless the minor and either of his or her parents have contrary interests in the matter to which the proceedings relate.
+(2) Subject to subclauses (3) and (5), any resources of the parents of a minor who is under 16 years of age must be treated as that minor's resources, unless the minor and either of his or her parents have contrary interests in the matter to which the proceedings relate.
 
 (3) Where an application for legal aid for a civil matter is made by or on behalf of a person under 16 years of age, the Agency may exclude from the applicant's resources the resources of a parent of the applicant if—
 
@@ -3031,9 +2963,9 @@ In this schedule, unless the context otherwise requires,—
 - (a) the application is made in respect of proceedings in the Waitangi Tribunal; or
 - (b) in the circumstances of the case, the Agency considers that it would be inequitable to include all or part of the land or interest.
 
-(4) For the purposes of this clause, **Maori land** has the same meaning as in section [4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881).
+(4) For the purposes of this clause, **Maori land** has the same meaning as in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993.
 
-(5) This clause operates despite anything in clauses [2](#DLM73115), [3](#DLM73117), and [4](#DLM73119), or anything in regulations made under this Act.
+(5) This clause operates despite anything in [clauses 2](#DLM73115), [3](#DLM73117), and [4](#DLM73119), or anything in regulations made under this Act.
 
 <a id="DLM73122"></a>
 
@@ -3048,11 +2980,19 @@ If an applicant for legal aid is concerned in the matter only in a representativ
 
 ## Schedule 2 Provisions applying to Board and members
 
-s [96](#DLM72733)
+[s 96](#DLM72733)
 
 <a id="DLM73124"></a>
 
 ###### Board membership
+
+*\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM73125"></a>
 
@@ -3060,7 +3000,7 @@ s [96](#DLM72733)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3072,7 +3012,7 @@ s [96](#DLM72733)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 2: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3084,7 +3024,7 @@ s [96](#DLM72733)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 3: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3096,7 +3036,7 @@ s [96](#DLM72733)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 4: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3106,13 +3046,21 @@ s [96](#DLM72733)
 
 ###### Procedures of Board
 
+*\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 <a id="DLM73134"></a>
 
 #### 5 Chairperson
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 5: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3124,7 +3072,7 @@ s [96](#DLM72733)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3136,7 +3084,7 @@ s [96](#DLM72733)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 7: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3148,7 +3096,7 @@ s [96](#DLM72733)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3160,7 +3108,7 @@ s [96](#DLM72733)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3172,7 +3120,7 @@ s [96](#DLM72733)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 10: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3184,7 +3132,7 @@ s [96](#DLM72733)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 11: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3196,7 +3144,7 @@ s [96](#DLM72733)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3212,11 +3160,11 @@ s [96](#DLM72733)
 
 (1) The Board must from time to time appoint a chief executive of the Agency, on terms and conditions agreed between the Board and the person appointed.
 
-(2) Subclause [(1)](#DLM73151) is subject to section [117](../2004/115-crown-entities-act-2004.md#DLM330367) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(2) Subclause (1) is subject to [section 117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 13(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3226,7 +3174,7 @@ s [96](#DLM72733)
 
 <details><summary>Amendment history</summary>
 
-- Clause 14 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 14: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3238,7 +3186,7 @@ s [96](#DLM72733)
 
 <details><summary>Amendment history</summary>
 
-- Clause 15 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 15: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3250,17 +3198,17 @@ s [96](#DLM72733)
 
 (1) *\[Repealed\]*
 
-(2) Any person who, immediately before becoming an employee of the Agency is a contributor to the Government Superannuation Fund under Part [2](../1956/47-superannuation-act-1956.md#DLM446395) or Part [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) is deemed for the purpose of that Act to be employed in the government service so long as he or she continues to be an employee of the Agency.
+(2) Any person who, immediately before becoming an employee of the Agency is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is deemed for the purpose of that Act to be employed in the government service so long as he or she continues to be an employee of the Agency.
 
 (3) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if the person's service as an employee of the Agency were government service.
 
-(4) Nothing in subclause [(1)](#DLM73157) entitles a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
+(4) Nothing in subclause (1) entitles a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
 
 (5) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of the Agency is the “controlling authority”.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2 clause 16(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3268,138 +3216,95 @@ s [96](#DLM72733)
 
 ## Schedule 3 Enactments amended
 
-s [128](#DLM73105)
+[s 128](#DLM73105)
 
-<a id="DLM73160"></a>
+<a id="DLM2050600"></a>
 
-###### [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43)
+#### Crimes Act 1961 (1961 No 43)
 
-Repeal section [392(5)](../1961/43-crimes-act-1961.md#DLM332104).
+*Amendment(s) incorporated in the [Act(s)](../1961/43-crimes-act-1961.md#DLM332104).*
 
-<a id="DLM73161"></a>
+<a id="DLM2050601"></a>
 
-###### [Criminal Investigations (Blood Samples) Act 1995](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) (1995 No 55)
+#### Criminal Investigations (Blood Samples) Act 1995 (1995 No 55)
 
-Repeal section [67](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369821) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369821).*
 
-> #### 67 Application of Legal Services Act 2000
->
-> (1) For the purposes of the Legal Services Act 2000, all proceedings under this Act are civil proceedings.
->
-> (2) Nothing in subsection (1) applies in respect of an application for a databank compulsion order that is made at the time of a person's sentencing for an offence.
->
-> (3) A person is not entitled to assistance under the police detention legal assistance scheme administered under the Legal Services Act 2000 merely because—
->
-> - (a) a suspect request or a databank request has been made to that person; and
-> - (b) the person has been informed that he or she may consult with a lawyer.
+<a id="DLM2050602"></a>
 
-<a id="DLM73163"></a>
+#### Criminal Justice Act 1985 (1985 No 120)
 
-###### [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) (1985 No 120)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md).*
 
-Omit from section [10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) and [(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) the words “criminal legal aid under Part I of the Legal Services Act 1991” and substitute in both cases the words “legal aid under the Legal Services Act 2000”.
+<a id="DLM2050603"></a>
 
-<a id="DLM73164"></a>
+#### Criminal Justice Amendment Act 1993 (1993 No 43)
 
-###### [Criminal Justice Amendment Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/43-criminal-justice-amendment-act-1993.md) (1993 No 43)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/43-criminal-justice-amendment-act-1993.md).*
 
-Repeal section [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/43-criminal-justice-amendment-act-1993.md).
+<a id="DLM2050604"></a>
 
-<a id="DLM73165"></a>
+#### District Courts Act 1947 (1947 No 16)
 
-###### [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) (1947 No 16)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).*
 
-Repeal section [84P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+<a id="DLM2050605"></a>
 
-<a id="DLM73166"></a>
+#### Immigration Amendment Act 1991 (1991 No 113)
 
-###### [Immigration Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/113-immigration-amendment-act-1991.md) (1991 No 113)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/113-immigration-amendment-act-1991.md).*
 
-Repeal section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/113-immigration-amendment-act-1991.md).
+<a id="DLM2050606"></a>
 
-<a id="DLM73167"></a>
+#### Judicature Act 1908 (1908 No 89)
 
-###### [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (1908 No 89)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).*
 
-Omit from section [26J(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) the words “, an application for offenders legal aid,”.
+<a id="DLM2050607"></a>
 
-<a id="DLM1505400"></a>
+#### Law Practitioners Act 1982 (1982 No 123)
 
-###### Law Practitioners Act 1982 (1982 No 123)
+*Amendment(s) incorporated in the Act(s).*
 
-*\[Repealed\]*
+<a id="DLM2050608"></a>
 
-<a id="DLM73171"></a>
+#### Ombudsmen Act 1975 (1975 No 9
 
-###### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+*Amendment(s) incorporated in the Act(s).*
 
-*\[Repealed\]*
+<a id="DLM2050609"></a>
 
-<a id="DLM73172"></a>
+#### Privacy Act 1993 (1993 No 28)
 
-###### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).*
 
-The following amendments are made to the third column of Schedule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+<a id="DLM2050610"></a>
 
-Under the heading “Department for Courts records”, opposite the item relating to court document processing, add the words “Legal Services Agency, limited only to finding out whether or not an applicant for criminal legal aid has any charges currently pending determination by the courts”.
+#### Public Finance Act 1989 (1989 No 44)
 
-Under the heading “Department for Courts records”, opposite the entry relating to details of hearings, add the words “Legal Services Agency, for the purpose of determining an application for a grant of legal aid (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment)”.
+*Amendment(s) incorporated in the Act(s).*
 
-Under the heading “Department for Courts records”, opposite the item relating to enforcement of fines and other orders, add the words “Legal Services Agency, for the purpose of determining an application for a grant of legal aid in relation to a criminal matter”.
+<a id="DLM2050611"></a>
 
-Under the heading “Department for Courts records”, opposite the item relating to suspended sentences, add the words “Legal Services Agency, for the purpose of determining an application for a grant of legal aid in relation to a criminal matter”.
+#### Summary Proceedings Act 1957 (1957 No 87)
 
-Under the heading “Police records”, opposite the item relating to traffic offence and infringement enforcement and document processing, add the words “Legal Services Agency (access is limited to obtaining information for the purpose of processing cases before a court, and for determining an application for a grant of legal aid relating to a criminal matter)”.
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM311643).*
 
-Under the heading “Ministry of Transport records”, opposite the item relating to motor vehicles register, add the words “Legal Services Agency (access is limited to obtaining information for the purpose of determining financial eligibility of an applicant for a grant of legal aid in relation to a criminal matter)”.
+<a id="DLM2050612"></a>
 
-<a id="DLM73173"></a>
+#### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
-###### [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (1989 No 44)
-
-*\[Repealed\]*
-
-<a id="DLM73174"></a>
-
-###### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
-
-Repeal section [41A(2)(b)(i)](../1957/87-summary-proceedings-act-1957.md#DLM311643) and substitute:
-
-> - (i) has been informed of his or her rights to legal representation, including the right to apply for legal aid under the Legal Services Act 2000; and
-
-.
-
-Repeal section [66A(2)(b)(i)](../1957/87-summary-proceedings-act-1957.md#DLM311795) and substitute:
-
-> - (i) has been informed of his or her rights to legal representation, including the right to apply for legal aid under the Legal Services Act 2000; and
-
-.
-
-<a id="DLM73175"></a>
-
-###### [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (1993 No 4)
-
-Omit from section [98(4)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291203) the words “appropriate District Legal Services Committee” and substitute “Legal Services Agency”.
-
-Omit from subsection [(5)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291203) of section 98 the expression “1991” and substitute the expression “2000”.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3 **Law Practitioners Act 1982**: repealed, on 1 August 2008, by [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Schedule 3 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting so much as relates to the “Ombudsmen Act 1975”.
-- Schedule 3 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting so much as relates to the “Public Finance Act 1989”.
-
-</details>
+*Amendment(s) incorporated in the [Act(s)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291203).*
 
 <a id="DLM73178"></a>
 
 ## Schedule 4 Specified enactments
 
-s [9(5)](#DLM71940)
+[s 9(5)](#DLM71940)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 was inserted, as from 1 March 2007, by section [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
+- Schedule 4: added, on 1 March 2007, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
 
@@ -3413,11 +3318,11 @@ s [9(5)](#DLM71940)
 
 [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)
 
-[Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (other than Parts [4](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152191) and [5](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154027) and sections [351 to 360](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154093))
+[Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (other than [Parts 4](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152191) and [5](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154027) and [sections 351 to 360](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154093))
 
 [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-[Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (other than Parts [6 to 8](../1980/94-family-proceedings-act-1980.md#DLM40476))
+[Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (other than [Parts 6 to 8](../1980/94-family-proceedings-act-1980.md#DLM40476))
 
 [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577)
 
@@ -3429,15 +3334,19 @@ s [9(5)](#DLM71940)
 
 ### 1 General
 
-This is an eprint of the Legal Services Act 2000. It incorporates all the amendments to the Legal Services Act 2000 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Legal Services Act 2000. It incorporates all the amendments to the Act as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 209](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451460), [210](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451461)
+
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 [Legal Services Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/68-legal-services-amendment-act-2007.md) (2007 No 68)
 
