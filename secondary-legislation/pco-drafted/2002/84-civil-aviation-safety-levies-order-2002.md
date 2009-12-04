@@ -10,9 +10,9 @@ gazetted: "2002-03-28"
 
 # Civil Aviation (Safety) Levies Order 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/84/en/2005-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/84/en/2009-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2005
+**Version as at:** 4 December 2009
 
 Silvia Cartwright, Governor-General
 
@@ -81,7 +81,7 @@ This order comes into force on 1 May 2002.
   - (i) has carried more than 20 000 passengers in the previous 12 months; or
   - (ii) if the operator is a new operator, intends to carry more than 20 000 passengers in the next 12 months
 
-**domestic passenger levy** means the levy imposed by [clause 5](#DLM119512)
+**domestic passenger levy** means the levy imposed by [clause 5](#DLM119512) or [5A](#DLM2620501)
 
 **domestic sector** means the flight sector or leg within New Zealand that is between an aircraft’s take-off and its next landing (other than an in-flight emergency)
 
@@ -109,6 +109,7 @@ This order comes into force on 1 May 2002.
 
 <details><summary>Amendment history</summary>
 
+- Clause 3(1) **domestic passenger levy**: amended, on 4 December 2009, by [clause 4](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504719) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
 - Clause 3(1) **international operator**: inserted, on 1 October 2005, by [clause 3](../2005/157-civil-aviation-safety-levies-amendment-order-2005.md#DLM333467) of the Civil Aviation (Safety) Levies Amendment Order 2005 (SR 2005/157).
 
 </details>
@@ -130,19 +131,48 @@ Nothing in this order applies to the carriage of persons in aircraft operated by
 
 (2) Despite subclause (1), if the number of passengers actually carried by an domestic air passenger operator in the immediately preceding 12-month period of operation is smaller than 15 000, then, as at the commencement of the next 12-month period, the operator must be regarded as an aviation operator for the purposes of [clause 10](#DLM119522) and is liable to pay the participation levy instead of the domestic passenger levy.
 
+<a id="DLM2620501"></a>
+
+#### 5A Holder of Australian AOC with ANZA privileges must pay domestic passenger levy
+
+(1) Subclause (2) applies to an operator if the operator—
+
+- (a) holds an Australian AOC with ANZA privileges; and
+- (b) conducts or intends to conduct a regular air transport passenger service under the Australian AOC with ANZA privileges; and
+- (c) has complied with [section 11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act; and
+- (d) either—
+  - (i) has carried more than 20 000 passengers in the previous 12 months; or
+  - (ii) if the operator is a new operator, intends to carry more than 20 000 passengers in the next 12 months.
+
+(2) The operator must pay to the Authority a levy calculated at the rate of $1.66 per passenger carried by the operator on each domestic sector of a regular air transport passenger service flight.
+
+(3) To avoid doubt, an operator who is liable to pay a levy under this clause is not required to pay a levy under [clause 5](#DLM119512).
+
+<details><summary>Amendment history</summary>
+
+- Clause 5A: inserted, on 4 December 2009, by [clause 5](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504721) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
+
+</details>
+
 <a id="DLM119513"></a>
 
 #### 6 Counting passengers of certain operators
 
 (1) In estimating the total number of passengers an operator intends to carry in any 12-month period, only those passengers who are to be carried on a regular air transport passenger service that is operating in accordance with Part 121 or Part 125 or Part 129 may be counted.
 
-(2) In calculating the total number of passengers for the purposes of [regulation 5(2)](#DLM119512) or [regulation 10(2)](#DLM119522), only those passengers who are carried on a regular air transport passenger service that is operating in accordance with Part 121 or Part 125 or Part 129 may be counted.
+(2) In calculating the total number of passengers for the purposes of [regulation 5(2)](#DLM119512), [5A(2)](#DLM2620501), or [regulation 10(2)](#DLM119522), only those passengers who are carried on a regular air transport passenger service that is operating in accordance with Part 121 or Part 125 or Part 129 may be counted.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(2): amended, on 4 December 2009, by [clause 6](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504723) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
+
+</details>
 
 <a id="DLM119514"></a>
 
 #### 7 Returns and payment arrangements for domestic passenger levy
 
-(1) On the first day of each month, a domestic air passenger operator must make a lump sum payment to the Authority of an amount agreed between that domestic air passenger operator and the Authority that reflects the domestic air passenger operator's best estimate of the domestic passenger levy payable under [clause 5](#DLM119512) for the preceding month.
+(1) On the first day of each month, a domestic air passenger operator must make a lump sum payment to the Authority of an amount agreed between that domestic air passenger operator and the Authority that reflects the domestic air passenger operator's best estimate of the domestic passenger levy payable for the preceding month.
 
 (2) On the 20th day of each month, a domestic air passenger operator must—
 
@@ -159,6 +189,15 @@ Nothing in this order applies to the carriage of persons in aircraft operated by
 - (a) the number of passengers carried on domestic sectors flown by the operator; and
 - (b) the number of passengers in each of the categories specified in [clause 8](#DLM119515) for whom the domestic passenger levy is not payable; and
 - (c) the number of passengers for whom the domestic passenger levy is payable.
+
+(5) In this clause, **domestic air passenger operator** includes a holder of an Australian AOC with ANZA privileges who is required by [clause 5A](#DLM2620501) to pay a levy.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7(1): amended, on 4 December 2009, by [clause 7(1)](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504724) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
+- Clause 7(5): added, on 4 December 2009, by [clause 7(2)](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504724) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
+
+</details>
 
 <a id="DLM119515"></a>
 
@@ -226,9 +265,21 @@ For each regular air transport passenger service flight, a domestic passenger le
 
 #### 10 Aviation operators must pay participation levy
 
-(1) An aviation operator other than a domestic air passenger operator must pay an annual participation levy in accordance with the [Schedule](#DLM119526).
+(1) An aviation operator must pay an annual participation levy in accordance with the [Schedule](#DLM119526).
+
+(1A) Subclause (1) does not apply to an aviation operator who is—
+
+- (a) a domestic air passenger operator; or
+- (b) the holder of an Australian AOC with ANZA privileges.
 
 (2) Despite subclause (1), if the number of passengers actually carried by an aviation operator in any 12-month period is larger than 20 000, then, as at the commencement of the next 12-month period, the operator must be regarded as a domestic air passenger operator for the purposes of [clause 5](#DLM119512) and is liable to pay the domestic passenger levy instead of the participation levy.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10(1): amended, on 4 December 2009, by [clause 8(1)](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504726) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
+- Clause 10(1A): inserted, on 4 December 2009, by [clause 8(2)](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504726) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
+
+</details>
 
 <a id="DLM119523"></a>
 
@@ -243,11 +294,17 @@ The Authority may provide forms to be used for—
 
 #### 12 GST included
 
-(1) The rate of the domestic passenger levy specified in [clause 5](#DLM119512) is inclusive of goods and services tax.
+(1) The rate of the domestic passenger levy specified in [clauses 5](#DLM119512) and [5A](#DLM2620501) is inclusive of goods and services tax.
 
 (2) The rate of the departing international passenger levy specified in [clause 9(1)](#DLM119516) is inclusive of goods and services tax.
 
 (3) The rates of participation levy set out in the [Schedule](#DLM119526) are exclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12(1): amended, on 4 December 2009, by [clause 9](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504727) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
+
+</details>
 
 <a id="DLM119525"></a>
 
@@ -261,7 +318,7 @@ The Civil Aviation (Safety) Levies Order 1995 (SR 1995/114) is revoked.
 
 [cl 10(1)](#DLM119522)
 
-| **Category (MCTOW)** |  | **Annual levy per aircraft**<br> **($)** |
+| **Category (MCTOW)** |  | **Annual levy per aircraft**<br>**($)** |
 | --- | --- | --- |
 | Heavy (exceeding 100 000 kg) |  | 10,000 |
 | Medium heavy (exceeding 13 600 kg but not exceeding 100 000 kg) |  | 2,400 |
@@ -284,7 +341,7 @@ Date of notification in *Gazette*: 28 March 2002.
 
 ### 1 General
 
-This is a reprint of the Civil Aviation (Safety) Levies Order 2002. The reprint incorporates all the amendments to the order as at 1 October 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Aviation (Safety) Levies Order 2002. The reprint incorporates all the amendments to the order as at 4 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -324,6 +381,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Civil Aviation (Safety) Levies Amendment Order 2009](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504712) (SR 2009/341)
 
 [Civil Aviation (Safety) Levies Amendment Order 2005](../2005/157-civil-aviation-safety-levies-amendment-order-2005.md#DLM333460) (SR 2005/157)
 
