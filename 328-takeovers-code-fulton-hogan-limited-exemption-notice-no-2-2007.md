@@ -10,15 +10,21 @@ gazetted: "2007-11-01"
 
 # Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/328/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/328/en/2009-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 4 December 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007 is administered by the Takeovers Panel.
+
+<details><summary>Amendment history</summary>
+
+- Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007: revoked (with effect on 27 November 2009), on 4 December 2009, by [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/379-takeovers-code-fulton-hogan-limited-exemption-notice-2009.md) of the Takeovers Code (Fulton Hogan Limited) Exemption Notice 2009 (SR 2009/379).
+
+</details>
 
 Pursuant to [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the Takeovers Act 1993, the Takeovers Panel gives the following notice (to which is appended a statement of reasons of the Takeovers Panel).
 
@@ -41,10 +47,6 @@ This notice applies to acts or omissions occurring on or after 27 October 2007.
 #### 3 Expiry
 
 This notice expires on the close of 31 October 2014.
-
-2014-11-01
-
-[Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007](#DLM981153)
 
 <details><summary>Amendment history</summary>
 
@@ -315,7 +317,7 @@ Date of notification in *Gazette*: 1 November 2007.
 
 ### 1 General
 
-This is a reprint of the Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007. The reprint incorporates all the amendments to the notice as at 1 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007. The reprint incorporates all the amendments to the notice as at 4 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -355,5 +357,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Takeovers Code (Fulton Hogan Limited) Exemption Notice 2009 (SR 2009/379): [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/379-takeovers-code-fulton-hogan-limited-exemption-notice-2009.md)
 
 [Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) Amendment Notice 2009](../2009/223-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-amendment-notice-2009.md#DLM2303713) (SR 2009/223)
