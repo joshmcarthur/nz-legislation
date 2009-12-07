@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2009-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2009-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2009
+**Version as at:** 7 December 2009
 
 **Assent:** 3 December 1985
 
@@ -962,6 +962,12 @@ Provided that a supply of services shall, in respect of any such contract, be de
 
 (6AB) For the purposes of this Act, a levy that is paid to the New Zealand Fire Service Commission under section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) and is not a penalty surcharge or interest payable under that Act is treated as being consideration for a supply of services to the insured person in the course or furtherance of a taxable activity carried on by the Commission.
 
+(6AC) For the purposes of this Act, a levy that is paid under the [Waste Minimisation Act 2008](../2008/89-waste-minimisation-act-2008.md#DLM999800) is treated as being consideration for a supply of services in the course or furtherance of a taxable activity. For the purposes of this subsection, the payment of the levy includes, and is for, the following transactions:
+
+- (a) a payment made by a waste disposal facility user to a waste disposal facility operator; and
+- (b) a payment made by a waste disposal facility operator to the Secretary for the Ministry for the Environment; and
+- (c) a payment made by the Secretary to a funding recipient or territorial authority to fund waste minimisation activities in the community as described in [section 30](../2008/89-waste-minimisation-act-2008.md#DLM1154598) of the Waste Minimisation Act 2008.
+
 (6B) For the purposes of this Act, any amount of road user charge paid on or after the 26th day of April 1993 pursuant to section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) shall be deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 (6C) For the purposes of this Act, the amount of any deposit specified in, and paid under, section [127A](../1993/87-electoral-act-1993.md#DLM309440) or section [144](../1993/87-electoral-act-1993.md#DLM309498) or section [146F](../1993/87-electoral-act-1993.md#DLM309617) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) is deemed to be consideration (inclusive of tax) for a supply of services by the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) in the course or furtherance of a taxable activity, and that supply is deemed to take place when and if the deposit is forfeited under section [127A(3)](../1993/87-electoral-act-1993.md#DLM309440) or section [144(3)](../1993/87-electoral-act-1993.md#DLM309498) or section [146F(3)](../1993/87-electoral-act-1993.md#DLM309617) of that Act.
@@ -1118,6 +1124,7 @@ will, for the avoidance of doubt but subject to subsections [(17)](#DLM81877), [
 - Subsection (6A) was amended, as from 10 April 1995, by section 3(2)(a) Goods and Services Tax Amendment Act 1995 (1995 No 22) by substituting the words “carried on by the Land Transport Safety Authority” for the words “carried on by the Ministry of Transport”.
 - Subsection (6A) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words “Land Transport New Zealand” for the words “the Land Transport Safety Authority”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Subsection (6AB) was inserted, as from 1 October 1986, by section [155](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356092) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 5(6AC): inserted (with effect on 1 July 2009), on 7 December 2009, by [section 147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226671) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Subsection (6B) was inserted, as from 3 December 1985, by section 5(1) Goods and Service Tax Amendment Act 1986 (1986 No 43).
 - Subsection (6B) was substituted, as from 1 October 1989, by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75).
 - Subsection (6B) was substituted, as from 26 April 1993, by section 3(1) Goods and Services Tax Amendment Act 1993 (1993 No 10), with respect to road user charges paid on or after that date.
@@ -1273,6 +1280,24 @@ This Act shall bind the Crown.
 
 (2) For the purposes of this Act, goods and services shall be deemed to be supplied in New Zealand if the supplier is resident in New Zealand, and shall be deemed to be supplied outside New Zealand if the supplier is a non-resident:
 
+(2B) To the extent to which a supply of services consists of the facilitation of inbound tour operations, the supply is chargeable with tax under subsection (1), and [section 11A](#DLM83012) does not apply to that part of the supply.
+
+(2C) Despite subsection (2B), the part of the supply that consists of the facilitation of inbound tour operations is charged at the rate of 0% if—
+
+- (a) a registered person supplies the services in the period from 1 July 2007 to 30 June 2008 (the **transitional period**); and
+- (b) the consideration for the supply is an amount quantified—
+  - (i) on the basis of the person's gross margin attributable to the facilitation of inbound tour operations; or
+  - (ii) by other means that the Commissioner is able to verify.
+
+(2D) For the purposes of subsection (2C)(b), the amount of the consideration must be—
+
+- (a) calculated for each of the person's taxable periods that fall in the transitional period:
+- (b) for any days in the person's taxable period that fall outside the transitional period, apportioned on a pro rata basis.
+
+(2E) If a registered person has supplied services in the transitional period by way of the facilitation of inbound tour operations and tax was paid under this section in relation to the services, the person is entitled to a refund of the amount of tax paid. They must apply for the refund in writing within the period that starts on the date of Royal assent of the [Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226500) and ends 6 months after that date.
+
+(2F) For the purposes of subsections (2B) and (2C), services that consist of the facilitation of inbound tour operations means the services that a registered person provides in packaging 1 or more domestic tourism products and services in New Zealand and selling them outside New Zealand to a non-resident person. The tourism products and services may include accommodation, meals, transport, and other activities.
+
 (3) Despite subsection [(2)](#DLM82299), goods and services are treated as being supplied in New Zealand if the supplier is a non-resident and either—
 
 - (a) the goods are in New Zealand at the time of the supply; or
@@ -1311,6 +1336,11 @@ This Act shall bind the Crown.
 - Subsection (1) was amended, as from 1 July 1989, by section 15(1) Finance Act 1989 (1989 No 13) by substituting the expression “12.5 percent” for the expression “10 percent”.
 - Subsection (2) was amended, as from 25 November 2003, by section [146(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “a non-resident” for the words “not resident in New Zealand”.
 - Subsection (2) proviso was repealed, as from 1 July 2003, by section [154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(2B): inserted (with effect on 1 July 2007), on 7 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2C): inserted (with effect on 1 July 2007), on 7 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2D): inserted (with effect on 1 July 2007), on 7 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2E): inserted (with effect on 1 July 2007), on 7 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2F): inserted (with effect on 1 July 2007), on 7 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Subsection (3) was inserted, as from 1 July 2003, by section [154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Subsection (3) was amended, as from 25 November 2003, by section [146(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “a non-resident” for the words “not resident in New Zealand”.
 - Subsection (4) was inserted, as from 1 July 2003, by section [154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -6072,7 +6102,7 @@ This Act is the Climate Change Response (Emissions Trading) Amendment Act 2008.
 
 ### 1 General
 
-This is an eprint of the Goods and Services Tax Act 1985. It incorporates all the amendments to the Act as at 6 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Goods and Services Tax Act 1985. It incorporates all the amendments to the Act as at 7 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6081,6 +6111,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 145–147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 704–713](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698)
 
