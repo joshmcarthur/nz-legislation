@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 8 December 2009
 
 Silvia Cartwright, Governor-General
 
@@ -189,9 +189,15 @@ SR 2000/81 r 6
 - (f) that all persons who enter the prison comply with the Act, these regulations, and the rules:
 - (g) that all records to which any person is entitled to have access under the Act, these regulations, or on written authority from the chief executive, are produced to that person within the time limit set out in the relevant enactment or authority or, if there is no such time limit, reasonably promptly.
 
-(3) Subclause (2) does not limit any of the duties conferred or imposed on the manager by the Act, these regulations, any instructions issued under [section 196](../../../act/public/2004/50-corrections-act-2004.md#DLM297114) of the Act, any management contract, or any other enactment.
+(3) Subclause (2) does not limit any of the duties conferred or imposed on the manager by the Act, these regulations, any instructions issued under [section 196](../../../act/public/2004/50-corrections-act-2004.md#DLM297114) of the Act, any prison management contract, or any other enactment.
 
 SR 2000/81 r 12
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(3): amended, on 8 December 2009, by [section 8(2)](../../../act/public/2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+
+</details>
 
 <a id="DLM315496"></a>
 
@@ -4887,7 +4893,7 @@ Date of notification in *Gazette*: 10 March 2005.
 
 ### 1 General
 
-This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 8 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -4899,7 +4905,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4927,6 +4933,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59): [section 8(2)](../../../act/public/2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329)
 
 [Corrections Amendment Regulations 2008](../2008/371-corrections-amendment-regulations-2008.md#DLM1659000) (SR 2008/371)
 
