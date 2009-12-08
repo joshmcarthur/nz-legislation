@@ -10,7 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Unit Register) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2008-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 December 2009
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 29th day of September 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to section 30G of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Economic Development.
+
+Pursuant to [section 30G](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1661794) of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -48,20 +56,14 @@ In these regulations, unless the context otherwise requires,—
 
 **crime involving dishonesty** means—
 
-- (a) any crime specified in [Part 10](../../../act/public/1961/43-crimes-act-1961.md#DLM329883) of the Crimes Act 1961 other than the crimes specified in sections 267 to 272 of that Act; and
+- (a) any crime specified in [Part 10](../../../act/public/1961/43-crimes-act-1961.md#DLM329883) of the Crimes Act 1961 other than the crimes specified in [sections 267 to 272](../../../act/public/1961/43-crimes-act-1961.md#DLM330497) of that Act; and
 - (b) any equivalent crime under the law of a jurisdiction other than New Zealand
-
-**Crown holding account**—
-
-- (a) means a holding account that is—
-  - (i) held on behalf of the Crown by the direction of the Minister of Finance under [section 6](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159523) of the Act; and
-  - (ii) administered by the Registrar for the purposes of meeting New Zealand's obligations under the Convention or the Protocol; and
-- (b) excludes a holding account held by a government agency or Crown entity in its own right for the purposes of meeting its business or corporate objectives
 
 **qualified person** means a person—
 
-- (a) whose name has been entered on a register kept for the purposes of section 56 or 57 of the Act; or
-- (b) who is entitled to receive, or who has received, an allocation of New Zealand units free of charge in accordance with an allocation plan; or
+- (a) who is a member of an unincorporated body whose name is entered on a register kept for the purposes of [section 56](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662486) or [57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act; or
+- (ab) who is a person, other than a person referred to in paragraph (a), whose name is entered on a register; or
+- (b) who is entitled to receive, or who has received, an allocation of New Zealand units free of charge in accordance with [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662498) of Part 4 of the Act; or
 - (c) who, if an individual,—
   - (i) is 18 years of age or older; and
   - (ii) is not—
@@ -69,7 +71,7 @@ In these regulations, unless the context otherwise requires,—
     - (B) subject to a property order under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
     - (C) subject to a personal order under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) that reflects adversely on the person's competence to manage his or her own affairs in relation to his or her property or capacity to make or to communicate decisions relating to any particular aspect or aspects of his or her personal care or welfare; or
     - (D) prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under [section 382](../../../act/public/1993/105-companies-act-1993.md#DLM323249), [383](../../../act/public/1993/105-companies-act-1993.md#DLM323252), or [385](../../../act/public/1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993; or
-    - (E) a person who has been convicted of an offence under any of [sections 377](../../../act/public/1993/105-companies-act-1993.md#DLM323244) to [380](../../../act/public/1993/105-companies-act-1993.md#DLM323247) of the Companies Act 1993 or a crime involving dishonesty; or
+    - (E) a person who has been convicted of an offence under any of [sections 377 to 380](../../../act/public/1993/105-companies-act-1993.md#DLM323244) of the Companies Act 1993 or a crime involving dishonesty; or
     - (F) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508); or
     - (G) a person to whom a provision that is, under the law of a jurisdiction other than New Zealand, equivalent to any of the provisions specified in subsubparagraphs (A) to (F) applies; or
 - (d) who, if not an individual,—
@@ -86,13 +88,22 @@ In these regulations, unless the context otherwise requires,—
     - (F) has been convicted of an offence under any of [sections 377](../../../act/public/1993/105-companies-act-1993.md#DLM323244) to [380](../../../act/public/1993/105-companies-act-1993.md#DLM323247) of the Companies Act 1993 or a crime involving dishonesty; and
   - (iii) is not, under the law of a jurisdiction other than New Zealand, an entity that—
     - (A) is subject to management equivalent to statutory management under the [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144263); or
-    - (B) has been convicted of an offence equivalent to an offence under any of [sections 377](../../../act/public/1993/105-companies-act-1993.md#DLM323244) to [380](../../../act/public/1993/105-companies-act-1993.md#DLM323247) of the Companies Act 1993 or a crime involving dishonesty
+    - (B) has been convicted of an offence equivalent to an offence under any of [sections 377 to 380](../../../act/public/1993/105-companies-act-1993.md#DLM323244) of the Companies Act 1993 or a crime involving dishonesty
 
 **Registrar** means the Registrar appointed under [section 11](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159532) of the Act
 
 **registry user name** means a unique identifier personal to an individual and obtained via the Registry's Internet site
 
 **unit register** means the register specified in [section 18](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159540) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **Crown holding account**: revoked, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3(1) **qualified person** paragraph (a): substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3(1) **qualified person** paragraph (ab): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3(1) **qualified person** paragraph (b): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
 
 ### Opening holding accounts
 
@@ -140,11 +151,64 @@ The Registrar may require an applicant to provide any additional information rea
 
 (1) Two or more persons may hold a holding account jointly if each person is a qualified person.
 
-(2) Persons that hold a holding account jointly are jointly and severally liable regarding any matter arising with respect to the account.
+(2) Each person who holds or held a holding account jointly is jointly and severally liable, in respect of the period or any part of the period during which the person holds or held the account jointly, for any matter arising with respect to the account.
 
-(3) With respect to a holding account held jointly, any declaration that must be signed by an account holder under these regulations must be signed by each account holder of that holding account.
+(3) In the case of a holding account held jointly, any declaration that must be signed by an account holder under these regulations must be signed by each person who holds the holding account jointly.
 
-(4) With respect to a proposed holding account to be held jointly, any declaration that must be signed by a proposed account holder under these regulations must be signed by each proposed account holder of that proposed holding account.
+(4) In the case of a proposed holding account to be held jointly, any declaration that must be signed by the proposed account holder under these regulations must be signed by each person who proposes to hold the holding account jointly.
+
+(5) The Registrar may add or remove a member of an unincorporated body as an account holder of a holding account if—
+
+- (a) the holding account is held jointly by the members of the unincorporated body; and
+- (b) the Registrar receives notification under [section 157A(2)(b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM2643524) of the Act that the member has joined or left the unincorporated body (as applicable).
+
+(6) If a holding account is held jointly other than by members of an unincorporated body, and a person who is an account holder wishes to be removed as an account holder or a person wishes to be added as an account holder, then—
+
+- (a) the account holder may submit a request to the Registrar to add or remove the person as an account holder; and
+- (b) for the purposes of paragraph (a), the account holder must provide—
+  - (i) the name of the holding account; and
+  - (ii) the account number; and
+  - (iii) the name and contact details of the person being added or removed; and
+- (c) the Registrar may not add or remove the person as an account holder unless the Registrar has received a declaration signed by the account holder that contains a statement that the account holder authorises the addition or removal of the person as an account holder.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
+
+<a id="DLM2647513"></a>
+
+#### 6A Nominated entities of consolidated groups
+
+(1) This regulation applies if the nominated entity of a consolidated group gives notice to the chief executive under [section 152(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662727) of the Act that—
+
+- (a) the nominated entity is to cease to be the agent for the consolidated group; and
+- (b) another entity that is a member of the consolidated group is to become the agent for the consolidated group.
+
+(2) The nominated entity must give the Registrar—
+
+- (a) a copy of the notice; and
+- (b) the information referred to in [regulation 4(2)(b)](#DLM1313024) for the entity that is to become the agent of the consolidated group.
+
+(3) The nominated entity must comply with subclause (2) no later than 10 working days after the date on which the entity gave notice to the chief executive.
+
+(4) The Registrar must—
+
+- (a) remove the nominated entity as the account holder of the holding account in the name of the consolidated group; and
+- (b) add the entity that is to become the agent for the consolidated group as the account holder; and
+- (c) notify the entity that it has been added as the account holder of the holding account in the name of the consolidated group.
+
+(5) The Registrar must comply with subclause (4)—
+
+- (a) as soon as practicable after the date on which the Registrar received a copy of the notice and the information; or
+- (b) on a later date specified in the notice as the date on which the nominated entity will cease to be the agent for the consolidated group.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
 
 ### Transfer of units
 
@@ -249,9 +313,9 @@ To be a primary representative, a person must be—
 (1) An account holder or proposed account holder—
 
 - (a) who is an individual—
-  - (i) may appoint at least 1 but no more than 3 primary representatives (including the account holder if the account holder elects to operate the holding account) to operate the holding account on the account holder's behalf; but
+  - (i) may appoint at least 1 but no more than 5 primary representatives (including the account holder if the account holder elects to operate the holding account) to operate the holding account on the account holder's behalf; but
   - (ii) must, at all times, have at least 1 person who is authorised to operate the account holder's account (which person may be either the holding account holder or a primary representative):
-- (b) that is not an individual must appoint at least 1 but no more than 3 primary representatives to operate the holding account on the account holder's behalf.
+- (b) that is not an individual must appoint at least 1 but no more than 5 primary representatives to operate the holding account on the account holder's behalf.
 
 (2) An account holder or a proposed account holder may appoint a primary representative by submitting a request to appoint a primary representative via the Registry's Internet site.
 
@@ -266,7 +330,7 @@ To be a primary representative, a person must be—
   - (iv) postal address; and
   - (v) telephone number; and
   - (vi) email address; and
-  - (vii) if there are already 3 primary representatives in respect of the account holder's holding account, the full legal name and registry user name of the primary representative who is to be replaced.
+  - (vii) if there are already 5 primary representatives in respect of the account holder's holding account, the full legal name and registry user name of the primary representative who is to be replaced.
 
 (4) The Registrar may not register the appointment of a primary representative unless the Registrar has received a declaration signed by the account holder or the proposed account holder that contains a statement that—
 
@@ -279,6 +343,14 @@ To be a primary representative, a person must be—
 (5) The acts of a primary representative via the Registry's Internet site with respect to the operation of an account holder's holding account and the recording of possession are binding on the account holder.
 
 (6) To avoid doubt, a primary representative may not make a declaration required under these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1)(a)(i): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 15(1)(b): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 15(3)(c)(vii): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
 
 <a id="DLM1634240"></a>
 
@@ -395,19 +467,53 @@ The [Climate Change (Unit Register) Regulations 2007](https://github.com/joshmca
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM1634248"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 November 2008, replace the [Climate Change (Unit Register) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/335-climate-change-unit-register-regulations-2007.md) to account for changes to the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583) that established an emissions trading system. These regulations set out the various requirements in relation to the Registry established under [section 10](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159530) of the Climate Change Response Act 2002. The purpose of the Registry is to—
-
-- ensure the accurate accounting of the issue, holding, transfer, retirement, and cancellation of the various units specified in the Protocol to the United Nations Framework Convention on Climate Change (1997); and
-- facilitate the implementation, operation, and administration of a greenhouse gas emissions trading scheme in New Zealand that assists New Zealand in meeting its international obligations under the United Nations Framework Convention on Climate Change (1992) and the Protocol to the United Nations Framework Convention on Climate Change (1997).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 2 October 2008.
 
-These regulations are administered by the Ministry of Economic Development.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Climate Change (Unit Register) Regulations 2008. The reprint incorporates all the regulations to the regulations as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57): [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617)
