@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 8 December 2009
 
 **Assent:** 20 December 1994
 
@@ -208,8 +208,6 @@ as the context requires
 **Consideration**, in [section 91](#DLM353604) of this Act, has the same meaning as in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007
 
 **Contested act of assistance** is defined in [section 173B](#DLM357927)
-
-**Contested tax** is defined in [section 173B](#DLM357927)
 
 **contract payment**, for the purpose of [section 141AA](#DLM356425), has the meaning given by section YA 1 of the Income Tax Act 2007
 
@@ -941,6 +939,7 @@ under the tax law
 - Section 3(1) **consideration**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **contract payment**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **contested act of assistance**: inserted, on 20 May 1999, by [section 62(1)(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) **contested tax**: repealed, on 8 December 2009, by [section 128](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226644) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 3(1) **contested tax**: inserted, on 20 May 1999, by [section 62(1)(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **contract payment**: inserted, on 21 December 2004, by [section 88(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **co-operative company**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -1588,7 +1587,7 @@ There shall continue to be a Department of State, to be known as the Inland Reve
 
 (6) The Commissioner may give the notice by personal delivery to an addressee that is a corporate body, if the personal delivery is made to the addressee's office during working hours.
 
-(7) The Commissioner may give the notice by an electronic means of communication to the addressee, if the Commissioner complies with the Electronic Transactions Act 2002.
+(7) The Commissioner may give the notice to the addressee by an electronic means of communication unless there are reasonable grounds to suppose that the notice will not be received by the addressee. This subsection overrides the consent provisions of the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md).
 
 (8) The Commissioner may give the notice by post—
 
@@ -1609,6 +1608,7 @@ There shall continue to be a Department of State, to be known as the Inland Reve
 - Section 14(1)(d): amended, on 1 April 1995, by [section 104(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232671) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 14(1)(e): inserted, on 1 April 1995, by [section 104(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232671) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 14: substituted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 14(7): substituted, on 8 December 2009, by [section 129](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226649) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 14(9): substituted, on 1 April 2005, by [section 170](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401586) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
@@ -4586,7 +4586,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 (4) Subject to [section 80D](#DLM352149), the Commissioner may not issue an income statement to a person to whom subsection (1) applies.
 
-(5) The Commissioner must issue an income statement to a natural person to whom none of [section 33A(1)](#DLM351039), (2) and (2B) applies.
+(5) The Commissioner may issue an income statement to a natural person to whom none of [section 33A(1)](#DLM351039), (2) and (2B) applies.
 
 <details><summary>Amendment history</summary>
 
@@ -4737,6 +4737,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(3): amended, by [section 13(3)](../1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md#DLM410787) and [(4)](../1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md#DLM410770) Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59).
 - Section 33A(3)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 33A(4): amended, by [section 13(3)](../1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md#DLM410787) and [(4)](../1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md#DLM410770) Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59).
+- Section 33A(5): amended, on 8 December 2009, by [section 134(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -5704,7 +5705,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - (a) a properly authorised officer of the Ministry of Forestry; or
 - (b) any other person suitably qualified to give a certificate.
 
-(3) The question whether trees are planted mainly for the purposes of timber production arises under the definitions of **listed horticultural plant** and **non-listed horticultural plant** in section YA 1 of the Income Tax Act 2007 and under schedule 20, part A, item 8 of that Act.
+(3) The question whether trees are planted mainly for the purposes of timber production arises under the definitions of **listed horticultural plant** and **non-listed horticultural plant** in section YA 1 of the Income Tax Act 2007 and under [schedule 20](../2007/97-income-tax-act-2007.md#DLM1523373), part A, item 9 of that Act.
 
 (4) A certificate as to whether trees are planted mainly for the purposes of timber production provides conclusive evidence on the question if it is given by—
 
@@ -5718,6 +5719,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 - Section 44C: inserted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 - Section 44C(1): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 44C(3): amended (with effect on 1 April 2008), on 7 December 2009, by [section 135(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517746) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 44C(3): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -7544,20 +7546,13 @@ In addition to the returns mentioned in [sections 33](#DLM351027), [41 to 44](#D
 
 <a id="DLM352140"></a>
 
-#### 80C Natural person to request income statement
+#### 80C Requests for income statements
 
-(1) A person to whom [section 33A(5)](#DLM351039) refers and who has not received an income statement must request the Commissioner to issue an income statement.
-
-(1A) Subsection (1) does not apply to a person who has received resident passive income from which insufficient RWT was withheld due to an error made by the payer.
-
-(2) The request must be received by the Commissioner no later than the person's terminal tax date for the tax year to which the income statement relates.
-
-(3) *\[Repealed\]*
-
-(4) A person to whom [section 33A(1)](#DLM351039) applies may at any time after the end of the person's tax year request the issue of an income statement relating to that year.
+A person to whom [section 33A(1)](#DLM351039) applies may, at any time after the end of the person's tax year, request the issue of an income statement relating to that year.
 
 <details><summary>Amendment history</summary>
 
+- Section 80C: substituted, on 8 December 2009, by [section 136(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517747) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Part 3A section 80C: inserted, by [section 22(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431953) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 80C(1A): inserted, by [section 66(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39084) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 80C(1A): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -7582,11 +7577,11 @@ In addition to the returns mentioned in [sections 33](#DLM351027), [41 to 44](#D
   - (iii) dividends; and
 - (b) did not derive in the tax year any income that is not referred to in paragraph (a); and
 - (c) is a person—
-  - (i) to whom [section 33A(1)](#DLM351039) does not apply:
+  - (i) *\[Repealed\]*
   - (ii) to whom [section 33A(1)](#DLM351039) does apply and who requests the Commissioner to issue an income statement:
   - (iii) to whom [section 33A(1)](#DLM351039) does apply and who is required by section RD 4(2) of the Income Tax Act 2007 to provide to the Commissioner an employer monthly schedule relating to a PAYE income payment that the person derived in the tax year.
 
-(2) Despite subsection (1), the Commissioner may issue an income statement to a person at any time if the Commissioner considers the person has received income in a tax year.
+(2) Despite subsection (1), the Commissioner may issue an income statement to a person, or require a person to apply for an income statement, at any time if the Commissioner considers the person has received income in a tax year.
 
 (3) The Commissioner may issue more than one income statement in respect of a tax year to a person.
 
@@ -7596,8 +7591,10 @@ In addition to the returns mentioned in [sections 33](#DLM351027), [41 to 44](#D
 - Section 80D(1): substituted, by [section 115(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232683) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 80D(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80D(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 80D(1)(c)(i): repealed, on 8 December 2009, by [section 137(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226658) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 80D(1)(c)(iii): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 80D(1)(c)(iii): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 80D(2): amended, on 8 December 2009, by [section 137(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226658) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 80D(2): amended, by [section 65(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70824) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 80D(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80D(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -8383,16 +8380,14 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 
 (1) This section applies to a person to whom the Commissioner has given a notice of entitlement for a tax year.
 
-(2) The person must, in the time within which they are required to file their return of income for the tax year, give the Commissioner a statement setting out—
-
-- (a) a complete statement of their family scheme income signed by the person; and
-- (b) a complete statement of the family scheme income for the tax year of their spouse, civil union partner, or de facto partner signed by that person.
+(2) The person must, in the time within which they are required to file their return of income for the tax year, give the Commissioner a complete statement of their family scheme income for the tax year, including the family scheme income of their spouse, civil union partner, or de facto partner, as applicable.
 
 2004 No 35 [s KD 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 80KV: inserted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KV(2): substituted, on 8 December 2009, by [section 138(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517749) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -11055,7 +11050,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 <details><summary>Amendment history</summary>
 
-- This heading: inserted, on 21 June 2005, by [section 140](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356072) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Heading: inserted, on 21 June 2005, by [section 140](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356072) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
 </details>
 
@@ -11063,17 +11058,17 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 #### 91AAN Determinations on rates for diminishing value of environmental expenditure
 
-(1) A person or a group of persons may request the Commissioner in writing to set a rate or an assumed life for the purpose of section DB 46 of the Income Tax Act 2007.
+(1) A person or a group of persons may request the Commissioner in writing to set a rate or an assumed life for the purpose of [section DB 46](../2007/97-income-tax-act-2007.md#DLM1513710) of the Income Tax Act 2007.
 
-(2) The Commissioner may determine that the person, group, or a class of persons is to use for a type of expenditure listed in schedule 19, part A of the Income Tax Act 2007 or, for expenditure that is part of such a type of expenditure, for the purposes of section DB 46(4)(c) of that Act,—
+(2) The Commissioner may determine that the person, group, or a class of persons is to use for a type of expenditure listed in [schedule 19](../2007/97-income-tax-act-2007.md#DLM1523354), part A of the Income Tax Act 2007 or, for expenditure that is part of such a type of expenditure, for the purposes of [section DB 46(4)(c)](../2007/97-income-tax-act-2007.md#DLM1513710) of that Act,—
 
-- (a) a diminishing value rate that is a banded rate set out in schedule 12, column 1 of that Act:
-- (b) a straight-line rate that is a banded rate set out in schedule 12, column 2 of that Act.
+- (a) a diminishing value rate that is a banded rate set out in [schedule 12](../2007/97-income-tax-act-2007.md#DLM1523344), column 1 of that Act:
+- (b) a straight-line rate that is a banded rate set out in [schedule 12](../2007/97-income-tax-act-2007.md#DLM1523344), column 2 of that Act.
 
 (3) The Commissioner may decline to issue a determination under subsection (1) if—
 
 - (a) the information that is supplied to the Commissioner by the person or group is insufficient for the calculation of an appropriate rate:
-- (b) the Commissioner considers that the alternative rate for the expenditure differs from the banded rate set out for the expenditure in schedule 19 of the Income Tax Act 2007, or in an existing applicable determination, by less than half the difference between that banded rate and the banded rate that is next closest to the alternative rate.
+- (b) the Commissioner considers that the alternative rate for the expenditure differs from the banded rate set out for the expenditure in [schedule 19](../2007/97-income-tax-act-2007.md#DLM1523354) of the Income Tax Act 2007, or in an existing applicable determination, by less than half the difference between that banded rate and the banded rate that is next closest to the alternative rate.
 
 (4) In making a determination, the Commissioner may take into account—
 
@@ -11111,7 +11106,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 <details><summary>Amendment history</summary>
 
-- This heading: inserted, on 1 April 2007, by [section 193](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401614) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Heading: inserted, on 1 April 2007, by [section 193](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401614) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -11176,7 +11171,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 #### 91AAQ Determination on insurer as non-attributing active CFC
 
-(1) A person may apply in writing to the Commissioner for a determination that, for the purposes of section EX 21B of the Income Tax Act 2007,—
+(1) A person may apply in writing to the Commissioner for a determination that, for the purposes of [section EX 21B](../2007/97-income-tax-act-2007.md#DLM2550747) of the Income Tax Act 2007,—
 
 - (a) a CFC is a non-attributing active CFC, if the CFC satisfies subsection (2); or
 - (b) the members of a group of CFCs are non-attributing active CFCs, if the members satisfy subsection (3).
@@ -11242,7 +11237,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 #### 91AAR Determination relating to eligible relocation expenses
 
-(1) The Commissioner may determine that a type of expenditure is an eligible relocation expense for the purposes of section CW 17B of the Income Tax Act 2007, [section CW 13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, and section CB 12(1B) of the Income Tax Act 1994.
+(1) The Commissioner may determine that a type of expenditure is an eligible relocation expense for the purposes of [section CW 17B](../2007/97-income-tax-act-2007.md#DLM2539604) of the Income Tax Act 2007, [section CW 13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, and section CB 12(1B) of the Income Tax Act 1994.
 
 (2) The determination may set out the income year or income years for which it is to apply, but may not apply for income years before the 2002–03 income year.
 
@@ -11324,7 +11319,7 @@ In this Part—
 - (b) the [Gaming Duties Act 1971](../1971/34-gaming-duties-act-1971.md#DLM398477); or
 - (c) the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), except [sections 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) and [13](../1985/141-goods-and-services-tax-act-1985.md#DLM83076) of that Act; or
 - (d) the [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728); or
-- (e) the Income Tax Act 1994, on an application to which [section YA 4(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 applies, except to the extent to which the matter in question is or could have been, before the repeal of the Income Tax Act 1994 the subject of a determination of the Commissioner under—
+- (e) the Income Tax Act 1994, except to the extent to which the matter in question is or could have been, before the repeal of the Income Tax Act 1994 the subject of a determination of the Commissioner under—
   - (i) [sections 90](#DLM353323) or [90AC](#DLM353362) of this Act in relation to a financial arrangement; or
   - (iA) [section 90A](#DLM353391) of this Act in relation to the extent to which a financial arrangement provides funds to a party under the arrangement; or
   - (ii) [section 91](#DLM353604) of this Act in relation to petroleum mining; or
@@ -11332,7 +11327,7 @@ In this Part—
   - (iv) any of sections EG 4, EG 10, EG 11, and EG 12 of the Income Tax Act 1994 in relation to depreciable property; or
   - (v) section EL 4 of the Income Tax Act 1994 in relation to specified livestock; or
   - (vi) section EL 9(3) of the Income Tax Act 1994 in relation to non-specified livestock; or
-- (eb) the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), on an application to which [section ZA 4(1)(a)(i)](../2007/97-income-tax-act-2007.md#DLM1523182) of the Income Tax Act 2007 applies, except to the extent to which the matter in question is or could be the subject of a determination of the Commissioner under—
+- (eb) the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), except to the extent to which the matter in question is or could be the subject of a determination of the Commissioner under—
   - (i) [sections 90](#DLM353323) or [90AC](#DLM353362) in relation to a financial arrangement; or
   - (ii) [section 90A](#DLM353391) in relation to the extent to which a financial arrangement provides funds to a party under the arrangement; or
   - (iii) [section 91](#DLM353604) in relation to petroleum mining; or
@@ -11350,7 +11345,7 @@ In this Part—
   - (i) any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e) or (eb); or
   - (ii) section RD 24 of the Income Tax Act 2007.
 
-(1A) The Commissioner may make a binding ruling under section [91GB](#DLM354162).
+(1A) The Commissioner may make a binding ruling under [section 91GB](#DLM354162).
 
 (2) The Commissioner may also make a binding ruling on how the Commissioner will exercise his or her discretion under a provision specified in subsection (1).
 
@@ -11370,6 +11365,7 @@ In this Part—
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91C: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91C(1)(e): amended (with effect on 1 April 2008), on 7 December 2009, by [section 139(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226659) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 91C(1)(e): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91C(1)(e)(i): amended, on 20 May 1999, by [section 76(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28957) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91C(1)(e)(iA): inserted, by [section 74(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412697) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -11377,6 +11373,7 @@ In this Part—
 - Section 91C(1)(e)(vi): inserted, on 23 September 1997, by [section 74(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412697) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91C(1)(e)(iA):substituted, on 20 May 1999, by [section 76(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28957) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91C(1)(eb): inserted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91C(1)(eb): amended (with effect on 1 April 2008), on 7 December 2009, by [section 139(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226659) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 91C(1)(eb): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)(ec): inserted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)(f): amended (with effect from 1 April 2005), on 19 December 2007, by [section 230(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -11431,11 +11428,11 @@ Anything that does not contain these statements is not a public ruling.
 
 <details><summary>Amendment history</summary>
 
-- Part 5A comprising sections 91DA was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1) was substituted, as from 20 May 1999, by section [77(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28958) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (1)(e) was substituted by section [82(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149703) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
-- Subsection (1)(e) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” in both places they appear.
-- Subsection (3) was inserted, as from 20 May 1999, by section [77(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28958) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Part 5A comprising sections 91DA: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91DA(1): substituted, on 20 May 1999, by [section 77(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28958) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DA(1)(e): substituted, by [section 82(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149703) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DA(1)(e): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91DA(3): inserted, on 20 May 1999, by [section 77(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28958) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11455,7 +11452,7 @@ the Commissioner must apply the taxation law in relation to the person and the a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 9DB: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (2) was repealed, as from 20 May 1999, by section [78(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28959) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 9DB(2): repealed, on 20 May 1999, by [section 78(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28959) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11479,10 +11476,11 @@ the Commissioner must apply the taxation law in relation to the person and the a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91DC: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91DC was substituted, as from 20 May 1999, by section [79(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28960) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” wherever they appear.
-- Subsection (1)(b) and (c) were substituted by section [83(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149704) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
-- Subsection (1)(d) was inserted by section [83(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149704) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
+- Section 91DC: substituted, on 20 May 1999, by [section 79(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28960) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DC: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91DC(1)(b): substituted, by [section 83(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149704) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DC(1)(c): substituted, by [section 83(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149704) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DC(1)(d) was inserted by section [83(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149704) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
 
 </details>
 
@@ -11501,9 +11499,9 @@ the Commissioner must apply the taxation law in relation to the person and the a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91DD: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” in both places they appear.
-- Subsection (2)(b) was amended, as from 20 May 1999, by section [80(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28961) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the words “or income year”.
-- Subsection (2)(c) was amended, as from 20 May 1999, by section [80(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28961) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the words “or income year”.
+- Section 91DD(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91DD(2)(b): amended, on 20 May 1999, by [section 80(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28961) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DD(2)(c): amended, on 20 May 1999, by [section 80(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28961) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11540,15 +11538,15 @@ Anything that does not contain these statements is not a notice of withdrawal of
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91DE: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (2) was substituted, as from 20 May 1999, by section [81(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (3) was substituted, as from 20 May 1999, by section [81(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(b) was substituted, as from 20 May 1999, by section [81(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4) was substituted by section [84(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
-- Subsection (4A) was inserted by section [84(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
-- Subsection (4A)(b)(i) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (5)(c) was amended, as from 20 May 1999, by section [81(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the words “or income year”.
-- Subsection (5)(c) was substituted by section [84(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
-- Subsection (5)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” in both places they appear.
+- Section 91DE(2): substituted, on 20 May 1999, by [section 81(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(3): substituted, on 20 May 1999, by [section 81(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(4)(b): substituted, on 20 May 1999, by [section 81(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(4): substituted, by [section 84(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 17 October 2002.
+- Section 91DE(4A): inserted, by [section 84(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DE(4A)(b)(i): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91DE(5)(c): amended, on 20 May 1999, by [section 81(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(5)(c): substituted, by [section 84(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DE(5)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -11593,29 +11591,30 @@ Anything that does not contain these statements is not a notice of withdrawal of
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91E: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1) was substituted, as from 20 May 1999, by section [82(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (3)(b) was amended, as from 1 October 1996, by section [75(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412698) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by inserting the word “, challenge,”.
-- Subsection (3)(b) was amended, as from 20 May 1999, by section [82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the expression “; or”.
-- Subsection (3)(c) was inserted, as from 20 May 1999, by section [82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(b) was substituted, as from 20 May 1999, by section [82(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(d)(i) was substituted, as from 20 May 1999, by section [82(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(d)(ii) was substituted, as from 23 September 1997, by section [75(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412698) Taxation (Remedial Provisions) Act 1997 (1997 No 74)
-- Subsection (4)(e) was amended, as from 20 May 1999, by section [82(5)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the words “a period or an income year” for the words “any period”.
-- Subsection (4)(e) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Subsection (4)(f) was substituted, as from 20 May 1999, by section [82(6)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(f) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Subsection (4)(g) was substituted, and subsection (4)(ga) was inserted, as from 20 May 1999, by section [82(7)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(g) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Subsection (4)(i) was amended, as from 26 November 1998, by section [29](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433494) Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107) by inserting the expression “; or”.
-- Subsection (4)(j) was inserted, as from 26 November 1998, by section [29](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433494) Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Subsection (4)(j) was amended, as from 25 November 2003, by section [121](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232699) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “generally accepted accounting practice” for the words “generally accepted accounting principle”.
-- Subsection (4A) was inserted by section 3(1) Tax Administration Amendment Act (No 2) 1995 (1995 No 72) with application with respect to tax on income derived as from 1 April 1996.
-- Subsection (4A) was substituted, as from 20 May 1999, by section [82(8)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4A) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Subsection (6)(d) was repealed, as from 1 April 2005, by section [111](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326294) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (6)(e) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by inserting the words “or the Income Tax 2004” after the words “Income Tax Act 1994”.
-- Subsection (6) was repealed, as from 21 June 2005, by section [141](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356075) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 91E(1): substituted, on 20 May 1999, by [section 82(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(3)(b): amended, on 1 October 1996, by [section 75(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412698) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 91E(3)(b): amended, on 20 May 1999, by [section 82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(3)(c): inserted, on 20 May 1999, by [section 82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(b): substituted, on 20 May 1999, by [section 82(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(d)(i): substituted, on 20 May 1999, by [section 82(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(d)(ii): substituted, on 23 September 1997, by [section 75(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412698) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74)
+- Section 91E(4)(e): amended, on 20 May 1999, by [section 82(5)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(e): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)(f): substituted, on 20 May 1999, by [section 82(6)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(f): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)(g): substituted, inserted, on 20 May 1999, by [section 82(7)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(4)(ga): substituted, inserted, on 20 May 1999, by [section 82(7)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(g): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)(i): amended, on 26 November 1998, by [section 29](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433494) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91E(4)(j): inserted, on 26 November 1998, by [section 29](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433494) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91E(4)(j): amended, on 25 November 2003, by [section 121](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232699) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 91E(4A): inserted, by section 3(1) of the Tax Administration Amendment Act (No 2) 1995 (1995 No 72).
+- Section 91E(4A): substituted, on 20 May 1999, by [section 82(8)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4A): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 91E(4A): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(6)(d): repealed, on 1 April 2005, by [section 111](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326294) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 91E(6)(e): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(6): repealed, on 21 June 2005, by [section 141](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356075) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
 </details>
 
@@ -11637,8 +11636,8 @@ the Commissioner must apply the taxation law in relation to the person and the a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91EA: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1A) was inserted, as from 20 May 1999, by section [83(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28964) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (2) was repealed, as from 20 May 1999, by section [83(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28964) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EA(1A): inserted, on 20 May 1999, by [section 83(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28964) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EA(2): repealed, on 20 May 1999, by [section 83(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28964) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11661,10 +11660,10 @@ the Commissioner must apply the taxation law in relation to the person and the a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91EB: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1)(b) was substituted, as from 20 May 1999, by section [84(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (1)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (2)(c) was substituted, as from 20 May 1999, by section [84(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (2)(d) was inserted, as from 20 May 1999, by section [84(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EB(1)(b): substituted, on 20 May 1999, by [section 84(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EB (1)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91EB(2)(c): substituted, on 20 May 1999, by [section 84(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EB(2)(d): inserted, on 20 May 1999, by [section 84(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11694,8 +11693,8 @@ the Commissioner must apply the taxation law in relation to the person and the a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91EC: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1) was substituted, as from 20 May 1999, by section [85(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28966) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (2) was substituted, as from 20 May 1999, by section [85(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28966) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EC(1): substituted, on 20 May 1999, by [section 85(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28966) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EC(2): substituted, on 20 May 1999, by [section 85(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28966) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11728,7 +11727,7 @@ The Commissioner may at any time request, by notice, further relevant informatio
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91EE: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91EE was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by inserting the words “, by notice,” after the word “request”.
+- Section 91EE: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -11781,8 +11780,8 @@ anything that does not contain these statements is not a private ruling.
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91EH: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1) was substituted, as from 20 May 1999, by section [86(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28967) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (1)(d) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 91EH(1): substituted, on 20 May 1999, by [section 86(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28967) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EH(1)(d): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -11805,12 +11804,12 @@ anything that does not contain these statements is not a private ruling.
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91EI: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (2)(c) was inserted, as from 20 May 1999, by section [87(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (2A) was inserted, as from 20 May 1999, by section [87(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (3)(b) was amended, as from 20 May 1999, by section [87(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the words “or income year”.
-- Subsection (3)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (3)(c) was amended, as from 20 May 1999, by section [87(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the words “withdrawal; and” for the word “withdrawal”.
-- Subsection (3)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 91EI(2)(c): inserted, on 20 May 1999, by [section 87(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EH(2A): inserted, on 20 May 1999, by [section 87(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EH(3)(b): amended, on 20 May 1999, by [section 87(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EH(3)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91EH(3)(c): amended, on 20 May 1999, by [section 87(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EH(3)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -11821,7 +11820,7 @@ anything that does not contain these statements is not a private ruling.
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91EJ: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91EJ was repealed, as from 20 May 1999, by section [88(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28969) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EJ: repealed, on 20 May 1999, by [section 88(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28969) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11831,7 +11830,7 @@ anything that does not contain these statements is not a private ruling.
 
 <details><summary>Amendment history</summary>
 
-- Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+- Part 5A comprising sections 91A to 91I: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
 </details>
 
@@ -11867,15 +11866,15 @@ anything that does not contain these statements is not a private ruling.
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91F: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (3)(b) was amended, as from 1 October 1996, by section [76(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412699) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by inserting the word “, challenge,”.
-- Subsection (3)(b) was amended, as from 20 May 1999, by section [89(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the expression “; or”.
-- Subsection (3)(c) was inserted, as from 20 May 1999, by section [89(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(b) was substituted, as from 20 May 1999, by section [89(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(d) was substituted, as from 23 September 1997, by section [76(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412699) Taxation (Remedial Provisions) Act 1997 (1997 No 74)
-- Subsection (4)(e) was substituted, as from 20 May 1999, by section [89(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(e) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (4)(g) was amended, as from 26 November 1998, by section [30](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433495) Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107) by inserting the expression “; or”, and subs (4)(h) was inserted.
-- Subsection (4)(h) was amended, as from 25 November 2003, by section [122](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232900) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “generally accepted accounting practice” for the words “generally accepted accounting principle”.
+- Section 91F(3)(b): amended, on 1 October 1996, by [section 76(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412699) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 91F(3)(b): amended, on 20 May 1999, by [section 89(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(3)(c): inserted, on 20 May 1999, by [section 89(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(4)(b): substituted, on 20 May 1999, by [section 89(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(4)(d): substituted, on 23 September 1997, by [section 76(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412699) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74)
+- Section 91F(4)(e): substituted, on 20 May 1999, by [section 89(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(4)(e): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91F(4)(g): amended, on 26 November 1998, by [section 30](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433495) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91F(4)(h): amended, on 25 November 2003, by [section 122](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232900) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
 
@@ -11897,8 +11896,8 @@ the Commissioner must apply the taxation law in relation to the arrangement in a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91FA: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1A) was inserted, as from 20 May 1999, by section [90(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28971) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (2) was repealed, as from 20 May 1999, by section [90(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28971) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FA(1A): inserted, on 20 May 1999, by [section 90(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28971) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FA(2): repealed, on 20 May 1999, by [section 90(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28971) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11921,10 +11920,10 @@ the Commissioner must apply the taxation law in relation to the arrangement in a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91FB: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1)(b) was substituted, as from 20 May 1999, by section [91(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (1)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (2)(c) was substituted, as from 20 May 1999, by section [91(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (2)(d) was inserted, as from 20 May 1999, by section [91(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FB(1)(b): substituted, on 20 May 1999, by [section 91(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FB: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91FB: substituted, on 20 May 1999, by [section 91(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FB: inserted, on 20 May 1999, by [section 91(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -11951,9 +11950,10 @@ the Commissioner must apply the taxation law in relation to the arrangement in a
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91FC: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1) was substituted, as from 20 May 1999, by section [92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsections (1A) and (1B) were inserted, as from 20 May 1999, by section [92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the words “in writing”.
+- Section 91FC: substituted, on 20 May 1999, by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FC(1A): inserted, on 20 May 1999, by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FC: inserted, on 20 May 1999, by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FC: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -11989,7 +11989,7 @@ The Commissioner may at any time request, by notice, further relevant informatio
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91FE: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91FE was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by inserting the words “, by notice,” after the word “request”.
+- Section 91FE: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -12057,8 +12057,8 @@ anything that does not contain these statements is not a product ruling.
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91FH: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91FH was substituted, as from 20 May 1999, by section [93(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28975) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (1)(e) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 91FH: substituted, on 20 May 1999, by [section 93(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28975) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FH: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -12069,7 +12069,7 @@ anything that does not contain these statements is not a product ruling.
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91FI: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91FI was repealed, as from 20 May 1999, by section [94(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28977) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FI: repealed, on 20 May 1999, by [section 94(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28977) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12109,17 +12109,18 @@ anything that does not contain these statements is not a notice of withdrawal of
 <details><summary>Amendment history</summary>
 
 - Part 5A section 91FJ: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (2) was substituted, as from 20 May 1999, by section [95(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (3) was substituted, and subsection (3A) was inserted, as from 20 May 1999, by section [95(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(b) was amended, as from 20 May 1999, by section [95(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the words “or income year”.
-- Subsection (4) was amended, as from 20 May 1999, by section [95(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the words “withdrawal; and” for the word “withdrawal”.
-- Subsection (4)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (4)(c) was inserted, as from 20 May 1999, by section [95(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (4)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (5)(c) was amended, as from 20 May 1999, by section [95(5)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the words “or income year”.
-- Subsection (5)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsections (5)(ca) and (cb) were inserted, as from 20 May 1999, by section [95(6)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Subsection (6) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “give notice of the withdrawal” for the words “notify the withdrawal in writing”.
+- Section 91FJ: substituted, on 20 May 1999, by [section 95(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ: substituted, and subsection (3A): inserted, on 20 May 1999, by [section 95(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ: amended, on 20 May 1999, by [section 95(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ: amended, on 20 May 1999, by [section 95(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91FJ: inserted, on 20 May 1999, by [section 95(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(4)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91FJ(5)(c): amended, on 20 May 1999, by [section 95(5)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(5)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91FJ(5)(ca): inserted, on 20 May 1999, by [section 95(6)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(5)(cb): inserted, on 20 May 1999, by [section 95(6)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(6): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -12127,7 +12128,7 @@ anything that does not contain these statements is not a notice of withdrawal of
 
 <details><summary>Amendment history</summary>
 
-- Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+- Part 5A comprising sections 91A to 91I: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
 </details>
 
@@ -12139,8 +12140,8 @@ A binding ruling does not apply from the date a taxation law is repealed or amen
 
 <details><summary>Amendment history</summary>
 
-- Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91G was substituted, as from 20 May 1999, by section [96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Part 5A comprising sections 91A to 91I: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91G: substituted, on 20 May 1999, by [section 96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12156,7 +12157,7 @@ A binding ruling does not apply from the date a taxation law is repealed or amen
 
 <details><summary>Amendment history</summary>
 
-- Sections 91GA to 91GI were inserted, as from 20 May 1999, by section [96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91GA: inserted, on 20 May 1999, by [section 96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12176,7 +12177,7 @@ A binding ruling does not apply from the date a taxation law is repealed or amen
 
 <details><summary>Amendment history</summary>
 
-- Sections 91GA to 91GI were inserted, as from 20 May 1999, by section [96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91GB: inserted, on 20 May 1999, by [section 96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12196,7 +12197,7 @@ A binding ruling does not apply from the date a taxation law is repealed or amen
 
 <details><summary>Amendment history</summary>
 
-- Sections 91GA to 91GI were inserted, as from 20 May 1999, by section [96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91GC: inserted, on 20 May 1999, by [section 96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12208,8 +12209,8 @@ The Commissioner may at any time request, by notice, further relevant informatio
 
 <details><summary>Amendment history</summary>
 
-- Sections 91GA to 91GI were inserted, as from 20 May 1999, by section [96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91GD was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by inserting the words “, by notice,” after the word “request”.
+- Section 91GD: inserted, on 20 May 1999, by [section 96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91GD: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -12221,7 +12222,7 @@ Before the Commissioner makes a status ruling, the Commissioner must give the ap
 
 <details><summary>Amendment history</summary>
 
-- Sections 91GA to 91GI were inserted, as from 20 May 1999, by section [96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91GE: inserted, on 20 May 1999, by [section 96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12238,7 +12239,7 @@ anything that does not contain these statements is not a status ruling.
 
 <details><summary>Amendment history</summary>
 
-- Sections 91GA to 91GI were inserted, as from 20 May 1999, by section [96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 1GF: inserted, on 20 May 1999, by [section 96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12257,7 +12258,7 @@ anything that does not contain these statements is not a status ruling.
 
 <details><summary>Amendment history</summary>
 
-- Sections 91GA to 91GI were inserted, as from 20 May 1999, by section [96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 1GH: inserted, on 20 May 1999, by [section 96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12269,7 +12270,7 @@ If a person applies a taxation law in accordance with a status ruling, the Commi
 
 <details><summary>Amendment history</summary>
 
-- Sections 91GA to 91GI were inserted, as from 20 May 1999, by section [96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91GH: inserted, on 20 May 1999, by [section 96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12283,7 +12284,7 @@ If a person applies a taxation law in accordance with a status ruling, the Commi
 
 <details><summary>Amendment history</summary>
 
-- Sections 91GA to 91GI were inserted, as from 20 May 1999, by section [96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91GI: inserted, on 20 May 1999, by [section 96(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28979) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12295,7 +12296,7 @@ The fact that there has been an application for a private ruling or a product ru
 
 <details><summary>Amendment history</summary>
 
-- Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+- Part 5A section 91H: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
 </details>
 
@@ -12314,10 +12315,10 @@ The fact that there has been an application for a private ruling or a product ru
 
 <details><summary>Amendment history</summary>
 
-- Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
-- Subsection (1) was amended, as from 20 May 1999, by section [98(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28991) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the word “private, product and status rulings” for the words “private rulings and product rulings”.
-- Subsection (2)(c) was amended by section [98(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28991) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the word “services:” for the word “services.” with application as from 1 April 1995.
-- Subsection (2)(d) was inserted by section [98(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28991) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from 1 April 1995.
+- Part 5A section 91I: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91I: amended, on 20 May 1999, by [section 98(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28991) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91I: amended,by [section 98(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28991) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59)
+- Section 91I: inserted,by [section 98(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28991) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12333,7 +12334,7 @@ The fact that there has been an application for a private ruling or a product ru
 
 <details><summary>Amendment history</summary>
 
-- Section 91J was inserted, as from 20 May 1999, by section [99(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28992) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91J: inserted, on 20 May 1999, by [section 99(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28992) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
 
@@ -12355,7 +12356,7 @@ The fact that there has been an application for a private ruling or a product ru
 
 (5) This section does not apply to a taxpayer—
 
-- (a) in respect of whom a tax credit identified in subparts MA to MF and MZ of the Income Tax Act 2007 is calculated by the Commissioner; and
+- (a) in respect of whom a tax credit identified in [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 is calculated by the Commissioner; and
 - (b) for the tax year to which the tax credit relates.
 
 (6) This section does not apply to a taxpayer—
@@ -12367,7 +12368,7 @@ The fact that there has been an application for a private ruling or a product ru
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted by section 451(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 92: substituted,by section 451(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Subsection (2)(a) was amended, as from 1 October 1996, by section [14(1)(a)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392966) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the expression “Part 8A and sections 107, 108, 109, 110” for the expression “Part 8 and sections 107 to 110”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act. This amendment appears to be in error as the original subsection [(2)(a)](#DLM354434) was worded “sections 107 to 111” not “sections 107 to 110”.
 - Subsection (2)(b) was amended, as from 1 October 1996, by section [14(1)(b)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392966) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the expression “section 138K” for the expression “section 129”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Subsection (2)(b) was amended, as from 1 October 1996, by section [14(1)(c)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392966) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) by substituting the words “that is challenged” for the words “objected to”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
@@ -13394,6 +13395,26 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 - Section 113(1): amended, on 19 December 2007, by [section 234(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172209) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1) was amended, as from 21 December 2004, by section [118(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326402) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “Subject to section 89N, the Commissioner may from time to time, and at any time, amend” for the words “The Commissioner may from time to time and at any time make all such alterations in or additions to” with application to amendments for which notices are issued on or after 1 April 2005.
 - Subsection (2) was amended, as from 21 December 2004, by section [118(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326402) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the word “amendment” for the words “alteration or addition” with application to amendments for which notices are issued on or after 1 April 2005.
+
+</details>
+
+<a id="DLM2669326"></a>
+
+#### 113A Correction of minor errors in subsequent returns
+
+(1) This section applies for the purposes of this Act and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) when—
+
+- (a) a person has provided a return in which the assessment of their liability for income tax, fringe benefit tax, or goods and services tax contains 1 or more minor errors; and
+- (b) the error was caused by a clear mistake, simple oversight, or mistaken understanding on the person's part; and
+- (c) for a single return, the total discrepancy in the assessment that is caused by the error is $500 or less.
+
+(2) The Commissioner may allow the person to correct the error in the next return that is due after the discovery of the error.
+
+(3) For the purposes of subsection (1)(c), the liability the person has for income tax, fringe benefit tax, or goods and services tax is treated separately.
+
+<details><summary>Amendment history</summary>
+
+- Section 113A: inserted, on 8 December 2009, by [section 140](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226660) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -15186,7 +15207,7 @@ A disputant is entitled to challenge a disputable decision that is not an assess
   - (i) the PAYE rules; or
   - (ii) the provisional tax rules; or
   - (iii) Any of sections CD 15, CD 19, HD 2, HD 3(2), HD 5(4), HD 15, HD 24, HD 26 to HD 29, LA 6 to LA 8, LJ 1 to LJ 7, RD 3, RM 2 to RM 4, RM 6, RM 8, and RM 10 of the Income Tax Act 2007 and [sections 33](#DLM351027), [89](#DLM353134), [92A](#DLM354426),[139](#DLM356112) (insofar as it applies to unpaid tax for periods before 1 April 1997) and [184](#DLM358785) of the Tax Administration Act 1994; or
-  - (iv) any of [sections 21 to 23](#DLM350437), [34B](#DLM1189134), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [78B](#DLM1258167), [78C](#DLM1261613),[80](#DLM352124), [88](#DLM353130), [89C](#DLM353145), [89K](#DLM353191), [89M](#DLM353308), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113](#DLM354948), [114](#DLM354955), [120A to 120U](#DLM354989), [138N](#DLM355994), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM358330), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350),[183A](#DLM358729),[183D](#DLM358762), and [183F](#DLM358771), [225B](#DLM1265215) of this Act; or
+  - (iv) any of [sections 21 to 23](#DLM350437), [34B](#DLM1189134), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [78B](#DLM1258167), [78C](#DLM1261613),[80](#DLM352124), [88](#DLM353130), [89C](#DLM353145), [89K](#DLM353191), [89M](#DLM353308), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113](#DLM354948), [114](#DLM354955), [120A to 120U](#DLM354989), [138I(2B)](#DLM355965),  [138N](#DLM355994), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM358330), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350),[183A](#DLM358729),[183D](#DLM358762), and [183F](#DLM358771), [225B](#DLM1265215) of this Act; or
   - (ivb) any of [Parts 1 to 3](../2006/40-kiwisaver-act-2006.md#DLM378377) of the KiwiSaver Act 2006; or
   - (v) any of [Parts 4](../1985/141-goods-and-services-tax-act-1985.md#DLM84330), [6](../1985/141-goods-and-services-tax-act-1985.md#DLM84516), [7](../1985/141-goods-and-services-tax-act-1985.md#DLM84559) and [11](../1985/141-goods-and-services-tax-act-1985.md#DLM85280) (other than [section 76](../1985/141-goods-and-services-tax-act-1985.md#DLM85289)) of the Goods and Services Tax Act 1985—
 
@@ -15211,6 +15232,7 @@ A disputant is entitled to challenge a disputable decision that is not an assess
 - Subsection (1)(e)(iii) was amended by section [87(1)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149709) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the expression “92A,” after the expression “176, 177” with application as from 1 December 2002.
 - Subsection (1)(e)(iii) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the expression “CD 9, CD 11” for the expression “CF 6”.
 - Subsection (1)(e)(iii) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 138E(1)(e)(iv): amended, on 8 December 2009, by [section 141](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226662) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 138E(1)(e)(iv): amended, on 6 October 2009, by [section 670](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (1)(e)(iv) was amended by section [87(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412919) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by omitting the expression “108,” with application as from 1 April 1995.
 - Subsection (1)(e)(iv) was amended by section [110(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29309) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the expression “174AA,” for the expression “174,” with application as from 1 April 1999.
@@ -18597,12 +18619,6 @@ In this Part—
 
 **Contested act of assistance** means an act of or on behalf of a competent authority that a person affected by the act considers is inconsistent with a tax recovery agreement or this Part
 
-**Contested tax** means an amount of tax that is contested because—
-
-- (a) a time limit on a right to object to or to challenge the amount of a tax assessed by the competent authority of the territory outside New Zealand has not expired; or
-- (b) the time limit in paragraph (a) has expired and the person assessed with the amount of tax has made a valid objection or challenge to the amount of the tax assessed; and
-- (c) if paragraph (b) applies, the objection or challenge has not been finally determined by a court or tribunal of competent jurisdiction in the territory:
-
 **Tax recovery agreement** means—
 
 - (a) a convention or an agreement negotiated to assist in the recovery of unpaid tax due to either or both of the Governments that are parties to the convention or the agreement that has—
@@ -18613,6 +18629,7 @@ In this Part—
 <details><summary>Amendment history</summary>
 
 - Part 10A (comprising sections 173A to 173J) was inserted, as from 20 May 1999, by section [112(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29311) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 173B **contested tax**: repealed, on 8 December 2009, by [section 142](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226663) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -18688,7 +18705,20 @@ In this Part—
 
 #### 173G Limitations on assistance in recovery
 
-(1) The Commissioner must not assist in recovering an amount of unpaid tax that is contested.
+(1) The Commissioner may assist in recovering an amount of unpaid tax only if—
+
+- (a) payment of the amount is enforceable under the laws of the state of the applicant requesting assistance under a tax recovery agreement; and
+- (b) the amount is owed by a person who cannot, under the laws of the state of the applicant, prevent collection of the amount.
+
+(1B) The circumstances in which the Commissioner may provide assistance under this section include the following in relation to the amount of unpaid tax:
+
+- (a) the period within which the person may exercise a right to contest the assessment has expired:
+- (b) the person has withdrawn an objection in relation to the amount:
+- (c) the person has waived a right to contest the assessment:
+- (d) the person is required to pay some or all of the amount, regardless of any right to contest the assessment:
+- (e) the person is otherwise unable, under the laws of the state of the applicant, to prevent collection of the amount.
+
+(1C) For the purposes of this section and [section 173E(2)(a)](#DLM357941), the amount referred to in subsection (1) is an uncontested amount.
 
 (2) Subsection (1) does not apply if, after consultation, the competent authorities determine that the taxpayer to whom the request for assistance relates—
 
@@ -18705,6 +18735,9 @@ In this Part—
 <details><summary>Amendment history</summary>
 
 - Part 10A (comprising sections 173A to 173J) was inserted, as from 20 May 1999, by section [112(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29311) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 173G(1): substituted, on 8 December 2009, by [section 143](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517750) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 173G(1B): inserted, on 8 December 2009, by [section 143](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517750) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 173G(1C): inserted, on 8 December 2009, by [section 143](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517750) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -22498,11 +22531,75 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
+**Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009**
+
+2009-12-07
+
+see section 2
+
+<a id="DLM2655105"></a>
+
+#### 1 Title
+
+This Act is the Taxation (Consequential Rate Alignment and Remedial Matters) Act [Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226500).
+
+#### 2 Commencement
+
+(1) This Act comes into force on the day after the date on which it receives the Royal assent, except as provided in this section.
+
+(2) Sections 102 and 118(20) come into force on the day that the New Zealand Superannuation and Retirement Income Amendment Act 2009 comes into force.
+
+(3) Section 164 is treated as coming into force on 1 April 1995.
+
+(4) Sections 149, 150, 151, 152, 153, 155, 157, 158, 160, 161, 162(2), (5), (6), (7), (8), and (9), and 163, and schedule 2, rows 1, and 3 to 13 are treated as coming into force on 1 April 2005.
+
+(5) Sections 146 and 162(3) are treated as coming into force on 1 July 2007.
+
+(6) Section 159 and schedule 2, row 2 are treated as coming into force on 1 October 2007.
+
+(7) Section 154 is treated as coming into force on 19 December 2007.
+
+(8) Section 162(4) is treated as coming into force on 25 February 2008.
+
+(9) Section 156 is treated as coming into force on 4 March 2008.
+
+(10) Sections 4, 6, 7, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 26, 29, 31, 40, 41, 42, 44, 45, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 80(1), 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 104(1), 105, 106, 107, 110, 111, 112, 113, 116, 117, 118(2), (3), (4), (7), (8), (9), (10), (11), (12), (13), (14), (15), (16), (17), (24), (26), (27), (29), (31), (32), and (33), 121, 122(1), 123(1), 125, 126, 135, 139, and schedule 1, rows 2 to 17, 20, 22, 23, and 27 to 44 are treated as coming into force on 1 April 2008.
+
+(11) Sections 19, 30, 43, and schedule 1, row 21 are treated as coming into force on 1 April 2009.
+
+(12) Sections 23, 24, 25, 27, 28, and schedule 1, row 18 are treated as coming into force on 30 June 2009.
+
+(13) Sections 147 and 165 are treated as coming into force on 1 July 2009.
+
+(14) Sections 166 and 167 are treated as coming into force on 7 October 2009.
+
+(15) Sections 74, 75, and 76 come into force on 7 January 2010.
+
+(16) Sections 78(1), 114, 115, 118(21), and schedule 1, row 35 come into force on 1 February 2010.
+
+(17) Sections 8, 9, 21, 22, 39, 46, 47, 48, 49, 50, 51, 52, 83, 103, 104(2), 108, 109, 118(5), (18), (22), (23), (25), and (36), 120, 122(2), (4), (5), and (6), 123(2) and (3), 124, 130, 131, 132, 133, and 134(1), (2), (3), (4), (5), (6), and (7), and schedule 1, rows 24 to 26 come into force on 1 April 2010.
+
+(18) Sections 32, 33, 34, 35, 36, 37, 38, 118(6), (19), (28), and (34), and schedule 1, row 19 come into force on 1 July 2010.
+
+(19) Sections 77, 78(2), (3), and (5), 118(35), 119, 122(3), and schedule 1, row 37 comes into force on 1 April 2011.
+
+(20) Sections 73, 78(4) and (6), 79, 80(2), 81, 82, 118(30) and (40), and schedule 1, row 36 come into force on 1 April 2013.
+
+## Part 2 Amendments to Tax Administration Act 1994
+
+<a id="DLM2655107"></a>
+
+#### 135 Certificates about trees
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Act as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007.
+This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Act as at 8 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -22512,7 +22609,9 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 596–702](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564)
+Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 128](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226644), [129](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226649), [134(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656), [135–143](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517746)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 596–598](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564), [599(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401596), [600–604](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401597), [605(2), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602), [607–609](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401604), [612](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401612), [614–617](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178941), [620](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401620), [623–625](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624), [627](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401629), [628 (1)-(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630), [630–650](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401632), [651(1)-(3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654), [652–662](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401655), [664–678](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178951), [680](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178959), [683–702](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178960)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 216](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451473), [217](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451474)
 
