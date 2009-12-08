@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2009
+**Version as at:** 8 December 2009
 
 **Assent:** 3 September 1981
 
@@ -205,7 +205,7 @@ The following persons shall not serve on any jury in any court on any occasion:
   - (i) the Board of that agency; or
   - (ii) the Review Panel established under [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of that Act; or
   - (iii) the Public Advisory Committee established under [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of that Act):
-- (ha) a party to a management contract entered into under section 4A of the Penal Institutions Act 1954 or to a security contract entered into under [section 166](../2004/50-corrections-act-2004.md#DLM296556) of the Corrections Act 2004; or
+- (ha) a party to a prison management contract entered into under [section 198(1)](../2004/50-corrections-act-2004.md#DLM297118) of the Corrections Act 2004 or to a security contract entered into under [section 166](../2004/50-corrections-act-2004.md#DLM296556) of the Corrections Act 2004; or
 - (hb) a security officer within the meaning of [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004:
 - (i) *\[Repealed\]*
 - (j) *\[Repealed\]*
@@ -226,6 +226,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 - Section 8(h)(iii): repealed, on 1 October 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 8(haa): inserted, on 25 December 2008, by [section 6(3)](../2008/40-juries-amendment-act-2008.md#DLM1379217) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 8(ha): inserted, on 30 July 2000, by [section 6(2)](../2000/2-juries-amendment-act-2000.md#DLM53425) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 8(ha): amended, on 8 December 2009, by [section 8(2)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 8(ha): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 8(hb): inserted, on 30 July 2000, by [section 6(2)](../2000/2-juries-amendment-act-2000.md#DLM53425) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 8(hb): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -1241,7 +1242,7 @@ This Act is the Juries Amendment Act 2008.
 
 ### 1 General
 
-This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 29 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 8 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1253,7 +1254,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1281,6 +1282,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59): [section 8(2)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii), 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
