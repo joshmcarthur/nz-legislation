@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2009-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2009
+**Version as at:** 8 December 2009
 
 **Assent:** 3 December 1985
 
@@ -675,11 +675,13 @@ where—
   - (ii) the relative is associated with the trustee under paragraph [(f)](#DLM81798):
 - (d) a partnership and a partner in the partnership:
 - (e) a partnership and a person if the person is associated with a partner in the partnership:
-- (f) a trustee of a trust and a person who has benefited or is eligible to benefit under the trust, except if, in relation to a supply of goods and services—
-  - (i) the trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic or cultural purposes; and
-  - (ii) the supply is made in carrying out these purposes:
+- (f) a trustee of a trust and a person who has benefited or is eligible to benefit under the trust, except if, in relation to a supply of goods and services,—
+  - (i) the trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic, or cultural purposes and the supply is made in carrying out these purposes; or
+  - (ii) the person is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic, or cultural purposes and the supply enables them to carry out these purposes:
 - (g) a trustee of a trust and a settlor of the trust, except if the trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic or cultural purposes:
-- (h) a trustee of a trust and a trustee of another trust if the same person is a settlor of both trusts:
+- (h) a trustee of a trust and a trustee of another trust if the same person is a settlor of both trusts, except if, in relation to a supply of goods and services,—
+  - (i) either trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic, or cultural purposes; and
+  - (ii) the supply is made in, or enables, the carrying out of the charitable, benevolent, philanthropic, or cultural purposes:
 - (i) a person (person A) and another person (person B) if—
   - (i) person B is associated with a third person (person C) under any one of paragraphs [(a) to (h)](#DLM81798); and
   - (ii) person C is associated with person A under any one of paragraphs [(a) to (h)](#DLM81798).
@@ -713,7 +715,9 @@ where—
 - Subsection (1)(c) was substituted, as from 26 April 2005, by section [3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Subsection (1)(c)(iv) was repealed, as from 18 December 2006, by section [211(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401648) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (1)(cb) was inserted, as from 18 December 2006, by section [211(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401648) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2A(1)(f): substituted, on 8 December 2009, by [section 145(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Subsection (1)(g) was substituted by section [61(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86462) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from 10 October 2000.
+- Section 2A(1)(h): substituted, on 8 December 2009, by [section 145(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 2A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Section 2A(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -6102,7 +6106,7 @@ This Act is the Climate Change Response (Emissions Trading) Amendment Act 2008.
 
 ### 1 General
 
-This is an eprint of the Goods and Services Tax Act 1985. It incorporates all the amendments to the Act as at 7 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Goods and Services Tax Act 1985. It incorporates all the amendments to the Act as at 8 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
