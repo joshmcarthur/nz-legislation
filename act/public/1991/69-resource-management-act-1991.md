@@ -9,21 +9,21 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 8 December 2009
 
 **Assent:** 22 July 1991
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry for the Environment.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry for the Environment.
 
 An Act to restate and reform the law relating to the use of land, air, and water
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM230269"></a>
 
@@ -31,7 +31,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Resource Management Act 1991.
 
-(2) Except as provided in subsection (3), this Act shall come into force on the 1st day of October 1991.
+(2) Except as provided in subsection (3), this Act shall come into force on 1 October 1991.
 
 (3) *\[Repealed\]*
 
@@ -55,7 +55,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **access rights** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004
 
-**access strip** means a strip of land created by the registration of an easement in accordance with [section 237B](#DLM237280) for the purpose of allowing public access to or along any river, or lake, or the coast, or to any esplanade reserve, esplanade strip, other reserve, or land owned by the local authority or by the Crown (but excluding all land held for a public work except land held, administered, or managed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) and the Acts named in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) to that Act)
+**access strip** means a strip of land created by the registration of an easement in accordance with [section 237B](#DLM237280) for the purpose of allowing public access to or along any river, or lake, or the coast, or to any esplanade reserve, esplanade strip, other reserve, or land owned by the local authority or by the Crown (but excluding all land held for a public work except land held, administered, or managed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) and the Acts named in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act)
 
 **accredited** means to hold a qualification approved and notified under [section 39A](#DLM233070)
 
@@ -72,7 +72,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 **agent** or **agent of the ship**, in relation to a ship, means—
 
 - (a) any agent in New Zealand of the owner of the ship; or
-- (b) any agent of the ship:
+- (b) any agent of the ship
 
 **aircraft** means any machine that can derive support in the atmosphere from the reactions of the air otherwise than by reactions of the air against the surface of the earth
 
@@ -237,9 +237,9 @@ but does not include the disposal of waste or other matter incidental to, or der
 - (a) ecosystems and their constituent parts, including people and communities; and
 - (b) all natural and physical resources; and
 - (c) amenity values; and
-- (d) the social, economic, aesthetic, and cultural conditions which affect the matters stated in paragraphs (a) to (c) of this definition or which are affected by those matters
+- (d) the social, economic, aesthetic, and cultural conditions which affect the matters stated in paragraphs (a) to (c) or which are affected by those matters
 
-**Environment Court** means the Environment Court referred to in [section 247](#DLM237638)
+**Environment Court** and **court** means the Environment Court referred to in [section 247](#DLM237638)
 
 **Environmental Protection Authority** or **EPA** means the Environmental Protection Authority established under [section 42B](#DLM2412724)
 
@@ -298,7 +298,7 @@ but does not include the disposal of waste or other matter incidental to, or der
 - (b) includes—
   - (i) historic sites, structures, places, and areas; and
   - (ii) archaeological sites; and
-  - (iii) sites of significance to Maori, including wahi tapu; and
+  - (iii) sites of significance to Māori, including wāhi tapu; and
   - (iv) surroundings associated with the natural and physical resources
 
 **holder**, in relation to a customary rights order, has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004
@@ -330,11 +330,11 @@ but does not include any production land
 - (i) an airport as defined in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966:
 - (j) a navigation installation as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (k) facilities for the loading or unloading of cargo or passengers carried by sea, including a port related commercial undertaking as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988:
-- (l) anything described as a network utility operation in regulations made for the purposes of the definition of **network utility operator** in [section 166](#DLM236206)
+- (l) anything described as a network utility operation in regulations made for the purposes of the definition of network utility operator in [section 166](#DLM236206)
 
 **interim enforcement order** means an order made under [section 320](#DLM238555)
 
-**internal waters** has the same meaning as in [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea and Exclusive Economic Zone Act 1977
+**internal waters** has the same meaning as in [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
 **intrinsic values**, in relation to ecosystems, means those aspects of ecosystems and their constituent parts which have value in their own right, including—
 
@@ -346,7 +346,7 @@ but does not include any production land
 **joint management agreement** means an agreement that—
 
 - (a) is made by a local authority with 1 or more—
-  - (i) public authorities, as defined in paragraph (b) of the definition of **public authority**:
+  - (i) public authorities, as defined in paragraph (b) of the definition of public authority:
   - (ii) iwi authorities or groups that represent hapu; and
 - (b) provides for the parties to the joint management agreement jointly to perform or exercise any of the local authority's functions, powers, or duties under this Act relating to a natural or physical resource; and
 - (c) specifies the functions, powers, or duties; and
@@ -362,7 +362,7 @@ but does not include any production land
 
 **land**—
 
-- (a) includes land covered by water and the air space above land; and
+- (a) includes land covered by water and the airspace above land; and
 - (b) in a national environmental standard dealing with a regional council function under [section 30](#DLM232560) or a regional rule, does not include the bed of a lake or river; and
 - (c) in a national environmental standard dealing with a territorial authority function under [section 31](#DLM232574) or a district rule, includes the surface of water in a lake or river
 
@@ -421,9 +421,9 @@ and once so agreed and set or declared shall not be changed in accordance with [
 
 **occupier** means—
 
-- (a) The inhabitant occupier of any property; and
+- (a) the inhabitant occupier of any property; and
 - (b) *\[Repealed\]*
-- (c) For the purposes of [section 16](#DLM231995), in relation to any land (including any premises and any coastal marine area), includes any agent, employee, or other person acting or apparently acting in the general management or control of the land, or any plant or machinery on that land
+- (c) for the purposes of [section 16](#DLM231995), in relation to any land (including any premises and any coastal marine area), includes any agent, employee, or other person acting or apparently acting in the general management or control of the land, or any plant or machinery on that land
 
 **occupy** means the activity of occupying any part of the coastal marine area—
 
@@ -467,7 +467,7 @@ and once so agreed and set or declared shall not be changed in accordance with [
 **production land**—
 
 - (a) means any land and auxiliary buildings used for the production (but not processing) of primary products (including agricultural, pastoral, horticultural, and forestry products):
-- (b) does not include land or auxiliary buildings used or associated with prospecting, exploration, or mining for minerals—
+- (b) does not include land or auxiliary buildings used or associated with prospecting, exploration, or mining for minerals,—
 
 and **production** has a corresponding meaning
 
@@ -482,7 +482,7 @@ and **production** has a corresponding meaning
 **public authority**,—
 
 - (a) in [section 33](#DLM232593), has the meaning given to it by [section 33(2)](#DLM232593); and
-- (b) in [section 36B](#DLM233037) and the definition of **joint management agreement**, means—
+- (b) in [section 36B](#DLM233037) and the definition of joint management agreement, means—
   - (i) a local authority; and
   - (ii) a statutory body; and
   - (iii) the Crown
@@ -517,9 +517,9 @@ and **production** has a corresponding meaning
 
 **regulations** means regulations made under this Act
 
-**requiring authority** has the meaning set out in [section 166](#DLM236206)
-
 **renewable energy** means energy produced from solar, wind, hydro, geothermal, biomass, tidal, wave, and ocean current sources
+
+**requiring authority** has the meaning set out in [section 166](#DLM236206)
 
 **reservation** has the same meaning as in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
@@ -543,11 +543,11 @@ and **production** has a corresponding meaning
 
 **soil conservation** means avoiding, remedying, or mitigating soil erosion and maintaining the physical, chemical, and biological qualities of soil
 
-**space**, in relation to the coastal marine area, means any part of the foreshore, seabed, and coastal water, and the air space above the water
+**space**, in relation to the coastal marine area, means any part of the foreshore, seabed, and coastal water, and the airspace above the water
 
 **special tribunal** means a special tribunal appointed under [section 202](#DLM236756) to hear an application for a water conservation order
 
-**state highway** has the same meaning as in section 2(1) of the Government Roading Powers Act 1989
+**State highway** has the same meaning as in section 2(1) of the Government Roading Powers Act 1989
 
 **structure** means any building, equipment, device, or other facility made by people and which is fixed to land; and includes any raft
 
@@ -574,11 +574,11 @@ and **production** has a corresponding meaning
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**territorial sea** means the territorial sea of New Zealand as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea and Exclusive Economic Zone Act 1977
+**territorial sea** means the territorial sea of New Zealand as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
 **tikanga Maori** means Maori customary values and practices
 
-**Treaty of Waitangi (Te Tiriti o Waitangi)** has the same meaning as the word **Treaty** as defined in section 2 of the Treaty of Waitangi Act 1975
+**Treaty of Waitangi (Te Tiriti o Waitangi)** has the same meaning as the word Treaty as defined in section 2 of the Treaty of Waitangi Act 1975
 
 **unit** has the same meaning as in section 2 of the Unit Titles Act 1972; and includes a future development unit as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/37-unit-titles-amendment-act-1979.md) of the Unit Titles Amendment Act 1979
 
@@ -592,7 +592,7 @@ and **production** has a corresponding meaning
   - (iii) damage, destroy, or disturb the habitats of plants or animals in, on, or under land:
   - (iv) deposit a substance in, on, or under land:
   - (v) any other use of land; and
-- (b) in [sections 9](#DLM231918), [10A](#DLM231936) [81(2)](#DLM233822), [176(1)(b)(i)](#DLM236261) and [193(a)](#DLM236733) also means to enter onto or pass across the surface of water in a lake or river
+- (b) in [sections 9](#DLM231918), [10A](#DLM231936), [81(2)](#DLM233822), [176(1)(b)(i)](#DLM236261), and [193(a)](#DLM236733), also means to enter onto or pass across the surface of water in a lake or river
 
 **variation** has the meaning given in [section 43AA](#DLM2412743)
 
@@ -619,22 +619,22 @@ and **production** has a corresponding meaning
 
 (2) In this Act, unless the context otherwise requires,—
 
-- (a) a reference to a Part, section, or Schedule, is a reference to a Part, section, or Schedule of this Act:
+- (a) a reference to a Part, section, or schedule, is a reference to a Part, section, or schedule of this Act:
 - (b) a reference in a section to a subsection is a reference to a subsection of that section:
 - (c) a reference in a subsection to a paragraph is a reference to a paragraph of that subsection:
 - (d) a reference in a section to a paragraph is a reference to a paragraph of that section:
-- (e) a reference in a Schedule to a clause is a reference to a clause of that Schedule:
-- (f) a reference in a clause of a Schedule to a subclause is a reference to a subclause of that clause:
-- (g) a reference in a subclause in a Schedule to a paragraph is a reference to a paragraph of that subclause:
-- (h) a reference in a clause in a Schedule to a paragraph is a reference to a paragraph of that clause.
+- (e) a reference in a schedule to a clause is a reference to a clause of that schedule:
+- (f) a reference in a clause of a schedule to a subclause is a reference to a subclause of that clause:
+- (g) a reference in a subclause in a schedule to a paragraph is a reference to a paragraph of that subclause:
+- (h) a reference in a clause in a schedule to a paragraph is a reference to a paragraph of that clause.
 
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **access rights**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 2(1) **access strip**: inserted, on 7 July 1993, by [section 2(1)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 1993 No 65).
+- Section 2(1) **access strip**: inserted, on 7 July 1993, by [section 2(1)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **accredited**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **adverse effects assessment**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 2(1) **adverse effects report**: amended, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 2(1) **adverse effects report**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 2(1) **agent** or **agent of the ship**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 2(1) **aircraft**: inserted, on 7 July 1993, by [section 2(1)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **airport**: inserted, on 7 July 1993, by [section 2(1)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -649,7 +649,6 @@ and **production** has a corresponding meaning
 - Section 2(1) **board**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 2(1) **board of inquiry**: repealed, on 1 October 2009, by [section 4(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **certificate of compliance**: amended, on 1 October 2009, by [section 4(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **certificate of compliance**: amended, on 7 July 1993, by [section 2(4)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **change**: substituted, on 1 October 2009, by [section 4(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **climate change**: inserted, on 2 March 2004, by [section 4](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237591) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
 - Section 2(1) **coastal marine area**: amended, on 7 July 1993, by [section 2(6)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -673,9 +672,9 @@ and **production** has a corresponding meaning
 - Section 2(1) **district**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **district plan**: substituted, on 1 October 2009, by [section 4(9)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **district rule**: substituted, on 1 October 2009, by [section 4(10)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **dumping**: substituted, on 17 December 1997, by [section 2(8)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 2(1) **dumping**: substituted, on 17 December 1997, by [section 2(9)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **employee**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **Environment Court**: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2(1) **Environment Court** and **court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2(1) **Environmental Protection Authority** or **EPA**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **esplanade reserve**: substituted, on 7 July 1993, by [section 2(11)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **esplanade strip**: inserted, on 7 July 1993, by [section 2(11)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -685,7 +684,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **fisheries resources**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **fishing**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **foreshore and seabed reserve**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 2(1) **government road**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **Government road**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **greenhouse gas**: inserted, on 2 March 2004, by [section 4](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237591) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
 - Section 2(1) **harmful substance**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 2(1) **harvestable spat**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
@@ -696,6 +695,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **industrial or trade premises**: amended, on 17 December 1997, by [section 2(3)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **infrastructure**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **infrastructure** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 2(1) **internal waters**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **joint management agreement**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **kaitiakitanga**: substituted, on 17 December 1997, by [section 2(4)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **lake**: amended, on 7 July 1993, by [section 2(12)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -725,6 +725,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **Planning Tribunal** and **Tribunal**: repealed, on 17 December 1997, by [section 2(6)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **policy statement**: substituted, on 1 October 2009, by [section 4(14)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **production land** paragraph (b): amended, on 17 December 1997, by [section 2(7)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 2(1) **prohibited activity**: substituted, on 1 August 2003, by [section 3(10)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **prohibited activity**: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **proposed plan**: substituted, on 1 October 2009, by [section 4(15)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **proposed policy statement**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -756,11 +757,13 @@ and **production** has a corresponding meaning
 - Section 2(1) **space**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **spat**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **spat catching**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 2(2)  **State highway**: amended, on 1 August 2008 , by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **structure**: amended, on 7 July 1993, by [section 2(18)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **submission**: substituted, on 1 October 2009, by [section 4(23)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **survey plan**: substituted, on 1 October 2009, by [section 4(24)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **taking**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **use**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **variation**: substituted, on 1 October 2009, by [section 4(25)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **waste or other matter**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
@@ -848,7 +851,7 @@ Subject to [section 134](#DLM235262) and any specific conditions included in the
 
 <details><summary>Amendment history</summary>
 
-- Section 3A: amended, on 7 July 1993, by [section 4](../1993/65-resource-management-amendment-act-1993.md#DLM303302) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 3A: inserted, on 7 July 1993, by [section 4](../1993/65-resource-management-amendment-act-1993.md#DLM303302) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -863,10 +866,12 @@ Subject to [section 134](#DLM235262) and any specific conditions included in the
 - (a) is a use of land within the meaning of [section 9](#DLM231918); and
 - (b) the Minister of Defence certifies is necessary for reasons of national security.
 
-(3) [Section 9(3)](#DLM231918) does not apply to any work or activity of the Crown within the boundaries of any area of land held or managed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other Act specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) to that Act (other than land held for administrative purposes) that—
+(3) [Section 9(3)](#DLM231918) does not apply to any work or activity of the Crown within the boundaries of any area of land held or managed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other Act specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act (other than land held for administrative purposes) that—
 
-- (a) is consistent with a conservation management strategy, conservation management plan, or management plan established under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other Act specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) to that Act; and
+- (a) is consistent with a conservation management strategy, conservation management plan, or management plan established under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other Act specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act; and
 - (b) does not have a significant adverse effect beyond the boundary of the area of land.
+
+(3A) [Section 9](#DLM231918) does not apply to the detention of prisoners in a court cell block that is declared by notice in the *Gazette* to be a part of a corrections prison.
 
 (4) *\[Repealed\]*
 
@@ -918,6 +923,7 @@ Subject to [section 134](#DLM235262) and any specific conditions included in the
 - Section 4(1): substituted, on 1 October 2009, by [section 6(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 4(3): substituted, on 7 July 1993, by [section 5](../1993/65-resource-management-amendment-act-1993.md#DLM303303) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 4(3): amended, on 1 October 2009, by [section 6(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 4(3A): inserted, on 8 December 2009, by [section 5](../2009/60-corrections-use-of-court-cells-amendment-act-2009.md#DLM2581010) of the Corrections (Use of Court Cells) Amendment Act 2009 (2009 No 60).
 - Section 4(4): repealed, on 7 July 1993, by [section 5](../1993/65-resource-management-amendment-act-1993.md#DLM303303) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 4(5): substituted, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 4(6): added, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -957,7 +963,7 @@ Except as otherwise expressly provided in any regulations made under this Act, t
 
 (1) The purpose of this Act is to promote the sustainable management of natural and physical resources.
 
-(2) In this Act, **sustainable management** means managing the use, development, and protection of natural and physical resources in a way, or at a rate, which enables people and communities to provide for their social, economic, and cultural wellbeing and for their health and safety while—
+(2) In this Act, **sustainable management** means managing the use, development, and protection of natural and physical resources in a way, or at a rate, which enables people and communities to provide for their social, economic, and cultural well-being and for their health and safety while—
 
 - (a) sustaining the potential of natural and physical resources (excluding minerals) to meet the reasonably foreseeable needs of future generations; and
 - (b) safeguarding the life-supporting capacity of air, water, soil, and ecosystems; and
@@ -1166,23 +1172,23 @@ In achieving the purpose of this Act, all persons exercising functions and power
 (1) No person may subdivide land, within the meaning of [section 218](#DLM236787), unless the subdivision is—
 
 - (a) both, first, expressly allowed by a national environmental standard, a rule in a district plan as well as a rule in a proposed district plan for the same district (if there is one), or a resource consent and, second, shown on one of the following:
-  - (i) a survey plan, as defined in paragraph (a)(i) of the definition of **survey plan** in [section 2(1)](#DLM230272), deposited under [Part 10](#DLM236786) by the Registrar-General of Land; or
-  - (ii) a survey plan, as defined in paragraph (a)(ii) of the definition of **survey plan** in [section 2(1)](#DLM230272), approved as described in [section 228](#DLM237248) by the Chief Surveyor; or
-  - (iii) a survey plan, as defined in paragraph (b) of the definition of **survey plan** in [section 2(1)](#DLM230272), deposited under [Part 10](#DLM236786) by the Registrar-General of Land; or
+  - (i) a survey plan, as defined in paragraph (a)(i) of the definition of survey plan in [section 2(1)](#DLM230272), deposited under [Part 10](#DLM236786) by the Registrar-General of Land; or
+  - (ii) a survey plan, as defined in paragraph (a)(ii) of the definition of survey plan in [section 2(1)](#DLM230272), approved as described in [section 228](#DLM237248) by the Chief Surveyor; or
+  - (iii) a survey plan, as defined in paragraph (b) of the definition of survey plan in [section 2(1)](#DLM230272), deposited under [Part 10](#DLM236786) by the Registrar-General of Land; or
 - (b) effected by the acquisition, taking, transfer, or disposal of part of an allotment under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (except that, in the case of the disposition of land under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), each existing separate parcel of land shall, unless otherwise provided by that Act, be disposed of without further division of that parcel of land); or
-- (c) effected by the establishment, change, or cancellation of a reserve under [section 338](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of the Te Ture Whenua Maori Act 1993; or
+- (c) effected by the establishment, change, or cancellation of a reserve under [section 338](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of Te Ture Whenua Maori Act 1993; or
 - (ca) effected by a transfer under [section 23](../1986/124-state-owned-enterprises-act-1986.md#DLM98067) of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) or a resumption under [section 27D](../1986/124-state-owned-enterprises-act-1986.md#DLM98405) of that Act; or
-- (cb) effected by any vesting in or transfer or gift of any land to the Crown or any local authority or administering body (as defined in [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977) for the purposes (other than administrative purposes) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other Act specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) to that Act; or
+- (cb) effected by any vesting in or transfer or gift of any land to the Crown or any local authority or administering body (as defined in [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977) for the purposes (other than administrative purposes) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other Act specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act; or
 - (cc) effected by transfer or gift of any land to the New Zealand Historic Places Trust or the Queen Elizabeth the Second National Trust for the purposes of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or the [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800); or
 - (d) effected by any transfer, exchange, or other disposition of land made by an order under [subpart 3](../2007/91-property-law-act-2007.md#DLM969578) of Part 6 of the Property Law Act 2007 (which relates to the granting of access to landlocked land).
 
-(2) Subsection (1) does not apply in respect of Maori land within the meaning of the [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) unless that Act otherwise provides.
+(2) Subsection (1) does not apply in respect of Maori land within the meaning of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) unless that Act otherwise provides.
 
 <details><summary>Amendment history</summary>
 
 - Section 11(1)(a): substituted, on 1 October 2009, by [section 11](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218490) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 11(1)(c): amended, on 7 July 1993, by [section 9(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 11(1)(c): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of the Te Ture Whenua Maori/Maori Land Act 1993 (1993 No 4).
+- Section 11(1)(c): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 11(1)(ca): inserted, on 7 July 1993, by [section 9(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 11(1)(cb): inserted, on 7 July 1993, by [section 9(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 11(1)(cc): inserted, on 7 July 1993, by [section 9(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -1364,7 +1370,7 @@ unless expressly allowed by a national environmental standard, a rule in a regio
 
 - (c) in the case of geothermal water, the water, heat, or energy is taken or used in accordance with tikanga Maori for the communal benefit of the tangata whenua of the area and does not have an adverse effect on the environment; or
 - (d) in the case of coastal water (other than open coastal water), the water, heat, or energy is required for an individual's reasonable domestic or recreational needs and the taking, use, or diversion does not, or is not likely to, have an adverse effect on the environment; or
-- (e) the water is required to be taken or used for fire-fighting purposes.
+- (e) the water is required to be taken or used for firefighting purposes.
 
 <details><summary>Amendment history</summary>
 
@@ -1372,7 +1378,6 @@ unless expressly allowed by a national environmental standard, a rule in a regio
 - Section 14(2): substituted, on 1 October 2009, by [section 14(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 14(3): amended, on 1 October 2009, by [section 14(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 14(3)(a): amended, on 1 October 2009, by [section 14(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 14(3)(a): amended, on 7 July 1993, by [section 12](../1993/65-resource-management-amendment-act-1993.md#DLM303312) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -1408,7 +1413,6 @@ unless the discharge is expressly allowed by a national environmental standard o
 <details><summary>Amendment history</summary>
 
 - Section 15(1): amended, on 1 October 2009, by [section 15(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218497) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 15(1): amended, on 7 July 1993, by [section 13](../1993/65-resource-management-amendment-act-1993.md#DLM303313) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 15(2): substituted, on 1 October 2009, by [section 15(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218497) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 15(2A): inserted, on 1 October 2009, by [section 15(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218497) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 15(3): added, on 20 August 1998, by [section 5](../1994/105-resource-management-amendment-act-1994.md#DLM341404) of the Resource Management Amendment Act 1994 (1994 No 105).
@@ -1555,7 +1559,7 @@ unless the dumping or incineration is expressly allowed by a resource consent.
 (2) Subsection (1) applies to a recognised customary activity only if that activity is carried out—
 
 - (a) in accordance with any controls imposed by the Minister of Conservation under [Schedule 12](#DLM242515); and
-- (b) by any member of the whanau, hapu, or iwi or of the group, as the case may be, entitled to do so under [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) or [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004; or
+- (b) by any member of the whānau, hapū, or iwi or of the group, as the case may be, entitled to do so under [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) or [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004; or
 - (c) by a person authorised by the holder of the customary rights order to carry out the activity under [section 53(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) or [section 77(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004.
 
 <details><summary>Amendment history</summary>
@@ -1751,7 +1755,7 @@ The Minister for the Environment may—
 - (b) make recommendations to the local authority on its exercise or performance of those functions, powers, or duties; and
 - (c) investigate the failure or omission by a local authority to exercise or perform any of its functions, powers, or duties under this Act or regulations under this Act; and
 - (d) make recommendations to the local authority on its failure or omission to exercise or perform those functions, powers, or duties; and
-- (e) take action under [section 25](#DLM232541) or [section 25A](#DLM232542) if the local authority's failure or omission to act on a recommendation gives the Minister grounds to take action under 1 or both of those sections.
+- (e) take action under [section 25](#DLM232541) or [section 25A](#DLM232542) if the local authority's failure or omission to act on a recommendation gives the Minister grounds to take action under one or both of those sections.
 
 <details><summary>Amendment history</summary>
 
@@ -1828,7 +1832,13 @@ The Minister for the Environment may—
 
 (2) All money spent or advanced by the Minister under this section shall be paid out of money appropriated by Parliament for the purpose.
 
-(3) All money received by the Minister under this Act shall be paid into the Crown Bank Account or such other account as may be approved by the Minister of Finance.
+(3) All money received by the Minister under this Act shall be paid into a Crown Bank Account or such other account as may be approved by the Minister of Finance.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the  Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM232545"></a>
 
@@ -2053,6 +2063,7 @@ The Minister of Conservation shall have the following functions under this Act:
 
 <details><summary>Amendment history</summary>
 
+- Section 30 heading: amended, on 20 August 1998, by [section 9](../1994/105-resource-management-amendment-act-1994.md#DLM341408) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 30(1)(c)(iiia): inserted, on 1 August 2003, by [section 9(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195940) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 30(1)(ca): inserted, on 10 August 2005, by [section 11(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359935) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 30(1)(d)(ii): substituted, on 7 July 1993, by [section 21(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303324) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -2088,6 +2099,7 @@ The Minister of Conservation shall have the following functions under this Act:
 
 <details><summary>Amendment history</summary>
 
+- Section 31 heading: amended, on 7 July 1993, by [section 22](../1993/65-resource-management-amendment-act-1993.md#DLM303325) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 31(1)(b): substituted, on 1 August 2003, by [section 10(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195941) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 31(1)(b)(iia): inserted, on 10 August 2005, by [section 12](../2005/87-resource-management-amendment-act-2005.md#DLM359936) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 31(1)(c): repealed, on 1 August 2003, by [section 10(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195941) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -2126,11 +2138,11 @@ The Minister of Conservation shall have the following functions under this Act:
 - (a) the Minister, for a national environmental standard or a national policy statement; or
 - (b) the Minister of Conservation, for the New Zealand coastal policy statement; or
 - (c) the local authority, for a policy statement or a plan (except for plan changes that have been requested and the request accepted under [clause 25(2)(b)](#DLM241526) of Schedule 1); or
-- (d) the person who made the request, for plan changes that have been requested and the request accepted under [clause 25(2)(b)](#DLM241526) of the Schedule 1.
+- (d) the person who made the request, for plan changes that have been requested and the request accepted under [clause 25(2)(b)](#DLM241526) of Schedule 1.
 
 (2) A further evaluation must also be made by—
 
-- (a) a local authority before making a decision under [clause 10](#DLM241242) or [clause 29(4)](#DLM241542) of the Schedule 1; and
+- (a) a local authority before making a decision under [clause 10](#DLM241242) or [clause 29(4)](#DLM241542) of Schedule 1; and
 - (b) the relevant Minister before issuing a national policy statement or New Zealand coastal policy statement.
 
 (3) An evaluation must examine—
@@ -2153,7 +2165,6 @@ The Minister of Conservation shall have the following functions under this Act:
 
 - Section 32: substituted, on 1 August 2003, by [section 11](../2003/23-resource-management-amendment-act-2003.md#DLM195942) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 32(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 32(1)(a): amended, on 10 August 2005, by [section 13(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359937) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 32(1)(c): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 32(1)(d): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 32(3A): inserted, on 10 August 2005, by [section 13(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359937) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -2181,7 +2192,7 @@ The Minister of Conservation shall have the following functions under this Act:
 
 (1) A local authority may transfer any 1 or more of its functions, powers, or duties under this Act, except this power of transfer, to another public authority in accordance with this section.
 
-(2) For the purposes of this section, **public authority** includes any local authority, iwi authority, board of a foreshore and seabed reserve, Government department, statutory authority, and joint committee set up for the purposes of [section 80](#DLM233820).
+(2) For the purposes of this section, **public authority** includes any local authority, iwi authority, board of a foreshore and seabed reserve, government department, statutory authority, and joint committee set up for the purposes of [section 80](#DLM233820).
 
 (3) *\[Repealed\]*
 
@@ -2243,9 +2254,9 @@ The Minister of Conservation shall have the following functions under this Act:
 - Section 34(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 34(2): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 34(3): substituted, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 34(4): substituted, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 34(5): substituted, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 34(6): substituted, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 34(4): repealed, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 34(5): repealed, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 34(6): repealed, on 1 August 2003, by [section 13](../2003/23-resource-management-amendment-act-2003.md#DLM195946) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -2255,7 +2266,7 @@ The Minister of Conservation shall have the following functions under this Act:
 
 (1) A local authority may delegate to an employee, or hearings commissioner appointed by the local authority (who may or may not be a member of the local authority), any functions, powers, or duties under this Act except the following:
 
-- (a) the approval of a proposed policy statement or plan under [clause 17](#DLM241290) of Schedule 1
+- (a) the approval of a proposed policy statement or plan under [clause 17](#DLM241290) of Schedule 1:
 - (b) this power of delegation.
 
 (2) A local authority may delegate to any other person any functions, powers, or duties under this Act except the following:
@@ -2407,13 +2418,13 @@ and take appropriate action (having regard to the methods available to it under 
   - (i) charges payable by the requiring authority or heritage protection authority for the amount that the local authority estimates it would cost for the requirement to be heard and decided or recommended on if the request had not been made; and
   - (ii) charges payable by the submitters who made a request for equal shares of any amount by which the cost of the requirement being heard and decided or recommended on in accordance with the request exceeds the amount payable by the authority under subparagraph (i):
 - (b) charges payable by applicants for resource consents, for the carrying out by the local authority of any 1 or more of its functions in relation to the receiving, processing, and granting of resource consents (including certificates of compliance and existing use certificates):
-- (c) charges payable by holders of resource consents, for the carrying out by the local authority of any 1 or more of its functions in relation to the administration, monitoring, and supervision of resource consents (including certificates of compliance and existing use certificates), and for the carrying out of its resource management functions under [section 35](#DLM233009):
+- (c) charges payable by holders of resource consents, for the carrying out by the local authority of its functions in relation to the administration, monitoring, and supervision of resource consents (including certificates of compliance and existing use certificates), and for the carrying out of its resource management functions under [section 35](#DLM233009):
 - (ca) charges payable by persons seeking authorisations under [Part 7A](#DLM236003), for the carrying out by the local authority of its functions in relation to the allocation of authorisations (whether by tender or any other method), including its functions preliminary to the allocation of authorisations:
 - (cb) charges payable by holders of resource consents, for the carrying out by the local authority of any 1 or more of its functions in relation to reviewing consent conditions, if—
   - (i) the review is carried out at the request of the consent holder; or
   - (ii) the review is carried out under [section 128(1)(a)](#DLM235230); or
   - (iii) the review is carried out under [section 128(1)(c)](#DLM235230); or
-  - (iv) the review is carried out under [section 128(2)](#DLM235230).
+  - (iv) the review is carried out under [section 128(2)](#DLM235230):
 - (d) charges payable by requiring authorities and heritage protection authorities, for the carrying out by the local authority of any 1 or more of its functions in relation to designations and heritage orders:
 - (e) charges for providing information in respect of plans and resource consents, payable by the person requesting the information:
 - (f) charges for supply of documents, payable by the person requesting the document:
@@ -2677,7 +2688,7 @@ The following bodies have the powers of a consent authority under [sections 37](
 - (a) the Minister, while carrying out any of his or her functions under [Part 6AA](#DLM2418625):
 - (b) a board of inquiry appointed under [section 149J](#DLM2417778), while carrying out its functions under [Part 6AA](#DLM2418625), except in respect of the time periods and requirements under [section 149R](#DLM2417786):
 - (ba) the EPA, while carrying out its functions under [Part 6AA](#DLM2418625), except in respect of the time periods and requirements under [section 146(1)](#DLM235411):
-- (c) a special tribunal appointed under [section 202](#DLM236756), for all matters while carrying out its functions.
+- (c) a special tribunal appointed under [section 202](#DLM236756), for all matters while carrying out its functions:
 - (d) the Minister of Conservation, for all matters while carrying out his or her functions under [Schedule 12](#DLM242515).
 
 <details><summary>Amendment history</summary>
@@ -2685,7 +2696,7 @@ The following bodies have the powers of a consent authority under [sections 37](
 - Section 37B: inserted, on 1 August 2003, by [section 17](../2003/23-resource-management-amendment-act-2003.md#DLM195951) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 37B(a): substituted, on 1 October 2009, by [section 34](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218517) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 37B(b): substituted, on 1 October 2009, by [section 34](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218517) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 37B(ba): imserted, on 1 October 2009, by [section 34](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218517) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 37B(ba): inserted, on 1 October 2009, by [section 34](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218517) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 37B(d): added, on 17 January 2005, by [section 11](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320752) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
@@ -2705,7 +2716,7 @@ to carry out all or any of the functions and powers as an enforcement officer un
 
 (2) A local authority may authorise any person who is—
 
-- (a) the holder of a security guard's licence issued under [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the Private Investigators and Security Guards Act 197; or
+- (a) the holder of a security guard's licence issued under [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the Private Investigators and Security Guards Act 1974; or
 - (b) employed by a person authorised under paragraph (a) and who is—
   - (i) the holder of a certificate of approval issued under [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of that Act; or
   - (ii) a person in respect of whom permission granted under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of that Act is in force—
@@ -2729,6 +2740,7 @@ to exercise or carry out all or any of the functions and powers of an enforcemen
 <details><summary>Amendment history</summary>
 
 - Section 38(1)(b): amended, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 38(1)(b): amended, on 1 March 1998, pursuant to [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997  (1997 No 100).
 - Section 38(1)(b): amended, on 17 December 1997, by [section 9(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421710) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 38(2): amended, on 7 July 1993, by [section 26](../1993/65-resource-management-amendment-act-1993.md#DLM303331) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 38(2)(b): substituted, on 17 December 1997, by [section 9(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421710) of the Resource Management Amendment Act 1997 (1997 No 104).
@@ -2748,7 +2760,7 @@ to exercise or carry out all or any of the functions and powers of an enforcemen
 (1) Where a local authority, a consent authority, or a person given authority to conduct hearings under any of [sections 33](#DLM232593), [34](#DLM233000), [34A](#DLM233006), [117](#DLM234875), [149J](#DLM2417778), [202](#DLM236756), or [357C](#DLM239360), holds a hearing in relation to—
 
 - (a) a proposed policy statement, a plan, a change, or a variation; or
-- (b) a resource consent; or
+- (b) an application for a resource consent; or
 - (c) a review of a resource consent; or
 - (d) an application to change or cancel a condition of a resource consent; or
 - (e) a matter for which a direction has been made under [section 142(2)](#DLM235402) or [147(1)(a)](#DLM235413); or
@@ -3292,7 +3304,7 @@ In this Act, unless the context requires another meaning,—
 
 (2) A national environmental standard that prohibits an activity—
 
-- (a) may do 1 or both of the following:
+- (a) may do one or both of the following:
   - (i) state that a resource consent may be granted for the activity, but only on the terms or conditions specified in the standard; and
   - (ii) require compliance with the rules in a plan or proposed plan as a term or condition; or
 - (b) may state that the activity is a prohibited activity.
@@ -3305,7 +3317,7 @@ In this Act, unless the context requires another meaning,—
 (4) A national environmental standard that allows an activity—
 
 - (a) may state that a resource consent is not required for the activity; or
-- (b) may do 1 or both of the following:
+- (b) may do one or both of the following:
   - (i) state that the activity is a permitted activity, but only on the terms or conditions specified in the standard; and
   - (ii) require compliance with the rules in a plan or proposed plan as a term or condition.
 
@@ -3341,7 +3353,8 @@ In this Act, unless the context requires another meaning,—
 - Section 43A(1)(c): amended, on 10 August 2005, by [section 28(3)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 43A(1)(d): amended, on 10 August 2005, by [section 28(3)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 43A(1)(e): amended, on 10 August 2005, by [section 28(4)(a)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 43A(1)(e): amended, on 10 August 2005, by [section 28(4)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43A(1)(e)(i): amended, on 10 August 2005, by [section 28(4)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43A(1)(e)(ii): amended, on 10 August 2005, by [section 28(4)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 43A(1)(f): amended, on 10 August 2005, by [section 28(5)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 43A(2): substituted, on 10 August 2005, by [section 28(6)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 43A(3): added, on 10 August 2005, by [section 28(6)](../2005/87-resource-management-amendment-act-2005.md#DLM359966) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -3802,7 +3815,7 @@ A national policy statement may incorporate material by reference under [Schedul
 
 (3) The Minister must, as soon as practicable after a national policy statement has been approved,—
 
-- (a) issue the statement by notice in the *Gazette* ; and
+- (a) issue the statement by notice in the *Gazette*; and
 - (b) publicly notify the statement and the report in whatever form he or she thinks appropriate and send a copy to every local authority; and
 - (c) provide every person who made a submission on the statement with a summary of the recommendations and a summary of the Minister’s decision on the recommendations (including reasons for not adopting any recommendations); and
 - (d) present a copy of the statement to the House of Representatives.
@@ -3820,7 +3833,7 @@ A national policy statement may incorporate material by reference under [Schedul
 
 #### 53 Changes to or review or revocation of national policy statements
 
-The Minister may review, change, or revoke a national policy statement after using 1 of the processes referred to in [section 46A(1)](#DLM233349) in relation to the preparation of a national policy statement.
+The Minister may review, change, or revoke a national policy statement after using one of the processes referred to in [section 46A(1)](#DLM233349) in relation to the preparation of a national policy statement.
 
 <details><summary>Amendment history</summary>
 
@@ -3898,7 +3911,7 @@ The purpose of a New Zealand coastal policy statement is to state policies in or
 
 #### 57 Preparation of New Zealand coastal policy statements
 
-(1) There shall at all times be at least 1 New Zealand coastal policy statement prepared and recommended by the Minister of Conservation using 1 of the processes referred to in [section 46A(1)](#DLM233349), as if references in [sections 46 to 52](#DLM233346) to the Minister were references to the Minister of Conservation and references to a national policy statement were references to a New Zealand coastal policy statement.
+(1) There shall at all times be at least 1 New Zealand coastal policy statement prepared and recommended by the Minister of Conservation using one of the processes referred to in [section 46A(1)](#DLM233349), as if references in [sections 46 to 52](#DLM233346) to the Minister were references to the Minister of Conservation and references to a national policy statement were references to a New Zealand coastal policy statement.
 
 (2) [Sections 53](#DLM233369), [54](#DLM233371), and [55](#DLM233372), with all necessary modifications, apply to a New Zealand coastal policy statement as if it were a national policy statement and as if references in those sections to the Minister were references to the Minister of Conservation.
 
@@ -3992,6 +4005,7 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 
 <details><summary>Amendment history</summary>
 
+- Section 61 heading: amended, on 17 December 1997, by [section 11](../1997/104-resource-management-amendment-act-1997.md#DLM421713) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 61(2)(a)(ii): repealed, on 1 August 2003, by [section 24(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195975) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 61(2)(a)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 61(2)(a)(iii): substituted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
@@ -4132,7 +4146,7 @@ whether or not a coastal occupation charging regime applying to persons who occu
 (6) A regional council must amend a proposed regional plan or regional plan to give effect to a regional policy statement, if—
 
 - (a) the statement contains a provision to which the plan does not give effect; and
-- (b) 1 of the following occurs:
+- (b) one of the following occurs:
   - (i) the statement is reviewed under [section 79](#DLM233814) and not changed or replaced; or
   - (ii) the statement is reviewed under [section 79](#DLM233814) and is changed or replaced and the change or replacement becomes operative; or
   - (iii) the statement is changed or varied and becomes operative.
@@ -4156,7 +4170,7 @@ whether or not a coastal occupation charging regime applying to persons who occu
 
 <a id="DLM233620"></a>
 
-#### 66 Matters to be considered by regional council
+#### 66 Matters to be considered by regional council (plans)
 
 (1) A regional council shall prepare and change any regional plan in accordance with its functions under [section 30](#DLM232560), the provisions of [Part 2](#DLM231904), a direction given under [section 25A(1)](#DLM232542), its duty under [section 32](#DLM232582), and any regulations.
 
@@ -4184,10 +4198,11 @@ whether or not a coastal occupation charging regime applying to persons who occu
 
 <details><summary>Amendment history</summary>
 
+- Section 66 heading: amended, on 17 December 1997, by [section 13](../1997/104-resource-management-amendment-act-1997.md#DLM421715) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 66(1): amended, on 10 August 2005, by [section 40(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359990) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 66(2): amended, on 10 August 2005, by [section 40(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359990) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 66(2)(c)(ii): repealed, on 1 August 2003, by [section 27(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195979) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Subsection (2)(c)(iia) was inserted, as from 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) Historic Places Act 1993 (1993 No 38).
+- Subsection (2)(c)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 66(2)(c)(iii): substituted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 66(2)(c)(iv): repealed, on 1 August 2003, by [section 27(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195979) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 66(2A): substituted, on 17 January 2005, by [section 17](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320758) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
@@ -4309,7 +4324,6 @@ include rules in a regional plan.
 - Section 68(1): amended, on 1 August 2003, by [section 29(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195982) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 68(2A): substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 68(3): amended, on 1 August 2003, by [section 29(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195982) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 68(3): amended, on 7 July 1993, by [section 37(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303347) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 68(3A): repealed, on 1 August 2003, by [section 29(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195982) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 68(3B): repealed, on 1 August 2003, by [section 29(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195982) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 68(4): amended, on 1 August 2003, by [section 29(4)](../2003/23-resource-management-amendment-act-2003.md#DLM195982) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -4345,7 +4359,7 @@ include rules in a regional plan.
 - (a) provides in a plan that certain waters are to be managed for any purpose described in respect of any of the classes specified in [Schedule 3](#DLM241596); and
 - (b) includes rules in the plan about the quality of water in those waters,—
 
-the rules shall require the observance of the standards specified in that Schedule in respect of the appropriate class or classes unless, in the council's opinion, those standards are not adequate or appropriate in respect of those waters in which case the rules may state standards that are more stringent or specific.
+the rules shall require the observance of the standards specified in that schedule in respect of the appropriate class or classes unless, in the council's opinion, those standards are not adequate or appropriate in respect of those waters in which case the rules may state standards that are more stringent or specific.
 
 (2) Where a regional council provides in a plan that certain waters are to be managed for any purpose for which the classes specified in [Schedule 3](#DLM241596) are not adequate or appropriate, the council may state in the plan new classes and standards about the quality of water in those waters.
 
@@ -4450,7 +4464,7 @@ The purpose of the preparation, implementation, and administration of district p
 (4) A local authority must amend a proposed district plan or district plan to give effect to a regional policy statement, if—
 
 - (a) the statement contains a provision to which the plan does not give effect; and
-- (b) 1 of the following occurs:
+- (b) one of the following occurs:
   - (i) the statement is reviewed under [section 79](#DLM233814) and not changed or replaced; or
   - (ii) the statement is reviewed under [section 79](#DLM233814) and is changed or replaced and the change or replacement becomes operative; or
   - (iii) the statement is changed or varied and becomes operative.
@@ -4503,7 +4517,7 @@ The purpose of the preparation, implementation, and administration of district p
 - Section 74(2): amended, on 10 August 2005, by [section 45(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359997) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 74(2)(a): substituted, on 17 December 1997, by [section 15(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421717) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 74(2)(b)(ii): repealed, on 1 August 2003, by [section 31(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195985) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 74(2)(b)((iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
+- Section 74(2)(b)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 74(2)(b)(iii): substituted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 74(2A): substituted, on 17 January 2005, by [section 18](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320759) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 74(3): added, on 17 December 1997, by [section 15(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421717) of the Resource Management Amendment Act 1997 (1997 No 104).
@@ -4589,7 +4603,7 @@ include rules in a district plan.
   - (i) is a reserve (within the meaning of [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977); or
   - (ii) is subject to a conservation management plan or conservation management strategy prepared in accordance with the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
-(4B) In subsection (4A), **urban environment** means an allotment no greater than 4000 m<sup>2</sup>—
+(4B) In subsection (4A), **urban environment** means an allotment no greater than 4 000 m<sup>2</sup>—
 
 - (a) that is connected to a reticulated water supply system and a reticulated sewerage system; and
 - (b) on which is a building used for industrial or commercial purposes, or a dwellinghouse.
@@ -4605,7 +4619,6 @@ include rules in a district plan.
 - Section 76(1): amended, on 1 August 2003, by [section 33(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 76(2A): substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 76(3): amended, on 1 August 2003, by [section 33(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 76(3): amended, on 7 July 1993, by [section 40(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303351) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 76(3A): repealed, on 1 August 2003, by [section 33(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 76(3B): repealed, on 1 August 2003, by [section 33(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 76(4)(e): substituted, on 1 August 2003, by [section 33(4)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -4918,11 +4931,11 @@ If a regional council, after reviewing a policy statement or plan under [section
 
 (2) A Minister or local authority responsible for a relevant national policy statement, New Zealand coastal policy statement, policy statement, plan, or order may refer a dispute to the Environment Court for a decision resolving the matter.
 
-(3) If a dispute about whether there is an inconsistency described in subsection (1)(a) or (b) is referred to the Court, and the Court considers that there is an inconsistency, the Court must order the authority responsible for the policy statement or plan to remove the inconsistency by initiating a change to the policy statement or plan using the process in [Schedule 1](#DLM240686).
+(3) If a dispute about whether there is an inconsistency described in subsection (1)(a) or (b) is referred to the court, and the court considers that there is an inconsistency, the court must order the authority responsible for the policy statement or plan to remove the inconsistency by initiating a change to the policy statement or plan using the process in [Schedule 1](#DLM240686).
 
-(4) If a dispute about whether a regional policy statement or a plan gives effect to a national policy statement or New Zealand coastal policy statement is referred to the Court, and the Court considers that the policy statement or plan does not give effect to the other policy statement, the Court must order the authority responsible for the policy statement or plan to amend it in accordance with [section 55](#DLM233372).
+(4) If a dispute about whether a regional policy statement or a plan gives effect to a national policy statement or New Zealand coastal policy statement is referred to the court, and the court considers that the policy statement or plan does not give effect to the other policy statement, the court must order the authority responsible for the policy statement or plan to amend it in accordance with [section 55](#DLM233372).
 
-(5) However, the Court does not need to make an order under subsection (3) or (4) if it considers that the inconsistency, or failure to give effect to the other policy statement, is of minor significance that does not affect the general intent and purpose of the policy statement, plan, or water conservation order concerned.
+(5) However, the court does not need to make an order under subsection (3) or (4) if it considers that the inconsistency, or failure to give effect to the other policy statement, is of minor significance that does not affect the general intent and purpose of the policy statement, plan, or water conservation order concerned.
 
 (6) To avoid doubt, giving effect to a policy statement includes giving effect to it by complying with a direction described in [section 55(2)](#DLM233372).
 
@@ -4977,10 +4990,10 @@ A policy statement or plan that is held out by a local authority as being operat
 
 (2) Notwithstanding subsection (1), any person having an interest in land to which any provision or proposed provision of a plan or proposed plan applies, and who considers that the provision or proposed provision would render that interest in land incapable of reasonable use, may challenge that provision or proposed provision on those grounds—
 
-- (a) in a submission made under [Part 1](#DLM240690) of the First Schedule in respect of a proposed plan or change to a plan; or
+- (a) in a submission made under [Part 1](#DLM240690) of Schedule 1 in respect of a proposed plan or change to a plan; or
 - (b) in an application to change a plan made under [clause 21](#DLM241515) of Schedule 1.
 
-(3) Where, having regard to [Part 3](#DLM231916) (including the effect of [section 9(3)](#DLM231918)) and the effect of subsection (1), the Environment Court determines that a provision or proposed provision of a plan or a proposed plan renders any land incapable of reasonable use, and places an unfair and unreasonable burden on any person having an interest in the land, the Court, on application by any such person to change a plan made under [clause 21](#DLM241515) of Schedule 1, may—
+(3) Where, having regard to [Part 3](#DLM231916) (including the effect of [section 9(3)](#DLM231918)) and the effect of subsection (1), the Environment Court determines that a provision or proposed provision of a plan or a proposed plan renders any land incapable of reasonable use, and places an unfair and unreasonable burden on any person having an interest in the land, the court, on application by any such person to change a plan made under [clause 21](#DLM241515) of Schedule 1, may—
 
 - (a) in the case of a plan or proposed plan (other than a regional coastal plan), direct the local authority to modify, delete, or replace the provision; and
 - (b) in the case of a regional coastal plan, report its findings to the applicant, the regional council concerned, and the Minister of Conservation, which report may include a direction to the regional council to modify, delete, or replace the provision.
@@ -5035,7 +5048,7 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 - (b) request a change under [clause 21](#DLM241515) of Schedule 1; or
 - (c) apply to the Environment Court in accordance with [section 293A(3)](#DLM238254) for a change to a rule in the plan or proposed plan.
 
-(2) A local authority or the Environment Court, as the case may be, in determining whether or not a rule in a plan or proposed plan complies with [section 85A](#DLM233840), must consider the following matters :
+(2) A local authority or the Environment Court, as the case may be, in determining whether or not a rule in a plan or proposed plan complies with [section 85A](#DLM233840), must consider the following matters:
 
 - (a) the effects of the proposed activity on the recognised customary activity; and
 - (b) the area that the proposed activity would have in common with the recognised customary activity; and
@@ -5152,7 +5165,7 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 
 (2) A local authority may apply before or after the proposed plan is publicly notified under [clause 5](#DLM241213) of Schedule 1 to the Environment Court for a rule to have legal effect from a date other than the date on which the decision on submissions relating to the rule is made and publicly notified under [clause 10(4)](#DLM241242) of Schedule 1.
 
-(3) If the Court grants the application, the order must specify the date from which the rule is to have legal effect, being a date no earlier than the later of—
+(3) If the court grants the application, the order must specify the date from which the rule is to have legal effect, being a date no earlier than the later of—
 
 - (a) the date that the proposed plan is publicly notified; and
 - (b) the date of the court order.
@@ -5169,7 +5182,7 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 
 (1) A local authority must clearly identify any rule in a proposed plan that has legal effect from a date other than the date on which the decision on submissions relating to the rule is made and publicly notified under [clause 10(4)](#DLM241242) of Schedule 1—
 
-- (a) at the time the proposed plan is notified under [clause 5](#DLM241213) of the Schedule; or
+- (a) at the time the proposed plan is notified under [clause 5](#DLM241213) of the schedule; or
 - (b) as soon as practicable after the date is determined, if the rule concerned is the subject of an application under [section 86D](#DLM2414469) and the application is not determined before the proposed plan is notified.
 
 (2) A local authority must clearly identify any rule of a type described in [section 86B(6)](#DLM2414465) at the time the change containing the rule is publicly notified.
@@ -5442,9 +5455,9 @@ In this Act, the term **resource consent** means any of the following:
 
 (5) [Part 11](#DLM237637) applies to proceedings under this section.
 
-(6) If considering a matter that is an application for a resource consent, the Court must apply [sections 104 to 112](#DLM234355)and [138A](#DLM235273) as if it were a consent authority.
+(6) If considering a matter that is an application for a resource consent, the court must apply [sections 104 to 112](#DLM234355) and [138A](#DLM235273) as if it were a consent authority.
 
-(7) If considering a matter that is an application for a change to or cancellation of conditions of a resource consent, the Court must apply [sections 104 to 112](#DLM234355) as if—
+(7) If considering a matter that is an application for a change to or cancellation of conditions of a resource consent, the court must apply [sections 104 to 112](#DLM234355) as if—
 
 - (a) it were a consent authority and the application were an application for resource consent for a discretionary activity; and
 - (b) every reference to a resource consent and to the effects of the activity were, respectively, a reference to the change or cancellation of a condition and the effects of the change or cancellation.
@@ -5459,7 +5472,7 @@ In this Act, the term **resource consent** means any of the following:
 
 #### 87H Residual powers of consent authority
 
-The consent authority that would have determined the application had the Environment Court not done so under [section 87G](#DLM2414718) has all the functions, duties, and powers in relation to a resource consent granted by the Court as if it had granted the consent itself.
+The consent authority that would have determined the application had the Environment Court not done so under [section 87G](#DLM2414718) has all the functions, duties, and powers in relation to a resource consent granted by the court as if it had granted the consent itself.
 
 <details><summary>Amendment history</summary>
 
@@ -5525,7 +5538,7 @@ The consent authority that would have determined the application had the Environ
 - (a) an application for a resource consent has been made under [section 88](#DLM233858) or [145](#DLM235409); and
 - (b) the type of activity (being controlled, restricted, discretionary, or non-complying) for which the application was made, or that the application was treated as being made under [section 87B](#DLM2414712), is altered after the application was first lodged as a result of—
   - (i) a proposed plan being notified; or
-  - (ii) a decision being made under [clause 10(1)](#DLM241242) of the First Schedule; or
+  - (ii) a decision being made under [clause 10(1)](#DLM241242) of Schedule 1; or
   - (iii) otherwise.
 
 (1A) The application continues to be processed, considered, and decided as an application for the type of activity that it was for, or was treated as being for, at the time the application was first lodged.
@@ -5540,6 +5553,7 @@ The consent authority that would have determined the application had the Environ
 - Section 88A(1): substituted, on 1 August 2003, by [section 38(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196302) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 88A(1)(a): amended, on 1 October 2009, by [section 70(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218611) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 88A(1)(b): amended, on 1 October 2009, by [section 70(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218611) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 88A(1)(b)(ii): amended, on 1 October 2009, by [section 70(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218611) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 88A(1A): inserted, on 1 August 2003, by [section 38(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196302) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 88A(2): amended, on 1 August 2003, by [section 38(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196302) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 88A(3): repealed, on 1 October 2009, by [section 70(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218611) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -5731,7 +5745,7 @@ The consent authority that would have determined the application had the Environ
 
 <a id="DLM233874"></a>
 
-#### 89 Applications to territorial authorities for resource consents where land is in the coastal marine area
+#### 89 Applications to territorial authorities for resource consents where land is in coastal marine area
 
 (1) Where an application for a subdivision consent is made to a territorial authority and any part, or all, of the land proposed to be subdivided is in the coastal marine area, the territorial authority shall decide the application as if the whole of that land were part of the district, and the provisions of this Act shall apply accordingly.
 
@@ -5746,8 +5760,9 @@ then the authority may hear and decide the application as if the application rel
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 7 July 1993, by Resource Management Amendment Act 1993 (1993 No 65) by inserting the words “, or all,” and by substituting the word “shall” for the words “may hear and”.
-- Section 89(1): amended, on 7 July 1993, by [section 45](../1993/65-resource-management-amendment-act-1993.md#DLM303359) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 89 heading: amended, on 7 July 1993, by [section 45](../1993/65-resource-management-amendment-act-1993.md#DLM303359) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 89(1): amended, on 7 July 1993, by [section 45(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303359) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 89(1): amended, on 7 July 1993, by [section 45(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303359) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -5862,7 +5877,7 @@ then the authority may hear and decide the application as if the application rel
 
 #### 92A Responses to request
 
-(1) An applicant who receives a request under [section 92(1)](#DLM233884) must, within 15 working days of the date of the request, take 1 of the following options:
+(1) An applicant who receives a request under [section 92(1)](#DLM233884) must, within 15 working days of the date of the request, take one of the following options:
 
 - (a) provide the information; or
 - (b) tell the consent authority in a written notice that the applicant agrees to provide the information; or
@@ -6194,8 +6209,6 @@ The closing date for serving submissions on a consent authority shall be the 20t
 <details><summary>Amendment history</summary>
 
 - Section 97: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 97: amended, on 10 August 2005, by [section 56](../2005/87-resource-management-amendment-act-2005.md#DLM360113) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 97: amended, on 7 July 1993, by [section 50](../1993/65-resource-management-amendment-act-1993.md#DLM303368) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -6287,7 +6300,7 @@ As soon as reasonably practicable after the closing date for submissions, the co
 (2) The authority may exercise the power in subsection (1)—
 
 - (a) either—
-  - (i) at the request of 1 of the persons; or
+  - (i) at the request of one of the persons; or
   - (ii) on its own initiative; and
 - (b) only with the consent of all the persons being referred; and
 - (c) only for the purpose of mediating between the persons on a matter or issue.
@@ -6352,7 +6365,7 @@ A hearing need not be held in accordance with this Act in respect of an applicat
 (2) The date for the commencement of the hearing is as follows:
 
 - (a) if [section 87I](#DLM2414720), [198G](#DLM2420489), or [198M](#DLM2420495) applies, the date must be no more than 15 working days after the date on which the authority knows that the section applies:
-- (b) if none of [sections 87I](#DLM2414720) [198G](#DLM2420489) and [198M](#DLM2420495) applies and the application was not notified, the date must be within 25 working days after the date the application was first lodged with the authority:
+- (b) if none of [sections 87I](#DLM2414720), [198G](#DLM2420489), and [198M](#DLM2420495) applies and the application was not notified, the date must be within 25 working days after the date the application was first lodged with the authority:
 - (c) if none of [sections 87I](#DLM2414720), [198G](#DLM2420489) and [198M](#DLM2420495) applies and the application was notified, the date must be within 25 working days after the closing date for submissions on the application.
 
 (2A) *\[Repealed\]*
@@ -6623,7 +6636,6 @@ If a national environmental standard is made to control the effects on climate c
 
 - Section 104F: inserted, on 2 March 2004, by [section 7](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM238104) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
 - Section 104F heading: amended, on 10 August 2005, by [section 61(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360120) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 104F was amended, as from 10 August 2005, by [section 61(2)(a)](../2005/87-resource-management-amendment-act-2005.md#DLM360120) Resource Management Amendment Act 2005 (2005 No 87) by substituting the words “a national environmental standard is made” for the words “regulations are made under section 43”. *See* [sections 131 to 135](../2005/87-resource-management-amendment-act-2005.md#DLM360638) of that Act as to the transitional provisions.
 - Section 104F: amended, on 10 August 2005, by [section 61(2)(a)](../2005/87-resource-management-amendment-act-2005.md#DLM360120) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 104F(a): amended, on 10 August 2005, by [section 61(2)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM360120) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 104F(b): amended, on 10 August 2005, by [section 61(2)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM360120) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -6748,7 +6760,7 @@ and that it is consistent with the purpose of this Act to do so.
 
 (2) In this section, **infrastructure work and its associated operations** is limited to any infrastructure works and associated operations that are owned, operated, or carried out by 1 or more of the following:
 
-- (a) the Crown, as defined in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 198:
+- (a) the Crown, as defined in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989:
 - (b) a local authority:
 - (c) a network utility operator:
 - (d) an electricity generator as defined in [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992:
@@ -6870,7 +6882,7 @@ the inclusion of that condition is the most efficient and effective means of pre
 (9) In this section, **financial contribution** means a contribution of—
 
 - (a) money; or
-- (b) land, including an esplanade reserve or esplanade strip (other than in relation to a subdivision consent), but excluding Maori land within the meaning of the [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) unless that Act provides otherwise; or
+- (b) land, including an esplanade reserve or esplanade strip (other than in relation to a subdivision consent), but excluding Maori land within the meaning of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) unless that Act provides otherwise; or
 - (c) a combination of money and land.
 
 (10) A consent authority must not include a condition in a resource consent requiring a financial contribution unless—
@@ -6884,7 +6896,6 @@ the inclusion of that condition is the most efficient and effective means of pre
 - Section 108(2): substituted, on 17 December 1997, by [section 24(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 108(2)(b): substituted, on 1 August 2003, by [section 45(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196325) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 108(2)(f): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 108(2)(f): amended, on 1 August 2003, by [section 45(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196325) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 108(3): substituted, on 7 July 1993, by [section 58(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303377) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 108(4): substituted, on 7 July 1993, by [section 58(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303377) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 108(5): substituted, on 7 July 1993, by [section 58(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303377) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -7016,6 +7027,7 @@ there shall be implied a condition that the holder shall at all times throughout
 
 <details><summary>Amendment history</summary>
 
+- Section 112 heading: amended, on 17 December 1997, by [section 28](../1997/104-resource-management-amendment-act-1997.md#DLM421734) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 112(1)(a): repealed, on 17 December 1997, by [section 28](../1997/104-resource-management-amendment-act-1997.md#DLM421734) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 112(1)(b): amended, on 7 July 1993, by [section 61(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303381) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 112(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -7144,7 +7156,7 @@ commences on the date on which the decision on the application is notified under
 
 (3) *\[Repealed\]*
 
-(4) Where the Environment Court grants a resource consent under [section 87G](#DLM2414718) or [149U](#DLM2417790), the consent commences on the date of the decision or such later date as the Court states in its decision.
+(4) Where the Environment Court grants a resource consent under [section 87G](#DLM2414718) or [149U](#DLM2417790), the consent commences on the date of the decision or such later date as the court states in its decision.
 
 (5) Where a board of inquiry grants a resource consent under [section 149R](#DLM2417786), the consent commences on the date of the decision or such later date as the board states in its decision.
 
@@ -7259,7 +7271,6 @@ commences on the date on which the decision on the application is notified under
 
 - Section 120(1): amended, on 1 October 2009, by [section 92(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218664) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 120(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 120(1): amended, on 7 July 1993, by [section 68(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303388) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 120(1)(c): added, on 1 October 2009, by [section 92(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218664) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 120(2): added, on 7 July 1993, by [section 68(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303388) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 120(2): amended, on 10 August 2005, by [section 65](../2005/87-resource-management-amendment-act-2005.md#DLM360124) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -7307,7 +7318,7 @@ commences on the date on which the decision on the application is notified under
 (4) Subject to the provisions of this Act, and in particular to subsection (3), the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) applies in relation to a resource consent as if—
 
 - (a) the resource consent were goods within the meaning of that Act; and
-- (b) the resource consent were situated in the Provincial District in which the activity permitted by the consent may be carried out (or, where it may be carried out in more than 1 Provincial District, in those Provincial Districts).
+- (b) the resource consent were situated in the provincial district in which the activity permitted by the consent may be carried out (or, where it may be carried out in more than 1 provincial district, in those provincial districts).
 
 (5) Except to the extent—
 
@@ -7324,12 +7335,12 @@ no coastal permit shall be regarded as—
 - (a) that the consent expressly provides otherwise; and
 - (b) that is reasonably necessary to achieve the purpose of the consent,—
 
-no coastal permit shall be regarded as an authority for the holder to remove sand, shingle, shell, or other natural material as if it were a licence or *profit à prendre*.
+no coastal permit shall be regarded as an authority for the holder to remove sand, shingle, shell, or other natural material as if it were a licence or profit à prendre.
 
 <details><summary>Amendment history</summary>
 
 - Section 122(4): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 122(6)(b): amended, on 7 July 1993, by [section 70](../1993/65-resource-management-amendment-act-1993.md#DLM303390) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 122(6): amended, on 7 July 1993, by [section 70](../1993/65-resource-management-amendment-act-1993.md#DLM303390) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -7466,7 +7477,7 @@ Except as provided in [section 125](#DLM235211),—
 
 <a id="DLM235211"></a>
 
-#### 125 Lapsing of consent
+#### 125 Lapsing of consents
 
 (1) A resource consent lapses on the date specified in the consent or, if no date is specified, 5 years after the date of commencement of the consent unless, before the consent lapses,—
 
@@ -7484,6 +7495,7 @@ Except as provided in [section 125](#DLM235211),—
 
 <details><summary>Amendment history</summary>
 
+- Section 125 heading: amended, on 7 July 1993, by [section 71](../1993/65-resource-management-amendment-act-1993.md#DLM303391) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 125(1): substituted, on 1 August 2003, by [section 51](../2003/23-resource-management-amendment-act-2003.md#DLM196334) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 125(1A): inserted, on 1 August 2003, by [section 51](../2003/23-resource-management-amendment-act-2003.md#DLM196334) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 125(1A): amended, on 10 August 2005, by [section 68](../2005/87-resource-management-amendment-act-2005.md#DLM360131) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -7565,9 +7577,9 @@ Except as provided in [section 125](#DLM235211),—
 
 <details><summary>Amendment history</summary>
 
-- Section 128(1)(a): amended, on 7 July 1993, by [section 73(1)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303393)of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 128(1)(a): amended, on 7 July 1993, by [section 73(1)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303393) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 128(1)(a)(ii): amended, on 20 August 1998, by [section 30](../1997/104-resource-management-amendment-act-1997.md#DLM421736) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 128(1)(a)(ii): amended, on 7 July 1993, by [section 73(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303393)of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 128(1)(a)(ii): amended, on 7 July 1993, by [section 73(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303393) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 128(1)(b): substituted, on 7 July 1993, by [section 73(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303393) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 128(1)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 128(1)(ba): inserted, on 1 August 2003, by [section 54](../2003/23-resource-management-amendment-act-2003.md#DLM196338) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -7889,7 +7901,7 @@ unless the consent or a rule in a regional coastal plan expressly provides other
 - (a) the nature of any discharge of any contaminant which the dumping or incineration may involve and the sensitivity of the receiving environment to adverse effects and the applicant's reasons for making the proposed choice; and
 - (b) any possible alternative methods of disposal or combustion including any involving discharge into any other receiving environment,—
 
-and, without limiting the powers of the consent authority under [section 92](#DLM233884), it may, at any reasonable time before the hearing (or, if there is no hearing , the determination) of the application, by written notice to the applicant, require the applicant to provide, by way of further information, an explanation of those matters.
+and, without limiting the powers of the consent authority under [section 92](#DLM233884), it may, at any reasonable time before the hearing (or, if there is no hearing, the determination) of the application, by written notice to the applicant, require the applicant to provide, by way of further information, an explanation of those matters.
 
 (2) Without limiting [section 108](#DLM234810), but subject to subsection (5), a coastal permit to which subsection (1) applies may include a condition requiring the holder to adopt the best practicable option to prevent or minimise any actual or likely adverse effect on the environment of any discharge of any contaminant which may occur in the exercise of the permit; provided that before a consent authority decides to grant a coastal permit subject to such a condition, it shall be satisfied that, in the particular circumstances, and having regard to—
 
@@ -8059,7 +8071,7 @@ that including a condition in the permit requiring the holder to adopt the best 
 
 (2) This Part provides the Minister with specific powers in relation to applications for resource consents, applications for changes to or cancellation of resource consent conditions, local authority plan changes or variations, requests for plan changes, requests for the preparation of regional plans, and notices of requirement that are or are part of a proposal of national significance.
 
-(3) If exercised by the Minister, these powers set in motion 1 of 2 procedures by which the application, change, variation, request, or notice (**the matter**) is decided. Instead of the normal procedures set out in the Act, either a board of inquiry or the Environment Court decides the matter. A decision by a board of inquiry or the Environment Court may be challenged only by an appeal to the High Court on a question of law. If that decision is challenged, a further appeal may be taken to the Supreme Court or the Court of Appeal on a question of law, but only with the leave of the Supreme Court.
+(3) If exercised by the Minister, these powers set in motion one of 2 procedures by which the application, change, variation, request, or notice (**the matter**) is decided. Instead of the normal procedures set out in the Act, either a board of inquiry or the Environment Court decides the matter. A decision by a board of inquiry or the Environment Court may be challenged only by an appeal to the High Court on a question of law. If that decision is challenged, a further appeal may be taken to the Supreme Court or the Court of Appeal on a question of law, but only with the leave of the Supreme Court.
 
 (4) There are 3 ways in which a matter may come to the Minister for his or her decision on whether to make a direction to refer a matter to a board of inquiry or the Environment Court for decision. If the matter has been lodged with a local authority, the Minister may decide to make a direction on his or her own initiative or in response to a request from the local authority or the applicant. If the matter has been lodged with the Environmental Protection Authority, the Minister may decide to make a direction after receiving a recommendation from the EPA.
 
@@ -8407,7 +8419,7 @@ The Minister must not call in a matter (by making a direction under [section 142
 - (a) by written notice, request an applicant to provide further information relating to the matter:
 - (b) require an EPA employee, or commission any person, to prepare a report on any issue relating to a matter (including in relation to information contained in the matter or provided under paragraph (a)).
 
-(3) An applicant who receives a request under subsection (2)(a) must, within 15 working days after the date of the request, do 1 of the following things:
+(3) An applicant who receives a request under subsection (2)(a) must, within 15 working days after the date of the request, do one of the following things:
 
 - (a) provide the information; or
 - (b) tell the EPA by written notice that the applicant agrees to provide the information; or
@@ -8437,7 +8449,7 @@ The Minister must not call in a matter (by making a direction under [section 142
 
 </details>
 
-### How matter processed if direction made to refer matter to board of inquiry or Court
+### How matter processed if direction made to refer matter to board of inquiry or court
 
 <details><summary>Amendment history</summary>
 
@@ -8630,7 +8642,7 @@ As soon as practicable after the Minister makes a direction under [section 142(2
 
 <a id="DLM2417773"></a>
 
-#### 149G EPA must provide board or Court with necessary information
+#### 149G EPA must provide board or court with necessary information
 
 (1) This section applies if a matter is referred to a board of inquiry or the Environment Court under this Part.
 
@@ -8662,7 +8674,7 @@ As soon as practicable after the Minister makes a direction under [section 142(2
 
 #### 149H Local authority may not notify further change or variation in certain circumstances
 
-If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(a) or (b)](#DLM235413) to refer any of the following matters to a board of inquiry or the Environment Court, the local authority must not notify a further change or variation relating to the same issue until after the board or the Court, as the case may be, has made a decision on the matter:
+If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(a) or (b)](#DLM235413) to refer any of the following matters to a board of inquiry or the Environment Court, the local authority must not notify a further change or variation relating to the same issue until after the board or the court, as the case may be, has made a decision on the matter:
 
 - (a) a matter that is a change to a plan; or
 - (b) a matter that is a variation to a proposed plan; or
@@ -8690,7 +8702,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 <a id="DLM2417776"></a>
 
-### Subpart 2 How matter decided if direction made to refer matter to board of inquiry or Court
+### Subpart 2 How matter decided if direction made to refer matter to board of inquiry or court
 
 <details><summary>Amendment history</summary>
 
@@ -8843,7 +8855,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (a) serve a copy of the proposed plan or change on the EPA; and
 - (b) give notice to the EPA of any rules in the proposed plan or change that will have legal effect under subsection (8) on and from the date on which the EPA gives public notice of the proposed plan or change under [section 149O](#DLM2417783).
 
-(7) A rule in a proposed plan or change served on the EPA under subsection (6) has legal effect only once a decision is made by the board of inquiry or Court.
+(7) A rule in a proposed plan or change served on the EPA under subsection (6) has legal effect only once a decision is made by the board of inquiry or court.
 
 (8) However, a rule has legal effect on and from the date on which the EPA gives public notice of the proposed plan or change under [section 149O](#DLM2417783) if the rule—
 
@@ -9073,7 +9085,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 (1) This section applies if the Minister makes a direction under [section 142(2)(b)](#DLM235402) or [147(1)(b)](#DLM235413) to refer a matter to the Environment Court for decision.
 
-(2) The matter is referred to the Environment Court by the applicant lodging with the Court—
+(2) The matter is referred to the Environment Court by the applicant lodging with the court—
 
 - (a) a notice of motion specifying the orders sought and the grounds on which the application is made; and
 - (b) a supporting affidavit on the circumstances giving rise to the application.
@@ -9086,7 +9098,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 (4) If the matter is a change to a district plan proposed by a territorial authority under [clause 2](#DLM240693) of Schedule 1, or a variation to a proposed district plan, the applicant must also serve a copy of the notice of motion and affidavit on any requiring authority that made a requirement under [clause 4](#DLM241208) of Schedule 1 in respect of the change or variation.
 
-(5) The Court may at any time direct the applicant to serve a copy of the notice of motion and affidavit on any other person.
+(5) The court may at any time direct the applicant to serve a copy of the notice of motion and affidavit on any other person.
 
 (6) [Section 274](#DLM237755) applies to a notice of motion lodged under this section.
 
@@ -9106,37 +9118,37 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (b) consider any information provided to it by the EPA under [section 149G](#DLM2417773); and
 - (c) act in accordance with subsection (2), (3), (4), (5), (6), or (7), as the case may be.
 
-(2) If considering a matter that is an application for a resource consent, the Court must apply [sections 104 to 112](#DLM234355) and [138A](#DLM235273) as if it were a consent authority.
+(2) If considering a matter that is an application for a resource consent, the court must apply [sections 104 to 112](#DLM234355) and [138A](#DLM235273) as if it were a consent authority.
 
-(3) If considering a matter that is an application for a change to or cancellation of the conditions of a resource consent, the Court must apply [sections 104 to 112](#DLM234355) as if—
+(3) If considering a matter that is an application for a change to or cancellation of the conditions of a resource consent, the court must apply [sections 104 to 112](#DLM234355) as if—
 
 - (a) it were a consent authority and the application were an application for resource consent for a discretionary activity; and
 - (b) every reference to a resource consent and to the effects of the activity were a reference to the change or cancellation of a condition and the effects of the change or cancellation, respectively.
 
-(4) If considering a matter that is a notice of requirement for a designation or to alter a designation, the Court—
+(4) If considering a matter that is a notice of requirement for a designation or to alter a designation, the court—
 
 - (a) must have regard to the matters set out in [section 171(1)](#DLM236241) and comply with section 171(1A) as if it were a territorial authority; and
 - (b) may—
   - (i) cancel the requirement; or
   - (ii) confirm the requirement; or
-  - (iii) confirm the requirement, but modify it or impose conditions on it as the Court thinks fit; and
+  - (iii) confirm the requirement, but modify it or impose conditions on it as the court thinks fit; and
 - (c) may waive the requirement for an outline plan to be submitted under [section 176A](#DLM236261).
 
-(5) If considering a matter that is a notice of requirement for a heritage order or to alter a heritage order, the Court—
+(5) If considering a matter that is a notice of requirement for a heritage order or to alter a heritage order, the court—
 
 - (a) must have regard to the matters set out in [section 191(1)](#DLM236729); and
 - (b) may—
   - (i) cancel the requirement; or
   - (ii) confirm the requirement; or
-  - (iii) confirm the requirement, but modify it or impose conditions on it as the Court thinks fit (including a condition that the heritage protection authority reimburse the owner of the place concerned for any additional costs of upkeep of the place resulting from the making or the modifying of the order).
+  - (iii) confirm the requirement, but modify it or impose conditions on it as the court thinks fit (including a condition that the heritage protection authority reimburse the owner of the place concerned for any additional costs of upkeep of the place resulting from the making or the modifying of the order).
 
-(6) If considering a matter that is a variation to a proposed regional plan, a proposed regional plan, or a change to a regional plan, the Court—
+(6) If considering a matter that is a variation to a proposed regional plan, a proposed regional plan, or a change to a regional plan, the court—
 
 - (a) must apply [clause 10(1) to (3)](#DLM241242) of Schedule 1 as if it were a local authority; and
 - (b) may exercise the powers under [section 293](#DLM238246); and
 - (c) must apply [sections 66 to 70B](#DLM233620) and [77A to 77D](#DLM233699) as if it were a regional council.
 
-(7) If considering a matter that is a change to a district plan or a variation to a proposed district plan, the Court—
+(7) If considering a matter that is a change to a district plan or a variation to a proposed district plan, the court—
 
 - (a) must apply [clause 10(1) to (3)](#DLM241242) of Schedule 1 as if it were a local authority; and
 - (b) may exercise the powers under [section 293](#DLM238246); and
@@ -9203,7 +9215,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 </details>
 
-### Process after decision of board of inquiry or Court on certain matters
+### Process after decision of board of inquiry or court on certain matters
 
 <details><summary>Amendment history</summary>
 
@@ -9213,14 +9225,14 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 <a id="DLM2417795"></a>
 
-#### 149W Local authority to implement decision of board or Court about proposed regional plan or change or variation
+#### 149W Local authority to implement decision of board or court about proposed regional plan or change or variation
 
 (1) Subsections (2) and (3) apply to a local authority if—
 
 - (a) a board of inquiry or the Environment Court considers a matter that is a proposed regional plan or a change to a plan or a variation to a proposed plan; and
-- (b) the board or the Court, as the case may be, decides that changes must be made to the proposed plan, change, or variation.
+- (b) the board or the court, as the case may be, decides that changes must be made to the proposed plan, change, or variation.
 
-(2) As soon as practicable after receiving notice of the decision of the board or the Court under [section 149R(4)](#DLM2417786) or [149U](#DLM2417790), as the case may be,—
+(2) As soon as practicable after receiving notice of the decision of the board or the court under [section 149R(4)](#DLM2417786) or [149U](#DLM2417790), as the case may be,—
 
 - (a) the local authority must amend the proposed plan, change, or variation under [clause 16(1)](#DLM241278) of Schedule 1, and that clause applies accordingly as if the decision were a direction of the Environment Court under [section 293](#DLM238246); and
 - (b) if the decision is in respect of a proposed regional plan, or a change or variation to a district or regional plan (other than a regional coastal plan), the local authority must—
@@ -9366,7 +9378,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 </details>
 
-### Process if related matter already subject to direction to refer to board of inquiry or Court
+### Process if related matter already subject to direction to refer to board of inquiry or court
 
 <details><summary>Amendment history</summary>
 
@@ -9383,7 +9395,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (a) the activity that the application or notice relates to is part of a proposal of national significance in relation to which 1 or more matters have already been subject to a direction under [section 142(2)](#DLM235402) or [147(1)(a) or (b)](#DLM235413); and
 - (b) the application or notice was lodged with the EPA either—
   - (i) before the board of inquiry or Environment Court, as the case may be, has determined the matter or matters already subject to a direction under [section 142(2)](#DLM235402) or [147(1)(a) or (b)](#DLM235413); or
-  - (ii) after the matter or matters have been determined by the board or the Court and the matter or matters have been granted or confirmed.
+  - (ii) after the matter or matters have been determined by the board or the court and the matter or matters have been granted or confirmed.
 
 (2) The applications and notices are—
 
@@ -9941,12 +9953,13 @@ Every authorisation may be transferred by its holder to any other person, but th
 - (a) before the second anniversary of the date an authorisation is granted, its holder has applied for a coastal permit in respect of the activity to which the authorisation relates; and
 - (b) on that second anniversary date—
   - (i) no decision has been made by the consent authority on that application; or
-  - (ii) the consent authority has made a decision, but the time for lodging appeals to the Environment Court has not expired, or an appeal has been lodged but no decision has been made by the Court on that appeal—
+  - (ii) the consent authority has made a decision, but the time for lodging appeals to the Environment Court has not expired, or an appeal has been lodged but no decision has been made by the court on that appeal—
 
-the authorisation shall not lapse until the time for lodging an appeal in respect of the decision has expired, or the decision of the Court in respect of any appeal has been given.
+the authorisation shall not lapse until the time for lodging an appeal in respect of the decision has expired, or the decision of the court in respect of any appeal has been given.
 
 <details><summary>Amendment history</summary>
 
+- Section 164(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 164(2)(b)(ii): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
@@ -9955,11 +9968,18 @@ the authorisation shall not lapse until the time for lodging an appeal in respec
 
 #### 165 Tender money
 
-(1) Where a person to whom an authorisation has been granted forwarded an initial payment to the Minister pursuant to [section 158(2)](#DLM235490), the money shall be the property of the Crown, and, on granting the authorisation, the Minister shall cause that money to be paid into the Crown Bank Account in accordance with the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+(1) Where a person to whom an authorisation has been granted forwarded an initial payment to the Minister pursuant to [section 158(2)](#DLM235490), the money shall be the property of the Crown, and, on granting the authorisation, the Minister shall cause that money to be paid into a Crown Bank Account in accordance with the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
 
-(2) Where an authorisation granted to a person to whom subsection (1) applies has lapsed pursuant to [section 164](#DLM236000), the Minister shall cause 80 percent of the initial payment to be refunded to that person from the Crown Bank Account.
+(2) Where an authorisation granted to a person to whom subsection (1) applies has lapsed pursuant to [section 164](#DLM236000), the Minister shall cause 80% of the initial payment to be refunded to that person from a Crown Bank Account.
 
 (3) Where any tenderer who has failed to obtain an authorisation forwarded an initial payment to the Minister pursuant to [section 158(2)](#DLM235490), the Minister shall as soon as practicable cause that money to be refunded to that tenderer.
+
+<details><summary>Amendment history</summary>
+
+- Section 165(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the  Public Finance Act 1989 (1989 No 44).
+- Section 165(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the  Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM236003"></a>
 
@@ -10119,7 +10139,7 @@ A consent authority must cancel an application for a coastal permit for the occu
 
 (2) A regional coastal plan or proposed regional coastal plan that provides for an aquaculture management area must include provisions to ensure that an aquaculture management area is principally for aquaculture activities.
 
-(3) A regional coastal plan or proposed regional coastal plan that provides for an aquaculture management area under subsection (1)(b) must provide that authorisations are to be allocated to the trustee only when and to the extent required by [section 9](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324399) of the Maori Commercial Aquaculture Claims Settlement Act 200.
+(3) A regional coastal plan or proposed regional coastal plan that provides for an aquaculture management area under subsection (1)(b) must provide that authorisations are to be allocated to the trustee only when and to the extent required by [section 9](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324399) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
 
 (4) A regional coastal plan or proposed regional coastal plan that provides for aquaculture management areas must be prepared in the manner set out in [Schedule 1A](#DLM241574).
 
@@ -10187,7 +10207,7 @@ A consent authority must cancel an application for a coastal permit for the occu
 
 #### 165F Offer of authorisations for activities other than aquaculture activities
 
-A regional council may, by. public notice and in accordance with its regional coastal plan, offer authorisations for coastal permits for the occupation of space in the coastal marine area for activities other than aquaculture activities.
+A regional council may, by public notice and in accordance with its regional coastal plan, offer authorisations for coastal permits for the occupation of space in the coastal marine area for activities other than aquaculture activities.
 
 <details><summary>Amendment history</summary>
 
@@ -10284,7 +10304,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 <a id="DLM236043"></a>
 
-#### 165K Applications not to be made or granted unless applicant holds authorisation
+#### 165K When applications not to be made or granted unless applicant holds authorisation
 
 (1) Subsection (2) applies to space in the coastal marine area if—
 
@@ -10340,12 +10360,12 @@ An authorisation or any part of it may be transferred by its holder to any other
 - (a) before the second anniversary of the date on which an authorisation is granted, its holder has applied for a coastal permit in respect of the activity that the authorisation relates to; and
 - (b) on the second anniversary date—
   - (i) no decision has been made by the consent authority on the application; or
-  - (ii) the consent authority has made a decision, but the time for lodging appeals to the Environment Court has not expired, or an appeal has been lodged but no decision has been made by the Court on the appeal.
+  - (ii) the consent authority has made a decision, but the time for lodging appeals to the Environment Court has not expired, or an appeal has been lodged but no decision has been made by the court on the appeal.
 
 (3) The authorisation does not lapse until—
 
 - (a) the time for lodging an appeal in respect of the decision has expired and no appeal has been lodged; or
-- (b) an appeal has been lodged and the Court has given its decision on the appeal.
+- (b) an appeal has been lodged and the court has given its decision on the appeal.
 
 <details><summary>Amendment history</summary>
 
@@ -10364,7 +10384,7 @@ An authorisation or any part of it may be transferred by its holder to any other
 
 (2) The Minister may make a recommendation under subsection (1) only for either or both of the following purposes:
 
-- (a) to give effect to Government policy in the coastal marine area:
+- (a) to give effect to government policy in the coastal marine area:
 - (b) to preserve the ability of the Crown to give effect to any of its obligations under any agreement in principle or deed of settlement between the Crown and any group of Maori claimants or representative of any group of Maori claimants in relation to a claim arising from, or relating to, any act or omission by or on behalf of the Crown or by or under any enactment before 21 September 1992.
 
 (3) The matters referred to in subsection (1)(b) include—
@@ -10532,7 +10552,7 @@ If the regional council accepts an offer or reaches an agreement with a person w
 
 (1) If the holder of an authorisation obtains a coastal permit authorising the holder to undertake an activity in respect of which the authorisation was granted, the regional council must forward to the Minister 50% of the remuneration received under the tender.
 
-(2) The Minister must cause the money to be paid into the Crown Bank Account in accordance with the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+(2) The Minister must cause the money to be paid into a Crown Bank Account in accordance with the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
 
 (3) If an authorisation granted to a successful tenderer has lapsed under [section 165N](#DLM236049), the regional council must, as soon as possible, refund the remuneration to the tenderer.
 
@@ -10543,6 +10563,7 @@ If the regional council accepts an offer or reaches an agreement with a person w
 <details><summary>Amendment history</summary>
 
 - Section 165U: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165U(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the  Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -11097,7 +11118,7 @@ If a territorial authority is given notice of a requirement under [section 168](
 
 #### 173 Notification of decision on designation
 
-(1) A territorial authority must ensure that, within 15 working days after a decision is made by a requiring authority under [section 172](#DLM236247), a notice of decision and a statement of the time within which an appeal against the decision may be lodged is served on
+(1) A territorial authority must ensure that, within 15 working days after a decision is made by a requiring authority under [section 172](#DLM236247), a notice of decision and a statement of the time within which an appeal against the decision may be lodged is served on—
 
 - (a) persons who made a submission; and
 - (b) land owners and occupiers directly affected by the decision.
@@ -11129,13 +11150,13 @@ If a territorial authority is given notice of a requirement under [section 168](
 - (b) state any matters required to be stated by regulations; and
 - (c) be lodged with the Environment Court and be served on the requiring authority whose decision is appealed against, within 15 working days of the date on which notice of the decision is given in accordance with [section 173](#DLM236248).
 
-(3) The appellant shall ensure that a copy of the notice of appeal is served on every person referred to in subsection (1) (other than the appellant), within 5 working days after the notice is lodged with the Environment Court.
+(3) The appellant shall ensure that a copy of the notice of appeal is served on every person referred to in subsection (1) (other than the appellant), within 5 working days after the notice is lodged with the court.
 
 (4) In determining an appeal, the Environment Court must have regard to the matters set out in [section 171(1)](#DLM236241) and comply with section 171(1A) as if it were a territorial authority, and may—
 
 - (a) cancel a requirement; or
 - (b) confirm a requirement; or
-- (c) confirm a requirement, but modify it or impose conditions on it as the Court thinks fit.
+- (c) confirm a requirement, but modify it or impose conditions on it as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -11305,13 +11326,13 @@ If a territorial authority is given notice of a requirement under [section 168](
 - (b) state any matters required to be stated by regulations; and
 - (c) be lodged with the Environment Court and served on the requiring authority whose decision is appealed against within 15 working days of receiving the requiring authority's decision under [section 176(1)(b)](#DLM236261), [177(2)](#DLM236269), or [178(2)](#DLM236271).
 
-(3) In considering an appeal under this section, the Environment Court shall have regard to—
+(3) In considering an appeal under this section, the court shall have regard to—
 
 - (a) whether the decision appealed against has caused or is likely to cause serious hardship to the appellant; and
 - (b) whether the decision appealed against would render the land which is subject to the designation or requirement incapable of reasonable use; and
 - (c) the extent to which the decision may be modified without wholly or partly nullifying the effect of the requirement or designation—
 
-and may confirm or reverse the decision appealed against or modify the decision in such manner as the Environment Court thinks fit.
+and may confirm or reverse the decision appealed against or modify the decision in such manner as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -11392,7 +11413,7 @@ and [sections 168 to 179](#DLM236221) shall not apply to any such alteration.
 
 <details><summary>Amendment history</summary>
 
-- Section 182: substituted, on 7 July 1993, by of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 182: substituted, on 7 July 1993, by [section 96](../1993/65-resource-management-amendment-act-1993.md#DLM303519) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 182(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -11471,7 +11492,7 @@ and [sections 168 to 179](#DLM236221) shall not apply to any such alteration.
   - (i) the designation or requirement prevents reasonable use of the owner's estate or interest in the land; or
   - (ii) the applicant was the owner, or the spouse, civil union partner, or de facto partner of the owner, of the estate or interest in the land when the designation or requirement was created.
 
-(4) Before making an order under subsection (1) the Environment Court may direct the owner to take further action to try to sell the estate or interest in the land.
+(4) Before making an order under subsection (1) the court may direct the owner to take further action to try to sell the estate or interest in the land.
 
 (5) If the Environment Court makes an order to take an estate or interest in land under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the owner of that estate or interest shall be deemed to have entered into an agreement with the requiring authority responsible for the designation or requirement for the purposes of [section 17](../1981/35-public-works-act-1981.md#DLM45778) of the Public Works Act 1981.
 
@@ -11484,6 +11505,7 @@ and [sections 168 to 179](#DLM236221) shall not apply to any such alteration.
 
 <details><summary>Amendment history</summary>
 
+- Section 185 heading: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 185(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 185(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 185(3)(b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -11496,7 +11518,7 @@ and [sections 168 to 179](#DLM236221) shall not apply to any such alteration.
 
 #### 186 Compulsory acquisition powers
 
-(1) A network utility operator that is a requiring authority may apply to the Minister of Lands to have land required for a project or work acquired or taken under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 as if the project or work were a Government work within the meaning of that Act and, if the Minister of Lands agrees, that land may be taken or acquired.
+(1) A network utility operator that is a requiring authority may apply to the Minister of Lands to have land required for a project or work acquired or taken under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 as if the project or work were a government work within the meaning of that Act and, if the Minister of Lands agrees, that land may be taken or acquired.
 
 (2) The effect of any Proclamation taking land for the purposes of subsection (1) shall be to vest the land in the network utility operator instead of the Crown.
 
@@ -11540,13 +11562,14 @@ In this Act—
 <details><summary>Amendment history</summary>
 
 - Section 187 **heritage order**: amended, on 7 July 1993, by [section 100(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303523) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 187 **heritage protection authority** paragraph (c): amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 187 **heritage protection authority** paragraph (d): amended, on 7 July 1993, by [section 100(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303523) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
 <a id="DLM236712"></a>
 
-#### 188 Application to become a heritage protection authority
+#### 188 Application to become heritage protection authority
 
 (1) Any body corporate having an interest in the protection of any place may apply to the Minister in the prescribed form for approval as a heritage protection authority for the purpose of protecting that place.
 
@@ -11579,6 +11602,7 @@ all functions, powers, and duties of the body corporate under this Act in relati
 
 <details><summary>Amendment history</summary>
 
+- Section 188 heading: amended, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 188(3): substituted, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 188(4): substituted, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 188(5): substituted, on 7 July 1993, by [section 101](../1993/65-resource-management-amendment-act-1993.md#DLM303524) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -11744,7 +11768,7 @@ The following sections shall, with all necessary modifications, apply in respect
 - (b) [section 173](#DLM236248), which relates to public notification of such decisions:
 - (c) [section 174](#DLM236251), which relates to appeals against such decisions:
 - (d) [section 175](#DLM236254), which relates to the provision of designations in district plans:
-- (e) [section 180](#DLM236280), which relates to the transferability of designations:
+- (e) [section 180](#DLM236280), which relates to the transferability of designations.
 - (f) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
@@ -11845,13 +11869,13 @@ may appeal to the Environment Court against the refusal or the conditions.
 - (b) state any matters required to be stated by regulations; and
 - (c) be lodged with the Environment Court and served on the heritage protection authority whose decision is appealed against, within 15 working days of receiving the heritage protection authority's decision under [section 193](#DLM236733) or [section 194](#DLM236736).
 
-(3) In considering an appeal under this section, the Environment Court shall have regard to—
+(3) In considering an appeal under this section, the court shall have regard to—
 
 - (a) whether the decision appealed against has caused or is likely to cause serious hardship to the appellant; and
 - (b) whether the decision appealed against would render the land which is subject to the heritage order or requirement incapable of reasonable use; and
 - (c) the extent to which the decision may be modified without wholly or partly nullifying the effect of the requirement or heritage order—
 
-and may confirm or reverse the decision appealed against or modify the decision in such manner as the Environment Court thinks fit.
+and may confirm or reverse the decision appealed against or modify the decision in such manner as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -11914,7 +11938,7 @@ and may confirm or reverse the decision appealed against or modify the decision 
 
 #### 198 Environment Court may order land taken, etc
 
-(1) Upon application made to the Environment Court by the owner of an estate or interest in land (including a leasehold estate or interest) that is subject to a heritage order, or requirement under [section 189](#DLM236720) or [section 189A](#DLM236722), if the Environment Court is satisfied that—
+(1) Upon application made to the Environment Court by the owner of an estate or interest in land (including a leasehold estate or interest) that is subject to a heritage order, or requirement under [section 189](#DLM236720) or [section 189A](#DLM236722), if the court is satisfied that—
 
 - (a) the applicant was the owner or spouse, civil union partner, or de facto partner of the owner on the date when the heritage order was included in the district plan or the requirement was made; and
 - (b) the applicant has tried but been unable to enter into an agreement for the sale of the estate or interest in the land subject to the heritage order or requirement at a price not less than the market value the land would have had if it were not subject to the heritage order or requirement; and
@@ -11922,24 +11946,27 @@ and may confirm or reverse the decision appealed against or modify the decision 
 
 the Environment Court may make an order giving the heritage protection authority the option of either withdrawing the requirement or causing the heritage order to be removed, as the case may be, or taking the land under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
 
-(2) Before making an order under subsection (1), the Environment Court may direct the owner to take further action to try to sell the estate or interest in the land.
+(2) Before making an order under subsection (1), the court may direct the owner to take further action to try to sell the estate or interest in the land.
 
-(3) If the Environment Court makes an order to take an estate or interest in land under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the owner of the land shall be deemed to have entered into an agreement with the heritage protection authority responsible for the heritage order or requirement for the purposes of [section 17](../1981/35-public-works-act-1981.md#DLM45778) of the Public Works Act 1981.
+(3) If the court makes an order to take an estate or interest in land under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the owner of the land shall be deemed to have entered into an agreement with the heritage protection authority responsible for the heritage order or requirement for the purposes of [section 17](../1981/35-public-works-act-1981.md#DLM45778) of the Public Works Act 1981.
 
 (4) Where subsection (3) applies in respect of a heritage protection authority that is neither the Crown nor a local authority—
 
-- (a) any agreement shall be deemed to have been entered into with the Minister of Lands on behalf of the heritage protection authority as if the land were required for a government work; and
-- (b) all costs and expenses incurred by the Minister of Lands in respect of the acquisition of the land shall be recoverable from the heritage protection authority as a debt due to the Crown.
+- (a) any agreement shall be deemed to have been entered into with the Minister for Land Information on behalf of the heritage protection authority as if the land were required for a government work; and
+- (b) all costs and expenses incurred by the Minister for Land Information in respect of the acquisition of the land shall be recoverable from the heritage protection authority as a debt due to the Crown.
 
 (5) The amount of compensation payable for an estate or interest in land ordered to be taken under this section shall be assessed as if the heritage order or requirement had not been made.
 
 <details><summary>Amendment history</summary>
 
+- Section 198 heading: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 198(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 198(1): amended, on 7 July 1993, by [section 109](../1993/65-resource-management-amendment-act-1993.md#DLM303532) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 198(1)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 198(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 198(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 198(4)(a): amended, on 1 July 1996, pursuant to section 2(1) of the Survey Amendment Act 1996 (1996 No 55).
+- Section 198(4)(b): amended, on 1 July 1996, pursuant to section 2(1) of the Survey Amendment Act 1996 (1996 No 55).
 
 </details>
 
@@ -11955,7 +11982,7 @@ the Environment Court may make an order giving the heritage protection authority
 
 #### 198A Sections 198B to 198G apply to requirements under section 168 or 189
 
-(1) [Sections 198B to 198G](#DLM2420484) apply when a requiring authority or heritage protection authority wants 1 of the following requirements to be the subject of a decision by the Environment Court instead of a recommendation by a territorial authority and a decision by the requiring authority or heritage protection authority:
+(1) [Sections 198B to 198G](#DLM2420484) apply when a requiring authority or heritage protection authority wants one of the following requirements to be the subject of a decision by the Environment Court instead of a recommendation by a territorial authority and a decision by the requiring authority or heritage protection authority:
 
 - (a) a requirement for a designation under [section 168](#DLM236221) that has been notified:
 - (b) a requirement for a heritage order under [section 189](#DLM236720) that has been notified:
@@ -12072,22 +12099,22 @@ the Environment Court may make an order giving the heritage protection authority
 
 (5) [Part 11](#DLM237637) applies to proceedings under this section.
 
-(6) If considering a matter that is a notice of requirement for a designation or to alter a designation, the Court—
+(6) If considering a matter that is a notice of requirement for a designation or to alter a designation, the court—
 
 - (a) must have regard to the matters set out in [section 171(1)](#DLM236241) and comply with section 171(1A) as if it were a territorial authority; and
 - (b) may—
   - (i) cancel the requirement; or
   - (ii) confirm the requirement; or
-  - (iii) confirm the requirement, but modify it or impose conditions on it as the Court thinks fit; and
+  - (iii) confirm the requirement, but modify it or impose conditions on it as the court thinks fit; and
 - (c) may waive the requirement for an outline plan to be submitted under [section 176A](#DLM236267).
 
-(7) If considering a matter that is a notice of requirement for a heritage order or to alter a heritage order, the Court—
+(7) If considering a matter that is a notice of requirement for a heritage order or to alter a heritage order, the court—
 
 - (a) must have regard to the matters set out in [section 191(1)](#DLM236729); and
 - (b) may—
   - (i) cancel the requirement; or
   - (ii) confirm the requirement; or
-  - (iii) confirm the requirement, but modify it or impose conditions on it as the Court thinks fit (including a condition that the heritage protection authority reimburse the owner of the place concerned for any additional costs of upkeep of the place resulting from the making or the modifying of the order).
+  - (iii) confirm the requirement, but modify it or impose conditions on it as the court thinks fit (including a condition that the heritage protection authority reimburse the owner of the place concerned for any additional costs of upkeep of the place resulting from the making or the modifying of the order).
 
 <details><summary>Amendment history</summary>
 
@@ -12131,7 +12158,7 @@ The territorial authority that would have dealt with the requirement had the Env
 
 #### 198H Sections 198I to 198M apply to requirements under section 168A or 189A
 
-(1) [Sections 198I to 198M](#DLM2420491) apply when a territorial authority makes a decision that 1 of the following requirements is to be the subject of a decision by the Environment Court instead of a decision by the territorial authority:
+(1) [Sections 198I to 198M](#DLM2420491) apply when a territorial authority makes a decision that one of the following requirements is to be the subject of a decision by the Environment Court instead of a decision by the territorial authority:
 
 - (a) a requirement for a designation under [section 168A](#DLM236227) that has been notified:
 - (b) a requirement for a heritage order under [section 189A](#DLM2420483) that has been notified:
@@ -12208,22 +12235,22 @@ The territorial authority that would have dealt with the requirement had the Env
 
 (4) [Part 11](#DLM237637) applies to proceedings under this section.
 
-(5) If considering a matter that is a notice of requirement for a designation or to alter a designation, the Court—
+(5) If considering a matter that is a notice of requirement for a designation or to alter a designation, the court—
 
 - (a) must have regard to the matters set out in [section 171(1)](#DLM236241) and comply with section 171(1A) as if it were a territorial authority; and
 - (b) may—
   - (i) cancel the requirement; or
   - (ii) confirm the requirement; or
-  - (iii) confirm the requirement, but modify it or impose conditions on it as the Court thinks fit; and
+  - (iii) confirm the requirement, but modify it or impose conditions on it as the court thinks fit; and
 - (c) may waive the requirement for an outline plan to be submitted under [section 176A](#DLM236267).
 
-(6) If considering a matter that is a notice of requirement for a heritage order or to alter a heritage order, the Court—
+(6) If considering a matter that is a notice of requirement for a heritage order or to alter a heritage order, the court—
 
 - (a) must have regard to the matters set out in [section 191(1)](#DLM236729); and
 - (b) may—
   - (i) cancel the requirement; or
   - (ii) confirm the requirement; or
-  - (iii) confirm the requirement, but modify it or impose conditions on it as the Court thinks fit (including a condition that the heritage protection authority reimburse the owner of the place concerned for any additional costs of upkeep of the place resulting from the making or the modifying of the order).
+  - (iii) confirm the requirement, but modify it or impose conditions on it as the court thinks fit (including a condition that the heritage protection authority reimburse the owner of the place concerned for any additional costs of upkeep of the place resulting from the making or the modifying of the order).
 
 <details><summary>Amendment history</summary>
 
@@ -12496,7 +12523,7 @@ In considering an application for a water conservation order, a special tribunal
 
 #### 210 Environment Court to hold inquiry
 
-If 1 or more submissions are lodged with the Environment Court in accordance with [section 209](#DLM236764), the Environment Court shall conduct a public inquiry in respect of the report to which the submissions relate.
+If 1 or more submissions are lodged with the Environment Court in accordance with [section 209](#DLM236764), the court shall conduct a public inquiry in respect of the report to which the submissions relate.
 
 <details><summary>Amendment history</summary>
 
@@ -12555,11 +12582,12 @@ In conducting its inquiry, the Environment Court shall have particular regard to
 - (a) include a draft water conservation order; or
 - (b) recommend that the application for a water conservation order be declined.
 
-(2) The Environment Court shall ensure that its report is publicly notified in such manner as the Court thinks fit.
+(2) The Environment Court shall ensure that its report is publicly notified in such manner as the Environment Court thinks fit.
 
 <details><summary>Amendment history</summary>
 
 - Section 213: substituted, on 7 July 1993, by [section 112](../1993/65-resource-management-amendment-act-1993.md#DLM303536) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 213 heading: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 213(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 213(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
@@ -12692,7 +12720,7 @@ shall be deemed to be a continuous area of land notwithstanding that part of it 
 - Section 218(1)(a)(v): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 218(1)(a)(v): amended, on 7 July 1993, by [section 114(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303539) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 218(1)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 218(2)(b)(ii): amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 218(2)(b)(ii): amended, on 1 July 1994, pursuant to [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 218(4): added, on 17 December 1997, by [section 39](../1997/104-resource-management-amendment-act-1997.md#DLM421748) of the Resource Management Amendment Act 1997 (1997 No 104).
 
 </details>
@@ -12865,7 +12893,7 @@ No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (i
 - (d) there is lodged for registration with the Registrar-General of Land a consent notice in respect of any conditions of a kind referred to in paragraph (c)(ii); and
 - (e) in relation to any unit plan, the requirements of the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and the [Unit Titles Amendment Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/37-unit-titles-amendment-act-1979.md) relating to the deposit of a unit plan have been complied with; and
 - (f) in the case of a subdivision of land to be effected by the grant of a cross lease or company lease, or by the deposit of a unit plan, the territorial authority is satisfied on reasonable grounds that every existing building or part of an existing building (including any building or part thereof under construction) to which the cross lease, company lease, or unit title plan relates complies with or will comply with the provisions of the building code described in [section 116A](../2004/72-building-act-2004.md#DLM306884) of the Building Act 2004, and a certificate signed by a person authorised by the territorial authority to sign such certificates is lodged with the Registrar-General of Land; and
-- (g) where land is shown upon the survey plan to be subject to an esplanade strip, there is lodged for registration with the Registrar-General of Land as the case may be, an instrument creating that strip; and
+- (g) where land is shown upon the survey plan to be subject to an esplanade strip, there is lodged for registration with the Registrar-General of Land an instrument creating that strip; and
 - (h) less than 3 years has elapsed since the territorial authority approved the plan under [section 223](#DLM237213).
 
 <details><summary>Amendment history</summary>
@@ -12906,11 +12934,11 @@ No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (i
 - (a) that the purchaser may, by notice in writing to the vendor, cancel the agreement at any time before the end of 14 days after the date of the making of the agreement:
 - (b) that the purchaser may, at any time after the expiration of 2 years after the date of granting of the resource consent or 1 year after the date of the agreement, whichever is the later, by notice in writing to the vendor, rescind the contract if the vendor has not made reasonable progress towards submitting a survey plan to the territorial authority for its approval or has not deposited the survey plan within a reasonable time after the date of its approval.
 
-(3) An agreement may be rescinded under subsection (2) notwithstanding that the parties cannot be restored to the position that they were in immediately before the agreement was made, and in any such case the rights and obligations of each party shall, in the absence of agreement between the parties, be as determined by a Court of competent jurisdiction.
+(3) An agreement may be rescinded under subsection (2) notwithstanding that the parties cannot be restored to the position that they were in immediately before the agreement was made, and in any such case the rights and obligations of each party shall, in the absence of agreement between the parties, be as determined by a court of competent jurisdiction.
 
 <a id="DLM237238"></a>
 
-#### 226 Restriction upon issue of certificates of title for subdivision
+#### 226 Restrictions upon issue of certificates of title for subdivision
 
 (1) The Registrar-General of Land shall not issue a certificate of title for any land that is shown as a separate allotment on a survey plan (being a certificate issued to give effect to the subdivision shown on that survey plan), unless he or she is satisfied, after due inquiry, that—
 
@@ -12918,7 +12946,7 @@ No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (i
 - (b) the plan has been deposited in accordance with [section 306](../1974/66-local-government-act-1974.md#DLM420285) of the Local Government Act 1974 or was a Crown plan to which [section 306(7)](../1974/66-local-government-act-1974.md#DLM420285) of the Local Government Act 1974 applied; or
 - (ba) the plan has been approved under Part 25 of the Municipal Corporations Act 1954; or
 - (bb) the plan has been approved under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961; or
-- (bc) the plan did not require the approval of the council under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 and was deposited under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) after the said Part 2 came into force; or
+- (bc) the plan did not require the approval of the Council under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 and was deposited under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) after the said Part 2 came into force; or
 - (c) the plan has been deposited in accordance with the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md); or
 - (d) the certificate of title is issued to enable effect to be given to any agreement for sale and purchase or agreement to lease or other contract to create an interest in land or a building or part of a building made before the commencement of this Act; or
 - (e) the territorial authority has given a certificate signed by the principal administrative officer or other authorised officer to the effect—
@@ -12930,6 +12958,7 @@ No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (i
 
 <details><summary>Amendment history</summary>
 
+- Section 226 heading: amended, on 7 July 1993, by [section 120](../1993/65-resource-management-amendment-act-1993.md#DLM303545) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 226(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 226(1)(ba): inserted, on 7 July 1993, by [section 120](../1993/65-resource-management-amendment-act-1993.md#DLM303545) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 226(1)(bb): inserted, on 7 July 1993, by [section 120](../1993/65-resource-management-amendment-act-1993.md#DLM303545) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -12958,7 +12987,7 @@ No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (i
 
 - Section 226A: inserted, on 7 July 1993, by [section 121](../1993/65-resource-management-amendment-act-1993.md#DLM303546) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 226A(1)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 226A(1)(c): inserted, on 1 August 2003, by [section 73](../2003/23-resource-management-amendment-act-2003.md#DLM196363) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 226A(1)(c): added, on 1 August 2003, by [section 73](../2003/23-resource-management-amendment-act-2003.md#DLM196363) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 226A(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -13045,7 +13074,7 @@ An esplanade reserve or an esplanade strip has 1 or more of the following purpos
 
 (3) Except as provided by any rule in a district plan made under [section 77(1)](#DLM233695), or a resource consent which waives, or reduces the width of, the esplanade reserve, where any allotment of less than 4 hectares is created when land is subdivided, an esplanade reserve 20 metres in width shall be set aside from that allotment along the mark of mean high water springs of the sea, and along the bank of any river or along the margin of any lake, as the case may be, and shall vest in accordance with [section 231](#DLM237257).
 
-(4) For the purposes of subsection (3), a river means a river whose bed has an average width of 3 metres or more where the river flows through or adjoins an allotment; and a lake means a lake whose bed has an area of 8 hectares or more.
+(4) For the purposes of subsection (3), a **river** means a river whose bed has an average width of 3 metres or more where the river flows through or adjoins an allotment; and a **lake** means a lake whose bed has an area of 8 hectares or more.
 
 (5) If any rule made under [section 77(2)](#DLM233695) so requires, but subject to any resource consent which waives, or reduces the width of, the esplanade reserve or esplanade strip, where any allotment of 4 hectares or more is created when land is subdivided, an esplanade reserve or esplanade strip shall be set aside or created from that allotment along the mark of mean high water springs of the sea and along the bank of any river and along the margin of any lake, and shall vest in accordance with [section 231](#DLM237257) or be created in accordance with [section 232](#DLM237259), as the case may be.
 
@@ -13176,7 +13205,7 @@ An esplanade reserve or an esplanade strip has 1 or more of the following purpos
 
 #### 235 Creation of esplanade strips by agreement
 
-(1) An esplanade strip may at any time be created for any of the purposes specified in [section 229](#DLM237253) by agreement between the registered proprietor of any land and the local authority, and the provisions of [sections 229](#DLM237253), [232](#DLM237259), [233](#DLM237261),[234](#DLM237263), [237(2)](#DLM237273), and [237C](#DLM237282) shall apply, with all necessary modifications.
+(1) An esplanade strip may at any time be created for any of the purposes specified in [section 229](#DLM237253) by agreement between the registered proprietor of any land and the local authority, and the provisions of [sections 229](#DLM237253), [232](#DLM237259), [233](#DLM237261), [234](#DLM237263), [237(2)](#DLM237273), and [237C](#DLM237282) shall apply, with all necessary modifications.
 
 (2) No instrument for an esplanade strip by agreement may be registered with the Registrar-General of Land unless every person having a registered interest in the land has endorsed his or her consent on the instrument.
 
@@ -13199,7 +13228,7 @@ Where—
   - (i) been set aside as an esplanade reserve under this Part, or has been reserved for the purpose specified in [section 289](../1974/66-local-government-act-1974.md#DLM420156) of the Local Government Act 1974, or for public purposes pursuant to [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 or section 11 of the Land Subdivision in Counties Act 1946; or
   - (ii) been set aside or reserved for public recreation purposes pursuant to any other enactment (whether passed before or after the commencement of this Act and whether or not in force at the commencement of this Act); or
   - (iii) been reserved from sale or other disposition pursuant to [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987, or [section 58](../1948/64-land-act-1948.md#DLM251718) of the Land Act 1948, or the corresponding provisions of any former Act; and
-- (b) A survey plan of land adjoining that land previously set aside or reserved is submitted to the territorial authority under [section 223](#DLM237213)—
+- (b) a survey plan of land adjoining that land previously set aside or reserved is submitted to the territorial authority under [section 223](#DLM237213)—
 
 then, notwithstanding that any land of the kind referred to in paragraph [(a)](#DLM237270) has been previously reserved or set aside but subject to any rule in a district plan or any resource consent, there may, as a condition of consent under [section 220(1)(aa)](#DLM237201), be set aside on the survey plan an esplanade reserve adjoining the land previously set aside or reserved, which shall—
 
@@ -13261,7 +13290,7 @@ the territorial authority, after consultation with the Registrar-General of Land
 <details><summary>Amendment history</summary>
 
 - Section 237A: inserted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 237A(1)(b): substituted, on 25 November 2004, by [section 27](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320779) of the Resource Management Amendment Act 2004 (2004 No 94).
+- Section 237A(1)(b): substituted, on 25 November 2004, by [section 27](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320779) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 237A(2): amended, on 10 August 2005, by [section 93](../2005/87-resource-management-amendment-act-2005.md#DLM360180) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -13428,7 +13457,7 @@ and any additional survey costs incurred by reason of the esplanade reserve or e
 
 - (a) in the case of a regional road, in the territorial authority or regional council, as the case may be:
 - (b) in the case of a Government road declared as such under any Act, in the Crown:
-- (c) in the case of a state highway, in the Crown or the territorial authority, as the case may be:
+- (c) in the case of a State highway, in the Crown or the territorial authority, as the case may be:
 - (d) in the case of any other road, in the territorial authority.
 
 (2) This section has effect notwithstanding [section 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (which relates to the dedication of roads for public purposes).
@@ -13466,7 +13495,7 @@ and any additional survey costs incurred by reason of the esplanade reserve or e
 - Section 239(1)(c): added, on 7 July 1993, by [section 126(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 239(2): added, on 7 July 1993, by [section 126(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 239(3): substituted, on 25 November 1994, by section 4 of the Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113).
-- Section 239(3)(a): amended, on 25 November 2004, by [section 28](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320780) of the Resource Management Amendment Act 2004 (2004 No 94).
+- Section 239(3)(a): amended, on 25 November 2004, by [section 28](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320780) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
@@ -13508,9 +13537,9 @@ unless the covenant referred to in the certificate has been lodged for registrat
 - Section 240(3): amended, on 17 December 1997, by [section 46(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421755) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 240(4): added, on 7 July 1993, by [section 127](../1993/65-resource-management-amendment-act-1993.md#DLM303552) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 240(5): added, on 7 July 1993, by [section 127](../1993/65-resource-management-amendment-act-1993.md#DLM303552) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 240(5)(b): substituted, on 17 December 1997, by [section 46(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421755) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 240(5)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 240(5)(b): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 240(5)(b): amended, on 17 December 1997, by [section 46(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421755) of the Resource Management Amendment Act 1997 (1997 No 104).
 
 </details>
 
@@ -13619,6 +13648,12 @@ Where a subdivision consent is granted or any certificate of title is issued sub
 
 ### Company leases and cross leases
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 1992, pursuant to section 92(1) of the Building Act 1991 (1991 No 150).
+
+</details>
+
 <a id="DLM237627"></a>
 
 #### 244 Company leases and cross leases
@@ -13715,7 +13750,7 @@ Where a subdivision consent is granted or any certificate of title is issued sub
 
 #### 247 Planning Tribunal re-named Environment Court
 
-There shall continue to be a Court of record called the Environment Court which shall be the same Court as the Court called the Planning Tribunal immediately before the commencement of this section and which, in addition to the jurisdiction and powers conferred on it by or pursuant to this Act or any other Act, shall continue to have all the powers inherent in a Court of Record.
+There shall continue to be a court of record called the Environment Court which shall be the same court as the court called the Planning Tribunal immediately before the commencement of this section and which, in addition to the jurisdiction and powers conferred on it by or pursuant to this Act or any other Act, shall continue to have all the powers inherent in a court of record.
 
 <details><summary>Amendment history</summary>
 
@@ -13773,7 +13808,7 @@ The Environment Court shall consist of the following members:
 
 (2) A person shall hold office as an Environment Judge or as an alternate Environment Judge for such term as he or she holds office as a District Court Judge or Maori Land Court Judge, unless he or she sooner resigns or is removed from office under this Act.
 
-(3) At any 1 time—
+(3) At any one time—
 
 - (a) no more than 10 Environment Judges shall hold office; and
 - (b) any number of alternate Environment Judges shall hold office.
@@ -13792,7 +13827,6 @@ The Environment Court shall consist of the following members:
 - Section 250(2): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 250(3)(a): amended, on 1 October 2009, by [section 127](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218759) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 250(3)(a): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 250(3)(a): amended, on 2 September 1996, by [section 7](../1996/160-resource-management-amendment-act-1996.md#DLM407466) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 250(3)(b): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 250(4): added, on 20 May 2004, by [section 3(2)](../2004/46-resource-management-amendment-act-2004.md#DLM294356) of the Resource Management Amendment Act 2004 (2004 No 46).
 
@@ -13804,7 +13838,7 @@ The Environment Court shall consist of the following members:
 
 (1) The Governor-General may, on the recommendation of the Attorney-General, appoint an Environment Judge as the Principal Environment Judge.
 
-(2) The Principal Environment Judge shall be responsible for ensuring the orderly and expeditious discharge of the business of the Environment Court and accordingly may, subject to the provisions of this or any other Act and to such consultation with the Environment Judges as is appropriate and practicable, make arrangements as to the Environment Judge or Judges and member or members who is or are to exercise the Environment Court's jurisdiction in particular matters or classes of matters and in particular places and areas.
+(2) The Principal Environment Judge shall be responsible for ensuring the orderly and expeditious discharge of the business of the court and accordingly may, subject to the provisions of this or any other Act and to such consultation with the Environment Judges as is appropriate and practicable, make arrangements as to the Environment Judge or Judges and member or members who is or are to exercise the court's jurisdiction in particular matters or classes of matters and in particular places and areas.
 
 <details><summary>Amendment history</summary>
 
@@ -13867,7 +13901,7 @@ The Environment Court shall consist of the following members:
 
 #### 253 Eligibility for appointment as Environment Commissioner or Deputy Environment Commissioner
 
-When considering whether a person is suitable to be appointed as an Environment Commissioner or Deputy Environment Commissioner of the Environment Court, the Attorney-General shall have regard to the need to ensure that the Court possesses a mix of knowledge and experience in matters coming before the Court, including knowledge and experience in—
+When considering whether a person is suitable to be appointed as an Environment Commissioner or Deputy Environment Commissioner of the Environment Court, the Attorney-General shall have regard to the need to ensure that the court possesses a mix of knowledge and experience in matters coming before the court, including knowledge and experience in—
 
 - (a) economic, commercial, and business affairs, local government, and community affairs:
 - (b) planning, resource management, and heritage protection:
@@ -13880,6 +13914,8 @@ When considering whether a person is suitable to be appointed as an Environment 
 
 - Section 253 heading: amended, on 2 September 1996, pursuant to [section 6(2)(c)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 253: amended, on 20 September 2007, by [section 4](../2007/77-resource-management-amendment-act-2007.md#DLM968511) of the Resource Management Amendment Act 2007 (2007 No 77).
+- Section 253: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 253: amended, on 2 September 1996, pursuant to [section 6(2)(c)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 253(da): inserted, on 2 September 1996, by [section 8](../1996/160-resource-management-amendment-act-1996.md#DLM407467) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
@@ -13985,7 +14021,7 @@ An Environment Judge, alternate Environment Judge, Environment Commissioner, or 
 
 (1) The Principal Environment Judge may appoint as a special advisor a person who is able to assist the Environment Court in a proceeding before it.
 
-(2) A special advisor is not a member of the Environment Court but may sit with it and assist it in any way the Environment Court determines.
+(2) A special advisor is not a member of the court but may sit with it and assist it in any way the court determines.
 
 <details><summary>Amendment history</summary>
 
@@ -13995,7 +14031,7 @@ An Environment Judge, alternate Environment Judge, Environment Commissioner, or 
 
 </details>
 
-### Officers of Environment Court
+### Officers of court
 
 <details><summary>Amendment history</summary>
 
@@ -14013,14 +14049,14 @@ An Environment Judge, alternate Environment Judge, Environment Commissioner, or 
 - (aa) may have 1 or more Deputy Registrars; and
 - (b) may have other persons to assist it in an administrative capacity.
 
-(2) The Registrar, a Deputy Registrar, and every other person assisting the Environment Court shall—
+(2) The Registrar, a Deputy Registrar, and every other person assisting the court shall—
 
 - (a) be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
-- (b) be officers of the Environment Court.
+- (b) be officers of the court.
 
 (2A) A Deputy Registrar has all the powers, functions, duties, and immunity of the Registrar subject to the control of the Registrar.
 
-(3) An officer of the Environment Court may also hold another office or employment in the Public Service.
+(3) An officer of the court may also hold another office or employment in the Public Service.
 
 <details><summary>Amendment history</summary>
 
@@ -14034,7 +14070,7 @@ An Environment Judge, alternate Environment Judge, Environment Commissioner, or 
 
 </details>
 
-### Miscellaneous provisions relating to Environment Court
+### Miscellaneous provisions relating to court
 
 <details><summary>Amendment history</summary>
 
@@ -14064,7 +14100,7 @@ An Environment Judge, alternate Environment Judge, Environment Commissioner, or 
 
 #### 262 Environment Court members who are ratepayers
 
-A member of the Environment Court is not to be considered to have an interest in a proceeding before the Environment Court solely on the ground that the member is a ratepayer.
+A member of the Environment Court is not to be considered to have an interest in a proceeding before the court solely on the ground that the member is a ratepayer.
 
 <details><summary>Amendment history</summary>
 
@@ -14079,7 +14115,7 @@ A member of the Environment Court is not to be considered to have an interest in
 
 There shall be paid, out of money appropriated by Parliament for the purpose, to every Environment Commissioner, Deputy Environment Commissioner, and special advisor, remuneration by way of fees, salary, or allowances, and travelling allowances and expenses, in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly, and—
 
-- (a) the Environment Court shall be a statutory Board for the purposes of that Act; and
+- (a) the court shall be a statutory Board for the purposes of that Act; and
 - (b) every special advisor shall be deemed to be a member of a statutory Board.
 
 <details><summary>Amendment history</summary>
@@ -14094,19 +14130,21 @@ There shall be paid, out of money appropriated by Parliament for the purpose, to
 
 #### 264 Annual report of Registrar
 
-(1) The Registrar shall no later than the 31st day of August in each year, deliver to the Minister of the Crown who is responsible for the Department for Courts a report stating such information relating to the administration, workload, and resources of the Environment Court during the year ending on the preceding 30th day of June as the Minister of the Crown who is responsible for the Department for Courts may require.
+(1) The Registrar shall no later than 31 August in each year, deliver to the Minister of the Crown who is responsible for the Ministry of Justice a report stating such information relating to the administration, workload, and resources of the Environment Court during the year ending on the preceding 30 June as the Minister of the Crown who is responsible for the Ministry of Justice may require.
 
-(2) The Minister of the Crown who is responsible for the Department for Courts shall lay before the House of Representatives each report received by him or her under this section within 10 sitting days of receiving it.
+(2) The Minister of the Crown who is responsible for the Ministry of Justice shall lay before the House of Representatives each report received by him or her under this section within 10 sitting days of receiving it.
 
 <details><summary>Amendment history</summary>
 
+- Section 264(1): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 264(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 264(1): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 264(2): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 264(2): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
 
-### Constitution of Environment Court
+### Constitution of court
 
 <details><summary>Amendment history</summary>
 
@@ -14126,7 +14164,7 @@ There shall be paid, out of money appropriated by Parliament for the purpose, to
 
 (2) When an Environment Judge sits with an Environment Commissioner or special advisor, the Environment Judge shall preside at the sitting.
 
-(3) A decision of a majority of the members of the Environment Court present at a sitting is the decision of the Environment Court but, if there is no majority, the decision of the presiding member is the decision of the Environment Court.
+(3) A decision of a majority of the members of the Environment Court present at a sitting is the decision of the court but, if there is no majority, the decision of the presiding member is the decision of the court.
 
 <details><summary>Amendment history</summary>
 
@@ -14148,9 +14186,9 @@ There shall be paid, out of money appropriated by Parliament for the purpose, to
 
 #### 266 Constitution of the Environment Court not to be questioned
 
-(1) It is in the sole discretion of the member of the Environment Court presiding at a sitting of the Environment Court to decide whether the Environment Court has been properly constituted and convened.
+(1) It is in the sole discretion of the member of the Environment Court presiding at a sitting of the court to decide whether the court has been properly constituted and convened.
 
-(2) The exercise of discretion under subsection (1) may not be questioned in proceedings before the Environment Court or in another Court.
+(2) The exercise of discretion under subsection (1) may not be questioned in proceedings before the court or in another court.
 
 <details><summary>Amendment history</summary>
 
@@ -14166,17 +14204,17 @@ There shall be paid, out of money appropriated by Parliament for the purpose, to
 
 #### 267 Conferences
 
-(1) An Environment Judge may at any time after the lodging of proceedings require the parties, or any Minister, local authority, or other person which or who has given notice of intention to appear under [section 274](#DLM237755) to be present in person or by representative at a conference presided over by a member of the Environment Court.
+(1) An Environment Judge may at any time after the lodging of proceedings require the parties, or any Minister, local authority, or other person which or who has given notice of intention to appear under [section 274](#DLM237755) to be present in person or by representative at a conference presided over by a member of the court.
 
 (2) Any party may request an Environment Judge to convene a conference under subsection (1).
 
-(3) The member of the Environment Court presiding at any conference under subsection (1) may, after giving the parties an opportunity to be heard, do all or any of the following things:
+(3) The member of the court presiding at any conference under subsection (1) may, after giving the parties an opportunity to be heard, do all or any of the following things:
 
 - (a) direct that such amendments to pleadings be made as appear to the member to be necessary:
 - (b) direct that any admissions which have been made by any party and which do not appear in the pleadings, be recorded in such a manner as the member thinks fit:
 - (c) define the issues to be tried:
 - (d) direct that any issue, whether of fact or of law or of both, be tried before any other issue:
-- (e) fix the dates by which the respective parties shall deliver to the Environment Court and to the other parties, statements of the evidence to be given on behalf of the respective parties:
+- (e) fix the dates by which the respective parties shall deliver to the court and to the other parties, statements of the evidence to be given on behalf of the respective parties:
 - (f) direct the order in which the parties shall present their respective cases:
 - (g) direct the order in which a party may cross-examine witnesses called on behalf of any other party:
 - (h) limit the number of addresses and cross-examinations of witnesses by parties having the same interest:
@@ -14186,7 +14224,7 @@ There shall be paid, out of money appropriated by Parliament for the purpose, to
 - (l) adjourn the conference to allow for consultations among the parties:
 - (m) give such further or other directions as he or she considers necessary.
 
-(4) The member of the Environment Court presiding at any conference under subsection (1)—
+(4) The member of the court presiding at any conference under subsection (1)—
 
 - (a) shall ensure that the parties are given an opportunity to make all admissions and all agreements as to the conduct of the proceedings which ought reasonably to be made by them; and
 - (b) with a view to such special order (if any) as to costs as may be just being made at the hearing, may cause a record to be made, in such form as the member may direct, of any refusal to make any admission or agreement.
@@ -14211,7 +14249,7 @@ There shall be paid, out of money appropriated by Parliament for the purpose, to
 (2) A member of the Environment Court is not disqualified from resuming his or her role to decide a matter by reason of the mediation, conciliation, or other procedure under subsection (1) if—
 
 - (a) the parties agree that the member should resume his or her role and decide the matter; and
-- (b) the member concerned and the Environment Court are satisfied that it is appropriate for him or her to do so.
+- (b) the member concerned and the court are satisfied that it is appropriate for him or her to do so.
 
 <details><summary>Amendment history</summary>
 
@@ -14226,7 +14264,7 @@ There shall be paid, out of money appropriated by Parliament for the purpose, to
 
 <a id="DLM237737"></a>
 
-#### 269 Environment Court procedure
+#### 269 Court procedure
 
 (1) Except as expressly provided in this Act, the Environment Court may regulate its own proceedings in such manner as it thinks fit.
 
@@ -14250,7 +14288,7 @@ There shall be paid, out of money appropriated by Parliament for the purpose, to
 
 #### 270 Hearing matters together
 
-(1) The Environment Court shall hear together 2 or more proceedings relating to the same subject-matter unless in the Environment Court's opinion it is impractical, unnecessary, or undesirable.
+(1) The Environment Court shall hear together 2 or more proceedings relating to the same subject matter unless in the court's opinion it is impractical, unnecessary, or undesirable.
 
 (2) Subsection (1) applies whenever the Environment Court has jurisdiction to hear the proceedings, whether or not they arise under this Act or another Act or regulation or a combination of Acts and regulations.
 
@@ -14265,7 +14303,7 @@ There shall be paid, out of money appropriated by Parliament for the purpose, to
 
 #### 271 Local hearings
 
-The Environment Court shall conduct any conference or hearing at a place as near to the locality of the subject-matter to which the proceedings relate as the Environment Court considers convenient unless the parties otherwise agree.
+The Environment Court shall conduct any conference or hearing at a place as near to the locality of the subject matter to which the proceedings relate as the court considers convenient unless the parties otherwise agree.
 
 <details><summary>Amendment history</summary>
 
@@ -14291,18 +14329,18 @@ The Environment Court shall conduct any conference or hearing at a place as near
 
 (1) The Environment Court shall hear and determine all proceedings as soon as practicable after the date on which the proceedings are lodged with it unless, in the circumstances of a particular case, it is not considered appropriate to do so.
 
-(2) The time and place of hearing of proceedings before the Environment Court shall be fixed by the Registrar in accordance with regulations made under this Act.
+(2) The time and place of hearing of proceedings before the court shall be fixed by the Registrar in accordance with regulations made under this Act.
 
 (3) The Registrar shall give not less than 15 working days notice of the time and place fixed for a hearing to every party to the proceedings concerned, except that an Environment Judge may reduce that period in any particular case if he or she thinks fit.
 
-(4) If a person who has initiated proceedings before the Environment Court fails without sufficient cause to appear before the Environment Court at the time and place fixed for the hearing, the Environment Court may dismiss the proceedings.
+(4) If a person who has initiated proceedings before the court fails without sufficient cause to appear before the court at the time and place fixed for the hearing, the court may dismiss the proceedings.
 
 <details><summary>Amendment history</summary>
 
 - Section 272(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 271(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 271(3): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 271(4): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 272(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 272(3): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 272(4): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
 
@@ -14405,10 +14443,10 @@ A person who has a right to appear or is allowed to appear before the Environmen
 - (b) call for anything to be provided in evidence which it considers will assist it to make a decision or recommendation; and
 - (c) call before it a person to give evidence who, in its opinion, will assist it in making a decision or recommendation.
 
-(1A) The Court may, whether or not the parties consent,—
+(1A) The court may, whether or not the parties consent,—
 
 - (a) accept evidence that was presented at a hearing held by the consent authority under [section 39](#DLM233065):
-- (b) direct how evidence is to be given to the Court.
+- (b) direct how evidence is to be given to the court.
 
 (2) The Environment Court is not bound by the rules of law about evidence that apply to judicial proceedings.
 
@@ -14477,6 +14515,7 @@ if it considers that the reasons for doing so outweigh the public interest in a 
 
 <details><summary>Amendment history</summary>
 
+- Section 278 heading: amended, on 2 September 1996, by [section 14](../1996/160-resource-management-amendment-act-1996.md#DLM407473) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 278(1): substituted, on 2 September 1996, by [section 14](../1996/160-resource-management-amendment-act-1996.md#DLM407473) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 278(1): amended, on 10 August 2005, by [section 101(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 278(1A): inserted, on 10 August 2005, by [section 101(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -14489,7 +14528,7 @@ if it considers that the reasons for doing so outweigh the public interest in a 
 
 <a id="DLM237780"></a>
 
-#### 279 Powers of an Environment Judge sitting alone
+#### 279 Powers of Environment Judge sitting alone
 
 (1) An Environment Judge sitting alone may make any of the following orders:
 
@@ -14528,6 +14567,7 @@ or may decline to make any such order.
 <details><summary>Amendment history</summary>
 
 - Section 279 heading: amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 279 heading: amended, on 7 July 1993, by [section 134](../1993/65-resource-management-amendment-act-1993.md#DLM303560) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 279(1): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 279(1)(c): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 279(1)(f): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -14600,7 +14640,7 @@ or may decline to make any such order.
 
 (2) The Environment Court shall not grant an application under this section unless it is satisfied that none of the parties to the proceedings will be unduly prejudiced.
 
-(3) Without limiting subsection (2), the Environment Court shall not grant an application under this section to waive a requirement as to the time within which anything shall be lodged with the Environment Court (to which subsection (1)(a)(ii) applies) unless it is satisfied that—
+(3) Without limiting subsection (2), the Environment Court shall not grant an application under this section to waive a requirement as to the time within which anything shall be lodged with the court (to which subsection (1)(a)(ii) applies) unless it is satisfied that—
 
 - (a) the appellant or applicant and the respondent consent to that waiver; or
 - (b) any of those parties who have not so consented will not be unduly prejudiced.
@@ -14625,7 +14665,7 @@ or may decline to make any such order.
 
 #### 281A Registrar may waive, reduce, or postpone payment of fee
 
-(1) The Registrar may waive, reduce, or postpone the payment to the Court of any fee prescribed by regulations made under this Act.
+(1) The Registrar may waive, reduce, or postpone the payment to the court of any fee prescribed by regulations made under this Act.
 
 (2) The powers in subsection (1) may be exercised only if—
 
@@ -14660,16 +14700,17 @@ or may decline to make any such order.
 
 (1) If any person—
 
-- (a) wilfully insults, assaults, threatens, or intimidates the Environment Court or any member of it or any special advisor to or officer of the Environment Court, during a sitting of the Environment Court, or in going to or returning from any sitting; or
-- (b) wilfully interrupts the proceedings of the Environment Court or otherwise misbehaves while the Environment Court is sitting; or
-- (c) wilfully and without lawful excuse disobeys an order or direction of a member of the Environment Court in the course of any proceedings before the Environment Court—
+- (a) wilfully insults, assaults, threatens, or intimidates the court or any member of it or any special advisor to or officer of the court, during a sitting of the court, or in going to or returning from any sitting; or
+- (b) wilfully interrupts the proceedings of the court or otherwise misbehaves while the court is sitting; or
+- (c) wilfully and without lawful excuse disobeys an order or direction of a member of the court in the course of any proceedings before the court—
 
-any officer of the Environment Court, with or without the assistance of any member of the Police or other person, may, in accordance with an order given by a member of the Environment Court, take the person into custody and detain him or her for a period expiring not later than 1 hour following the rising of the Environment Court, and an Environment Judge, may, if he or she thinks fit, by warrant under his or her hand, commit the person to prison for any period not exceeding 10 days or impose a fine not exceeding $1,500.
+any officer of the court, with or without the assistance of any constable or other person, may, in accordance with an order given by a member of the court, take the person into custody and detain him or her for a period expiring not later than 1 hour following the rising of the court, and an Environment Judge, may, if he or she thinks fit, by warrant under his or her hand, commit the person to prison for any period not exceeding 10 days or impose a fine not exceeding $1,500.
 
-(2) A warrant under subsection (1) may be filed in any District Court and shall then be enforceable as an order made by that Court.
+(2) A warrant under subsection (1) may be filed in any District Court and shall then be enforceable as an order made by that court.
 
 <details><summary>Amendment history</summary>
 
+- Section 282(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 282(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 282(1): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 282(1)(a): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -14685,8 +14726,8 @@ any officer of the Environment Court, with or without the assistance of any memb
 (1) Except as provided in subsection (2), no person shall, without reasonable cause—
 
 - (a) fail to appear in accordance with a summons issued by an Environment Judge or an Environment Commissioner, or fail to produce anything that he or she is required to produce by such a summons; or
-- (b) refuse to be sworn or give evidence at proceedings before the Environment Court; or
-- (c) refuse to answer any questions put by a member of the Environment Court during proceedings before the Environment Court.
+- (b) refuse to be sworn or give evidence at proceedings before the court; or
+- (c) refuse to answer any questions put by a member of the court during proceedings before the court.
 
 (2) A person need not comply with subsection (1) if he or she was not given travelling expenses in accordance with the scale for witnesses in civil cases under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) either—
 
@@ -14710,7 +14751,7 @@ any officer of the Environment Court, with or without the assistance of any memb
 
 (2) Payment of expenses shall be made in accordance with the scale of allowances for witnesses in civil cases under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
 
-(3) When a witness is called or evidence is obtained by the Environment Court, the Environment Court may direct that the expenses incurred—
+(3) When a witness is called or evidence is obtained by the court, the court may direct that the expenses incurred—
 
 - (a) form part of the costs of the proceedings; or
 - (b) be paid from money appropriated by Parliament for the purpose.
@@ -14738,11 +14779,11 @@ any officer of the Environment Court, with or without the assistance of any memb
 
 #### 285 Awarding costs
 
-(1) The Environment Court may order any party to proceedings before it to pay to any other party the costs and expenses (including witness expenses) incurred by the other party that the Court considers reasonable.
+(1) The Environment Court may order any party to proceedings before it to pay to any other party the costs and expenses (including witness expenses) incurred by the other party that the court considers reasonable.
 
 (2) Subsection (1) does not apply if the Environment Court makes an order under [section 308H(2)](#DLM2421555).
 
-(3) The Environment Court may order any party to proceedings before it to pay to the Crown all or any part of the Court's costs and expenses.
+(3) The Environment Court may order any party to proceedings before it to pay to the Crown all or any part of the court's costs and expenses.
 
 (4) Subsection (3) does not apply if the Environment Court makes an order under [section 308H(3)](#DLM2421555).
 
@@ -14753,7 +14794,7 @@ any officer of the Environment Court, with or without the assistance of any memb
   - (ii) apply a presumption that costs under subsection (3) are to be ordered against the applicant; and
 - (b) when deciding on the amount of any order it decides to make, have regard to the fact that the proceedings are at first instance.
 
-(6) The Environment Court may order a party who fails to proceed with a hearing at the time the Court arranges, or who fails to give adequate notice of the abandonment of the proceedings, to pay to any other party or to the Crown any of the costs and expenses incurred by the other party or the Crown.
+(6) The Environment Court may order a party who fails to proceed with a hearing at the time the court arranges, or who fails to give adequate notice of the abandonment of the proceedings, to pay to any other party or to the Crown any of the costs and expenses incurred by the other party or the Crown.
 
 <details><summary>Amendment history</summary>
 
@@ -14769,7 +14810,7 @@ An order for costs made by the Environment Court may be filed in the District Co
 
 <details><summary>Amendment history</summary>
 
-- Section 2865: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 286: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
 
@@ -14781,7 +14822,7 @@ An order for costs made by the Environment Court may be filed in the District Co
 
 (2) The case shall be settled and signed by an Environment Judge and sent to the Registrar at the appropriate registry of the High Court.
 
-(3) The settling and signing of the case by an Environment Judge is deemed to be the statement of the case by the Environment Court.
+(3) The settling and signing of the case by an Environment Judge is deemed to be the statement of the case by the court.
 
 (4) The Environment Court may, in relation to any case stated under this section, after giving notice to the parties of its intention to do so, request the Registrar at the appropriate registry of the High Court for a fixture for the determination of the case.
 
@@ -14835,7 +14876,7 @@ Witnesses and counsel appearing before the Environment Court have the same privi
 
 <a id="DLM238236"></a>
 
-#### 290 Powers of Environment Court in regard to appeals and inquiries
+#### 290 Powers of court in regard to appeals and inquiries
 
 (1) The Environment Court has the same power, duty, and discretion in respect of a decision appealed against, or to which an inquiry relates, as the person against whose decision the appeal or inquiry is brought.
 
@@ -14857,7 +14898,7 @@ Witnesses and counsel appearing before the Environment Court have the same privi
 
 <a id="DLM2421519"></a>
 
-#### 290AA Powers of Court in regard to certain appeals under clause 14 of Schedule 1
+#### 290AA Powers of court in regard to certain appeals under clause 14 of Schedule 1
 
 The Environment Court, when hearing an appeal under [clause 14(1)](#DLM241261) of Schedule 1 relating to a matter included in a document under [section 55(2B)](#DLM233372), may consider only the question of law raised.
 
@@ -14881,7 +14922,7 @@ In determining an appeal or inquiry, the Environment Court must have regard to t
 
 <a id="DLM238240"></a>
 
-#### 291 Other proceedings before Environment Court
+#### 291 Other proceedings before court
 
 (1) Except as otherwise provided in this Act, or any other Act, or regulation, every originating application to the Environment Court shall be made by notice of motion. The notice of motion shall specify the order sought, the grounds upon which the application is made, and the persons upon whom the notice is to be served. Every notice of motion shall be supported by an affidavit as to the matters giving rise to the application.
 
@@ -14899,7 +14940,7 @@ In determining an appeal or inquiry, the Environment Court must have regard to t
 
 </details>
 
-### Environment Court's powers in regard to plans and policy statements
+### Court's powers in regard to plans and policy statements
 
 <details><summary>Amendment history</summary>
 
@@ -14929,18 +14970,18 @@ In determining an appeal or inquiry, the Environment Court must have regard to t
 
 #### 293 Environment Court may order change to proposed policy statements and plans
 
-(1) After hearing an appeal against, or an inquiry into, the provisions of any proposed policy statement or plan that is before the Environment Court, the Court may direct the local authority to—
+(1) After hearing an appeal against, or an inquiry into, the provisions of any proposed policy statement or plan that is before the Environment Court, the court may direct the local authority to—
 
-- (a) prepare changes to the proposed policy statement or plan to address any matters identified by the Court:
-- (b) consult the parties and other persons that the Court directs about the changes:
-- (c) submit the changes to the Court for confirmation.
+- (a) prepare changes to the proposed policy statement or plan to address any matters identified by the court:
+- (b) consult the parties and other persons that the court directs about the changes:
+- (c) submit the changes to the court for confirmation.
 
-(2) The Court—
+(2) The court—
 
 - (a) must state its reasons for giving a direction under subsection (1); and
 - (b) may give directions under subsection (1) relating to a matter that it directs to be addressed.
 
-(3) Subsection (4) applies if the Environment Court finds that a proposed policy statement or plan that is before the Court departs from—
+(3) Subsection (4) applies if the Environment Court finds that a proposed policy statement or plan that is before the court departs from—
 
 - (a) a national policy statement:
 - (b) the New Zealand coastal policy statement:
@@ -14990,19 +15031,19 @@ In determining an appeal or inquiry, the Environment Court must have regard to t
 
 <details><summary>Amendment history</summary>
 
-- Section 293A: inserted, on 17 January 2005, by [section 29](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320781) of the Resource Management Amendment Act 2004 (2004 No 94).
+- Section 293A: inserted, on 17 January 2005, by [section 29](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320781) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
 <a id="DLM238256"></a>
 
-#### 294 Review of decision by Environment Court
+#### 294 Review of decision by court
 
-(1) Where, after any decision has been given by the Environment Court, new and important evidence becomes available or there has been a change in circumstances that in either case might have affected the decision, the Environment Court shall have power to order a rehearing of the proceedings on such terms and conditions as it thinks reasonable.
+(1) Where, after any decision has been given by the Environment Court, new and important evidence becomes available or there has been a change in circumstances that in either case might have affected the decision, the court shall have power to order a rehearing of the proceedings on such terms and conditions as it thinks reasonable.
 
-(2) Any party may apply to the Environment Court on any of those grounds for a rehearing of the proceedings; and in any such case the Environment Court, after notice to the other parties concerned and after hearing such evidence as it thinks fit, shall determine whether and (if so) on what conditions the proceedings shall be reheard.
+(2) Any party may apply to the court on any of those grounds for a rehearing of the proceedings; and in any such case the court, after notice to the other parties concerned and after hearing such evidence as it thinks fit, shall determine whether and (if so) on what conditions the proceedings shall be reheard.
 
-(3) The decision of the Environment Court on any such proceedings shall have the same effect as a decision of the Environment Court on the original proceedings.
+(3) The decision of the court on any such proceedings shall have the same effect as a decision of the court on the original proceedings.
 
 <details><summary>Amendment history</summary>
 
@@ -15038,12 +15079,12 @@ A decision of the Environment Court under this Act, or another Act, or regulatio
 
 #### 296 No review of decisions unless right of appeal or reference to inquiry exercised
 
-If there is a right to refer any matter for inquiry to the Environment Court or to appeal to the Environment Court against a decision of a local authority, consent authority or any person under this Act or under any other Act or regulation—
+If there is a right to refer any matter for inquiry to the Environment Court or to appeal to the court against a decision of a local authority, consent authority or any person under this Act or under any other Act or regulation—
 
 - (a) no application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 may be made; and
 - (b) no proceedings seeking a writ of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction in relation to that decision, may be heard by the High Court—
 
-unless the right has been exercised by the applicant in the proceedings and the Environment Court has made a decision.
+unless the right has been exercised by the applicant in the proceedings and the court has made a decision.
 
 <details><summary>Amendment history</summary>
 
@@ -15053,14 +15094,14 @@ unless the right has been exercised by the applicant in the proceedings and the 
 
 <a id="DLM238266"></a>
 
-#### 297 Decisions of Environment Court to be in writing
+#### 297 Decisions of court to be in writing
 
-Every decision, determination, or order of the Environment Court, unless it is pronounced orally at a sitting of the Environment Court, and every report, recommendation, or determination made by the Environment Court on an inquiry, shall be in writing signed by the member who presided at the hearing or inquiry or by a majority of the members who sat on the hearing or inquiry and shall be authenticated with the seal of the Environment Court.
+Every decision, determination, or order of the Environment Court, unless it is pronounced orally at a sitting of the court, and every report, recommendation, or determination made by the court on an inquiry, shall be in writing signed by the member who presided at the hearing or inquiry or by a majority of the members who sat on the hearing or inquiry and shall be authenticated with the seal of the court.
 
 <details><summary>Amendment history</summary>
 
 - Section 297 heading: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 297(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 297: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
 
@@ -15068,7 +15109,7 @@ Every decision, determination, or order of the Environment Court, unless it is p
 
 #### 298 Documents judicially noticed
 
-The Environment Court shall continue to have a seal, and a document to which the seal of the Environment Court has been affixed shall be judicially noticed.
+The Environment Court shall continue to have a seal, and a document to which the seal of the court has been affixed shall be judicially noticed.
 
 <details><summary>Amendment history</summary>
 
@@ -15119,7 +15160,7 @@ The Environment Court shall continue to have a seal, and a document to which the
 - (a) the decision or report and recommendation, or part of the decision or report and recommendation, appealed against; and
 - (b) the error of law alleged by the appellant; and
 - (c) the question of law to be resolved; and
-- (d) the grounds of appeal with sufficient particularity for the Court and other parties to understand them; and
+- (d) the grounds of appeal with sufficient particularity for the court and other parties to understand them; and
 - (e) the relief sought.
 
 (6) The Registrar of the Environment Court shall send a copy of the whole of the decision appealed against to the Registrar of the High Court as soon as reasonably practicable after receiving the notice of appeal.
@@ -15132,7 +15173,7 @@ The Environment Court shall continue to have a seal, and a document to which the
 - Section 300(4)(a): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 300(4)(b): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 300(5)(d): amended, on 2 September 1996, by [section 17(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407476) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 300(5)(e): amended, on 2 September 1996, by [section 17(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407476) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 300(5)(e): added, on 2 September 1996, by [section 17(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407476) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 300(6): amended, on 10 August 2005, by [section 109(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360603) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 300(6): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
@@ -15146,8 +15187,8 @@ The Environment Court shall continue to have a seal, and a document to which the
 
 - (a) the appellant; and
 - (b) the Registrar of the High Court; and
-- (c) the Registrar of the Environment Court; and
-- (d) when the decision or report and recommendation was made by the Environment Court after an appeal to it, the authority whose decision was appealed.
+- (c) the Registrar of the court; and
+- (d) when the decision or report and recommendation was made by the court after an appeal to it, the authority whose decision was appealed.
 
 (2) The notice to appear under subsection (1) shall be served within 10 working days after the party was served with the notice of appeal.
 
@@ -15183,9 +15224,9 @@ The Environment Court shall continue to have a seal, and a document to which the
 
 (1) The High Court may, on application to it or on its own motion, make an order directing the Environment Court to lodge with the Registrar of the High Court any or all of the following things:
 
-- (a) anything in the possession of the Environment Court:
-- (b) a report recording, in respect of any matter or issue the High Court may specify, any of the findings of fact of the Environment Court which are not set out in its decision or report and recommendation:
-- (c) a report setting out, so far as is reasonably practicable and in respect of any issue or matter the order may specify, any reasons or considerations to which the Environment Court had regard but which are not set out in its decision or report and recommendation.
+- (a) anything in the possession of the court:
+- (b) a report recording, in respect of any matter or issue the High Court may specify, any of the findings of fact of the court which are not set out in its decision or report and recommendation:
+- (c) a report setting out, so far as is reasonably practicable and in respect of any issue or matter the order may specify, any reasons or considerations to which the court had regard but which are not set out in its decision or report and recommendation.
 
 (2) An application under subsection (1) shall be made—
 
@@ -15213,7 +15254,7 @@ The Environment Court shall continue to have a seal, and a document to which the
 The High Court may dismiss an appeal if—
 
 - (a) the appellant does not appear at the hearing of the appeal; or
-- (b) the appellant does not proceed with the appeal with due diligence and another party applies to the Court to dismiss the appeal.
+- (b) the appellant does not proceed with the appeal with due diligence and another party applies to the court to dismiss the appeal.
 
 <a id="DLM238297"></a>
 
@@ -15411,19 +15452,19 @@ Person C must tell the court if person C—
 
 (1) This section applies if the Environment Court makes a declaration under [section 308G](#DLM2421554).
 
-(2) The Environment Court must make an order that the party against whom it makes the declaration pay to any other party an amount for costs and expenses that the Court must calculate by—
+(2) The Environment Court must make an order that the party against whom it makes the declaration pay to any other party an amount for costs and expenses that the court must calculate by—
 
 - (a) totalling all the costs and expenses (including witness expenses) that the other party incurred because the party against whom the declaration is made contravened the provision in this Part; and
 - (b) deducting from the total any amount for costs and expenses (including witness expenses) that the party against whom the declaration is made has paid to the other party in previous proceedings on the same matter.
 
-(3) The Environment Court must make an order that the party against whom it makes the declaration pay to the Crown an amount for costs and expenses that the Court must calculate by—
+(3) The Environment Court must make an order that the party against whom it makes the declaration pay to the Crown an amount for costs and expenses that the court must calculate by—
 
-- (a) totalling all the costs and expenses incurred by the Court because the party against whom the declaration is made contravened the provision in this Part; and
+- (a) totalling all the costs and expenses incurred by the court because the party against whom the declaration is made contravened the provision in this Part; and
 - (b) deducting from the total any amount for costs and expenses that the party against whom the declaration is made has paid to the Crown in previous proceedings on the same matter.
 
-(4) The Court may decline to make an order under subsection (2) or (3) only if the Court considers that the order should not be made because the circumstances are exceptional. If the Court declines to make an order under subsection (2) or (3), it may make an order under [section 285(1) or (3)](#DLM238213).
+(4) The court may decline to make an order under subsection (2) or (3) only if the court considers that the order should not be made because the circumstances are exceptional. If the court declines to make an order under subsection (2) or (3), it may make an order under [section 285(1) or (3)](#DLM238213).
 
-(5) If the Court makes a declaration against person C, it must also make an order that person A not directly or indirectly reimburse person C for the costs and expenses that the Court has ordered person C to pay.
+(5) If the court makes a declaration against person C, it must also make an order that person A not directly or indirectly reimburse person C for the costs and expenses that the court has ordered person C to pay.
 
 <details><summary>Amendment history</summary>
 
@@ -15555,7 +15596,7 @@ A declaration may declare—
 
 (1) The applicant for a declaration shall serve notice of the application in the prescribed form on every person directly affected by the application.
 
-(2) Every notice required to be served under this section shall be served within 5 working days after the application is made to the Environment Court.
+(2) Every notice required to be served under this section shall be served within 5 working days after the application is made to the court.
 
 <details><summary>Amendment history</summary>
 
@@ -15569,7 +15610,7 @@ A declaration may declare—
 
 #### 313 Decision on application
 
-After hearing the applicant, and any person served with notice of the application, and any other person who has the right to be represented at proceedings under [section 274](#DLM237755), who wishes to be heard, the Environment Court may—
+After hearing the applicant, and any person served with notice of the application, and any other person who has the right to be represented at proceedings under [section 274](#DLM237755), who wishes to be heard, the court may—
 
 - (a) make the declaration sought by an application under [section 311](#DLM238519), with or without modification; or
 - (b) make any other declaration that it considers necessary or desirable; or
@@ -15590,10 +15631,10 @@ After hearing the applicant, and any person served with notice of the applicatio
 
 (1) An enforcement order is an order made under [section 319](#DLM238550) by the Environment Court that may do any 1 or more of the following:
 
-- (a) require a person to cease, or prohibit a person from commencing, anything done or to be done by or on behalf of that person, that, in the opinion of the Environment Court,—
+- (a) require a person to cease, or prohibit a person from commencing, anything done or to be done by or on behalf of that person, that, in the opinion of the court,—
   - (i) contravenes or is likely to contravene this Act, any regulations, a rule in a plan, a rule in a proposed plan, a requirement for a designation or for a heritage order, or a resource consent, [section 10](#DLM231927) (certain existing uses protected), or [section 20A](#DLM232526) (certain existing lawful activities allowed); or
   - (ii) is or is likely to be noxious, dangerous, offensive, or objectionable to such an extent that it has or is likely to have an adverse effect on the environment:
-- (b) require a person to do something that, in the opinion of the Environment Court, is necessary in order to—
+- (b) require a person to do something that, in the opinion of the court, is necessary in order to—
   - (i) ensure compliance by or on behalf of that person with this Act, any regulations, a rule in a plan, a rule in a proposed plan, a requirement for a designation or for a heritage order, or a resource consent; or
   - (ii) avoid, remedy, or mitigate any actual or likely adverse effect on the environment caused by or on behalf of that person:
 - (c) require a person to remedy or mitigate any adverse effect on the environment caused by or on behalf of that person:
@@ -15602,12 +15643,12 @@ After hearing the applicant, and any person served with notice of the applicatio
   - (ii) an abatement notice; or
   - (iii) a rule in a plan or a proposed plan or a resource consent; or
   - (iv) any of that person's other obligations under this Act:
-- (da) require a person to do something that, in the opinion of the Environment Court, is necessary in order to avoid, remedy, or mitigate any actual or likely adverse effect on the environment relating to any land of which the person is the owner or occupier:
-- (e) change or cancel a resource consent if, in the opinion of the Environment Court, the information made available to the consent authority by the applicant contained inaccuracies relevant to the enforcement order sought which materially influenced the decision to grant the consent:
-- (f) where the Environment Court determines that any 1 or more of the requirements of [Schedule 1](#DLM240686) have not been observed in respect of a policy statement or a plan, do any 1 or more of the following:
+- (da) require a person to do something that, in the opinion of the court, is necessary in order to avoid, remedy, or mitigate any actual or likely adverse effect on the environment relating to any land of which the person is the owner or occupier:
+- (e) change or cancel a resource consent if, in the opinion of the court, the information made available to the consent authority by the applicant contained inaccuracies relevant to the enforcement order sought which materially influenced the decision to grant the consent:
+- (f) where the court determines that any 1 or more of the requirements of [Schedule 1](#DLM240686) have not been observed in respect of a policy statement or a plan, do any 1 or more of the following:
   - (i) grant a dispensation from the need to comply with those requirements:
   - (ii) direct compliance with any of those requirements:
-  - (iii) suspend the whole or any part of the policy statement or plan from a particular date (which may be on or after the date of the order, but no such suspension shall affect any Court order made before the date of the suspension order).
+  - (iii) suspend the whole or any part of the policy statement or plan from a particular date (which may be on or after the date of the order, but no such suspension shall affect any court order made before the date of the suspension order).
 
 (2) For the purposes of subsection (1)(d), **actual and reasonable costs** include the costs of investigation, supervision, and monitoring of the adverse effect on the environment, and the costs of any actions required to avoid, remedy, or mitigate the adverse effect.
 
@@ -15615,7 +15656,7 @@ After hearing the applicant, and any person served with notice of the applicatio
 
 (4) Without limiting the provisions of subsections (1) to (3), an order may require the restoration of any natural and physical resource to the state it was in before the adverse effect occurred (including the planting or replanting of any tree or other vegetation).
 
-(5) An enforcement order shall, if the Environment Court so states, apply to the personal representatives, successors, and assigns of a person to the same extent as it applies to that person.
+(5) An enforcement order shall, if the court so states, apply to the personal representatives, successors, and assigns of a person to the same extent as it applies to that person.
 
 <details><summary>Amendment history</summary>
 
@@ -15738,7 +15779,7 @@ Except as provided in [section 320](#DLM238555) (which relates to interim enforc
 
 (3) The Environment Court may make an enforcement order if—
 
-- (a) the Court considers it appropriate after having regard to the time that has elapsed and any change in circumstances since the approval or granting, as the case may be; or
+- (a) the court considers it appropriate after having regard to the time that has elapsed and any change in circumstances since the approval or granting, as the case may be; or
 - (b) the person was acting in accordance with a resource consent that has been changed or cancelled under [section 314(1)(e)](#DLM238530).
 
 <details><summary>Amendment history</summary>
@@ -15924,7 +15965,7 @@ Every abatement notice shall be in the prescribed form and shall state—
   - (iii) a designation; and
 - (b) the adverse effects in respect of which the notice was served were expressly recognised by the person who approved the plan, or notified the proposed plan, or granted the resource consent, or approved the designation, at the time of the approval, notification, or granting, as the case may be.
 
-(6) The Environment Court may confirm an abatement notice, that is the subject of an appeal, if the Court considers it appropriate after having regard to the time that has elapsed and any change in circumstances since the approval, notification, or granting, as the case may be.
+(6) The Environment Court may confirm an abatement notice, that is the subject of an appeal, if the court considers it appropriate after having regard to the time that has elapsed and any change in circumstances since the approval, notification, or granting, as the case may be.
 
 <details><summary>Amendment history</summary>
 
@@ -15986,7 +16027,7 @@ Every abatement notice shall be in the prescribed form and shall state—
 
 (2) No person (other than the Minister, the Director of Maritime New Zealand, a local authority, or a consent authority) may apply to the Environment Court for an enforcement order to require any person to comply with or cease contravening [section 15B](#DLM231985) (which imposes restrictions on discharges of harmful substances, contaminants, and water from ships and offshore installations).
 
-(3) No person may apply for an enforcement order of a kind specified in [section 314(1)(d)](#DLM238530) in respect of any actual or reasonable costs and expenses, where the costs and expenses which a person has incurred or is likely to incur constitute pollution damage (as defined in [section 342](../1994/104-maritime-transport-act-1994.md#DLM337864) of the Maritime Transport Act 1994) in respect of which the owner of a CLC ship (as so defined) is liable in damages under [Part 25](../1994/104-maritime-transport-act-1994.md#DLM337863) of that Act; and no order relating to such damage may be made by the Environment Court or any other Court in any proceedings (including prosecutions for offences) under this Act.
+(3) No person may apply for an enforcement order of a kind specified in [section 314(1)(d)](#DLM238530) in respect of any actual or reasonable costs and expenses, where the costs and expenses which a person has incurred or is likely to incur constitute pollution damage (as defined in [section 342](../1994/104-maritime-transport-act-1994.md#DLM337864) of the Maritime Transport Act 1994) in respect of which the owner of a CLC ship (as so defined) is liable in damages under [Part 25](../1994/104-maritime-transport-act-1994.md#DLM337863) of that Act; and no order relating to such damage may be made by the Environment Court or any other court in any proceedings (including prosecutions for offences) under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -16023,7 +16064,7 @@ Every abatement notice shall be in the prescribed form and shall state—
 
 <details><summary>Amendment history</summary>
 
-- Section 326(1)(b): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 23).
+- Section 326(1)(b): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 326(1)(c): substituted, on 17 December 1997, by [section 54](../1997/104-resource-management-amendment-act-1997.md#DLM421764) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 326(2): substituted, on 1 August 2003, by [section 85](../2003/23-resource-management-amendment-act-2003.md#DLM196380) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 326(2)(a): amended, on 10 August 2005, by [section 119](../2005/87-resource-management-amendment-act-2005.md#DLM360613) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -16086,6 +16127,7 @@ any instrument, appliance, vehicle, aircraft, train, or machine that is producin
 
 <details><summary>Amendment history</summary>
 
+- Section 328 heading: amended, on 7 July 1993, by [section 149](../1993/65-resource-management-amendment-act-1993.md#DLM303577) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 328(4): substituted, on 17 December 1997, by [section 55](../1997/104-resource-management-amendment-act-1997.md#DLM421765) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 328(5): substituted, on 17 December 1997, by [section 55](../1997/104-resource-management-amendment-act-1997.md#DLM421765) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 328(6): added, on 7 July 1993, by [section 149](../1993/65-resource-management-amendment-act-1993.md#DLM303577) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -16158,11 +16200,12 @@ which is, in the reasonable opinion of that local authority or consent authority
 
 <details><summary>Amendment history</summary>
 
+- Section 330 heading: amended, on 20 August 1998, by [section 18](../1994/105-resource-management-amendment-act-1994.md#DLM341419) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 330(1)(c): amended, on 7 July 1993, by [section 150(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303578) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 330(1)(f): amended, on 7 July 1993, by [section 150(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303578) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 330(1A): inserted, on 10 August 2005, by [section 120(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360614) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 330(2A): inserted, on 10 August 2005, by [section 120(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360614) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 330(4): inserted, on 20 August 1998, by [section 18](../1994/105-resource-management-amendment-act-1994.md#DLM341419) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 330(4): added, on 20 August 1998, by [section 18](../1994/105-resource-management-amendment-act-1994.md#DLM341419) of the Resource Management Amendment Act 1994 (1994 No 105).
 
 </details>
 
@@ -16190,15 +16233,15 @@ which is, in the reasonable opinion of that local authority or consent authority
 
 #### 330B Emergency works under Civil Defence Emergency Management Act 2002
 
-(1) If any activity is undertaken by any person exercising emergency powers during a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), the provisions of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) of this Act do not apply to any activity undertaken by or on behalf of that person to remove the cause of, or mitigate any actual or adverse effect of, the emergency.
+(1) If any activity is undertaken by any person exercising emergency powers during a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), the provisions of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) do not apply to any activity undertaken by or on behalf of that person to remove the cause of, or mitigate any actual or adverse effect of, the emergency.
 
 (2) If an activity is undertaken to which subsection (1) applies, the person who authorised the activity must advise the appropriate consent authority, within 7 days, that the activity has been undertaken.
 
-(3) If such an activity, but for this section, would contravene any of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) of this Act and the adverse effects of the activity continue, the person who authorised the activity must apply in writing to the appropriate consent authority for any necessary resource consents required in respect of the activity, within 20 working days of the notification under subsection [(2)](#DLM239014).
+(3) If such an activity, but for this section, would contravene any of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) and the adverse effects of the activity continue, the person who authorised the activity must apply in writing to the appropriate consent authority for any necessary resource consents required in respect of the activity, within 20 working days of the notification under subsection [(2)](#DLM239014).
 
 (4) If the application is made within the time stated in subsection (3), the activity may continue until the application for a resource consent and any appeals have been finally determined.
 
-(5) A person does not commit an offence under [section 338(1)(a)](#DLM239038) of this Act by acting in accordance with this section.
+(5) A person does not commit an offence under [section 338(1)(a)](#DLM239038) by acting in accordance with this section.
 
 <details><summary>Amendment history</summary>
 
@@ -16225,6 +16268,7 @@ shall be entitled to compensation from the authority in respect of any damage wh
 
 <details><summary>Amendment history</summary>
 
+- Section 331(1): amended, on 7 July 1993, by [section 152(1)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303580) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 331(1): amended, on 7 July 1993, by [section 152(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303580) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 331(1A): inserted, on 7 July 1993, by [section 152(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303580) of the Resource Management Amendment Act 1993 (1993 No 65).
 
@@ -16240,7 +16284,7 @@ shall be entitled to compensation from the authority in respect of any damage wh
 
 - (a) this Act, any regulations, a rule of a plan, a resource consent, [section 10](#DLM231927) (certain existing uses protected), or [section 10A](#DLM231936) (certain existing activities allowed), or [section 20A](#DLM232526) (certain lawful existing activities allowed) is being complied with; or
 - (b) an enforcement order, interim enforcement order, abatement notice, or water shortage direction is being complied with; or
-- (c) any person is contravening a rule in a proposed plan in a manner prohibited by any of [sections 9](#DLM231918), [12(3)](#DLM231949), [14(1)](#DLM231974), [15(2)](#DLM231978) and 15(2A); or
+- (c) any person is contravening a rule in a proposed plan in a manner prohibited by any of [sections 9](#DLM231918), [12(3)](#DLM231949), [14(1)](#DLM231974), [15(2)](#DLM231978), and 15(2A); or
 - (d) any control imposed under [Schedule 12](#DLM242515) on a recognised customary activity is being complied with.
 
 (2) For the purposes of subsection (1), an enforcement officer may take samples of water, air, soil, or organic matter.
@@ -16263,7 +16307,7 @@ shall be entitled to compensation from the authority in respect of any damage wh
 - Section 332(1)(c): amended, on 17 January 2005, by [section 31](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320784) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 332(1)(d): added, on 17 January 2005, by [section 31](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320784) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 332(2): amended, on 7 July 1993, by [section 153(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303581) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 332(2A): added, on 7 July 1993, by [section 153(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303581) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 332(2A): inserted, on 7 July 1993, by [section 153(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303581) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -16365,14 +16409,14 @@ unless a District Court Judge orders otherwise because of exceptional circumstan
 
 #### 336 Return of property seized under sections 323 and 328
 
-(1) Where any property is seized and impounded under [section 323](#DLM238565) or [section 328](#DLM238597) (which relate to failure to comply with an abatement notice to reduce noise or an excessive noise direction), the owner of the property or person from whom it was seized may apply to the local authority, consent authority, or police station where the property is held, at any time, to have the property returned to him or her.
+(1) Where any property is seized and impounded under [section 323](#DLM238565) or [section 328](#DLM238597) (which relate to failure to comply with an abatement notice to reduce noise or an excessive noise direction), the owner of the property or person from whom it was seized may apply to the local authority, consent authority, or Police station where the property is held, at any time, to have the property returned to him or her.
 
-(2) Where an application is made under subsection (1), the local authority, consent authority, or police officer with authority to do so, shall arrange for the return of the property if—
+(2) Where an application is made under subsection (1), the local authority, consent authority, or constable with authority to do so, shall arrange for the return of the property if—
 
 - (a) satisfied that the return of the property is not likely to lead to a resumption of the emission of noise beyond a reasonable level; and
-- (b) the applicant has paid all costs incurred by the local authority, consent authority, or police in seizing, impounding, transporting, and storing the property.
+- (b) the applicant has paid all costs incurred by the local authority, consent authority, or Police in seizing, impounding, transporting, and storing the property.
 
-(3) Where the local authority, consent authority, or police officer with authority to do so, refuses to return the property for the reason specified in subsection (2)(a), the applicant may make an application to the Environment Court, and subsections (2) and (4) of section 325 apply as if—
+(3) Where the local authority, consent authority, or constable with authority to do so, refuses to return the property for the reason specified in subsection (2)(a), the applicant may make an application to the Environment Court, and subsections (2) and (4) of section 325 apply as if—
 
 - (a) the references to service of the abatement notice on the appellant were references to any refusal under this section; and
 - (b) the time limit for lodging the application were 6 months from the date of seizure.
@@ -16388,9 +16432,9 @@ unless a District Court Judge orders otherwise because of exceptional circumstan
 - (b) the return of the property has been refused under subsection (3) and no application has been lodged within 6 months of the date of seizure; or
 - (c) the Environment Court has refused the return of the property under subsection (4)(b),—
 
-the local authority, consent authority, or the police may dispose of the property in accordance with subsection (6).
+the local authority, consent authority, or the Police may dispose of the property in accordance with subsection (6).
 
-(6) Any local authority, consent authority, or police officer wishing to dispose of property under subsection (5)—
+(6) Any local authority, consent authority, or constable wishing to dispose of property under subsection (5)—
 
 - (a) shall give written notice to the person from whom the property was seized, where the person's address is known; and
 - (b) may sell or cause the property to be otherwise disposed of; and
@@ -16399,9 +16443,12 @@ the local authority, consent authority, or the police may dispose of the propert
 
 <details><summary>Amendment history</summary>
 
+- Section 336(2): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 336(3): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 336(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 336(4): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 336(5)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 336(6): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -16409,11 +16456,11 @@ the local authority, consent authority, or the police may dispose of the propert
 
 #### 337 Return of property seized under warrant
 
-(1) Where anything is seized under a warrant issued under [section 334](#DLM239029), it shall be detained under the custody of a constable, except while it is being used in evidence or is in the custody of any Court, until it is disposed of under this section.
+(1) Where anything is seized under a warrant issued under [section 334](#DLM239029), it shall be detained under the custody of a constable, except while it is being used in evidence or is in the custody of any court, until it is disposed of under this section.
 
-(2) In any proceedings for an offence relating to anything seized under a warrant issued under [section 334](#DLM239029), the Court may order, either at the hearing or on application, that the thing be delivered to the person appearing to the Court to be entitled to it, or that it be otherwise disposed of in such manner as the Court thinks fit.
+(2) In any proceedings for an offence relating to anything seized under a warrant issued under [section 334](#DLM239029), the court may order, either at the hearing or on application, that the thing be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in such manner as the court thinks fit.
 
-(3) Any constable may at any time, unless an order has been made under subsection (2), return the thing to the person from whom it was seized, or apply to a District Court Judge for an order as to its disposal. On any such application, the District Court Judge may make any order that a Court may make under subsection (2).
+(3) Any constable may at any time, unless an order has been made under subsection (2), return the thing to the person from whom it was seized, or apply to a District Court Judge for an order as to its disposal. On any such application, the District Court Judge may make any order that a court may make under subsection (2).
 
 (4) If proceedings for an offence relating to the thing are not brought within a period of 3 months of seizure, any person claiming to be entitled to the thing may, after the expiration of that period, apply to a District Court Judge for an order that it be delivered to him or her.
 
@@ -16422,7 +16469,7 @@ the local authority, consent authority, or the police may dispose of the propert
 - (a) the expiration of the time prescribed by this Act for the filing of notice of appeal; and
 - (b) where notice of appeal is filed within the prescribed time, until the determination of the appeal.
 
-(6) Where the operation of any such order is suspended until the determination of the appeal, the Court determining the appeal may by order, cancel or vary the order.
+(6) Where the operation of any such order is suspended until the determination of the appeal, the court determining the appeal may by order, cancel or vary the order.
 
 ### Offences
 
@@ -16460,7 +16507,7 @@ the local authority, consent authority, or the police may dispose of the propert
   - (ii) any summons or order to give evidence issued or made pursuant to [section 41](#DLM233079):
 - (c) contravenes, or permits a contravention of, any provision (as provided in [Schedule 10](#DLM242093)) specified in an instrument for the creation of an esplanade strip or in an easement for an access strip, or enters a strip which is closed under [section 237C](#DLM237282).
 
-(4) Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information in respect of any offence against subsection (1), (1A), or (1B) of this section may be laid by any person at any time within 6 months after the time when the contravention giving rise to the information first became known, or should have become known, to the local authority or consent authority.
+(4) Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information in respect of any offence against subsection (1), (1A), or (1B) may be laid by any person at any time within 6 months after the time when the contravention giving rise to the information first became known, or should have become known, to the local authority or consent authority.
 
 <details><summary>Amendment history</summary>
 
@@ -16510,7 +16557,7 @@ the local authority, consent authority, or the police may dispose of the propert
 
 #### 339A Protection against imprisonment for dumping and discharge offences involving foreign ships
 
-(1) No person shall be imprisoned for any offence of contravening or permitting a contravention of [section 15A](#DLM231983) or [section 15B](#DLM231985) involving a foreign ship unless the Court is satisfied that—
+(1) No person shall be imprisoned for any offence of contravening or permitting a contravention of [section 15A](#DLM231983) or [section 15B](#DLM231985) involving a foreign ship unless the court is satisfied that—
 
 - (a) either—
   - (i) the person intended to commit the offence; or
@@ -16529,9 +16576,9 @@ the local authority, consent authority, or the police may dispose of the propert
 
 #### 339B Additional penalty for certain offences for commercial gain
 
-(1) Where a person is convicted of an offence against [section 338(1A) or (1B)](#DLM239038), the Court may, in addition to any penalty which the Court may impose under [section 339](#DLM239042), order that person to pay an amount not exceeding 3 times the value of any commercial gain resulting from the commission of the offence if the Court is satisfied that the offence was committed in the course of producing a commercial gain.
+(1) Where a person is convicted of an offence against [section 338(1A) or (1B)](#DLM239038), the court may, in addition to any penalty which the court may impose under [section 339](#DLM239042), order that person to pay an amount not exceeding 3 times the value of any commercial gain resulting from the commission of the offence if the court is satisfied that the offence was committed in the course of producing a commercial gain.
 
-(2) For the purposes of subsection (1), the value of any gain shall be assessed by the Court, and any amount ordered to be paid shall be recoverable in the same manner as a fine.
+(2) For the purposes of subsection (1), the value of any gain shall be assessed by the court, and any amount ordered to be paid shall be recoverable in the same manner as a fine.
 
 <details><summary>Amendment history</summary>
 
@@ -16546,14 +16593,14 @@ the local authority, consent authority, or the police may dispose of the propert
 (1) Where—
 
 - (a) the master or owner of a ship is convicted of an offence against [section 338](#DLM239038) in respect of any contravention of [section 15A](#DLM231983) or [section 15B](#DLM231985) or [section 15C](#DLM231988); and
-- (b) any fine or other monetary penalty imposed by a Court under [section 339](#DLM239042) or [section 339B](#DLM239049) in respect of that offence is not paid on time,—
+- (b) any fine or other monetary penalty imposed by a court under [section 339](#DLM239042) or [section 339B](#DLM239049) in respect of that offence is not paid on time,—
 
-the Court may order that the amount of the fine so unpaid be levied by distress and sale of the ship and its equipment.
+the court may order that the amount of the fine so unpaid be levied by distress and sale of the ship and its equipment.
 
 (2) Without limiting subsection (1), where any master or owner of a ship—
 
 - (a) is convicted of an offence against [section 338](#DLM239038) in respect of any contravention of [section 15A](#DLM231983) or [section 15B](#DLM231985) or [section 15C](#DLM231988); and
-- (b) fails to pay the full amount of any fine or other monetary penalty imposed by the Court under [section 339](#DLM239042) or [section 339B](#DLM239049),—
+- (b) fails to pay the full amount of any fine or other monetary penalty imposed by the court under [section 339](#DLM239042) or [section 339B](#DLM239049),—
 
 the agent of the ship shall be civilly liable to pay to the Crown or, where a local authority caused the information in respect of that offence to be laid, to that local authority, such amount of that fine or monetary penalty as remains unpaid and the Crown or that local authority may recover that amount from that agent as a debt.
 
@@ -16597,7 +16644,7 @@ the agent of the ship shall be civilly liable to pay to the Crown or, where a lo
 <details><summary>Amendment history</summary>
 
 - Section 340(1): substituted, on 20 August 1998, by [section 22](../1994/105-resource-management-amendment-act-1994.md#DLM341423) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 340(1)(a): amended, on 17 December 1997, by [section 57(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421767) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 340(1)(a): amended, on 17 December 1997, by [section 57(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421767) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 340(2): substituted, on 1 October 2009, by [section 140](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286142) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 340(3): substituted, on 1 October 2009, by [section 140](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286142) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -16619,7 +16666,7 @@ the agent of the ship shall be civilly liable to pay to the Crown or, where a lo
   - (i) the action or event could not reasonably have been foreseen or been provided against by the defendant; and
   - (ii) the effects of the action or event were adequately mitigated or remedied by the defendant after it occurred.
 
-(3) Except with the leave of the Court, subsection (2) does not apply unless, within 7 days after the service of the summons or within such further time as the Court may allow, the defendant delivers to the prosecutor a written notice—
+(3) Except with the leave of the court, subsection (2) does not apply unless, within 7 days after the service of the summons or within such further time as the court may allow, the defendant delivers to the prosecutor a written notice—
 
 - (a) stating that he or she intends to rely on subsection (2); and
 - (b) specifying the facts that support his or her reliance on subsection (2).
@@ -16673,15 +16720,21 @@ It is a defence to prosecution for an offence of contravening or permitting a co
 
 #### 342 Fines to be paid to local authority instituting prosecution
 
-(1) Subject to subsection (2), where a person is convicted of an offence under [section 338](#DLM239038) and the Court imposes a fine, the Court shall, if the information for that offence was laid on behalf of a local authority, order that the fine be paid to that local authority.
+(1) Subject to subsection (2), where a person is convicted of an offence under [section 338](#DLM239038) and the court imposes a fine, the court shall, if the information for that offence was laid on behalf of a local authority, order that the fine be paid to that local authority.
 
-(2) There shall be deducted from every amount payable to a local authority under subsection (1), a sum equal to 10 percent thereof, and this sum shall be credited to the Crown Bank Account.
+(2) There shall be deducted from every amount payable to a local authority under subsection (1), a sum equal to 10% thereof, and this sum shall be credited to a Crown Bank Account.
 
-(3) Notwithstanding anything in subsection (2), where any money awarded by a Court in respect of any loss or damage is recovered as a fine, and that fine is ordered to be paid to a local authority under subsection (1), no deduction shall be made under subsection (2) in respect of that money.
+(3) Notwithstanding anything in subsection (2), where any money awarded by a court in respect of any loss or damage is recovered as a fine, and that fine is ordered to be paid to a local authority under subsection (1), no deduction shall be made under subsection (2) in respect of that money.
 
-(4) Subject to subsection (2), an order of the Court made under subsection (1) shall be sufficient authority for the Registrar receiving the fine to pay that fine to the local authority entitled to it under the order.
+(4) Subject to subsection (2), an order of the court made under subsection (1) shall be sufficient authority for the Registrar receiving the fine to pay that fine to the local authority entitled to it under the order.
 
 (5) Nothing in [section 73](../1989/44-public-finance-act-1989.md#DLM163137) of the Public Finance Act 1989 shall apply to any fine ordered to be paid to any local authority under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 342(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the  Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM239063"></a>
 
@@ -16761,7 +16814,6 @@ Where any person is alleged to have committed an infringement offence, that pers
 <details><summary>Amendment history</summary>
 
 - Section 343C: inserted, on 2 September 1996, by [section 18](../1996/160-resource-management-amendment-act-1996.md#DLM407477) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Subsection (4) was substituted, as from 9 October 2006, by Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 343C(4): substituted, on 9 October 2006, by [section 36(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372700) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 
 </details>
@@ -16784,7 +16836,7 @@ A local authority shall be entitled to retain all infringement fees received by 
 
 <details><summary>Amendment history</summary>
 
-- Heading: repealed, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Part 13: repealed, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 
 </details>
 
@@ -16904,7 +16956,7 @@ A local authority shall be entitled to retain all infringement fees received by 
 - (g) by sending it to the email address that the person has specified as an address for service; or
 - (h) by serving it in the manner that the Environment Court directs in the particular case.
 
-(2) Where a notice or other document is to be served on a Minister of the Crown for the purposes of this Act, service on the chief executive of the appropriate Department of the Public Service in accordance with subsection (1) shall be deemed to be service on the Minister.
+(2) Where a notice or other document is to be served on a Minister of the Crown for the purposes of this Act, service on the chief executive of the appropriate department of the Public Service in accordance with subsection (1) shall be deemed to be service on the Minister.
 
 (3) Where a notice or other document is to be served on a body (whether incorporated or not) for the purposes of this Act, service on an officer of the body, or on the registered office of the body, in accordance with subsection (1) shall be deemed to be service on the body.
 
@@ -16974,7 +17026,7 @@ A local authority shall be entitled to retain all infringement fees received by 
 
 #### 353 Notices and consents in relation to Maori land
 
-[Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of the Te Ture Whenua Maori Act 1993 shall apply to the service of notices under this Act on owners of Maori land, except that in no case shall the period fixed for anything to be done by the owners be extended by more than 20 working days under [section 181(4)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291805) of that Act, unless otherwise provided by the local authority.
+[Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of Te Ture Whenua Maori Act 1993 shall apply to the service of notices under this Act on owners of Maori land, except that in no case shall the period fixed for anything to be done by the owners be extended by more than 20 working days under [section 181(4)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291805) of that Act, unless otherwise provided by the local authority.
 
 <details><summary>Amendment history</summary>
 
@@ -16986,7 +17038,7 @@ A local authority shall be entitled to retain all infringement fees received by 
 
 #### 354 Crown's existing rights to resources to continue
 
-(1) Without limiting the Acts Interpretation Act 1924 but subject to subsection (2), it is hereby declared that the repeal by this Act or the [Crown Minerals Act 1991](70-crown-minerals-act-1991.md#DLM242535) of any enactment, including in particular—
+(1) Without limiting the Interpretation Act 1999 but subject to subsection (2), it is hereby declared that the repeal by this Act or the [Crown Minerals Act 1991](70-crown-minerals-act-1991.md#DLM242535) of any enactment, including in particular—
 
 - (a) section 3 of the Geothermal Energy Act 1953; and
 - (b) section 21 of the Water and Soil Conservation Act 1967; and
@@ -17000,6 +17052,7 @@ shall not affect any right, interest, or title, to any land or water acquired, a
 
 <details><summary>Amendment history</summary>
 
+- Section 354(1): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)of the Interpretation Act 1999 (1999 No 85).
 - Section 354(2): substituted, on 7 July 1993, by [section 159](../1993/65-resource-management-amendment-act-1993.md#DLM303588) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 354(3): added, on 7 July 1993, by [section 159](../1993/65-resource-management-amendment-act-1993.md#DLM303588) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 354(3): amended, on 25 November 2004, by [section 33](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320786) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
@@ -17141,7 +17194,7 @@ to be vested in that person.
 - (a) any persons are unable to agree about any matter in respect of which any of those persons has a right of appeal under this Act; and
 - (b) every person who has such a right of appeal agrees—
 
-any of those persons may apply to the Environment Court for an order authorising the matter to be determined by arbitration, under the Arbitration Act 1908, on such terms and conditions as the Environment Court considers appropriate.
+any of those persons may apply to the Environment Court for an order authorising the matter to be determined by arbitration, under the Arbitration Act 1908, on such terms and conditions as the court considers appropriate.
 
 (2) No person may apply to the Environment Court for an order under subsection (1) in relation to any of the following matters:
 
@@ -17149,7 +17202,7 @@ any of those persons may apply to the Environment Court for an order authorising
 - (b) any matter relating to an application for a resource consent in respect of which the Minister has made a direction under [section 141C](#DLM235400):
 - (c) any matter relating to a proposed regional policy statement or proposed regional coastal plan.
 
-(3) Where an order under subsection (1) is made no person may, in relation to the matter to which the order relates, lodge or proceed with any appeal without the leave of the Environment Court.
+(3) Where an order under subsection (1) is made no person may, in relation to the matter to which the order relates, lodge or proceed with any appeal without the leave of the court.
 
 (4) Subject to the terms of any order made under subsection (1), the arbitrator has the same powers, duties, and discretions in respect of any decision to which the order relates as the consent authority who made that decision; and may, in his or her award, confirm, amend, or cancel any such decision accordingly.
 
@@ -17269,7 +17322,7 @@ There is a right of objection,—
 
 #### 357C Procedure for making and hearing objection under sections 357 to 357B
 
-(1) An objection under [section 357](#DLM239342) or [section 357A](#DLM239356) or [section 357B](#DLM239358) must be made by notice in writing not later than 15 working days after the decision or requirement is notified to the objector, or within any longer time allowed by the person or body to which the objection is made.
+(1) An objection under [section 357](#DLM239342), [357A](#DLM239356),or [357B](#DLM239358) must be made by notice in writing not later than 15 working days after the decision or requirement is notified to the objector, or within any longer time allowed by the person or body to which the objection is made.
 
 (2) A notice of objection must set out the reasons for the objection.
 
@@ -17278,7 +17331,7 @@ There is a right of objection,—
 - (a) consider the objection within 20 working days; and
 - (b) give at least 5 working days' written notice to the objector of the date, time, and place for a hearing of the objection.
 
-(4) In the case of an objection made under [section 357B](#DLM239358), the person or body to which the objection is made, must—
+(4) In the case of an objection made under [section 357B](#DLM239358), the person or body to which the objection is made must—
 
 - (a) consider the objection as soon as reasonably practicable; and
 - (b) give at least 5 working days' written notice to the objector of the date, time, and place for a hearing of the objection.
@@ -17320,7 +17373,7 @@ There is a right of objection,—
 
 (1) Any person who has made an objection under [section 357](#DLM239342) or [section 357A(1)(a), (d), (f), or (g)](#DLM239356) or [section 357B](#DLM239358) may appeal to the Environment Court against the decision on the objection. Appeals from objections under section 357(4) or (8) or, for objections only to a board of inquiry, under section 357(2) are excluded.
 
-(2) Notice of an appeal under this section shall be in the prescribed form, stating the reasons for the appeal, and shall be lodged with the Environment Court within 15 working days after the decision on the objection being notified to that person under [section 357D(2)](#DLM239362) or within such further time as the Environment Court may in any case allow.
+(2) Notice of an appeal under this section shall be in the prescribed form, stating the reasons for the appeal, and shall be lodged with the court within 15 working days after the decision on the objection being notified to that person under [section 357D(2)](#DLM239362) or within such further time as the Environment Court may in any case allow.
 
 (3) Any person lodging an appeal under this section shall ensure that a copy of the notice of appeal is served on the consent authority or local authority at the same time as the notice is lodged with the Environment Court.
 
@@ -17346,7 +17399,13 @@ There is a right of objection,—
 All rents, royalties, and other sums of money which the holders of resource consents are, by virtue of any authorisation granted under [section 161](#DLM235495) or any regulations made under [section 360(1)(c)](#DLM239372), required to pay, shall be the property of the Crown and every regional council shall—
 
 - (a) collect and receive from the holders of such resource consents in its region, all such rents, royalties, and other sums of money on behalf of the Crown; and
-- (b) pay that money into the Crown Bank Account in accordance with the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+- (b) pay that money into a Crown Bank Account in accordance with the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+
+<details><summary>Amendment history</summary>
+
+- Section 359(b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the  Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM239372"></a>
 
@@ -17365,7 +17424,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - (c) prescribing the amount, methods for calculating the amount, and circumstances and manner in which holders of resource consents shall be liable to pay for the occupation of the coastal marine area, the bed of any river or lake which is land of the Crown, and the extraction of sand, shingle, shell, and other natural materials from lands of the Crown, and the use of geothermal energy:
 - (d) requiring the holders of water permits, discharge permits, coastal permits, or land use consents granted for any activity that would otherwise contravene [section 13](#DLM231970), to keep records for any purpose under this Act, and prescribing the nature of records, information, and returns, and the form, manner, and times in or at which they shall be kept or furnished:
 - (e) providing for any project or work to be a network utility operation for the purpose of [section 166](#DLM236206):
-- (f) prescribing the practice and procedure of the Environment Court and the form of proceedings, both under this Act and in relation to the exercise of any jurisdiction conferred on the Environment Court by any other Act:
+- (f) prescribing the practice and procedure of the Environment Court and the form of proceedings, both under this Act and in relation to the exercise of any jurisdiction conferred on the court by any other Act:
 - (g) prescribing transitional and savings provisions relating to the coming into force of this Act, which may be in addition to or in place of any of the provisions of [Part 15](#DLM239395); and, without limiting the generality of the foregoing, any such regulations may provide that, subject to such conditions as are specified in the regulations, specified provisions of this Act shall not apply, or specified provisions of Acts repealed or amended by this Act, or of regulations, Orders in Council, notices, schemes, rights, licences, permits, approvals, authorisations, or consents made or given thereunder shall continue to apply, during a specified transitional period:
 - (h) prescribing exemptions from any provision of [section 15](#DLM231978), either absolutely or subject to any prescribed conditions, and either generally or specifically or in relation to particular descriptions of contaminants or to the discharge of contaminants in particular circumstances or from particular sources, or in relation to any area of land, air, or water specified in the regulations:
 - (ha) deeming to be included in any regional coastal plan or proposed regional coastal plan rules that may apply generally or specifically and that may do all or any of the following:
@@ -17456,7 +17515,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
 
 #### 362 Consequential amendments
 
-The enactments specified in [Schedule 8](#DLM242024) are hereby amended in the manner indicated in that Schedule.
+The enactments specified in [Schedule 8](#DLM242024) are hereby amended in the manner indicated in that schedule.
 
 <a id="DLM239394"></a>
 
@@ -17486,7 +17545,7 @@ In this Part, the term **permission** means any of the following:
 - (d) any of the following:
   - (i) a right in respect of water granted under section 21(3) of the Water and Soil Conservation Act 1967 (or deemed to be so granted by virtue of section 58(2) of the Water and Soil Conservation Amendment Act 1988):
   - (ii) any authorisation in respect of water under section 21(2) or section 21(2A) of that Act:
-  - (iii) any right referred to in section 21(1) of that Act that was granted during the period commencing on the 10th day of September 1966 and ending with the 31st day of December 1968:
+  - (iii) any right referred to in section 21(1) of that Act that was granted during the period commencing on 10 September 1966 and ending with 31 December 1968:
   - (iv) any right as expressly authorised by any other Act (other than the Tasman Pulp and Paper Company Enabling Act 1954), Order in Council, or Provincial Ordinance before the enactment of the Water and Soil Conservation Act 1967 in respect of any specified water:
   - (v) *\[Repealed\]*
   - (vi) any damming of a river or stream, and diversion or taking of natural water, and any discharge of natural water into any other natural water, and any use of natural water referred to in section 31 of the Water and Soil Conservation Amendment Act 1973:
@@ -17558,10 +17617,10 @@ Except as otherwise provided in this Part or in any regulations, from the date o
   - (iii) [section 50](../1908/96-land-drainage-act-1908.md#DLM167071) of the Land Drainage Act 1908; or
   - (iv) section 24(2) or section 55A of the Clean Air Act 1972—
 
-  to the extent that the subject-matter of the bylaw could be the subject-matter of a regional rule:
+  to the extent that the subject matter of the bylaw could be the subject matter of a regional rule:
 
 - (f) notices under [section 34(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323800) of the Soil Conservation and Rivers Control Amendment Act 1959 which were notified on or after the day that is 2 years before the date of commencement of this Act:
-- (g) the Clean Air Zone (Christchurch) Order 1977 (except for clause 5G) and the Clean Air Zones (Canterbury Region) Order 1984 (except for clause 5), and sections 2, 7, 8, 10, 15, 16(1), 16(2), 17, 19, and 20 of, and Schedules 1 and 2 to, the Clean Air Act 1972 and the Clean Air (Smoke) Regulations 1975, in so far as they apply in relation to the clean air zones declared by those orders.
+- (g) the Clean Air Zone (Christchurch) Order 1977 (except for clause 5G) and the Clean Air Zones (Canterbury Region) Order 1984 (except for clause 5), and sections 2, 7, 8, 10, 15, 16(1), 16(2), 17, 19, and 20 of, and Schedules 1 and 2 of, the Clean Air Act 1972 and the Clean Air (Smoke) Regulations 1975, in so far as they apply in relation to the clean air zones declared by those orders.
 
 <a id="DLM239805"></a>
 
@@ -17696,6 +17755,7 @@ and the provisions of this Act shall apply accordingly.
 
 <details><summary>Amendment history</summary>
 
+- Section 371 heading: amended, on 7 July 1993, by [section 168](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 371(1)(c): substituted, on 7 July 1993, by [section 168(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 371(2A): inserted, on 7 July 1993, by [section 168(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 371(3)(c): substituted, on 7 July 1993, by [section 168(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303598) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -17888,7 +17948,7 @@ The regional council or territorial authority of a region or district for which 
 
 (1) Subject to subsection (3), all proposed district schemes, combined schemes, and maritime planning schemes, and all changes and reviews, under the Town and Country Planning Act 1977 that were publicly notified but not operative before the date of commencement of this Act, and all variations (whether publicly notified before or after the commencement of this Act) to such proposed schemes, changes, or reviews may be continued and completed in all respects as if the Town and Country Planning Act 1977 continued in force, and, when completed, shall have effect under this Part as if they had been completed and made operative before the date of commencement of this Act.
 
-(1A) Notwithstanding subsection (1), any local authority shall take into account the provisions of this Act in relation to any variation publicly notified on or after the 28th day of May 1992.
+(1A) Notwithstanding subsection (1), any local authority shall take into account the provisions of this Act in relation to any variation publicly notified on or after 28 May 1992.
 
 (1B) All variations to which subsection (1) applies, whether or not completed before the commencement of this subsection, are hereby validated and declared to have been lawfully commenced, notwithstanding that they may have been held invalid in any judicial proceedings before the commencement of this subsection.
 
@@ -17998,7 +18058,7 @@ shall be deemed to be a land use consent granted under this Act on the same cond
 
 (2) Notwithstanding [section 13](#DLM231970) but subject to [section 418(3), (3A), (3B), and (3C)](#DLM240609), a person who is the holder of a resource consent referred to in subsection (1) shall not thereby be authorised to carry out any activity referred to in [section 13](#DLM231970) except where that person also holds every other permission, licence, permit, or approval that, immediately before the date of commencement of this Act, he or she was legally required to hold in order to carry out the activity.
 
-(3) Notwithstanding subsection (2), every resource consent deemed to be granted by subsection (1) shall be deemed to include a condition enabling the holder of the consent, at any time within 3 years after the date of commencement of this Act, to apply to the relevant regional council under [section 127(1)](#DLM235220) to change the permit for the purpose of including, as conditions of that permit, matters that could have been included in a licence, permit, or approval required before the 1st day of October 1991 and of enabling the consent to authorise the activity.
+(3) Notwithstanding subsection (2), every resource consent deemed to be granted by subsection (1) shall be deemed to include a condition enabling the holder of the consent, at any time within 3 years after the date of commencement of this Act, to apply to the relevant regional council under [section 127(1)](#DLM235220) to change the permit for the purpose of including, as conditions of that permit, matters that could have been included in a licence, permit, or approval required before 1 October 1991 and of enabling the consent to authorise the activity.
 
 <details><summary>Amendment history</summary>
 
@@ -18025,7 +18085,7 @@ in respect of any area in the coastal marine area, being a permission, licence, 
 - (c) a licence, permit, or authority referred to in subsection (1)(c); or
 - (d) a coastal permit granted by virtue of the operation of any of the provisions of [sections 390](#DLM239889), [390A](#DLM239891), [390C](#DLM239897), and [393](#DLM240312)—
 
-shall not thereby be authorised to carry out any activity referred to in [section 12](#DLM231949), except where that person also holds every other permission, licence, permit, or approval referred to in subsection (1)(a or subsection (1)(b) that, immediately before the date of commencement of this Act, he or she was legally required to hold in order to carry out the activity.
+shall not thereby be authorised to carry out any activity referred to in [section 12](#DLM231949), except where that person also holds every other permission, licence, permit, or approval referred to in subsection (1)(a) or subsection (1)(b) that, immediately before the date of commencement of this Act, he or she was legally required to hold in order to carry out the activity.
 
 (3) Notwithstanding subsection (2), every coastal permit deemed to be granted by subsection (1) shall be deemed to include a condition enabling the holder of the permit, at any time until the proposed regional coastal plan is notified, to apply to the relevant regional council under [section 127(1)](#DLM235220) to change the permit for the purpose of including, as conditions of that permit, matters that could have been included in a permission referred to in subsection (1)(a) or a licence, permit, or approval referred to in subsection (1)(b) or a licence, permit, or authority referred to in subsection (1)(c), and of enabling the permit to authorise the activity.
 
@@ -18046,16 +18106,16 @@ shall not thereby be authorised to carry out any activity referred to in [sectio
 
 (1) Every port company which considers that—
 
-- (a) it had, on the 30th day of September 1991, a right to occupy the coastal marine area adjacent to any port related commercial undertaking; and
+- (a) it had, on 30 September 1991, a right to occupy the coastal marine area adjacent to any port related commercial undertaking; and
 - (b) such occupation is required for any purpose associated with the operation and management of that undertaking—
 
 may, in consultation with the appropriate regional council, prepare a draft coastal permit to authorise that occupation.
 
-(2) Every such draft coastal permit shall state that it is to expire on the 30th day of September 2026 or such earlier date as the port company specifies.
+(2) Every such draft coastal permit shall state that it is to expire on the 30 September 2026 or such earlier date as the port company specifies.
 
 (3) Every such draft coastal permit shall identify the location to which it relates; and may identify the location by a plan attached to the draft permit.
 
-(4) The draft permit and any plan shall be forwarded to the Minister of Transport, along with written notice of any disagreements between the port company and regional council, and submissions by the port company and regional council on the disagreements, before the 30th day of November 1993.
+(4) The draft permit and any plan shall be forwarded to the Minister of Transport, along with written notice of any disagreements between the port company and regional council, and submissions by the port company and regional council on the disagreements, before 30 November 1993.
 
 (5) The Minister of Transport shall consider—
 
@@ -18070,7 +18130,7 @@ to determine the extent to which a coastal permit authorising occupation is requ
 
 (7) The Minister of Transport shall approve the draft coastal permit and any plan, with or without modification, but the proposed expiry date shall not be altered.
 
-(8) The Minister of Transport's decision, which shall be a coastal permit, shall be sent to the Minister of Conservation, the appropriate regional council, territorial authority, and port company before the 31st day of March 1994; and that decision shall be final unless an application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972, or proceedings seeking a writ of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction in relation to that decision, is made.
+(8) The Minister of Transport's decision, which shall be a coastal permit, shall be sent to the Minister of Conservation, the appropriate regional council, territorial authority, and port company before 31 March 1994; and that decision shall be final unless an application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972, or proceedings seeking a writ of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction in relation to that decision, is made.
 
 (9) The appropriate regional council shall ensure that a record of the coastal permit, as decided by the Minister of Transport, is available to the public as required under [section 35](#DLM233009).
 
@@ -18148,7 +18208,7 @@ provided that, where the application is made by a person who owns or has an inte
 
 - (b) every authority under section 21(2) or section 21(2A) of the Water and Soil Conservation Act 1967 (in this section called an **existing authority**); and
 - (c) every right—
-  - (i) referred to in section 21(1) of that Act that was granted during the period commencing on the 10th day of September 1966 and ending with the 31st day of December 1968; or
+  - (i) referred to in section 21(1) of that Act that was granted during the period commencing on 10 September 1966 and ending with 31 December 1968; or
   - (ii) expressly authorised by any other Act (other than the Tasman Pulp and Paper Company Enabling Act 1954) or Provincial Ordinance before the passing of that Act in respect of any specified water; or
   - (iii) referred to in subparagraphs (vi) or (viii) of [section 365(d)](#DLM239397); or
   - (iv) deemed to be granted under section 21(3) of the Water and Soil Conservation Act 1967 by virtue of section 25(2)(d) of the Water and Soil Conservation Amendment Act (No 2) 1971—
@@ -18164,7 +18224,7 @@ that is in force immediately before the date of commencement of this Act shall b
 
 granted under this Act on the same conditions (including those set out in any enactment whether or not repealed or revoked by this Act) by the appropriate consent authority; and the provisions of this Act shall apply accordingly.
 
-(2) Where a permit resulting from an existing right would, but for this subsection, not expire by the thirty-fifth anniversary of the date of commencement of this Act, the permit shall be deemed to include a condition to the effect that it finally expires on the thirty-fifth anniversary of the date of commencement of this Act, and that condition shall have effect in place of any other provision as to duration.
+(2) Where a permit resulting from an existing right would, but for this subsection, not expire by the 35th anniversary of the date of commencement of this Act, the permit shall be deemed to include a condition to the effect that it finally expires on the 35th anniversary of the date of commencement of this Act, and that condition shall have effect in place of any other provision as to duration.
 
 (3) Where a permit resulting from an existing authority would, but for this subsection, not expire by the tenth anniversary of the date of commencement of this Act, the permit shall be deemed to include a condition to the effect that it finally expires on the tenth anniversary of the date of commencement of this Act, and that condition shall have effect in place of any other provision as to duration.
 
@@ -18221,7 +18281,7 @@ then the total amount of geothermal water which the holder of those permits shal
 
 (5) Subsections (2) to (7) of [section 108](70-crown-minerals-act-1991.md#DLM247316) of the Crown Minerals Act 1991, with all necessary modifications, shall apply in respect of every water permit or coastal permit to which this section applies, as if references in those subsections to an existing privilege were references to such a water permit or such a coastal permit, as the case may require.
 
-(6) Where a permit resulting from a licence under the Geothermal Energy Act 1953 would, but for this subsection, not expire by the thirty-fifth anniversary of the date of commencement of this Act, the permit shall be deemed to include a condition to the effect that it finally expires on the thirty-fifth anniversary of the date of commencement of this Act, and that condition shall have effect in place of any other provision as to duration.
+(6) Where a permit resulting from a licence under the Geothermal Energy Act 1953 would, but for this subsection, not expire by the 35th anniversary of the date of commencement of this Act, the permit shall be deemed to include a condition to the effect that it finally expires on the 35th anniversary of the date of commencement of this Act, and that condition shall have effect in place of any other provision as to duration.
 
 (7) Where a permit resulting from a power or authorisation under section 11 of the Geothermal Energy Act 1953 would, but for this subsection, not expire by the tenth anniversary of the date of commencement of this Act, the permit shall be deemed to include a condition to the effect that it finally expires on the tenth anniversary of the date of commencement of this Act, and that condition shall have effect in place of any other provision as to duration.
 
@@ -18306,7 +18366,7 @@ in respect of any determination of any application or of the determination of an
 
 (4) Where the effect of any determination made under this section is that the permission is granted, the grant shall constitute the grant of a resource consent of the appropriate kind under this Act; and this Act shall apply accordingly.
 
-(5) For the purposes of this section, the term **right of appeal** includes the hearing and determination of the appeal (including an appeal where the notice of appeal was lodged and the date for the lodging of the appeal expired before the 1st day of October 1991).
+(5) For the purposes of this section, the term **right of appeal** includes the hearing and determination of the appeal (including an appeal where the notice of appeal was lodged and the date for the lodging of the appeal expired before 1 October 1991).
 
 <details><summary>Amendment history</summary>
 
@@ -18355,7 +18415,6 @@ but otherwise the provisions of this Act shall apply in respect of the applicati
 
 - Section 390C: inserted, on 7 July 1993, by [section 181](../1993/65-resource-management-amendment-act-1993.md#DLM303711) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 390C(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 390C(1)(a): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 390C(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -18364,7 +18423,7 @@ but otherwise the provisions of this Act shall apply in respect of the applicati
 
 #### 390D Timing for renewals
 
-(1) Where the holder of a permission, licence, permit, or order referred to in either [section 389(1)](#DLM239887) or [section 389(2)](#DLM239887) (in this section called an **approval**), before the expiry of the approval and before the 1st day of January 1992, made an application for a new approval or resource consent for the same activity, that application shall be deemed to have been made at least 6 months before the expiry of the original approval; and the provisions of [section 124](#DLM235206) shall apply accordingly.
+(1) Where the holder of a permission, licence, permit, or order referred to in either [section 389(1)](#DLM239887) or [section 389(2)](#DLM239887) (in this section called an **approval**), before the expiry of the approval and before 1 January 1992, made an application for a new approval or resource consent for the same activity, that application shall be deemed to have been made at least 6 months before the expiry of the original approval; and the provisions of [section 124](#DLM235206) shall apply accordingly.
 
 (2) Notwithstanding any other provision of this Act, for the purposes of subsection (1) the date of application shall be the date on which the application was lodged with the then appropriate consent authority, and not the date on which it was received by the relevant consent authority under this Act.
 
@@ -18389,7 +18448,7 @@ and the application has not been granted, declined, or withdrawn before that dat
 - (d) by the licensing authority, in accordance with the Clean Air Act 1972 as if this Act had not been enacted, but having regard to the matters set out in [section 104](#DLM234355) (which deals with matters to be considered on an application for a resource consent); or
 - (e) by the appropriate consent authority, in accordance with this Act, as if the application had been made under this Act—
 
-and any such decision shall be final and not subject to appeal to, or review by, any Court or the Environment Court.
+and any such decision shall be final and not subject to appeal to, or review by, any court or the Environment Court.
 
 (2) When making a decision for the purposes of subsection (1), the licensing authority shall have regard to—
 
@@ -18448,7 +18507,6 @@ then the consent authority may grant a discharge permit to the approval holder u
 
 - Section 391A: inserted, on 7 July 1993, by [section 182](../1993/65-resource-management-amendment-act-1993.md#DLM303712) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 391A(2)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 391A(2)(a): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
 
@@ -18458,7 +18516,7 @@ then the consent authority may grant a discharge permit to the approval holder u
 
 <details><summary>Amendment history</summary>
 
-- Section 392: expired, on 1 October 1994, by subsection (2).
+- Section 392: expired, on 1 October 1994, by section 392(2).
 
 </details>
 
@@ -18484,9 +18542,9 @@ then the application shall be deemed to be an application for a coastal permit f
   - (ii) before the date of commencement of this Act, under section 33 or section 102A or section 110 of the Town and Country Planning Act 1977, a consent relating to the harbour works the subject of the application has been granted or has been sought but has not been determined at that date; or
   - (iii) the harbour works the subject of the application are, at the date of commencement of this Act, a permitted use under the provisions of any operative maritime planning scheme under the Town and Country Planning Act 1977 or under any proposed variation, change, or review of any operative maritime planning scheme under that Act which, at the date of commencement of this Act, has been publicly notified—
 
-  the application shall not be notified under [sections 95 to 95F](#DLM234326) of this Act; and
+  the application shall not be notified under [sections 95 to 95F](#DLM234326); and
 
-- (f) notwithstanding paragraph (e), where the harbour works the subject of any such application are a restricted coastal activity (including a restricted coastal activity the subject of a direction in accordance with [section 372](#DLM239824) of this Act), the provisions of [sections 117 to 119A](#DLM234875) shall apply except that the application shall not be notified and the Minister of Conservation shall be the only person who may make a submission on the application.
+- (f) notwithstanding paragraph (e), where the harbour works the subject of any such application are a restricted coastal activity (including a restricted coastal activity the subject of a direction in accordance with [section 372](#DLM239824)), the provisions of [sections 117 to 119A](#DLM234875) shall apply except that the application shall not be notified and the Minister of Conservation shall be the only person who may make a submission on the application.
 
 (2) The granting of an application to which subsection (1) applies in accordance with this section—
 
@@ -18512,7 +18570,6 @@ then, notwithstanding anything in this Act, the Governor-General may vest the la
 - Section 393(1)(b): amended, on 7 July 1993, by [section 184(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 393(1)(e): substituted, on 7 July 1993, by [section 184(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 393(1)(e): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 393(1)(e): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 393(1)(f): added, on 7 July 1993, by [section 184(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 393(4): added, on 7 July 1993, by [section 184(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
 
@@ -18721,7 +18778,7 @@ Where an application for approval of a scheme plan of subdivision has been made 
 
 #### 405 Transitional provisions for subdivisions
 
-(1) For the purpose of subsections (2) and (3), the term **district plan** means a district plan or a proposed plan constituted under [section 373](#DLM239827) that has been publicly notified under the Town and Country Planning Act 1977 before the commencement of this Part of this Act.
+(1) For the purpose of subsections (2) and (3), the term **district plan** means a district plan or a proposed plan constituted under [section 373](#DLM239827) that has been publicly notified under the Town and Country Planning Act 1977 before the commencement of this Part.
 
 (2) Notwithstanding anything in [section 374(3) or (4)](#DLM239831), in respect of any district plan—
 
@@ -18771,7 +18828,7 @@ Where an application for approval of a scheme plan of subdivision has been made 
 
 (5) The provisions of [Part 10](#DLM236786) shall apply to any esplanade reserve or esplanade strip required under this section.
 
-(6) Any declaration or decision under [section 289(7)](../1974/66-local-government-act-1974.md#DLM420156) of the Local Government Act 1974, or under any corresponding earlier enactment, to exclude the bank of any river from the requirement of an esplanade reserve shall be deemed to be a district rule for the purposes of [section 77](#DLM233695), where that direction had effect on the 30th day of September 1991.
+(6) Any declaration or decision under [section 289(7)](../1974/66-local-government-act-1974.md#DLM420156) of the Local Government Act 1974, or under any corresponding earlier enactment, to exclude the bank of any river from the requirement of an esplanade reserve shall be deemed to be a district rule for the purposes of [section 77](#DLM233695), where that direction had effect on 30 September 1991.
 
 (7) Where any action taken pursuant to a declaration or decision which is deemed to be a district rule under subsection (6) was taken before the commencement of this subsection, that action is hereby validated and declared to have been lawfully carried out.
 
@@ -18845,7 +18902,7 @@ Where an application for approval of a scheme plan of subdivision has been made 
 - (b) to the deposit of a plan to give effect to the registration of a cross lease, or to the issue of a certificate of title for a cross lease in respect of a building or part of a building shown on a plan, where, before the date of commencement of this Act, a certificate has been given in respect of the plan under [section 314](../1974/66-local-government-act-1974.md#DLM420320) of the Local Government Act 1974:
 - (c) to the deposit of a plan to give effect to the grant of a company lease, or to the registration or issue of a certificate of title for a company lease in respect of a building or part of a building shown on a plan, where the plan is approved by the Chief Surveyor before the date of commencement of this Act.
 
-(2) Nothing in [section 224(f)](#DLM237221) of this Act shall apply to any subdivision of land for which a subdivision consent was granted on or after the 1st day of October 1991 and on or before the 30th day of June 1992.
+(2) Nothing in [section 224(f)](#DLM237221) shall apply to any subdivision of land for which a subdivision consent was granted on or after 1 October 1991 and on or before 30 June 1992.
 
 <details><summary>Amendment history</summary>
 
@@ -18941,7 +18998,7 @@ granted by the appropriate consent authority under this Act on the same conditio
 
 (2) Without limiting subsection (1), every deemed permit resulting from a mining privilege shall be deemed to include, as conditions of the permit, such of the provisions of sections 4 to 11, 13, 14, 16, 19(1) and (5), and 23(1)(a) and (2) of the Water and Soil Conservation Amendment Act 1971 as applied to the mining privilege immediately before the date of commencement of this Act.
 
-(3) Every deemed permit resulting from a mining privilege under subsection (1)(c) or (d) shall be deemed to include a condition to the effect that it finally expires on the thirtieth anniversary of the date of commencement of this Act.
+(3) Every deemed permit resulting from a mining privilege under subsection (1)(c) or (d) shall be deemed to include a condition to the effect that it finally expires on the 30th anniversary of the date of commencement of this Act.
 
 (3A) Subject to subsection (3), sections 19(4) and 23(1)(b) of the Water and Soil Conservation Amendment Act 1971 shall continue to apply to those deemed permits to which they applied immediately before the date of commencement of this Act.
 
@@ -19063,7 +19120,7 @@ shall be entitled to compensation from the regional council for such taking, acq
 - (a) claims for compensation under this section or under [section 415](#DLM240399) shall be made and determined in accordance with the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426); and
 - (b) when determining the amount of compensation payable under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) for any loss, damage, or injurious affection suffered, or for the taking or acquisition of the deemed permit,—
   - (i) for the purposes of [section 62](../1981/35-public-works-act-1981.md#DLM46358) of that Act in the case of a claim for injurious affection or damage resulting from a regional rule of the kind referred to in [section 414](#DLM240397), the specified date shall be the date the regional rule becomes operative; and
-  - (ii) for the purposes of that Act, the deemed permit shall be deemed to be due to expire on the thirtieth anniversary of the specified date.
+  - (ii) for the purposes of that Act, the deemed permit shall be deemed to be due to expire on the 30th anniversary of the specified date.
 
 <a id="DLM240601"></a>
 
@@ -19120,7 +19177,7 @@ shall be entitled to compensation from the regional council for such taking, acq
 
 (1B) The application of subsection (1) or subsection (1A) may be excluded or modified at any time in accordance with [Schedule 1](#DLM240686).
 
-(2) Where any activity is lawfully carried out in any lake or river or on the surface of any lake or river in accordance with a licence or other authorisation granted pursuant to an application made before the 1st day of October 1991 under any Act, regulation, or bylaw, including an Act, regulation, or bylaw amended, repealed, or revoked by this Act, [section 9(3) and (4)](#DLM231918) shall not apply in respect of that activity to the extent that that activity is permitted by that licence or other authorisation and so long as that licence or other authorisation remains in force.
+(2) Where any activity is lawfully carried out in any lake or river or on the surface of any lake or river in accordance with a licence or other authorisation granted pursuant to an application made before 1 October 1991 under any Act, regulation, or bylaw, including an Act, regulation, or bylaw amended, repealed, or revoked by this Act, [section 9(3) and (4)](#DLM231918) shall not apply in respect of that activity to the extent that that activity is permitted by that licence or other authorisation and so long as that licence or other authorisation remains in force.
 
 (3) Where any activity undertaken in any lake or river or on the surface of any lake or river—
 
@@ -19149,14 +19206,14 @@ shall be entitled to compensation from the regional council for such taking, acq
 
 (1A) Notwithstanding subsection (1), for the purposes of this Act, [section 15(1)(c)](#DLM231978) shall apply to any discharges from industrial or trade premises used for the storage, transfer, treatment, or disposal of waste materials or other waste-management purposes, or for composting organic material, commenced after 1 October 1991.
 
-(1B) For the purposes of this Act, [section 15(1)(d)](#DLM231978) shall not apply in respect of any discharge of a contaminant from any industrial or trade premises which would not have required any licence or other authorisation to discharge contaminants onto or into land under any of the Acts, regulations, or bylaws, or parts thereof, amended, repealed, or revoked by this Act, unless a regional plan provides otherwise.
+(1B) For the purposes of this Act, [section 15(1)(d)](#DLM231978) does not apply in respect of any discharge of a contaminant from any industrial or trade premises which would not have required any licence or other authorisation to discharge contaminants onto or into land under any of the Acts, regulations, or bylaws, or parts thereof, amended, repealed, or revoked by this Act, unless a regional plan provides otherwise.
 
 (1C) Notwithstanding subsection (1B), for the purposes of this Act, [section 15(1)(d)](#DLM231978) shall apply in respect of any discharges from industrial or trade premises used for the storage, transfer, treatment, or disposal of waste materials or other waste-management purposes, or for composting organic material, where that use of premises is in the nature of a waste-transfer station, land fill, rubbish dump or tip, unless—
 
 - (a) the discharge is expressly allowed by a rule in a proposed regional plan; or
 - (b) an application for a permit to discharge the contaminant has been lodged with the regional council.
 
-(2) For the purposes of this Act, [section 14(2)(b) and (c)](#DLM231974) do not apply in respect of any use or taking of geothermal energy for any purpose authorised under section 6 or section 9(1)(b) or section 9(1)(c) of the Geothermal Energy Act 1953 within a region until the third anniversary of the date of commencement of this Act, unless a regional plan for the region sooner provides otherwise.
+(2) For the purposes of this Act, [section 14(2)(b) and (c)](#DLM231974) do not apply in respect of any use or taking of geothermal energy for any purpose authorised under section 6 or section 9(1)(b) or section 9(1)(c) of the Geothermal Energy Act 1953 within a region until the third anniversary of the date of commencement of this Act, unless a regional plan for that region sooner provides otherwise.
 
 (3) For the purposes of this Act, [section 13(1)](#DLM231970) shall not apply in respect of any activity lawfully being carried out in relation to the bed of any river or lake before 1 October 1991 which did not require any licence or other authorisation relating to such activity under any of the Acts, regulations, or bylaws, or parts thereof, amended, repealed, or revoked by this Act, until a regional plan provides otherwise.
 
@@ -19207,17 +19264,17 @@ such activity may be continued or commenced at any time after the date of commen
 
 whichever occurs last.
 
-(6A) For the purposes of this Act, where, in respect of any mooring existing before the 1st day of October 1991, no licence or permit was held which could be deemed to be a coastal permit under [section 384(1)](#DLM239857), then [section 12(2)(a)](#DLM231949) shall not apply to that mooring until 1 year after a regional coastal plan provides otherwise.
+(6A) For the purposes of this Act, where, in respect of any mooring existing before 1 October 1991, no licence or permit was held which could be deemed to be a coastal permit under [section 384(1)](#DLM239857), then [section 12(2)(a)](#DLM231949) shall not apply to that mooring until 1 year after a regional coastal plan provides otherwise.
 
-(6B) For the purposes of this Act, [section 12(1) and (2)](#DLM231949) shall not apply in respect of any activity lawfully being carried out in the coastal marine area, before the 1st day of October 1991, which did not require any licence or other authorisation relating to such activity under any of the Acts, regulations, or bylaws, or parts thereof, amended, repealed, or revoked by this Act, until a regional coastal plan provides otherwise.
+(6B) For the purposes of this Act, [section 12(1) and (2)](#DLM231949) shall not apply in respect of any activity lawfully being carried out in the coastal marine area, before 1 October 1991, which did not require any licence or other authorisation relating to such activity under any of the Acts, regulations, or bylaws, or parts thereof, amended, repealed, or revoked by this Act, until a regional coastal plan provides otherwise.
 
-(6C) For the purposes of this Act, [section 12(2)(a)](#DLM231949) shall not apply in respect of the occupation of any warehouse, building, wharf, or other structure in or partly within the coastal marine area under any lease, licence, permit, or other authorisation in force immediately before the 1st day of October 1991, and entered into under section 173(f) of the Harbours Act 1950 (or any former enactment).
+(6C) For the purposes of this Act, [section 12(2)(a)](#DLM231949) shall not apply in respect of the occupation of any warehouse, building, wharf, or other structure in or partly within the coastal marine area under any lease, licence, permit, or other authorisation in force immediately before 1 October 1991, and entered into under section 173(f) of the Harbours Act 1950 (or any former enactment).
 
 (7) Except as provided in subsection (6), [section 12](#DLM231949) shall not apply to any activity being carried out on the date of commencement of this Act in the coastal marine area under section 90 or section 102A(1) or section 108 of the Town and Country Planning Act 1977 until the third anniversary of the date of commencement of this Act, unless a rule in a regional coastal plan prepared under this Act sooner provides that the activity is a controlled activity, a restricted discretionary activity, a discretionary activity, a non-complying activity, or a prohibited activity.
 
-(8) For the purposes of this Act, [section 14(2)(a)](#DLM231974) shall not apply to the activities of ships, boats, and vessels in respect of the operational needs of those craft where, before the 1st day of October 1991, no licence or authorisation was required for those activities under any Act repealed by this Act, until a regional plan provides otherwise.
+(8) For the purposes of this Act, [section 14(2)(a)](#DLM231974) shall not apply to the activities of ships, boats, and vessels in respect of the operational needs of those craft where, before 1 October 1991, no licence or authorisation was required for those activities under any Act repealed by this Act, until a regional plan provides otherwise.
 
-(9) For the purposes of this Act, [section 14(2)(a)](#DLM231974) shall not apply in respect of any activity lawfully being carried out in relation to the taking of water from a reservoir for water supply purposes, before the 1st day of October 1991, which did not require any licence or other authorisation relating to such activity under any of the Acts, regulations, or bylaws, or parts thereof, amended, repealed, or revoked by this Act, until the tenth anniversary of the date of commencement of this Act, unless a regional plan sooner provides otherwise.
+(9) For the purposes of this Act, [section 14(2)(a)](#DLM231974) shall not apply in respect of any activity lawfully being carried out in relation to the taking of water from a reservoir for water supply purposes, before 1 October 1991, which did not require any licence or other authorisation relating to such activity under any of the Acts, regulations, or bylaws, or parts thereof, amended, repealed, or revoked by this Act, until the tenth anniversary of the date of commencement of this Act, unless a regional plan sooner provides otherwise.
 
 <details><summary>Amendment history</summary>
 
@@ -19230,11 +19287,11 @@ whichever occurs last.
 - Section 418(3A): inserted, on 7 July 1993, by [section 200(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 418(3B): inserted, on 7 July 1993, by [section 200(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 418(3C): inserted, on 7 July 1993, by [section 200(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 418(3C): amended, on 20 December 2001, pursuant to [section 159(8)](../2001/103-telecommunications-act-2001.md#DLM127741) of the Telecommunications Act 2001 (2001 No 103).
 - Section 418(3D): inserted, on 7 July 1993, by [section 200(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 418(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 418(4): amended, on 7 July 1993, by [section 200(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 418(5)(b): amended, on 7 July 1993, by [section 200(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 418(6)(a)(ii): amended, on 2 September 1996, by [section 23(2)](../1996/160-resource-management-amendment-act-1996.md#DLM407482) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 418(6)(a)(ii): amended, on 1 January 2005, by [section 30(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM324102) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 418(6)(e): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 418(6A): inserted, on 7 July 1993, by [section 200(5)](../1993/65-resource-management-amendment-act-1993.md#DLM303730) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -19297,7 +19354,7 @@ and the person responsible for the designation shall be deemed to be a requiring
 - (a) to the extent that the requirement has effect within the coastal marine area, shall be deemed to be withdrawn:
 - (b) except as provided in paragraph (a), shall be deemed to be a requirement that has been notified under [section 168](#DLM236221), and [section 422](#DLM240641) shall apply to it.
 
-(8) Subsection (7) applies whether or not the requirement is the subject of any proceedings before a territorial authority, the Environment Court, or any other Court.
+(8) Subsection (7) applies whether or not the requirement is the subject of any proceedings before a territorial authority, the Environment Court, or any other court.
 
 <details><summary>Amendment history</summary>
 
@@ -19327,7 +19384,7 @@ and the person responsible for the designation shall be deemed to be a requiring
   - (i) in a case where a territorial authority has an obligation under section 125B(10) of that Act to include the notice in an operative district scheme or combined scheme but has not done so, the territorial authority shall, as soon as reasonably practicable and without using the process in [Schedule 1](#DLM240686), include a heritage order in respect of the notice in the relevant district plan in accordance with [section 192](#DLM236731):
   - (ii) in any other case, the notice shall be deemed to be a requirement for a heritage order that has been notified under [section 189](#DLM236720), and [section 422](#DLM240641) shall apply to it.
 
-(3) Subsection (2)(a) shall apply whether or not the notice is the subject of any proceedings before a territorial authority, the Environment Court, or any other Court.
+(3) Subsection (2)(a) shall apply whether or not the notice is the subject of any proceedings before a territorial authority, the Environment Court, or any other court.
 
 <details><summary>Amendment history</summary>
 
@@ -19353,7 +19410,7 @@ and the person responsible for the designation shall be deemed to be a requiring
 - (b) in accordance with this Act as if the requirement or notice were a requirement for a designation or heritage order, as the case may be; or
 - (c) partly in accordance with that Act and otherwise in accordance with this Act,—
 
-and any such decision shall be final and not subject to appeal to or review by any Court or the Environment Court.
+and any such decision shall be final and not subject to appeal to or review by any court or the Environment Court.
 
 (4) When making a decision for the purposes of subsection (3), the territorial authority shall comply with any regulations and also shall have regard to any representations made to it by the person who made the requirement or gave the notice, or any other person, as to the appropriate manner of dealing with the requirement or notice.
 
@@ -19403,10 +19460,10 @@ shall be continued and completed—
 - (a) the application has not been publicly notified under section 20B of that Act, the application shall be deemed to be an application made on that date under [section 201](#DLM236755), and the provisions of this Act shall apply accordingly; or
 - (b) the application has been publicly notified under section 20B of that Act but, immediately before the date of commencement of this Act, the Minister was still considering the application, the Minister shall, having regard to the progress made in consideration of the application, as soon as reasonably practicable after the date of commencement of this Act, decide whether the application is to be dealt with after that date in accordance with—
   - (i) the provisions of the Water and Soil Conservation Act 1967 as if this Act had not been enacted; or
-  - (ii) the provisions of that Act as if this Act had not been enacted, but having regard to the matters set out in [sections 199](#DLM236752) and [207](#DLM236761) of this Act; or
+  - (ii) the provisions of that Act as if this Act had not been enacted, but having regard to the matters set out in [sections 199](#DLM236752) and [207](#DLM236761); or
   - (iii) this Act as if the application had been made under this Act,—
 
-  and shall ensure that written notice of the decision is served as soon as reasonably practicable on every person (including the applicant) whom the Minister considers should receive notice. Any such decision by the Minister shall be final and not subject to appeal to, or review by, any Court or the Environment Court.
+  and shall ensure that written notice of the decision is served as soon as reasonably practicable on every person (including the applicant) whom the Minister considers should receive notice. Any such decision by the Minister shall be final and not subject to appeal to, or review by, any court or the Environment Court.
 
 (3) Any person who, if this Act had not been enacted, would have had a right under section 20C(1) of the Water and Soil Conservation Act 1967 to make submissions on or an objection to a draft national water conservation order under section 20B(7)(a) or any decision under section 20B(7)(c) of that Act may continue to exercise that right.
 
@@ -19459,7 +19516,7 @@ for the region or area to which the bylaw relates, in the manner provided in [se
 
 (7) Sections 233, 234(2), 235, 236, 237, and 239 of the Harbours Act 1950, so far as they are applicable and with all necessary modifications, shall continue to apply to those bylaws referred to in subsections (2), (3), and (4) as if the regional council or, as the case may be, the territorial authority, were the Harbour Board.
 
-(8) Where, immediately before the date of commencement of this Act, there was in force any bylaw (in this subsection called a **former bylaw**) made pursuant to [section 3](../../local/1985/2-lakes-district-waterways-authority-shotover-river-empowering-act-1985.md#DLM76716) of the Lakes District Waterways (Shotover River) Empowering Act 1985, there shall be deemed to be in force, as from the date of commencement of this Act, in substitution for the former bylaw, a new bylaw on the same terms and conditions and with the same force and effect as the former bylaw; and subsections (3) to (7) and (9) of this section and [section 427](#DLM240670) of this Act shall apply to the new bylaw as if that new bylaw were a bylaw made by a public body (within the meaning of the Harbours Act 1950) under the Harbours Act 1950.
+(8) Where, immediately before the date of commencement of this Act, there was in force any bylaw (in this subsection called a **former bylaw**) made pursuant to [section 3](../../local/1985/2-lakes-district-waterways-authority-shotover-river-empowering-act-1985.md#DLM76716) of the Lakes District Waterways (Shotover River) Empowering Act 1985, there shall be deemed to be in force, as from the date of commencement of this Act, in substitution for the former bylaw, a new bylaw on the same terms and conditions and with the same force and effect as the former bylaw; and subsections (3) to (7) and (9) and [section 427](#DLM240670) shall apply to the new bylaw as if that new bylaw were a bylaw made by a public body (within the meaning of the Harbours Act 1950) under the Harbours Act 1950.
 
 (9) A local authority that has functions, powers, and duties under any bylaw referred to in any of subsections (2), (3), (4), and (8) may, while the bylaw is in existence, transfer any 1 or more of those functions, powers, or duties to another public authority in accordance with [section 33](#DLM232593).
 
@@ -19533,7 +19590,7 @@ under any of the enactments referred to in subsection (2).
 - (i) the Water Recreation (Waikato River Outlet, Lake Taupo) Notice 1983, No 2 (*Gazette*, 1983, Vol III, page 3640):
 - (j) any other regulation or notice made under the Harbours Act 1950 and applying to Lake Taupo.
 
-(3) For the purposes of this section, **Lake Taupo** has the same meaning as **lake** in the Lake Taupo Regulations 1976.
+(3) For the purposes of this section, **Lake Taupo** has the same meaning as lake in the Lake Taupo Regulations 1976.
 
 <details><summary>Amendment history</summary>
 
@@ -19564,14 +19621,14 @@ under any of the enactments referred to in subsection (2).
 - (a) any public body, or any 2 or more public bodies acting jointly, or any Harbour Board, were exercising any current function, power, or duty in respect of any bylaws conferred by the Harbours Act 1950 or by any Order in Council under section 8A or section 165 of that Act in relation to any part of the coastal marine area; and
 - (b) the public body or public bodies or Harbour Board (as the case may be) were administering any bylaw in force under either of those sections—
 
-then, on the date of commencement of this Act, the relevant regional council shall be deemed to have transferred those functions, powers, and duties that are described in subsection (4) to the public body or public bodies or Harbour Board (as the case may be) for a period commencing on the date of commencement of this Act and ending on the 30th day of June 1992, and the public body or public bodies or Harbour Board (as the case may be) shall be deemed to have accepted the transfer.
+then, on the date of commencement of this Act, the relevant regional council shall be deemed to have transferred those functions, powers, and duties that are described in subsection (4) to the public body or public bodies or Harbour Board (as the case may be) for a period commencing on the date of commencement of this Act and ending on 30 June 1992, and the public body or public bodies or Harbour Board (as the case may be) shall be deemed to have accepted the transfer.
 
 (3) Where, before the date of commencement of this Act,—
 
 - (a) any public body, or any 2 or more public bodies acting jointly, or any Harbour Board, were exercising any current function, power, or duty in respect of any bylaws conferred by the Harbours Act 1950 or by any Order in Council under section 8A or section 165 of that Act in relation to any river or lake; and
 - (b) the public body or public bodies or Harbour Board (as the case may be) were administering any bylaw in force under either of those sections—
 
-then, on the date of commencement of this Act, the relevant territorial authority shall be deemed to have transferred those functions, powers, and duties that are described in subsection (5) to the public body or public bodies or Harbour Board (as the case may be) for a period commencing on the date of commencement of this Act and ending on the 30th day of June 1992, and the public body or public bodies or Harbour Board (as the case may be) shall be deemed to have accepted the transfer.
+then, on the date of commencement of this Act, the relevant territorial authority shall be deemed to have transferred those functions, powers, and duties that are described in subsection (5) to the public body or public bodies or Harbour Board (as the case may be) for a period commencing on the date of commencement of this Act and ending on 30 June 1992, and the public body or public bodies or Harbour Board (as the case may be) shall be deemed to have accepted the transfer.
 
 (4) Subject to subsection (8), the regional council shall be deemed to have transferred to the relevant public body, public bodies, or Harbour Board under subsection (2)—
 
@@ -19653,7 +19710,7 @@ as if the transfer was made under [section 33](#DLM232593).
 - Section 428(2): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 428(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 428(3): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 428(1): amended, on 2 September 1996, pursuant to [section 6(2)(c)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 428(3): amended, on 2 September 1996, pursuant to [section 6(2)(c)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
 
@@ -19665,9 +19722,9 @@ Where, immediately before the date of commencement of this Act, any claim for co
 
 <a id="DLM240680"></a>
 
-#### 430 Savings as to Court proceedings
+#### 430 Savings as to court proceedings
 
-Except as expressly provided in this Act, nothing in this Act shall affect the rights of any party to any proceedings commenced in any Court on or before the commencement of this Act.
+Except as expressly provided in this Act, nothing in this Act shall affect the rights of any party to any proceedings commenced in any court on or before the commencement of this Act.
 
 <a id="DLM240681"></a>
 
@@ -19679,6 +19736,7 @@ Except as expressly provided in this Act, nothing in this Act shall affect the r
 
 <details><summary>Amendment history</summary>
 
+- Section 431 heading: amended, on 7 July 1993, by [section 207](../1993/65-resource-management-amendment-act-1993.md#DLM303738) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 431(1): amended, on 7 July 1993, by [section 207](../1993/65-resource-management-amendment-act-1993.md#DLM303738) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
@@ -19689,7 +19747,7 @@ Except as expressly provided in this Act, nothing in this Act shall affect the r
 
 (1) Every regional council shall, in accordance with this Act and within 2 years after the date of commencement of this Act, publicly notify a proposed regional policy statement for its region.
 
-(1A) Every regional council shall, in accordance with this Act, publicly notify, by the 1st day of July 1994, a proposed regional coastal plan or plans for its region.
+(1A) Every regional council shall, in accordance with this Act, publicly notify, by 1 July 1994, a proposed regional coastal plan or plans for its region.
 
 (2) A regional council that complies with subsection (1) shall not be in breach of [section 60](#DLM233388) or [section 64](#DLM233606), as the case may be, during the period from the date of commencement of this Act until the policy statement or plan becomes operative.
 
@@ -19704,7 +19762,7 @@ Except as expressly provided in this Act, nothing in this Act shall affect the r
 
 #### 433 Collection of water management charges
 
-All charges fixed by special order made under section 24K of the Water and Soil Conservation Act 1967 in respect of the financial year ending with the 30th day of June 1992 may be collected as if that Act had not been repealed by this Act.
+All charges fixed by special order made under section 24K of the Water and Soil Conservation Act 1967 in respect of the financial year ending with 30 June 1992 may be collected as if that Act had not been repealed by this Act.
 
 <a id="DLM240686"></a>
 
@@ -19722,11 +19780,11 @@ All charges fixed by special order made under section 24K of the Water and Soil 
 
 (1) *\[Repealed\]*
 
-(2) Where any time limit is set in this Schedule, a local authority may extend it under [section 37](#DLM233046).
+(2) Where any time limit is set in this schedule, a local authority may extend it under [section 37](#DLM233046).
 
 (3) Where no time limit is set, [section 21](#DLM232530) (obligation to avoid unreasonable delay) applies.
 
-(4) Where, under this Schedule, a request for a plan change is to be heard and an application for a resource consent or a requirement for a designation or heritage order has been made in relation to the same proposal, [section 102](#DLM234350) (joint hearings) and [section 103](#DLM234352) (combined hearings) may apply.
+(4) Where, under this schedule, a request for a plan change is to be heard and an application for a resource consent or a requirement for a designation or heritage order has been made in relation to the same proposal, [section 102](#DLM234350) (joint hearings) and [section 103](#DLM234352) (combined hearings) may apply.
 
 <details><summary>Amendment history</summary>
 
@@ -19781,7 +19839,7 @@ All charges fixed by special order made under section 24K of the Water and Soil 
 - Schedule 1 clause 3(1)(d): amended, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Schedule 1 clause 3(1)(d): amended, on 17 January 2005, by [section 36(2)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320791) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Schedule 1 clause 3(1)(e): added, on 17 January 2005, by [section 36(2)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320791) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Schedule 1 clause 3(3)(b): amended, on 20 August 1998, by [section 27](../1994/105-resource-management-amendment-act-1994.md#DLM341428) of the Resource Management Amendment Act 1994 (1994 No 94).
+- Schedule 1 clause 3(3)(b): amended, on 20 August 1998, by [section 27](../1994/105-resource-management-amendment-act-1994.md#DLM341428) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Schedule 1 clause 3(4): added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -19887,7 +19945,7 @@ A local authority is not required to comply with [clause 3](#DLM240695) to the e
 
 (9) A requiring authority may withdraw a requirement for a designation in accordance with [section 168(4)](#DLM236221) and a heritage protection authority may withdraw a requirement for a heritage order in accordance with [section 189(4)](#DLM236720).
 
-(10) If a territorial authority receives notice from a requiring authority that a requirement has been withdrawn, the territorial authority must, as soon as reasonably practicable and without using the process in this Schedule, amend its proposed district plan accordingly.
+(10) If a territorial authority receives notice from a requiring authority that a requirement has been withdrawn, the territorial authority must, as soon as reasonably practicable and without using the process in this schedule, amend its proposed district plan accordingly.
 
 <details><summary>Amendment history</summary>
 
@@ -20273,15 +20331,16 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 (1) The Environment Court shall hold a public hearing into any provision or matter referred to it.
 
-(2) If the Environment Court, in a hearing into any provision of a proposed policy statement or plan (other than a proposed regional coastal plan), directs a local authority under [section 293(1)](#DLM238246), the local authority must comply with the Court's directions.
+(2) If the Environment Court, in a hearing into any provision of a proposed policy statement or plan (other than a proposed regional coastal plan), directs a local authority under [section 293(1)](#DLM238246), the local authority must comply with the court's directions.
 
-(3) Where the Environment Court hears an appeal against a provision of a proposed regional coastal plan, that appeal is an inquiry and the Environment Court—
+(3) Where the court hears an appeal against a provision of a proposed regional coastal plan, that appeal is an inquiry and the court—
 
 - (a) shall report its findings to the appellant, the local authority concerned, and the Minister of Conservation; and
-- (b) may include a direction given under [section 293(1)](#DLM238246) to the proposed regional council to make modifications to, deletions from, or additions to, the regional coastal plan.
+- (b) may include a direction given under [section 293(1)](#DLM238246) to the regional council to make modifications to, deletions from, or additions to, the proposed regional coastal plan.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 15 heading: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Schedule 1 clause 15(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Schedule 1 clause 15(2): substituted, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Schedule 1 clause 15(3): amended, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -20296,14 +20355,15 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 #### 16 Amendment of proposed policy statement or plan
 
-(1) A local authority must, without using the process in this Schedule, make an amendment to its proposed policy statement or plan that is required by [section 55(2)](#DLM233372) or by a direction of the Environment Court under [section 293](#DLM238246).
+(1) A local authority must, without using the process in this schedule, make an amendment to its proposed policy statement or plan that is required by [section 55(2)](#DLM233372) or by a direction of the Environment Court under [section 293](#DLM238246).
 
-(2) A local authority may make an amendment, without using the process in this Schedule, to its proposed policy statement or plan to alter any information, where such an alteration is of minor effect, or may correct any minor errors.
+(2) A local authority may make an amendment, without using the process in this schedule, to its proposed policy statement or plan to alter any information, where such an alteration is of minor effect, or may correct any minor errors.
 
 (3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 16: substituted, on 7 July 1993, by [section 215](../1993/65-resource-management-amendment-act-1993.md#DLM303748) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 16(1): substituted, on 1 October 2009, by [section 149(13)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 16(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 16(3): repealed, on 1 October 2009, by [section 149(14)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -20316,7 +20376,7 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 (1) A local authority may initiate variations (being alterations other than those under [clause 16](#DLM241278)) to a proposed policy statement or plan, or to a change, at any time before the approval of the policy statement or plan.
 
-(2) The provisions of this Schedule, with all necessary modifications, shall apply to every variation as if it were a change.
+(2) The provisions of this schedule, with all necessary modifications, shall apply to every variation as if it were a change.
 
 <details><summary>Amendment history</summary>
 
@@ -20336,7 +20396,7 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 16B: substituted, on 7 July 1993, by [section 215](../1993/65-resource-management-amendment-act-1993.md#DLM303748) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 16B: inserted, on 7 July 1993, by [section 215](../1993/65-resource-management-amendment-act-1993.md#DLM303748) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 16B(2): added, on 2 September 1996, by [section 27](../1996/160-resource-management-amendment-act-1996.md#DLM407486) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Schedule 1 clause 16B(3): added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
@@ -20381,10 +20441,10 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 18(1): amended, on 7 July 1993, by [section 217(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303750)of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 18(2): substituted, on 7 July 1993, by [section 217(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303750)of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 18(3): amended, on 7 July 1993, by [section 217(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303750)of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 18(4): added, on 7 July 1993, by [section 217(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303750)of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 18(1): amended, on 7 July 1993, by [section 217(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 18(2): substituted, on 7 July 1993, by [section 217(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 18(3): amended, on 7 July 1993, by [section 217(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 18(4): added, on 7 July 1993, by [section 217(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -20394,7 +20454,7 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 (1) Prior to his or her approval of a regional coastal plan, the Minister of Conservation may require the regional council to make any amendments to the plan specified by that Minister.
 
-(2) The Minister of Conservation may not require a regional council to make an amendment to a regional coastal plan that is in conflict or inconsistent with any direction of the Environment Court, unless the Minister made a submission on the provision concerned when the provision was referred to the Environment Court.
+(2) The Minister of Conservation may not require a regional council to make an amendment to a regional coastal plan that is in conflict or inconsistent with any direction of the Environment Court, unless the Minister made a submission on the provision concerned when the provision was referred to the court.
 
 (3) When the Minister of Conservation requires a regional council to make changes under subclause (1), the Minister shall give reasons.
 
@@ -20449,7 +20509,7 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 #### 20A Correction of operative policy statement or plan
 
-A local authority may amend, without using the process in this Schedule, an operative policy statement or plan to correct any minor errors.
+A local authority may amend, without using the process in this schedule, an operative policy statement or plan to correct any minor errors.
 
 <details><summary>Amendment history</summary>
 
@@ -20974,7 +21034,7 @@ Material incorporated by reference in a plan or proposed plan that expires or th
 
 #### 1 Preparation and change of regional coastal plans providing for aquaculture activities
 
-(1AA) This Schedule applies to the preparation of, and changes to, a regional coastal plan to the extent that the plan provides for aquaculture activities.
+(1AA) This schedule applies to the preparation of, and changes to, a regional coastal plan to the extent that the plan provides for aquaculture activities.
 
 (1) [Schedule 1](#DLM240686) applies, subject to this schedule, to the preparation of, and changes to, a regional coastal plan to the extent that the plan provides for aquaculture activities.
 
@@ -21009,7 +21069,7 @@ Material incorporated by reference in a plan or proposed plan that expires or th
 
 (2) To avoid doubt, subclause (1) does not prevent a proposed regional coastal plan or a proposed change to a regional coastal plan describing as an aquaculture management area an area to which a deemed coastal permit under the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737) relates.
 
-(3) Subclause (1) does not apply to a proposed regional coastal plan or a proposed change to a regional coastal plan if the proposed plan or proposed change has been notified under [clause 5](#DLM241213) or [clause 26](#DLM241530) of Schedule 1 before the commencement of the [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437).
+(3) Subclause (1) does not apply to a proposed regional coastal plan or a proposed change to a regional coastal plan if the proposed plan or proposed change has been notified under [clause 5](#DLM241213) or [26](#DLM241530) of Schedule 1 before the commencement of the [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437).
 
 (4) If a proposed regional coastal plan or a proposed change to a regional coastal plan describes an area as an aquaculture management area in breach of subclause (1), then (to avoid doubt)—
 
@@ -21026,10 +21086,10 @@ Material incorporated by reference in a plan or proposed plan that expires or th
 
 #### 2 Assessment of undue adverse effects on fishing
 
-(1) The regional council must not notify a proposed regional coastal plan or a proposed change to a regional coastal plan under [clause 5](#DLM241213) or [clause 26](#DLM241530) of Schedule 1 until—
+(1) The regional council must not notify a proposed regional coastal plan or a proposed change to a regional coastal plan under [clause 5](#DLM241213) or [26](#DLM241530) of Schedule 1 until—
 
 - (a) the chief executive of the Ministry of Fisheries has made an aquaculture decision under [section 186E](../1996/88-fisheries-act-1996.md#DLM397995) of the Fisheries Act 1996 in relation to any area described in the plan as an aquaculture management area; and
-- (b) the regional council has complied with [clause 3](#DLM241578) of this Schedule.
+- (b) the regional council has complied with [clause 3](#DLM241578) of this schedule.
 
 (2) However, subclause (1) does not apply in relation to an area that is—
 
@@ -21257,6 +21317,12 @@ The quality of the water shall not be altered in those characteristics which hav
 
 [s 88](#DLM233858), [Schedule 1](#DLM240686)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+
+</details>
+
 <a id="DLM242009"></a>
 
 #### 1 Matters that should be included in an assessment of effects on the environment
@@ -21277,7 +21343,6 @@ Subject to the provisions of any policy statement or plan, an assessment of effe
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 heading: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 4 clause 1: amended, on 1 August 2003, by [section 94(a)](../2003/23-resource-management-amendment-act-2003.md#DLM196394) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Schedule 4 clause 1(c): repealed, on 7 July 1993, by [section 225](../1993/65-resource-management-amendment-act-1993.md#DLM303758) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 4 clause 1(h): substituted, on 10 August 2005, by [section 129(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -21346,7 +21411,7 @@ Subject to the provisions of any policy statement or plan, any person preparing 
 
 #### Atomic Energy Amendment Act 1957 (1957 No 12) (RS Vol 1, p 199)
 
-Sections 3(1), 4, 7(2), 9, 13.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM1875803"></a>
 
@@ -21354,7 +21419,7 @@ Sections 3(1), 4, 7(2), 9, 13.
 
 <a id="DLM1875804"></a>
 
-#### Clean Air Amendment Act 1982 (1982 No 31)(RS Vol 24, p 192)
+#### Clean Air Amendment Act 1982 (1982 No 31) (RS Vol 24, p 192)
 
 <a id="DLM1875805"></a>
 
@@ -21398,31 +21463,31 @@ Sections 3(1), 4, 7(2), 9, 13.
 
 <a id="DLM1876607"></a>
 
-#### Hawke's Bay Rivers Act 1919 (1919 No 22(L))
+#### Hawke's Bay Rivers Act 1919 (1919 No 22 (L))
 
 <a id="DLM1876608"></a>
 
-#### Hawke's Bay Rivers Amendment Act 1920 (1920 No 3(L))
+#### Hawke's Bay Rivers Amendment Act 1920 (1920 No 3 (L))
 
 <a id="DLM1876609"></a>
 
-#### Hawke's Bay Rivers Amendment Act 1930 (1930 No 16(L))
+#### Hawke's Bay Rivers Amendment Act 1930 (1930 No 16 (L))
 
 <a id="DLM1876610"></a>
 
-#### Hawke's Bay Rivers Amendment Act 1932–33 (1932–33 No 9(L))
+#### Hawke's Bay Rivers Amendment Act 1932–33 (1932–33 No 9 (L))
 
 <a id="DLM1876611"></a>
 
-#### Hawke's Bay Rivers Amendment Act 1933 (1933 No 15(L))
+#### Hawke's Bay Rivers Amendment Act 1933 (1933 No 15 (L))
 
 <a id="DLM1876612"></a>
 
-#### Hawke's Bay Rivers Amendment Act 1934–35 (1934–35 No 3(L))
+#### Hawke's Bay Rivers Amendment Act 1934–35 (1934–35 No 3 (L))
 
 <a id="DLM1876613"></a>
 
-#### Hawke's Bay Rivers Amendment Act 1936 (1936 No 9(L))
+#### Hawke's Bay Rivers Amendment Act 1936 (1936 No 9 (L))
 
 <a id="DLM1876614"></a>
 
@@ -21434,7 +21499,7 @@ Sections 3(1), 4, 7(2), 9, 13.
 
 <a id="DLM1876616"></a>
 
-#### Kumara Sludge Channel Act 1889 (1889 No 19(L))
+#### Kumara Sludge Channel Act 1889 (1889 No 19 (L))
 
 <a id="DLM1876617"></a>
 
@@ -21468,13 +21533,13 @@ Sections 3(1), 4, 7(2), 9, 13.
 
 #### Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915 (1915 No 68) (RS Vol 11, p 551)
 
-[Section 110](../1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md#DLM188481).
+*Amendment(s) incorporated in the [Act(s)](../1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md#DLM188481)*.
 
 <a id="DLM1876625"></a>
 
 #### Reserves and Other Lands Disposal and Public Bodies Empowering Act 1917 (1917 No 26) (RS Vol 11, p 552)
 
-[Section 2](../1917/26-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1917.md#DLM189413).
+*Amendment(s) incorporated in the [Act(s)](../1917/26-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1917.md#DLM189413)*.
 
 <a id="DLM1876626"></a>
 
@@ -21484,7 +21549,7 @@ Sections 3(1), 4, 7(2), 9, 13.
 
 #### Statutes Amendment Act 1945 (1945 No 40) (RS Vol 11, p 554)
 
-[Section 89](../1945/40-statutes-amendment-act-1945.md#DLM239207).
+*Amendment(s) incorporated in the [Act(s)](../1945/40-statutes-amendment-act-1945.md#DLM239207)*.
 
 <a id="DLM1876628"></a>
 
@@ -21512,7 +21577,7 @@ Sections 3(1), 4, 7(2), 9, 13.
 
 <a id="DLM1876634"></a>
 
-#### Waihou and Ohinemuri Rivers Improvement Act 1910 (1910 No 37(L)) (Reprinted 1931, Vol 4, p 582)
+#### Waihou and Ohinemuri Rivers Improvement Act 1910 (1910 No 37 (L)) (Reprinted 1931, Vol 4, p 582)
 
 <a id="DLM1876635"></a>
 
@@ -21520,7 +21585,7 @@ Sections 3(1), 4, 7(2), 9, 13.
 
 <a id="DLM1876636"></a>
 
-#### Waitohi River Bed Act 1889 (1889 No 15(L))
+#### Waitohi River Bed Act 1889 (1889 No 15 (L))
 
 <a id="DLM1876637"></a>
 
@@ -21584,7 +21649,7 @@ Sections 3(1), 4, 7(2), 9, 13.
 
 <a id="DLM1876652"></a>
 
-#### Woodville Borough Drainage Empowering Act 1910 (1910 No 28(L))
+#### Woodville Borough Drainage Empowering Act 1910 (1910 No 28 (L))
 
 <a id="DLM242022"></a>
 
@@ -21680,541 +21745,327 @@ Sections 3(1), 4, 7(2), 9, 13.
 
 <a id="DLM1879283"></a>
 
-#### Airport Authorities Act 1966 (1966 No 51) (RS Vol 17, p1)
+#### Airport Authorities Act 1966 (1966 No 51) (RS Vol 17, p 1)
 
-By repealing paragraph (a) of section 3D (as inserted by section 4 of the Airport Authorities Amendment 1986).
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1879284"></a>
 
 #### Atomic Energy Act 1945 (1945 No 41) (RS Vol 1, p 189)
 
-By repealing [sections 4A](../1945/41-atomic-energy-act-1945.md#DLM239248) and [4B](../1945/41-atomic-energy-act-1945.md#DLM239252).
-
-By inserting in [section 5(1)](../1945/41-atomic-energy-act-1945.md#DLM239257), after the word “impose”, the words “for the purpose of public health and safety”.
-
-By repealing [sections 5A](../1945/41-atomic-energy-act-1945.md#DLM239261), [8](../1945/41-atomic-energy-act-1945.md#DLM239272), [9](../1945/41-atomic-energy-act-1945.md#DLM239275), [10](../1945/41-atomic-energy-act-1945.md#DLM239277), and [11](../1945/41-atomic-energy-act-1945.md#DLM239280).
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1879285"></a>
 
 #### Conservation Act 1987 (1987 No 65)
 
-*Amendments incorporated in the principal Act, reprinted as at 30 June 2005.*
+*Amendment(s) incorporated in the [Act(s)](../1987/65-conservation-act-1987.md#DLM103609).*
 
 <a id="DLM1879286"></a>
 
 #### Conservation Law Reform Act 1990 (1990 No 31)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 October 1996 (RS Vol 36, p 219).*
+*Amendment(s) incorporated in the [Act(s)](../1990/31-conservation-law-reform-act-1990.md#DLM207911).*
 
 <a id="DLM1879287"></a>
 
 #### Environment Act 1986 (1986 No 127)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 October 1996 (RS Vol 36, p 223).*
+*Amendment(s) incorporated in the [Act(s)](../1986/127-environment-act-1986.md#DLM98974).*
 
 <a id="DLM1879288"></a>
 
 #### Fire Service Act 1975 (1975 No 42)
 
-By omitting from subsection (7) of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) (as substituted by section 3 of the Fire Service Amendment Act 1978 and amended by [section 247(4)](../1981/35-public-works-act-1981.md#DLM48602) of the Public Works Act 1981) the words “and the Town and Country Planning Act 1977”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md).*
 
 <a id="DLM1879289"></a>
 
 #### Fisheries Act 1983 (1983 No 14)
 
-*Items repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1879290"></a>
 
 #### Forest and Rural Fires Act 1977 (1977 No 52) (RS Vol 23, p 407)
 
-By repealing subsection (3) of [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), and substituting the following subsection:
-
-> (3) Every fire control measure carried out in respect of any land, structure, or vegetation shall have regard to any relevant national or regional policy statements, regional or district plans, or regulations made under the Resource Management Act 1991
-
-.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md).*
 
 <a id="DLM1879291"></a>
 
 #### Forestry Encouragement Act 1962 (1962 No 20) (RS Vol 17, p 213)
 
-By omitting from the definition of **lease** in [section 2](../1962/20-farm-forestry-act-1962.md#DLM339615) the words “a mining privilege within the meaning of the Mining Act 1971, and a coal mining lease or coal mining right under the Coal Mines Act 1979.”, and substituting the words “including a permit within the meaning of Part 1 of the Crown Minerals Act 1991”.
+*Amendment(s) incorporated in the [Act(s)](../1962/20-farm-forestry-act-1962.md#DLM339607).*
 
 <a id="DLM1879292"></a>
 
 #### Gas Act 1982 (1982 No 27)
 
-*Items repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1879293"></a>
 
 #### Geothermal Energy Act 1953 (1953 No 102)
 
-*Items repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1879294"></a>
 
 #### Harbours Act 1950 (1950 No 34)
 
-Repealed.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1879295"></a>
 
 #### Historic Places Act 1980 (1980 No 16)
 
-*Item repealed*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1879296"></a>
 
 #### Housing Act 1955 (1955 No 51) (RS Vol 7, p 297)
 
-By inserting the following section after [section 3](../1955/51-housing-act-1955.md#DLM291076):
-
-> #### 3A Relationship to Resource Management Act 1991
->
-> Nothing in this Part shall derogate from any of the provisions of the Resource Management Act 1991.
-
-By repealing [section 10](../1955/51-housing-act-1955.md#DLM291085).
-
-By omitting from [section 11(2)](../1955/51-housing-act-1955.md#DLM291088) the words “Subject to the Town and Country Planning Act 1977”, and substituting the words “Subject to the Resource Management Act 1991”.
-
-By repealing [section 12](../1955/51-housing-act-1955.md#DLM291092).
+*Amendment(s) incorporated in the [Act(s)](../1955/51-housing-act-1955.md#DLM291039).*
 
 <a id="DLM1879298"></a>
 
 #### Income Tax Act 1976 (1976 No 65)
 
-*Item repealed.*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md).*
 
 <a id="DLM1879299"></a>
 
 #### Irrigation Schemes Act 1990 (1990 No 52)
 
-By inserting in [section 6(2)](../1990/52-irrigation-schemes-act-1990.md#DLM211830), before the words “Any such mining privilege”, the words “Except as otherwise provided in section 413(3) of the Resource Management Act 1991,”.
-
-By inserting in [section 7(3)](../1990/52-irrigation-schemes-act-1990.md#DLM211832), before the words “A right”, the words “Except as otherwise provided in section 386(2) or section 386(3) of the Resource Management Act 1991,”.
-
-By repealing [section 12](../1990/52-irrigation-schemes-act-1990.md#DLM211842), and substituting the following section:
-
-> #### 12 Section 11 and Part 10 of the Resource Management Act 1991 and Part 21 of the Local Government Act 1974 not to apply
->
-> Section 11 and Part 10 of the Resource Management Act 1991 and Part 21 of the Local Government Act 1974 shall not apply to or in respect of the transfer of any land or interest in land pursuant to this Part nor to any subdivision required in respect of any such transfer.
-
-By repealing [section 13](../1990/52-irrigation-schemes-act-1990.md#DLM211844), and substituting the following section:
-
-> #### 13 Activity permitted as of right
->
-> For the purposes of section 375(1)(a)(iii) of the Resource Management Act 1991 and for the avoidance of doubt, where any irrigation scheme is sold or otherwise disposed of under this Part, any use for irrigation purposes of the land upon which the irrigation scheme is situated shall be deemed to be a permitted activity within the meaning of that Act, and section 375 of that Act shall apply accordingly.
-
-By inserting in [section 15(1)](../1990/52-irrigation-schemes-act-1990.md#DLM211848), after the words “applied thereto”, the words “and section 386 of the Resource Management Act 1991 shall apply accordingly”.
+*Amendment(s) incorporated in the [Act(s)](../1990/52-irrigation-schemes-act-1990.md#DLM211805).*
 
 <a id="DLM1879402"></a>
 
 #### Lake Wanaka Preservation Act 1973 (1973 No 107) (RS Vol 24, p 363)
 
-By omitting from [section 6](../1973/107-lake-wanaka-preservation-act-1973.md#DLM411154) the words “Water and Soil Conservation Act 1967”, and substituting the words “Resource Management Act 1991”.
-
-By omitting from [section 8](../1973/107-lake-wanaka-preservation-act-1973.md#DLM411158) the words “Water and Soil Conservation Act 1967”, and substituting the words “Resource Management Act 1991”.
-
-By repealing [section 11](../1973/107-lake-wanaka-preservation-act-1973.md#DLM411168) (as substituted by section 3 of the Lake Wanaka Preservation Amendment Act (No 2) 1988), and substituting the following section:
-
-> #### 11 Harbour works on lake restricted
->
-> No regional council shall grant a resource consent under the Resource Management Act 1991 authorising any activity in relation to the lake that is referred to in section 13 or section 14 of that Act without first—
->
-> - (a) seeking the advice of the Guardians of Lake Wanaka on the proposed activity concerned, and considering all advice received from them within a reasonable time of its being sought; and
-> - (b) having regard to the purposes of this Act.
+*Amendment(s) incorporated in the [Act(s)](../1973/107-lake-wanaka-preservation-act-1973.md#DLM411130).*
 
 <a id="DLM1879403"></a>
 
 #### Land Act 1948 (1948 No 64)
 
-*Amendments incorporated in the principal Act, reprinted as at 7 April 2006.*
+*Amendment(s) incorporated in the [Act(s)](../1948/64-land-act-1948.md#DLM250585).*
 
 <a id="DLM1882501"></a>
 
 #### Land Drainage Act 1908 (1908 No 96)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 April 1999 (RS Vol 39, p 1).*
+*Amendment(s) incorporated in the [Act(s)](../1908/96-land-drainage-act-1908.md#DLM160976).*
 
 <a id="DLM1882502"></a>
 
 #### Land Settlement Promotion and Land Acquisition Act 1952 (1952 No 34)
 
-*Item repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1882503"></a>
 
 #### Land Transfer Act 1952 (1952 No 52) (RS Vol 22, p 531)
 
-*Items repealed.*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).*
 
 <a id="DLM1882504"></a>
 
 #### Legal Aid Act 1969 (1969 No 47)
 
-*Item repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1882505"></a>
 
 #### Local Authorities Loans Act 1956 (1956 No 63)
 
-*Repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1882506"></a>
 
 #### Local Government Act 1974 (1974 No 66)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 August 2006.*
+*Amendment(s) incorporated in the [Act(s)](../1974/66-local-government-act-1974.md#DLM415531).*
 
 <a id="DLM1882507"></a>
 
 #### Local Government Amendment Act 1978 (1978 No 43)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 August 2006.*
+*Amendment(s) incorporated in the [Act(s)](../1978/43-local-government-amendment-act-1978.md#DLM21245).*
 
 <a id="DLM1882508"></a>
 
 #### Local Government Official Information and Meetings Act 1987 (1987 No 174)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 April 1996 (RS Vol 35, p 347).*
+*Amendment(s) incorporated in the [Act(s)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241).*
 
 <a id="DLM1882509"></a>
 
 #### Maori Affairs Act 1953 (1953 No 94)
 
-*Item repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1882510"></a>
 
 #### Marine Farming Act 1971 (1971 No 29)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 December 1996 (RS Vol 36, p 451).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1882511"></a>
 
 #### Marine Pollution Act 1974 (1974 No 14)
 
-*Item repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1882512"></a>
 
 #### Ministry of Energy (Abolition) Act 1989 (1989 No 140)
 
-By repealing [section 30](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM195045), and substituting the following section:
-
-> #### 30 Payment into Departmental Bank Account
->
-> All money received by the Secretary under this Part shall be paid into the Departmental Bank Account of the responsible department of State.
-
-By omitting so much of [Schedule 1](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM195059) as relates to [sections 4](../1945/41-atomic-energy-act-1945.md#DLM239243), [4A](../1945/41-atomic-energy-act-1945.md#DLM239248), and [4B](../1945/41-atomic-energy-act-1945.md#DLM239252) of the Atomic Energy Act 1945.
-
-By omitting so much of [Schedule 1](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM195059) as relates to section 8 of the Geothermal Energy Act 1953.
-
-By omitting so much of [Schedule 1](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM195059) as relates to the Iron and Steel Industry Act 1959.
+*Amendment(s) incorporated in the [Act(s)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753).*
 
 <a id="DLM1882514"></a>
 
 #### National Development Act Repeal Act 1986 (1986 No 122)
 
-By repealing [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/122-national-development-act-repeal-act-1986.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/122-national-development-act-repeal-act-1986.md).*
 
 <a id="DLM1882515"></a>
 
 #### National Parks Act 1980 (1980 No 66)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 December 1996 (RS Vol 36, p 517).*
+*Amendment(s) incorporated in the [Act(s)](../1980/66-national-parks-act-1980.md#DLM36962).*
 
 <a id="DLM1882516"></a>
 
 #### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
-By inserting after [section 3](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57602) the following section:
-
-> #### 3A Relationship to Resource Management Act 1991
->
-> The Corporation shall not be an instrument of the Executive Government of New Zealand for the purposes of the Resource Management Act 1991.
-
-By adding to [section 31](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57656) the following subsection:
-
-> (9) Nothing in this section shall derogate from the provisions of Part 3 of the Resource Management Act 1991.
+*Amendment(s) incorporated in the [Act(s)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005).*
 
 <a id="DLM1882518"></a>
 
 #### New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105)
 
-By inserting, after [section 12(2)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222683), the following subsection:
-
-> (3) Section 11(1) of the Resource Management Act 1991 does not apply in respect of the granting of a lease to a railway operator under subsection (1) unless the land in respect of which the lease is granted is used, or is intended to be used, solely or principally for car parking, or for administration or residential purposes, or for any purpose that is not connected with the operation of a railway.
+*Amendment(s) incorporated in the [Act(s)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222630).*
 
 <a id="DLM1882519"></a>
 
 #### Official Information Act 1982 (1982 No 156)
 
-*Item repealed.*
+*Amendment(s) incorporated in the [Act(s)](../1982/156-official-information-act-1982.md#DLM64784).*
 
 <a id="DLM1882520"></a>
 
 #### Ombudsmen Act 1975 (1975 No 9)
 
-*Item repealed.*
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM430983).*
 
 <a id="DLM1882521"></a>
 
 #### Property Law Act 1952 (1952 No 51)
 
-*Amendments incorporated in the principal Act, reprinted as at 20 April 2006.*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md).*
 
 <a id="DLM1882522"></a>
 
 #### Public Bodies Leases Act 1969 (1969 No 141) (RS Vol 18, p 621)
 
-By repealing [section 21](../1969/141-public-bodies-leases-act-1969.md#DLM395402).
+*Amendment(s) incorporated in the [Act(s)](../1969/141-public-bodies-leases-act-1969.md#DLM394841).*
 
 <a id="DLM1882523"></a>
 
 #### Public Finance Act 1989 (1989 No 44)
 
-*Amendments incorporated in the principal Act, reprinted as at 16 September 2005.*
+*Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM160808).*
 
 <a id="DLM1882524"></a>
 
 #### Public Works Act 1981 (1981 No 35)
 
-By omitting from the definition of **Environment Court** in [section 2](../1981/35-public-works-act-1981.md#DLM45433) the words “under the Town and Country Planning Act 1977”, and substituting the words “under the Resource Management Act 1991”.
-
-By omitting from [section 24(14)](../1981/35-public-works-act-1981.md#DLM45797) (as substituted by section 38(1) of the Town and Country Planning Amendment Act 1983) the words “Subject to sections 162 and 162H of the Town and Country Planning Act 1977”, and substituting the words “Subject to sections 299 and 308 of the Resource Management Act 1991”.
-
-By omitting from [section 25](../1981/35-public-works-act-1981.md#DLM46009) (as amended by section 38(2) of the Town and Country Planning Amendment Act 1983) the words “Notwithstanding anything in section 134 of the Town and Country Planning Act 1977”.
-
-By repealing subsection (8) of [section 27](../1981/35-public-works-act-1981.md#DLM46021), and substituting the following subsection:
-
-> (8) Nothing in this section shall derogate from the provisions of Part 3 of the Resource Management Act 1991.
-
-By repealing [sections 36](../1981/35-public-works-act-1981.md#DLM46041) (as amended by section 10(1) and (2) of the Public Works Amendment Act 1988), [37](../1981/35-public-works-act-1981.md#DLM46045), [38](../1981/35-public-works-act-1981.md#DLM46047), and [39](../1981/35-public-works-act-1981.md#DLM46049), and substituting the following section:
-
-> #### 36A Transitional procedures for defining middle line
->
-> Where a notice has been issued in the *Gazette* defining the middle line of a road or railway line under sections 36 to 39, that notice shall continue to have effect until its expiry or until the fifth anniversary of the date of commencement of the Resource Management Act 1991, whichever date first occurs, as if sections 36 to 39 had not been repealed.
-
-By repealing subsection (3) of [section 46](../1981/35-public-works-act-1981.md#DLM46099), and substituting the following subsection:
-
-> (3) Nothing in this section shall derogate from the provisions of the Resource Management Act 1991.
-
-By repealing paragraphs (a) and (b) of the definition of the term **notified** in [section 59](../1981/35-public-works-act-1981.md#DLM46331) (as amended by section 2(7) of the Public Works Amendment Act (No 2) 1987 and section 17(2) of the Public Works Amendment Act 1988), and substituting the following paragraphs:
-
-> - (a) made the subject of a requirement by a Minister of the Crown, a local authority, or a network utility operator under section 168 of the Resource Management Act 1991, or by a heritage protection authority under section 189 of that Act, or by any such body or person under clause 4 of Part 1 of Schedule 1 of that Act or under the corresponding provisions of any former enactment; or
-> - (b) designated for a public work or a project or work, or made the subject of a heritage order, included in an operative or proposed district plan under the Resource Management Act 1991; or
-
-.
-
-By repealing subsection (1) of [section 71](../1981/35-public-works-act-1981.md#DLM46379), and substituting the following subsection:
-
-> (1) For the purposes of this section, the term **relevant date** means—
->
-> - (a) the date on which notification was given under section 18(1)(a); or
-> - (b) the date on which a requirement was notified under section 167 of the Resource Management Act 1991,—
->
-> as the case may be.
-
-By omitting subsection (9) of [section 71](../1981/35-public-works-act-1981.md#DLM46379), and substituting the following subsection:
-
-> (9) Every such appeal shall be made and determined by the Environment Court in the manner prescribed by the Resource Management Act 1991 and any regulations made under that Act.
-
-By inserting in [section 111A(1)](../1981/35-public-works-act-1981.md#DLM47300) (as inserted by section 2 of the Public Works Amendment Act (No 3) 1987), after paragraph (b), the following paragraph:
-
-> - (ba) a network utility operator within the meaning of section 166 of the Resource Management Act 1991 which has approval as a requiring authority under section 167 of that Act; or
-
-.
-
-By inserting in [section 111A(2)](../1981/35-public-works-act-1981.md#DLM47300) (as inserted by section (2) of the Public Works Amendment Act (No 3) 1987), after the words “application for any right,”, the word “designation,”.
-
-By repealing [section 118](../1981/35-public-works-act-1981.md#DLM47327) and substituting the following section:
-
-> #### 118 Application of other Acts to stopped roads
->
-> (1) Notwithstanding section 117, where any road or any portion of a road along the mark of mean high water springs of the sea, or along the bank of any river, or the margin of any lake (as the case may be) is stopped under section 116—
->
-> - (a) section 345(3) of the Local Government Act 1974 (relating to esplanade reserves) shall apply to the land comprising the road or portion of the road so stopped if that land was formerly a road vested in a local authority (including a state highway vested in a local authority):
-> - (b) Part 4A of the Conservation Act 1987 (relating to marginal strips) shall apply to the land comprising the road or portion of the road so stopped if that land was formerly a Government road or a state highway or other road vested in the Crown.
->
-> (2) For the purpose of subsection (1), **lake** and **river** have the same meaning as in section 2(1) of the Resource Management Act 1991.
-
-By omitting from paragraphs (e), (f), and (g) of [section 166](../1981/35-public-works-act-1981.md#DLM47751) the words “Subject to compliance with the Water and Soil Conservation Act 1967”, where they appear, and substituting the words “Subject to compliance with the Resource Management Act 1991”.
-
-By repealing [section 185A](../1981/35-public-works-act-1981.md#DLM47796) (as inserted by section 47 of the Public Works Amendment Act 1988).
-
-By repealing [section 186](../1981/35-public-works-act-1981.md#DLM47798).
-
-By repealing [section 187](../1981/35-public-works-act-1981.md#DLM48100) (as amended by section 9 of the Airport Authorities Amendment Act 1986, section 2(7) of the Public Works Amendment Act (No 2) 1987, and section 48 of the Public Works Amendment Act 1988).
-
-By repealing [section 187A](../1981/35-public-works-act-1981.md#DLM48102) (as inserted by section 11(1) of the State-Owned Enterprises Amendment Act 1987.
-
-By repealing [sections 188](../1981/35-public-works-act-1981.md#DLM48104) and [189](../1981/35-public-works-act-1981.md#DLM48106) (both amended by section 9 of the Airport Authorities Amendment Act 1986 and section 49 of the Public Works Amendment Act 1988).
-
-By omitting from subsection (3) of [section 190](../1981/35-public-works-act-1981.md#DLM48113) the words “The Water and Soil Conservation Act 1967”, and substituting the words “The Resource Management Act 1991”.
-
-By repealing subsection (9) of [section 191](../1981/35-public-works-act-1981.md#DLM48120) and substituting the subsection:
-
-> (9) Nothing in this section shall derogate from the provisions of the Resource Management Act 1991.
-
-By omitting from subsection (1) of [section 218](../1981/35-public-works-act-1981.md#DLM48312) (as amended by section 66 of the Public Works Amendment Act 1988), the words “the Water and Soil Conservation Act 1967”, and substituting the words “the Resource Management Act 1991”.
-
-By inserting in [section 224(20)](../1981/35-public-works-act-1981.md#DLM48325), after the words “any party to the agreement”, the words “which is a requiring authority within the meaning of the Resource Management Act 1991”.
-
-By omitting from [section 224(20)](../1981/35-public-works-act-1981.md#DLM48325) the words “Part 6 of the Town and Country Planning Act 1977”, and substituting the words “Part 8 of the Resource Management Act 1991”.
-
-By repealing [section 235](../1981/35-public-works-act-1981.md#DLM48370).
+*Amendment(s) incorporated in the [Act(s)](../1981/35-public-works-act-1981.md#DLM45426).*
 
 <a id="DLM1882532"></a>
 
 #### Rating Powers Act 1988 (1988 No 97)
 
-*Item repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1882533"></a>
 
 #### Reserves Act 1977 (1977 No 66)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 February 1977 (RS Vol 36, p 603).*
+*Amendment(s) incorporated in the [Act(s)](../1977/66-reserves-act-1977.md#DLM444304).*
 
 <a id="DLM1882534"></a>
 
 #### Reserves and Other Lands Disposal Act 1940 (1940 No 13)
 
-By repealing [sections 18](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228863) and 28
+*Amendment(s) incorporated in the [Act(s)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228823).*
 
 <a id="DLM1882535"></a>
 
 #### River Boards Act 1908 (1908 No 165) (RS Vol 10, p 765)
 
-By inserting the following proviso after paragraphs (d) and (f) of [section 76](../1908/165-river-boards-act-1908.md#DLM173599):
-
-> provided that any such power shall be exercised subject to the Resource Management Act 1991.
-
-By repealing subsection (1) of [section 86](../1908/165-river-boards-act-1908.md#DLM173721), and substituting the following subsection:
-
-> Nothing in this Act shall authorise any River Board to commence or construct any river works or place any pile or other structure in, on, over, through, or across tidal lands or tidal waters without complying with the Resource Management Act 1991.
+*Amendment(s) incorporated in the [Act(s)](../1908/165-river-boards-act-1908.md#DLM172771).*
 
 <a id="DLM1882536"></a>
 
 #### Soil Conservation and Rivers Control Act 1941 (1941 No 12)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 April 1997 (RS Vol 36, p 783).*
+*Amendment(s) incorporated in the [Act(s)](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364).*
 
 <a id="DLM1882537"></a>
 
 #### Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48)
 
-*Amendments incorporated in the principal Act, reprinted as at 1 April 1997 (RS Vol 36, p 783).*
+*Amendment(s) incorporated in the [Act(s)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323058).*
 
 <a id="DLM1882538"></a>
 
 #### Stamp and Cheque Duties Act 1971 (1971 No 51)
 
-By omitting such of [Schedule 3](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401057) as relates to the Mining Act 1971.
+*Amendment(s) incorporated in the [Act(s)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728).*
 
 <a id="DLM1882539"></a>
 
 #### State-Owned Enterprises Act 1986 (1986 No 124)
 
-*Amendments incorporated in the principal Act, reprinted as at 20 November 2006.*
+*Amendment(s) incorporated in the [Act(s)](../1986/124-state-owned-enterprises-act-1986.md#DLM97376).*
 
 <a id="DLM1882540"></a>
 
 #### Synthetic Fuels Plant (Effluent Disposal) Empowering Act 1983 (1983 No 38)
 
-By omitting from [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/38-synthetic-fuels-plant-effluent-disposal-empowering-act-1983.md) the words “Water and Soil Conservation Act 1967”, and substituting the words “Resource Management Act 1991”.
-
-By repealing [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/38-synthetic-fuels-plant-effluent-disposal-empowering-act-1983.md) (as substituted by section 4 of the National Development Act Repeal Act 1986), and substituting the following section:
-
-> #### 5 Application of Resource Management Act 1991
->
-> Subject to the provisions of this Act, the right granted by section 3(1) shall have the same force and effect as if it had been granted pursuant to the Resource Management Act 1991; and the provisions of that Act (other than sections 128, 129, 130, 131, and 132), so far as is practicable and with all necessary modifications, shall apply accordingly in respect of that right and of the terms, conditions, restrictions, and prohibitions set out in the Schedule.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/38-synthetic-fuels-plant-effluent-disposal-empowering-act-1983.md).*
 
 <a id="DLM1882542"></a>
 
 #### Tasman Pulp and Paper Company Enabling Act 1954 (1954 No 83)
 
-*Repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1882543"></a>
 
 #### Transit New Zealand Act 1989 (1989 No 75)
 
-By omitting from the definition of **Environment Court** in section 43 the words “Town and Country Planning Act 1977”, and substituting the words “Resource Management Act 1991.”
-
-By repealing section 45.
-
-By omitting from section 48(8) the words “Water and Soil Conservation Act 1967”, and substituting the words “Resource Management Act 1991”.
-
-By omitting from section 61(10) the words “Water and Soil Conservation Act 1967”, and substituting the words “Resource Management Act 1991”.
-
-By repealing section 72.
-
-By omitting from paragraphs (b) and (d) of section 73 the words “middle line”, and substituting the word “route”.
-
-By omitting from paragraphs (e) and (f) of section 73 the words “Water and Soil Conservation Act 1967”, and substituting the words “Resource Management Act 1991”.
+*Amendment(s) incorporated in the [Act(s)](../1989/75-transit-new-zealand-act-1989.md#DLM173368).*
 
 <a id="DLM1882545"></a>
 
 #### Unit Titles Act 1972 (1972 No 15)
 
-*Amendments incorporated in the principal Act, reprinted as at 18 November 2005.*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md).*
 
 <a id="DLM1882546"></a>
 
 #### Valuation of Land Act 1951 (1951 No 19)
 
-*Item repealed.*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1879404"></a>
 
-#### Whakatane Paper Bills, Limited, Water-Supply Empowering Act 1936 (1936 No 7 (P))
+#### Whakatane Paper Mills, Limited, Water-Supply Empowering Act 1936 (1936 No 7 (P))
 
-By repealing [sections 4](../../private/1936/7-whakatane-paper-mills-limited-water-supply-empowering-act-1936.md#DLM97208)and [5](../../private/1936/7-whakatane-paper-mills-limited-water-supply-empowering-act-1936.md#DLM97210).
-
-By repealing [section 19](../../private/1936/7-whakatane-paper-mills-limited-water-supply-empowering-act-1936.md#DLM97231).
-
-By inserting, after [section 24](../../private/1936/7-whakatane-paper-mills-limited-water-supply-empowering-act-1936.md#DLM97240), the following section:
-
-> #### 24A Exercise of ancillary rights following repeal of sections 4 and 5
->
-> Every right, power or privilege conferred by sections 7, 9, or 10 shall continue to be exercisable by the Company in connection with the exercise of the water permits that are, by virtue of section 386 of the Resource Management Act 1991, deemed to replace the rights in relation to the river conferred by sections 4 and 5,—
->
-> - (a) in the same manner, and to the same extent, as those rights, powers, and privileges were exercisable before the repeal of sections 4 and 5; and
-> - (b) subject to the requirement that the Company shall, in exercising those rights, powers, and privileges, comply in all respect with the Resource Management Act 1991.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 8 Part 1 **Airport Authorities Act 1966**: item repealed, on 23 July 1993, by section 2(2)(b) of the Airport Authorities Amendment Act 1993 (1993 No 72).
-- Schedule 8 Part 1 **Conservation Act 1987**: item repealed, on 1 July 1996, by [section 15(2)(b)](../1996/1-conservation-amendment-act-1996.md#DLM373303) of the Conservation Amendment Act 1996 (1996 No 1).
-- Schedule 8 Part 1 **Fisheries Act 1983**: items repealed, on 1 October 1995, by [section 9(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
-- Schedule 8 Part 1 **Harbours Act 1950**: item repealed, on 20 August 1993, by section 20(1) of the Maritime Transport Act 1993 (1993 No 89).
-- Schedule 8 Part 1 **Harbours Act 1950**: item amended, on 7 July 1993, by [section 226(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303759) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 8 Part 1 **Harbours Act 1950**: item amended, on 7 July 1993, by [section 226(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303759) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 8 Part 1 **Income Tax Act 1976**: item repealed, on 1 April 1995, by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).
-- Schedule 8 Part 1 **Land Transfer Act 1952**: item repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092)of the Local Government Act 2002 (2002 No 84).
-- Schedule 8 Part 1 **Local Government Act 1974**: items repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
-- Schedule 8 Part 1 **Local Government Act 1974**: item inserted, on 17 December 1997, by [section 76(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421791) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Schedule 8 Part 1 **Local Government Act 1974**: item amended, on 7 July 1993, by [section 226(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303759) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 8 Part 1 **Local Government Act 1974**: item amended, on 7 July 1993, by [section 226(5)](../1993/65-resource-management-amendment-act-1993.md#DLM303759) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 8 Part 1 **Local Government Act 1974**: item amended, on 7 July 1993, by [section 226(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303759) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 8 Part 1 **Local Government Act 1974**: item amended, on 7 July 1993, by [section 226(7)](../1993/65-resource-management-amendment-act-1993.md#DLM303759) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 8 Part 1 **Local Government Act 1974**: item amended, on 1 July 1992, by section 92(2) of the Building Act 1991 (1991 No 150).
-- Schedule 8 Part 1 **Marine Farming Act 1971**: item amended, on 7 July 1993, by section 2(2)(d) of the Marine Farming Amendment Act 1993 (1993 No 66).
-- Schedule 8 Part 1 **Marine Farming Act 1971**: amended, on 7 July 1993, by section 3 of the Marine Farming Amendment Act 1993 (1993 No 66).
-- Schedule 8 Part 1 **Marine Pollution Act 1974**: item repealed, on 20 August 1998, by [section 481(1)](../1994/104-maritime-transport-act-1994.md#DLM339223)of the Maritime Transport Act 1994 (1994 No 104).
-- Schedule 8 Part 1 **Ministry of Energy Abolition Act 1989**: amended, on 28 September 1993, by section 25A of the Ministry of Energy (Abolition) Act 1993 (1993 No 140).
-- Schedule 8 Part 1 **Official Information Act 1982**: item repealed, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Schedule 8 Part 1 **Ombudsmen Act 1975**: item repealed, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Schedule 8 Part 1 **Rating Powers Act 1988**: repealed, on 1 July 2003, by [section 138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Schedule 8 Part 1 **Reserves Act 1977**: item substituted, on 17 December 1997, by [section 76(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421791) of the Resource Management Amendment Act 1997 (1997 No 1040).
-- Schedule 8 Part 1 **Tasman Pulp and Paper Company Enabling Act 1954**: repealed, on 1 April 1995, by section 16(2) of that Act.
-- Schedule 8 Part 1 **Valuation of Land Act 1951**: item repealed, on v, by [section 53](../1998/69-rating-valuations-act-1998.md#DLM427716) of the Ratings Valuations Act 1998 (1998 No 69).
-- Schedule 8 Part 1 **Valuation of Land Act 1951**: item amended, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
-
-</details>
+*Amendment(s) incorporated in the [Act(s)](../../private/1936/7-whakatane-paper-mills-limited-water-supply-empowering-act-1936.md#DLM96690).*
 
 <a id="DLM1879405"></a>
 
@@ -22224,29 +22075,17 @@ By inserting, after [section 24](../../private/1936/7-whakatane-paper-mills-limi
 
 #### Geothermal Energy Regulations 1961 (SR 1961/124)
 
-By revoking subclauses (1) and (2) of [regulation 4](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16047).
-
-By revoking [regulations 5 to 8](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16051).
-
-By revoking [regulations 14](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16066), [15](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16072), [17](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16075), [18](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16077), [20](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16081), [22](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16084), and [23](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16086).
-
-By revoking the Schedule.
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM1882548"></a>
 
 #### Geothermal Energy Regulations 1987 (SR 1987/73)
 
-By revoking regulations 4 to 8.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 8 Part 2 **Geothermal Energy Regulations 1961**: amended, on 7 July 1993, by [section 227](../1993/65-resource-management-amendment-act-1993.md#DLM303761) of the Resource Management Amendment Act 1993 (1993 No 65).
-
-</details>
+*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM242091"></a>
 
-## Schedule 9 Special acts under which local authorities and other public bodies exercise functions, powers, and duties
+## Schedule 9 Special Acts under which local authorities and other public bodies exercise functions, powers, and duties
 
 [s 363](#DLM239394)
 
@@ -22310,10 +22149,6 @@ By revoking regulations 4 to 8.
 
 #### Lakes District Waterways Authority (Shotover River) Empowering Act 1985 (1985 No 2 (L))
 
-<a id="DLM1879422"></a>
-
-#### Lower Clutha River Improvement Act 1938 (1938 No 17 (L))
-
 <a id="DLM1879423"></a>
 
 #### Makerua Drainage Board Empowering Act 1952 (1952 No 8 (L))
@@ -22362,10 +22197,6 @@ By revoking regulations 4 to 8.
 
 #### Springs County Council Reclamation and Empowering Act 1915 (1915 No 15 (L))
 
-<a id="DLM1887600"></a>
-
-#### Summit Road (Canterbury) Protection Act 2001 (2001 No 3 (L))
-
 <a id="DLM1879435"></a>
 
 #### Summit Road (Canterbury) Protection Act 1963 (1963 No 16 (L))
@@ -22374,13 +22205,13 @@ By revoking regulations 4 to 8.
 
 #### Taieri River Improvement Act 1920 (1920 No 20 (L))
 
-<a id="DLM1879437"></a>
-
-#### Taupiri Drainage and River District Act 1929 (1929 No 23)
-
 <a id="DLM1879438"></a>
 
 #### Taupiri Drainage and River Board Empowering Act 1936 (1936 No 1 (L))
+
+<a id="DLM1879437"></a>
+
+#### Taupiri Drainage and River District Act 1929 (1929 No 23)
 
 <a id="DLM1879439"></a>
 
@@ -22411,7 +22242,6 @@ By revoking regulations 4 to 8.
 - Schedule 9 **Kaikoura River Board Validating Act 1953**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 9 **Lower Clutha River Improvement Act 1938**: repealed, on 16 September 1994, by [section 22(1)(c)](../../local/1994/4-otago-regional-council-kuriwao-endowment-lands-act-1994.md#DLM82631) of the Otago Regional Council (Kuriwao Endowment Lands) Act 1994 (1994 No 4 (L)).
 - Schedule 9 **Reporoa Drainage Board Empowering Act 1947**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Schedule 9 **Summit Road (Canterbury) Protection Act 2001**: substituted, on 9 October 2001, pursuant to [section 36](../../local/2001/3-summit-road-canterbury-protection-act-2001.md#DLM85797) of that Act.
 - Schedule 9 **Te Ore Ore River Board Rating Act 1934**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 9 **Wairau River District Loans Act 1922**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
@@ -22425,7 +22255,7 @@ By revoking regulations 4 to 8.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10: inserted, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 10: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
 
@@ -22441,7 +22271,13 @@ By revoking regulations 4 to 8.
 
 (2) Notwithstanding subclause (1), the prohibitions in paragraphs (b) and (c) shall not apply to the owner or occupier.
 
-(3) For the purposes of this Schedule, **owner** and **occupier** includes any employees or agents authorised by the owner or occupier.
+(3) For the purposes of this schedule, **owner** and **occupier** includes any employees or agents authorised by the owner or occupier.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 1: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+
+</details>
 
 <a id="DLM242098"></a>
 
@@ -22460,6 +22296,7 @@ Subject to [sections 232(4)](#DLM237259) and [237B(3)](#DLM237280), every instru
 
 <details><summary>Amendment history</summary>
 
+- Schedule 10 clause 2: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 10 clause 2(g): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 10 clause 2(h): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -22470,6 +22307,12 @@ Subject to [sections 232(4)](#DLM237259) and [237B(3)](#DLM237280), every instru
 #### 3 Fencing
 
 The instrument or easement may include any fencing requirements, including gates, stiles, and the repositioning or removal of any fence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 3: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+
+</details>
 
 <a id="DLM242500"></a>
 
@@ -22484,17 +22327,35 @@ subject to any other provisions of the instrument.
 
 (2) Subclause (1) does not apply to the owner or occupier of the land over which the strip is created.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 4: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+
+</details>
+
 <a id="DLM242501"></a>
 
 #### 5 Access on strips for access purposes
 
 Where an easement for an access strip or an esplanade strip for access purposes is created, the easement or instrument creating the strip shall specify that any person shall have the right, at any time, to pass and repass over and along the land over which the strip has been created, subject to any other provisions of the easement or instrument.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 5: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+
+</details>
+
 <a id="DLM242502"></a>
 
 #### 6 Access on strips created for recreational purposes
 
 Where an esplanade strip is created for public recreational use, the instrument creating the strip shall specify that any person shall have the right, at any time, to enter upon the land over which the esplanade strip has been created and remain on that land for any period of time for the purpose of recreation, subject to any other provisions of the instrument.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 6: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+
+</details>
 
 <a id="DLM242503"></a>
 
@@ -22504,6 +22365,12 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 (2) Any instrument or easement may specify who is responsible for notifying the public by signs erected at all entry points to the strip, and any other means agreed, that a strip or easement is closed as a result of closure periods specified in the instrument or easement.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 7: added, on 7 July 1993, by [section 228](../1993/65-resource-management-amendment-act-1993.md#DLM303762) of the Resource Management Amendment Act 1993 (1993 No 65).
+
+</details>
+
 <a id="DLM242504"></a>
 
 ## Schedule 11 Acts that include statutory acknowledgements
@@ -22512,7 +22379,7 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 11: inserted, on 1 October 1998, by [section 226](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430068) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Schedule 11: added, on 1 October 1998, by [section 226](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430068) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Schedule 11 heading: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -22556,7 +22423,7 @@ Te Uri o Hau Claims Settlement Act 2002
 - Schedule 11 Pouakani Claims Settlement Act 2000: added, on 1 March 2001, by [section 51](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of the Pouakani Claims Settlement Act 2000 (2000 No 90).
 - Schedule 11 Te Arawa Lakes Settlement Act 2006: inserted, on 26 September 2006, by [section 70](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381993) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 - Schedule 11 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566) of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
-- Schedule 11 Te Uri o Hau Claims Settlement Act 2002: added, on 18 October 2002, by [section 74](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of the Te Uri o Hau Claims Settlement Act 2002 (2002 No 36).
+- Schedule 11 Te Uri o Hau Claims Settlement Act 2002: added, on 18 October 2002, by [section 74](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of Te Uri o Hau Claims Settlement Act 2002 (2002 No 36).
 
 </details>
 
@@ -22568,7 +22435,7 @@ Te Uri o Hau Claims Settlement Act 2002
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
@@ -22582,13 +22449,19 @@ Te Uri o Hau Claims Settlement Act 2002
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 clause 1: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 1: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
 <a id="DLM242519"></a>
 
 ### Part 1 Controls by the Minister of Conservation
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 1: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+
+</details>
 
 <a id="DLM242520"></a>
 
@@ -22604,7 +22477,7 @@ The Minister of Conservation may impose controls (including terms, standards, an
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 Part 1 clause 2: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 2: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
@@ -22617,7 +22490,7 @@ The Minister of Conservation may impose controls (including terms, standards, an
 - (a) the Minister has either—
   - (i) received, under [clause 11](#DLM242530), a copy of an adverse effects report in relation to that activity; or
   - (ii) carried out his or her own adverse effects assessment and completed his or her own adverse effects report; and
-- (b) the Minister has consulted with the holder of the customary rights order and the Minister of Maori Affairs.
+- (b) the Minister has consulted with the holder of the customary rights order and the Minister of Māori Affairs.
 
 (2) In addition to the consultation required by subclause (1)(b), the Minister of Conservation may seek any relevant information and views before imposing controls on a recognised customary activity.
 
@@ -22630,7 +22503,7 @@ The Minister of Conservation may impose controls (including terms, standards, an
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 Part 1 clause 3: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 3: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
@@ -22654,7 +22527,7 @@ The Minister of Conservation, when considering whether to impose controls on a r
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 Part 1 clause 4: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 4: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
@@ -22670,18 +22543,24 @@ The Minister of Conservation must—
 - (b) give written notice of his or her decision, and the reasons for it, to—
   - (i) the relevant regional council; and
   - (ii) the holder of the customary rights order; and
-  - (iii) the Minister of Maori Affairs; and
+  - (iii) the Minister of Māori Affairs; and
   - (iv) the chief executive of the Ministry of Justice.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 Part 1 clause 5: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 5: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
 <a id="DLM242524"></a>
 
 ### Part 2 Adverse effects assessment and report by regional council
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 2: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+
+</details>
 
 <a id="DLM242525"></a>
 
@@ -22701,7 +22580,7 @@ The Minister of Conservation must—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 Part 2 clause 6: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 6: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
@@ -22728,7 +22607,7 @@ The Minister of Conservation must—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 Part 2 clause 7: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 7: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
@@ -22743,7 +22622,7 @@ A regional council, in carrying out an adverse effects assessment of a recognise
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 Part 2 clause 8: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 8: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
@@ -22765,7 +22644,7 @@ A regional council, in carrying out an adverse effects assessment of a recognise
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 Part 2 clause 9: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 9: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
@@ -22785,7 +22664,7 @@ A regional council, in carrying out an adverse effects assessment of a recognise
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 Part 2 clause 10: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 10: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
@@ -22800,13 +22679,19 @@ No later than 5 working days after completing an adverse effects report, a regio
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 Part 2 clause 11: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 11: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
 <a id="DLM242531"></a>
 
 ### Part 3 Review of controls by the Minister of Conservation
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 3: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+
+</details>
 
 <a id="DLM242532"></a>
 
@@ -22822,7 +22707,7 @@ The Minister of Conservation may—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 Part 3 clause 12: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 12: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
@@ -22844,7 +22729,7 @@ The Minister of Conservation may—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 Part 3 clause 13: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 13: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
 
@@ -22866,9 +22751,765 @@ The Minister of Conservation may—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 Part 3 clause 14: inserted, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12 clause 14: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
+
+**Resource Management Amendment Act 2003**
+
+2003-05-19
+
+see section 2
+
+<a id="DLM2612760"></a>
+
+#### 1 Title
+
+(1) This Act is the [Resource Management Amendment Act 2003](../2003/23-resource-management-amendment-act-2003.md#DLM194996).
+
+(2) In this Act, the Resource Management Act 1991 is called “the principal Act”.
+
+<a id="DLM2612761"></a>
+
+#### 2 Commencement
+
+(1) Sections 18 to 23 come into force on the day after the date on which this Act receives the Royal assent.
+
+(2) The rest of this Act comes into force on 1August 2003.
+
+## Part 2 Amendments and repeals of other enactments, transitional provisions, and savings
+
+### Subpart 3 Transitional and savings provisions
+
+<a id="DLM2612765"></a>
+
+#### 109 Transitional provisions relating to New Zealand coastal policy statements
+
+Despite sections 62(3), 67(2), and 75(2) of the principal Act (as substituted by this Act), a regional policy statement or a plan in force on the date of the commencement of this section does not need to give effect to a New Zealand coastal policy statement, but must not be inconsistent with it.
+
+<a id="DLM2612766"></a>
+
+#### 110 Transitional provisions for restricted discretionary activities
+
+If on the date of commencement of this section a plan or proposed plan includes any rule specifying an activity as a discretionary activity and restricting any discretion under section 68(3B) or section 76(3B) of the principal Act, an application for that activity must be treated as an application for a restricted discretionary activity.
+
+<a id="DLM2612767"></a>
+
+#### 111 Transitional provisions for certain rules
+
+Despite sections 68(5)(e) and 76(4)(e) of the principal Act (as repealed and substituted by this Act), a rule included in accordance with those provisions before the commencement of this section is to be treated as if those provisions had not been repealed and substituted.
+
+<a id="DLM2612768"></a>
+
+#### 112 Continuation and completion of matters under principal Act
+
+(1) If, before the commencement of this section,—
+
+- (a) an application has been made for a resource consent or for any matter in relation to a resource consent (including a change or review of conditions of an existing consent); or
+- (b) a notice of requirement has been given for a designation or a heritage order; or
+- (c) an application has been made to become a requiring authority or a heritage protection authority; or
+- (d) a policy statement, plan, change, or variation has been publicly notified,—
+
+the continuation and completion of that matter (including any rights of appeal) must be in accordance with the principal Act as if this Act had not been enacted.
+
+(2) If, before the commencement of this section, an appeal has been lodged or an objection made, the continuation and completion of that appeal or objection must be in accordance with the principal Act as if this Act had not been enacted.
+
+(3) If, before the commencement of this section, an application for a subdivision consent has been made, the continuation and completion of all proceedings in relation to that subdivision, including the approval and deposit of a survey plan, must be in accordance with the principal Act as if this Act had not been enacted.
+
+(4) If, before the commencement of this section, a declaration, enforcement, or abatement action under Part 12 of the principal Act had commenced, the continuation and completion of that action (including any appeals) must be in accordance with the principal Act as if this section had not been enacted.
+
+(5) If, before the commencement of this section, a notice of appeal or notice of inquiry has been lodged with the Environment Court, sections 271A and 274 of the principal Act apply as if section 271A had not been repealed, and section 274 had not been repealed and substituted, by this Act.
+
+(6) For the purposes of this section, an appeal includes a reference to, or an inquiry by, the Environment Court.
+
+<a id="DLM2612769"></a>
+
+#### 113 Exercise of authority granted under Historic Places Act 1993
+
+(1) An authority given under section 9F, section 9H, or section 9L of the Historic Places Act 1954, or section 44, section 46, or section 48 of the Historic Places Act 1980 that has not been wholly or partially exercised on or before the date of commencement of this section lapses.
+
+(2) An authority given under section 9F, section 9H, or section 9L of the Historic Places Act 1954, or section 44, section 46, or section 48 of the Historic Places Act 1980 that has been partially exercised at the date of commencement of this section may continue to be exercised for a period of 2 years from the date of commencement of this section.
+
+**Resource Management (Energy and Climate Change) Amendment Act 2004**
+
+2004-03-01
+
+see section 2
+
+<a id="DLM2612901"></a>
+
+#### 1 Title
+
+(1) This Act is the [Resource Management (Energy and Climate Change) Amendment Act 2004](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237583).
+
+(2) In this Act, the Resource Management Act 1991 is called “the principal Act”.
+
+## Part 1 Preliminary provisions
+
+<a id="DLM2612799"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 2 Amendments to principal Act and transitional provisions
+
+<a id="DLM2612904"></a>
+
+#### 8 Transitional provision relating to applications made before commencement of Act
+
+(1) The matters referred to in subsection (2) must be continued and completed in all respects in accordance with the principal Act as if this Act had not been enacted.
+
+(2) Subsection (1) applies to the following matters, if made or given before the commencement of this Act:
+
+- (a) an application for a resource consent:
+- (b) a notice of requirement for a designation.
+
+(3) For the purposes of subsection (1), an application is made, or a notice is given, on the day on which the local authority receives the application, or the notice is given, in accordance with the requirements of the principal Act.
+
+<a id="DLM2612905"></a>
+
+#### 9 Transitional provision relating to rules made before commencement of Act
+
+On the commencement of this Act, an existing rule or part of a rule in a regional plan that controls the discharge into air of greenhouse gases solely for its effects on climate change is revoked.
+
+**Resource Management (Foreshore and Seabed) Amendment Act 2004**
+
+2004-11-24
+
+see section 2
+
+<a id="DLM2614800"></a>
+
+#### 1 Title
+
+(1) This Act is the [Resource Management (Foreshore and Seabed) Amendment Act 2004](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320711).
+
+(2) In this Act, the Resource Management Act 1991 is called “the principal Act”.
+
+<a id="DLM2614801"></a>
+
+#### 2 Commencement
+
+(1) This section and sections 3, 13, 27, 28, 33, 34, 35, 42, and 43 come into force on the day after the date on which this Act receives the Royal assent.
+
+(2) The rest of this Act comes into force on 17 January 2005.
+
+<a id="DLM2614814"></a>
+
+#### 40 Continuation and completion of applications, etc, under principal Act
+
+(1) This section applies if, before 17 January 2005,—
+
+- (a) an application has been made for a resource consent or for any matter in relation to a resource consent (including a change or review of conditions of an existing consent); or
+- (b) a policy statement, plan, change, or variation has been publicly notified.
+
+(2) The continuation and completion of a matter referred to in subsection (1) must be in accordance with the principal Act as if this Act had not been enacted.
+
+(3) However, a submission, request, or application made under section 85B(1) in relation to a rule in a plan or a proposed plan must be undertaken in accordance with the principal Act as amended by this Act.
+
+<a id="DLM2614815"></a>
+
+#### 41 Continuation and completion of appeals, etc, under principal Act
+
+(1) If, before the commencement of this section, an appeal has been lodged or an objection made, the continuation and completion of that appeal or objection must be in accordance with the principal Act as if this Act had not been enacted.
+
+(2) However, an appeal lodged after 17 January 2005 must be determined in accordance with the principal Act as amended by this Act.
+
+(3) If, before 17 January 2005, an application for a subdivision consent has been made, the continuation and completion of all proceedings in relation to that subdivision, including the approval and deposit of a survey plan, must be in accordance with the principal Act as if this Act had not been enacted.
+
+(4) If, before 17 January 2005, a declaration, enforcement, or abatement action under Part 12 of the principal Act has been commenced, the continuation and completion of that action (including any appeals) must be in accordance with the principal Act as if this Act had not been enacted.
+
+<a id="DLM2614816"></a>
+
+#### 42 Coastal permits relating to public foreshore and seabed
+
+(1) In this section and section 43, **authorisation** includes, but is not limited to, a leasehold interest in, or a licence to occupy, a specified area of the public foreshore and seabed.
+
+(2) This section and section 43 apply to an activity that is lawfully carried out on or in relation to land in the coastal marine area that,—
+
+- (a) before the commencement of section 13(1) of the Foreshore and Seabed Act 2004, was not—
+  - (i) land of the Crown; or
+  - (ii) land vested in a regional council; but
+- (b) after the commencement of section 13(1) of the Foreshore and Seabed Act 2004, is vested in the Crown by that section.
+
+(3) If an activity is carried out under an authorisation granted by the relevant local authority, as the land owner, to occupy land in, or remove sand, shingle, shell, or other natural material from, the public foreshore and seabed,—
+
+- (a) the authorisation must be treated as a coastal permit for the activity granted under the principal Act; and
+- (b) the same terms and conditions apply as applied under the authorisation; and
+- (c) the provisions of the principal Act apply.
+
+(4) Despite section 17 of the Foreshore and Seabed Act 2004, a right of renewal under an authorisation referred to in subsection (3) does not apply.
+
+<a id="DLM2614818"></a>
+
+#### 43 Activities carried out without authorisation
+
+If an activity that involves an occupation of land in, or the removal of sand, shingle, shell, or other natural material from, the public foreshore and seabed is being carried out without an authorisation granted by the relevant local authority, as the land owner, section 12(2) of the principal Act does not apply until 1 January 2008.
+
+**Aquaculture Reform (Repeals and Transitional Provisions) Act 2004**
+
+2004-12-21
+
+see section 2
+
+<a id="DLM2614832"></a>
+
+#### 1 Title
+
+This Act is the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737).
+
+<a id="DLM2614833"></a>
+
+#### 2 Commencement
+
+(1) Section 33 comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+(2) The rest of this Act come into force on 1 January 2005.
+
+### Transitional provisions relating to end of moratorium under Resource Management Act 1991
+
+<a id="DLM2614836"></a>
+
+#### 34 Resource Management Act 1991 called principal Act in sections 35 to 54
+
+In sections 35 to 54, the Resource Management Act 1991 is called “the principal Act”.
+
+### Interim aquaculture management areas
+
+<a id="DLM2614838"></a>
+
+#### 35 Interpretation
+
+In sections 36 to 54,—
+
+**aquaculture decision** means a determination or reservation
+
+**chief executive** means the chief executive of the Ministry of Fisheries
+
+**determination**, in relation to an interim aquaculture management area, means a decision by the chief executive that he or she is satisfied that the interim aquaculture management area will not have an undue adverse effect on fishing or on the sustainability of fisheries resources
+
+**interim aquaculture management area**—
+
+- (a) means a coastal marine area described in an Order in Council made under section 150C of the principal Act or section 36 of this Act; but
+- (b) does not include a coastal marine area described in paragraph (a) if the area is an aquaculture management area under section 44 of this Act
+
+**reservation**, in relation to an interim aquaculture management area, means a decision by the chief executive that he or she is not satisfied that the interim aquaculture management area will not have an undue adverse effect on fishing or on the sustainability of fisheries resources.
+
+<a id="DLM2614849"></a>
+
+#### 36 Interim aquaculture management areas declared by Order in Council
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Conservation, declare a coastal marine area described in the order to be an interim aquaculture management area.
+
+(2) The Minister must not make a recommendation unless—
+
+- (a) the regional council concerned has requested the Minister to make the recommendation; and
+- (b) a regional coastal plan or proposed regional coastal plan—
+  - (i) has, before the commencement of this Act, been notified under clause 5 of Schedule 1 of the principal Act; and
+  - (ii) applies to the coastal marine area to be described in the Order in Council; and
+- (c) the Minister is satisfied that he or she has received adequate information to base a recommendation on; and
+- (d) the Minister is satisfied that—
+  - (i) the regional coastal plan or the proposed regional coastal plan provides for aquaculture activities as a controlled or restricted discretionary or discretionary or non-complying activity in the area that the request relates to; and
+  - (ii) the provisions of the plan or proposed plan adequately address the adverse effects (including cumulative effects) on the environment (other than fisheries resources) of the occupation of a coastal area and of aquaculture activities.
+
+(3) The Minister must make a recommendation under subsection (1) within 3 months after receiving a request if the Minister is not prevented by subsection (2) from making the recommendation.
+
+(4) For the purposes of subsection (3), section 37 of the principal Act applies, with all necessary modifications, as if the Minister were acting as a consent authority.
+
+<a id="DLM2614850"></a>
+
+#### 37 Application for aquaculture decision in relation to interim aquaculture management area
+
+(1) A regional council may request the chief executive to make an aquaculture decision in relation to an interim aquaculture management area.
+
+(2) However, a regional council must not make a request in relation to an area to which section 39(a), (b), or (c) applies.
+
+<a id="DLM2614851"></a>
+
+#### 38 Chief executive to make aquaculture decision
+
+(1) Within 6 months after receiving a request for an aquaculture decision under section 37, the chief executive must—
+
+- (a) make a determination; or
+- (b) make a reservation; or
+- (c) make 1 or more determinations or reservations or both in relation to different parts of the area.
+
+(2) The chief executive may request the regional council that requested the aquaculture decision and any person whose interests may be affected to provide him or her with further information about the effects that the interim aquaculture management area would have on access to or displacement of fishing or the sustainability of fisheries resources.
+
+(3) For the purposes of subsection (1), the period beginning on the day when a request for further information is made and ending on the day when the information is provided is excluded from the 6-month period referred to in subsection (1).
+
+(4) Before making an aquaculture decision, the chief executive must—
+
+- (a) consult the persons and organisations that the chief executive considers represent the classes of persons having a customary, commercial, or recreational fishing interest in the interim aquaculture management area; and
+- (b) consider any submissions made by those persons and organisations.
+
+<a id="DLM2614852"></a>
+
+#### 39 Aquaculture decisions must not be made in relation to certain areas
+
+(1) The chief executive must not make an aquaculture decision if the decision would apply to an area for which—
+
+- (a) a coastal permit under the principal Act authorises occupation for the purposes of an aquaculture activity; or
+- (b) a deemed coastal permit under section 10 or section 20 or section 21 is in force; or
+- (c) an application for a coastal permit under the principal Act to occupy a coastal marine area for the purpose of an aquaculture activity has been made but not determined.
+
+(2) However, subsection (1)(c) does not apply to the following applications:
+
+- (a) applications to which section 150B(2) of the principal Act applies:
+- (b) applications made in the period beginning on 1 January 2005 and ending with the close of 9 May 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(1)(c): amended, on 28 September 2008, by [section 4(1)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441815) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 39(2): added, on 28 September 2008, by [section 4(2)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441815) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+
+</details>
+
+<a id="DLM2614855"></a>
+
+#### 40 Matters to be considered by chief executive
+
+In deciding whether to make a determination or reservation, the chief executive must have regard only to the following matters:
+
+- (a) the effect of the interim aquaculture management area on—
+  - (i) the biological diversity of the aquatic environment:
+  - (ii) the productivity and biological abundance of fisheries resources:
+  - (iii) habitats of known significance for fisheries management:
+- (b) the location of the interim aquaculture management area in relation to areas in which fishing is carried out:
+- (c) the effect of the interim aquaculture management area on fishing of any fishery, including the proportion of any fishery likely to become affected:
+- (d) the degree to which aquaculture activities within the interim aquaculture management area will lead to the exclusion of fishing:
+- (e) the extent to which fishing for a species in the interim aquaculture management area can be carried out in other areas:
+- (f) the extent to which the interim aquaculture management area will increase the cost of fishing:
+- (g) the cumulative effect on fishing of any previous aquaculture activities.
+
+<a id="DLM2614856"></a>
+
+#### 41 Requirements for aquaculture decision
+
+(1) An aquaculture decision must—
+
+- (a) be in writing; and
+- (b) define the areas that are subject to the decision; and
+- (c) provide reasons for the decision; and
+- (d) if the decision is a determination based on a rule in a regional coastal plan or proposed regional coastal plan that relates to the character, intensity, or scale of occupation of the interim aquaculture management area by aquaculture activities,—
+  - (i) specify the rule; and
+  - (ii) state that the rule may not be revoked or amended until the chief executive makes a further aquaculture decision in relation to the area affected by the revocation or amendment; and
+- (e) be notified to the regional council.
+
+(2) If the chief executive makes a reservation, the reservation must also include—
+
+- (a) whether the reservation relates to customary, recreational, or commercial fishing or a combination of them; and
+- (b) if the reservation relates only to commercial fishing, the stocks and areas concerned, specifying any stocks subject to the quota management system, any stocks or species specified in Schedules 4C and 4D, and any stocks for species not subject to the quota management system; and
+- (c) any other matters required by regulations to be included.
+
+(3) The chief executive must—
+
+- (a) publicly notify the fact that he or she has made a determination or reservation; and
+- (b) in the notice published for that purpose, include—
+  - (i) the information specified in subsections (1) and (2); and
+  - (ii) information about where a copy of the determination or reservation can be obtained.
+
+<a id="DLM2614857"></a>
+
+#### 42 Appeal against aquaculture decision
+
+(1) The following persons may appeal to the High Court against an aquaculture decision:
+
+- (a) the regional council that requested the aquaculture decision:
+- (b) any person consulted or who ought to have been consulted under section 38(4):
+- (c) any person who has an interest in the decision greater than the public generally.
+
+(2) An appeal must be filed within 3 months after public notification of the aquaculture decision.
+
+(3) The High Court may confirm or modify the aquaculture decision appealed against or substitute a different aquaculture decision.
+
+<a id="DLM2614858"></a>
+
+#### 43 Judicial review of aquaculture decision
+
+Any person wishing to seek, under Part 1 of the Judicature Amendment Act 1972, judicial review of an aquaculture decision must do so within 3 months after the public notification of the decision.
+
+<a id="DLM2614859"></a>
+
+#### 44 Interim aquaculture management area becomes aquaculture management area following aquaculture decision
+
+(1) If the chief executive makes an aquaculture decision under section 38, the regional council must amend the regional coastal plan and any proposed regional coastal plan as follows:
+
+- (a) in the case of a determination, by noting on the plan the details of the determination:
+- (b) in the case of a reservation,—
+  - (i) by noting on the plan the details of the reservation; and
+  - (ii) if the reservation relates to the sustainability of fisheries resources or effects on customary or recreational fishing, by deleting from the plan the area or areas that the reservation relates to.
+
+(2) However, if, when the aquaculture decision is made under section 38, an interim aquaculture management area is in a regional coastal plan, the regional council must comply with sections 9 to 12 of the Maori Commercial Aquaculture Claims Settlement Act 2004 before it complies with subsection (1).
+
+(3) Schedules 1 and 1A and of the principal Act do not apply to an amendment made under subsection (1).
+
+(4) On and from the date on which the regional council complies with subsection (1), the interim aquaculture management area becomes an aquaculture management area.
+
+### Deemed aquaculture management areas
+
+<a id="DLM2614861"></a>
+
+#### 45 Existing coastal permits deemed to be aquaculture management areas
+
+(1) This section applies—
+
+- (a) to a coastal permit—
+  - (i) that has been deemed to be a coastal permit under any of sections 10, 20, or 21; but
+  - (ii) only to the extent contemplated by section 28; and
+- (b) subject to section 53.
+
+(2) This section does not apply in respect of any space identified in a regional coastal plan or proposed regional coastal plan at the commencement of this Act as space in which aquaculture activities authorised by the coastal permit are prohibited.
+
+(3) The area to which a coastal permit that this section applies to is deemed to be an aquaculture management area for the purposes of the principal Act and, if the relevant plan is not operative, the relevant plan must be treated as if it were operative.
+
+(4) The deemed aquaculture management area is subject to the provisions of the regional coastal plan or proposed regional coastal plan that apply to the area.
+
+(5) An area that is deemed to be an aquaculture management area by this section ceases to be an aquaculture management area if a plan that applies to the area becomes operative after the commencement of this Act and does not provide for the area to continue to be an aquaculture management area.
+
+### Existing applications and coastal permits
+
+<a id="DLM2614863"></a>
+
+#### 46 Pending applications where moratorium ends before 31 December 2004
+
+(1) This section applies to an application—
+
+- (a) that section 150B(2) of the principal Act applies to; but
+- (b) only to the extent that it relates to an area that an Order in Council made under section 150C(1) of the principal Act applies to.
+
+(2) At the end of the moratorium, a consent authority must—
+
+- (a) resume processing an application; and
+- (b) process and determine the application under rules in the regional coastal plan, and in any proposed regional coastal plan, as at the end of the moratorium.
+
+(3) For the purposes of subsection (1), rules in a proposed regional coastal plan include any rule prohibiting an activity if the plan has been notified under clause 5 of Schedule 1 of the principal Act.
+
+(4) Subsection (3) applies subject to section 20 of the principal Act.
+
+<a id="DLM2614864"></a>
+
+#### 47 Pending applications where moratorium ends on close of 31 December 2004
+
+(1) This section applies to an application—
+
+- (a) that section 150B(2) of the principal Act applies to; but
+- (b) only to the extent that it relates to an area for which the moratorium expires on the close of 31 December 2004.
+
+(2) After the end of the moratorium, a consent authority must resume processing an application; but only if and to the extent that the application relates to a regional coastal plan that provides for an aquaculture management area and the application relates to the aquaculture management area.
+
+(3) An application referred to in subsection (2) must be processed and determined under the rules in the regional coastal plan and any proposed regional coastal plan at the time the consent authority resumes processing the application.
+
+(4) However, a consent authority must not grant a coastal permit to occupy space for aquaculture activities in an aquaculture management area that is subject to a reservation relating to commercial fishing, except to a person specified in a notice given by the chief executive under section 186ZK of the Fisheries Act 1996 as the holder of an aquaculture agreement under that Act.
+
+(5) An application is deemed to be cancelled on and from the date on which a proposed regional coastal plan is notified under clause 5 of Schedule 1 of the principal Act after the commencement of this Act if and to the extent that the application relates to an area covered by the plan and the plan provides for aquaculture management areas, but it does not include the area that the application relates to.
+
+(6) An application is deemed to be cancelled on and from 31 December 2014 to the extent that, by that date,—
+
+- (a) no proposed regional coastal plan covering the area that the application relates to has been notified under clause 5 of Schedule 1 of the principal Act; or
+- (b) a proposed regional coastal plan covering the area that the application relates to has been notified under clause 5 of Schedule 1 of the principal Act, but the plan contains no aquaculture management areas.
+
+(7) This section—
+
+- (a) prevails over Part 7 of the principal Act; but
+- (b) applies subject to the Maori Commercial Aquaculture Claims Settlement Act 2004.
+
+(8) In this section, **aquaculture management area** does not include an area that is deemed to be an aquaculture management area under section 45.
+
+<a id="DLM2614866"></a>
+
+#### 48 Certain coastal permits granted during moratorium not to be exercised until end of moratorium
+
+(1) This section applies to a coastal permit if—
+
+- (a) the application for the permit was notified during the moratorium but before the commencement of the Resource Management (Aquaculture Moratorium) Amendment Act 2002; or
+- (b) the consent authority decided, during the moratorium but before the commencement of the Resource Management (Aquaculture Moratorium) Amendment Act 2002, not to notify the application for the permit.
+
+(2) However, this section does not apply to a coastal permit for aquaculture activities that relates to a coastal marine area that, immediately before the moratorium, was subject to—
+
+- (a) a coastal permit; or
+- (b) a marine farming lease or licence under the Marine Farming Act 1971.
+
+(3) No person may do anything under a coastal permit until the moratorium has expired in relation to the area that the permit relates to.
+
+(4) At the end of the moratorium, a regional council may—
+
+- (a) review the conditions in a coastal permit; and
+- (b) amend the conditions so that they comply with the rules in the regional coastal plan and any proposed regional coastal plan that apply at the end of the moratorium.
+
+(5) If a coastal permit relates to a restricted coastal activity, section 119A of the principal Act applies in relation to the amendment of conditions under subsection (4)(b).
+
+(6) At the end of the moratorium,—
+
+- (a) no person may carry on any aquaculture activities under a coastal permit in any area in which aquaculture is prohibited; and
+- (b) the coastal permit ceases to have any effect and is deemed to be cancelled.
+
+(7) For the purposes of section 125 of the principal Act, the commencement date of a coastal permit is the later of—
+
+- (a) the day after the date on which the moratorium ceases to apply to the coastal permit; or
+- (b) the day after the date on which the regional council notifies the holder of the permit of the result of a review under subsection (4).
+
+(8) Sections 357 and 358 of the principal Act apply to a decision by a regional council to amend conditions under subsection (4).
+
+<a id="DLM2614867"></a>
+
+#### 49 Preferential right for deemed permit holder to apply for coastal permit for occupation
+
+(1) Subsection (2) applies if—
+
+- (a) a person holds a lease or licence that is deemed to be a coastal permit by section 10; and
+- (b) the deemed coastal permit relates to an area in an aquaculture management area; and
+- (c) the person is giving effect to the deemed coastal permit.
+
+(2) No person, other than the permit holder, may apply for a coastal permit to occupy the area that the deemed coastal permit relates to.
+
+(3) However, subsection (2) does not apply if—
+
+- (a) the permit holder consents in writing to the application; or
+- (b) the coastal permit has expired and—
+  - (i) the holder of the permit has not applied for a new coastal permit to occupy the same area to undertake an aquaculture activity; or
+  - (ii) the holder of the permit has applied for a new coastal permit for the same area and the application has been refused and all appeals against the refusal have been withdrawn or dismissed; or
+- (c) the coastal permit has lapsed under section 125 of the principal Act; or
+- (d) the coastal permit has been cancelled under section 126 of the principal Act; or
+- (e) the coastal permit has been surrendered under section 138 of the principal Act.
+
+(4) This section does not limit or affect section 124 of the principal Act.
+
+### Pre-moratorium and pre-commencement applications for coastal permits
+
+<a id="DLM2614869"></a>
+
+#### 50 Pre-moratorium and pre-commencement applications for coastal permits not subject to moratorium
+
+(1) Subsection (2) applies to an application for a coastal permit under the principal Act to occupy a coastal marine area for aquaculture activities if the application—
+
+- (a) was made before the commencement of this Act; and
+- (b) is not subject to section 150B(2) of the principal Act; and
+- (c) has not been determined or withdrawn before the commencement of this Act.
+
+(2) An application to which this subsection applies must be determined under the principal Act as if the Resource Management Amendment Act (No 2) 2004 had not been passed.
+
+(3) A person who has made an application that subsection (2) applies to may apply, or continue with an application, for a marine farming permit under section 67J of the Fisheries Act 1983 or a spat catching permit under section 67Q(2) of that Act if the application under that Act relates to all or part of the area, and 1 or more of the species of fish, aquatic life, or seaweed, that the application that subsection (2) applies to relates to.
+
+(4) An application under subsection (3) lapses if the application to which subsection (2) applies is—
+
+- (a) withdrawn; or
+- (b) declined and any appeal in relation to the declined application has been unsuccessful or withdrawn.
+
+(5) If an application that subsection (2) applies to is granted, the application under subsection (3) must be determined under the Fisheries Act 1983 as if this Act had not been passed.
+
+(6) If the application is for a marine farming permit and the application is granted, section 20 applies to the permit as if every reference in that section to the commencement of this Act were a reference to the date on which the application was granted.
+
+(7) If the application is for a spat catching permit and the application is granted, section 21 applies to the permit as if every reference in that section to the commencement of this Act were a reference to the date on which the application was granted.
+
+<a id="DLM2614870"></a>
+
+#### 51 Regional council must request aquaculture decision if application for coastal permit declined or withdrawn
+
+(1) This section applies to—
+
+- (a) an application for a coastal permit to occupy a coastal marine area for aquaculture activities if the application—
+  - (i) is made before the commencement of this Act; and
+  - (ii) is not subject to section 150B(2) of the principal Act; and
+  - (iii) relates to part of an interim aquaculture management area; and
+  - (iv) has been declined or withdrawn:
+- (b) a coastal permit if—
+  - (i) it was granted under an application to which paragraph (a)(i) to (iii) applies; and
+  - (ii) no marine farming permit or spat catching permit has been issued in relation to the coastal permit; and
+  - (iii) the coastal permit—
+    - (A) lapses under section 125 of the principal Act; or
+    - (B) expires and the holder of the permit is not entitled under section 124 of the principal Act to continue to operate under the coastal permit; or
+    - (C) is cancelled under section 126 of the principal Act; or
+    - (D) is surrendered under section 138 of the principal Act.
+
+(2) The regional council to which the application was made or which granted the coastal permit must request an aquaculture decision for the part of the interim aquaculture management area concerned.
+
+(3) Sections 38 to 44 apply to the request.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1)(a)(iii): amended, on 28 September 2008, by [section 5(1)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441816) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 51(2): amended, on 28 September 2008, by [section 5(2)(a)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441816) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 51(2): amended, on 28 September 2008, by [section 5(2)(b)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441816) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 51(3): substituted, on 28 September 2008, by [section 5(3)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441816) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+
+</details>
+
+<a id="DLM2614875"></a>
+
+#### 52 Areas excluded from interim aquaculture management area
+
+(1) This section applies to an application for—
+
+- (a) a marine farming permit under section 67J of the Fisheries Act 1983:
+- (b) a spat catching permit under section 67Q(2) of the Fisheries Act 1983.
+
+(2) If the chief executive of the Ministry of Fisheries has declined an application to which this section applies, whether before or after the commencement of this Act, the regional council must delete from an interim aquaculture management area any area to which the application applies.
+
+(3) If the chief executive of the Ministry of Fisheries has granted an application to which this section applies, whether before or after the commencement of this Act, the area to which the application relates is to be treated as if the chief executive had made a determination under section 38 of this Act in relation to it and section 44 applies accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 52 heading: amended, on 28 September 2008, by [section 6(1)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441817) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 52(2): substituted, on 28 September 2008, by [section 6(2)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441817) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 52(3): substituted, on 28 September 2008, by [section 6(2)](../2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md#DLM1441817) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+
+</details>
+
+### Review of off-site farms
+
+<a id="DLM2614880"></a>
+
+#### 53 Off-site farms
+
+(1) This section applies to a deemed coastal permit under any of sections 10, 20, or 21 for which the actual space is not the authorised space.
+
+(2) The holder of a deemed coastal permit may, within 2 years after the commencement of this Act, apply in writing to the consent authority to amend the permit to reflect the actual space.
+
+(3) An application under this section must include—
+
+- (a) the description, to a standard approved by the consent authority, of the actual space; and
+- (b) the description of the authorised space; and
+- (c) an assessment of the adverse effects on the environment of the activity in the actual space, and of moving the activity to the authorised space (including the effects of moving the activity and the effects of the activity in the authorised space); and
+- (d) the reasons for and against amending the permit to reflect the actual space.
+
+(4) Section 92 of the principal Act applies, with all necessary modifications, to an application under this section as if it were an application for a resource consent.
+
+(5) After considering an application under this section and consulting the chief executive about it, the consent authority must—
+
+- (a) amend the deemed coastal permit as requested by the consent holder; or
+- (b) decline to amend the permit and require the consent holder to move the activity to the authorised space.
+
+(6) Section 120 of the principal Act applies to a decision of the consent authority under subsection (5) as if the decision were a decision on a review of consent conditions.
+
+(7) A deemed coastal permit amended under this section must not authorise the holder of the permit to occupy a space greater than the authorised space.
+
+(8) A consent authority must advise the chief executive of its decision under subsection (5).
+
+(9) As soon as practicable after receiving the advice under subsection (8), the chief executive must amend the fish farmer registration that the advice relates to.
+
+(10) Sections 357(5) to (8) and 358 and of the principal Act apply to a decision of the consent authority under subsection (5).
+
+(11) Section 36 of the principal Act applies to the functions of the consent authority under this section as if an application to amend a deemed coastal permit were an application for resource consent.
+
+(12) In this section,—
+
+**actual space** means the space in relation to which the deemed coastal permit is being exercised
+
+**authorised space** means the space specified in the deemed coastal permit.
+
+<a id="DLM2614885"></a>
+
+#### 54 Consent authority may initiate review of off-site farms
+
+(1) This section applies to deemed coastal permits to which [section 53](#DLM2614880) applies.
+
+(2) A consent authority may review a deemed coastal permit to the same extent and within the same time as if the holder of the permit had applied under section 53(2).
+
+(3) For the purposes of subsection (2), section 53(5) to (12) applies with all necessary modifications.
+
+**Resource Management Amendment Act 2005**
+
+2005-08-09
+
+see section 2
+
+<a id="DLM2615275"></a>
+
+#### 1 Title
+
+(1) This Act is the [Resource Management Amendment Act 2005](../2005/87-resource-management-amendment-act-2005.md#DLM359901).
+
+(2) In this Act, the Resource Management Act 1991 is called “the principal Act”.
+
+<a id="DLM2615276"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the day after the date on which it receives the Royal assent, except as provided in subsections (2) to (5).
+
+(2) Section 22(1) comes into force 12 months after the date on which this Act receives the Royal assent.
+
+(3) The following provisions come into force 24 months after the date on which this Act receives the Royal assent:
+
+- (a) section 22(2):
+- (b) section 25(2).
+
+(4) Section 67 comes into force 36 months after the date on which this Act receives the Royal assent.
+
+(5) The following provisions come into force on a date to be appointed by the Governor-General by Order in Council:
+
+- (a) section 108:
+- (b) section 115(2) to (4):
+- (c) section 117.
+
+<a id="DLM2616821"></a>
+
+#### 131 Transitional provisions relating to provisions of principal Act
+
+(1) The amendments made by this Act do not apply to—
+
+- (a) a policy statement, plan, change, or variation that, on or before the commencement of this Act, has been publicly notified but has not proceeded to the stage at which no further appeal is possible; or
+- (b) an application for a resource consent or any other matter in relation to a resource consent that, on or before the commencement of this Act, has been made but has not proceeded to the stage at which no further appeal is possible; or
+- (c) a requirement for a designation or heritage order for which, at the commencement of this Act, notice has been given under sections 168 or 168A or sections 189 or 189A of the principal Act, as the case may be, but which has not proceeded to the stage where no further appeal is possible.
+
+(2) Subsection (1) applies subject to subsections (3) to (9).
+
+(3) Section 39B(1) to (4) of the principal Act applies to an application made before the commencement of those provisions if, at their respective commencement dates, the hearing has not commenced.
+
+(4) Sections 67(1), (2), (3)(a) and (b), (4), and (6) and 75(1), (2), (3)(a) and (b), (4), and (5) of the principal Act, as substituted by sections 41 and 46, apply to a proposed plan that, at the commencement of this Act, has been notified.
+
+(5) If, at the commencement of this Act, a hearing has not commenced, the following provisions apply to an application for a resource consent made before the commencement of this Act:
+
+- (a) section 99 of the principal Act as substituted by this Act; and
+- (b) section 99A of the principal Act inserted by this Act.
+
+(6) The following provisions of the principal Act apply to the matters described in section 140(c) of the principal Act, whether they arise before or after the commencement of this Act:
+
+- (a) the amendment to section 29 made by this Act; and
+- (b) sections 140 and 141 as substituted by this Act; and
+- (c) sections 141B and 141C inserted by this Act; and
+- (d) sections 142 to 149 as substituted by this Act; and
+- (e) sections 149A and 149B inserted by this Act; and
+- (f) section 150 as substituted by this Act; and
+- (g) section 150AA inserted by this Act.
+
+(7) Clause 8AA of Schedule 1 of the principal Act applies to a proposed policy statement or a proposed plan if, at the commencement of this Act, the hearing has not commenced.
+
+(8) The amendments to clause 17 of Schedule 1 of the principal Act made by this Act apply to a policy statement or plan that, at the commencement of this Act, is a proposed policy statement or a proposed plan.
+
+(9) Clause 20A of Schedule 1 of the principal Act applies to a policy statement or plan that, at the commencement of this Act, is operative.
+
+(10) Any material incorporated into a plan by reference before the commencement of this Act is treated as if it had been incorporated under clause 30 of Schedule 1 of the principal Act, and clauses 31 to 35 of Schedule 1 of the principal Act apply accordingly, with any necessary modifications.
+
+<a id="DLM2616823"></a>
+
+#### 133 Transitional provision for service of notice
+
+(1) Subsection (2) applies—
+
+- (a) to plans or proposed plans existing on 1 August 2003; and
+- (b) until those plans are reviewed.
+
+(2) Despite section 94(1) of the principal Act, a consent authority is not required to serve notice of an application for a resource consent for a controlled or restricted discretionary activity if a rule in a plan or proposed plan expressly provides—
+
+- (a) that such an application does not need to be notified; or
+- (b) that notice of such an application does not need to be served.
+
+<a id="DLM2616824"></a>
+
+#### 134 Transitional provision on allocation plans
+
+The enactment of section 30(1)(fa) and (fb) and (4) of the principal Act by this Act has no effect on any plan made before the day after the date on which this Act receives the Royal assent.
+
+<a id="DLM2616825"></a>
+
+#### 135 Transitional provisions relating to regulations made under provisions of principal Act
+
+(1) Sections 43B, 43D, and 43E of the principal Act, as substituted by section 29, do not apply to national environmental standards made before the commencement of this Act.
+
+(2) Regulations made under section 360(1)(hi) of the principal Act may provide how the powers specified in sections 41B and 41C of the principal Act apply to a hearing that has commenced before the regulations come into force.
 
 **Resource Management (Simplifying and Streamlining) Amendment Act 2009**
 
@@ -23054,15 +23695,48 @@ The amendments made by this Act apply to a national policy statement whether the
 
 ### 1 General
 
-This is an eprint of the Resource Management Act 1991. It incorporates all the amendments to the Act as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 8 December 2009, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Corrections (Use of Court Cells) Amendment Act 2009 (2009 No 60): [section 5](../2009/60-corrections-use-of-court-cells-amendment-act-2009.md#DLM2581010)
 
 [Resource Management (Simplifying and Streamlining) Amendment Act 2009](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218400) (2009 No 31)
 
@@ -23074,7 +23748,7 @@ Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98): [sectio
 
 [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437) (2008 No 95)
 
-Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (iv)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
@@ -23084,4 +23758,118 @@ Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act
 
 [Resource Management Amendment Act 2007](../2007/77-resource-management-amendment-act-2007.md#DLM968504) (2007 No 77)
 
+Ngāti Mutunga Claims Settlement Act 2006 (2006 No 61): [sections 62](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391771), [98](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM392118)
+
+Te Arawa Lakes Settlement Act 2006 (2006 No 43): [section 70](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381993)
+
+Summary Proceedings Amendment Act 2006 (2006 No 13): [section 36](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372700)
+
 [Resource Management Amendment Act 2005](../2005/87-resource-management-amendment-act-2005.md#DLM359901) (2005 No 87)
+
+Ngaa Rauru Kiitahi Claims Settlement Act 2005 (2005 No 84): [sections 57](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359653), [112](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359747)
+
+Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005 (2005 No 72): [section 63](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350255)
+
+Building Amendment Act 2005 (2005 No 31): [section 14(2)](../2005/31-building-amendment-act-2005.md#DLM340862)
+
+Ngāti Awa Claims Settlement Act 2005 (2005 No 28): [section 58](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339735)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+[Resource Management Amendment Act (No 2) 2004](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323782) (2004 No 103)
+
+Maritime Transport Amendment Act 2004 (2004 No 98): [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600)
+
+[Resource Management (Foreshore and Seabed) Amendment Act 2004](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320711) (2004 No 94)
+
+Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
+
+Local Government (Rating) Amendment Act 2004 (2004 No 66): [section 13](../2004/66-local-government-rating-amendment-act-2004.md#DLM304049)
+
+[Resource Management Amendment Act 2004](../2004/46-resource-management-amendment-act-2004.md#DLM294350) (2004 No 46)
+
+[Resource Management (Aquaculture Moratorium Extension) Amendment Act 2004](../2004/5-resource-management-aquaculture-moratorium-extension-amendment-act-2004.md#DLM238641) (2004 No 5)
+
+[Resource Management (Energy and Climate Change) Amendment Act 2004](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237583) (2004 No 2)
+
+Ngati Tama Claims Settlement Act 2003 (2003 No 126): [section 71](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM234287)
+
+Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
+
+State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
+
+[Resource Management Amendment Act 2003](../2003/23-resource-management-amendment-act-2003.md#DLM194996) (2003 No 23)
+
+Ngati Ruanui Claims Settlement Act 2003 (2003 No 20): [section 107](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193390)
+
+Local Government Act 2002 (2002 No 84): [sections 262](../2002/84-local-government-act-2002.md#DLM174088), 266
+
+Te Uri o Hau Claims Settlement Act 2002 (2002 No 36): [section 74](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024)
+
+Civil Defence Emergency Management Act 2002 (2002 No 33): [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
+
+Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11): [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md)
+
+Sentencing Act 2002 (2002 No 9): [section 186](../2002/9-sentencing-act-2002.md#DLM137267)
+
+Local Government (Rating) Act 2002 (2002 No 6): [section 138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501)
+
+[Resource Management (Aquaculture Moratorium) Amendment Act 2002](../2002/5-resource-management-aquaculture-moratorium-amendment-act-2002.md#DLM131351) (2002 No 5)
+
+Telecommunications Act 2001 (2001 No 103): [section 158](../2001/103-telecommunications-act-2001.md#DLM127740), [159(8)](../2001/103-telecommunications-act-2001.md#DLM127741)
+
+Summit Road (Canterbury) Protection Act 2001 (2001 No 3 (L)): [section 36](../../local/2001/3-summit-road-canterbury-protection-act-2001.md#DLM85797)
+
+Pouakani Claims Settlement Act 2000 (2000 No 90): [section 51](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024)
+
+Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
+
+Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
+
+Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
+
+Ngāi Tahu Claims Settlement Act 1998 (1998 No 97): [section 226](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430068)
+
+District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
+
+Ratings Valuations Act 1998 (1998 No 69): sections 53, [54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717)
+
+[Resource Management Amendment Act 1997](../1997/104-resource-management-amendment-act-1997.md#DLM419391) (1997 No 104)
+
+Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619)
+
+Crown Minerals Amendment Act (No 2) 1997 (1997 No 91): [section 4(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417074)
+
+[Resource Management Amendment Act 1996](../1996/160-resource-management-amendment-act-1996.md#DLM407454) (1996 No 160)
+
+Fisheries Act 1996 (1996 No 88): [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
+
+Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
+
+Survey Amendment Act 1996 (1996 No 55): section 2(1)
+
+Hazardous Substances and New Organisms Act 1996 (1996 No 30): [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160)
+
+Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
+
+Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113): section 4
+
+[Resource Management Amendment Act 1994](../1994/105-resource-management-amendment-act-1994.md#DLM339995) (1994 No 105)
+
+Otago Regional Council (Kuriwao Endowment Lands) Act 1994 (1994 No 4 (L)): [section 22(1)(c)](../../local/1994/4-otago-regional-council-kuriwao-endowment-lands-act-1994.md#DLM82631)
+
+Land Transfer Amendment Act 1993 (1993 No 124): [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md)
+
+[Resource Management Amendment Act 1993](../1993/65-resource-management-amendment-act-1993.md#DLM302692) (1993 No 65)
+
+Historic Places Act 1993 (1993 No 38): [section 118(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
+
+Te Ture Whenua Maori Act 1993 (1993 No 4): [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)
+
+Building Act 1991 (1991 No 150): section 92(1)
+
+Crown Minerals Amendment Act 1991 (1991 No 102): section 2(2)
+
+Resource Management Act 1991 (1991 No 69): [section 392(2)](#DLM240309)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
