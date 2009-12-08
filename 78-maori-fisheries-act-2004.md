@@ -9,9 +9,9 @@ assent: "2004-09-25"
 
 # Maori Fisheries Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2007-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2007
+**Version as at:** 8 December 2009
 
 **Assent:** 25 September 2004
 
@@ -301,7 +301,11 @@ In this Act, unless the context otherwise requires,—
 
 **Rongomaiwahine** means the group that is a member of Ngati Kahungunu
 
-**settlement assets** means the assets transferred to Te Ohu Kai Moana Trustee Limited under [section 194(1)(c)](#DLM313090) (including Aotearoa Fisheries Limited and all its assets), and any further quota shares allocated to Te Ohu Kai Moana Trustee Limited under [section 44](../1996/88-fisheries-act-1996.md#DLM395969) of the Fisheries Act 1996
+**settlement assets** means—
+
+- (a) the assets transferred to Te Ohu Kai Moana Trustee Limited under [section 194(1)(c)](#DLM313090) (including Aotearoa Fisheries Limited and all its assets); and
+- (b) any further quota shares allocated to Te Ohu Kai Moana Trustee Limited under [section 44](../1996/88-fisheries-act-1996.md#DLM395969) of the Fisheries Act 1996; and
+- (c) any New Zealand units allocated to Te Ohu Kai Moana Trustee Limited under the fishing allocation plan issued under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583)
 
 **settlement quota** means quota shares that have a settlement quota interest registered against them
 
@@ -354,6 +358,12 @@ In this Act, unless the context otherwise requires,—
 **voting share** means a voting share in Aotearoa Fisheries Limited
 
 **wananga** has the meaning given to it in [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **settlement assets**: substituted, on 8 December 2009, by [section 87(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595609) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
 
 <a id="DLM312039"></a>
 
@@ -2603,7 +2613,7 @@ Information requested by or on behalf of the auditor in relation to an audit con
 
 #### 129 Outline of this Part
 
-(1) The provisions of this Part govern the allocation and transfer of settlement assets (including settlement money and any surplus funds) and set out the bases for allocation of—
+(1) The provisions of this Part govern the allocation and transfer of settlement assets (including settlement money, any surplus funds, and any New Zealand units allocated to Te Ohu Kai Moana Trustee Limited under the fishing allocation plan issued under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583)) and set out the bases for allocation of—
 
 - (a) inshore quota; and
 - (b) deepwater quota; and
@@ -2619,6 +2629,12 @@ Information requested by or on behalf of the auditor in relation to an audit con
 - (b) the sale of annual catch entitlement; and
 - (c) requirements relating to assets held in trust; and
 - (d) the status of settlement assets under the Inland Revenue Acts.
+
+<details><summary>Amendment history</summary>
+
+- Section 129(1): amended, on 8 December 2009, by [section 87(3)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595609) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
 
 <a id="DLM312759"></a>
 
@@ -2783,6 +2799,26 @@ In [sections 132 to 134](#DLM312768),—
 (4) Despite subsections (2) and (3), Te Ohu Kai Moana Trustee Limited may set aside up to $10 million from the net positive cash balance referred to in subsection (2) against its liability to Te Wai Maori Trustee Limited under section 103(3).
 
 (5) In this section the forecast net positive cash balance referred to in subsection (1) must be determined according to generally accepted accounting practice, after taking into account the amounts allocated under [section 137(1)(a) to (d) and (f)](#DLM312775), but yet to be paid.
+
+<a id="DLM2645308"></a>
+
+#### 138A Allocation and transfer of New Zealand units
+
+(1) In this section—
+
+**New Zealand units** means New Zealand units allocated to Te Ohu Kai Moana Trustee Limited under the fishing allocation plan issued under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583)
+
+**unallocated quota** means quota held by Te Ohu Kai Moana Trustee Limited on 24 September 2009 and that had not been allocated pursuant to [section 130(1)](#DLM312761), [135](#DLM312772), or [151](#DLM313018) of this Act at that date.
+
+(2) When Te Ohu Kai Moana Trustee Limited allocates and transfers unallocated quota to an iwi or a mandated iwi organisation in accordance with [section 130(1)](#DLM312761), [135](#DLM312772), or [151](#DLM313018) of this Act, Te Ohu Kai Moana Trustee Limited must, at the same time, allocate and transfer New Zealand units associated with that quota to that iwi or mandated iwi organisation in accordance with those provisions.
+
+(3) Te Ohu Kai Moana Trustee Limited must notify the Minister responsible for the administration of the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) of the details of any allocation and transfer of unallocated quota and New Zealand units associated with that quota under subsection (2) no later than 10 working days after the date on which the unallocated quota and associated New Zealand units are allocated and transferred.
+
+<details><summary>Amendment history</summary>
+
+- Section 138A: inserted, on 8 December 2009, by [section 87(4)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595609) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
 
 ### Income shares
 
@@ -5867,7 +5903,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Maori Fisheries Act 2004. The reprint incorporates all the amendments to the Act as at 1 August 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Fisheries Act 2004. The reprint incorporates all the amendments to the Act as at 8 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -5907,6 +5943,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57): [section 87](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595609)
 
 Maori Fisheries Amendment Act 2006 (2006 No 78)
 
