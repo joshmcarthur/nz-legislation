@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Income Tax Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/164-income-tax-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/164-income-tax-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/164/en/2009-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/164-income-tax-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/164-income-tax-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/164/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2009
+**Version as at:** 8 December 2009
 
 **Assent:** 20 December 1994
 
@@ -52,6 +52,7 @@ A general outline of these changes is set out in the notes at the end of this ep
 - Section EF 1(5A): amended (with effect on 1 October 2001), on 6 October 2009, by [section 849](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179044) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EG 10(1)(b): substituted (with effect on 1 April 1995), on 6 October 2009, by [section 850(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ME 1(2)(i): amended (with effect from 1 April 2002), on 19 December 2007, by [section 285](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172292) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ME 4(1)(a)(ii): amended (with effect on 1 April 1995), on 8 December 2009, by [section 164](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226714) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MF 5(5B): inserted (with effect from 1 April 1997), on 19 December 2007, by [section 286(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172293) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 5(5C): inserted (with effect from 1 April 1997), on 19 December 2007, by [section 286(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172293) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 10(4B): substituted (with effect on 1 April 1997), on 6 October 2009, by [section 851(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179045) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -349,7 +350,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 1994. It incorporates all the amendments to the Act as at 6 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 19 December 2007.
+This is an eprint of the Income Tax Act 1994. It incorporates all the amendments to the Act as at 7 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 19 December 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -358,6 +359,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [section 164](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226714)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 847–854](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401882)
 
