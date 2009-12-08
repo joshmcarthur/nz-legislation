@@ -10,7 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2008-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 December 2009
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 29th day of September 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to sections 163, 167, and 168 of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Agriculture and Forestry.
+
+Pursuant to [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740), [167](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662744), and [168](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662745) of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -50,7 +58,7 @@ These regulations apply on and after 1 January 2008.
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Act** means the Climate Change Response Act 2002
+**Act** means the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)
 
 **class** means a class defined in the International Code of Botanical Nomenclature (Vienna Code) 2006
 
@@ -62,9 +70,9 @@ These regulations apply on and after 1 January 2008.
 
 **exotic softwoods** means exotic forest species in the class *Coniferopsida* (gymnosperms), other than *Pinus radiata* or Douglas fir
 
-**post-1989 forest land participant** means a person who is a participant under section 54(1)(b) of the Act in relation to an activity listed in Part 1 of Schedule 4 of the Act
+**post-1989 forest land participant** means a person who is a participant under section [54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1 of Schedule 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of the Act
 
-**pre-1990 forest land participant** means a person who is a participant under section 54(1)(a) of the Act in relation to an activity listed in Part 1 of Schedule 3 of the Act
+**pre-1990 forest land participant** means a person who is a participant under section [54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1 of Schedule 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662842) of the Act
 
 **regenerate** includes the commencement of growth as a result of a process other than planting
 
@@ -95,6 +103,14 @@ These regulations apply on and after 1 January 2008.
 - (a) an example is only illustrative of the provision to which it relates and does not limit the provision; and
 - (b) if an example and the provision to which it relates are inconsistent, the provision prevails.
 
+(3) In a formula used in these regulations, ∑ means the summation of the calculated amounts that follow ∑.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(3): added, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
+
 <a id="DLM1633792"></a>
 
 #### 5 Rounding
@@ -108,7 +124,7 @@ If a participant is required under these regulations to collect information or c
 
 #### 6 Mapping information
 
-If these regulations require an application, notice, or emissions return to be submitted with geospatial mapping information about an area of land referred to in that application, notice, or emissions return, the information must be provided in the format prescribed by the chief executive under section 90 of the Act.
+If these regulations require an application, notice, or emissions return to be submitted with geospatial mapping information about an area of land referred to in that application, notice, or emissions return, the information must be provided in the format prescribed by the chief executive under [section 90](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662655) of the Act.
 
 <a id="DLM1633794"></a>
 
@@ -126,7 +142,7 @@ If these regulations require an application, notice, or emissions return to be s
 
 (1) The fees and charges set out in [Schedule 2](#DLM1633709) are payable to the chief executive in respect of the matters to which they relate.
 
-(2) The fees and charges are inclusive of any goods and services tax payable under the Goods and Services Tax Act 1985.
+(2) The fees and charges are inclusive of any goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
 (3) Subject to subclause (4), the fees and charges payable under these regulations are payable to the chief executive,—
 
@@ -159,22 +175,22 @@ If these regulations require an application, notice, or emissions return to be s
 
 - (a) is satisfied that any forest land is pre-1990 forest land; or
 - (b) records any post-1989 forest land as a carbon accounting area in respect of which there is a post-1989 forest land participant; or
-- (c) declares any pre-1990 forest land to be exempt land under section 183 of the Act.
+- (c) declares any pre-1990 forest land to be exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act.
 
 (2) If this regulation applies, the chief executive must,—
 
 - (a) if the forest land is Māori land, give notice to the Registrar of the Maori Land Court in whose jurisdiction the land is located that the land is—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
-  - (iii) exempt land under section 183 of the Act; or
-- (b) if the forest land is registered or provisionally registered under the Land Transfer Act 1952, give notice to the Registrar-General of Land that the land is—
+  - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; or
+- (b) if the forest land is registered or provisionally registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), give notice to the Registrar-General of Land that the land is—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
-  - (iii) exempt land under section 183 of the Act; or
-- (c) if the forest land is registered under the Deeds Registration Act 1908, give notice to the Registrar of Deeds that the land is—
+  - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; or
+- (c) if the forest land is registered under the [Deeds Registration Act 1908](../../../act/public/1908/40-deeds-registration-act-1908.md#DLM141134), give notice to the Registrar of Deeds that the land is—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
-  - (iii) exempt land under section 183 of the Act.
+  - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act.
 
 (3) A notice under subclause (2)—
 
@@ -183,13 +199,13 @@ If these regulations require an application, notice, or emissions return to be s
 - (c) must, if any pre-1990 forest land, post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act, or exempt land constitutes part of a greater area of land contained in a record of the Maori Land Court, computer register, or deeds index, indicate that only part of the land is—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
-  - (iii) exempt land under section 183 of the Act.
+  - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act.
 
 <a id="DLM1633797"></a>
 
 #### 11 Registrar to record notices in relation to status of forest land
 
-A Registrar who receives notice under [regulation 10](#DLM1633713) that land is pre-1990 forest land, post-1989 land that forms part of a carbon accounting area in respect of which a person is a participant under the Act, or exempt land under section 183 of the Act must record the notice in the appropriate record of the Maori Land Court, computer register, or deeds index relating to the land.
+A Registrar who receives notice under [regulation 10](#DLM1633713) that land is pre-1990 forest land, post-1989 land that forms part of a carbon accounting area in respect of which a person is a participant under the Act, or exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act must record the notice in the appropriate record of the Maori Land Court, computer register, or deeds index relating to the land.
 
 <a id="DLM1633749"></a>
 
@@ -200,12 +216,12 @@ A Registrar who receives notice under [regulation 10](#DLM1633713) that land is 
 - (a) the chief executive has notified a Registrar under [regulation 10](#DLM1633713) that any land is—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
-  - (iii) exempt land under section 183 of the Act; and
+  - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; and
 - (b) the chief executive is satisfied that—
   - (i) any land, or part of any land, notified as—
     - (A) pre-1990 forest land is not, or has ceased to be, pre-1990 forest land; or
     - (B) post-1989 forest land is not, or has ceased to be, part of a carbon accounting area in respect of which a person is a participant under the Act; or
-  - (ii) any land or part of the land notified as exempt land under section 183 of the Act is not or has ceased to be exempt land.
+  - (ii) any land or part of the land notified as exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act is not or has ceased to be exempt land.
 
 (2) If this regulation applies, the chief executive must, by notice to the appropriate Registrar, cancel or partially cancel the notice given under [regulation 10](#DLM1633713).
 
@@ -215,7 +231,7 @@ A Registrar who receives notice under [regulation 10](#DLM1633713) that land is 
 - (b) may take any other action in respect of a Maori Land Court record, computer register, or deeds index for the land to ensure that the land is not noted as—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that is part of a carbon accounting area in respect of which a person is a participant under the Act; or
-  - (iii) exempt land under section 183 of the Act.
+  - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act.
 
 (4) A notice under subclause (2) must be in form 2 of [Schedule 3](#DLM1633711) and may contain such additional information as the chief executive thinks fit.
 
@@ -223,7 +239,7 @@ A Registrar who receives notice under [regulation 10](#DLM1633713) that land is 
 
 #### 13 Applications for exemptions for pre-1990 forest land under section 183
 
-An application for a declaration that pre-1990 forest land is exempt land under section 183 of the Act must be accompanied by geospatial mapping information about the area of land in respect of which the exemption is sought.
+An application for a declaration that pre-1990 forest land is exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act must be accompanied by geospatial mapping information about the area of land in respect of which the exemption is sought.
 
 ### Pre-1990 forest land participants
 
@@ -243,8 +259,8 @@ An application for a declaration that pre-1990 forest land is exempt land under 
 
 (3) If a person becomes a pre-1990 forest land participant in a year due to the operation of—
 
-- (a) section 179, the information that must be collected by the participant under subclause (1) must relate to the trees cleared from the land 4 years, 10 years, or 20 years earlier (as relevant), whether or not those trees were cleared by the pre-1990 forest land participant; and
-- (b) section 181(3), the information that must be collected under subclause (1) must relate to the trees cleared from the pre-1990 forest land prior to the forest land being transferred to the pre-1990 forest land participant, or control of the forest land reverting to the pre-1990 forest land participant following the expiry or termination of the forestry right, Crown forest licence, lease, or other agreement that related to the land.
+- (a) [section 179](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662763), the information that must be collected by the participant under subclause (1) must relate to the trees cleared from the land 4 years, 10 years, or 20 years earlier (as relevant), whether or not those trees were cleared by the pre-1990 forest land participant; and
+- (b) [section 181(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662767), the information that must be collected under subclause (1) must relate to the trees cleared from the pre-1990 forest land prior to the forest land being transferred to the pre-1990 forest land participant, or control of the forest land reverting to the pre-1990 forest land participant following the expiry or termination of the forestry right, Crown forest licence, lease, or other agreement that related to the land.
 
 <a id="DLM1633726"></a>
 
@@ -265,7 +281,7 @@ where—
 (2) Application of the tables in [Schedule 4](#DLM1633721) is subject to—
 
 - (a) the rules in [regulation 16](#DLM1633719); and
-- (b) section 186 of the Act, which provides special rules where the trees cleared from pre-1990 forest land are 8 years old or younger.
+- (b) [section 186](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662778) of the Act, which provides special rules where the trees cleared from pre-1990 forest land are 8 years old or younger.
 
 (3) An emissions return submitted by a pre-1990 forest land participant must record the participant's total emissions from deforestation for the emissions return period determined by adding together the emissions from each sub-area, as calculated under subclause (1).
 
@@ -318,7 +334,7 @@ The following rules must be used when applying the tables in [Schedule 4](#DLM16
 
   **Example**
 
-  A participant clears a hectare of intermingled *Pinus radiata* in Otago of which 70% are 30 years old and 30% are 15 years old. The age of those trees is their weighted average age of 25.5 years ((30 years x 0.7) + (15 years x 0.3) = 25.5 years).
+  A participant clears a hectare of intermingled *Pinus radiata* in Otago of which 70% are 30 years old and 30% are 15 years old. The age of those trees is their weighted average age of 25.5 years ((30 years × 0.7) + (15 years × 0.3) = 25.5 years).
 
 - (g) if, under paragraph (f),—
   - (i) the age of the trees is not a whole number, the age must be rounded to the nearest whole number:
@@ -346,7 +362,7 @@ The geospatial mapping information specified in the second column of [Schedule 5
 
 #### 19 Collection of information by post-1989 forest land participants
 
-(1) A post-1989 forest land participant must collect the following information in relation to each carbon accounting area in respect of which the participant is recorded as carrying out an activity listed in Part 1 of Schedule 4 of the Act in a year:
+(1) A post-1989 forest land participant must collect the following information in relation to each carbon accounting area in respect of which the participant is recorded as carrying out an activity listed in [Part 1 of Schedule 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of the Act in a year:
 
 - (a) the area, in hectares, of each forest type in the carbon accounting area and, in relation to each hectare of that forest type,—
   - (i) the name of the forest type; and
@@ -363,16 +379,68 @@ The geospatial mapping information specified in the second column of [Schedule 5
 
 #### 20 Calculation of carbon stock changes by post-1989 forest land participants
 
-(1) A post-1989 forest land participant must calculate the emissions or removals from each carbon accounting area covered by an emissions return for an emissions return period by subtracting the total tonnes of emissions from the sub-areas within the carbon accounting area for the period from the total tonnes of removals from the sub-areas within the carbon accounting area for the period.
+(1) A post-1989 forest land participant must calculate the emissions or removals from each carbon accounting area covered by an emissions return for an emissions return period by determining the carbon stock change in the carbon accounting area in accordance with the following formula:
 
-(2) A post-1989 forest land participant must calculate the emissions or removals from each sub-area within a carbon accounting area covered by an emissions return for the emissions return period by calculating the carbon stock change in that sub-area.
+CS<sub>change</sub> = ∑(CS<sub>closing</sub>) − ∑(CS<sub>opening</sub>)
 
-(3) Carbon stock change must be calculated by determining the carbon stock for the sub-area at the beginning of the emissions return period (**A**) and the carbon stock of the sub-area at the end of the emissions return period (**B**), and subtracting A from B.
+where—
 
-(4) If the carbon stock change for a sub-area is—
+*CS<sub>change</sub>* is the carbon stock change for the carbon accounting area in the emissions return period
+
+*CS<sub>closing</sub>* is the carbon stock of each sub-area within the carbon accounting area at the end of the emissions return period, calculated in accordance with [regulation 21](#DLM1633742)
+
+*CS<sub>opening</sub>* is, subject to [regulation 20A](#DLM2645834), the carbon stock of each sub-area within the carbon accounting area at the beginning of the emissions return period, calculated in accordance with [regulation 21](#DLM1633742).
+
+(2) If the carbon stock change for a carbon accounting area in an emissions return period is—
 
 - (a) positive, the change is a removal; or
 - (b) negative, the change is an emission.
+
+(3) This regulation is subject to [regulation 20A](#DLM2645834).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
+
+<a id="DLM2645834"></a>
+
+#### 20A Calculation of carbon stock changes when new carbon accounting area is constituted from post-1989 forest land from another carbon accounting area
+
+(1) This regulation applies if a carbon accounting area (**CAA2**) has been constituted from the whole or part of another carbon accounting area or areas under [section 188(7)(b)(ii)(B)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662781) or [192(3)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662791) of the Act.
+
+(2) For the purposes of calculating carbon stock change in CAA2 under [regulation 20(1)](#DLM1633731) in an emissions return period that commences on the date of constitution of CAA2, CS<sub>opening</sub> is the figure determined using the following formula:
+
+CS<sub>opening</sub> = ∑(CSp<sub>closing</sub>)
+
+where—
+
+*CS<sub>opening</sub>* is the carbon stock for CAA2 at the beginning of the emissions return period
+
+*CSp<sub>closing</sub>* is the carbon stock at the beginning of the emissions return period for each part of CAA2 formed from another carbon accounting area, as calculated under subclause (3).
+
+(3) For the purposes of subclause (2), CSp<sub>closing</sub> must be calculated using the following formula:
+
+CSp<sub>closing</sub> = CS<sub>CAA1</sub>/H<sub>CAA1</sub> × Hp<sub>CAA1</sub>
+
+where—
+
+*CSp<sub>closing</sub>* is the carbon stock at the beginning of the emissions return period for the part of CAA2 that has been formed from CAA1
+
+*CS<sub>CAA1</sub>* is the total carbon stock for CAA1 at the end of the period covered by the return submitted under [section 191](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662790) or [193](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662795) of the Act for CAA1 (as calculated under [regulation 21](#DLM1633742))
+
+*H<sub>CAA1</sub>* is the number of hectares in CAA1 (immediately before constitution of CAA2)
+
+*Hp<sub>CAA1</sub>* is the number of hectares of the part of CAA1 that forms part of CAA2.
+
+(4) For the purpose of subclause (3), CAA1 means the carbon accounting area from which CAA2 formed part.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20A: inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
 
 <a id="DLM1633742"></a>
 
@@ -466,7 +534,7 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 
   **Example**
 
-  A participant has a hectare of intermingled *Pinus radiata* of which 70% are 30 years old and 30% are 15 years old. The age of those trees is their weighted average age of 25.5 years ((30 years x 0.7) + (15 years x 0.3) = 25.5 years).
+  A participant has a hectare of intermingled *Pinus radiata* of which 70% are 30 years old and 30% are 15 years old. The age of those trees is their weighted average age of 25.5 years ((30 years × 0.7) + (15 years × 0.3) = 25.5 years).
 
 - (g) if, under paragraph (f),—
   - (i) the age of the trees is not a whole number, the age must be rounded to the nearest whole number:
@@ -1153,25 +1221,53 @@ Signature:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM1634067"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the day after the date of their notification in the *Gazette*,—
-
-- set out the data and information obligations of pre-1990 forest land participants and post-1989 forest land participants; and
-- prescribe the methods for calculating—
-  - emissions from deforestation of pre-1990 forest land; and
-  - emissions and removals for post-1989 forest land; and
-- specify—
-  - the mapping information to be provided with applications and returns; and
-  - the fees for post-1989 forest land participants; and
-  - the requirements and forms for notifying the status of forest land to Registrars.
-
 Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 2 October 2008.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the regulations to the regulations as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57): [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617)
