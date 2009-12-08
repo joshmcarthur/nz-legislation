@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 8 December 2009
 
 **Assent:** 1 November 1961
 
@@ -3913,32 +3913,25 @@ Culpable homicide is murder in each of the following cases:
 
 #### 169 Provocation
 
-(1) Culpable homicide that would otherwise be murder may be reduced to manslaughter if the person who caused the death did so under provocation.
+<details><summary>Amendment history</summary>
 
-(2) Anything done or said may be provocation if—
+- Section 169: repealed, on 8 December 2009, by [section 4](../2009/64-crimes-provocation-repeal-amendment-act-2009.md#DLM2258108) of the Crimes (Provocation Repeal) Amendment Act 2009 (2009 No 64).
 
-- (a) in the circumstances of the case it was sufficient to deprive a person having the power of self-control of an ordinary person, but otherwise having the characteristics of the offender, of the power of self-control; and
-- (b) it did in fact deprive the offender of the power of self-control and thereby induced him to commit the act of homicide.
+</details>
 
-(3) Whether there is any evidence of provocation is a question of law.
-
-(4) Whether, if there is evidence of provocation, the provocation was sufficient as aforesaid, and whether it did in fact deprive the offender of the power of self-control and thereby induced him to commit the act of homicide, are questions of fact.
-
-(5) No one shall be held to give provocation to another by lawfully exercising any power conferred by law, or by doing anything which the offender incited him to do in order to provide the offender with an excuse for killing or doing bodily harm to any person.
-
-(6) This section shall apply in any case where the provocation was given by the person killed, and also in any case where the offender, under provocation given by one person, by accident or mistake killed another person.
-
-(7) The fact that by virtue of this section one party to a homicide has not been or is not liable to be convicted of murder shall not affect the question whether the homicide amounted to murder in the case of any other party to it.
-
-1908 No 32 s 184
+*\[Repealed\]*
 
 <a id="DLM329318"></a>
 
 #### 170 Illegal arrest may be evidence of provocation
 
-An illegal arrest shall not necessarily reduce the offence from murder to manslaughter; but if the illegality was known to the offender it may be evidence of provocation.
+<details><summary>Amendment history</summary>
 
-1908 No 32 s 185
+- Section 170: repealed, on 8 December 2009, by [section 4](../2009/64-crimes-provocation-repeal-amendment-act-2009.md#DLM2258108) of the Crimes (Provocation Repeal) Amendment Act 2009 (2009 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM329319"></a>
 
@@ -12640,7 +12633,7 @@ Despite [section 384A](#DLM1402138) of the Crimes Act 1961, every appeal filed b
 
 ### 1 General
 
-This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 1 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 8 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -12680,6 +12673,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crimes (Provocation Repeal) Amendment Act 2009](../2009/64-crimes-provocation-repeal-amendment-act-2009.md#DLM2258100) (2009 No 64)
 
 [Crimes Amendment Act 2009](../2009/47-crimes-amendment-act-2009.md#DLM1815400) (2009 No 47)
 
