@@ -10,7 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2009-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 December 2009
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Sir Peter Blanchard, Administrator of the Government
 At Wellington this 28th day of September 2009
 
 Present:<br>His Excellency the Administrator of the Government in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry for the Environment.
 
 Pursuant to [section 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) of the Climate Change Response Act 2002, His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues, makes the following regulations.
 
@@ -63,20 +71,34 @@ These regulations come into force on 1 January 2010.
 
 **category**, in relation to coal, means,—
 
-- (a) if there is no unique emissions factor for fugitive coal seam gas in force in relation to the coal, a category specified in [Part A](#DLM2390304) of Table 3 of Schedule 2; or
+- (a) if there is no unique emissions factor for fugitive coal seam gas in force in relation to the coal, a category specified in [Part A](#DLM2390304) of table 3 of Schedule 2; or
 - (b) if a unique emissions factor for fugitive coal seam gas is in force in relation to the coal, the category of coal to which the unique emissions factor relates
 
 **chief executive** means the chief executive of the department responsible for the administration of [Part 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662481) of the Act
 
 **class** has the meaning set out in [regulation 4](#DLM2390306)
 
-**coal miner** means a person who is required to comply with [regulations 10](#DLM2390309) and [11](#DLM2390311), or a wholly owned subsidiary of the person
+**coal miner** means—
+
+- (a) a person who is required to comply with [regulations 10](#DLM2390309) and [11](#DLM2390311); or
+- (b) a person who is—
+  - (i) a wholly owned subsidiary of a person referred to in paragraph (a); or
+  - (ii) a holding company of which a person referred to in paragraph (a) is the wholly owned subsidiary; or
+  - (iii) a wholly owned subsidiary of a holding company of which a person referred to in paragraph (a) is also a wholly owned subsidiary
 
 **customs point** means the point where goods are entered for import under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or export under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **flare**, in relation to natural gas, means dispose of by combusting in flares or burners during the production and processing of natural gas
 
-**gas miner** means a person who is required to comply with [regulations 16](#DLM2390315) and [17](#DLM2390317), or a wholly owned subsidiary of the person
+**gas miner** means—
+
+- (a) a person who is required to comply with [regulations 16](#DLM2390315) and [17](#DLM2390317); or
+- (b) a person who is—
+  - (i) a wholly owned subsidiary of a person referred to in paragraph (a); or
+  - (ii) a holding company of which a person referred to in paragraph (a) is the wholly owned subsidiary; or
+  - (iii) a wholly owned subsidiary of a holding company of which a person referred to in paragraph (a) is also a wholly owned subsidiary
+
+**holding company** has the same meaning as in [section 5](../../../act/public/1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
 **lignite** has the meaning set out in [Schedule 2](#DLM2390302)
 
@@ -155,6 +177,14 @@ These regulations come into force on 1 January 2010.
 - (a) its use to calculate emissions has been approved by the chief executive under [section 91(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act; and
 - (b) the approval has not ceased to have effect under [section 91(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **coal miner**: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3(1) **gas miner**: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3(1) **holding company**: inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
+
 <a id="DLM2391635"></a>
 
 #### 4 Meaning of class
@@ -162,13 +192,13 @@ These regulations come into force on 1 January 2010.
 In these regulations, unless the context otherwise requires, **class**,—
 
 - (a) in relation to importing coal, means,—
-  - (i) if there is no unique emissions factor in force in relation to the coal, a class of coal listed in the first column of [Table 1](#DLM2390347) of Schedule 2:
+  - (i) if there is no unique emissions factor in force in relation to the coal, a class of coal listed in the first column of [table 1](#DLM2390347) of Schedule 2:
   - (ii) if a unique emissions factor is in force in relation to the coal, the class of coal to which the unique emissions factor relates:
 - (b) in relation to mining coal and purchasing coal, means,—
-  - (i) if there is no unique emissions factor in force in relation to the coal, a class of coal listed in the first column of [Table 2](#DLM2390349) of Schedule 2:
+  - (i) if there is no unique emissions factor in force in relation to the coal, a class of coal listed in the first column of [table 2](#DLM2390349) of Schedule 2:
   - (ii) if a unique emissions factor is in force in relation to the coal, the class of coal to which the unique emissions factor relates:
 - (c) in relation to importing natural gas, means any of the following:
-  - (i) a class of natural gas listed in the first column of [Table 4](#DLM2390351) of Schedule 2:
+  - (i) a class of natural gas listed in the first column of [table 4](#DLM2390351) of Schedule 2:
   - (ii) a commercially produced blend of LPG with a propane content other than 60% by volume:
 - (d) in relation to mining natural gas, means any of the following:
   - (i) a clearly defined stream of natural gas—
@@ -181,14 +211,14 @@ In these regulations, unless the context otherwise requires, **class**,—
 - (e) in relation to purchasing natural gas, means,—
   - (i) if there is no unique emissions factor in force in relation to the natural gas,—
     - (A) a class of natural gas listed in paragraph (d); or
-    - (B) a class of natural gas defined by reference to the field at which it is mined as specified in [Table 10](#DLM2390353) of Schedule 2:
+    - (B) a class of natural gas defined by reference to the field at which it is mined as specified in [table 10](#DLM2390353) of Schedule 2:
   - (ii) if a unique emissions factor is in force in relation to the natural gas, the class of natural gas to which the unique emissions factor relates:
 - (f) in relation to geothermal fluid, means,—
-  - (i) if there is no unique emissions factor in force in relation to the geothermal fluid, a class of geothermal fluid described in the first column of [Part A](#DLM2390355) or [Part B](#DLM2390357) of Table 6 of Schedule 2:
+  - (i) if there is no unique emissions factor in force in relation to the geothermal fluid, a class of geothermal fluid described in the first column of [Part A](#DLM2390355) or [Part B](#DLM2390357) of table 6 of Schedule 2:
   - (ii) if a unique emissions factor is in force in relation to the geothermal fluid, the class of geothermal fluid to which the unique emissions factor relates:
 - (g) in relation to used oil, waste oil, used tyres, or waste, means,—
   - (i) if there is no unique emissions factor in force in relation to the used oil, waste oil, used tyres, or waste,—
-    - (A) a class of used oil, waste oil, used tyres or waste listed in the first column of [Table 7](#DLM2390359) of Schedule 2; or
+    - (A) a class of used oil, waste oil, used tyres or waste listed in the first column of [table 7](#DLM2390359) of Schedule 2; or
     - (B) a subset of a class referred to in subsubparagraph (A), which is combusted in particular equipment:
   - (ii) if there is a unique emissions factor in force in relation to used oil, waste oil, used tyres, or waste, the class of used oil, waste oil, used tyres, or waste to which the unique emissions factor relates.
 
@@ -249,7 +279,7 @@ where—
 
 *E* is the emissions for the class of coal in tonnes
 
-*EF* is,—<br>- (a) in relation to a class of coal for which no unique emissions factor is in force, the emissions factor for the class of coal from [Table 1](#DLM2390347) in Schedule 2:<br>- (b) in relation to a class of coal for which a unique emissions factor is in force, the unique emissions factor
+*EF* is,—<br>- (a) in relation to a class of coal for which no unique emissions factor is in force, the emissions factor for the class of coal from [table 1](#DLM2390347) in Schedule 2:<br>- (b) in relation to a class of coal for which a unique emissions factor is in force, the unique emissions factor
 
 *S* is—<br>- (a) the figure determined in accordance with [Schedule 1](#DLM2390374) if the person—<br>- (i) includes a stockpile adjustment for the class of coal; or<br>- (ii) does not include a stockpile adjustment, but a stockpile adjustment was included when emissions from importing the class of coal were calculated and reported in the previous emissions return submitted for the activity; or<br>- (b) zero, if the person does not include a stockpile adjustment for the class of coal and—<br>- (i) it is the person’s first emissions return for the activity; or<br>- (ii) a stockpile adjustment was not included when emissions from importing the class of coal were calculated and reported in the previous emissions return submitted for the activity.
 
@@ -273,8 +303,10 @@ where—
 
 (1) The following information must be collected and recorded in relation to each class of mined coal for the year:
 
-- (a) the total number of tonnes of mined coal of the class sold by the person in the year (including for export) to persons other than opt-in coal participants, as recorded at the point of sale; and
+- (a) the total number of tonnes of mined coal of the class sold by the person in the year (including for export) as recorded at the point of sale; and
 - (b) the calorific value of the coal referred to in paragraph (a); and
+- (ba) the total number of tonnes of mined coal of the class sold by the person in the year to each opt-in coal participant, as recorded at the point of sale; and
+- (bb) the calorific value of the coal referred to in paragraph (ba); and
 - (c) the total number of tonnes of mined coal of the class exported by the person in the year, as recorded at the customs point; and
 - (d) the calorific value of the coal referred to in paragraph (c); and
 - (e) the total number of tonnes of mined coal of the class combusted by the person in the year; and
@@ -287,7 +319,22 @@ where—
 - (a) the total number of tonnes of coal mined from each category in the year; and
 - (b) the total number of tonnes of methane flared, combusted for energy, or otherwise oxidised in the year.
 
-(3) For the purposes of subclause (1)(a), mined coal sold to opt-in coal participants includes coal that is sold by the person to a wholly owned subsidiary of the person, which is then on-sold by the subsidiary to an opt-in participant.
+(3) For the purposes of subclause (1)(ba) and [regulation 11](#DLM2390311), mined coal sold to an opt-in coal participant includes coal that—
+
+- (a) is sold by the person to any of the following related persons:
+  - (i) a wholly owned subsidiary of the person:
+  - (ii) a holding company of which the person is the wholly owned subsidiary:
+  - (iii) a wholly owned subsidiary of a holding company of which the person is also a wholly owned subsidiary; and
+- (b) is then on-sold by the related person to the opt-in participant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(a): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 10(1)(ba): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 10(1)(bb): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 10(3): substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
 
 <a id="DLM2390311"></a>
 
@@ -295,11 +342,13 @@ where—
 
 (1) Emissions for the year in relation to each class of mined coal must be calculated in accordance with the following formula:
 
-E = ((A × CV) + (C × CV) + (D × CV) − (B × CV)) × EF<sub>1</sub>
+E = ((A × CV) + (C × CV) + (D × CV) − (B × CV) − (BA × CV)) × EF<sub>1</sub>
 
 where—
 
 *A* is the total number of tonnes of coal of the class sold by the person in the year, as recorded under [regulation 10(1)(a)](#DLM2390309)
+
+*BA* is the total number of tonnes of coal of the class sold by the person in the year to opt-in coal participants, as recorded under [regulation 10(1)(ba)](#DLM2390309)
 
 *B* is the total number of tonnes of the class of coal exported by the person in the year, as recorded under [regulation 10(1)(c)](#DLM2390309)
 
@@ -311,7 +360,7 @@ where—
 
 *E* is the emissions for the class of coal in tonnes
 
-*EF<sub>1</sub>* is,—<br>- (a) in relation to a class of coal for which no unique emissions factor is in force, the emissions factor for the class of coal from [Table 2](#DLM2390349) in Schedule 2:<br>- (b) in relation to a class of coal for which a unique emissions factor is in force, the unique emissions factor.
+*EF<sub>1</sub>* is,—<br>- (a) in relation to a class of coal for which no unique emissions factor is in force, the emissions factor for the class of coal from [table 2](#DLM2390349) in Schedule 2:<br>- (b) in relation to a class of coal for which a unique emissions factor is in force, the unique emissions factor.
 
 (2) Emissions for the year in relation to fugitive coal seam gas from each category of coal must be calculated in accordance with the following formula:
 
@@ -321,7 +370,7 @@ where—
 
 *E<sub>CSG</sub>* is the emissions for fugitive coal seam gas from coal mined from the category of coal in tonnes
 
-*EF<sub>2</sub>* is,—<br>- (a) in relation to a category of coal for which no unique emissions factor is in force, the emissions factor for fugitive coal seam gas for the category, as specified in [Part A](#DLM2390304) of Table 3 of Schedule 2:<br>- (b) in relation to a category of coal for which a unique emissions factor is in force, the unique emissions factor
+*EF<sub>2</sub>* is,—<br>- (a) in relation to a category of coal for which no unique emissions factor is in force, the emissions factor for fugitive coal seam gas for the category, as specified in [Part A](#DLM2390304) of table 3 of Schedule 2:<br>- (b) in relation to a category of coal for which a unique emissions factor is in force, the unique emissions factor
 
 *F* is the total number of tonnes of coal from the category mined by the person in the year, as recorded under [regulation 10(2)(a)](#DLM2390309).
 
@@ -335,13 +384,20 @@ where—
 
 *E<sub>CSG</sub>* is the emissions from fugitive coal seam gas for each category of coal for the year, as calculated under subclause (2)
 
-*EF<sub>FLA</sub>* is the emissions factor for flaring, combusting for energy, or otherwise oxidising specified in [Part B](#DLM2390390) of Table 3 of Schedule 2
+*EF<sub>FLA</sub>* is the emissions factor for flaring, combusting for energy, or otherwise oxidising specified in [Part B](#DLM2390390) of table 3 of Schedule 2
 
 *G* is the total number of tonnes of methane flared, combusted for energy, or otherwise oxidised by the person in the year, as recorded under [regulation 10(2)(b)](#DLM2390309)
 
 *TE* is the total emissions for the activity of mining coal for the year in tonnes.
 
 (4) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1) formula: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 11(1) formula item BA: inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
 
 ### Importing natural gas
 
@@ -390,7 +446,7 @@ where—
 
 *E* is the emissions for the class of natural gas in tonnes
 
-*EF<sub>1</sub>* is,—<br>- (a) if the class of natural gas is a class of LPG with a propane content other than 60% by volume, the emissions factor for the class calculated in accordance with subclause (2); and<br>- (b) in any other case, the emissions factor for the class of natural gas from [Table 4](#DLM2390351) in Schedule 2.
+*EF<sub>1</sub>* is,—<br>- (a) if the class of natural gas is a class of LPG with a propane content other than 60% by volume, the emissions factor for the class calculated in accordance with subclause (2); and<br>- (b) in any other case, the emissions factor for the class of natural gas from [table 4](#DLM2390351) in Schedule 2.
 
 (2) For the purposes of subclause (1), the emissions factor for a class of LPG with a propane content other than 60% by volume must be calculated as follows:
 
@@ -400,14 +456,13 @@ where—
 
 *EF* is the emissions factor for the class of LPG
 
-*EF<sub>LPG</sub>* is the carbon dioxide emissions factor for LPG calculated as follows:<br>|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| EF<sub>LPG</sub> | = |  | 3.029 − | (18.09 × v<sub>PRO</sub>) |
-|  |  | 572.6 − (65.9 × v<sub>PRO</sub>) |  |  |<br>where—<br>*v<sub>PRO</sub>* is the volume fraction of propane in the LPG
+*EF<sub>LPG</sub>* is the carbon dioxide emissions factor for LPG calculated as follows:<br>|  |
+| --- |
+| ![Image](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009/climater14.jpg) |<br>where—<br>*v<sub>PRO</sub>* is the volume fraction of propane in the LPG
 
-*EF<sub>M+N</sub>* is the aggregate emission factor for CH<sub>4</sub> and N<sub>2</sub>O emissions for natural gas expressed in tCO<sub>2</sub>e/t from [Table 5](#DLM2391207) in Schedule 2
+*EF<sub>M+N</sub>* is the aggregate emission factor for CH<sub>4</sub> and N<sub>2</sub>O emissions for natural gas expressed in tCO<sub>2</sub>e/t from [table 5](#DLM2391207) in Schedule 2
 
-*OF<sub>GAS</sub>* is the oxidation factor for gas (other than flared) from [Table 5](#DLM2391207) in Schedule 2.
+*OF<sub>GAS</sub>* is the oxidation factor for gas (other than flared) from [table 5](#DLM2391207) in Schedule 2.
 
 (3) Emissions for LNG for the year must be calculated in accordance with the following formula:
 
@@ -419,7 +474,7 @@ where—
 
 *D* is the total number of terajoules of LNG exported by the person in the year, as recorded under [regulation 13(2)(b)](#DLM2390327)
 
-*EF<sub>GAS</sub>* is the emissions factor for imported LNG from [Table 4](#DLM2390351) in Schedule 2
+*EF<sub>GAS</sub>* is the emissions factor for imported LNG from [table 4](#DLM2390351) in Schedule 2
 
 *E<sub>LNG</sub>* is the emissions for LNG in tonnes
 
@@ -465,24 +520,25 @@ where—
 
 #### 16 Collection and recording of information for purpose of calculating emissions from natural gas mined other than for export
 
-(1) The following information must be collected and recorded in relation to mined natural gas for the year from each field listed in [Table 10](#DLM2390353) in Schedule 2:
+(1) The following information must be collected and recorded in relation to mined natural gas for the year from each field, including (but not limited to) a field listed in [table 10](#DLM2390353) in Schedule 2:
 
-- (a) the total number of tonnes of mined natural gas of each class sold by the person in the year (including for export) to persons (other than opt-in natural gas participants), as measured at the point of sale; and
-- (b) the total number of tonnes of mined natural gas of each class exported by the person in the year, as measured at the point of sale; and
+- (a) the total number of tonnes of mined natural gas of each class sold by the person in the year (including for export), as measured at the point of sale; and
+- (b) the total number of tonnes of mined natural gas of each class exported by the person or a third party in the year, as recorded at the customs point; and
+- (ba) the total number of tonnes of mined natural gas of each class sold by the person in the year to each opt-in natural gas participant, as measured at the point of sale; and
 - (c) the total number of tonnes of mined natural gas combusted by the person for own use before the point of sale in the year; and
 - (d) the total number of tonnes of mined natural gas flared by the person before the point of sale in the year, that are not recorded under paragraph (c); and
 - (e) in respect of each of the quantities of mined natural gas referred to in paragraphs (a) to (d),—
   - (i) the mass fraction of carbon in the gas, as determined by reference to the results of the tests in subclause (3), or the accounting system referred to in subclause (4), as relevant; and
   - (ii) the total terajoules of the gas, as determined by reference to the results of the tests in subclause (3) or the accounting system referred to in subclause (4), as relevant.
 
-(2) The following information must be collected and recorded in relation to natural gas that is vented by the person in the year from each field listed in [Table 10](#DLM2390353) in Schedule 2:
+(2) The following information must be collected and recorded in relation to natural gas that is vented by the person in the year from each field, including (but not limited to) a field listed listed in [table 10](#DLM2390353) in Schedule 2:
 
 - (a) the total number of tonnes of natural gas vented by the person before the point of sale in the year; and
 - (b) in respect of the natural gas referred to in paragraph (a),—
   - (i) the mass fraction of carbon dioxide in the gas, as determined by the accounting system referred to in subclause (4); and
   - (ii) the mass fraction of methane in the gas, as determined by the accounting system referred to in subclause (4).
 
-(3) To obtain the information required by subclause (1)(e) in respect of the natural gas referred to in subclause (1)(a) and (b),—
+(3) To obtain the information required by subclause (1)(e) in respect of the natural gas referred to in subclause (1)(a), (b), and (ba),—
 
 - (a) the gas must be sampled with continuous monitoring equipment where available at least every 30 minutes, or, where this is not available, periodically with sufficient frequency to be representative of the information sought, but at least at intervals of not longer than 3 months, and in accordance with—
   - (i) GPA 2166:2005 (obtaining natural gas samples for analysis by gas chromatography, Parts 1–8); or
@@ -493,16 +549,41 @@ where—
 
 (4) To obtain the information required by subclause (1)(e) (in respect of the natural gas referred to in subclause (1)(c) and (d)) and subclause (2)(b) (in respect of the natural gas referred to in subclause (2)(a)), the person must use a hydrocarbon accounting system.
 
-(5) For the purposes of subclause (1)(a) and [regulation 17(1)(a)](#DLM2390317), mined natural gas sold to opt-in natural gas participants includes natural gas that is sold by the person to a wholly owned subsidiary of the person, which is then on-sold by the subsidiary to an opt-in participant.
+(5) For the purposes of subclause (1)(ba) and [regulation 17](#DLM2390317), mined natural gas sold to an opt-in natural gas participant includes natural gas that—
+
+- (a) is sold by the person to any of the following related persons:
+  - (i) a wholly owned subsidiary of the person:
+  - (ii) a holding company of which the person is the wholly owned subsidiary:
+  - (iii) a wholly owned subsidiary of a holding company of which the person is also a wholly owned subsidiary; and
+- (b) is then on-sold by the related person to the opt-in participant.
+
+(6) In this regulation,—
+
+- (a) **third party** means a person, other than an opt-in natural gas participant, who purchased the mined natural gas from the person required to comply with this regulation and [regulation 17](#DLM2390317); and
+- (b) the information required to be collected under subclause (1)(e) in relation to the quantity of mined natural gas of a class exported by the person or a third party in a year must be collected at the point of sale.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 16(1)(a): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 16(1)(b): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 16(1)(ba): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 16(2): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 16(3): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 16(5): substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 16(6): added, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
 
 <a id="DLM2390317"></a>
 
 #### 17 Method of calculating emissions from natural gas mined other than for export
 
-(1) Emissions for the year in relation to each field listed in [Table 10](#DLM2390353) in Schedule 2 must be calculated by calculating the emissions from each of the following quantities of mined natural gas in accordance with the formula in subclause (2) and adding them together under subclause (4):
+(1) Emissions for the year in relation to each field, including (but not limited to) a field listed in [table 10](#DLM2390353) of Schedule 2, must be calculated by calculating the emissions from each of the following quantities of mined natural gas in accordance with the formula in subclause (2) and adding them together under subclause (4):
 
-- (a) each class of mined natural gas from the field sold by the person in the year (including for export) to persons other than opt-in natural gas participants, as recorded under [regulation 16(1)(a)](#DLM2390315); and
-- (b) each class of mined natural gas from the field exported by the person in the year, as recorded under [regulation 16(1)(b)](#DLM2390315); and
+- (a) each class of mined natural gas from the field sold by the person in the year (including for export), as recorded under [regulation 16(1)(a)](#DLM2390315); and
+- (b) each class of mined natural gas from the field exported by the person or a third party in the year, as recorded under [regulation 16(1)(b)](#DLM2390315); and
+- (ba) each class of mined natural gas from the field sold by the person in the year to opt-in natural gas participants, as recorded under [regulation 16(1)(ba)](#DLM2390315); and
 - (c) mined natural gas from the field combusted by the person for own use in the year, as recorded under [regulation 16(1)(c)](#DLM2390315); and
 - (d) mined natural gas from the field flared by the person before the point of sale in the year, as recorded under [regulation 16(1)(d)](#DLM2390315).
 
@@ -518,15 +599,15 @@ where—
 
 *E* is the emissions from the quantity of natural gas in tonnes
 
-*EF<sub>C</sub>* the emissions factor for carbon content listed in Table 9 of Schedule 2
+*EF<sub>C</sub>* the emissions factor for carbon content listed in table 9 of Schedule 2
 
-*EF<sub>M+N</sub>* is the aggregate emissions factor for CH<sub>4</sub> and N<sub>2</sub>O emissions for natural gas expressed in tCO<sub>2</sub>e/TJ from [Table 5](#DLM2391207) of Schedule 2
+*EF<sub>M+N</sub>* is the aggregate emissions factor for CH<sub>4</sub> and N<sub>2</sub>O emissions for natural gas expressed in tCO<sub>2</sub>e/TJ from [table 5](#DLM2391207) of Schedule 2
 
 *m<sub>C</sub>* is the mass fraction of carbon in the quantity of gas as recorded under [regulation 16(1)(e)(i)](#DLM2390315)
 
-*OF<sub>GAS</sub>* is an oxidation factor—<br>- (a) of 1.0 for any class of natural gas that is injected into a high-pressure transmission pipeline:<br>- (b) from [Table 5](#DLM2391207) of Schedule 2 for any other class or quantity of gas.
+*OF<sub>GAS</sub>* is an oxidation factor—<br>- (a) of 1.0 for any class of natural gas that is injected into a high-pressure transmission pipeline:<br>- (b) from [table 5](#DLM2391207) of Schedule 2 for any other class or quantity of gas.
 
-(3) Emissions in relation to venting from each field listed in [Table 10](#DLM2390353) of Schedule 2 by the person in the year must be calculated in accordance with the following formula:
+(3) Emissions in relation to venting from each field, including (but not limited to) a field listed in [table 10](#DLM2390353) of Schedule 2, by the person in the year must be calculated in accordance with the following formula:
 
 V = (m<sub>CO2</sub> + (21× m<sub>CH4</sub>)) × C
 
@@ -542,13 +623,15 @@ where—
 
 (4) Total emissions from each field for the year must be calculated as follows:
 
-E<sub>field</sub> = ∑(ES) + U + F + V − ∑(EE)
+E<sub>field</sub> = ∑(ES) + U + F + V − ∑(EE) − ∑(EO)
 
 where—
 
 *E<sub>field</sub>* is the total emissions for the field for the year in tonnes
 
-*EE* is the emissions from each class of mined natural gas from the field exported by the person in the year, as calculated under subclause (2)
+*EE* is the emissions from each class of mined natural gas from the field exported by the person or a third party in the year, as calculated under subclause (2)
+
+*EO* is the emissions from each class of mined natural gas from the field sold by the person in the year to opt-in natural gas participants, as calculated under subclause (2)
 
 *F* is the emissions from flaring natural gas from the field by the person for the year, as calculated under subclause (2)
 
@@ -561,6 +644,19 @@ where—
 (5) An emissions return submitted by a person required to comply with this regulation must record the person's total emissions from the activity of mining natural gas other than for export, calculated by adding together the emissions from each field calculated under subclause (4).
 
 (6) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 17(1)(a): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 17(1)(b): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 17(1)(ba): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 17(3): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 17(4) formula: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 17(4) formula item EE: amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 17(4) formula item EO: inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
 
 ### Using geothermal fluid
 
@@ -576,8 +672,8 @@ A person must comply with [regulations 19](#DLM2391609) and [20](#DLM2391611) if
 
 (1) The following information must be collected and recorded in relation to each class of geothermal fluid used in the year for the purpose of generating electricity or industrial heat:
 
-- (a) for a class referred to in [Part A](#DLM2390355) of Table 6 of Schedule 2, or a class defined in a unique emissions factor approval that relates to a plant that uses, or makes a particular use of, geothermal steam, the total number of tonnes of geothermal production steam used by the person in the year; and
-- (b) for a class referred to in [Part B](#DLM2390357) of Table 6 of Schedule 2, or a class defined in a unique emissions factor approval by reference to a plant that uses, or makes a particular use of, geothermal fluid that does not relate to steam production, the total number of tonnes of 2-phase geothermal fluid used by the person in the year.
+- (a) for a class referred to in [Part A](#DLM2390355) of table 6 of Schedule 2, or a class defined in a unique emissions factor approval that relates to a plant that uses, or makes a particular use of, geothermal steam, the total number of tonnes of geothermal production steam used by the person in the year; and
+- (b) for a class referred to in [Part B](#DLM2390357) of table 6 of Schedule 2, or a class defined in a unique emissions factor approval by reference to a plant that uses, or makes a particular use of, geothermal fluid that does not relate to steam production, the total number of tonnes of 2-phase geothermal fluid used by the person in the year.
 
 (2) For the purposes of subclause (1)(a), geothermal production steam used—
 
@@ -601,7 +697,7 @@ where—
 
 *E* is the emissions for the class of geothermal fluid used in tonnes
 
-*EF* is,—<br>- (a) in relation to a class of geothermal fluid listed in [Part A](#DLM2390355) of Table 6 in Schedule 2 for which no unique emissions factor is in force, the emissions factor for the class of geothermal fluid from that table; and<br>- (b) in relation to a class of geothermal fluid defined in an approval to use a unique emissions factor, the unique emissions factor for that class.
+*EF* is,—<br>- (a) in relation to a class of geothermal fluid listed in [Part A](#DLM2390355) of table 6 in Schedule 2 for which no unique emissions factor is in force, the emissions factor for the class of geothermal fluid from that table; and<br>- (b) in relation to a class of geothermal fluid defined in an approval to use a unique emissions factor, the unique emissions factor for that class.
 
 (2) Emissions in relation to each class of geothermal fluid referred to in [regulation 19(1)(b)](#DLM2391609) used for the purpose of generating electricity or industrial heat by the person in the year must be calculated in accordance with the following formula:
 
@@ -613,7 +709,7 @@ where—
 
 *E* is the emissions for the class of geothermal fluid used in tonnes
 
-*EF* is,—<br>- (a) in relation to a class of geothermal fluid listed in [Part B](#DLM2390357) of Table 6 in Schedule 2 for which no unique emissions factor is in force, the emissions factor for the class of geothermal fluid from that table; and<br>- (b) in relation to a class of geothermal fluid defined in an approval to use a unique emissions factor, the unique emissions factor for that class.
+*EF* is,—<br>- (a) in relation to a class of geothermal fluid listed in [Part B](#DLM2390357) of table 6 in Schedule 2 for which no unique emissions factor is in force, the emissions factor for the class of geothermal fluid from that table; and<br>- (b) in relation to a class of geothermal fluid defined in an approval to use a unique emissions factor, the unique emissions factor for that class.
 
 (3) An emissions return submitted by a person who is required to comply with this regulation must record the person’s total emissions from the activity of using geothermal fluid for the purpose of generating electricity or industrial heat in the relevant year, calculated by adding together the emissions for each class of geothermal fluid used, as calculated under subclauses (1) and (2).
 
@@ -662,7 +758,7 @@ A person who wishes to use the standard method option 1 to calculate emissions f
 
   *E<sub>1</sub>* is the emissions for the class of used or waste oil, used tyres, or waste combusted in the year in tonnes
 
-  *EF* is,—<br>- (a) in relation to a class of used or waste oil, used tyres, or waste for which no unique emissions factor is in force, the emissions factor for the class of used or waste oil, used tyres, or waste from [Table 7](#DLM2390359) in Schedule 2:<br>- (b) in relation to a class of used or waste oil, used tyres, or waste for which a unique emissions factor is in force, the unique emissions factor.
+  *EF* is,—<br>- (a) in relation to a class of used or waste oil, used tyres, or waste for which no unique emissions factor is in force, the emissions factor for the class of used or waste oil, used tyres, or waste from [table 7](#DLM2390359) in Schedule 2:<br>- (b) in relation to a class of used or waste oil, used tyres, or waste for which a unique emissions factor is in force, the unique emissions factor.
 
 <a id="DLM2391627"></a>
 
@@ -693,7 +789,7 @@ A person who wishes to use the standard method option 2 to calculate emissions f
 
   *E<sub>2</sub>* is the emissions for the class of used or waste oil, used tyres, or waste combusted in the particular equipment in the year in tonnes
 
-  *EF* is,—<br>- (a) in relation to a class of used or waste oil, used tyres, or waste for which no unique emissions factor is in force, the emissions factor for the class of used or waste oil, used tyres, or waste from [Table 7](#DLM2390359) in Schedule 2:<br>- (b) in relation to a class of used or waste oil, used tyres, or waste for which a unique emissions factor is in force, the unique emissions factor
+  *EF* is,—<br>- (a) in relation to a class of used or waste oil, used tyres, or waste for which no unique emissions factor is in force, the emissions factor for the class of used or waste oil, used tyres, or waste from [table 7](#DLM2390359) in Schedule 2:<br>- (b) in relation to a class of used or waste oil, used tyres, or waste for which a unique emissions factor is in force, the unique emissions factor
 
   *U* is the gross estimated efficiency of the particular equipment over the course of the year, as collected under paragraph (a)(ii).
 
@@ -834,7 +930,7 @@ where—
 
 *D* is the the total number of tonnes of CO<sub>2</sub> vented from manufacturing hydrogen by the person in the year, as recorded under [regulation 28(d)](#DLM2391643)
 
-*EF* is the relevant emissions factor from [Table 8](#DLM2391651) in Schedule 2
+*EF* is the relevant emissions factor from [table 8](#DLM2391651) in Schedule 2
 
 *F* is the total number of tonnes of refinery flare gas used for combustion by the person in the year, as recorded under [regulation 28(e)](#DLM2391643)
 
@@ -882,11 +978,11 @@ where—
 
 *C* is the total number of tonnes of carbon in each type of carbon-containing input, other than obligation coal, limestone, or dolomite, used by the person in the year, as recorded under [regulation 31(c)](#DLM2391655)
 
-*EF<sub>C</sub>* is the emissions factor for carbon content from [Table 9](#DLM2391664) in Schedule 2
+*EF<sub>C</sub>* is the emissions factor for carbon content from [table 9](#DLM2391664) in Schedule 2
 
-*EF<sub>DOL</sub>* is the emissions factor for uncalcined dolomite from [Table 9](#DLM2391664) in Schedule 2
+*EF<sub>DOL</sub>* is the emissions factor for uncalcined dolomite from [table 9](#DLM2391664) in Schedule 2
 
-*EF<sub>LST</sub>* is the emissions factor for uncalcined limestone from [Table 9](#DLM2391664) in Schedule 2
+*EF<sub>LST</sub>* is the emissions factor for uncalcined limestone from [table 9](#DLM2391664) in Schedule 2
 
 *TE* is the total emissions for the activity of producing iron or steel in the year in tonnes.
 
@@ -982,11 +1078,11 @@ where—
 
 *B* is the total number of tonnes of magnesium oxide in clinker or burnt lime produced by the person in the year, as recorded under [regulation 37(1)(b)](#DLM2391681)
 
-*C* is the total number of tonnes of calcium oxide and magnesium oxide in cement kiln dust or lime kiln dust produced by the person in the year, as recorded under regulation 37(1)(c)
+*C* is the total number of tonnes of calcium oxide and magnesium oxide in cement kiln dust or lime kiln dust produced by the person in the year, as recorded under [regulation 37(1)(c)](#DLM2391681)
 
-*EF<sub>CAO</sub>* is the emissions factor for calcium oxide from Table 9 in Schedule 2
+*EF<sub>CAO</sub>* is the emissions factor for calcium oxide from [table 9](#DLM2391664) in Schedule 2
 
-*EF<sub>MGO</sub>* is the emissions factor for magnesium oxide from [Table 9](#DLM2391664) in Schedule 2
+*EF<sub>MGO</sub>* is the emissions factor for magnesium oxide from [table 9](#DLM2391664) in Schedule 2
 
 *TE* is the total emissions for the activity of producing clinker or burnt lime for the year in tonnes.
 
@@ -1026,11 +1122,11 @@ where—
 
 *C* is the total number of tonnes of uncalcined dolomite used by the person in the year, as recorded under regulation 40(c)
 
-*EF<sub>DOL</sub>* is the emissions factor for uncalcined dolomite from [Table 9](#DLM2391664) in Schedule 2
+*EF<sub>DOL</sub>* is the emissions factor for uncalcined dolomite from [table 9](#DLM2391664) in Schedule 2
 
-*EF<sub>LST</sub>* is the emissions factor for uncalcined limestone from [Table 9](#DLM2391664) in Schedule 2
+*EF<sub>LST</sub>* is the emissions factor for uncalcined limestone from [table 9](#DLM2391664) in Schedule 2
 
-*EF<sub>SOA</sub>* is the emissions factor for soda ash from [Table 9](#DLM2391664) in Schedule 2
+*EF<sub>SOA</sub>* is the emissions factor for soda ash from [table 9](#DLM2391664) in Schedule 2
 
 *TE* is the total emissions for the activity of producing glass in the year in tonnes.
 
@@ -1067,9 +1163,9 @@ where—
 
 *B* is the total number of tonnes of uncalcined dolomite reacted in use by the person in the year, as collected under [regulation 43(b)](#DLM2393412)
 
-*EF<sub>DOL</sub>* is the emissions factor for uncalcined dolomite from [Table 9](#DLM2391664) in Schedule 2
+*EF<sub>DOL</sub>* is the emissions factor for uncalcined dolomite from [table 9](#DLM2391664) in Schedule 2
 
-*EF<sub>LST</sub>* is the emissions factor for uncalcined limestone from [Table 9](#DLM2391664) in Schedule 2
+*EF<sub>LST</sub>* is the emissions factor for uncalcined limestone from [table 9](#DLM2391664) in Schedule 2
 
 *TE* is the total emissions for the activity of producing gold in the year in tonnes.
 
@@ -1125,7 +1221,7 @@ where—
 
 *E* is the emissions in tonnes from the class of coal
 
-*EF* is,—<br>- (a) in relation to a class of coal for which no unique emissions factor is in force, the emissions factor for the class of coal from [Table 2](#DLM2390349) in Schedule 2; or<br>- (b) in relation to a class of coal for which a unique emissions factor is in force, the unique emissions factor
+*EF* is,—<br>- (a) in relation to a class of coal for which no unique emissions factor is in force, the emissions factor for the class of coal from [table 2](#DLM2390349) in Schedule 2; or<br>- (b) in relation to a class of coal for which a unique emissions factor is in force, the unique emissions factor
 
 *S* is—<br>- (a) the figure determined in accordance with [Schedule 1](#DLM2390374), if the person—<br>- (i) includes a stockpile adjustment for the class of coal; or<br>- (ii) does not include a stockpile adjustment, but a stockpile adjustment was included when emissions from purchasing the class of coal were calculated and reported in the previous emissions return submitted for the activity; or<br>- (b) zero, if the person does not include a stockpile adjustment for the class of coal and—<br>- (i) it is the person’s first emissions return for the activity; or<br>- (ii) a stockpile adjustment was not included when emissions from purchasing the class of coal were calculated and reported in the previous emissions return submitted for the activity.
 
@@ -1198,13 +1294,13 @@ where—
 
 *E* is the emissions from the quantity of natural gas
 
-*EF<sub>C</sub>* is the emissions factor for carbon content from [Table 9](#DLM2391664) in Schedule 2
+*EF<sub>C</sub>* is the emissions factor for carbon content from [table 9](#DLM2391664) in Schedule 2
 
-*EF<sub>M+N</sub>* is,—<br>- (a) in relation to a class of natural gas for which no unique emissions factor is in force, the aggregate emissions factor for CH<sub>4</sub> and N<sub>2</sub>O emissions for natural gas expressed in tCO<sub>2</sub>e/TJ from [Table 5](#DLM2391207) of Schedule 2:<br>- (b) in relation to a class of natural gas for which a unique emissions factor for CH<sub>4</sub> and N<sub>2</sub>O is in force, the unique emissions factor
+*EF<sub>M+N</sub>* is,—<br>- (a) in relation to a class of natural gas for which no unique emissions factor is in force, the aggregate emissions factor for CH<sub>4</sub> and N<sub>2</sub>O emissions for natural gas expressed in tCO<sub>2</sub>e/TJ from [table 5](#DLM2391207) of Schedule 2:<br>- (b) in relation to a class of natural gas for which a unique emissions factor for CH<sub>4</sub> and N<sub>2</sub>O is in force, the unique emissions factor
 
 *m<sub>C</sub>* is the mass fraction of carbon in the quantity of gas as recorded under [regulation 49(1)(c)(ii)](#DLM2390337).
 
-(4) A person may calculate emissions for a class of opt-in natural gas under the following field specific formula, if the field is listed in [Table 10](#DLM2390353) in Schedule 2:
+(4) A person may calculate emissions for a class of opt-in natural gas under the following field specific formula, if the field is listed in [table 10](#DLM2390353) in Schedule 2:
 
 E = EF<sub>fieldn</sub> × D
 
@@ -1212,7 +1308,7 @@ where—
 
 *D* is the total terajoules of the quantity of natural gas, as recorded under [regulation 49(1)(c)(i)](#DLM2390337)
 
-*EF<sub>fieldn</sub>* is the emissions factor for the relevant natural gas field from [Table 10](#DLM2390353) in Schedule 2.
+*EF<sub>fieldn</sub>* is the emissions factor for the relevant natural gas field from [table 10](#DLM2390353) in Schedule 2.
 
 (5) Emissions for LPG, propane, or butane must be calculated in accordance with the following formula:
 
@@ -1224,7 +1320,7 @@ where—
 
 *E* is the emissions for the class of natural gas in tonnes
 
-*EF* is,—<br>- (a) if the class of natural gas is a class of LPG with a propane content other than 60% by volume, the emissions factor for the class calculated in accordance with subclause (6); and<br>- (b) in any other case, the emissions factor for the class of natural gas from [Table 4](#DLM2390351) in Schedule 2.
+*EF* is,—<br>- (a) if the class of natural gas is a class of LPG with a propane content other than 60% by volume, the emissions factor for the class calculated in accordance with subclause (6); and<br>- (b) in any other case, the emissions factor for the class of natural gas from [table 4](#DLM2390351) in Schedule 2.
 
 (6) For the purposes of subclause (5), the emissions factor for a class of LPG with a propane content other than 60% by volume, must be calculated as follows:
 
@@ -1234,14 +1330,13 @@ where—
 
 *EF* is the emissions factor for the class of LPG in tCO<sub>2</sub>e/t
 
-*EF<sub>LPG</sub>* is the carbon dioxide emissions factor for LPG calculated as follows:<br>|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| EF<sub>LPG</sub> | = |  | 3.029 − | (18.09 × v<sub>PRO</sub>) |
-|  |  | 572.6 − (65.9 × v<sub>PRO</sub>) |  |  |<br>where—<br>*v<sub>PRO</sub>* is the volume fraction of propane in the LPG
+*EF<sub>LPG</sub>* is the carbon dioxide emissions factor for LPG calculated as follows:<br>|  |
+| --- |
+| ![Image](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009/climater14.jpg) |<br>where—<br>*v<sub>PRO</sub>* is the volume fraction of propane in the LPG
 
-*EF<sub>M+N</sub>* is the aggregate emissions factor for CH<sub>4</sub> and N<sub>2</sub>O emissions for natural gas expressed in tCO<sub>2</sub>e/t from [Table 5](#DLM2391207) in Schedule 2
+*EF<sub>M+N</sub>* is the aggregate emissions factor for CH<sub>4</sub> and N<sub>2</sub>O emissions for natural gas expressed in tCO<sub>2</sub>e/t from [table 5](#DLM2391207) in Schedule 2
 
-*OF<sub>GAS</sub>* is the oxidation factor for gas (other than flared) from [Table 5](#DLM2391207) in Schedule 2.
+*OF<sub>GAS</sub>* is the oxidation factor for gas (other than flared) from [table 5](#DLM2391207) in Schedule 2.
 
 (7) Total emissions from the activity of purchasing natural gas for the year must be calculated as follows:
 
@@ -1253,7 +1348,7 @@ where—
 
 *EP* is the emissions from each class of opt-in natural gas purchased by the person in the year, as calculated under subclause (3), (4), or (5)
 
-*S* is,—<br>- (a) if the person elects to include a storage adjustment for natural gas for the year, the figure calculated as follows:<br>S = (G − H) × EF<sub>avge</sub><br>where—<br>*EF<sub>avge</sub>* is the national average emissions factor for natural gas from [Table 10](#DLM2390353) of Schedule 2<br>*G* is the total number of terajoules of opt-in natural gas injected in the year by the person in the year into a gas storage facility, as collected under [regulation 49(3)(a)](#DLM2390337)<br>*H* is the total number of terajoules of opt-in natural gas extracted in the year from a gas storage facility by the person, as recorded under [regulation 49(3)(b)](#DLM2390337); or<br>- (b) the figure for S used in the previous year’s emissions return, if the person elects not to include a storage adjustment for opt-in natural gas purchased in the year but a storage adjustment was included when emissions from purchasing natural gas were calculated and reported in the previous emissions return submitted for the activity; or<br>- (c) zero, if the person does not include a storage adjustment for opt-in natural gas for the year and—<br>- (i) it is the person’s first emissions return for the activity; or<br>- (ii) a storage adjustment was not included when emissions from purchasing natural gas were calculated and reported in the previous emissions return submitted for the activity
+*S* is,—<br>- (a) if the person elects to include a storage adjustment for natural gas for the year, the figure calculated as follows:<br>S = (G − H) × EF<sub>avge</sub><br>where—<br>*EF<sub>avge</sub>* is the national average emissions factor for natural gas from [table 10](#DLM2390353) of Schedule 2<br>*G* is the total number of terajoules of opt-in natural gas injected in the year by the person in the year into a gas storage facility, as collected under [regulation 49(3)(a)](#DLM2390337)<br>*H* is the total number of terajoules of opt-in natural gas extracted in the year from a gas storage facility by the person, as recorded under [regulation 49(3)(b)](#DLM2390337); or<br>- (b) the figure for S used in the previous year’s emissions return, if the person elects not to include a storage adjustment for opt-in natural gas purchased in the year but a storage adjustment was included when emissions from purchasing natural gas were calculated and reported in the previous emissions return submitted for the activity; or<br>- (c) zero, if the person does not include a storage adjustment for opt-in natural gas for the year and—<br>- (i) it is the person’s first emissions return for the activity; or<br>- (ii) a storage adjustment was not included when emissions from purchasing natural gas were calculated and reported in the previous emissions return submitted for the activity
 
 *TE* is the total emissions for the activity of purchasing natural gas from 1 or more participants who mine natural gas where the total natural gas purchased exceeds 2 petajoules per year in tonnes.
 
@@ -1813,16 +1908,53 @@ In this schedule—
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM2394486"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 January 2010, set out the requirements for the collection of information and the calculation of emissions under [section 62](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662492) of the Climate Change Response Act 2002 in relation to stationary energy and industrial processes.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 October 2009.
 
-These regulations are administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009. The reprint incorporates all the regulations to the regulations as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57): [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617)
