@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 8 December 2009
 
 **Assent:** 23 December 1977
 
@@ -292,7 +292,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 
 - (a) To consider and determine the following matters:
   - (i) The salaries and allowances of members of the House of Representatives, being the salaries and allowances required to be fixed by the Authority pursuant to the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md):
-  - (ii) The remuneration of the highest paid executive officer of each of the corporations and bodies specified (either by name or by class) in Schedule [1](#DLM16430) to this Act and the remuneration of such other officers of those corporations and bodies as the Authority from time to time specifies:
+  - (ii) *\[Repealed\]*
   - (iii) *\[Repealed\]*
   - (iv) *\[Repealed\]*
   - (v) The remuneration of the officers specified in Schedule [4](#DLM16452) to this Act:
@@ -322,6 +322,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 - Section 12 was substituted, as from 1 April 1985, by section [3(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM80599) Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
 - Section 12 was substituted, as from 1 April 1988, by section 4 Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 12 was amended, as from 1 April 2003, by section [3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word “Authority” for the word “Commission” wherever it appears.
+- Section 12(1)(a)(ii): repealed, on 8 December 2009, by [section 6](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337715) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Subsection (1)(a)(iii) was repealed, as from 19 December 1989, by section [32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Subsection (1)(a)(iv) was repealed, as from 1 November 1989, by section [2(1)](../1989/35-higher-salaries-commission-amendment-act-1989.md#DLM160805) Higher Salaries Commission Amendment Act 1989 (1989 No 35). *See* section [11](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81013) of that Act for transitional provision in respect of allowances.
 - Subsection (1)(a)(va) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
@@ -463,15 +464,15 @@ There shall from time to time be appointed by the chief executive of the Departm
 
 <a id="DLM16138"></a>
 
-#### 13 Amendment of Schedules [1](#DLM16430), [2](#DLM16443), [3](#DLM16448), and [4](#DLM16452)
+#### 13 Amendment of Schedules [2](#DLM16443), [3](#DLM16448), and [4](#DLM16452)
 
 (1) The Governor-General may from time to time, by Order in Council—
 
-- (a) Add to or omit from Schedule [1](#DLM16430) to this Act, or any Part thereof, the name of any class of corporation or public body or the name of any specified corporation or public body:
+- (a) *\[Repealed\]*
 - (b) Add to or omit from Schedule [2](#DLM16443) to this Act the name of any university position:
 - (c) *\[Repealed\]*
 - (d) Add to or omit from Schedule [4](#DLM16452) to this Act the name of any specified statutory officer:
-- (e) Otherwise amend Schedule [1](#DLM16430), Schedule [2](#DLM16443), or Schedule [4](#DLM16452) to this Act, or revoke any such Schedule or any Part of any such Schedule, and substitute a new Schedule or a new Part, as the case may require.
+- (e) Otherwise amend Schedule [2](#DLM16443), or Schedule [4](#DLM16452) to this Act, or revoke any such Schedule or any Part of any such Schedule, and substitute a new Schedule or a new Part, as the case may require.
 
 (2) Every Order in Council made under subsection [(1)](#DLM16138) of this section shall have effect according to its tenor.
 
@@ -479,7 +480,10 @@ SR 1974/143, reg 23(5)
 
 <details><summary>Amendment history</summary>
 
+- Section 13 heading: amended, on 8 December 2009, by [section 7(1)](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337716) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
+- Section 13(1)(a): repealed, on 8 December 2009, by [section 7(2)](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337716) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Subsection (1)(c) was repealed, as from 1 November 1989, by section [2(2)](../1989/35-higher-salaries-commission-amendment-act-1989.md#DLM160805) Higher Salaries Commission Amendment Act 1989 (1989 No 35).
+- Section 13(1)(e): amended, on 8 December 2009, by [section 7(3)](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337716) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Subsection (1)(e) was amended, as from 1 November 1989, by section [2(3)](../1989/35-higher-salaries-commission-amendment-act-1989.md#DLM160805) Higher Salaries Commission Amendment Act 1989 (1989 No 35) by omitting the words “Schedule 3”.
 
 </details>
@@ -506,7 +510,7 @@ SR 1974/143, reg 23(5)
 
 (2) The Authority shall deliver to the Minister copies of all determinations made by it—
 
-- (a) Under any of the provisions of section [12(1)(a)](#DLM15697) of this Act (other than determinations fixing the remuneration of officers of the corporations and bodies specified in Part [2](#DLM16430) of Schedule 1 to this Act); or
+- (a) Under any of the provisions of section [12(1)(a)](#DLM15697) of this Act; or
 - (b) Under section [12B](#DLM16119) of this Act.
 
 (3) *\[Repealed\]*
@@ -521,6 +525,7 @@ SR 1974/143, reg 23(5)
 
 - Section 15 was amended, as from 1 April 2003, by section [3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word “Authority” for the word “Commission” wherever it appears.
 - Subsection (2) was substituted, as from 1 April 1985, by section [9(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81011) Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
+- Section 15(2)(a): amended, on 8 December 2009, by [section 8](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337717) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Subsection (2)(a) was amended, as from 1 April 1988, by section 6(a) Higher Salaries Commission Amendment Act 1988 (1988 No 24) by substituting the word “remuneration” for the words “salaries or the principal allowances or both”.
 - Subsection (2)(a) was amended, as from 1 November 1989, by section [2(4)](../1989/35-higher-salaries-commission-amendment-act-1989.md#DLM160805) Higher Salaries Commission Amendment Act 1989 (1989 No 35) by omitting the words “or determinations made under section 12(1)(a)(iv) of this Act”.
 - Subsection (3) was repealed, as from 1 April 1988, by section 6(b) Higher Salaries Commission Amendment Act 1988 (1988 No 24).
@@ -617,6 +622,27 @@ Before making a determination under section [12(1)(a)(i)](#DLM15697), the Author
 - Section 18 was substituted, as from 1 April 1985, by section [5](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81003) Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
 - Section 18 was substituted, as from 1 April 1988, by section 7 Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 18 was amended, as from 1 April 2003, pursuant to [3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word “Authority” for the word “Commission” wherever it appears.
+
+</details>
+
+<a id="DLM2645400"></a>
+
+#### 18A Countervailing economic conditions
+
+(1) Subsection (2) applies in relation to the Authority in determining the remuneration of any person or group of persons under [section 12(1)(a)](#DLM15697) or [12B(1)](#DLM16119) or under any other enactment.
+
+(2) The Authority—
+
+- (a) must take into account any prevailing adverse economic conditions, based on evidence from an authoritative source; and
+- (b) may determine the remuneration at a rate lower than it would otherwise have determined.
+
+(3) A determination of remuneration at a lower rate under subsection (2)(b) must not result in the remuneration of a person or group of persons being lower than the remuneration the person or group of persons is entitled to before the determination.
+
+(4) To avoid doubt, the provisions of any other enactment relating to the setting of remuneration by the Authority must be read together with, and subject to, this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 8 December 2009, by [section 4](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337711) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 
 </details>
 
@@ -780,12 +806,13 @@ SR 1974/143, reg 30
 
 #### 27 Annual report
 
-(1) As soon as practicable after the end of each year ending with the 31st day of March, the Authority shall furnish to the Minister a report of its operations during that year.
+(1) As soon as practicable after the end of each year ending with 30 June, the Authority shall furnish to the Minister a report of its operations during that year.
 
 (2) A copy of the report shall be laid before Parliament.
 
 <details><summary>Amendment history</summary>
 
+- Section 27(1): amended, on 8 December 2009, by [section 9](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337718) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Section 27 was amended, as from 1 April 2003, by section [3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word “Authority” for the word “Commission”.
 
 </details>
@@ -838,11 +865,12 @@ Notwithstanding any provision of any other Act authorising any person or body to
 
 #### 32 Consultation with Authority
 
-Where any corporation or body specified in Part [1](#DLM16430) or Part [2](#DLM16430) of Schedule 1 to this Act or any University or the University Grants Committee considers that any remuneration which it proposes to agree to, or pay, will or may tend to lead to unreasonable disparities or inappropriate relativities with remuneration determined by the Authority under section [12](#DLM15697) or section [12A](#DLM16111) of this Act, it shall, before agreeing to, or committing itself to the payment of, that remuneration, consult with the Authority and have due regard to any opinions expressed by the Authority and to any relevant remuneration determined by the Authority.
+Where any University or the University Grants Committee considers that any remuneration which it proposes to agree to, or pay, will or may tend to lead to unreasonable disparities or inappropriate relativities with remuneration determined by the Authority under section [12](#DLM15697) or section [12A](#DLM16111) of this Act, it shall, before agreeing to, or committing itself to the payment of, that remuneration, consult with the Authority and have due regard to any opinions expressed by the Authority and to any relevant remuneration determined by the Authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 32 was substituted, as from 14 November 1982, by section 5 Higher Salaries Commission Amendment Act 1982 (1982 No 40).
+- Section 32: amended, on 8 December 2009, by [section 10](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337719) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Section 32 was amended, as from 1 November 1989, by section [2(7)](../1989/35-higher-salaries-commission-amendment-act-1989.md#DLM160805) Higher Salaries Commission Amendment Act 1989 (1989 No 35) by omitting the words “or any local authority to which Schedule 3 to this Act applies”.
 - Section 32 was amended, as from 1 April 2003, by section [3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word “Authority” for the word “Commission”.
 
@@ -915,25 +943,9 @@ Section [12(1)(a)(ii)](#DLM15697)
 
 <details><summary>Amendment history</summary>
 
-- Schedules 1, 2, 3 and 4 were substituted, as from 14 November 1980, by section 3 Higher Salaries Commission Amendment Act 1980 (1980 No 31).
-- Schedules 1, 2, 3 and 4 were substituted, as from 1 April 1988, by section 14 Higher Salaries Commission Amendment Act 1988 (1988 No 24).
-- The heading to Schedule 1 was amended, as from 1 April 2003, by section [3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word “Authority” for the words “Higher Salaries Commission”.
-- The New Zealand Apple and Pear Marketing Board: this item was omitted, as from 29 October 1992, by section 21 Dairy Board Amendment Act 1992 (1992 No 101).
-- The New Zealand Dairy Board: this item was omitted, as from 29 October 1992, by section 21 Dairy Board Amendment Act 1992 (1992 No 101).
-- The New Zealand Meat Producers Board: this item was omitted, as from 29 October 1992, by section 21 Dairy Board Amendment Act 1992 (1992 No 101).
-- The New Zealand Milk Board: this item was omitted, as from 2 May 1988, by regulation [2](../../../secondary-legislation/pco-drafted/1988/78-higher-salaries-commission-jurisdiction-order-1988.md#DLM123886) Higher Salaries Commission (Jurisdiction) Order 1988 (SR 1988/78) and further omitted, as from 29 October 1992, by section 21 Dairy Board Amendment Act 1992 (1992 No 101).
-- The New Zealand Pork Industry Board: this item was omitted, as from 29 October 1992, by section 21 Dairy Board Amendment Act 1992 (1992 No 101).
-- The New Zealand Poultry Board: this item was omitted, as from 1 April 1989, by section [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/4-poultry-board-act-repeal-act-1989.md) Poultry Board Act Repeal Act 1989 (1989 No 4).
-- The New Zealand Racing Authority: this item was omitted, as from 1 August 1992, by section 40 Racing Amendment 1992 (1992 No 41).
-- The New Zealand Wool Board: this item was omitted, as from 29 October 1992, by section 21 Dairy Board Amendment Act 1992 (1992 No 101).
-- The New Zealand Wool Testing Authority: this item was omitted, as from 1 January 1989, by section 24 State-Owned Enterprises Amendment Act (No 2) 1988 (1988 No 23).
+- Schedule 1: repealed, on 8 December 2009, by [section 11](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337720) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 
 </details>
-
-- The Broadcasting Corporation of New Zealand.
-- The Education Board of the District of Auckland.
-- The Tourist Hotel Corporation of New Zealand.
-- Waikato Carbonisation Limited.
 
 <a id="DLM16443"></a>
 
@@ -972,6 +984,8 @@ Section [12(1)(a)(v)](#DLM15697)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 8 December 2009, by [section 12(a)](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337721) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
+- Schedule 4: amended, on 8 December 2009, by [section 12(b)](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337721) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Schedules 1, 2, 3 and 4 were substituted, as from 14 November 1980, by section 3 Higher Salaries Commission Amendment Act 1980 (1980 No 31).
 - The item relating to the Managing Director and the Deputy Managing Director of the Accident Compensation Corporation was substituted, as from 1 January 1981, for an item relating to the Accident Compensation Commission by section 10(4) Accident Compensation Amendment Act 1980 (1980 No 73). That Act was repealed, as from 1 April 1983, by section 122(1) Accident Compensation Act 1982, (1982 No 181) but subsection (3)(c) of section 122 saved the amendment made by section 10(4). The Accident Rehabilitation and Compensation Insurance Act 1992 replaced the Accident Compensation Act 1982, as from 1 July 1992, pursuant to section 179(1) Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
 - The item relating to the Managing Director and the Deputy Managing Directors of the Accident Compensation Corporation was omitted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
@@ -1030,7 +1044,6 @@ Section [12(1)(a)(v)](#DLM15697)
 
 - The members of the Accounting Standards Review Board.
 - The Controller and Auditor-General and the Deputy Controller and Auditor-General.
-- The Chairman of the Broadcasting Corporation of New Zealand.
 - The Children's Commissioner.
 - The members and associate members of the Commerce Commission.
 - The Principal Disputes Referee.
@@ -1062,7 +1075,7 @@ Section [12(1)(a)(v)](#DLM15697)
 - The Chief Censor of Film and Literature and the Deputy Chief Censor of Film and Literature.
 - The members of the Waitangi Tribunal.
 - The chair of the tribunal under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529).
-- The Chief of Defence Staff and the Deputy Chief of Defence Staff.
+- The Chief of Defence Force
 - The Chief of Navy.
 - The Chief of Army.
 - The Chief of Air Force.
@@ -1115,13 +1128,15 @@ Section [33(1)](#DLM16424)
 
 ### 1 General
 
-This is an eprint of the Remuneration Authority Act 1977. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Remuneration Authority Act 1977. It incorporates all the amendments to the Act as at 8 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Remuneration Authority Amendment Act 2009](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337700) (2009 No 65)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
