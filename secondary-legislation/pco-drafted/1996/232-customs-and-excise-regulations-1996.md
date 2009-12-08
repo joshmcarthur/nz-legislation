@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2009-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2009
+**Version as at:** 8 December 2009
 
 Michael Hardie Boys, Governor General
 
@@ -135,18 +135,13 @@ Areas used for the following purposes are required pursuant to [section 10(f)](h
 
 #### 7 Areas exempted from requirement to be licensed as Customs controlled area
 
-Any area within a person's private house or dwelling place that is used by that person to manufacture—
-
-- (a) *\[Revoked\]*
-- (b) beer, wine, or spirits, exclusively for his or her own personal use and not for sale to any other person—
-
-is exempt from the requirement under [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to be licensed as a Customs controlled area.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 7(a): revoked, on 1 October 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Regulation 7: revoked, on 8 December 2009, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM220051"></a>
 
@@ -682,9 +677,15 @@ Where, in respect of an entry required by [section 39(1)](https://github.com/jos
 
 <a id="DLM220508"></a>
 
-#### 28 When entry of goods for export to be made
+#### 28 Deadline prescribed for entry of goods for export
 
-The time within which entry of goods to which [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be made is not less than 48 hours before the goods are shipped for export.
+The deadline before which an entry of goods to which [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be made (unless the chief executive under section 49(1)(b) of the Act allows the entry to be made before a later deadline) is 48 hours before the goods are shipped for export.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28: substituted, on 8 December 2009, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+
+</details>
 
 <a id="DLM220509"></a>
 
@@ -8611,13 +8612,17 @@ Date of notification in *Gazette*: 22 August 1996.
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Regulations 1996. It incorporates all the amendments to the regulations as at 22 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Customs and Excise Regulations 1996. It incorporates all the amendments to the regulations as at 8 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Customs and Excise Amendment Act 2009 (2009 No 61): [sections 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md), [7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md)
 
 [Customs and Excise (Rules of Origin) Amendment Regulations 2009](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337536) (SR 2009/264)
 
