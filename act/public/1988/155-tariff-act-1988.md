@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 8 December 2009
 
 **Assent:** 29 November 1988
 
@@ -40,6 +40,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 #### 2 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
+
+**2010 Tariff Document** means the document certified under [section 9A(1)](#DLM137088)
 
 **chief executive** means the chief executive of the Ministry of Economic Development
 
@@ -207,10 +209,14 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 </details>
 
+**Working Tariff Document** means the document maintained under that name by the person holding office under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as the Chief Executive of the New Zealand Customs Service
+
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **2010 Tariff Document**: inserted, on 8 December 2009, by [section 6(2)](../2009/62-tariff-amendment-act-2009.md#DLM2584117) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 2(1) **Working Tariff Document**: inserted, on 8 December 2009, by [section 6(2)](../2009/62-tariff-amendment-act-2009.md#DLM2584117) of the Tariff Amendment Act 2009 (2009 No 62).
 - Subsection (2) was repealed, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
 
 </details>
@@ -456,16 +462,28 @@ the appropriate rate of duty or exemption specified in Part 2.
 
 <a id="DLM137088"></a>
 
-#### 9A
+#### 9A Certification of 2010 Tariff Document
+
+(1) The chief executive must, by the close of 31 December 2009,—
+
+- (a) certify a copy of the Working Tariff Document; and
+- (b) retain that copy.
+
+(2) Before certifying a copy of the Working Tariff Document under subsection (1), the chief executive must be satisfied that the copy is or includes a full and accurate copy of the contents of [Schedule 1](#DLM137538)—
+
+- (a) as in force at the close of 31 December 2009; but
+- (b) as amended by any order made under section 9 and that comes into force on 1 January 2010, and also as amended by [section 10](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176077) of the Tariff (AANZFTA) Amendment Act 2009 (which also comes into force on 1 January 2010).
+
+(3) The chief executive must ensure that—
+
+- (a) references in the certified copy to [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 are replaced with references to the Excise and Excise-equivalent Duties Table; and
+- (b) the certified copy indicates clearly that any information in it that is not the contents of [Schedule 1](#DLM137538) as described in paragraphs (a) and (b) of subsection (2) does not form part of, or have legal effect as part of, the Tariff (as defined after 31 December 2009).
 
 <details><summary>Amendment history</summary>
 
-- Section 9A was inserted, as from 28 July 1989, by section 2(1) Tariff Amendment Act 1989 (1989 No 48).
-- This section was repealed, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+- Section 9A: substituted, on 8 December 2009, by [section 7](../2009/62-tariff-amendment-act-2009.md#DLM2584124) of the Tariff Amendment Act 2009 (2009 No 62).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM137091"></a>
 
@@ -915,13 +933,17 @@ Section [18(2)](#DLM137536)
 
 ### 1 General
 
-This is an eprint of the Tariff Act 1988. It incorporates all the amendments to the Tariff Act 1988 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 31 August 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Tariff Act 1988. It incorporates all the amendments to the Act as at 8 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Tariff Amendment Act 2009](../2009/62-tariff-amendment-act-2009.md#DLM2584102) (2009 No 62)
 
 [Tariff Amendment Order (No 2) 2008](../../../secondary-legislation/pco-drafted/2008/337-tariff-amendment-order-no-2-2008.md#DLM1621100) (SR 2008/337)
 
