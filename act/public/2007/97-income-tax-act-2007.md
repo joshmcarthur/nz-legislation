@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2009-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2009
+**Version as at:** 8 December 2009
 
 **Assent:** 1 November 2007
 
@@ -660,9 +660,21 @@ Commissioner , income tax , tax avoidance arrangement
 
 (6) A reference in a double tax agreement to the profits of an activity or business is to be read, if possible, as a reference to the amount that would be a person's net income if that activity or business were their only activity or business.
 
-business , double tax agreement , income , income tax , Inland Revenue Acts , net income , New Zealand , New Zealand resident , non-resident , pay , source in New Zealand , tax
+**Reference to unrelated persons**
+
+(7) A reference in a double tax agreement to 2 persons being unrelated is to be read, if possible, as a reference to 2 persons being not associated.
+
+associated , business , double tax agreement , income , income tax , Inland Revenue Acts , net income , New Zealand , New Zealand resident , non-resident , pay , source in New Zealand , tax
 
 2004 No 35 s [BH 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section BH 1(7) heading: added, on 8 December 2009, by [section 5](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section BH 1(7): added, on 8 December 2009, by [section 5](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section BH 1 list of defined terms **associated**: inserted, on 8 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
 
 <a id="DLM1512389"></a>
 
@@ -57034,7 +57046,7 @@ amount , company , dividend , imputation credit , non-resident , pay , supplemen
 
 (7) [Section OZ 12](#DLM1632283) (Tax credits for non-resident investors) may apply to modify subsection (2).
 
-amount , associated person , company , consolidated group , corresponding income year , direct voting interest , dividend , imputation credit , non-resident , pay post-treaty tax rate resident in New Zealand , supplementary dividend , tax credit , tax year
+amount , associated person , company , consolidated group , corresponding income year , dividend , imputation credit , non-resident , pay , resident in New Zealand , supplementary dividend , supplementary dividend holding company , tax credit , tax year , year of payment
 
 2004 No 35 ss [LE 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2), (2A), LE 3(5)
 
@@ -57043,10 +57055,6 @@ amount , associated person , company , consolidated group , corresponding income
 - Section LP 2(2) formula: amended (with effect from 1 April 2008), on 29 May 2008, by [section 32(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328065) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LP 2(2) formula: amended, on 1 April 2008, by [section 450(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172746) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LP 2(7): added, on 1 April 2008, by [section 450(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172746) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LP 2 list of defined terms **direct voting interest**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section LP 2 list of defined terms **post-treaty tax rate**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section LP 2 list of defined terms **supplementary dividend holding company**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section LP 2 list of defined terms **year of payment**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -107480,7 +107488,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 7 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
+This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 8 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
