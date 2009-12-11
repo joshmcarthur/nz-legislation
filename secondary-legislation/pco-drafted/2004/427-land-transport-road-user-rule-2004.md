@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2009-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 11 December 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -1702,7 +1702,16 @@ SR 1976/227 [rr 19(3A)](../1976/227-traffic-regulations-1976.md#DLM50891), [27(1
 
 #### 7.3A Ban on use of mobile phones while driving
 
-(1) A driver must not, while driving a vehicle, create, send, or read a text message on a mobile phone or make, receive, or terminate a telephone call on a mobile phone or use a mobile phone in any other way. This subclause is overridden by subclauses (2) to (6).
+(1) A driver must not, while driving a vehicle,—
+
+- (a) use a mobile phone to make, receive, or terminate a telephone call; or
+- (b) use a mobile phone to create, send, or read a text message; or
+- (c) use a mobile phone to create, send, or read an email; or
+- (d) use a mobile phone to create, send, or view a video message; or
+- (e) use a mobile phone to communicate in a way similar to a way described in any of paragraphs (b) to (d); or
+- (f) use a mobile phone in a way other than a way described in any of paragraphs (a) to (e).
+
+(1A) Subclause (1) is overridden by subclauses (2) to (7).
 
 (2) An enforcement officer may, while driving a vehicle, use a mobile phone to make, receive, or terminate a telephone call if the officer is making, receiving, or terminating the call in the execution of the officer's duty.
 
@@ -1713,16 +1722,22 @@ SR 1976/227 [rr 19(3A)](../1976/227-traffic-regulations-1976.md#DLM50891), [27(1
 
 (4) A driver may, while driving a vehicle, use a mobile phone to make, receive, or terminate a telephone call if the phone does not require the driver to hold or manipulate it to make, receive, or terminate the call.
 
-(5) A driver may, while driving a vehicle, use a mobile phone to make, receive, or terminate a telephone call if—
-
-- (a) the phone is secured in a mounting fixed to the vehicle; and
-- (b) the driver manipulates the phone infrequently and briefly.
+(5) *\[Revoked\]*
 
 (6) A driver may, while driving a vehicle, use a mobile phone to make, receive, or terminate a telephone call if the vehicle has stopped for a reason other than the normal starting and stopping of vehicles in a flow of traffic.
+
+(7) A driver may, while driving a vehicle, use a mobile phone in a way described in subclause (1)(a) or (f), if both the following apply:
+
+- (a) the phone is secured in a mounting fixed to the vehicle; and
+- (b) if the driver manipulates or looks at the phone, he or she does so infrequently and briefly.
 
 <details><summary>Amendment history</summary>
 
 - Clause 7.3A: inserted, on 1 November 2009, by [clause 23](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2299800) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 7.3A(1): substituted, on 11 December 2009, by [clause 6(1)](../2009/345-land-transport-road-user-amendment-rule-no-2-2009.md#DLM2517009) of the Land Transport (Road User) Amendment Rule (No 2) 2009 (SR 2009/345).
+- Clause 7.3A(1A): inserted, on 11 December 2009, by [clause 6(1)](../2009/345-land-transport-road-user-amendment-rule-no-2-2009.md#DLM2517009) of the Land Transport (Road User) Amendment Rule (No 2) 2009 (SR 2009/345).
+- Clause 7.3A(5): revoked, on 11 December 2009, by [clause 6(2)](../2009/345-land-transport-road-user-amendment-rule-no-2-2009.md#DLM2517009) of the Land Transport (Road User) Amendment Rule (No 2) 2009 (SR 2009/345).
+- Clause 7.3A(7): added, on 11 December 2009, by [clause 6(3)](../2009/345-land-transport-road-user-amendment-rule-no-2-2009.md#DLM2517009) of the Land Transport (Road User) Amendment Rule (No 2) 2009 (SR 2009/345).
 
 </details>
 
@@ -2801,7 +2816,7 @@ Dated at Wellington this 6th day of December 2004.
 
 Harry Duynhoven,<br>Minister for Transport Safety.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)f.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 16 December 2004.
 
@@ -2809,7 +2824,7 @@ Date of notification in *Gazette*: 16 December 2004.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Road User) Rule 2004. The reprint incorporates all the amendments to the rule as at 1 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Road User) Rule 2004. The reprint incorporates all the amendments to the rule as at 11 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2849,6 +2864,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Road User) Amendment Rule (No 2) 2009](../2009/345-land-transport-road-user-amendment-rule-no-2-2009.md#DLM2517000) (SR 2009/345)
 
 [Land Transport (Road User) Amendment Rule 2009](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255738) (SR 2009/253)
 
