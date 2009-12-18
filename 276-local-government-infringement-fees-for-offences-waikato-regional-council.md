@@ -10,9 +10,9 @@ gazetted: "2006-09-07"
 
 # Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/276-local-government-infringement-fees-for-offences-waikato-regional-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/276-local-government-infringement-fees-for-offences-waikato-regional-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/276-local-government-infringement-fees-for-offences-waikato-regional-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/276/en/2006-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/276-local-government-infringement-fees-for-offences-waikato-regional-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/276-local-government-infringement-fees-for-offences-waikato-regional-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/276-local-government-infringement-fees-for-offences-waikato-regional-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/276/en/2009-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2006
+**Version as at:** 18 December 2009
 
 Anand Satyanand, Governor-General
 
@@ -52,7 +52,13 @@ In these regulations, unless the context requires otherwise,—
 
 **Act** means the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531)
 
-**provision** means a provision of the Waikato Regional Council Navigation Safety Bylaw 2006.
+**provision** means a provision of the Waikato Regional Council Navigation Safety Bylaw 2009
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **provision**: substituted, on 18 December 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/414-local-government-infringement-fees-for-offences-waikato-regional-council.md) of the Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Amendment Regulations 2009 (SR 2009/414).
+
+</details>
 
 <a id="DLM408279"></a>
 
@@ -76,37 +82,41 @@ The Local Government (Infringement Fees for Offences: Environment Waikato Naviga
 
 <a id="DLM408282"></a>
 
-## Schedule 1 Infringement offences and fees under Waikato Regional Council Navigation Safety Bylaw
+## Schedule 1 Infringement offences and fees under Waikato Regional Council Navigation Safety Bylaw 2009
 
 [r 4](#DLM408279)
 
-| Provision | Description of offence | Fee<br>($) |
+<details><summary>Amendment history</summary>
+
+- Schedule 1: substituted, on 18 December 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/414-local-government-infringement-fees-for-offences-waikato-regional-council.md) of the Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Amendment Regulations 2009 (SR 2009/414).
+
+</details>
+
+| **Provision** | **Description of offence** | **Fee**<br> **($)** |
 | --- | --- | --- |
-|  |  |  |
-|  | *Behavioural offences* |  |
-| cl 2.8 | Anchoring or mooring a vessel within a prohibited anchorage | 100 |
-| cl 2.10 | Failing to notify the harbourmaster of a collision or accident | 100 |
-| cl 2.15 | Preventing an enforcement officer from carrying out functions; failing to provide information | 100 |
-| cl 3.5 | Causing, by wake, unnecessary danger, risk of damage, or harm | 100 |
-| cl 3.6 | Engaging in inappropriate conduct in an access lane | 100 |
-| cl 3.8 | Obstructing others lawfully using a reserved area; using a reserved area unlawfully | 100 |
-| cl 4.7 | Using an unregistered personal water-craft | 100 |
-|  |  |  |
-|  | *Safety offences* |  |
-| cl 2.1 | Carrying no, or not enough, personal flotation devices on a recreational craft; using a recreational craft if a person on board or being towed should be wearing a personal flotation device and is not | 200 |
-| cl 2.2 | Swimming or diving around wharves | 200 |
-| cl 2.3 | Using vessel's engine around wharves and ramps | 200 |
-| cl 2.4 | Mooring an unseaworthy or unserviceable vessel in navigable waters; failing to remove if directed an unseaworthy or unserviceable vessel from navigable waters | 200 |
-| cl 2.5 | Impeding the landing or taking off of a seaplane; operating a seaplane without the harbourmaster's permission | 200 |
-| cl 2.6 | Failing to adequately moor or secure a vessel | 200 |
-| cl 2.7 | Failing to observe duties with respect to moorings | 200 |
-| cl 2.9 | Obstructing waterways or access to waterways | 200 |
-| cl 2.11 | Damaging buoys, navigation aids, or signage | 200 |
-| cl 2.13 | Operating a vessel in breach of Maritime Rule 22 (Collision prevention—lights and shapes) | 200 |
+| cl 2.1 | Carrying no, or not enough, personal flotation devices (PFDs) for every person on board a recreational craft; not wearing PFDs that are of an appropriate size in circumstances or situations that cause danger or risk to the safety of persons on board or of persons being towed | 200 |
+| cl 2.2 | Failing to carry an appropriate means of communication | 200 |
+| cl 2.3 | Swimming or diving around wharves | 200 |
+| cl 2.4 | Using vessel's engine around wharves and ramps | 200 |
+| cl 2.5 | Mooring an unseaworthy or unserviceable vessel in navigable waters; failing to remove, if directed, an unseaworthy or unserviceable vessel from navigable waters | 200 |
+| cl 2.6 | Impeding the landing or taking off of a seaplane; operating a seaplane without the harbourmaster's permission | 200 |
+| cl 2.7 | Failing to adequately moor or secure a vessel | 200 |
+| cl 2.8 | Failing to observe duties in relation to moorings | 200 |
+| cl 2.9 | Anchoring or mooring a vessel within a prohibited anchorage | 200 |
+| cl 2.10 | Obstructing waterways or access to waterways | 200 |
+| cl 2.11 | Failing to notify a collision or accident | 200 |
+| cl 2.12 | Damaging buoys, navigation aids, or signage | 200 |
+| cl 2.15 | Operating a vessel in breach of Maritime Rule 22 (collision prevention—lights and shapes) | 200 |
+| cl 2.16 | Refusing to provide certain information requested by an enforcement officer; preventing an enforcement officer from carrying out functions and duties under bylaw | 200 |
 | cl 3.1 | Permitting under-aged driving of powered vessels | 200 |
 | cl 3.2 | Exceeding a speed of 5 knots in designated areas | 200 |
-| cl 3.3 | Waterskiing or towing without a lookout | 200 |
-| cl 3.4 | Waterskiing or towing between sunset and sunrise | 200 |
+| cl 3.4 | Waterskiing or towing without a lookout | 200 |
+| cl 3.5 | Waterskiing or towing between sunset and sunrise | 200 |
+| cl 3.6 | Causing a vessel's wake to unnecessarily cause danger or risk of damage to other vessels, structures, or other persons | 200 |
+| cl 3.7 | Improper conduct in an access lane | 200 |
+| cl 3.9 | Obstructing other persons lawfully using a reserved area; or unlawfully using a reserved area | 200 |
+| cl 4.7 | Operating an unregistered personal watercraft | 200 |
+| cl 4.8 | Operating an unidentified vessel | 200 |
 
 <a id="DLM408284"></a>
 
@@ -233,16 +243,6 @@ If, after reading this statement, you do not understand anything in it, you shou
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM408291"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations specify which breaches of the Waikato Regional Council Navigation Safety Bylaw 2006 are infringement offences for the purposes of [section 699A](../../../act/public/1974/66-local-government-act-1974.md#DLM424275) of the Local Government Act 1974. They also prescribe the infringement fees for those infringement offences. An infringement notice must be in the form set out in *[Schedule 2](#DLM408284)*.
-
-The regulations come into force on the 28th day after the date of their notification in the *Gazette*.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 7 September 2006.
@@ -251,7 +251,7 @@ Date of notification in *Gazette*: 7 September 2006.
 
 ### 1 General
 
-This is a reprint of the Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Regulations 2006. The reprint incorporates all the amendments to the Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Regulations 2006 as at 8 September 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 18 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -263,7 +263,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -291,3 +291,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/414-local-government-infringement-fees-for-offences-waikato-regional-council.md) (SR 2009/414)
