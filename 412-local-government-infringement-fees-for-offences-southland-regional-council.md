@@ -10,9 +10,9 @@ gazetted: "2004-12-02"
 
 # Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/412-local-government-infringement-fees-for-offences-southland-regional-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/412-local-government-infringement-fees-for-offences-southland-regional-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/412-local-government-infringement-fees-for-offences-southland-regional-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/412/en/2006-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/412-local-government-infringement-fees-for-offences-southland-regional-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/412-local-government-infringement-fees-for-offences-southland-regional-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/412-local-government-infringement-fees-for-offences-southland-regional-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/412/en/2009-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 October 2006
+**Version as at:** 18 December 2009
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws) Regulations 2004: revoked, on 18 December 2009, by [regulation 6](../2009/411-local-government-infringement-fees-for-offences-southland-regional-council.md#DLM2631013) of the Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws 2009) Regulations 2009 (SR 2009/411).
+
+</details>
 
 Pursuant to [section 699A](../../../act/public/1974/66-local-government-act-1974.md#DLM424275) of the Local Government Act 1974, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -260,9 +266,9 @@ Date of notification in *Gazette*: 2 December 2004.
 
 ### 1 General
 
-This is a reprint of the Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 10 October 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 18 December 2009, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml.
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
 ### 2 Status of reprints
 
@@ -272,7 +278,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -300,5 +306,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws 2009) Regulations 2009 (SR 2009/411): [regulation 6](../2009/411-local-government-infringement-fees-for-offences-southland-regional-council.md#DLM2631013)
 
 [Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws) Amendment Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/260-local-government-infringement-fees-for-offences-southland-regional-council.md) (SR 2006/260)
