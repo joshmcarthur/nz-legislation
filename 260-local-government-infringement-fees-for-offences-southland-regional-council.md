@@ -2,6 +2,7 @@
 title: "Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws) Amendment Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/260"
 number: "SR 2006/260"
+made: "2006-08-28"
 gazetted: "2006-08-31"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2006-08-31"
 
 # Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws) Amendment Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/260-local-government-infringement-fees-for-offences-southland-regional-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/260-local-government-infringement-fees-for-offences-southland-regional-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/260-local-government-infringement-fees-for-offences-southland-regional-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/260/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/260-local-government-infringement-fees-for-offences-southland-regional-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/260-local-government-infringement-fees-for-offences-southland-regional-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/260-local-government-infringement-fees-for-offences-southland-regional-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/260/en/2009-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 December 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws) Amendment Regulations 2006: revoked, on 18 December 2009, pursuant to [regulation 6](../2009/411-local-government-infringement-fees-for-offences-southland-regional-council.md#DLM2631013) of the Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws 2009) Regulations 2009 (SR 2009/411).
+
+</details>
 
 <a id="DLM406198"></a>
 
@@ -49,16 +62,20 @@ Diane Morcom,
 
 Clerk of the Executive Council.
 
-<a id="DLM406606"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations clarify address requirements in the infringement notice prescribed by the [Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws) Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/412-local-government-infringement-fees-for-offences-southland-regional-council.md).
-
-These regulations come into force on 10 October 2006.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
-
 Date of notification in *Gazette*: 31 August 2006.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws) Amendment Regulations 2006. It incorporates all the amendments to the regulations as at 18 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws 2009) Regulations 2009 (SR 2009/411): [regulation 6](../2009/411-local-government-infringement-fees-for-offences-southland-regional-council.md#DLM2631013)
