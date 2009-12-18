@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Securities Act (Renewals and Variations) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/292-securities-act-renewals-and-variations-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/292-securities-act-renewals-and-variations-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/292-securities-act-renewals-and-variations-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/292/en/2007-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/292-securities-act-renewals-and-variations-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/292-securities-act-renewals-and-variations-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/292-securities-act-renewals-and-variations-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/292/en/2009-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2007
+**Version as at:** 18 December 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -116,6 +116,20 @@ Every person is exempted from [sections 37(3)](https://github.com/joshmcarthur/n
 
 </details>
 
+<a id="DLM2667001"></a>
+
+#### 8 This notice does not apply to moratorium proposals
+
+(1) Nothing in this notice gives an exemption from any provisions of [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any moratorium proposal.
+
+(2) In this clause, **moratorium proposal** means an offer of any debt security that is, in substance, a variation of the terms or conditions of an existing debt security that extends the time for payment of the principal amount or any other returns, or reduces or cancels the principal amount or any other returns, that are due, or to become due, under that existing debt security.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8: added, on 18 December 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/418-securities-act-renewals-and-variations-exemption-amendment-notice-2009.md) of the Securities Act (Renewals and Variations) Exemption Amendment Notice 2009 (SR 2009/418).
+
+</details>
+
 Dated at Wellington this 17th day of September 2002.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
@@ -132,7 +146,7 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Renewals and Variations) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 21 September 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Renewals and Variations) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 18 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -172,6 +186,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Act (Renewals and Variations) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/418-securities-act-renewals-and-variations-exemption-amendment-notice-2009.md) (SR 2009/418)
 
 Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md)
 
