@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2009-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 18 December 2009
 
 **Assent:** 29 September 1989
 
@@ -8685,11 +8685,20 @@ and in that case the Minister may refuse to consider whether or not to take the 
 
 **college of education** means, subject to subsection (3), a body referred to in [section 162(1)(b)](#DLM183668) or a body established as a college of education under section 162(2)
 
+**combined council** means a body constituted under section 222AM
+
 **Commission** means the Tertiary Education Commission established under [section 159C](#DLM183168)
+
+**constitutents**, in relation to an institution, means the people who (by virtue of [section 163](#DLM183674)) constitute it
 
 **council**, in relation to an institution, means the body that governs the institution in accordance with [section 165](#DLM183687)
 
 **course of study or training**, in relation to an institution, means a course of study or training leading to an award
+
+**designated polytechnic**,—
+
+- (a) after 28 February 2010 and before 1 May 2010, means a polytechnic designated for the purposes of [Part 15A](#DLM2664522) by the Governor-General by Order in Council:
+- (b) on or after 1 May 2010, means any polytechnic
 
 **domestic student**, at any time, means a person who is then—
 
@@ -8761,6 +8770,11 @@ and in that case the Minister may refuse to consider whether or not to take the 
 - (a) a body that was established immediately before the day on which the [Education Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) received the Royal assent, or is established on or after that day and before 1 January 1991, as a polytechnic, institute of technology, technical institute or community college under the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md); or
 - (b) a body established as a polytechnic under [section 162(2)](#DLM183668)
 
+**polytechnic council**—
+
+- (a) means the council of a polytechnic; and
+- (b) includes a combined council
+
 **private training establishment** means an establishment, other than an institution, that provides post-school education or vocational training
 
 **proceeding** means any legal or administrative proceeding, and includes an arbitration
@@ -8768,6 +8782,11 @@ and in that case the Minister may refuse to consider whether or not to take the 
 **proposed plan** means a proposed plan in relation to which an organisation is seeking funding approval
 
 **Qualifications Authority** means the New Zealand Qualifications Authority established by [Part 20](#DLM185966)
+
+**reconstitution day**,—
+
+- (a) in relation to a polytechnic designated for the purposes of [Part 15A](#DLM2664522) by the Governor-General by Order in Council, means the day on which the order comes into force:
+- (b) in relation to any other polytechnic, means 1 May 2010
 
 **Regional Employment and Access Council** means a council of that name established under section 7 of the Access Training Scheme Act 1988
 
@@ -8827,7 +8846,10 @@ is, for the purposes of the definitions of assisted student and exempt student i
 - Section 159(1) **association of students**: repealed, on 8 July 2000, by [section 26(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 159(1) **charter**: repealed, on 1 January 2008, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **Chief Review Officer**: repealed, on 25 June 1993, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 159(1) **combined council**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **Commission**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) **constitutents**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 159(1) **designated polytechnic**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **domestic student** paragraph (b): substituted, on 1 January 2003, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **funding approval**: inserted, on 1 January 2008, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **give public notice**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
@@ -8838,8 +8860,10 @@ is, for the purposes of the definitions of assisted student and exempt student i
 - Section 159(1) **Minister**: substituted, on 1 January 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act No (4) 1991 (1991 No 136).
 - Section 159(1) **Ministry**: substituted, on 1 January 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act No (4) 1991 (1991 No 136).
 - Section 159(1) **plan**: inserted, on 1 January 2008, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) **polytechnic council**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **profile**: repealed, on 1 January 2008, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **proposed plan**: inserted, on 1 January 2008, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) **reconstitution day**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **specialist college**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **statement of tertiary education priorities**: repealed, on 1 January 2008, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **tertiary education provider**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
@@ -10532,17 +10556,13 @@ and a reference in any other Act to an institution established under this Act sh
 
 #### 168 Constitutions of councils of existing institutions
 
-(1) It is the duty of the governing body of an existing institution to recommend to the Minister, as soon as practicable after the commencement of this section, a constitution for the council of the institution that is, in the opinion of that governing body, appropriate for the institution and complies with the requirements of [section 171](#DLM184101).
-
-(2) Subject to subsection (3), if the governing body of an existing institution recommends to the Minister a constitution for the council of the institution in accordance with subsection (1), the Minister shall, by notice published in the *Gazette*, determine the constitution of that council in accordance with the recommendation.
-
-(3) If the governing body of an existing institution does not make a recommendation in accordance with subsection (1) within 6 weeks after the commencement of this section or does not make a recommendation within that period that complies with the requirements of [section 171](#DLM184101), the Minister shall, by notice published in the *Gazette*, determine the constitution of the council of that institution.
-
 <details><summary>Amendment history</summary>
 
-- Section 168: added, on 23 July 1990, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 168: repealed, on 18 December 2009, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM183697"></a>
 
@@ -10655,35 +10675,13 @@ If, after the constitution of a council has been determined, the council recomme
 
 #### 172 Transitional provisions relating to an institution's first council
 
-(1) A reference in this section to an election includes a reference to the taking of any step connected with an election, including the calling for nominations of candidates for election, the ascertainment of the persons eligible to vote, the voting, the counting of votes and the declaration of the poll.
-
-(2) If it is practicable to do so, the Minister shall defer making the first appointments to the council of an institution of persons referred to in [section 171(2)(a)](#DLM184101) until the other members of the council referred to in section 171(2) have been elected, appointed or co-opted.
-
-(3) An election of a member of a council may begin to be held at any time on or after the day on which the [Education Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) received the Royal assent and, if not completed before 1 January 1991, may be completed on or after that day.
-
-(4) An election of a member of the council of an institution as mentioned in subsection (3) shall be held,—
-
-- (a) in the case of an election of a student member where the students at the institution belong to an association of students recognised by the governing body of the institution, in such manner as the governing body of that association determines; or
-- (b) in the case of any other election, in such manner as is provided by statutes made by the governing body of the institution or, if there are no such statutes, in such manner as that governing body determines.
-
-(5) The governing body of an institution may make statutes for the purposes of subsection (4).
-
-(6) If, on 1 January 1991,—
-
-- (a) the election of a member or members of the council of an institution referred to in paragraph (c), paragraph (d) or paragraph (e) of [section 171(2)](#DLM184101) has not been held or completed or, if provision is made by the council's constitution for a member or members to be elected by the Court of Convocation for the institution, that election has not been held or completed; and
-- (b) the previous governing body of the institution included a person or persons whom the Minister considers to correspond to a member or members referred to in paragraph (a),—
-
-the Minister may, by written notice to the chief executive of the institution, direct that a specified person or persons, being a person or persons referred to in paragraph (b), is or are to be a member or members of the council until the corresponding member or members referred to in paragraph (a) is or are elected.
-
-(7) If the Minister notifies the governing body of an institution before 1 January 1991 that a member of the proposed council of the institution to be appointed by the Minister will not be appointed until after that day, that governing body may before that day appoint a person (other than a person who is not eligible for appointment because of [section 171(6)](#DLM184101)) to be a member of the council of the institution from and including that day until the first-mentioned member is appointed or 1 November 1990, whichever is the earlier.
-
-(8) In the case of an existing institution, nothing in this Act affects the functions and powers of the existing governing body of the institution before 1 January 1991 but, on the commencement of that day, that governing body ceases to exist and thereafter the council of the institution constituted in accordance with this Part shall be the governing body of the institution as provided by [section 165](#DLM183687).
-
 <details><summary>Amendment history</summary>
 
-- Section 172: added, on 23 July 1990, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 172: repealed, on 18 December 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM184113"></a>
 
@@ -11258,7 +11256,17 @@ Notwithstanding anything contained in this Act or any other enactment relating t
 
 #### 195A Criteria for risk assessment of institutions
 
-(1) The Secretary must, after consulting with institution councils, determine criteria for assessing the level of risk to the operation and long-term viability of institutions.
+(1) The Secretary must, after consulting institution councils, determine—
+
+- (a) criteria for assessing the level of risk to the operation and long-term viability of institutions; and
+- (b) criteria for assessing the level of risk to the education performance of the students enrolled at polytechnics.
+
+(1A) In the case of criteria for assessing the level of risk to the education performance of the students enrolled at polytechnics, the requirement to consult institution councils applies to polytechnic councils only.
+
+(1B) The Secretary may under subsection (1) determine criteria for assessing the level of risk to the operation and long-term viability of polytechnics only; and in that case,—
+
+- (a) the requirement to consult institution councils applies to polytechnic councils only; and
+- (b) the criteria determined may be in addition to, or instead of, those determined for other institutions.
 
 (2) The Secretary must publish criteria determined under subsection (1) in the *Gazette*.
 
@@ -11267,6 +11275,9 @@ Notwithstanding anything contained in this Act or any other enactment relating t
 <details><summary>Amendment history</summary>
 
 - Section 195A: inserted, on 25 October 2001, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 195A(1): substituted, on 18 December 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 195A(1A): inserted, on 18 December 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 195A(1B): inserted, on 18 December 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 
 </details>
 
@@ -12230,6 +12241,174 @@ and until it is revoked continues in force according to its tenor.
 <details><summary>Amendment history</summary>
 
 - Section 222: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
+
+<a id="DLM2664522"></a>
+
+## Part 15A Special provisions relating to polytechnics
+
+<details><summary>Amendment history</summary>
+
+- Part 15A: inserted, on 18 December 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+
+</details>
+
+<a id="DLM2664523"></a>
+
+#### 222A Specialist help
+
+(1) If he or she believes on reasonable grounds that a polytechnic, or the education performance of the students at a polytechnic, may be at risk, the chief executive of the Tertiary Education Commission may, by written notice to its polytechnic council, require the council to obtain specialist help.
+
+(2) The notice must state—
+
+- (a) the help or kind of help to be obtained; and
+- (b) the person or organisation, or kind of person or organisation, from whom or which it is to be obtained.
+
+(3) As soon as is reasonably practicable after receiving the notice, the council must comply with it.
+
+(4) The council must—
+
+- (a) provide the information and access, and do all other things, reasonably necessary to enable the person or organisation engaged to provide the help; and
+- (b) to the extent that the help provided is advice, take the advice into account in performing its functions and duties; and
+- (c) pay the person or organisation's reasonable fees and expenses.
+
+<details><summary>Amendment history</summary>
+
+- Section 222A: inserted, on 18 December 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+
+</details>
+
+<a id="DLM2664524"></a>
+
+#### 222B Performance improvement plans
+
+(1) If he or she believes on reasonable grounds that a polytechnic, or the education performance of the students at a polytechnic, may be at risk, the chief executive of the Tertiary Education Commission may, by written notice to its polytechnic council, require the council to prepare and give to him or her a draft performance improvement plan for the polytechnic.
+
+(2) The notice must state—
+
+- (a) the matters to be addressed by the draft plan; and
+- (b) the outcomes that implementation of the draft plan is intended to achieve; and
+- (c) the times by which those outcomes should be achieved; and
+- (d) the performance measures that will be used to determine whether those outcomes have been achieved; and
+- (e) the day by which the draft plan must be given to him or her.
+
+(3) The council must prepare, and give to the chief executive of the Tertiary Education Commission by the stated day, a draft plan complying with subsection (2).
+
+(4) If the council complies with subsection (3), the chief executive of the Tertiary Education Commission may—
+
+- (a) approve the draft plan concerned; or
+- (b) after considering the draft plan, approve for the polytechnic some other plan complying with subsection (2) (whether a modified version of the draft plan or a different plan).
+
+(5) If the council does not comply with subsection (3), the chief executive of the Tertiary Education Commission may approve for the polytechnic any plan complying with subsection (2) the chief executive thinks appropriate.
+
+(6) The chief executive of the Tertiary Education Commission must not approve any plan other than a draft plan given to him or her by the council before discussing it with the council.
+
+(7) The council must take all reasonably practicable steps to implement a plan approved under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 222B: inserted, on 18 December 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+
+</details>
+
+<a id="DLM2664525"></a>
+
+#### 222C Crown manager
+
+(1) If he or she believes on reasonable grounds that there is a serious risk to the operation or long-term viability of a polytechnic, or that the education performance of the students at a polytechnic is at risk, the Minister may, by written notice to its polytechnic council, appoint a Crown manager for the polytechnic.
+
+(2) The Minister must not appoint the Crown manager without—
+
+- (a) giving the polytechnic's council written notice of—
+  - (i) his or her intention to do so; and
+  - (ii) his or her reasons for intending to do so; and
+- (b) allowing the council a reasonable time to respond to the notice; and
+- (c) considering any written submissions received from the council within that time.
+
+(3) Whether a time is reasonable in any particular case may depend (among other things) on the urgency of the matters the Crown manager will have to deal with.
+
+(4) The notice must state—
+
+- (a) the name of the Crown manager and the day on which his or her appointment takes effect; and
+- (b) the functions of the council to be performed by the Crown manager; and
+- (c) any conditions subject to which the Crown manager may perform those functions; and
+- (d) any matters the Crown manager may advise the council on.
+
+(5) As soon as is practicable after appointing the Crown manager, the Minister must publish in the *Gazette* a notice stating that he or she has done so.
+
+(6) While there is a Crown manager appointed for the polytechnic,—
+
+- (a) the Crown manager may perform any of the functions stated in the notice appointing him or her; and—
+  - (i) for that purpose has all the powers of the council; but
+  - (ii) in performing any such function (and exercising any of those powers in order to do so) the Crown manager must comply with all relevant duties of the council; and
+- (b) the council—
+  - (i) must not perform any of those functions; and
+  - (ii) must provide the information and access, and do all other things, reasonably necessary to enable the Crown manager to perform those functions and exercise those powers.
+
+(7) The Crown manager must perform any function under subsection (6)(a) (and exercise any power in order to do so) in accordance with this Act; and, in particular, have regard to [sections 160](#DLM183663) and [161](#DLM183665).
+
+(8) Subsection (7) does not limit the generality of subsection (6)(a)(ii).
+
+(9) The council must pay the Crown manager's reasonable fees and expenses.
+
+(10) If the Crown manager's appointment has not earlier been revoked, the Minister must consider whether the reasons for it still apply—
+
+- (a) no later than 12 months after it was made; and
+- (b) no later than 12 months after he or she last considered whether they still apply.
+
+(11) For the purpose of subsection (1),—
+
+- (a) there is a serious risk to the operation or long-term viability of a polytechnic if, according to criteria determined under [section 195A(1)](#DLM184189), there is or is likely to be a serious level of risk to its operation or long-term viability; and
+- (b) the education performance of the students at a polytechnic is at risk if, according to criteria determined under [section 195A(1)](#DLM184189), their education performance is at risk.
+
+(12) Subsection (11) does not limit or affect the generality of subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 222C: inserted, on 18 December 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+
+</details>
+
+<a id="DLM2664526"></a>
+
+#### 222D Protection of Crown managers
+
+A Crown manager is not personally liable for any act done or omitted by him or her, or for any loss arising out of any act done or omitted by him or her, if he or she did or omitted the act in good faith, in the course of performing his or her functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 222D: inserted, on 18 December 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+
+</details>
+
+<a id="DLM2664527"></a>
+
+#### 222E Powers may be used concurrently
+
+(1) [Sections 222A to 222C](#DLM2664523) do not limit or affect [sections 195B to 195D](#DLM184191).
+
+(2) To the extent that it is possible in practice, powers given by 2 or more of [sections 195B](#DLM184191), [195C](#DLM184194), and [222A to 222C](#DLM2664523) may be exercised concurrently in respect of the same polytechnic or polytechnic council.
+
+<details><summary>Amendment history</summary>
+
+- Section 222E: inserted, on 18 December 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+
+</details>
+
+<a id="DLM2664528"></a>
+
+#### 222F Polytechnic council may request intervention
+
+If a polytechnic council requests the Minister or chief executive of the Tertiary Education Commission (as the case requires) to act under any of [sections 195C](#DLM184194) and [195D](#DLM184196) and [222A to 222C](#DLM2664523), he or she—
+
+- (a) must consider any argument or evidence supplied by the council; and
+- (b) must consider whether or not to act under that section; but
+- (c) may then (if any necessary conditions are satisfied) act under another of those sections giving him or her power to act.
+
+<details><summary>Amendment history</summary>
+
+- Section 222F: inserted, on 18 December 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 
 </details>
 
@@ -19724,11 +19903,111 @@ This Act comes into force on 1 January 2008.
 - (a) more than 2 months before 23 January 2007, publishing in the *Gazette* a notice, complying in all respects with former [section 159ZA](#DLM183649) of the principal Act, relating to all the new or amended conditions setting limits on the fees that organisations may charge domestic students that were in fact specified in the SCF determination (whether directly, or by the modification of the application of existing conditions); and
 - (b) before making the SCF determination, considering all submissions received before the specified date.
 
+**Education (Polytechnics) Amendment Act 2009**
+
+2009-12-17
+
+see section 2
+
+<a id="DLM2664548"></a>
+
+#### 1 Title
+
+This Act is the [Education (Polytechnics) Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md).
+
+<a id="DLM2664549"></a>
+
+#### 2 Commencement
+
+(1) Sections 5, 7 to 9, 11 to 13, and 16 come into force on 1 March 2010.
+
+(2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 2 Transitional matters
+
+<a id="DLM2664555"></a>
+
+#### 18 Interpretation
+
+In this Part,—
+
+- (a) **principal Act** means Education Act 1989; and
+- (b) **reconstituted polytechnic council** means a polytechnic council as constituted for a polytechnic on its reconstitution day; and
+- (c) terms defined in section 159 of the principal Act have the meanings given by that section.
+
+<a id="DLM2664560"></a>
+
+#### 19 Initial membership of reconstituted councils
+
+(1) Before its reconstitution day, the Minister must appoint the number of members of each reconstituted polytechnic council required by its constitution to be appointed by the Minister.
+
+(2) Other members of a reconstituted polytechnic council—
+
+- (a) may be appointed before its reconstitution day; and
+- (b) must be appointed within 3 months after that day.
+
+(3) Every member of a reconstituted polytechnic council who is before 1 May 2011 appointed under section 222AA(1)(b) of the principal Act must be appointed for a term ending no later than the close of 30 April 2011.
+
+(4) A reconstituted polytechnic council must ensure that every vacancy of either of the following kinds is filled no later than 11 June 2011:
+
+- (a) a vacancy that arises at the close of 30 April 2011 because a member appointed under section 222AA(1)(b) of the principal Act goes out of office at that time:
+- (b) a vacancy that—
+  - (i) arises at a time before the close of 30 April 2011 because a member appointed under section 222AA(1)(b) of the principal Act goes out of office at that time; and
+  - (ii) has not been filled before the close of 30 April 2011.
+
+(5) Subsection (3) overrides section 222AE(2) of the principal Act.
+
+(6) The appointment of a member of a reconstituted polytechnic council takes effect on the later of the day on which it occurs and its reconstitution day.
+
+(7) If on its reconstitution day there is a vacancy in a polytechnic's council, the Minister may, by written notice to any person who was a member of the council immediately before that day, authorise him or her to act as a member of the council until the vacancy is filled.
+
+(8) The Minister must give a copy of every notice under subsection (7) to the council concerned.
+
+(9) A person authorised under subsection (7) must for all purposes be treated as a member of the council concerned until the vacancy concerned is filled.
+
+(10) A council may, before its reconstitution day, make the statutes required by section 222AB of the principal Act.
+
+<a id="DLM2664561"></a>
+
+#### 20 Members of existing polytechnic councils to go out of office
+
+(1) On its reconstitution day,—
+
+- (a) all members of a polytechnic council immediately before that day go out of office; and
+- (b) all people appointed or elected a member of the council before that day under section 19 take up office.
+
+(2) Subsection (1)—
+
+- (a) is subject to section 19(7); and
+- (b) overrides section 222AE(4) of the principal Act.
+
+(3) Neither the Crown nor a polytechnic council is liable to make a payment to, or otherwise compensate, a person in respect of the person's going out of office as a member of the council under subsection (1)(a).
+
+<a id="DLM2664562"></a>
+
+#### 21 Council continues to be same body
+
+(1) On and after its reconstitution day, a polytechnic council—
+
+- (a) is the same body as the council of the polytechnic concerned that existed immediately before that day; and
+- (b) continues to have the obligations and rights it then had.
+
+(2) Subsection (1) is subject to section 22.
+
+<a id="DLM2664563"></a>
+
+#### 22 Temporary power of direction
+
+Before its reconstitution day, the Minister may, by written notice to the chief executive of a polytechnic, give any directions he or she thinks reasonably necessary to ensure that its council as reconstituted can deal effectively with the business before it on and after that day; and—
+
+- (a) the chief executive must give the notice to the council as soon as is practicable after that day; and
+- (b) the council must comply with the directions.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Education Act 1989. The reprint incorporates all the amendments to the Act as at 1 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education Act 1989. The reprint incorporates all the amendments to the Act as at 18 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -19740,7 +20019,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -19768,6 +20047,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Education (Polytechnics) Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) (2009 No 70)
 
 Education (Extension of Application Period) Order 2009 (SR 2009/232): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/232-education-extension-of-application-period-order-2009.md)
 
