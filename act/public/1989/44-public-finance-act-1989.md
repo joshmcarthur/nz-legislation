@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2009-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2009-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2009
+**Version as at:** 24 December 2009
 
 **Assent:** 26 July 1989
 
@@ -5102,7 +5102,6 @@ NOTE: A tick alongside the name of an organisation means that the section of the
 | Leadership Development Centre Trust |  |  | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | the Māori Trustee |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | National Pacific Radio Trust | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| New Zealand Fast Forward Limited |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Fish and Game Council and Fish and Game Councils |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Game Bird Habitat Trust Board |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Government Property Corporation |  |  |  |  |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
@@ -5118,6 +5117,7 @@ NOTE: A tick alongside the name of an organisation means that the section of the
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/355-public-finance-new-zealand-fast-forward-limited-order-2009.md#DLM2539550) of the Public Finance (New Zealand Fast Forward Limited) Order 2009 (SR 2009/355).
 - Accident Compensation Corporation: inserted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
 - Accident Rehabilitation and Compensation Insurance Corporation: omitted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
 - Accounting Standards Review Board: inserted, as from 1 July 1994, by section [48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106).
@@ -5477,13 +5477,17 @@ Section [16](#DLM161621)
 
 ### 1 General
 
-This is an eprint of the Public Finance Act 1989. It incorporates all the amendments to the Act as at 13 September 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Public Finance Act 1989. It incorporates all the amendments to the Act as at 24 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Public Finance (New Zealand Fast Forward Limited) Order 2009](../../../secondary-legislation/pco-drafted/2009/355-public-finance-new-zealand-fast-forward-limited-order-2009.md#DLM2539544) (SR 2009/355).
 
 Crown Retail Deposit Guarantee Scheme Act 2009 (2009 No 30): [section 10](../2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md#DLM2335747)
 
