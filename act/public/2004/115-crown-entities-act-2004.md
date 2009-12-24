@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2009-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 November 2009
+**Version as at:** 24 December 2009
 
 **Assent:** 21 December 2004
 
@@ -2937,14 +2937,13 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
 | Crown Research Institutes | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
-| New Zealand Fast Forward Fund Limited |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
 | New Zealand Venture Investment Fund Limited | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |  | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
 | Radio New Zealand Limited |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
 | Television New Zealand Limited | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 New Zealand Fast Forward Fund Limited: inserted, on 15 August 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/248-crown-entities-new-zealand-fast-forward-fund-limited-order-2008.md#DLM1462206) of the Crown Entities (New Zealand Fast Forward Fund Limited) Order 2008 (SR 2008/248).
+- Schedule 2: amended, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/353-crown-entities-new-zealand-fast-forward-fund-limited-order-2009.md#DLM2540010) of the Crown Entities (New Zealand Fast Forward Fund Limited) Order 2009 (SR 2009/353).
 
 </details>
 
@@ -3642,7 +3641,7 @@ A meeting of the board may be held—
 
 ### 1 General
 
-This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 16 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 24 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -3682,6 +3681,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crown Entities (New Zealand Fast Forward Fund Limited) Order 2009](../../../secondary-legislation/pco-drafted/2009/353-crown-entities-new-zealand-fast-forward-fund-limited-order-2009.md#DLM2540004) (SR 2009/353)
 
 Walking Access Act 2008 (2008 No 101): [section 82](../2008/101-walking-access-act-2008.md#DLM1244216)
 
