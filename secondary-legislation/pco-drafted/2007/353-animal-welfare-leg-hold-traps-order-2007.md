@@ -10,9 +10,9 @@ gazetted: "2007-11-22"
 
 # Animal Welfare (Leg-hold Traps) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/353-animal-welfare-leg-hold-traps-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/353-animal-welfare-leg-hold-traps-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/353-animal-welfare-leg-hold-traps-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/353/en/2008-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/353-animal-welfare-leg-hold-traps-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/353-animal-welfare-leg-hold-traps-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/353-animal-welfare-leg-hold-traps-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/353/en/2009-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2008
+**Version as at:** 31 December 2009
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Animal Welfare (Leg-hold Traps) Order 2007 is administered by the Ministry of Agriculture and Forestry.
+This order is administered by the Ministry of Agriculture and Forestry.
 
 Pursuant to [section 32](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM50437) of the Animal Welfare Act 1999, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -56,7 +56,13 @@ In this order, unless the context otherwise requires,—
 
 **padded trap** means a commercially manufactured leg-hold trap that has non-abrasive and durable cushioning material firmly fixed to the contact surfaces of its metal jaws
 
-**size 1½**, in relation to a leg-hold trap, means that the leg-hold trap measures 10.5 centimetres along its closed jaws.
+**size 1½**, in relation to a leg-hold trap, means that the greatest distance between the outer edges of the jaws of the trap (measured at right angles to the jaw hinges with the jaws fully open) is between 10.5 and 13.5 centimetres inclusive.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **size 1½**: substituted, on 31 December 2009, by [clause 4](../2009/375-animal-welfare-leg-hold-traps-amendment-order-2009.md#DLM2571212) of the Animal Welfare (Leg-hold Traps) Amendment Order 2009 (SR 2009/375).
+
+</details>
 
 <a id="DLM1034992"></a>
 
@@ -161,45 +167,6 @@ A person who uses or sells a leg-hold trap in contravention of [clause 5](#DLM10
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM1343700"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 January 2008, declares leg-hold traps to be restricted traps in terms of section 32 of the Animal Welfare Act 1999, and imposes restrictions on their sale and use.
-
-*Clause 5* prohibits the use on or after 1 January 2009 of long spring leg-hold traps whose closed jaws measure 10.5 centimetres or more, unless special approval for their use is obtained under *clause 10*.
-
-*Clause 6* prohibits the use on or after 1 January 2009 of double-coil spring leg-hold traps whose closed jaws measure more than 10.5 centimetres, unless special approval for their use is obtained under *clause 10*.
-
-*Clause 7* prohibits the use on or after 1 January 2011 of double-coil spring leg-hold traps with closed jaws measuring 10.5 centimetres unless the traps are padded, or unless special approval for their use is obtained under *clause 10*.
-
-*Clause 8* prohibits the use of all leg-hold traps, of whatever size,—
-
-- within 150 metres of a dwellinghouse, unless the occupier has given express permission; or
-- in any area where there is a probable risk of catching any companion animal.
-
-The prohibition takes effect on 1 January 2008, and will apply in all cases unless special approval is obtained under *clause 10*.
-
-*Clause 9* prohibits from 1 January 2008 the sale of all leg-hold traps whose jaws measure 10.5 centimetres or more, unless—
-
-- the traps are double-coil spring padded traps with jaws measuring no more than 10.5 centimetres; or
-- special approval for the sale is obtained under *clause 10*.
-
-*Clause 10* allows the Minister to approve the use or sale of a trap that would otherwise be prohibited under *clauses 5 to 9* in any specified situation or for any specified purpose if, and only if, the Minister considers that—
-
-- the approval is in the public interest (including for biosecurity, conservation, public health, or animal health purposes); and
-- no viable alternative is available in the circumstances.
-
-An approval may be subject to strict conditions, and may be revoked at any time by appropriate notification.
-
-*Clauses 11 and 12* provide for applications for and the form of approvals.
-
-*Clause 13* provides that the Minister cannot delegate to the Director-General his or her powers to give an approval in any case where the applicant for approval is the Ministry itself.
-
-*Clause 14* makes reference to the offences and penalties set out in sections 34, 35, and 37 of the Act, which will apply in the case of a contravention of *clauses 5 to 9*.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 22 November 2007.
@@ -208,7 +175,7 @@ Date of notification in *Gazette*: 22 November 2007.
 
 ### 1 General
 
-This is a reprint of the Animal Welfare (Leg-hold Traps) Order 2007. The reprint incorporates all the amendments to the Animal Welfare (Leg-hold Traps) Order 2007 as at 14 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Welfare (Leg-hold Traps) Order 2007. The reprint incorporates all the amendments to the order as at 31 December 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -220,7 +187,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -248,3 +215,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Animal Welfare (Leg-hold Traps) Amendment Order 2009](../2009/375-animal-welfare-leg-hold-traps-amendment-order-2009.md#DLM2571205) (SR 2009/375)
