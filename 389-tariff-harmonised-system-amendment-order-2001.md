@@ -2,6 +2,7 @@
 title: "Tariff (Harmonised System) Amendment Order 2001"
 work: "secondary-legislation/pco-drafted/2001/389"
 number: "SR 2001/389"
+made: "2001-12-10"
 gazetted: "2001-12-13"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2001-12-13"
 
 # Tariff (Harmonised System) Amendment Order 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/389-tariff-harmonised-system-amendment-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/389-tariff-harmonised-system-amendment-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/389-tariff-harmonised-system-amendment-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/389/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/389-tariff-harmonised-system-amendment-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/389-tariff-harmonised-system-amendment-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/389-tariff-harmonised-system-amendment-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/389/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered in the Ministry of Economic Development.
 
@@ -2967,11 +2974,6 @@ cl [3](#DLM99310)
 |  | 11L | No. | . . Measuring 33.8 mm or less |  |  |
 |  | 19F | No. | . . Other |  |  |
 | **91.12** |  |  | **Clock cases and cases of a similar type for other goods of this Chapter, and parts thereof:** |  |  |
-| 9112.20.00 |  |  | – Cases | The rates applicable to the goods for which the cases have been designed |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  | 11C | . . | . . Of metal |  |  |
-|  | 19J | . . | . . Other |  |  |
 
 | Number | Statistical key<br>Code | Unit | Goods | Rates of duty<br>Normal Tariff | (footnote: Unless otherwise indicated, AU, LLDC, Pac, and SG rates in the Preferential Tariff are Free.)Preferential Tariff |
 | --- | --- | --- | --- | --- | --- |
@@ -2998,15 +3000,9 @@ cl [3](#DLM99310)
 | 9504.30.00 | 00F | . . | – Other games, operated by coins, banknotes (paper currency), discs or other similar articles, other than bowling alley equipment | 7 | CA Free |
 |  |  |  |  |  | LDC 5.5 |
 | **95.08** |  |  | **Roundabouts, swings, shooting galleries and other fairground amusements; travelling circuses and travelling menageries; travelling theatres:** |  |  |
-| 9508.10.00 | 00A | . . | – Travelling circuses and travelling menageries | The rates applicable |  |
-|  |  |  |  | to the separate |  |
-|  |  |  |  | components |  |
 | 9508.9 |  |  | – Other: |  |  |
 | 9508.90.11 | 00B | . . | – – Roundabouts, swings, shooting galleries and other fairground amusements | 7 | CA 1 |
 |  |  |  |  |  | LDC 5.5 |
-| 9508.90.19 | 00C | . . | – – Travelling theatres | The rates applicable |  |
-|  |  |  |  | to the separate |  |
-|  |  |  |  | components |  |
 
 | Number | Statistical key<br>Code | Unit | Goods | Rates of duty<br>Normal Tariff | (footnote: Unless otherwise indicated, AU, LLDC, Pac, and SG rates in the Preferential Tariff are Free.)Preferential Tariff |
 | --- | --- | --- | --- | --- | --- |
@@ -3029,23 +3025,25 @@ cl [3](#DLM99310)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 January 2010, by [clause 5(4)](../2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400) of the Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350).
 - Schedule 2 was amended, as from 1 May 2006, by regulation [4(2)](../2006/104-tariff-amendment-order-2006.md#DLM379624) Tariff Amendment Order 2006 (SR 2006/104) by revoking so much as relates to Tariff items “6906.00.00” and “8467.99.19”.
 
 </details>
 
-|  |
-| --- |
-| Marie Shroff |
-| Clerk of the Executive Council |
+Marie Shroff,<br> Clerk of the Executive Council
 
-<a id="DLM101784"></a>
+**Notes**
 
-## Explanatory note
+### 1 General
 
-*This note is not part of the order, but is intended to indicate its general effect*
+This is an eprint of the Tariff (Harmonised System) Amendment Order 2001. It incorporates all the amendments to the order as at 1 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-This order, which comes into force on 1 January 2002, implements numerous changes to the Tariff nomenclature as part of New Zealand's obligations as a signatory to the International Convention on the Harmonised Commodity Description and Coding System.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+### 2 About this eprint
 
-Date of notification in *Gazette*: 13 December 2001.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350): [clause 5(4)](../2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400)
