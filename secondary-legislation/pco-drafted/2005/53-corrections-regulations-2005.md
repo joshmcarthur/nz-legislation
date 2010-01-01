@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 1 January 2010
 
 Silvia Cartwright, Governor-General
 
@@ -124,6 +124,8 @@ In these regulations, unless the context otherwise requires,—
 
 **self-care unit** means accommodation of a residential style
 
+**shared cell** means a cell shared by a prisoner with 1 or more other prisoners
+
 **specified laboratory** means a facility that is—
 
 - (a) a laboratory registered under the [Testing Laboratory Registration Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) for the purposes of analysing urine for the detection and identification of drugs, alcohol, or both; or
@@ -138,6 +140,12 @@ In these regulations, unless the context otherwise requires,—
 **visiting times**, in relation to a prison, means the visiting times determined by the manager of the prison under [regulation 104](#DLM316259)
 
 **young prisoner** means a prisoner who is under 18 years.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **shared cell**: inserted, on 1 January 2010, by [regulation 4](../2009/374-corrections-amendment-regulations-2009.md#DLM2577707) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+
+</details>
 
 <a id="DLM315490"></a>
 
@@ -677,9 +685,16 @@ SR 2000/81 r 116
 
 - (a) following an emergency in the prison (for example, a riot or serious incident):
 - (b) if, in the opinion of the manager, the security of the prison is threatened:
+- (ba) if, in the opinion of the manager, the presence of the item in a shared cell threatens the safety or welfare of any prisoner in that cell:
 - (c) if the prisoner is detained in a temporary corrections prison (within the meaning of [section 32(4)](../../../act/public/2004/50-corrections-act-2004.md#DLM295436) of the Act).
 
 (2) Any item of property to which this regulation applies must, if practicable, be placed in the charge of the manager of a prison.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(1)(ba): inserted, on 1 January 2010, by [regulation 5](../2009/374-corrections-amendment-regulations-2009.md#DLM2577710) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+
+</details>
 
 <a id="DLM315832"></a>
 
@@ -1451,16 +1466,29 @@ SR 2000/81 r 8
 
 (1) As far as practicable in the circumstances, prisoners detained in a prison must be accommodated in individual cells.
 
-(2) Subclause (1) does not apply if—
+(2) Despite subclause (1), a prisoner detained in a prison may be accommodated in a shared cell—
 
-- (a) the manager believes that the sharing of a cell by a prisoner with 1 or more other prisoners will facilitate the management of a prisoner in the prison; or
-- (b) the manager believes that the sharing of a cell by a prisoner with 1 or more other prisoners is necessary because of—
-  - (i) a temporary shortage of accommodation; or
-  - (ii) an emergency of any kind.
+- (a) if the manager believes that accommodating that prisoner in a shared cell—
+  - (i) will facilitate the management of a prisoner in the prison; or
+  - (ii) is necessary because of an emergency of any kind; or
+- (b) in the circumstances described in subclause (2A).
+
+(2A) The circumstances are that—
+
+- (a) the manager believes that accommodating that prisoner in a shared cell is necessary because a single cell is not reasonably available; and
+- (b) the chief executive has issued instructions under [section 196](../../../act/public/2004/50-corrections-act-2004.md#DLM297114) of the Act for the purpose of ensuring that the use of shared cells is safe, secure, humane, and effective; and
+- (c) the accommodation of that prisoner in a shared cell is in accordance with those instructions.
 
 (3) Subclause (1) does not prohibit 2 or more prisoners from being accommodated in one cell if that cell is designed and equipped to accommodate the number of prisoners to be accommodated in it.
 
 SR 2000/81 r 51
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66(2): substituted, on 1 January 2010, by [regulation 6](../2009/374-corrections-amendment-regulations-2009.md#DLM2577711) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 66(2A): inserted, on 1 January 2010, by [regulation 6](../2009/374-corrections-amendment-regulations-2009.md#DLM2577711) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+
+</details>
 
 <a id="DLM316213"></a>
 
@@ -2375,42 +2403,88 @@ In these regulations a **baton** means a blunt object that is designed to be use
 - (b) no more than 1 kg in weight; and
 - (c) not capable of delivering an electric shock.
 
+<a id="DLM2681408"></a>
+
+#### 120A Meaning of pepper spray
+
+In these regulations, **pepper spray** means an aerosol spray that—
+
+- (a) contains a pepper-based irritant to the eyes and respiratory passages (for example, oleoresin capsicum); and
+- (b) is designed for use as a disabling weapon.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 120A: inserted, on 1 January 2010, by [regulation 7](../2009/374-corrections-amendment-regulations-2009.md#DLM2577712) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+
+</details>
+
 <a id="DLM316283"></a>
 
-#### 121 Restrictions on carrying batons
+#### 121 Restrictions on carrying batons or pepper spray
 
-(1) A security officer must not carry a baton while performing his or her functions as a security officer in any circumstance.
+(1) A security officer must not carry a baton or pepper spray while performing his or her functions as a security officer in any circumstance.
 
-(2) A staff member of a prison must not carry a baton outside a prison while performing his or her functions as a staff member in any circumstance.
+(2) A staff member of a prison must not carry a baton or pepper spray outside a prison while performing his or her functions as a staff member in any circumstance.
 
-(3) A staff member of a prison may carry a baton only if—
+(3) A staff member of a prison may carry a baton or pepper spray only if—
 
-- (a) the baton was issued at the direction of the manager; and
-- (b) the staff member has received adequate training in the use of the baton.
+- (a) the baton or pepper spray was issued at the direction of the manager; and
+- (b) the staff member has received adequate training in the use of the baton or pepper spray, as the case may be.
 
-(4) Staff members trained to use batons must undergo refresher courses, approved by the chief executive, in the use of batons at least once a year.
+(4) Staff members trained to use batons or pepper spray must undergo refresher courses, approved by the chief executive, in the use of batons or pepper spray, as the case may be, at least once a year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 121 heading: amended, on 1 January 2010, by [regulation 8(1)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 121(1): amended, on 1 January 2010, by [regulation 8(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 121(2): amended, on 1 January 2010, by [regulation 8(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 121(3): amended, on 1 January 2010, by [regulation 8(3)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 121(3)(a): amended, on 1 January 2010, by [regulation 8(3)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 121(3)(b): amended, on 1 January 2010, by [regulation 8(4)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 121(4): amended, on 1 January 2010, by [regulation 8(5)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 121(4): amended, on 1 January 2010, by [regulation 8(6)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+
+</details>
 
 <a id="DLM316284"></a>
 
-#### 122 Issue and storage of batons
+#### 122 Issue and storage of batons or pepper spray
 
-(1) The manager must ensure that batons are securely stored at all times except when they have been issued to staff members.
+(1) The manager must ensure that batons and pepper spray are securely stored at all times except when they have been issued to staff members.
 
-(2) The manager may direct the issuing of batons to staff members only if he or she reasonably believes that—
+(2) The manager may direct the issuing of batons or pepper spray to staff members only if he or she reasonably believes that—
 
 - (a) there is a serious threat to prison security or to the safety of any person; and
-- (b) the use of batons will reduce or eliminate the serious threat; and
+- (b) the use of batons or pepper spray, as the case may be, will reduce or eliminate the serious threat; and
 - (c) other means of reducing or eliminating the serious threat have been or are likely to be ineffective.
 
-(3) The manager must promptly direct that batons be returned to storage once the serious threat no longer exists.
+(3) The manager must promptly direct that batons and pepper spray be returned to storage once the serious threat no longer exists.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 122 heading: amended, on 1 January 2010, by [regulation 9(1)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577716) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 122(1): amended, on 1 January 2010, by [regulation 9(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577716) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 122(2): amended, on 1 January 2010, by [regulation 9(3)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577716) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 122(2)(b): amended, on 1 January 2010, by [regulation 9(4)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577716) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 122(3): amended, on 1 January 2010, by [regulation 9(5)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577716) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+
+</details>
 
 <a id="DLM316285"></a>
 
-#### 123 Use of batons
+#### 123 Use of batons or pepper spray
 
-(1) A staff member who has been issued a baton may draw or use the baton only if the manager's approval has been obtained, unless it is impracticable in the circumstances.
+(1) A staff member who has been issued a baton or pepper spray may draw or use the baton or pepper spray only if the manager's approval has been obtained, unless it is impracticable in the circumstances.
 
-(2) A staff member must use the baton in a way that minimises pain or injury to the prisoner, as far as it is consistent with protecting prison security or the safety of any person.
+(2) A staff member must use the baton or pepper spray in a way that minimises pain or injury to the prisoner, as far as it is consistent with protecting prison security or the safety of any person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 123 heading: amended, on 1 January 2010, by [regulation 10(1)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577717) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 123(1): amended, on 1 January 2010, by [regulation 10(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577717) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 123(2): amended, on 1 January 2010, by [regulation 10(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577717) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+
+</details>
 
 ### Mechanical restraints
 
@@ -3516,8 +3590,11 @@ All other items of prison property that are issued to a prisoner under the Act, 
 
 1 electric jug or flask
 
+1 headphone, or 1 or 2 earphones, not combined with a microphone
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part B: amended, on 1 January 2010, by [regulation 11(1)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
 - Schedule 1 Part B television set: amended, on 1 December 2008, by [regulation 13](../2008/371-corrections-amendment-regulations-2008.md#DLM1659016) of the Corrections Amendment Regulations 2008 (SR 2008/371).
 
 </details>
@@ -3986,10 +4063,12 @@ The mechanical restraints authorised for use by a staff member are—
 - (g) wrist bed restraints:
 - (h) torso restraints:
 - (i) head protectors.
+- (j) spit hoods.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 3(ea): inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 3(j): added, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
 
 </details>
 
@@ -4014,16 +4093,28 @@ The mechanical restraints authorised for use by a security officer are—
 
 #### 5
 
-If a staff member is to use a mechanical restraint of a type specified in [clause 3(f) to (i)](#DLM317532), the manager of a prison must approve that use by completing a form approved for the purpose by the chief executive before each occasion on which the restraint is to be used by a staff member.
+If a staff member is to use a mechanical restraint of a type specified in [clause 3(f) to (j)](#DLM317532), the manager of a prison must approve that use by completing a form approved for the purpose by the chief executive before each occasion on which the restraint is to be used by a staff member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 5: amended, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+
+</details>
 
 <a id="DLM317537"></a>
 
 #### 6
 
-Despite [clause 5](#DLM317536), a staff member may use a mechanical restraint of a type specified in [clause 3(f) to (i)](#DLM317532) without the prior approval of the manager of a prison if the circumstances require an immediate reaction, but the staff member who uses the mechanical restraint must, as soon as possible after use,—
+Despite [clause 5](#DLM317536), a staff member may use a mechanical restraint of a type specified in [clause 3(f) to (j)](#DLM317532) without the prior approval of the manager of a prison if the circumstances require an immediate reaction, but the staff member who uses the mechanical restraint must, as soon as possible after use,—
 
 - (a) complete the form approved for the purpose by the chief executive; and
 - (b) inform the manager of a prison of the use.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 6: amended, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+
+</details>
 
 <a id="DLM317538"></a>
 
@@ -4185,6 +4276,28 @@ A waist restraint must not be fitted so as to cause undue discomfort to the pris
 
 </details>
 
+<a id="DLM2681431"></a>
+
+##### Spit hoods
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+
+</details>
+
+<a id="DLM2681464"></a>
+
+#### 15C
+
+Spit hoods may only be used by a staff member with specialist training in the control and restraint of prisoners.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 15C: inserted, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+
+</details>
+
 <a id="DLM317561"></a>
 
 #### 16
@@ -4195,6 +4308,11 @@ In this schedule,—
 
 - (a) padding inside the helmet; and
 - (b) an attaching strap
+
+**spit hood** means a bag or face mask—
+
+- (a) designed to be placed over a prisoner's face to prevent the prisoner from spitting at or biting a staff member; and
+- (b) made of an open-mesh fabric that allows the prisoner to see and to breathe
 
 **tie-down bed** means a mattress and base designed for use as a restraining device
 
@@ -4212,6 +4330,7 @@ In this schedule,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 clause 16 **spit hood**: inserted, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
 - Schedule 5 clause 16 **waist restraint**: inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 
 </details>
@@ -4893,7 +5012,7 @@ Date of notification in *Gazette*: 10 March 2005.
 
 ### 1 General
 
-This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 January 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -4935,6 +5054,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59): [section 8(2)](../../../act/public/2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329)
+
+[Corrections Amendment Regulations 2009](../2009/374-corrections-amendment-regulations-2009.md#DLM2577700) (SR 2009/374)
 
 [Corrections Amendment Regulations 2008](../2008/371-corrections-amendment-regulations-2008.md#DLM1659000) (SR 2008/371)
 
