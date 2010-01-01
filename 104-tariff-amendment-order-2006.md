@@ -10,9 +10,9 @@ gazetted: "2006-04-13"
 
 # Tariff Amendment Order 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/104-tariff-amendment-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/104-tariff-amendment-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/104-tariff-amendment-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/104/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/104-tariff-amendment-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/104-tariff-amendment-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/104-tariff-amendment-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/104/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 January 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -60,7 +60,7 @@ cl [3](#DLM379623)
 
 <a id="DLM379626"></a>
 
-### 1 The Standard Tariff
+### Part 1 The Standard Tariff
 
 |  |
 | --- |
@@ -68,38 +68,27 @@ cl [3](#DLM379623)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 1 October 2008, by [clause 4(1)](../../../act/public/2008/62-tariff-amendment-act-no-2-2008.md#DLM1583701) of the Tariff Amendment Order 2008 (SR 2008/221).
+- Schedule: amended, on 1 January 2010, by [clause 5(5)](../2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400) of the Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350).
+- Schedule: amended, on 1 October 2008, by [clause 4(1)](../../../act/public/2008/62-tariff-amendment-act-no-2-2008.md#DLM1583701) of the Tariff Amendment Order 2008 (SR 2008/221).
 
 </details>
 
-Diane Morcom,
-
-Clerk of the Executive Council.
-
-<a id="DLM379628"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order implements New Zealand's commitments on tariff reduction and removal made under the Trans-Pacific Strategic Economic Partnership Agreement (TPSEPA) between New Zealand, Brunei Darussalam, Chile, and Singapore. The tariff schedule will apply to Brunei Darussalam and Chile on their becoming party to or provisionally applying the terms of the TPSEPA. Goods imported from Singapore are already duty free under the terms of the New Zealand-Singapore Closer Economic Partnership Agreement.
-
-New Zealand currently provides duty-free access for 67% of imports from Chile and 99% of imports from Brunei Darussalam (mostly oil). On application of the TPSEPA, New Zealand will eliminate tariffs on a further 29% of imports from Chile. Remaining tariffs will reduce on 1 January each year thereafter, with tariffs on textiles, apparel, footwear, and carpet, to be phased down to zero by 1 January 2015.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
-
-Date of notification in *Gazette*: 13 April 2006.
+Diane Morcom,<br>Clerk of the Executive Council.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Tariff Amendment Order 2006. It incorporates all the amendments to the Tariff Amendment Order 2006 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Tariff Amendment Order 2006. It incorporates all the amendments to the order as at 1 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350): [clause 5(5)](../2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400)
 
 Tariff Amendment Order 2008 (SR 2008/221): [clause 4(1)](../../../act/public/2008/62-tariff-amendment-act-no-2-2008.md#DLM1583701)
