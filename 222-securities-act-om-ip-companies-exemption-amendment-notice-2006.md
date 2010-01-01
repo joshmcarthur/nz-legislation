@@ -10,7 +10,21 @@ gazetted: "2006-08-17"
 
 # Securities Act (OM-IP Companies) Exemption Amendment Notice 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/222-securities-act-om-ip-companies-exemption-amendment-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/222-securities-act-om-ip-companies-exemption-amendment-notice-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/222-securities-act-om-ip-companies-exemption-amendment-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/222/en/2006-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/222-securities-act-om-ip-companies-exemption-amendment-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/222-securities-act-om-ip-companies-exemption-amendment-notice-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/222-securities-act-om-ip-companies-exemption-amendment-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/222/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (OM-IP Companies) Exemption Amendment Notice 2006: expired, on 1 January 2010, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/474-securities-act-om-ip-companies-exemption-notice-2004.md) of the Securities Act (OM-IP Companies) Exemption Notice 2004 (SR 2004/474).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -74,4 +88,18 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 17 August 2006.
 
-This notice is administered by the Securities Commission.
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (OM-IP Companies) Exemption Amendment Notice 2006. It incorporates all the amendments to the notice as at 1 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (OM-IP Companies) Exemption Notice 2004 (SR 2004/474): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/474-securities-act-om-ip-companies-exemption-notice-2004.md)
