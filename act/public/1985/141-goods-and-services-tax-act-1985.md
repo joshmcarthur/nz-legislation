@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 1 January 2010
 
 **Assent:** 3 December 1985
 
@@ -2149,9 +2149,9 @@ by reference to the value of the goods as determined under subsection [(2)](#DLM
   - (iii) The person who imported the goods exports the goods—
     - (A) In the case of goods with the wrong specifications, within 2 months after their importation, or such longer period not exceeding 12 months after their importation as may be approved by the Customs; or
     - (B) In the case of faulty goods, within 12 months after their importation; and
-- (e) reference numbers 40, 45, 70, 75, 80, 81 and 82 of Part [2](../1988/155-tariff-act-1988.md#DLM137538) of Schedule 1 of the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767) if—
+- (e) reference numbers 40, 45, 70, 75, 80, 81, and 82 of Part 2 of the Tariff (as defined in [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773) of the Tariff Act 1988) if—
   - (i) the goods are entitled to be entered under any of these reference numbers; or
-  - (ii) the goods are entitled to be entered duty free under Part [1](../1988/155-tariff-act-1988.md#DLM137538) of Schedule 1 of the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767), but would have been entitled to be entered under any of these reference numbers if the goods had been dutiable under Part [1](../1988/155-tariff-act-1988.md#DLM137538) of Schedule 1 to the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767).
+  - (ii) the goods are entitled to be entered duty free under [Part 1](../1988/155-tariff-act-1988.md#DLM137538) of the Tariff (as so defined), but would have been entitled to be entered under any of these reference numbers if the goods had been dutiable under Part 1 of the Tariff (as so defined).
 - (f) *\[Repealed\]*
 
 (5) No liability to goods and services tax shall arise under any provision of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) by virtue of the operation of subsection [(3)](#DLM83048) or subsection [(4)](#DLM83048) of this section.
@@ -2163,27 +2163,13 @@ by reference to the value of the goods as determined under subsection [(2)](#DLM
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) of the original section: The expression “12.5 percent” was substituted, as from 1 July 1989, for the expression “10 percent” by section [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 13).
-- In the original section the words “(not being fine metal)” were substituted, as from 22 March 1989, for the words “(not being goods the supply of which is exempt from tax pursuant to section 14 of this Act)” (as inserted, from 3 December 1985, by section 10(1) Goods and Services Tax Amendment Act 1986 (1986 No 43)) by section 4(1) Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- In subsection (1) of the original section the expression “12.5 percent” was substituted, as from 1 July 1989, for the expression “10 percent” by section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 13).
-- Subsection (1)(aa) was inserted, as from 3 December 1985, by section 10(2) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (1)(b) was amended, as from 3 December 1985, by section 10(3) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “or, as the case may be, entry for delivery to a manufacturing area under the Customs Act 1966”.
-- In subsections (1), (2), and (3) the expression “Part 4A” was substituted, as from 3 December 1985, for the expression “section 134” by section 11 Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (2)(ba) was inserted, as from 19 December 1989, by section 7 Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Subsection (2)(d) was repealed, as from 3 December 1985, by section 10(4) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- In subsection (4)(a) the words “(except for sections 117, 117A, 117B, and 118)” were omitted, the expression “152A” was inserted, and the expression “164” was omitted, all as from 3 December 1985, by section 10(5)(a), (b), and (c) respectively of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (4)(a) was amended, as from 30 March 1995, by section 3(4) Customs Amendment Act 1995 (1995 No 7) by inserting the expression “154A, 154B,”.
-- Subsection (4)(aa) was inserted, as from 3 December 1985, by section 10(6) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (4)(aa) was substituted, as from 24 March 1988, by section 9(1) Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Subsection (4)(ba) and (bb) were inserted, as from 1 August 1990, by section [5(1)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213004) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Subsection (6)(a) was amended, as from 22 March 1989, by section 4(2) Goods and Services Tax Amendment Act 1989 (1989 No 8) by inserting the words “fine metal”.
 - Section 12 was substituted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
 - Subsection (1A) was inserted, as from 27 September 2001, by section [3](#DLM81823) Goods And Services Tax Amendment Act 2001 (2001 No 68).
 - Subsection (4)(c) was amended, as from 1 October 1996, by section [53(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407443) Taxation (Remedial Provisions) Act 1996 (1996 No 159) by substituting the words “Sections 111, 112, 113, 115, and 118” for the words “Sections 112, 113, 114, 116, and 117”.
 - Subsection (4)(c) proviso was amended by section [91(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by inserting the words “if the person is entitled to make an input tax deduction under section 20(3) in respect of the goods”, after the words “taxable activity”, with application as from 10 October 2000.
 - Subsection (4)(d) was amended, as from 1 October 1996, by section [53(2)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407443) Taxation (Remedial Provisions) Act 1996 (1996 No 159) by substituting the expression “117” for the expression “119”.
 - Subsection (4)(d)(ii) was amended, as from 21 June 2005, by section [156](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356093) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words “is not entitled to make an input tax deduction under section 20(3) in respect of” for the words “does not qualify for an input tax credit in relation to”.
-- Subsection (4)(e) was substituted by section [91(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
+- Section 12(4)(e): substituted, on 1 January 2010, by [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
 - Subsection (4)(f) was repealed, by section [91(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
 
 </details>
@@ -6106,7 +6092,7 @@ This Act is the Climate Change Response (Emissions Trading) Amendment Act 2008.
 
 ### 1 General
 
-This is an eprint of the Goods and Services Tax Act 1985. It incorporates all the amendments to the Act as at 8 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Goods and Services Tax Act 1985. It incorporates all the amendments to the Act as at 1 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6117,6 +6103,8 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 145–147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670)
+
+Tariff Amendment Act 2009 (2009 No 62): [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 704–713](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698)
 
