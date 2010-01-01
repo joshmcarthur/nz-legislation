@@ -10,9 +10,9 @@ gazetted: "2007-12-06"
 
 # Education (Export Education Levy) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/364-education-export-education-levy-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/364-education-export-education-levy-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/364-education-export-education-levy-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/364/en/2008-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/364-education-export-education-levy-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/364-education-export-education-levy-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/364-education-export-education-levy-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/364/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 April 2008
+**Version as at:** 1 January 2010
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Education (Export Education Levy) Regulations 2007 are administered by the Ministry of Education.
+These regulations are administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (Export Education Levy) Regulations 2007: revoked, on 1 January 2010, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/358-education-export-education-levy-regulations-2009.md) of the Education (Export Education Levy) Regulations 2009 (SR 2009/358).
+
+</details>
 
 Pursuant to [section 238H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and in accordance with a recommendation of the Minister made after consultation with providers (as defined in [section 238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989), makes the following regulations.
 
@@ -143,14 +149,6 @@ The [Education (Export Education Levy) Regulations 2005](https://github.com/josh
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM1345000"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 January 2008, impose an export education levy with respect to the 2008 academic year. The levy is payable by all providers who receive tuition fees from international students, other than students who are sponsored by the New Zealand Agency for International Development or who study overseas. The levy comprises a flat fee of $185 plus 0.45% of the total tuition fees received from students. These amounts are the same as those that applied for the 2007 academic year. The levy is administered by the Ministry of Education.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 6 December 2007.
@@ -159,7 +157,7 @@ Date of notification in *Gazette*: 6 December 2007.
 
 ### 1 General
 
-This is a reprint of the Education (Export Education Levy) Regulations 2007. The reprint incorporates all the amendments to the Education (Export Education Levy) Regulations 2007 as at 17 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education (Export Education Levy) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 January 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -171,7 +169,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -199,3 +197,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Education (Export Education Levy) Regulations 2009 (SR 2009/358): [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/358-education-export-education-levy-regulations-2009.md)
