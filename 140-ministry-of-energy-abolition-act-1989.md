@@ -9,15 +9,17 @@ assent: "1989-12-19"
 
 # Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2008-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2008
+**Version as at:** 1 January 2010
 
 **Assent:** 19 December 1989
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Economic Development.
 
 <details><summary>Amendment history</summary>
 
@@ -66,7 +68,7 @@ In this Act, unless the context otherwise requires,—
 
 **energy** means work or heat that is or may be produced or derived from coal, electricity, gas, geothermal activity, petroleum, petroleum products, uranium, wind, biomass, sun, water, or any other fuel (including engine fuel) or any other source
 
-**engine fuel** means any gaseous or liquid fuel that can be used as a fuel for engines, and includes biofuel, diesel, petrol (which is called motor spirit in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), synthetic fuel, and blends of these
+**engine fuel** means any gaseous or liquid fuel that can be used as a fuel for engines, and includes biofuel, diesel, petrol (which is called motor spirit in the Excise and Excise-equivalent Duties Table (as defined in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996)), synthetic fuel, and blends of these
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -77,6 +79,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 1B: inserted, on 1 October 2008, by [section 4](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382710) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 1B **engine fuel**: substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
 
@@ -393,12 +396,12 @@ shall supply the Secretary with true and accurate returns of the energy content 
 
 (1) A levy of 0.045 cents, or such lesser amount as may be prescribed, is payable for each complete litre of petroleum or engine fuel that is,—
 
-- (a) if no Order in Council is in force under paragraph (b), specified in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 as a type of—
+- (a) if no Order in Council is in force under paragraph (b), specified in the Excise and Excise-equivalent Duties Table (as defined in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) as a type of—
   - (i) motor spirit; or
   - (ii) diesel; or
   - (iii) biodiesel; or
-  - (iv) ethyl alcohol specified under the heading **Fuels** in Part A or B of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; or
-- (b) specified in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 and prescribed by an Order in Council made on the recommendation of the Minister.
+  - (iv) ethyl alcohol specified under the heading **Fuels** in Part A or B of the Excise and Excise-equivalent Duties Table (as so defined); or
+- (b) specified in the Excise and Excise-equivalent Duties Table (as so defined) and prescribed by an Order in Council made on the recommendation of the Minister.
 
 (2) The levy must be paid to the New Zealand Customs Service—
 
@@ -415,6 +418,8 @@ shall supply the Secretary with true and accurate returns of the energy content 
 <details><summary>Amendment history</summary>
 
 - Section 24: substituted, on 1 October 2008, by [section 7](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382728) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 24(1)(a): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 24(1)(b): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Subsection (3) was amended, as from 1 July 1998, by section [4](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427285) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68) by inserting the words “or such lesser amount for each complete litre as may be prescribed”.
 - Subsections (2) and (3) were substituted, and subsection (3A) was inserted, as from 1 January 2001, and with application in respect of the levy payable on petrol or diesel sold on or after that date, by section [4](../2000/72-ministry-of-energy-abolition-amendment-act-2000.md#DLM77730) Ministry of Energy (Abolition) Amendment Act 2000 (2000 No 72).
 
@@ -1496,13 +1501,17 @@ Section [8](#DLM194770)
 
 ### 1 General
 
-This is an eprint of the Energy (Fuels, Levies, and References) Act 1989. It incorporates all the amendments to the Act as at 23 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Energy (Fuels, Levies, and References) Act 1989. It incorporates all the amendments to the Act as at 1 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Customs and Excise Amendment Act 2009 (2009 No 61): [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md)
 
 [Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763911) (2008 No 110)
 
