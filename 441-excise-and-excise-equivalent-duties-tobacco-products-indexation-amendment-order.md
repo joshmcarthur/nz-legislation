@@ -10,9 +10,9 @@ gazetted: "2008-12-04"
 
 # Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/441-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/441-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/441-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/441/en/2009-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/441-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/441-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/441-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/441/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2009
+**Version as at:** 1 January 2010
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This order is administered by the New Zealand Customs Service..
+This order is administered by the New Zealand Customs Service.
 
 2009-01-01
 
@@ -34,7 +34,7 @@ This order is administered by the New Zealand Customs Service..
 
 <details><summary>Amendment history</summary>
 
-- Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008: confirmed, on 18 December 2009, by [section 9(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/67-subordinate-legislation-confirmation-and-validation-act-2009.md) of the Subordinate Legislation (Confirmation and Validation) Act 2009 (2009 No 67).
+- Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008: revoked, on 1 January 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/339-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2009 (SR 2009/339).
 
 </details>
 
@@ -52,7 +52,7 @@ This order is administered by the New Zealand Customs Service.
 
 ### 1 General
 
-This is a reprint of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008. The reprint incorporates all the amendments to the order as at 18 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008. The reprint incorporates all the amendments to the order as at 1 January 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -94,3 +94,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Subordinate Legislation (Confirmation and Validation) Act 2009 (2009 No 67): [section 9(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/67-subordinate-legislation-confirmation-and-validation-act-2009.md)
+
+Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2009 (SR 2009/339): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/339-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md)
