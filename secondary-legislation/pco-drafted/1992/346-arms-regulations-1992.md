@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2005-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2005
+**Version as at:** 1 January 2010
 
 Catherine A Tizard, Governor-General
 
@@ -459,6 +459,26 @@ Where any person is required under [section 34A](https://github.com/joshmcarthur
   - (viii) be on good quality paper; and
 - (b) those photographs shall, where two photographs are required, be identical.
 
+<a id="DLM2681801"></a>
+
+#### 30A Staff members of corrections prisons may carry or possess pepper spray
+
+(1) In this regulation,—
+
+**corrections prison** has the same meaning as in [section 3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
+
+**pepper spray** has the same meaning as in [regulation 120A](../2005/53-corrections-regulations-2005.md#DLM2681408) of the Corrections Regulations 2005
+
+**staff member** has the same meaning as in [section 3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004.
+
+(2) A staff member of a corrections prison may carry or possess pepper spray belonging to the Crown for the purposes of [regulations 121 to 123](../2005/53-corrections-regulations-2005.md#DLM316283) of the Corrections Regulations 2005.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30A: inserted, on 1 January 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/373-arms-amendment-regulations-2009.md) of the Arms Amendment Regulations 2009 (SR 2009/373).
+
+</details>
+
 <a id="DLM169140"></a>
 
 #### 31 Power to authorise carriage of firearms by officers of penal institutions
@@ -595,7 +615,7 @@ Date of notification in *Gazette*: 10 December 1992.
 
 ### 1 General
 
-This is a reprint of the Arms Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 June 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Arms Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 January 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -635,6 +655,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Arms Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/373-arms-amendment-regulations-2009.md) (SR 2009/373)
 
 Corrections Act 2004 (2004 No 50): [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137)
 
