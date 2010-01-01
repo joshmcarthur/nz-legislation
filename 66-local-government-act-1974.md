@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 January 2010
 
 **Assent:** 8 November 1974
 
@@ -9417,12 +9417,12 @@ Nothing in this Part of this Act shall be construed to affect the validity or in
 **specified engine fuel**—
 
 - (a) means,—
-  - (i) if no Order in Council is in force under subparagraph (ii), engine fuel specified in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 as a type of—
+  - (i) if no Order in Council is in force under subparagraph (ii), engine fuel specified in the Excise and Excise-equivalent Duties Table (as defined in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) as a type of—
     - (A) motor spirit; or
     - (B) diesel (including blends of diesel and kerosene); or
     - (C) biodiesel; or
-    - (D) ethyl alcohol specified under the heading **Fuels** in Part A or B of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; or
-  - (ii) that part of engine fuel specified in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 and prescribed by an Order in Council made under [section 199A](#DLM1667947); but
+    - (D) ethyl alcohol specified under the heading **Fuels** in Part A or B of the Excise and Excise-equivalent Duties Table (as so defined); or
+  - (ii) that part of engine fuel specified in the Excise and Excise-equivalent Duties Table (as so defined) and prescribed by an Order in Council made under [section 199A](#DLM1667947); but
 - (b) excludes—
   - (i) engine fuel supplied for use in the generation of electricity, or the manufacture of gas, for public use at any electric-power station or gas works; or
   - (ii) engine fuel supplied for use as fuel for any commercial ship within the meaning of [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994; or
@@ -9446,6 +9446,7 @@ Nothing in this Part of this Act shall be construed to affect the validity or in
 - Section 181(1) **engine fuel**: inserted, on 1 October 2008, by [section 5(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 181(1) **petroleum**: repealed, on 1 October 2008, by [section 5(2)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 181(1) **specified engine fuel**: inserted, on 1 October 2008, by [section 5(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 181(1) **specified engine fuel** paragraph (a): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 181(1) **wholesale distributor**: substituted, on 1 October 2008, by [section 5(3)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 181(2): added, on 1 October 2008, by [section 5(4)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
@@ -9835,7 +9836,7 @@ For the purposes of this Act, section 159 of the Customs Act 1966, so far as it 
 
 (1) The Governor-General may, by Order in Council,—
 
-- (a) specify the engine fuels set out in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 to be specified engine fuel for the purposes of this Act; and
+- (a) specify the engine fuels set out in the Excise and Excise-equivalent Duties Table (as defined in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) to be specified engine fuel for the purposes of this Act; and
 - (b) prescribe the scale rates for specified engine fuel.
 
 (2) The scale rates of the local authorities fuel tax prescribed by an Order in Council under subsection (1)(b) may not exceed the rate of the local authorities fuel tax scale rates set out in [Schedule 6](#DLM425578) for any class of engine fuel—
@@ -9848,6 +9849,7 @@ For the purposes of this Act, section 159 of the Customs Act 1966, so far as it 
 <details><summary>Amendment history</summary>
 
 - Section 199A: inserted, on 1 October 2008, by [section 17](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583126) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 199A(1)(a): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
 
@@ -13656,7 +13658,7 @@ If the council names any road for the first time, or alters the name of a road, 
 
 (1) The council may from time to time—
 
-- (a) Maintain, repair, or improve any roadway laid out in the district in accordance with Part 27 of the Maori Affairs Act 1953; or
+- (a) Maintain, repair, or improve any roadway laid out in the district in accordance with [Part 14](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292542) of Te Ture Whenua Maori Act 1993; or
 - (b) Contribute towards the cost of maintaining, repairing, widening, or improving any roadway of the kind described in paragraph [(a)](#DLM420414) of this subsection.
 
 (2) The council shall, before exercising in respect of any roadway, any of the powers conferred on it by subsection [(1)](#DLM420414) of this section, obtain the written consent of—
@@ -13664,7 +13666,7 @@ If the council names any road for the first time, or alters the name of a road, 
 - (a) The owners of the land comprising that roadway; and
 - (b) The owners of the land adjoining that roadway if those owners are not the owners of the land comprising the roadway.
 
-(3) In any case where the owners of land comprising or adjoining a roadway laid out pursuant to Part 27 of the Maori Affairs Act 1953 are or are believed to be Maori and their whereabouts are unknown, consent under subsection [(2)](#DLM420414) of this section may be obtained by applying to the Maori Land Court for the district in which the land is situated for an order under the provisions of Part 9 of the Maori Affairs Amendment Act 1974.
+(3) In any case where the owners of land comprising or adjoining a roadway laid out pursuant to [Part 14](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292542) of Te Ture Whenua Maori Act 1993 are or are believed to be Maori and their whereabouts are unknown, consent under subsection [(2)](#DLM420414) of this section may be obtained by applying to the Maori Land Court for the district in which the land is situated for an order under the provisions of [Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of Te Ture Whenua Maori Act 1993.
 
 (4) The Maori Land Court shall deal with any application made pursuant to subsection [(3)](#DLM420414) of this section as if a notice under an enactment had been issued to the owners.
 
@@ -13672,6 +13674,8 @@ If the council names any road for the first time, or alters the name of a road, 
 
 - Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section [2](../1978/43-local-government-amendment-act-1978.md#DLM21252) Local Government Amendment Act 1978 (1978 No 43).
 - This section was inserted, as from 6 June 1989, by section [31](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159248) Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 324A(1)(a): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 324A(3): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 
 </details>
 
@@ -30447,13 +30451,17 @@ Section [726(1)](#DLM425415)
 
 ### 1 General
 
-This is an eprint of the Local Government Act 1974. It incorporates all the amendments to the Local Government Act 1974 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Act 1974. It incorporates all the amendments to the Act as at 1 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Customs and Excise Amendment Act 2009 (2009 No 61): [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md)
 
 Waste Minimisation Act 2008 (2008 No 89): [section 61](../2008/89-waste-minimisation-act-2008.md#DLM1154640)
 
