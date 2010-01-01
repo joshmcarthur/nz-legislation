@@ -10,9 +10,9 @@ gazetted: "2008-09-30"
 
 # Tariff Amendment Order (No 2) 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/337-tariff-amendment-order-no-2-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/337-tariff-amendment-order-no-2-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/337-tariff-amendment-order-no-2-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/337/en/2009-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/337-tariff-amendment-order-no-2-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/337-tariff-amendment-order-no-2-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/337-tariff-amendment-order-no-2-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/337/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2009
+**Version as at:** 1 January 2010
 
 Anand Satyanand, Governor-General
 
@@ -84,17 +84,19 @@ cl [3](#DLM1621106)
 
 ![Image](337-tariff-amendment-order-no-2-2008/tariffschpage9v2.jpg)
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 1 January 2010, by [clause 5(8)](../2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400) of the Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
-
-Date of notification in *Gazette*: 30 September 2008.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Tariff Amendment Order (No 2) 2008. The reprint incorporates all the amendments to the order as at 18 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Tariff Amendment Order (No 2) 2008. The reprint incorporates all the amendments to the order as at 1 January 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -134,5 +136,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350): [clause 5(8)](../2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400)
 
 Subordinate Legislation (Confirmation and Validation) Act 2009 (2009 No 67): [section 12(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/67-subordinate-legislation-confirmation-and-validation-act-2009.md)
