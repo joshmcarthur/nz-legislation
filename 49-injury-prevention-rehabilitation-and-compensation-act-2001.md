@@ -9,19 +9,19 @@ assent: "2001-09-19"
 
 # Injury Prevention, Rehabilitation, and Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2009-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2009
+**Version as at:** 1 January 2010
 
 **Assent:** 19 September 2001
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 2
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Department of Labour.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Parliament of New Zealand enacts as follows:
+This Act is administered by the Department of Labour.
 
 <a id="DLM99497"></a>
 
@@ -121,7 +121,7 @@ This Act binds the Crown.
 - (a) means his or her natural child; and
 - (b) includes his or her adopted child; and
 - (c) includes any other child who would ordinarily be regarded as his or her child because the deceased claimant—
-  - (i) was the spouse or partner of 1 of the child's parents; and
+  - (i) was the spouse or partner of one of the child's parents; and
   - (ii) acted as a parent of the child; but
 - (d) does not include an other dependant of the claimant
 
@@ -162,7 +162,7 @@ This Act binds the Crown.
 
 **deceased claimant** means a claimant who dies and whose cover under [section 20](#DLM100687) or [section 22](#DLM100697) is for death or for physical injuries from which he or she dies
 
-**decision** or **Corporation's decision** includes all or any of the following decisions by the Corporation
+**decision** or **Corporation's decision** includes all or any of the following decisions by the Corporation:
 
 - (a) a decision whether or not a claimant has cover:
 - (b) a decision about the classification of the personal injury a claimant has suffered (for example, a work-related personal injury or a motor vehicle injury):
@@ -207,15 +207,15 @@ This Act binds the Crown.
 
 **employee** means a natural person who receives, or is entitled to receive,—
 
-- (a) any amount that is treated as income from employment, as defined in paragraph (a) of the definition of **income from employment** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; or
+- (a) any amount that is treated as income from employment, as defined in paragraph (a) of the definition of income from employment in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; or
 - (b) any salary, wages, or other income to which [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies
 
 **employer**—
 
 - (a) means a person, other than a person acting for an employer as a PAYE intermediary as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, who pays, or is liable to pay,—
-  - (i) any amount that, in relation to any other person, is treated as income from employment, as defined in paragraph (a) of the definition of **income from employment** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and
-  - (ii) any salary, wages, or other gross income to which [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies; but
-- (b) does not include, for the purpose of [Part 6](#DLM101861), a person who is an employer solely by reason of any of [section RD 5(1)(b)(iii)](../2007/97-income-tax-act-2007.md#DLM1519947), (6)(b), or (c) of the Income Tax Act 2007
+  - (i) any amount that, in relation to any other person, is treated as income from employment, as defined in paragraph (a) of the definition of income from employment in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and
+  - (ii) any salary, wages, or other  income to which [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies; but
+- (b) does not include, for the purpose of [Part 6](#DLM101861), a person who is an employer solely by reason of any of [section RD 5(1)(b)(iii), (6)(b), or (c)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007
 
 **employment**—
 
@@ -238,7 +238,7 @@ This Act binds the Crown.
 **foreign representative** means any person who is not a permanent resident of New Zealand and who is present in New Zealand for the sole purpose of performing the person's duties—
 
 - (a) either as a member of the staff of a diplomatic mission of any State (within the meaning of the [Diplomatic Privileges and Immunities Act 1968](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495)) or as a member of a consular post of any State (within the meaning of the [Consular Privileges and Immunities Act 1971](../1971/11-consular-privileges-and-immunities-act-1971.md#DLM397288)); or
-- (b) as a representative or officer or employee of the government of any country other than New Zealand; or
+- (b) as a representative or officer or employee of the Government of any country other than New Zealand; or
 - (c) as a representative or officer or employee of any international organisation or of the Commonwealth Secretariat or of any organ of an international organisation or the Commonwealth Secretariat; or
 - (d) as a representative at any conference convened in New Zealand by an international organisation or by the Commonwealth Secretariat
 
@@ -349,7 +349,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (a) is, or is deemed to be, registered with the Osteopathic Council established by [section 114(4)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of osteopathy; and
 - (b) holds a current practising certificate
 
-**other dependant** means a person who has all the following characteristics immediately before a deceased claimant's death
+**other dependant** means a person who has all the following characteristics immediately before a deceased claimant's death:
 
 - (a) because of his or her physical or mental condition, he or she is financially dependent on the deceased claimant:
 - (b) he or she is deriving average earnings per week of less than the minimum weekly earnings as determined under [clause 42(3)](#DLM104874) of Schedule 1:
@@ -419,7 +419,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (a) suffered personal injury before turning 18 years; or
 - (b) suffered personal injury while engaged in full-time study or training that began before the claimant turned 18 years and continued uninterrupted until after the claimant turned 18 years
 
-**practicable**, in relation to rehabilitation, means practicable after considering and balancing the following
+**practicable**, in relation to rehabilitation, means practicable after considering and balancing the following:
 
 - (a) the nature and consequences of the injury:
 - (b) the achievement of rehabilitation outcomes:
@@ -428,12 +428,12 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (e) the availability of other forms of rehabilitation:
 - (f) other relevant factors
 
-**practising certificate** means an annual practising certificate issued by the relevant authority under [section 26(3)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203803) or section [29(4)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203806), or deemed to have been issued under [section 191(2)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205052), of the Health Practitioners Competence Assurance Act 2003
+**practising certificate** means an annual practising certificate issued by the relevant authority under [section 26(3)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203803) or [section 29(4)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203806), or deemed to have been issued under [section 191(2)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205052), of the Health Practitioners Competence Assurance Act 2003
 
 **private domestic worker** means a person—
 
 - (a) who is employed by any other person where—
-  - (i) the employer is the occupier or 1 of the occupiers of a dwellinghouse or other premises used exclusively for residential purposes; and
+  - (i) the employer is the occupier or one of the occupiers of a dwellinghouse or other premises used exclusively for residential purposes; and
   - (ii) the employment is for the performance of work in or about the dwellinghouse or premises or the garden or grounds belonging to the dwellinghouse or premises; and
   - (iii) the employment is not in relation to any business carried on by the employer or to any occupation or calling of the employer; and
   - (iv) the employment is not regular full-time employment; and
@@ -445,7 +445,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 - (a) means a chiropractor, clinical dental technician, dental technician, dentist, medical laboratory technologist, medical practitioner, medical radiation technologist, midwife, nurse, nurse practitioner, occupational therapist, optometrist, pharmacist, physiotherapist, or podiatrist; and
 - (b) includes any person referred to in paragraph (a) who holds an interim practising certificate but only when acting in accordance with any conditions of such interim certificate; and
-- (c) includes a member of any occupational group included in the definition of **registered health professional** by regulations made under [section 322](#DLM103482)
+- (c) includes a member of any occupational group included in the definition of registered health professional by regulations made under [section 322](#DLM103482)
 
 **Registrar**, in relation to an appeal to a District Court under [Part 5](#DLM101816), means a Registrar of a specified registry; and includes a Deputy Registrar of a specified registry
 
@@ -497,7 +497,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 **treatment provider**—
 
 - (a) means an acupuncturist, audiologist, chiropractor, counsellor, dentist, medical laboratory technologist, nurse, nurse practitioner, occupational therapist, optometrist, osteopath, physiotherapist, podiatrist, medical practitioner, or speech therapist; and
-- (b) includes a member of any occupational group included in the definition of **treatment provider** by regulations made under [section 322](#DLM103482)
+- (b) includes a member of any occupational group included in the definition of treatment provider by regulations made under [section 322](#DLM103482)
 
 **vocational independence**, in relation to a claimant, means the claimant's capacity, as determined under [section 107](#DLM101466), to engage in work—
 
@@ -509,15 +509,15 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (a) under any of [clauses 32](#DLM104829), [47](#DLM104891), [66](#DLM105430), [70](#DLM105446), and [71](#DLM105447) of Schedule 1; or
 - (b) under [sections 131](#DLM101814), [210](#DLM102812), [224](#DLM102846), [Part 10](#DLM104120), or [Part 11](#DLM104145)
 
-**Work Account** means the Account described in [section 167](#DLM101870)
-
 **weekly earnings**, in relation to an earner, means the weekly earnings of that earner determined in accordance with [Part 2](#DLM104822) of Schedule 1
+
+**Work Account** means the Account described in [section 167](#DLM101870)
 
 **work-related personal injury** has the meaning set out in [sections 28](#DLM100918) and [29(1)](#DLM100925).
 
 (2) An example used in this Act is only illustrative of the provision it relates to. It does not limit the provision.
 
-1998 No 114 [s 13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330)
+1998 No 114 s 13
 
 <details><summary>Amendment history</summary>
 
@@ -526,23 +526,22 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **chiropractor**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **claimant**: amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Section 6(1) **clinical dental technician**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **close company**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **close company**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **dental technician**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **dentist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **employee** paragraph (a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 6(1) **employee** paragraph (b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 6(1) **employee** paragraph (b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 6(1) **employer** paragraph (a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 6(1) **employer** paragraph (a): amended, on 26 March 2003, by [section 165(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187131) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 6(1) **employer** paragraph (a)(i): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 6(1) **employer** paragraph (a)(ii): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 6(1) **employer** paragraph (a)(ii) amended,on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 6(1) **employer** paragraph (b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 6(1) **employer** paragraph (b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 6(1) **employee** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **employee** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **employee** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 6(1) **employer** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **employer** paragraph (a): amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 165(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187131) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 6(1) **employer** paragraph (a)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **employer** paragraph (a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **employer** paragraph (a)(ii) amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 6(1) **employer** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **Employers' Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 6(1) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **income year**: repealed, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 6(1) **income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 6(1) **medical error**: repealed, on 1 July 2005, by [section 3(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **medical laboratory technologist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **Medical Misadventure Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
@@ -550,31 +549,31 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **medical radiation technologist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **midwife**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **New Zealand superannuation qualification age**: substituted, on 12 October 2001, by [section 77](84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 6(1) **New Zealand superannuation qualification age**: substituted, on 12 October 2001, by [section 77](84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 6(1) **New Zealand superannuation qualification age** paragraph (b): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 6(1) **nurse**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **nurse practitioner**: inserted, on 1 August 2008, by [section 4(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106395) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 6(1) **occupational therapist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **optometrist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **osteopath**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) other dependant paragraph (c): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Section 6(1) **other dependant** paragraph (c): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Section 6(1) **partner**: inserted, on 26 April 2005, by [section 3](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335965) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Section 6(1) **PAYE income payment**: inserted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **PAYE income payment**: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **personal injury caused by medical misadventure**: repealed, on 1 July 2005, by [section 3(4)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **pharmacist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **physiotherapist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **podiatrist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **practising certificate**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **private domestic worker** paragraph (b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **private domestic worker** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **registered health professional**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **registered health professional** paragraph (a): amended, on 1 August 2008, by [section 4(2)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106395) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 6(1) **registered medical practitioner**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **scope of practice**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **Self-Employed Work Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 6(1) **source deduction payment**: repealed, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **source deduction payment**: repealed, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **suffers** paragraph (c): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 6(1) **tax year**: inserted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 6(1) **tax year**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **tax year**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 6(1) **tax year**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **treatment injury**: inserted, on 1 July 2005, by [section 3(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **Treatment Injury Account**: inserted, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 6(1) **treatment provider** paragraph (a): amended, on 1 August 2008, by [section 4(3)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106395) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
@@ -622,8 +621,8 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 <details><summary>Amendment history</summary>
 
-- Section 9(1): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 9(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 9(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 9(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -653,11 +652,11 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 <details><summary>Amendment history</summary>
 
 - Section 10 heading: amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Section 10(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 10(1): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Section 10(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(4)(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(4)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 10(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 10(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(4)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(4)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -678,9 +677,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (h) any pension that is paid in the circumstances set out in any of the following provisions:
   - (i) section DF 4 of the Income Tax Act 1994 or [section DC 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or [section DC 2](../2007/97-income-tax-act-2007.md#DLM1513760) of the Income Tax Act 2007:
   - (ii) section DF 8A or section DF 8B of the Income Tax Act 1994 or [section DC 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or [section DC 3](../2007/97-income-tax-act-2007.md#DLM1513762) of the Income Tax Act 2007:
-  - (iii) section FF 17 of the Income Tax Act 1994.
-
-  Amendment to 11(1)(h)(iii) cannot be made as the wording differs to that specified in the amendment
+  - (iii) [sections FB 11](../2007/97-income-tax-act-2007.md#DLM1516349) and [FB 12](../2007/97-income-tax-act-2007.md#DLM1516351) of the Income Tax Act 2007.
 
 (2) In this section, **income-tested benefit**, **veteran's pension**, **New Zealand superannuation**, **living alone payment**, and **schedular payment** have the same meanings as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
@@ -688,16 +685,17 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 <details><summary>Amendment history</summary>
 
-- Section 11(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 11(1)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 11(1)(aa): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 11(1)(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 11(1)(d): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 11(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 11(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 11(1)(aa): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 11(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 11(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(g): amended, on 1 July 2005, by [section 4](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347065) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 11(1)(h): added, on 1 July 2005, by [section 4](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347065) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 11(1)(h)(i): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 11(1)(h)(ii): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 11(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 11(1)(h)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 11(1)(h)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 11(1)(h)(iii): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 11(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -740,22 +738,23 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 - (a) means A minus B, A being the amount described in subsection (2) and B being the amount described in subsection (3); and
 - (b) does not include any earnings as an employee or earnings as a shareholder-employee.
 
-(2) A is the amount of income (if any)—
+(2) **A** is the amount of income (if any)—
 
 - (a) that the person derives in the tax year for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
 - (b) that is dependent on the person's personal exertions.
 
-(3) B is all amounts that the person is allowed as deductions for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) because of the person deriving the income described in subsection (2).
+(3) **B** is all amounts that the person is allowed as deductions for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) because of the person deriving the income described in subsection (2).
 
 1998 No 114 s 20
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 14(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 14(2)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 14(3): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 14(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 14(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 14(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 14(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 14(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 14(3): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 14(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -765,13 +764,13 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 
 (1) **Earnings as a shareholder-employee**, in relation to a person who is a shareholder-employee and any tax year, means—
 
-- (a) the amount described in subsection (2) (**the subsection (2) amount**); or
-- (b) the amount described in subsection (3) (**the subsection (3) amount**), if the Corporation decides that the subsection (2) amount is not a reasonable representation of the person's earnings as a shareholder-employee in the tax year.
+- (a) the amount described in subsection (2) (the **subsection (2) amount**); or
+- (b) the amount described in subsection (3) (the **subsection (3) amount**), if the Corporation decides that the subsection (2) amount is not a reasonable representation of the person's earnings as a shareholder-employee in the tax year.
 
 (2) The **subsection (2) amount** is—
 
-- (a) all PAYE income payments of the person for the income year derived from a company of which the person is a shareholder-employee; and
-- (b) all income of the person that is deemed to be income derived otherwise than from PAYE income payments under [section RD 3(2)](../2007/97-income-tax-act-2007.md#DLM1519941) to (4) of the Income Tax Act 2007.
+- (a) all PAYE income payments of the person for the tax year derived from a company of which the person is a shareholder-employee; and
+- (b) all income of the person that is deemed to be income derived otherwise than from PAYE income payments under [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007.
 
 (3) The **subsection (3) amount** is an amount determined by the Corporation in the following way:
 
@@ -793,11 +792,14 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 15(2)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 15(2)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 15(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 15(6): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 15(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 15(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 15(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 15(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 15(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 15(3)(a)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 15(3)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 15(6)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -825,7 +827,7 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 (3) A person remains in New Zealand when he or she—
 
 - (a) embarks in New Zealand on an aircraft or ship or some other means of conveyance by air or sea—
-  - (i) to travel from 1 place in New Zealand to another place in New Zealand; or
+  - (i) to travel from one place in New Zealand to another place in New Zealand; or
   - (ii) to return to his or her place of embarkation without disembarking at any other place; and
 - (b) does not go beyond a limit of 300 nautical miles from any point or points in New Zealand.
 
@@ -838,7 +840,7 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 (1) A person is ordinarily resident in New Zealand if he or she—
 
 - (a) has New Zealand as his or her permanent place of residence, whether or not he or she also has a place of residence outside New Zealand; and
-- (b) is in 1 of the following categories:
+- (b) is in one of the following categories:
   - (i) a New Zealand citizen:
   - (ii) a holder of a residence permit granted under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
   - (iii) a holder of a returning resident's visa or residence visa issued under the Immigration Act 1987 allowing the person to lawfully return to New Zealand or come to New Zealand for the purposes of residence:
@@ -857,7 +859,7 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1)(b): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Section 17(1)(b)(v): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 
 </details>
 
@@ -935,6 +937,8 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 
 This Part uses and defines the following key terms:
 
+**accident** (which is defined in [section 25](#DLM100904))
+
 **mental injury** (which is defined in [section 27](#DLM100916))
 
 **motor vehicle injury** (which is defined in [sections 29(2)](#DLM100925) and [35](#DLM100947))
@@ -962,7 +966,7 @@ This Part uses and defines the following key terms:
 (1) A person has cover for a personal injury if—
 
 - (a) he or she suffers the personal injury in New Zealand on or after 1 April 2002; and
-- (b) the personal injury is any of the kinds of injuries described in [section 26(1)(a)](#DLM100910) or (b) or (c) or (e); and
+- (b) the personal injury is any of the kinds of injuries described in [section 26(1)(a) or (b) or (c) or (e)](#DLM100910); and
 - (c) the personal injury is described in any of the paragraphs in subsection (2).
 
 (2) Subsection (1)(c) applies to—
@@ -975,8 +979,8 @@ This Part uses and defines the following key terms:
 - (f) personal injury caused by a gradual process, disease, or infection that is treatment injury suffered by the person:
 - (g) personal injury caused by a gradual process, disease, or infection consequential on personal injury suffered by the person for which the person has cover:
 - (h) personal injury caused by a gradual process, disease, or infection consequential on treatment given to the person for personal injury for which the person has cover:
-- (i) personal injury that is a cardio-vascular or cerebrovascular episode that is treatment injury suffered by the person:
-- (j) personal injury that is a cardio-vascular or cerebro-vascular episode that is personal injury suffered by the person to which [section 28(3)](#DLM100918) applies.
+- (i) personal injury that is a cardiovascular or cerebrovascular episode that is treatment injury suffered by the person:
+- (j) personal injury that is a cardiovascular or cerebrovascular episode that is personal injury suffered by the person to which [section 28(3)](#DLM100918) applies.
 
 (3) Subsections (1) and (2) are subject to the following qualifications:
 
@@ -1023,7 +1027,7 @@ This Part uses and defines the following key terms:
 
 (5) For the purposes of this section, it is irrelevant that—
 
-- (a) No person can be, or has been, charged with or convicted of the offence; or
+- (a) no person can be, or has been, charged with or convicted of the offence; or
 - (b) the alleged offender is incapable of forming criminal intent.
 
 1998 No 114 s 40
@@ -1035,7 +1039,7 @@ This Part uses and defines the following key terms:
 (1) This section applies to persons who suffered personal injury that is mental or nervous shock suffered as an outcome of any act of any other person, which act—
 
 - (a) was performed on, with, or in relation to the claimant (but not on, with, or in relation to any other person); and
-- (b) was within the description of any offence listed in the Schedule 1 of the Accident Rehabilitation and Compensation Insurance Act 1992 (the **1992 Act**); and
+- (b) was within the description of any offence listed in Schedule 1 of the Accident Rehabilitation and Compensation Insurance Act 1992 (the **1992 Act**); and
 - (c) was performed before 1 July 1992 (including before 1 April 1974) and was performed—
   - (i) in New Zealand; or
   - (ii) outside New Zealand, and the claimant was ordinarily resident in New Zealand within the meaning of the 1992 Act when the act was actually performed.
@@ -1131,7 +1135,7 @@ This Part uses and defines the following key terms:
 (1) A person has cover for a personal injury if—
 
 - (a) he or she suffers the personal injury outside New Zealand on or after 1 April 2002; and
-- (b) the personal injury is any of the kinds of injuries described in [section 26(1)(a)](#DLM100910) or (b) or (c) or (e); and
+- (b) the personal injury is any of the kinds of injuries described in [section 26(1)(a) or (b) or (c) or (e)](#DLM100910); and
 - (c) the person is ordinarily resident in New Zealand when he or she suffers the personal injury; and
 - (d) the personal injury is one for which the person would have cover if he or she had suffered it in New Zealand.
 
@@ -1254,7 +1258,7 @@ This Part uses and defines the following key terms:
 
 (2) **Personal injury** does not include personal injury caused wholly or substantially by a gradual process, disease, or infection unless it is personal injury of a kind described in [section 20(2)(e) to (h)](#DLM100687).
 
-(3) **Personal injury** does not include a cardio-vascular or cerebro-vascular episode unless it is personal injury of a kind described in [section 20(2)(i)](#DLM100687) or (j).
+(3) **Personal injury** does not include a cardiovascular or cerebrovascular episode unless it is personal injury of a kind described in [section 20(2)(i) or (j)](#DLM100687).
 
 (4) **Personal injury** does not include—
 
@@ -1283,7 +1287,7 @@ This Part uses and defines the following key terms:
 
 #### 28 Work-related personal injury
 
-(1) A work-related personal injury is a personal injury that a person suffers—
+(1) A **work-related personal injury** is a personal injury that a person suffers—
 
 - (a) while he or she is at any place for the purposes of his or her employment, including, for example, a place that itself moves or a place to or through which the claimant moves; or
 - (b) while he or she is having a break from work for a meal or rest or refreshment at his or her place of employment; or
@@ -1297,7 +1301,7 @@ This Part uses and defines the following key terms:
 
 (2) In subsection (1)(d), **most direct practicable route** does not include those parts of a route that deviate unreasonably from, or interrupt, a journey for purposes unrelated to the employment or the treatment.
 
-(3) **Work-related personal injury** includes a cardio-vascular or cerebro-vascular episode suffered by a person, if the episode is caused by physical effort or physical strain, in performing his or her employment, that is abnormal in application or excessive in intensity for the person.
+(3) **Work-related personal injury** includes a cardiovascular or cerebrovascular episode suffered by a person, if the episode is caused by physical effort or physical strain, in performing his or her employment, that is abnormal in application or excessive in intensity for the person.
 
 (4) **Work-related personal injury** includes personal injury caused by a work-related gradual process, disease, or infection.
 
@@ -1335,13 +1339,13 @@ This Part uses and defines the following key terms:
 
 (1) An injury is a work-related personal injury, and is not a motor vehicle injury, if it—
 
-- (a) falls within the definitions of both **work-related personal injury** and **motor vehicle injury**; but
-- (b) is suffered in the circumstances described in [section 28(1)(c)](#DLM100918) or (d) that relate to travel to or from employment or a place of treatment.
+- (a) falls within the definitions of both work-related personal injury and motor vehicle injury; but
+- (b) is suffered in the circumstances described in [section 28(1)(c) or (d)](#DLM100918) that relate to travel to or from employment or a place of treatment.
 
 (2) An injury is a motor vehicle injury, and is not a work-related personal injury, if it—
 
-- (a) falls within the definitions of both **motor vehicle injury** and **work-related personal injury**; but
-- (b) is suffered in the circumstances described in [section 28(1)(a)](#DLM100918) or (b).
+- (a) falls within the definitions of both motor vehicle injury and work-related personal injury; but
+- (b) is suffered in the circumstances described in [section 28(1)(a) or (b)](#DLM100918).
 
 (3) However, a person is entitled to first week compensation if either subsection (1) or subsection (2) applies.
 
@@ -1512,7 +1516,7 @@ This Part uses and defines the following key terms:
   - (i) are used by the organisation or person providing the treatment; and
   - (ii) directly support the treatment.
 
-(2) Subsection (1) does not affect the application of the definition of **treatment** in [section 6(1)](#DLM100103) for purposes other than those stated in subsection (1).
+(2) Subsection (1) does not affect the application of the definition of treatment in [section 6(1)](#DLM100103) for purposes other than those stated in subsection (1).
 
 (3) Subsection (2) is for the avoidance of doubt.
 
@@ -1855,7 +1859,7 @@ For all the purposes of this Act, a claim under [section 48](#DLM100973) is lodg
   - (i) the date on which the need for the entitlement arose; or
   - (ii) if the need for entitlement arose before the injury was diagnosed as being a treatment injury, and a claim for cover for that injury has been lodged with the Corporation, the date on which the Corporation accepted the claim for cover.
 
-1998 No 114 s 61(1)-(5)
+1998 No 114 s 61(1)–(5)
 
 <details><summary>Amendment history</summary>
 
@@ -2070,11 +2074,11 @@ The Corporation must tell the claimant that he or she has the right to apply for
 
 (5) [Sections 19 to 23](../2004/115-crown-entities-act-2004.md#DLM329934) of the Crown Entities Act 2004 do not limit this section.
 
-1998 No 114 s 73(1)-(3)
+1998 No 114 s 73(1)–(3)
 
 <details><summary>Amendment history</summary>
 
-- Section 65(5): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 65(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2481,7 +2485,7 @@ The purpose of social rehabilitation is to assist in restoring a claimant's inde
 - (b) whether the vocational rehabilitation is likely to be cost-effective, having regard to the likelihood that costs of entitlements under this Act will be reduced as a result of the provision of vocational rehabilitation; and
 - (c) whether the vocational rehabilitation is appropriate in the circumstances.
 
-(2) The corporation must provide the vocational rehabilitation for the minimum period necessary to achieve its purpose, but must not provide any vocational rehabilitation for longer than 3 years (which need not be consecutive).
+(2) The Corporation must provide the vocational rehabilitation for the minimum period necessary to achieve its purpose, but must not provide any vocational rehabilitation for longer than 3 years (which need not be consecutive).
 
 (2A) Subsection (2) is subject to subsection (2B).
 
@@ -2520,7 +2524,7 @@ The purpose of social rehabilitation is to assist in restoring a claimant's inde
 - (b) as a result, obtained employment; but
 - (c) is unable to maintain the employment because of his or her incapacity.
 
-(4) This section is subject to [section 87(2)](#DLM101434) and (3).
+(4) This section is subject to [section 87(2) and (3)](#DLM101434).
 
 1998 No 114 Schedule 1 cl 57
 
@@ -2622,7 +2626,10 @@ An occupational assessment must be undertaken by an assessor whom the Corporatio
 
 <details><summary>Amendment history</summary>
 
-- Section 94: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 94(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 94(1)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 94(2)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 94(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
 
@@ -2713,7 +2720,7 @@ First week compensation is salary or wages payable to the employee for the purpo
 
 <details><summary>Amendment history</summary>
 
-- Section 99(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 99(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2726,16 +2733,16 @@ First week compensation is salary or wages payable to the employee for the purpo
 (1) A claimant who has cover and who lodges a claim for weekly compensation—
 
 - (a) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 103(2)](#DLM101458) and the claimant is eligible under [clause 32](#DLM104829) or [clause 44](#DLM104883) of Schedule 1 for weekly compensation:
-- (b) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of section 103(2) and the claimant is eligible under [section 210](#DLM102812) for weekly compensation:
-- (c) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of section 105(2) and if the claimant is eligible under [section 224](#DLM102846) or [clause 43](#DLM104883) of Schedule 1 for weekly compensation:
-- (d) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of section 105(2) and if the claimant is eligible under [clause 47](#DLM104891) of Schedule 1 for weekly compensation.
+- (b) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 103(2)](#DLM101458) and the claimant is eligible under [section 210](#DLM102812) for weekly compensation:
+- (c) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 105(2)](#DLM101462) and if the claimant is eligible under [section 224](#DLM102846) or [clause 43](#DLM104883) of Schedule 1 for weekly compensation:
+- (d) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 105(2)](#DLM101462) and if the claimant is eligible under [clause 47](#DLM104891) of Schedule 1 for weekly compensation.
 
 (2) While a claimant is receiving weekly compensation,—
 
 - (a) [section 103](#DLM101458) or [section 105](#DLM101462), as the case may be, continues to apply to the claimant; and
-- (b) the Corporation may from time to time determine the claimant's incapacity under section 103 or section 105, as the case may require; and
+- (b) the Corporation may from time to time determine the claimant's incapacity under [section 103](#DLM101458) or [section 105](#DLM101462), as the case may require; and
 - (c) [section 107](#DLM101466) also applies to the claimant; and
-- (d) the Corporation may from time to time determine the claimant's vocational independence under section 107.
+- (d) the Corporation may from time to time determine the claimant's vocational independence under [section 107](#DLM101466).
 
 (3) The claimant may lose his or her entitlement to weekly compensation through the operation of [sections 103 to 112](#DLM101458).
 
@@ -3172,8 +3179,8 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 
 <details><summary>Amendment history</summary>
 
-- Section 121(1): amended, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 121(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 121(1): amended, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 121(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 121(3): substituted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
@@ -3214,7 +3221,7 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 
 <details><summary>Amendment history</summary>
 
-- Section 122(2)(a): substituted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 122(2)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -3450,7 +3457,7 @@ If any amount is payable by the Corporation under this Act on a weekly basis and
 <details><summary>Amendment history</summary>
 
 - Section 134(1A): inserted, on 1 July 2005, by [section 25(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347209) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 134(4): repealed, on 1 July 2005, by [2section 5(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347209) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 134(4): repealed, on 1 July 2005, by [section 25(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347209) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 
 </details>
 
@@ -3663,7 +3670,7 @@ The following persons are entitled to be present at the hearing, with a represen
 - (b) modify the Corporation's decision; or
 - (c) quash the Corporation's decision; or
 - (d) direct the Corporation to make a decision within a time frame specified by the reviewer if the Corporation has not made the decision in a timely manner as contemplated by [sections 54](#DLM100981) and [134(1)(b)](#DLM101820); or
-- (e) make the decision for the Corporation if it has not made a decision in a timely manner as contemplated by sections 54 and 134(1)(b).
+- (e) make the decision for the Corporation if it has not made a decision in a timely manner as contemplated by [sections 54](#DLM100981) and [134(1)(b)](#DLM101820).
 
 (4) If the reviewer quashes the Corporation's decision, the reviewer must—
 
@@ -3878,11 +3885,17 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 - (a) appoint the person whom the Judge and the parties agree to be suitable; or
 - (b) appoint a person the Judge thinks suitable if the Judge and the parties are unable to agree on a suitable person.
 
-(3) The Department for Courts must pay assessors the remuneration and allowances determined for assessors from time to time by the Minister of the Crown who is responsible for the Department for Courts.
+(3) The Ministry of Justice must pay assessors the remuneration and allowances determined for assessors from time to time by the Minister of the Crown who is responsible for the Ministry of Justice.
 
 (4) An appointment of an assessor may not be called in question, in any proceedings, on the grounds that the occasion for the appointment had not arisen or had ceased.
 
 1998 No 114 s 160
+
+<details><summary>Amendment history</summary>
+
+- Section 157(3): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+
+</details>
 
 <a id="DLM101852"></a>
 
@@ -4018,7 +4031,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 #### 164 Recovery of costs of appeals
 
-(1) The Corporation must in each financial year pay to the Department for Courts such amount as the Corporation and that Department agree as being—
+(1) The Corporation must in each financial year pay to the Ministry of Justice such amount as the Corporation and that Ministry agree as being—
 
 - (a) the reasonable administrative costs of appeals under this Part; and
 - (b) the reasonable costs of appeals under this Part in relation to judicial salaries, fees, and allowances.
@@ -4027,9 +4040,15 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 1998 No 114 s 167
 
+<details><summary>Amendment history</summary>
+
+- Section 164(1): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+
+</details>
+
 <a id="DLM101861"></a>
 
-## Part 6 Management of the scheme
+## Part 6 Management of the Scheme
 
 <a id="DLM101862"></a>
 
@@ -4145,17 +4164,17 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 (4) *\[Repealed\]*
 
-(5) Nothing in this Act requires a private domestic worker to pay a Work Account levy on his or her relevant earnings that exceed the specified maximum. For the purpose of this subsection, the relevant earnings are the person's earnings as a private domestic worker together with his or her earnings as an employee (other than as a private domestic worker).
+(5) Nothing in this Act requires a private domestic worker to pay a Work Account levy on his or her relevant earnings that exceed the specified maximum. For the purpose of this subsection, the **relevant earnings** are the person's earnings as a private domestic worker together with his or her earnings as an employee (other than as a private domestic worker).
 
 (6) [Sections 170](#DLM101890), [171](#DLM101898), and [173](#DLM102413) apply to private domestic workers as if they were both the employer and the employee, and references to [section 168](#DLM101876) in those sections must, in relation to private domestic workers, be read as references to this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 168A: inserted, on 1 July 2005, by [section 31](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347216) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 168(1): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 168A(1): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 168A(3): amended, on 1 August 2008, by [section 22](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107523) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
-- Section 168(4): repealed, on 1 April 2007, by [section 13(2)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 168(5): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 168A(4): repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 168A(5): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
 
@@ -4208,8 +4227,8 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 <details><summary>Amendment history</summary>
 
 - Section 169A: inserted, on 1 April 2007, by [section 7](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405294) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 169A(1)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 169A(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 169A(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 169A(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -4306,11 +4325,11 @@ SR 1999/196 r 6J
 
 - Section 172 heading: amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 172(1): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 172(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 172(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 172(2)(a): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 172(2)(b): substituted, on 1 July 2005, by [section 32](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347218) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 172(3): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 172(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 172(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -4334,7 +4353,7 @@ Nothing in this Act requires a self-employed person to pay a Work Account levy o
 
 (2) In that event, the Corporation must, as soon as practicable after the end of the period to which the Corporation's requirement relates, calculate the amount of levy actually payable by the employer for the part or all of the prescribed period and—
 
-- (a) refund any amount greater than $20 that is overpaid, together with (if that amount exceeds $1000) interest on that amount at the rate prescribed by regulations made under this Act; or
+- (a) refund any amount greater than $20 that is overpaid, together with (if that amount exceeds $1,000) interest on that amount at the rate prescribed by regulations made under this Act; or
 - (b) require the employer to pay any amount greater than $20 that is outstanding.
 
 (3) The Corporation must not issue an invoice arising from a recalculation under subsection (2) unless the amount invoiced is greater than $20.
@@ -4360,8 +4379,8 @@ SR 1999/196 r 6G
 
 <details><summary>Amendment history</summary>
 
-- Section 174(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 174(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 174(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 174(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -4418,7 +4437,7 @@ SR 1999/196 r 6G
 (1) Regulations made for the purposes of [section 175](#DLM102418) and the audit tool may incorporate by reference all or any part of any—
 
 - (a) New Zealand standard; or
-- (b) standard, requirement, recommended practice, rule, statute, or regulation, of any foreign government or organisation.
+- (b) standard, requirement, recommended practice, rule, statute, or regulation, of any foreign Government or organisation.
 
 (2) Any material incorporated in regulations by reference is to be regarded for all purposes as forming part of the regulations, but any amendment made to the material after the commencement of the regulations does not have effect until regulations have been made incorporating the amendment into the regulations.
 
@@ -4654,11 +4673,10 @@ by allowing accredited employers (after consulting their employees or their empl
 
 (1) A person with earnings as a shareholder-employee may apply to purchase from the Corporation, in accordance with subsection (2), the right to receive weekly compensation provided in an agreed manner for loss of earnings as a shareholder-employee for any personal injury for which the person has cover under this Act.
 
-(2) For the purposes of subsection (1), [sections 175](#DLM102418), [208(2)](#DLM102809), [209](#DLM102811), [210](#DLM102812), [211(1)](#DLM102814) and (2), and [212](#DLM102815), and any relevant regulations made under this Act, apply with necessary modifications, as if the person with earnings as a shareholder-employee were a self-employed person.
+(2) For the purposes of subsection (1), [sections 175](#DLM102418), [208(2)](#DLM102809), [209](#DLM102811), [210](#DLM102812), [211(1) and (2)](#DLM102814), and [212](#DLM102815), and any relevant regulations made under this Act, apply with necessary modifications, as if the person with earnings as a shareholder-employee were a self-employed person.
 
 <details><summary>Amendment history</summary>
 
-- Section 190(2): amended, on 22 October 2003, by [section 5](../2003/80-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2003.md#DLM217617) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2003 (2003 No 80).
 - Section 190(2): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
@@ -4758,13 +4776,12 @@ by allowing accredited employers (after consulting their employees or their empl
 
 <details><summary>Amendment history</summary>
 
-- Section 193(5)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 193(5)(b): amended, on 26 March 2003, by [section 166(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187132) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 193(7): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 193(5)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 193(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 193(8): repealed, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 193(9)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 193(9)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 193(9)(b): repealed, on 11 May 2005, by [section 34](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347222) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 193(9)(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 193(9)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 193(9)(c): amended, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 193(9)(d): added, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 193(10): added, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -4851,8 +4868,8 @@ SR 1999/385 r 5
 
 <details><summary>Amendment history</summary>
 
-- Section 198(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 198(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 198(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 198(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -4897,8 +4914,8 @@ SR 1999/196 r 6J
 <details><summary>Amendment history</summary>
 
 - Section 200(1A): inserted, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 200(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 200(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 200(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 200(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -4916,7 +4933,7 @@ SR 1999/196 r 6J
 
 <details><summary>Amendment history</summary>
 
-- Sections 201: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 201: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
 
@@ -4928,7 +4945,7 @@ SR 1999/196 r 6J
 
 <details><summary>Amendment history</summary>
 
-- Sections 202: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 202: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
 
@@ -4940,7 +4957,7 @@ SR 1999/196 r 6J
 
 <details><summary>Amendment history</summary>
 
-- Sections 203: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 203: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
 
@@ -4952,7 +4969,7 @@ SR 1999/196 r 6J
 
 <details><summary>Amendment history</summary>
 
-- Sections 204: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 204: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
 
@@ -4964,7 +4981,7 @@ SR 1999/196 r 6J
 
 <details><summary>Amendment history</summary>
 
-- Sections 205: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 205: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
 
@@ -4976,7 +4993,7 @@ SR 1999/196 r 6J
 
 <details><summary>Amendment history</summary>
 
-- Sections 206: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 206: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
 
@@ -4988,7 +5005,7 @@ SR 1999/196 r 6J
 
 <details><summary>Amendment history</summary>
 
-- Sections 206A: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 206A: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
 
@@ -5000,7 +5017,7 @@ SR 1999/196 r 6J
 
 <details><summary>Amendment history</summary>
 
-- Sections 206B: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 206B: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
 
@@ -5012,7 +5029,7 @@ SR 1999/196 r 6J
 
 <details><summary>Amendment history</summary>
 
-- Sections 206C: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 206C: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
 
@@ -5024,7 +5041,7 @@ SR 1999/196 r 6J
 
 <details><summary>Amendment history</summary>
 
-- Sections 207: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 207: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
 
@@ -5101,8 +5118,8 @@ SR 1999/196 r 6J
 
 (2) A person who purchases weekly compensation under [section 209](#DLM102811), suffers personal injury in a particular cover period for which there is an agreement under section 209, and then, when that agreement no longer has effect, suffers incapacity or subsequent incapacity arising from that personal injury, is entitled to receive the following amount of weekly compensation for loss of earnings:
 
-- (a) the amount specified in an agreement made under section 209 that is in force at the time the incapacity commences; or
-- (b) the amount calculated under [Schedule 1](#DLM104541), if no agreement under section 209 exists at the time the incapacity commences.
+- (a) the amount specified in an agreement made under [section 209](#DLM102811) that is in force at the time the incapacity commences; or
+- (b) the amount calculated under [Schedule 1](#DLM104541), if no agreement under [section 209](#DLM102811) exists at the time the incapacity commences.
 
 (3) A person who purchases weekly compensation under [section 209](#DLM102811) for loss of earnings as a self-employed person is entitled to receive weekly compensation for loss of earnings as a self-employed person in accordance with the agreement under that section, and [Parts 2](#DLM104822) and [4](#DLM105425) of Schedule 1 apply only to the extent provided in the agreement.
 
@@ -5154,7 +5171,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 (3) The levy payable under subsection (2)(c) is payable—
 
-- (a) on any fuel (or any category of fuel) specified in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 that is prescribed by regulations made under this Act; or
+- (a) on any fuel (or any category of fuel) specified in the Excise and Excise-equivalent Duties Table (as defined in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) that is prescribed by regulations made under this Act; or
 - (b) in the absence of regulations for the time being in force for the purpose of paragraph (a), on any motor spirit in respect of which excise duty or excise-equivalent duty is for the time being payable under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
 
 (4) *\[Repealed\]*
@@ -5174,6 +5191,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 - Section 213(2)(c): substituted, on 1 July 2003, by [section 5(1)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198335) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 213(3): substituted, on 1 July 2003, by [section 5(2)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198335) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 213(3)(a): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 213(4): repealed, on 1 July 2003, by [section 5(2)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198335) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 
 </details>
@@ -5265,7 +5283,7 @@ Regulations made under this Act may establish a system for differential levies i
 
 (5) No penalty is payable in respect of any amount due under this section if the person satisfies the Corporation that the motor vehicle was not used on a road during the period for which the levy was due but not paid.
 
-(6) Subsection (5) does not apply to the levy payable under [section 213(2)(c)](#DLM102817)
+(6) Subsection (5) does not apply to the levy payable under [section 213(2)(c)](#DLM102817).
 
 1998 No 114 s 295
 
@@ -5295,7 +5313,7 @@ Regulations made under this Act may establish a system for differential levies i
 (3) The funds for the Earners' Account are to be derived from—
 
 - (a) levies payable under [section 219](#DLM102835) (including premiums payable by virtue of [Part 11](#DLM104145)); and
-- (b) the prescribed Earners' Account Residual levy payable under section 219(2); and
+- (b) the prescribed Earners' Account Residual levy payable under [section 219(2)](#DLM102835); and
 - (c) levies payable by persons under [section 223](#DLM102844) (the purchase of weekly compensation by non-earners); and
 - (d) payments made to the Corporation in respect of obligations for non-work injury taken on by the Corporation under section 7 of the Accident Insurance (Transitional Provisions) Act 2000 in relation to accident insurance contracts for self-employed persons.
 
@@ -5356,14 +5374,14 @@ Regulations made under this Act may establish a system for differential levies i
 
 (2) [Schedule 4](#DLM105479) applies to any deduction under subsection (1), and applies to private domestic workers with any necessary modifications.
 
-(3) In this section, PAYE intermediary means a PAYE intermediary as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
+(3) In this section, **PAYE intermediary** means a PAYE intermediary as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
-- Section 221(1)(a): amended, on 26 March 2003, by [section 167(1)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187133) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 221(1)(a): amended, on 26 March 2003, by [section 167(1)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187133) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 221(3): added, on 26 March 2003, by [section 167(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187133) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 221(3): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 221(1)(a): amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 167(1)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187133) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 221(1)(a): amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 167(1)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187133) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 221(3): added, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 167(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187133) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 221(3): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -5486,7 +5504,7 @@ Regulations made under this Act may establish a system for differential levies i
 <details><summary>Amendment history</summary>
 
 - Section 227(1): amended, on 1 July 2005, by [section 39](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347227) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 227(3): amended, on 1 July 2005, by [section 39](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347227) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 227(3)(a): amended, on 1 July 2005, by [section 39](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347227) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 227(4): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 227(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -5527,8 +5545,8 @@ Regulations made under this Act may establish a system for differential levies i
 
 <details><summary>Amendment history</summary>
 
-- Section 228(1): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 228(1): substituted, on 1 July 2005, by [section 40(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347228) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 228(1): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 228(2): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 228(3): substituted, on 1 July 2005, by [section 40(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347228) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 228(4): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
@@ -5603,19 +5621,19 @@ Regulations made under this Act may establish a system for differential levies i
 - (a) the specified maximum for the Earners' Account Residual levy reduced by the person's earnings as an employee for the tax year; and
 - (b) the person's earnings as a self-employed person for the tax year.
 
-SR 1999/196 rr 12-13
+SR 1999/196 rr 12–13
 
 <details><summary>Amendment history</summary>
 
-- Section 231(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 231(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 231(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 231(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 231(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 231(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 231(3)(a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 231(3)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 231(4): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 231(5): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 231(5)(a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 231(5)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 231(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 231(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 231(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 231(5)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 231(5)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -5644,13 +5662,13 @@ SR 1999/196 r 19
 
 - Section 232 heading: amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 232(1): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 232(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 232(2)(a): amended, on 1 July 2005, by [section 42](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347230) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 232(2)(b): amended, on 1 July 2005, by [section 42](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347230) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 232(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 232(2)(c): amended, on 1 July 2005, by [section 42](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347230) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 232(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 232(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 232(4): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 232(4): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 232(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -5679,12 +5697,17 @@ SR 1999/196 r 20
 
 <details><summary>Amendment history</summary>
 
-- Section 233 heading: amended, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 233 heading: amended, on 1 July 2005, by [section 43(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347231) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 233(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 233 heading: amended, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 233(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 233(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 233(1)(b): amended, on 1 July 2005, by [section 43(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347231) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 233(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 233(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 233(1)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 233(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 233(2)(c)(i): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 233(2)(c)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 233(2)(c)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 233(3): repealed, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 
 </details>
@@ -5710,8 +5733,8 @@ SR 1999/196 r 20
 
 (2) For the purposes of subsection (1),—
 
-- (a) references to **earner levy** in [clause 10](#DLM106109) of Schedule 4 must be read as references to the Residual Claims levy or the Earners' Account Residual levy, as the case may be:
-- (b) references to **earners** in clause 10 of Schedule 4 must be read as references to **employers** or **self-employed persons**, as the case may be.
+- (a) references to earner levy in [clause 10](#DLM106109) of Schedule 4 must be read as references to the Residual Claims levy or the Earners' Account Residual levy, as the case may be:
+- (b) references to earners in clause 10 of Schedule 4 must be read as references to employers or self-employed persons, as the case may be.
 
 <details><summary>Amendment history</summary>
 
@@ -5736,7 +5759,7 @@ SR 1999/196 r 20
 
 <details><summary>Amendment history</summary>
 
-- Section 236(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 236(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 236(2): amended, on 1 July 2003, by [section 9](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198339) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 
 </details>
@@ -5763,7 +5786,7 @@ SR 1999/196 r 20
 No obligation to pay any levy, and no right to receive or recover any levy, is suspended because—
 
 - (a) an applicant has made a review application relating to the levy in accordance with [section 236](#DLM102894); or
-- (b) an appellant has filed a notice of appeal relating to the levy in accordance with section 236(4); or
+- (b) an appellant has filed a notice of appeal relating to the levy in accordance with [section 236(4)](#DLM102894); or
 - (c) any person has challenged the amount of levy, or the obligation to pay it, in any other proceedings.
 
 1998 No 114 s 312
@@ -5797,7 +5820,7 @@ For the purposes of this Part, the Corporation may determine—
 - (b) whether a person is an employer, an employee, or a self-employed person, or any category of employer, employee, or self-employed person; and
 - (c) such other related matters as it considers necessary or relevant for the purpose of assessing the amount of any levy payable.
 
-SR 1999/196 r 23
+SR 1996/196 r 23
 
 <a id="DLM103102"></a>
 
@@ -5841,7 +5864,7 @@ SR 1999/196 r 27
 
 <details><summary>Amendment history</summary>
 
-- Section 243(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 243(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -5877,7 +5900,7 @@ SR 1999/196 r 27
 
 (4) If the Commissioner is acting as agent for the Corporation under this section, the provisions of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), so far as they are applicable, apply as if—
 
-- (a) this Act were 1 of the Inland Revenue Acts and the levy were a tax or duty under 1 of the Inland Revenue Acts; and
+- (a) this Act were one of the Inland Revenue Acts and the levy were a tax or duty under one of the Inland Revenue Acts; and
 - (b) every offence under the Tax Administration Act 1994 were an offence against this Act.
 
 (5) This section does not prevent the Corporation from using any other agent for the purposes of levy collection.
@@ -5906,10 +5929,9 @@ SR 1999/196 r 27
 
 <details><summary>Amendment history</summary>
 
-- Section 246: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 246(1): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 246(3): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 246(4): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 246(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 246(3): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 246(4): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -5922,7 +5944,7 @@ If any person (with the consent of the Commissioner) changes the date of the ann
 - (a) the person must comply with such requirements from time to time notified by the Corporation concerning the delivery of statements as, in the opinion of the Corporation, are necessary in order for the Corporation to make consequential adjustments in relation to the person; and
 - (b) the Corporation must notify the person in writing of any consequential adjustments made.
 
-SR 1999/196 r 26
+SR 1996/196 r 26
 
 ### General administration
 
@@ -6098,7 +6120,7 @@ SR 1999/196 r 26
 
 (1A) Levies paid under [section 213(2)(c)](#DLM102817) are refundable to the persons or classes of person, to the extent, and in the manner, prescribed by regulations made under this Act, and any refundable amount must be paid by the Corporation or an agent of the Corporation in accordance with the regulations.
 
-(2) The Corporation may refrain from making a refund under subsection (1)(a), or notifying the crediting of an amount under subsection (1)(b) or making a refund under subsection (1A),, if the amount of the refund or credit is less than $20.
+(2) The Corporation may refrain from making a refund under subsection (1)(a), or notifying the crediting of an amount under subsection (1)(b) or making a refund under subsection (1A), if the amount of the refund or credit is less than $20.
 
 (3) No amount collected under this Act by the Commissioner may be refunded or credited under this section after the expiration of the period of 8 years immediately after the end of the year in which the relevant levy was payable.
 
@@ -6302,7 +6324,7 @@ All money received by the Corporation for injury prevention purposes under [sect
 
 (4) The returns generated by the activities of any Crown entity subsidiary must be applied by the Corporation on a basis determined in the statement of intent under [section 272](#DLM103170) or (in the absence of such a determination) in a policy direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004.
 
-1998 No 114 s 334(1)-(4)
+1998 No 114 s 334(1)–(4)
 
 <details><summary>Amendment history</summary>
 
@@ -6406,7 +6428,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 (5) The Minister must, within 10 working days after entering into a service agreement with the Corporation, present a copy of the service agreement to the House of Representatives.
 
-(6) A service agreement is an output agreement for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) in respect of any outputs covered by the agreement and [section 170(2)](../2004/115-crown-entities-act-2004.md#DLM330577), (4), and (5) of the Crown Entities Act 2004 applies to a service agreement, with any necessary modifications.
+(6) A service agreement is an output agreement for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) in respect of any outputs covered by the agreement and [section 170(2), (4), and (5)](../2004/115-crown-entities-act-2004.md#DLM330577) of the Crown Entities Act 2004 applies to a service agreement, with any necessary modifications.
 
 1998 No 114 s 340
 
@@ -6485,7 +6507,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 (5) Costs incurred by the Corporation in carrying out all the functions, duties, and powers under this Act that cannot be directly attributed to an Account must be apportioned,—
 
 - (a) if a policy direction for the time being in effect under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 provides for the apportionment of those costs, in accordance with the direction; or
-- (b) if no relevant policy direction is for the time being in effect under section 103 of the Crown Entities Act 2004, to all Accounts in a way that reasonably represents the relative costs to each Account of the costs concerned.
+- (b) if no relevant policy direction is for the time being in effect under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004, to all Accounts in a way that reasonably represents the relative costs to each Account of the costs concerned.
 
 1998 No 114 s 343
 
@@ -6626,7 +6648,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 (1) In this section, unless the context otherwise requires, **benefit** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and includes—
 
 - (a) a lump sum payable under any of [sections 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
-- (b) any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or (da) of that Act.
+- (b) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under [section 124(1)(d) or (da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
 - (c) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
 (2) The purpose of this section is to facilitate the disclosure of information by the Corporation to the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for all or any of the following purposes:
@@ -6649,7 +6671,8 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 <details><summary>Amendment history</summary>
 
 - Section 281 heading: amended, on 9 April 2008, by [section 5(1)](../2008/26-injury-prevention-rehabilitation-and-compensation-social-assistance-amendment.md#DLM1210502) of the Injury Prevention, Rehabilitation, and Compensation (Social Assistance) Amendment Act 2008 (2008 No 26).
-- Section 281(1)(c): inserted, on 1 July 2005, by [section 46](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347235) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 281(1)(b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 281(1)(c): added, on 1 July 2005, by [section 46](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347235) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 281(2): substituted, on 9 April 2008, by [section 5(2)](../2008/26-injury-prevention-rehabilitation-and-compensation-social-assistance-amendment.md#DLM1210502) of the Injury Prevention, Rehabilitation, and Compensation (Social Assistance) Amendment Act 2008 (2008 No 26).
 
 </details>
@@ -6752,7 +6775,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 (4) The Corporation must provide the information in accordance with the agreement with the chief executive.
 
-(5) In subsection (2), relevant Acts means—
+(5) In subsection (2), **relevant Acts** means—
 
 - (a) Disabled Persons Employment Promotion Act 1960:
 - (b) [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316):
@@ -6911,7 +6934,7 @@ An information manager's operations are to be funded by either or both of the fo
 (3) An agreement under subsection (1)(e)—
 
 - (a) either—
-  - (i) must normally include provision for 1 of the parties to take sole management responsibility for the claims in return for certain payments by the other; or
+  - (i) must normally include provision for one of the parties to take sole management responsibility for the claims in return for certain payments by the other; or
   - (ii) may include provision for the parties to share management of the claims, but only if it is necessary for the claimant's successful rehabilitation and it does not unreasonably inconvenience the claimant; and
 - (b) must include provision for the operation of the agreement to be reviewed from time to time to ensure that it continues to properly reflect the best interests of the claimant; and
 - (c) must include provision for allocation of costs of any entitlements already provided after the subsequent injury but before the agreement is reached.
@@ -6942,7 +6965,7 @@ An information manager's operations are to be funded by either or both of the fo
 
 <a id="DLM103431"></a>
 
-#### 297 Entitlements not affected by Court direction
+#### 297 Entitlements not affected by court direction
 
 In making a determination under [section 296](#DLM103430), the District Court must not—
 
@@ -7029,7 +7052,7 @@ In exercising any functions or powers under this Act or the [Crown Entities Act 
 (1) The Minister of Health must enter into a Crown funding agreement with district health boards or other providers in order to—
 
 - (a) give effect to the Minister of Health's obligations under the service agreement referred to in [section 301](#DLM103440); and
-- (b) require the relevant providers to supply the Corporation with such information as is necessary to enable the Corporation to monitor the delivery of public health acute or other services (including pharmaceuticals and laboratory services), as agreed in the service agreement referred to in section 301.
+- (b) require the relevant providers to supply the Corporation with such information as is necessary to enable the Corporation to monitor the delivery of public health acute or other services (including pharmaceuticals and laboratory services), as agreed in the service agreement referred to in [section 301](#DLM103440).
 
 (2) The Minister of Health must ensure that every Crown funding agreement contains terms and conditions that—
 
@@ -7078,7 +7101,7 @@ The Minister of Health acts on behalf of the Crown under [sections 301](#DLM1034
 
 #### 306 Sick leave may be used when employer not liable for first week compensation
 
-(1) If an employee suffers a personal injury that is not a work related personal injury and is not a motor vehicle injury described in [section 29(2)](#DLM100925), and the employee is incapacitated, the employee may elect to take any unused sick leave entitlement that the employee may have under [subpart 4](../2003/129-holidays-act-2003.md#DLM237155) of Part 2 of the Holidays Act 2003 and use it in respect of an equivalent part of the first week of incapacity.
+(1) If an employee suffers a personal injury that is not a work-related personal injury and is not a motor vehicle injury described in [section 29(2)](#DLM100925), and the employee is incapacitated, the employee may elect to take any unused sick leave entitlement that the employee may have under [subpart 4](../2003/129-holidays-act-2003.md#DLM237155) of Part 2 of the Holidays Act 2003 and use it in respect of an equivalent part of the first week of incapacity.
 
 (2) This section applies to avoid doubt.
 
@@ -7249,10 +7272,10 @@ A person who commits an offence against this Act or any regulations made under i
 (1) Subject to subsection (5), a person commits an offence against this Act who,—
 
 - (a) being an employer, or a PAYE intermediary or a private domestic worker, knowingly does not make a deduction required to be made under [section 221](#DLM102837); or
-- (b) knowingly applies or permits the application of the amount of a deduction made or deemed to be made under section 221 for any purpose other than in payment to the Corporation or an agent of the Corporation; or
-- (c) knowingly provides altered, false, incomplete, or misleading information to the Corporation or any other person in respect of any matter or thing affecting a deduction required to be made under section 221; or
-- (d) causes or attempts to cause any employer, any PAYE intermediary or a private domestic worker or other person to refrain from making a deduction required to be made under section 221 or to make a lesser deduction than the deduction required to be made under section 221; or
-- (e) obtains or attempts to obtain, for the person's own advantage or benefit, credit with respect to, or a payment of, the whole or any part of the amount of a deduction made in accordance with section 221 from an amount included in the earnings of any other person.
+- (b) knowingly applies or permits the application of the amount of a deduction made or deemed to be made under [section 221](#DLM102837) for any purpose other than in payment to the Corporation or an agent of the Corporation; or
+- (c) knowingly provides altered, false, incomplete, or misleading information to the Corporation or any other person in respect of any matter or thing affecting a deduction required to be made under [section 221](#DLM102837); or
+- (d) causes or attempts to cause any employer, any PAYE intermediary or a private domestic worker or other person to refrain from making a deduction required to be made under [section 221](#DLM102837) or to make a lesser deduction than the deduction required to be made under section 221; or
+- (e) obtains or attempts to obtain, for the person's own advantage or benefit, credit with respect to, or a payment of, the whole or any part of the amount of a deduction made in accordance with [section 221](#DLM102837) from an amount included in the earnings of any other person.
 
 (2) A person may not be convicted of an offence under subsection (1)(a) if the person satisfies the court that the amount of the deduction required to be made under [section 221](#DLM102837) has been paid to the Corporation or an agent of the Corporation, and that the person's failure to make payment of the deduction within the prescribed time was due to illness, accident, or other cause beyond the person's control.
 
@@ -7263,18 +7286,18 @@ A person who commits an offence against this Act or any regulations made under i
 - (a) the first time the person is convicted in relation to a particular type of offence, to a fine not exceeding $25,000:
 - (b) on every other occasion the person is convicted for the same type of offence, to a fine not exceeding $50,000.
 
-(5) No person may be convicted of an offence under this section in respect of any deduction required to be made on account of the levy payable under this Act (levy deduction) if the person is convicted of an offence under [section 143A(1)](../1994/166-tax-administration-act-1994.md#DLM356691) of the Tax Administration Act 1994 in respect of any deduction required to be made under the PAYE rules, being a deduction which, if the levy deduction were a deduction on account of income tax for the purposes of the PAYE rules, would have included the amount of the levy deduction.
+(5) No person may be convicted of an offence under this section in respect of any deduction required to be made on account of the levy payable under this Act (**levy deduction**) if the person is convicted of an offence under [section 143A(1)](../1994/166-tax-administration-act-1994.md#DLM356691) of the Tax Administration Act 1994 in respect of any deduction required to be made under the PAYE rules, being a deduction which, if the levy deduction were a deduction on account of income tax for the purposes of the PAYE rules, would have included the amount of the levy deduction.
 
-(6) In this section, PAYE intermediary means a PAYE intermediary as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
+(6) In this section, **PAYE intermediary** means a PAYE intermediary as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 1998 No 114 s 382
 
 <details><summary>Amendment history</summary>
 
-- Section 316(1)(a): amended, on 26 March 2003, by [section 168(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187134) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 316(1)(d): amended, on 26 March 2003, by [section 168(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187134) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 316(6): added, on 26 March 2003, by [section 168(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187134) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 316(6): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 316(1)(a): amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 168(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187134) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 316(1)(d): amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 168(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187134) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 316(6): added, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 168(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187134) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 316(6): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -7396,7 +7419,7 @@ A person who commits an offence against this Act or any regulations made under i
 - (a) any entitlement is required to be provided under this Act for personal injury to a person; and
 - (b) the person has the right to bring proceedings for damages in New Zealand or elsewhere for the personal injury.
 
-(2) When this subsection applies, the Corporation may require a person to do 1 of the following things, at the person's option and at the Corporation's expense:
+(2) When this subsection applies, the Corporation may require a person to do one of the following things, at the person's option and at the Corporation's expense:
 
 - (a) to take all reasonable steps to enforce the right; or
 - (b) to assign the right to the Corporation, and to do all other things necessary to enable the right to be enforced by the Corporation, within a reasonable period.
@@ -7434,17 +7457,17 @@ A person who commits an offence against this Act or any regulations made under i
 
 (1) The Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
 
-- (a) defining **acute admission** for the purposes of this Act:
-- (b) defining **counsellor** for the purposes of this Act:
-- (c) defining **impairment** for the purposes of this Act:
+- (a) defining acute admission for the purposes of this Act:
+- (b) defining counsellor for the purposes of this Act:
+- (c) defining impairment for the purposes of this Act:
 - (d) prescribing a place of education for the purposes of this Act:
-- (e) adding an occupational group, or part of an occupational group, to the definition of **registered health professional** in [section 6(1)](#DLM100103), and defining that group or part by reference to membership of or registration with a particular body or in some other way:
-- (f) adding an occupational group, or part of an occupational group, to the definition of **treatment provider** in section 6(1), and defining that group or part by reference to membership of or registration with a particular body or in some other way:
+- (e) adding an occupational group, or part of an occupational group, to the definition of registered health professional in [section 6(1)](#DLM100103), and defining that group or part by reference to membership of or registration with a particular body or in some other way:
+- (f) adding an occupational group, or part of an occupational group, to the definition of treatment provider in section 6(1), and defining that group or part by reference to membership of or registration with a particular body or in some other way.
 - (g) *\[Repealed\]*
 
-(2) The Governor-General may, on the recommendation of the Minister and the Minister of Health, by Order in Council, make regulations defining **public health acute services** for the purposes of this Act.
+(2) The Governor-General may, on the recommendation of the Minister and the Minister of Health, by Order in Council, make regulations defining public health acute services for the purposes of this Act.
 
-(3) The Minister may not make any recommendation under subsection (1) or subsection (2) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject-matter of the proposed regulations.
+(3) The Minister may not make any recommendation under subsection (1) or subsection (2) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
 
 1998 No 114 s 399
 
@@ -7489,7 +7512,7 @@ A person who commits an offence against this Act or any regulations made under i
 - (a) prescribing the conditions under which the Corporation is to apply the pure tone audiometry test or any other appropriate test, under [section 61](#DLM100990), to assess the percentage of binaural hearing loss that is a personal injury caused by noise exposure within a person's employment:
 - (b) prescribing any other matters relating to the tests.
 
-(2) The Minister must not make any recommendation under subsection (1) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject-matter of the proposed regulations.
+(2) The Minister must not make any recommendation under subsection (1) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
 
 1998 No 114 s 401
 
@@ -7504,7 +7527,7 @@ A person who commits an offence against this Act or any regulations made under i
 - (c) prescribing the circumstances in which, and the method by which, the Corporation may make arrangements, and make contributions, for rehabilitation:
 - (d) prescribing the persons to whom those payments may be made.
 
-(2) The Minister must not make any recommendation under subsection (1) without first receiving a recommendation from the Corporation and consulting the persons or organisations the Minister considers appropriate, having regard to the subject-matter of the proposed regulations.
+(2) The Minister must not make any recommendation under subsection (1) without first receiving a recommendation from the Corporation and consulting the persons or organisations the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
 
 (3) Without limiting the matters that may be prescribed by regulations, regulations made under subsection (1) may—
 
@@ -7580,7 +7603,7 @@ A person who commits an offence against this Act or any regulations made under i
 - (d) prescribing the conditions that must be met, and the matters that must be taken into account:
 - (e) prescribing the persons to whom those payments may be made.
 
-(2) The Minister must not make any recommendation under subsection (1) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject-matter of the proposed regulations.
+(2) The Minister must not make any recommendation under subsection (1) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
 
 (3) Without limiting the matters that may be prescribed by regulations, regulations made under subsection (1) may—
 
@@ -7611,18 +7634,18 @@ A person who commits an offence against this Act or any regulations made under i
 - (a) refer to, or incorporate by reference, in whole or in part, the American Medical Association Guides to the Evaluation of Permanent Impairment:
 - (b) refer to, or incorporate by reference, guides, frameworks, or other standards:
 - (c) prescribe an assessment tool that in itself may refer to, or incorporate by reference, in whole or in part, any thing referred to in paragraph (a) or paragraph (b):
-- (d) do any combination of the things referred to in paragraphs (a) or (b) or )c):
-- (e) amend the lump sum compensation amounts payable under [clause 56](#DLM105414) of Schedule 1
+- (d) do any combination of the things referred to in paragraphs (a) or (b) or (c):
+- (e) amend the lump sum compensation amounts payable under [clause 56](#DLM105414) of Schedule 1:
 - (f) prescribe calculations and rules for determining the combined effect of personal injury for a claimant who has suffered more than 1 personal injury, for the purposes of [clause 59(5)](#DLM105419) of Schedule 1:
 - (g) prescribe calculations and rules for adjusting the whole-person impairment score of a claimant to take into account the effect of injuries suffered before 1 April 2002:
-- (h) prescribe the scale of lump sum compensation amounts payable in respect of different degrees of whole-person impairment under clauses 56 and [60](#DLM105420) of Schedule 1 so that the amount increases exponentially or otherwise as the degree of impairment increases:
+- (h) prescribe the scale of lump sum compensation amounts payable in respect of different degrees of whole-person impairment under [clauses 56](#DLM105414) and [60](#DLM105420) of Schedule 1 so that the amount increases exponentially or otherwise as the degree of impairment increases:
 - (i) prescribe such other matters as may be desirable to enable the assessment, calculation, and payment of lump sums.
 
-(3) The Minister must not make any recommendation under subsection (1) or subsection (2) without first consulting the persons or organisations that the Minister considers appropriate, having regard to the subject-matter of the proposed regulations.
+(3) The Minister must not make any recommendation under subsection (1) or subsection (2) without first consulting the persons or organisations that the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
 
 (4) Any material referred to or incorporated by reference in regulations under this section forms part of the regulations for all purposes. However, any amendment made to the material after the commencement of the regulations does not have effect until regulations have been made incorporating the amendment into the regulations.
 
-(5) The Corporation must allow a claimant to inspect any material referred to or incorporated by reference in regulations under this section. The inspection must be free of charge and take place at 1 of the Corporation's offices.
+(5) The Corporation must allow a claimant to inspect any material referred to or incorporated by reference in regulations under this section. The inspection must be free of charge and take place at one of the Corporation's offices.
 
 <a id="DLM103492"></a>
 
@@ -7632,8 +7655,8 @@ For the purposes of this Act, the Governor-General may, on the recommendation of
 
 - (a) prescribing the formula or formulas for indexation under [section 115](#DLM101478):
 - (b) prescribing the formula or formulas for indexation under [section 116](#DLM101480):
-- (c) prescribing the effective date or dates for the purposes of sections 115 and 116:
-- (d) prescribing the formula or formulas for indexation of the independence allowance under this Act or a former Act that is payable under this Act:
+- (c) prescribing the effective date or dates for the purposes of [sections 115](#DLM101478) and [116](#DLM101480):
+- (d) prescribing the formula or formulas for indexation of the independence allowance under this Act or a former Act that is payable under this Act.
 - (e) *\[Repealed\]*
 
 1998 No 114 s 404
@@ -7653,7 +7676,7 @@ For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recom
 - (a) prescribing rules for the conduct of reviews:
 - (b) prescribing rules for the lodging of notices in District Courts relating to appeals:
 - (c) prescribing the form of a notice of appeal:
-- (d) defining **specified registry** for the purposes of sending or filing notices of appeal:
+- (d) defining specified registry for the purposes of sending or filing notices of appeal:
 - (e) prescribing rules for the conduct of appeals:
 - (f) prescribing a scale of costs for the purposes of [section 148](#DLM101840).
 
@@ -7686,13 +7709,13 @@ For the purposes of [Part 6](#DLM101861), the Governor-General may, on the recom
 - (a) specifying, in relation to levies, the maximum amounts and deemed minimum amounts of earnings for levy purposes:
 - (b) prescribing earnings deemed,—
   - (i) for the purposes of [section 169(1)](#DLM101885), to have been paid by an employer to the employer's employees or earned by a self-employed person; or
-  - (ii) for the purposes of sections 169(1) and [193](#DLM102454), to have been earned as a private domestic worker:
+  - (ii) for the purposes of [sections 169(1)](#DLM101885) and [193](#DLM102454), to have been earned as a private domestic worker:
 - (c) prescribing the rates of levies (including maximum and minimum levies) and specifying the manner in which the Corporation is to determine the levies payable:
 - (d) prescribing the period to which any levies relate:
 - (e) prescribing, in relation to levies, any discounts to be allowed and any adjustments to be made:
 - (f) prescribing classifications, and categories of earners, for levy purposes:
 - (g) prescribing classifications of industries and risks for the purposes of [sections 170](#DLM101890) and [195](#DLM102465):
-- (h) specifying the threshold that must be met for the purpose of multiple classification in sections 170 and 195 being a threshold based on the liable earnings of groups of employees or the overall levy payable by the employer:
+- (h) specifying the threshold that must be met for the purpose of multiple classification in [sections 170](#DLM101890) and [195](#DLM102465), being a threshold based on the liable earnings of groups of employees or the overall levy payable by the employer:
 - (i) prescribing the rate of interest payable on any amount under [section 250(3)](#DLM103117) and the method by which the prescribed rate is to be applied (for example, 7.5% compounding monthly on the outstanding amount unpaid):
 - (j) providing for levy adjustments and any matters relating to audits of safety management practices referred to in [section 175(7)](#DLM102418):
 - (k) prescribing, in relation to the levy payable under [section 213(2)(c)](#DLM102817),—
@@ -7703,7 +7726,7 @@ For the purposes of [Part 6](#DLM101861), the Governor-General may, on the recom
   - (v) the persons or classes of person who are entitled to a refund under [section 255(1A)](#DLM103126), the extent to which any amount of levy may be refunded, the manner in which persons must apply for a refund, and the manner in which refunds are to be paid:
 - (l) establishing a system for differential levies, for the purposes of the Motor Vehicle Account, for categories referred to in [section 216](#DLM102824):
 - (m) prescribing the manner of payment of the Motor Vehicle Account Residual levy for the purposes of [section 217(3)](#DLM102826):
-- (n) prescribing classes of levy payers for the purposes of the Treatment Injury Account.
+- (n) prescribing classes of levy payers for the purposes of the Treatment Injury Account:
 - (o) prescribing exempt amounts of levy for the purpose of [section 244](#DLM103106), which amounts may differ depending on whether the amount invoiced is for—
   - (i) a single type of levy; or
   - (ii) 2 or more different types of levies; or
@@ -7726,13 +7749,13 @@ For the purposes of [Part 6](#DLM101861), the Governor-General may, on the recom
 
 #### 330 Consultation requirements for regulations relating to classifications, risk rating, or treatment injury
 
-The Minister may not make any recommendation in respect of regulations made under [section 329(f)](#DLM103497) or (g) or (l) or (m), or in relation to the Treatment Injury Account, without first consulting such persons or organisations as the Minister considers appropriate having regard to the subject-matter of the proposed regulations.
+The Minister may not make any recommendation in respect of regulations made under [section 329(f) or (g) or (l) or (m)](#DLM103497), or in relation to the Treatment Injury Account, without first consulting such persons or organisations as the Minister considers appropriate having regard to the subject matter of the proposed regulations.
 
 1998 No 114 s 408
 
 <details><summary>Amendment history</summary>
 
-- Section 330 heading: substituted, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 330 heading: amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 330: amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
@@ -7783,10 +7806,10 @@ The Minister may not make any recommendation in respect of regulations made unde
 
 (1) For the purposes of [section 279](#DLM103197), the Governor-General may, on the recommendation of the Minister and the Minister designated under [section 289(2)](#DLM103417), by Order in Council, make regulations—
 
-- (a) prescribing information that is required to be provided and collected for any purposes set out in section 279(2):
+- (a) prescribing information that is required to be provided and collected for any purposes set out in [section 279(2)](#DLM103197):
 - (b) requiring the prescribed information to be provided and collected in the prescribed manner and by the prescribed due date (if any).
 
-(2) The Minister must not make any recommendation under subsection (1) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject-matter of the proposed regulations.
+(2) The Minister must not make any recommendation under subsection (1) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
 
 <a id="DLM104112"></a>
 
@@ -7840,7 +7863,7 @@ The Governor-General may, on the recommendation of the Minister, by Order in Cou
   - (ii) occupations, industries, or processes; or
 - (b) updating the schedule in order that the schedule may conform with the terminology or recommended practices of any international organisation.
 
-(2) The Minister must not make any recommendation under subsection (1) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject-matter of the proposed order.
+(2) The Minister must not make any recommendation under subsection (1) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject matter of the proposed order.
 
 <details><summary>Amendment history</summary>
 
@@ -7878,7 +7901,7 @@ The Acts specified in [Schedule 7](#DLM106377) are amended in the manner indicat
 
 <a id="DLM104121"></a>
 
-#### 340 Purpose of this part
+#### 340 Purpose of this Part
 
 The purpose of this Part is to ensure that, despite the repeal of the 1998 Act and the 2000 Act, the orderly transition from the competitive provision of workplace accident insurance continues and, in particular, that—
 
@@ -7892,11 +7915,11 @@ The purpose of this Part is to ensure that, despite the repeal of the 1998 Act a
 
 (1) In this Part,—
 
-**accident insurance contract** means an accident insurance contract entered into under the 1998 Act
-
 **1998 Act** means the Accident Insurance Act 1998
 
 **2000 Act** means the Accident Insurance (Transitional Provisions) Act 2000
+
+**accident insurance contract** means an accident insurance contract entered into under the 1998 Act
 
 **insurer** means an insurer that was registered under the 1998 Act, while that registration continues under this Act and the insurer is still managing claims under that Act to which this Part applies; and includes—
 
@@ -7974,19 +7997,7 @@ The purpose of this Part is to ensure that, despite the repeal of the 1998 Act a
 
 (1) In respect of any period after 1 April 2000, the expression **managing insurer** in sections 48, 105, 107, 109, and 112 of the 1998 Act and in [Part 11](#DLM104145) of this Act is to be treated as including the Corporation in respect of any work-related personal injury for which the Corporation was responsible.
 
-(2) Section 194 of the 1998 Act is amended by repealing subsections (1)(b), (f), and (h) and (8).
-
-(3) Section 199 of the 1998 Act is amended by repealing subsections (1)(a), (2), and (3).
-
-(4) Section 266(4) of the 1998 Act is amended by omitting the words “the immediately preceding calendar year” in both places where they appear, and substituting the words “the year 1 July 1999 to 30 June 2000”.
-
-(5) Section 277 of the 1998 Act is amended by repealing subsection (2), and substituting the following subsection:
-
-> - (2) The Regulator must prepare a set of financial statements reflecting the results of the operations, cash flows, and financial position of the Non-Compliers Fund and the Insolvent Insurers Fund.
-
-(6) Section 371 of the 1998 Act is amended by repealing subsection (1), and substituting the following subsection:
-
-> - (1) This section applies if the Regulator identifies an employer who did not comply with the obligation under section 169 at any time between 1 July 1999 and 31 March 2000.
+(2)–(6) *Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM104139"></a>
 
@@ -8004,7 +8015,7 @@ The purpose of this Part is to ensure that, despite the repeal of the 1998 Act a
 
 (1) The [Accident Insurance (Payment for Public Health Acute Services) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/92-accident-insurance-payment-for-public-health-acute-services-regulations-2001.md) (SR 2001/92) continue to apply until revoked by regulations made under this Act, despite the repeal of the Accident Insurance Act 1998 by this Act.
 
-(2) For the purposes of this section, the definition of **public health acute service** in section 13(1) of the Accident Insurance Act 1998 applies despite the repeal of that Act by this Act.
+(2) For the purposes of this section, the definition of public health acute service in section 13(1) of the Accident Insurance Act 1998 applies despite the repeal of that Act by this Act.
 
 ### Regulations
 
@@ -8015,7 +8026,7 @@ The purpose of this Part is to ensure that, despite the repeal of the 1998 Act a
 (1) For the purposes of this Part, the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
 
 - (a) prescribing the information that must be contained in returns to be provided to the Regulator under section 194 of the 1998 Act:
-- (b) prescribing what is or is not included within the term **total gross premiums** in the 1998 Act:
+- (b) prescribing what is or is not included within the term total gross premiums in the 1998 Act:
 - (c) prescribing a percentage for the purpose of section 247(5) of the 1998 Act:
 - (d) prescribing rates of interest under the 1998 Act:
 - (e) providing for the levy referred to in section 236 of the 1998 Act in respect of the 2000/2001 financial year:
@@ -8093,7 +8104,7 @@ This Part does not apply to claims for cover or entitlement in respect of person
 
 <a id="DLM104159"></a>
 
-#### 355 Claims for cover accepted under former acts
+#### 355 Claims for cover accepted under former Acts
 
 (1) A person who has had a claim for cover accepted before 1 April 2002 for personal injury covered by the former Acts continues to have cover, and this Part applies accordingly.
 
@@ -8170,7 +8181,7 @@ This Part does not apply to claims for cover or entitlement in respect of person
 
 (1) This Act does not confer cover in relation to an injury suffered before 1 April 1974.
 
-(2) Subsection (1) applies subject to [section 30(6)](#DLM100926) and (7).
+(2) Subsection (1) applies subject to [section 30(6) and (7)](#DLM100926).
 
 1998 No 114 s 423
 
@@ -8232,7 +8243,7 @@ A person does not have cover for personal injury caused by a work-related gradua
 
 <details><summary>Amendment history</summary>
 
-- Section 365(2): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Section 363(2): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 
 </details>
 
@@ -8437,7 +8448,7 @@ In relation to vocational rehabilitation provided to a person before 1 April 200
 (3) The person—
 
 - (a) is not entitled to receive attendant care or home help under [clauses 12 to 23](#DLM104562) of Schedule 1; but
-- (b) is entitled, not more than once in any 12-month period, to elect to be assessed for entitlement to attendant care or home help under clauses 12 to 23 of Schedule 1.
+- (b) is entitled, not more than once in any 12-month period, to elect to be assessed for entitlement to attendant care or home help under [clauses 12 to 23](#DLM104562) of Schedule 1.
 
 (4) A person who has had an assessment under subsection (3)(b) may irrevocably elect to have his or her entitlements to attendant care and home help determined from then on under [clauses 12 to 23](#DLM104562) of Schedule 1, in which case subsection (3) no longer applies to him or her.
 
@@ -8667,7 +8678,7 @@ Section 447 of the Accident Insurance Act 1998 continues to apply in respect of 
 (3) Person A—
 
 - (a) is not entitled to receive a payment for child care under [clause 76](#DLM105455) of Schedule 1; but
-- (b) is entitled, not more than once in any 12-month period, to elect to be assessed for entitlement to a payment for child care under clause 76 of Schedule 1.
+- (b) is entitled, not more than once in any 12-month period, to elect to be assessed for entitlement to a payment for child care under [clause 76](#DLM105455) of Schedule 1.
 
 (4) A person who has had an assessment under subsection (3)(b) may irrevocably elect to have his or her entitlement to a payment for child care determined from then on under [clause 76](#DLM105455) of Schedule 1, in which case subsection (3) no longer applies to him or her.
 
@@ -8685,7 +8696,7 @@ Section 447 of the Accident Insurance Act 1998 continues to apply in respect of 
 
 #### 388 Indexation of certain entitlements payable under former Acts
 
-(2) [Sections 115](#DLM101478) and [116](#DLM101480) apply (for indexation required after 1 April 2002) to anything in any of the former Acts to which an equivalent is listed in either of those sections.
+(1) [Sections 115](#DLM101478) and [116](#DLM101480) apply (for indexation required after 1 April 2002) to anything in any of the former Acts to which an equivalent is listed in either of those sections.
 
 (2) If an amount has been adjusted under any of [sections 115](#DLM101478) and [116](#DLM101480), the Corporation must use the adjusted amount in any calculation in which it is relevant.
 
@@ -8704,7 +8715,7 @@ Section 447 of the Accident Insurance Act 1998 continues to apply in respect of 
 
 #### 389 Disentitling sections apply
 
-(2) [Sections 118 to 122](#DLM101485) apply to persons to whom [sections 364 to 376](#DLM104172) and [380 to 387](#DLM104197) apply.
+(1) [Sections 118 to 122](#DLM101485) apply to persons to whom [sections 364 to 376](#DLM104172) and [380 to 387](#DLM104197) apply.
 
 (2) Sections 117 to 123 of the Accident Insurance Act 1998 continue to apply to the payment of an independence allowance.
 
@@ -8763,7 +8774,7 @@ Section 447 of the Accident Insurance Act 1998 continues to apply in respect of 
 
 (3A) Subsection (3) is subject to [section 4(2)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198333) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003.
 
-(4) [Part 5](#DLM101816) of this Act applies to any decision made by the Corporation under this Part, except a decision referred to in subsection (1), subsection (2), or subsection (3).
+(4) [Part 5](#DLM101816) applies to any decision made by the Corporation under this Part, except a decision referred to in subsection (1), subsection (2), or subsection (3).
 
 1998 No 114 s 453
 
@@ -8828,12 +8839,12 @@ Section 459 of the Accident Insurance Act 1998 continues to apply to provisions 
 (1) The framework in force under Part 10A of the Accident Insurance Act 1998 immediately before the commencement of this Act—
 
 - (a) is to be regarded as the framework for the purposes of this Act; and
-- (b) continues to apply subject to [Part 6](#DLM101861) of this Act.
+- (b) continues to apply subject to [Part 6](#DLM101861).
 
 (2) An accreditation agreement in force under Part 10A of the Accident Insurance Act 1998 immediately before the commencement of this Act—
 
 - (a) is to be regarded as an accreditation agreement for the purposes of this Act; and
-- (b) continues to apply subject to [Part 6](#DLM101861) of this Act.
+- (b) continues to apply subject to [Part 6](#DLM101861).
 
 ### Regulations
 
@@ -8902,7 +8913,7 @@ From the commencement of this Act,—
 
 <a id="DLM2508246"></a>
 
-## Part Rehabilitation
+## Part 1 Rehabilitation
 
 ### Treatment
 
@@ -9114,7 +9125,7 @@ The claimant and the Corporation may agree to modify the plan from time to time,
 
 In [clauses 13 to 23](#DLM104594),—
 
-**aid or appliance** means any item likely to assist in restoring a claimant to independence
+**aid**  or **appliance** means any item likely to assist in restoring a claimant to independence
 
 **attendant care**—
 
@@ -9146,7 +9157,7 @@ In [clauses 13 to 23](#DLM104594),—
   - (ii) exempted under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [22A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act from the requirement to be enrolled; or
   - (iii) exempted under [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (but not subsection (1)(b)(iii)) of that Act from attending a school; or
 - (b) attending a licensed early childhood service within the meaning of [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
-- (c) enrolled at a state school, special school, special class, or special clinic, under an agreement to which [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 applies
+- (c) enrolled at a State school, special school, special class, or special clinic, under an agreement to which [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 applies
 
 **home**—
 
@@ -9156,11 +9167,11 @@ In [clauses 13 to 23](#DLM104594),—
 
 **home help** means the provision, in New Zealand, of domestic activities
 
-**independence** includes the capacity to function in the following areas
+**independence** includes the capacity to function in the following areas:
 
 - (a) communication:
 - (b) domestic activities:
-- (c) educational participation
+- (c) educational participation:
 - (e) financial management:
 - (f) health care:
 - (g) hygiene care:
@@ -9238,7 +9249,7 @@ unless, in either case, the aid or appliance, because of its age or condition, i
 - (a) maintaining, repairing, or replacing any aid or appliance; or
 - (b) replacing any consumable items used in association with any aid or appliance,—
 
-if the costs have been incurred because the claimant has neglected, abused, or misused the aid or appliance
+if the costs have been incurred because the claimant has neglected, abused, or misused the aid or appliance.
 
 (6) The Corporation may provide an aid or appliance by way of approving its hire by the claimant for a term it approves, if that hire is a cost effective alternative to the purchase of the aid or appliance.
 
@@ -9296,7 +9307,7 @@ In deciding whether to provide or contribute to the cost of attendant care, the 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 15(2) to (4): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Schedule 1 clause 15(2): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 15(3): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 15(4): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 
@@ -9645,7 +9656,7 @@ An occupational assessment must be undertaken by an assessor whom the Corporatio
 
 <a id="DLM2508252"></a>
 
-## Part Weekly compensation
+## Part 2 Weekly compensation
 
 <a id="DLM104823"></a>
 
@@ -9659,8 +9670,8 @@ An occupational assessment must be undertaken by an assessor whom the Corporatio
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 30(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Schedule 1 clause 30(1): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 1 clause 30(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 1 clause 30(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -9734,11 +9745,7 @@ If the Corporation is determining earnings under this Part in relation to a self
 
 (1) This subclause applies to each of the 4 weeks after the first week of incapacity. The claimant's weekly earnings for each of the 4 weeks are calculated using the following formula:
 
-|  |
-| --- |
-| a |
-| — |
-| b |
+![Image](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.39_v1.jpg)
 
 where—
 
@@ -9747,11 +9754,7 @@ where—
 
 (2) This subclause applies to any weekly period of incapacity after the 4 weeks described in subclause (1). The claimant's weekly earnings for any such weekly period are calculated using the following formula:
 
-|  |
-| --- |
-| a |
-| — |
-| b |
+![Image](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.39_v1.jpg)
 
 where—
 
@@ -9774,6 +9777,12 @@ where—
 </details>
 
 ### Employee not in permanent employment
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 August 2008, pursuant to [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 <a id="DLM104839"></a>
 
@@ -10004,14 +10013,14 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 (1) Claimants to whom [clause 38](#DLM104848) applies, and to whom [clauses 33](#DLM104832) and [34](#DLM104833) apply because they have earnings as an employee at the time their incapacity commences, may—
 
 - (a) have their weekly earnings calculated under clause 38 with the inclusion of their earnings as an employee; or
-- (b) have their weekly earnings calculated under clause 38 excluding their earnings as an employee, but may also have their employee earnings calculated under clauses 33 and 34 and aggregated under subclause (5).
+- (b) have their weekly earnings calculated under [clause 38](#DLM104848) excluding their earnings as an employee, but may also have their employee earnings calculated under [clauses 33](#DLM104832) and [34](#DLM104833) and aggregated under subclause (5).
 
 (2) If a claimant's weekly earnings are calculated in accordance with subclause (1)(a), the same earnings cannot be used as earnings as an employee for the purposes of any other calculation of an amount of weekly earnings.
 
 (3) Claimants to whom [clause 39](#DLM104860) applies, and to whom [clauses 33](#DLM104832) and [34](#DLM104833) apply because they have earnings as an employee at the time their incapacity commences, may—
 
 - (a) have their weekly earnings calculated under clause 39 with the inclusion of their earnings as an employee; or
-- (b) have their weekly earnings calculated under clause 39 excluding their earnings as an employee, but may also have their employee earnings calculated under clauses 33 and 34 and aggregated under subclause (5).
+- (b) have their weekly earnings calculated under clause 39 excluding their earnings as an employee, but may also have their employee earnings calculated under [clauses 33](#DLM104832) and [34](#DLM104833) and aggregated under subclause (5).
 
 (4) If a claimant's weekly earnings are calculated in accordance with subclause (3)(a), the same earnings cannot be used as earnings as an employee for the purposes of any other calculation of an amount of weekly earnings.
 
@@ -10054,8 +10063,8 @@ the Corporation may recover the difference, either as a debt due to it or by ded
   - (ii) 125% of the rate for a single person under the age of 18 years of invalid's benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
   - (iii) the higher of the amounts calculated under subparagraphs (i) and (ii) as at 1 July in the preceding year.
 - (b) for a person 18 years of age or over, the amount as at 1 July each year which is the greater of—
-  - (i) the minimum weekly wage under the Minimum Wage Act 1983 for a person aged 18 years or older to whom section 4(1)(c) of that Act does not apply; or
-  - (ii) 125% of the rate for a single person over the age of 18 years of invalid's benefit under the Social Security Act 1964; or
+  - (i) the minimum weekly wage under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) for a person aged 18 years or older to whom section 4(1)(c) of that Act does not apply; or
+  - (ii) 125% of the rate for a single person over the age of 18 years of invalid's benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
   - (iii) the higher of the amounts calculated under subparagraphs (i) and (ii) as at 1 July in the preceding year.
 
 (4) *\[Repealed\]*
@@ -10082,9 +10091,9 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - Schedule 1 clause 42(3)(a)(i): substituted, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Schedule 1 clause 42(3)(b): amended, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Schedule 1 clause 42(3)(b)(i): substituted, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
-- Schedule 1 clause 42(4): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Schedule 1 clause 42(5): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Schedule 1 clause 42(6): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Schedule 1 clause 42(4): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Schedule 1 clause 42(5): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Schedule 1 clause 42(6): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 
 </details>
 
@@ -10156,7 +10165,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 44(4): substituted, on 1 July 2005, by [section 60(4)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Schedule 1 clause 44(6): added, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Schedule 1 clause 44(6): added, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -10394,13 +10403,13 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - (a) within 1 month before the date on which the election would take effect; or
 - (b) within 1 month after the claimant has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or a District Court, whichever is applicable in the claimant's case.
 
-(2) The Corporation may allow a claimant to exercise or revoke an election under [clause 52(5)](#DLM105404) or (8) after the period specified in subclause (1) has ended, but only if the Corporation is satisfied that the claimant's circumstances have changed significantly since the end of the period.
+(2) The Corporation may allow a claimant to exercise or revoke an election under [clause 52(5) or (8)](#DLM105404) after the period specified in subclause (1) has ended, but only if the Corporation is satisfied that the claimant's circumstances have changed significantly since the end of the period.
 
 1998 No 114 Schedule 1 cl 26
 
 <a id="DLM2508268"></a>
 
-## Part Lump sum compensation for permanent impairment
+## Part 3 Lump sum compensation for permanent impairment
 
 <a id="DLM105410"></a>
 
@@ -10609,7 +10618,8 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 57(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Schedule 1 clause 57(1)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Schedule 1 clause 57(1)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Schedule 1 clause 57(3)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -10697,7 +10707,7 @@ If a claimant dies after the completion of the assessment of the degree of perma
 
 <a id="DLM2508269"></a>
 
-## Part Entitlements arising from fatal injuries
+## Part 4 Entitlements arising from fatal injuries
 
 <a id="DLM105426"></a>
 
@@ -10731,7 +10741,7 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 - (a) to a surviving spouse or partner of the claimant, $4,702.79 but, if there is more than 1 surviving spouse or partner, the Corporation must divide that amount equally between them:
 - (b) to each child of the claimant who has not yet turned 18 years, $2,351.40:
-- (c) to any other dependant of the claimant, $2,351.40:
+- (c) to any other dependant of the claimant, $2,351.40.
 
 (2) Adjustments to the amounts specified in subclause (1) must be made in the manner provided in [section 116](#DLM101480).
 
@@ -10775,13 +10785,14 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 - Schedule 1 clause 66 heading: amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Schedule 1 clause 66(1): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 66(4): amended, on 26 April 2005, by [section 8(3)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Schedule 1 clause 66(4)(a): substituted, on 26 April 2005, by [section 7](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335972) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Schedule 1 clause 66(4)(b): repealed, on 26 April 2005, by [section 7](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335972) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 66(4): amended, on 26 April 2005, by [section 8(3)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 66(5): amended, on 26 April 2005, by [section 8(3)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 66(5)(b): amended, on 26 April 2005, by [section 8(3)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 66(5): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 66(5)(b): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Schedule 1 clause 66(5)(c): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
-- Schedule 1 clause 66(5)(c): amended, on 26 April 2005, by [section 8(3)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 66(5)(c): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 66(5)(d): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Schedule 1 clause 66(5)(d): amended, on 26 April 2005, by [section 8(3)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 
 </details>
@@ -10794,7 +10805,7 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 (2) The Corporation must, if requested by the spouse or partner, provide the spouse or partner with actuarial calculations of any options specified by the spouse or partner for aggregating the spouse's entitlement under [clause 66](#DLM105430).
 
-(3) The spouse or partner must not specify an option under subclause (2) involving 2 or more payments unless the payments are to be made at 6-monthly intervals
+(3) The spouse or partner must not specify an option under subclause (2) involving 2 or more payments unless the payments are to be made at 6-monthly intervals.
 
 (4) A spouse or partner converts his or her entitlement to weekly compensation under [clause 66](#DLM105430) to aggregated payments by giving the Corporation notice in writing of the option the spouse or partner has chosen.
 
@@ -10802,7 +10813,7 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 67: amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 67 heading: amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Schedule 1 clause 67(1): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Schedule 1 clause 67(2): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Schedule 1 clause 67(3): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
@@ -10842,12 +10853,12 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 68 heading: amended, on 26 April 2005, by [section 8(3)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule clause 68(1): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule clause 68(2): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule clause 68(3): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule clause 68(4): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule clause 68(5): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule clause 68(6): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 68(1): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 68(2): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 68(3): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 68(4): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 68(5): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 68(6): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 
 </details>
 
@@ -10855,13 +10866,13 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 #### 69 Election for purposes of clause 68
 
-(1) A surviving spouse or partner must make an election under [clause 68(2)](#DLM105440) or (5) within the period that is the latest of the following:
+(1) A surviving spouse or partner must make an election under [clause 68(2) or (5)](#DLM105440) within the period that is the latest of the following:
 
 - (a) within 1 month before the date on which the election would take effect; or
 - (b) within 1 month after the surviving spouse or partner has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or a District Court, whichever is applicable in the surviving spouse's or partner's case; or
 - (c) before 1 month before the surviving spouse or partner reaches New Zealand superannuation qualification age.
 
-(2) The Corporation may allow a surviving spouse or partner to exercise or revoke an election under [clause 68(2)](#DLM105440) or (5) after the period specified in subclause (1) has ended, but only if the Corporation is satisfied that the surviving spouse's or partner's circumstances have changed significantly since the end of the period.
+(2) The Corporation may allow a surviving spouse or partner to exercise or revoke an election under [clause 68(2) or (5)](#DLM105440) after the period specified in subclause (1) has ended, but only if the Corporation is satisfied that the surviving spouse's or partner's circumstances have changed significantly since the end of the period.
 
 1998 No 114 Schedule 1 cl 69
 
@@ -10965,7 +10976,7 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 - (b) within 1 month after the other dependant has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or a District Court, whichever is applicable in the other dependant's case; or
 - (c) before 1 month before the other dependant reaches New Zealand superannuation qualification age.
 
-(2) The Corporation may allow any other dependant to exercise or revoke an election under [clause 72(5)](#DLM105448) or (8) after the period specified in subclause (1) has ended, but only if the Corporation is satisfied that the other dependant's circumstances have changed significantly since the end of the period.
+(2) The Corporation may allow any other dependant to exercise or revoke an election under [clause 72(5) or (8)](#DLM105448) after the period specified in subclause (1) has ended, but only if the Corporation is satisfied that the other dependant's circumstances have changed significantly since the end of the period.
 
 1998 No 114 Schedule 1 cl 73
 
@@ -11016,9 +11027,9 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 (2) The amount of any weekly entitlement to payment for child care per child is as follows:
 
-- (a) if the number of children of a deceased claimant entitled to payment for child care is 1, $100.00; and
-- (b) if the number of children of a deceased claimant entitled to payment for child care is 2, $60.00; and
-- (c) if the number of children of a deceased claimant entitled to payment for child care is 3 or more, $140.00 divided by the number of children of the claimant for whom payment is being made.
+- (a) if the number of children of a deceased claimant entitled to payment for child care is 1, $100; and
+- (b) if the number of children of a deceased claimant entitled to payment for child care is 2, $60; and
+- (c) if the number of children of a deceased claimant entitled to payment for child care is 3 or more, $140 divided by the number of children of the claimant for whom payment is being made.
 
 (3) The Corporation is not liable for any administration costs incurred by or on behalf of the child in purchasing child care.
 
@@ -11063,251 +11074,47 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 [ss 30(3)](#DLM100926), [60](#DLM100989)
 
-<a id="DLM105459"></a>
-
-#### 1
-
-Pneumoconioses caused by sclerogenetic mineral dust (silicosis, anthraco-silicosis, asbestosis) and silico-tuberculosis, provided that silicosis is an essential factor in causing the resultant incapacity or death.
-
-<a id="DLM105460"></a>
-
-#### 2
-
-Lung cancer or mesothelioma diagnosed as caused by asbestos.
-
-<a id="DLM105461"></a>
-
-#### 3
-
-Diseases of a type generally accepted by the medical profession as caused by beryllium or its toxic compounds.
-
-<a id="DLM105462"></a>
-
-#### 4
-
-Diseases of a type generally accepted by the medical profession as caused by phosphorus or its toxic compounds.
-
-<a id="DLM105463"></a>
-
-#### 5
-
-Diseases of a type generally accepted by the medical profession as caused by chrome or its toxic compounds.
-
-<a id="DLM105464"></a>
-
-#### 6
-
-Diseases of a type generally accepted by the medical profession as caused by manganese or its toxic compounds.
-
-<a id="DLM105465"></a>
-
-#### 7
-
-Diseases of a type generally accepted by the medical profession as caused by arsenic or its toxic compounds.
-
-<a id="DLM105466"></a>
-
-#### 8
-
-Diseases of a type generally accepted by the medical profession as caused by mercury or its toxic compounds.
-
-<a id="DLM105467"></a>
-
-#### 9
-
-Diseases of a type generally accepted by the medical profession as caused by lead or its toxic compounds.
-
-<a id="DLM105468"></a>
-
-#### 10
-
-Diseases of a type generally accepted by the medical profession as caused by carbon bisulfide.
-
-<a id="DLM105469"></a>
-
-#### 11
-
-Diseases of a type generally accepted by the medical profession as caused by the toxic halogen derivatives of hydrocarbons of the aliphatic series.
-
-<a id="DLM105470"></a>
-
-#### 12
-
-Diseases of a type generally accepted by the medical profession as caused by benzene or its toxic homologues.
-
-<a id="DLM105471"></a>
-
-#### 13
-
-Diseases of a type generally accepted by the medical profession as caused by nitro- and amido-toxic derivatives of benzene or its homologues.
-
-<a id="DLM105472"></a>
-
-#### 14
-
-Diseases of a type generally accepted by the medical profession as caused by ionising radiations.
-
-<a id="DLM105473"></a>
-
-#### 15
-
-Primary epitheliomatous cancer of the skin diagnosed as caused by tar, pitch, bitumen, mineral oil, anthracene, or the compounds, products, or residues of these substances.
-
-<a id="DLM105474"></a>
-
-#### 16
-
-Anthrax infection.
-
-<a id="DLM105475"></a>
-
-#### 17
-
-Leptospirosis diagnosed as caused by working with animals or their carcasses.
-
-<a id="DLM1122101"></a>
-
-#### 18
-
-Brucellosis diagnosed as caused by working with animals or their carcasses.
-
-<a id="DLM1122102"></a>
-
-#### 19
-
-Orf diagnosed as caused by working with animals or their carcasses.
-
-<a id="DLM1122103"></a>
-
-#### 20
-
-Streptococcus suis diagnosed as caused by working with animals or their carcasses.
-
-<a id="DLM1122104"></a>
-
-#### 21
-
-Angiosarcoma of the liver diagnosed as caused by vinyl chloride monomer.
-
-<a id="DLM1122105"></a>
-
-#### 22
-
-Byssinosis diagnosed as caused by working with cotton, flax, hemp, or sisal dust.
-
-<a id="DLM1122106"></a>
-
-#### 23
-
-Pneumoconiosis diagnosed as caused by tin, iron oxide, barium, or cobalt.
-
-<a id="DLM1122107"></a>
-
-#### 24
-
-Diseases of a type generally accepted by the medical profession as caused by tungsten.
-
-<a id="DLM1122108"></a>
-
-#### 25
-
-Hand-arm vibration syndrome diagnosed as caused by hand and/or arm vibration.
-
-<a id="DLM1122109"></a>
-
-#### 26
-
-Sino-nasal carcinoma diagnosed as caused by working with wood dust.
-
-<a id="DLM1122110"></a>
-
-#### 27
-
-Diseases of a type generally accepted by the medical profession as caused by ethylene oxide.
-
-<a id="DLM1122111"></a>
-
-#### 28
-
-Extrinsic allergic alveolitis diagnosed as caused by work involving the inhalation of organic dusts.
-
-<a id="DLM1122112"></a>
-
-#### 29
-
-Naso-pharyngeal carcinoma diagnosed as caused by formaldehyde.
-
-<a id="DLM1122113"></a>
-
-#### 30
-
-Laryngeal carcinoma diagnosed as caused by sulphuric acid mists or organic solvents.
-
-<a id="DLM1122114"></a>
-
-#### 31
-
-Lung cancer diagnosed as caused by bis (chloromethyl) ether (and chloromethyl methyl ether), cadmium, coke oven emissions, nickel, radon, silica, or soot.
-
-<a id="DLM1122115"></a>
-
-#### 32
-
-Primary epitheliomatous cancer of the skin diagnosed as caused by shale oil.
-
-<a id="DLM1122116"></a>
-
-#### 33
-
-Bladder carcinoma diagnosed as caused by 2-naphthylamine, benzidine, 4-aminobiphenyl, N, N-Bis (2-chloroethyl)-2-naphthylamine, other aromatic amines, or poly-cyclic aromatic hydrocarbons.
-
-<a id="DLM1122117"></a>
-
-#### 34
-
-Hodgkin’s lymphoma diagnosed as caused by wood dust.
-
-<a id="DLM1122118"></a>
-
-#### 35
-
-Chronic solvent-induced encephalopathy diagnosed as caused by organic solvents, particularly styrene, toluene, xylene, trichloroethylene, methylene chloride, or white spirit.
-
-<a id="DLM1122119"></a>
-
-#### 36
-
-Peripheral neuropathy diagnosed as caused by organic solvents such as n-hexane, carbon disulphide, or trichloroethylene; pesticides such as organophosphates; acrylamide.
-
-<a id="DLM1122120"></a>
-
-#### 37
-
-Occupational asthma diagnosed as caused by recognised sensitising agents inherent in the work process such as, but not limited to, isocyanates, certain wood dusts, flour dusts, animal proteins, enzymes, and latex.
-
-<a id="DLM1122121"></a>
-
-#### 38
-
-Chronic obstructive pulmonary disease diagnosed as caused by coal, silica, cotton dust, or grain dust.
-
-<a id="DLM1122122"></a>
-
-#### 39
-
-Chronic renal failure diagnosed as caused by metals such as cadmium or copper, including via welding fumes.
-
-<a id="DLM1122123"></a>
-
-#### 40
-
-Occupational allergic contact dermatitis diagnosed as caused by recognised sensitising agents inherent in the work process such as, but not limited to, nickel and other metals, rubber additives, resins, petroleum distillates, solvents, soaps, detergents, and plant allergens.
-
-<a id="DLM1122124"></a>
-
-#### 41
-
-Vitiligo diagnosed as caused by para-tertiary-butylphenol, para-tertiary-butylcatechol, para-amylphenol, hydroquinone, or the monobenzyl or monobutyl ether of hydroquinone.
+- (1) Pneumoconioses caused by sclerogenetic mineral dust (silicosis, anthraco-silicosis, asbestosis) and silico-tuberculosis, provided that silicosis is an essential factor in causing the resultant incapacity or death.
+- (2) Lung cancer or mesothelioma diagnosed as caused by asbestos.
+- (3) Diseases of a type generally accepted by the medical profession as caused by beryllium or its toxic compounds.
+- (4) Diseases of a type generally accepted by the medical profession as caused by phosphorus or its toxic compounds.
+- (5) Diseases of a type generally accepted by the medical profession as caused by chrome or its toxic compounds.
+- (6) Diseases of a type generally accepted by the medical profession as caused by manganese or its toxic compounds.
+- (7) Diseases of a type generally accepted by the medical profession as caused by arsenic or its toxic compounds.
+- (8) Diseases of a type generally accepted by the medical profession as caused by mercury or its toxic compounds.
+- (9) Diseases of a type generally accepted by the medical profession as caused by lead or its toxic compounds.
+- (10) Diseases of a type generally accepted by the medical profession as caused by carbon bisulfide.
+- (11) Diseases of a type generally accepted by the medical profession as caused by the toxic halogen derivatives of hydrocarbons of the aliphatic series.
+- (12) Diseases of a type generally accepted by the medical profession as caused by benzene or its toxic homologues.
+- (13) Diseases of a type generally accepted by the medical profession as caused by nitro- and amido-toxic derivatives of benzene or its homologues.
+- (14) Diseases of a type generally accepted by the medical profession as caused by ionising radiations.
+- (15) Primary epitheliomatous cancer of the skin diagnosed as caused by tar, pitch, bitumen, mineral oil, anthracene, or the compounds, products, or residues of these substances.
+- (16) Anthrax infection.
+- (17) Leptospirosis diagnosed as caused by working with animals or their carcasses.
+- (18) Brucellosis diagnosed as caused by working with animals or their carcasses.
+- (19) Orf diagnosed as caused by working with animals or their carcasses.
+- (20) Streptococcus suis diagnosed as caused by working with animals or their carcasses.
+- (21) Angiosarcoma of the liver diagnosed as caused by vinyl chloride monomer.
+- (22) Byssinosis diagnosed as caused by working with cotton, flax, hemp, or sisal dust.
+- (23) Pneumoconiosis diagnosed as caused by tin, iron oxide, barium, or cobalt.
+- (24) Diseases of a type generally accepted by the medical profession as caused by tungsten.
+- (25) Hand-arm vibration syndrome diagnosed as caused by hand and/or arm vibration.
+- (26) Sino-nasal carcinoma diagnosed as caused by working with wood dust.
+- (27) Diseases of a type generally accepted by the medical profession as caused by ethylene oxide.
+- (28) Extrinsic allergic alveolitis diagnosed as caused by work involving the inhalation of organic dusts.
+- (29) Naso-pharyngeal carcinoma diagnosed as caused by formaldehyde.
+- (30) Laryngeal carcinoma diagnosed as caused by sulphuric acid mists or organic solvents.
+- (31) Lung cancer diagnosed as caused by bis (chloromethyl) ether (and chloromethyl methyl ether), cadmium, coke oven emissions, nickel, radon, silica, or soot.
+- (32) Primary epitheliomatous cancer of the skin diagnosed as caused by shale oil.
+- (33) Bladder carcinoma diagnosed as caused by 2-naphthylamine, benzidine, 4-aminobiphenyl, N, N-Bis (2-chloroethyl)-2-naphthylamine, other aromatic amines, or poly-cyclic aromatic hydrocarbons.
+- (34) Hodgkin’s lymphoma diagnosed as caused by wood dust.
+- (35) Chronic solvent-induced encephalopathy diagnosed as caused by organic solvents, particularly styrene, toluene, xylene, trichloroethylene, methylene chloride, or white spirit.
+- (36) Peripheral neuropathy diagnosed as caused by organic solvents such as n-hexane, carbon disulphide, or trichloroethylene; pesticides such as organophosphates; acrylamide.
+- (37) Occupational asthma diagnosed as caused by recognised sensitising agents inherent in the work process such as, but not limited to, isocyanates, certain wood dusts, flour dusts, animal proteins, enzymes, and latex.
+- (38) Chronic obstructive pulmonary disease diagnosed as caused by coal, silica, cotton dust, or grain dust.
+- (39) Chronic renal failure diagnosed as caused by metals such as cadmium or copper, including via welding fumes.
+- (40) Occupational allergic contact dermatitis diagnosed as caused by recognised sensitising agents inherent in the work process such as, but not limited to, nickel and other metals, rubber additives, resins, petroleum distillates, solvents, soaps, detergents, and plant allergens.
+- (41) Vitiligo diagnosed as caused by para-tertiary-butylphenol, para-tertiary-butylcatechol, para-amylphenol, hydroquinone, or the monobenzyl or monobutyl ether of hydroquinone.
 
 <details><summary>Amendment history</summary>
 
@@ -11403,13 +11210,12 @@ and every employer, PAYE intermediary, and employee must comply with the require
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 1: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 4 clause 1: amended, on 26 March 2003, by [section 169(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Schedule 4 clause 1(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 4 clause 1(c): amended (with effect on 1 April 2008), on 6 October 2009, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 4 clause 1(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 4 clause 1(db): inserted, on 26 March 2003, by [section 169(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Schedule 4 clause 1(db): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 1: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 1: amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 1(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 1(c): amended, on 6 October 2009 (with effect on 1 April 2008, effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 1(db): inserted, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 1(db): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -11421,7 +11227,7 @@ Any deduction made must not be treated as part of or included in any amount of t
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 2: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 2: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -11433,7 +11239,7 @@ If the earnings of any employee include a benefit to which [section RD 6](../200
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 3: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 3: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -11444,15 +11250,16 @@ If the earnings of any employee include a benefit to which [section RD 6](../200
 If an employer or a PAYE intermediary makes a deduction under [section 221(1)](#DLM102837) and fails to deal with the deduction or any part of it in the manner required by this Act, the deduction, to the extent to which the employer or the PAYE intermediary has not made payment of the deduction to the Corporation or an agent of the Corporation, in the application of the assets of the employer or the PAYE intermediary, ranks—
 
 - (a) equally with any amount of tax not paid by the employer or the PAYE intermediary, as provided for in [section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994; or
-- (b) if there are no such unpaid amounts of tax, in accordance with section 167(2) of the Tax Administration Act 1994, as if the deduction were an amount of tax withheld and not paid by the employer or the PAYE intermediary.
+- (b) if there are no such unpaid amounts of tax, in accordance with [section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994, as if the deduction were an amount of tax withheld and not paid by the employer or the PAYE intermediary.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 4: amended, on 26 March 2003, by [section 169(3)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Schedule 4 clause 4(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 4 clause 4(a): amended, on 26 March 2003, by [section 169(3)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Schedule 4 clause 4(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 4 clause 4(b): amended, on 26 March 2003, by [section 169(3)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 4: amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(3)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 4: amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(3)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 4(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 4(a): amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(3)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 4(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 4(b): amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(3)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
 
@@ -11464,8 +11271,8 @@ In relation to an employee who is a private domestic worker, neither the employe
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 5: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 4 clause 5: amended, on 26 March 2003, by [section 169(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 5: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 5: amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
 
@@ -11473,11 +11280,11 @@ In relation to an employee who is a private domestic worker, neither the employe
 
 #### 6
 
-For the purpose of [section 221(1)](#DLM102837), the employer of a shareholder-employee is deemed to make payment to the shareholder-employee of the earnings as an employee for a tax year on the date that the employer finally determines the amount of the earnings as an employee of the shareholder employee tax year.
+For the purpose of [section 221(1)](#DLM102837), the employer of a shareholder-employee is deemed to make payment to the shareholder-employee of the earnings as an employee for a tax year on the date that the employer finally determines the amount of the earnings as an employee of the shareholder employee for that tax year.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 6: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Schedule 4 clause 6: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -11492,9 +11299,8 @@ An employer who makes a payment to a shareholder-employee must,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 7(a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Schedule 4 clause 7(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 4 clause 7(b): amended, on 26 March 2003, by [section 169(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 7(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Schedule 4 clause 7(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -11506,10 +11312,10 @@ Neither an employer of any person referred to in [section LC 3](../2007/97-incom
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 8: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 4 clause 8: amended, on 26 March 2003, by [section 169(6)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Schedule 4 clause 8: amended, on 26 March 2003, by [section 169(6)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Schedule 4 clause 8: amended, on 26 March 2003, by [section 169(6)(c)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 8: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 8: amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(6)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 8: amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(6)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 8: amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(6)(c)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
 
@@ -11521,7 +11327,7 @@ Despite [clause 1](#DLM105480), [sections LA 3](../2007/97-income-tax-act-2007.m
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 9: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 9: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -11575,7 +11381,7 @@ No person is chargeable with a penalty under this schedule in respect of any ded
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 14: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 14: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -11598,8 +11404,8 @@ Except as provided in [clause 19](#DLM106125), every person who has earnings as 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 16: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Schedule 4 clause 16(a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Schedule 4 clause 16: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Schedule 4 clause 16(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -11607,11 +11413,11 @@ Except as provided in [clause 19](#DLM106125), every person who has earnings as 
 
 #### 17
 
-The amount of any levy payable under this Act and [clause 16](#DLM106117) must have credited towards it the sum of the deductions (excluding any penalty charged or imposed under clause 10 of Schedule 5 of the Accident Insurance Act 1998) made by an employer of the employee or by a PAYE intermediary under [section 221](#DLM102837) of this Act on account of that levy.
+The amount of any levy payable under this Act and [clause 16](#DLM106117) must have credited towards it the sum of the deductions (excluding any penalty charged or imposed under clause 10 of Schedule 5 of the Accident Insurance Act 1998) made by an employer of the employee or by a PAYE intermediary under [section 221](#DLM102837) on account of that levy.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 17: amended, on 26 March 2003, by [section 169(8)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 17: amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(8)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
 
@@ -11623,8 +11429,8 @@ If the sum of the levy deductions from a person's earnings as an employee on acc
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 18: amendedon 26 March 2003, by [section 169(9)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Schedule 4 clause 18: amended, on 26 March 2003, by [section 169(9)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 18: amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(9)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 18: amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(9)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
 
@@ -11639,7 +11445,7 @@ If a person with earnings as an employee is not required to furnish a return of 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 19(a): amended, on 26 March 2003, by [section 169(10)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Schedule 4 clause 19(a): amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(10)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
 
@@ -11657,7 +11463,7 @@ The Corporation may not refund or give credit for any amount under [clause 20](#
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 21: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Schedule 4 clause 21: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -11669,7 +11475,7 @@ For the purposes of this schedule, **combined tax and earner-related payment**, 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 22: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 22: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -11679,9 +11485,15 @@ For the purposes of this schedule, **combined tax and earner-related payment**, 
 
 [s 269](#DLM103161)
 
-<a id="DLM106144"></a>
+<a id="DLM2708929"></a>
 
-###### Members
+##### Members
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM106145"></a>
 
@@ -11755,15 +11567,15 @@ For the purposes of this schedule, **combined tax and earner-related payment**, 
 
 *\[Repealed\]*
 
-<a id="DLM106157"></a>
+<a id="DLM2708930"></a>
 
-###### Meetings of Board
+##### Meetings of Board
 
 *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Heading: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -11875,15 +11687,13 @@ For the purposes of this schedule, **combined tax and earner-related payment**, 
 
 *\[Repealed\]*
 
-<a id="DLM106176"></a>
+<a id="DLM2708931"></a>
 
-###### Documents
-
-*\[Repealed\]*
+##### Documents
 
 <details><summary>Amendment history</summary>
 
-- Heading: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -11899,9 +11709,9 @@ For the purposes of this schedule, **combined tax and earner-related payment**, 
 
 *\[Repealed\]*
 
-<a id="DLM106179"></a>
+<a id="DLM2708932"></a>
 
-###### Employment
+##### Employment
 
 <a id="DLM106180"></a>
 
@@ -12007,9 +11817,9 @@ The Corporation must ensure that all employees maintain proper standards of inte
 
 *\[Repealed\]*
 
-<a id="DLM106196"></a>
+<a id="DLM2708933"></a>
 
-###### Delegations
+##### Delegations
 
 <a id="DLM106197"></a>
 
@@ -12068,6 +11878,12 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 ###### Corporations (Investigation and Management) Act 1989 (1989 No 11)
 
 *Amendment(s) incorporated in the [Act(s)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144996).*
+
+<a id="DLM2708934"></a>
+
+###### Criminal Justice Act 1985 (1985 No 120)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)*.
 
 <a id="DLM106310"></a>
 
@@ -12153,6 +11969,12 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).*
 
+<a id="DLM2708935"></a>
+
+###### Holidays Act 1981 (1981 No 15)
+
+*Amendment(s) incorporated in the Act(s)*.
+
 <a id="DLM106340"></a>
 
 ###### Housing Restructuring Act 1992 (1992 No 76)
@@ -12183,17 +12005,35 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 
 *Amendment(s) incorporated in the [Act(s)](../1994/104-maritime-transport-act-1994.md#DLM336205).*
 
+<a id="DLM2708936"></a>
+
+###### Medical Practitioners Act 1995 (1995 No 95)
+
+*Amendment(s) incorporated in the Act(s)*.
+
 <a id="DLM106351"></a>
 
 ###### Minors' Contracts Act 1969 (1969 No 41)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).*
 
+<a id="DLM2708937"></a>
+
+###### Penal Institutions Act 1954 (1954 No 51)
+
+*Amendment(s) incorporated in the Act(s)*.
+
 <a id="DLM106354"></a>
 
 ###### Privacy Act 1993 (1993 No 28)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).*
+
+<a id="DLM2708938"></a>
+
+###### Public Bodies Contracts Act 1959 (1959 No 98)
+
+*Amendment(s) incorporated in the [Act(s)](../1959/98-public-bodies-contracts-act-1959.md#DLM324284)*.
 
 <a id="DLM106358"></a>
 
@@ -12206,6 +12046,12 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 ###### Social Security Act 1964 (1964 No 136)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).*
+
+<a id="DLM2708939"></a>
+
+###### Social Welfare (Transitional Provisions) Act 1990 (1990 No 26)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)*.
 
 <a id="DLM106369"></a>
 
@@ -12237,19 +12083,6 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 
 *Amendment(s) incorporated in the [Act(s)](../1967/35-trustee-companies-act-1967.md#DLM381446).*
 
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part 1 **Criminal Justice Act 1985**: repealed, on 30 June 2002, by [section 187](../2002/9-sentencing-act-2002.md#DLM137268) of the Sentencing Act 2002 (2002 No 9).
-- Schedule 6 Part 1 **Holidays Act 1981**: repealed, on 1 April 2004, by [section 91(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the Holidays Act 2003 (2003 No 129).
-- Schedule 6 Part 1 **Medical Practitioners Act 1995**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Schedule 6 Part 1 **Penal Institutions Act 1954**: repealed, on 1 June 2005, by [section 208(1)](../2004/50-corrections-act-2004.md#DLM297138) of the Corrections Act 2004 (2004 No 50).
-- Schedule 6 Part 1 **Public Bodies Contracts Act 1959**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 6 Part 1 **Social Security Act 1964**: item repealed, on 1 July 2005, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Schedule 6 Part 1 **Social Welfare (Transitional Provisions) Act 1990**: item repealed, on 12 October 2001, by [section 77](84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Schedule 6 Part 1 **Social Welfare (Transitional Provisions) Act 1990**: item amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-
-</details>
-
 <a id="DLM106374"></a>
 
 ### Part 2 Regulations amended
@@ -12258,13 +12091,13 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 
 ###### District Courts Rules 1992 (SR 1992/109)
 
-*Amendment(s) incorporated in the [regulation(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).*
+*Amendment(s) incorporated in the [rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).*
 
 <a id="DLM106376"></a>
 
 ###### Health Entitlement Cards Regulations 1993 (SR 1993/169)
 
-*Amendment(s) incorporated in the [regulation(s)](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM177247).*
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM177247).*
 
 <a id="DLM106377"></a>
 
@@ -12278,17 +12111,17 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 
 *Amendment(s) incorporated in the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM81877).*
 
+<a id="DLM2708940"></a>
+
+###### Income Tax Act 1994 (1994 No 164)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md)*.
+
 <a id="DLM106381"></a>
 
 ###### Tax Administration Act 1994 (1994 No 166)
 
 *Amendment(s) incorporated in the [Act(s)](../1994/166-tax-administration-act-1994.md#DLM348353).*
-
-<details><summary>Amendment history</summary>
-
-- Schedule 7 **Income Tax Act 1994**: repealed, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-
-</details>
 
 <a id="DLM106392"></a>
 
@@ -12344,19 +12177,287 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 
 ###### Accident Rehabilitation and Compensation Insurance (Experience Rating) Regulations 1993 (SR 1993/310)
 
+**Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003**
+
+2003-06-27
+
+see section 2
+
+<a id="DLM2728500"></a>
+
+#### 1 Title
+
+(1) This Act is the [Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198324).
+
+(2) In this Act, the Injury Prevention, Rehabilitation, and Compensation Act 2001 is called “the principal Act”.
+
+## Part 1 Preliminary provisions
+
+<a id="DLM2728503"></a>
+
+#### 2 Commencement
+
+(1) Section 4 comes into force on the commencement of the District Courts Amendment Act 2002.
+
+(2) Section 12 comes into force on the day after the date on which this Act receives the Royal assent.
+
+(3) The rest of this Act comes into force on 1 July 2003.
+
+## Part 2 Amendments to Injury Prevention, Rehabilitation, and Compensation Act 2001
+
+<a id="DLM2728507"></a>
+
+#### 4 New section 162 substituted
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) In applying Part 6 of the Accident Insurance Act 1998 to applications for review made, and appeals filed, before 1 April 2002 (as provided in section 391(3) of the principal Act), section 162 of the principal Act (as substituted by subsection (1) of this section) applies with all necessary modifications instead of section 165 of the Accident Insurance Act 1998.
+
+(3), (4) *Amendment(s) incorporated in the Act(s).*
+
+**Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005**
+
+2005-05-10
+
+see section 2
+
+<a id="DLM2728516"></a>
+
+#### 1 Title
+
+(1) This Act is the [Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005](#DLM99493).
+
+(2) In this Act, the Injury Prevention, Rehabilitation, and Compensation Act 2001 is called “the principal Act”.
+
+<a id="DLM2728519"></a>
+
+#### 2 Commencement
+
+(1) Sections 3(3), (4), and (6), 4, 5, 6, 7, 9 to 20, 24 to 33, 35, 36 to 43, 46 to 49, 52(2), 55, 56(1), 59, 60(1) to (5) and (7), Schedule 1, and Part 2 of Schedule 2 come into force on 1 July 2005.
+
+(2) Sections 3(2), (5), and (7), 52(1), and 53 come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions and different purposes, including different dates for different repeals set out in section 3(2)(a) to (t).
+
+(3) Sections 44 and 56(2) come into force on 1 April 2006.
+
+(4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 1 Substantive amendments to principal Act
+
+<a id="DLM2728549"></a>
+
+#### 20 New section 68 substituted
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) To avoid doubt, the discretion under section 68(3) (as substituted by subsection (1)) applies only to the provision of entitlements for periods starting on or after the date on which this section comes into force.
+
+<a id="DLM2728555"></a>
+
+#### 36 Effect of agreement
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (3) applies to persons who,—
+
+- (a) before the commencement of this section, suffered personal injury in a particular cover period for which there was an agreement under section 209 of the principal Act and then, in a different cover period, suffered incapacity or subsequent incapacity arising from that personal injury; and
+- (b) immediately before the commencement of this section, were receiving weekly compensation for that incapacity or subsequent incapacity.
+
+(3) Persons to whom this section applies are entitled to continue receiving weekly compensation as if subsection (1) had not been enacted.
+
+<a id="DLM2728561"></a>
+
+#### 52 Regulations relating to definitions
+
+(1) Section 322(1) of the principal Act is amended by repealing paragraphs (e) and (f), and substituting the following paragraphs:
+
+> - (e) defining a type or types of registered health professional for the purposes of this Act:
+> - (f) defining a type or types of treatment provider for the purposes of this Act:
+> - (fa) defining a health occupational group or part of a health occupational group for the purposes of this Act:
+
+.
+
+(2) *Amendment(s) incorporated in the Act(s).*
+
+(3) At any time before the commencement of subsection (1), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations for 1 or more of the following purposes:
+
+- (a) defining a type or types of registered health professional for the purposes of the principal Act:
+- (b) defining a type or types of treatment provider for the purposes of the principal Act:
+- (c) defining a health occupational group or part of a health occupational group for the purposes of the principal Act.
+
+(4) The Minister may not make any recommendation under subsection (3) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
+
+(5) Any consultation undertaken by or on behalf of the Minister before the commencement of this subsection about the making of regulations for any purpose referred to in subsection (3) is to be treated as consultation for the purpose of subsection (4).
+
+(6) On the commencement of subsection (1), any regulations then in force under subsection (3) continue to have effect as if they were made under section 322(1) of the principal Act.
+
+<a id="DLM2728574"></a>
+
+#### 60 Further amendments to principal Act
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) The amendments set out in Schedule 1 that relate to clauses 38, 38A, 39, 40(2), and 41 of Schedule 1 of the principal Act apply only to claims for weekly compensation that are made on or after the date of commencement of subsection (1).
+
+(3)–(7) *Amendment(s) incorporated in the Act(s).*
+
+**Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007**
+
+2007-03-05
+
+see section 2
+
+<a id="DLM2728591"></a>
+
+#### 1 Title
+
+This Act is the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007.
+
+<a id="DLM2728592"></a>
+
+#### 2 Commencement
+
+This Act comes into force on 1 April 2007.
+
+## Part 2 Transitional provisions
+
+<a id="DLM2728593"></a>
+
+#### 14 Transfer of assets and liabilities to Work Account
+
+All assets and liabilities of the Employers' Account and the Self-Employed Work Account (as they were immediately before the commencement of this Act) are, on the commencement of this Act, transferred to the Work Account.
+
+<a id="DLM2728594"></a>
+
+#### 15 Sections 330 and 331 do not apply to making of regulations for Work Account for 2007–08 tax year
+
+Sections 330 and 331 do not apply to the making of regulations in relation to the Work Account for the 2007–08 tax year.
+
+<a id="DLM2728595"></a>
+
+#### 16 Payment of levies payable before 1 April 2007
+
+Amounts of levy that were, or become, payable to the Employers' Account and the Self-Employed Work Account (as they were immediately before the commencement of this Act) in respect of any period before 1 April 2007—
+
+- (a) continue to be due and payable; and
+- (b) must be paid into the Work Account.
+
+**Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008**
+
+2008-06-27
+
+see section 2
+
+<a id="DLM2728598"></a>
+
+#### 1 Title
+
+This Act is the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008.
+
+<a id="DLM2728599"></a>
+
+#### 2 Commencement
+
+(1) Section 4(4) comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+(2) Section 33(1) and the Schedule of this Act, in so far as they relate to the amendments to clause 42(3) of Schedule 1 of the principal Act, come into force on 1 July 2008.
+
+(3) The following provisions of this Act come into force on 1 October 2008:
+
+- (a) sections 5(1), 6 to 9, 11, 12, and 14 to 17:
+- (b) section 33(1) and the Schedule, in so far as they relate to the amendments to clause 25 of Schedule 1 of the principal Act.
+
+(4) The rest of this Act comes into force on 1 August 2008.
+
+## Part 1 Amendments to principal Act
+
+<a id="DLM2729512"></a>
+
+#### 10 Personal injury caused by work-related gradual process, disease, or infection
+
+(1)–(6) *Amendment(s) incorporated in the Act(s).*
+
+(7) The amendments made by this section do not apply in respect of claims that have been—
+
+- (a) lodged before the commencement of this section; or
+- (b) decided before, and resubmitted on or after, the commencement of this section.
+
+(8) Claims referred to in subsection (7) must be determined in accordance with section 30 as it was immediately before the commencement of this section.
+
+<a id="DLM2729519"></a>
+
+#### 20 Disentitlement for wilfully self-inflicted personal injuries and suicide
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) To avoid doubt, any claimant who was, at any time before this section came into force, disentitled under section 119(1) remains disentitled.
+
+## Part 2 Further amendment to principal Act and regulations, and additional transitional provision
+
+<a id="DLM2729522"></a>
+
+#### 33 Schedule 1 amended
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) The amendments set out in the Schedule that relate to clauses 33 to 36 and clause 43 of Schedule 1 of the principal Act apply only in respect of claimants whose incapacity commenced on or after the commencement of this section.
+
+(3) The amendments set out in the Schedule that relate to clauses 42(1)(c) and (2), 47(4), 49, and 51 of Schedule 1 of the principal Act apply only in respect of—
+
+- (a) claimants who are entitled to the relevant weekly compensation on or after the commencement of this section; and
+- (b) weekly compensation payable for a period beginning on or after the commencement of this section.
+
+<a id="DLM2729533"></a>
+
+#### 35 Transitional provision for payment of levies and payment of penalties and interest due for unpaid levies
+
+The amendments in sections 21 to 23, 25, and 34 of this Act apply only in respect of an invoice or other appropriate document that is given to a person by the Corporation or an agent of the Corporation on or after 1 August 2008 in respect of any levy payable under the principal Act.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Act as at 6 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 1 January 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Customs and Excise Amendment Act 2009 (2009 No 61): [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md)
 
 Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
@@ -12373,3 +12474,39 @@ Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-20
 KiwiSaver Act 2006 (2006 No 40): [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482)
 
 Education Amendment Act 2006 (2006 No 19): [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
+
+[Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347049) (2005 No 45)
+
+New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
+
+Crimes Amendment Act 2005 (2005 No 41): section 10
+
+[Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335959) (2005 No 12)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
+
+Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+Holidays Act 2003 (2003 No 129): [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502)
+
+[Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2003](../2003/80-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2003.md#DLM217609) (2003 No 80)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
+
+State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
+
+[Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198324) (2003 No 29)
+
+Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5): [sections 165–169](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187131)
+
+Sentencing Act 2002 (2002 No 9): [sections 186](../2002/9-sentencing-act-2002.md#DLM137267), [187](../2002/9-sentencing-act-2002.md#DLM137268)
+
+Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7): section 6
+
+New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84): section 77
+
+Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [section 397](#DLM104533)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
