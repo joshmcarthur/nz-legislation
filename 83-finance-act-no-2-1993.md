@@ -9,13 +9,25 @@ assent: "1993-08-10"
 
 # Finance Act (No 2) 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/83-finance-act-no-2-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/83-finance-act-no-2-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/83-finance-act-no-2-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/83/en/1996-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/83-finance-act-no-2-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/83-finance-act-no-2-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/83-finance-act-no-2-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/83/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2010
 
 **Assent:** 10 August 1993
 
 **Commencement:** see section 1(2)
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 Part 1 of this Act, and Schedule 1, are administered by the Customs Department. Part 2 of this Act, and Schedule 2, are administered by the Ministry of Commerce.
+
+<details><summary>Amendment history</summary>
+
+- Finance Act (No 2) 1993: repealed, on 1 January 2010, by [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
+
+</details>
 
 An Act to make provision with respect to public finances and other matters
 
@@ -197,3 +209,19 @@ Excise Duties
 ## Schedule 2 Amendments to Schedule 1 to Tariff Act 1988
 
 [s 7(1)](#DLM305960)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Finance Act (No 2) 1993. It incorporates all the amendments to the Act as at 1 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Tariff Amendment Act 2009 (2009 No 62): [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133)
