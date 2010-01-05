@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2010-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 5 January 2010
 
 **Assent:** 4 December 1964
 
@@ -6509,6 +6509,12 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 
 (7) In this section, **subsidy rate** means the first percentage figure set out in any particular clause of Part [2](#DLM366981) of Schedule 18.
 
+2011-02-23
+
+[Social Security (Rates of Benefits and Allowances) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md)
+
+Order deemed expired on close of 22 February 2011 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 61H was inserted, as from 16 December 1983, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/138-social-security-amendment-act-1983.md) Social Security Amendment Act 1983 (1983 No 138).
@@ -7324,6 +7330,10 @@ Provided that if the chief executive determines that the overseas benefit, pensi
 
 such overseas benefit, pension, or periodical allowance, or part of it, as the case may be, shall be treated as if it were in fact such compensation, war pension or allowance, or disability allowance.
 
+(1A) Subsection (1) does not apply to New Zealand superannuation payable overseas under [section 26](../2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001.
+
+(1B) Subsection (1) does not apply to a veteran's pension payable overseas under [section 74J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954.
+
 (2) Nothing in subsection [(1)](#DLM363550) of this section shall preclude the chief executive from deciding the date on which its determination under paragraph [(b)](#DLM363550) of, or the proviso to, the said subsection [(1)](#DLM363550) shall take effect, which date may be a date before, on, or after the date of such determination.
 
 (3) In any case where paragraph [(a)](#DLM363550) and paragraph [(b)](#DLM363550) of subsection (1) of this section apply and the proviso to subsection [(1)](#DLM363550) of this section does not apply, the chief executive may—
@@ -7367,6 +7377,8 @@ such overseas benefit, pension, or periodical allowance, or part of it, as the c
 - Subsection (1) proviso was amended by section [2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) Social Security Amendment Act 1987 (1987 No 106) by substituting “Director-General” for “Commission”.
 - Subsection (1) proviso paragraph (a) was substituted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
 - Subsection (1) proviso paragraph (a) was amended, as from 1 April 2002, by section [337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by substituting “the Injury Prevention, Rehabilitation, and Compensation Act 2001” for “the Accident Insurance Act 1998”. *See* Part [10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part [11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 70(1A): inserted, on 5 January 2010, by [section 9](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609418) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
+- Section 70(1B): inserted, on 5 January 2010, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md) of the War Pensions Amendment Act 2009 (2009 No 41).
 - Subsection (3) was inserted, as from 7 November 1996, by section 4(2) Social Security Amendment Act (No 6) 1996 (1996 No 157). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/316-social-security-alternative-arrangement-for-overseas-pensions-commencement.md) [Social Security (Alternative Arrangements for Overseas Pensions) Commencement Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/316-social-security-alternative-arrangement-for-overseas-pensions-commencement.md) (SR 1996/316).
 - Subsection (3)(a) and (b) was amended, as from 1 July 1998, by section [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19) by substituting “this Act” for “this Part of this Act”.
 - Subsection (3)(a) and (b) was amended, as from 12 October 2001, by section [77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) New Zealand Superannuation Act 2001 (2001 No 84) by inserting the words “or under the New Zealand Superannuation Act 2001” after the expression “Social Welfare (Transitional Provisions) Act 1990”.
@@ -13615,13 +13627,17 @@ Date of notification in *Gazette*: 26 February 2009.
 
 ### 1 General
 
-This is an eprint of the Social Security Act 1964. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Social Security Act 1964. It incorporates all the amendments to the Act as at 5 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+War Pensions Amendment Act 2009 (2009 No 41): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md)
+
+New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40): [section 9](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609418)
 
 [Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/145-social-security-long-term-residential-care-amendment-regulations-no-2-2009.md) (SR 2009/145)
 
