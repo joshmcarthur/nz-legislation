@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-01-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 January 2010
+**Version as at:** 6 January 2010
 
 **Assent:** 1 November 2007
 
@@ -12350,7 +12350,7 @@ amount , capital limitation , deduction , depreciation loss , general limitation
 
 **Deduction**
 
-(2) A company is allowed a deduction for a charitable or other public benefit gift that it makes to a society, institution, association, organisation, trust, or fund of any of the kinds described in [section LD 3(2)](#DLM1518022) (Meaning of charitable or other public benefit gift) or set out in [schedule 32](#DLM1523393) (Recipients of charitable or other public benefit gifts).
+(2) A company is allowed a deduction for a charitable or other public benefit gift that it makes to a donee organisation.
 
 **Amount of deduction**
 
@@ -12360,7 +12360,7 @@ amount , capital limitation , deduction , depreciation loss , general limitation
 
 (4) This section supplements the general permission. The general limitations still apply.
 
-amount , charitable or other public benefit gift , close company , company , deduction , general limitation , general permission , income year , net income , recognised exchange , share , supplement , tax year
+amount , charitable or other public benefit gift , deduction , donee organisation , general limitation , general permission , income year , net income , supplement , tax year
 
 2004 No 35 s [DB 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -12368,9 +12368,15 @@ amount , charitable or other public benefit gift , close company , company , ded
 
 - Section DB 41(1) heading: repealed, on 1 April 2008, pursuant to [section 340(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172420) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 41(1): repealed, on 1 April 2008, by [section 340(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172420) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 41(2): amended, on 6 January 2010, by [section 74(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178450) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 41(2): amended, on 1 April 2008, by [section 340(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172420) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 41(2): amended, on 1 April 2008, by [section 340(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172420) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 41(3): amended, on 1 April 2008, by [section 340(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172420) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 41 list of defined terms **close company**: repealed, on 6 January 2010, by [section 74(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178450) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 41 list of defined terms **company**: repealed, on 6 January 2010, by [section 74(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178450) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 41 list of defined terms **recognised exchange**: repealed, on 6 January 2010, by [section 74(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178450) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 41 list of defined terms **share**: repealed, on 6 January 2010, by [section 74(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178450) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 41 list of defined terms **donee organisation**: inserted, on 6 January 2010, by [section 74(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178450) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -17475,7 +17481,7 @@ company , co-operative company , deduction , general permission , general limita
 (1) A Maori authority is allowed a deduction for—
 
 - (a) a donation that it makes to a Maori association, as defined in the [Maori Community Development Act 1962](../1962/133-maori-welfare-act-1962.md#DLM341044), for the purposes of the Act:
-- (b) a charitable or other public benefit gift that it makes to a society, institution, association, organisation, trust, or fund to which [section LD 3(2)](#DLM1518022) (Meaning of charitable or other public benefit gift) or [schedule 32](#DLM1523393) (Recipients of charitable or other public benefit gifts) applies.
+- (b) a charitable or other public benefit gift that it makes to a donee organisation.
 
 **Amount of deduction**
 
@@ -17485,14 +17491,16 @@ company , co-operative company , deduction , general permission , general limita
 
 (3) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , charitable or other public benefit gift , deduction , general limitation , general permission , income year , Maori authority , net income , supplement , tax year
+amount , capital limitation , charitable or other public benefit gift , deduction , donee organisation , general limitation , general permission , income year , Maori authority , net income , supplement , tax year
 
 2004 No 35 s [DV 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section DV 12(1)(b): amended, on 6 January 2010, by [section 108(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178467) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 12(1)(b): amended, on 1 April 2008, by [section 348(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172439) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DV 12(2): amended, on 1 April 2008, by [section 348(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172439) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DV 12 list of defined terms **donee organisation**: inserted, on 6 January 2010, by [section 108(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178467) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -54920,7 +54928,21 @@ amount , civil union partner , de facto partner , income-tested benefit , net in
 
 <a id="DLM1518015"></a>
 
-### Subpart LD Tax credits for charitable or other public benefit gifts
+### Subpart LD Tax credits for gifts and donations
+
+<details><summary>Amendment history</summary>
+
+- Subpart LD heading: amended, on 6 January 2010, by [section 319](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400844) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Charitable and other public benefit gifts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 January 2010, by [section 320](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1518016"></a>
 
@@ -54968,18 +54990,27 @@ amount , charitable or other public benefit gift , refundable tax credit , tax a
 
 #### LD 2 Exclusions
 
-This subpart does not apply to any of the following persons:
+[Section LD 1](#DLM1518016) does not apply to—
 
 - (a) an absentee:
 - (b) a company:
 - (c) a public authority:
 - (d) a Maori authority:
 - (e) an unincorporated body:
-- (f) a trustee liable for income tax under subpart [HC](#DLM1517249), and [section HZ 2](#DLM1517681) (which relate to trusts and distributions from trusts).
+- (f) a trustee liable for income tax under subpart [HC](#DLM1517249), and [section HZ 2](#DLM1517681) (which relate to trusts and distributions from trusts):
+- (g) in relation to the credit, a person who has a tax credit for a payroll donation.
 
 absentee , company , income tax , Maori authority , public authority , trustee
 
 2004 No 35 s [KC 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section LD 2: amended, on 6 January 2010, by [section 322(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400847) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LD 2(f): amended, on 6 January 2010, by [section 322(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400847) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LD 2(g): added, on 6 January 2010, by [section 322(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400847) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1518022"></a>
 
@@ -55012,6 +55043,171 @@ charitable or other public benefit , charitable purpose , gift , New Zealand , p
 
 - Section LD 3(2)(bb): inserted, on 1 July 2008, by [section 31](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328064) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LD 3(2)(bc): inserted, on 1 July 2008, by [section 31](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328064) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
+
+### **Payroll donations**
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 6 January 2010, by [section 323](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400848) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2781407"></a>
+
+#### LD 4 Tax credits for payroll donations
+
+**Who this section applies to**
+
+(1) This section applies to a person who—
+
+- (a) is an employee whose employer—
+  - (i) files by electronic means an employer monthly schedule and a PAYE income payment form with particulars relating to the person's PAYE income payments for a pay period; and
+  - (ii) agrees to offer payroll giving to their employees; and
+- (b) chooses to make a payroll donation in the pay period from an amount derived as pay.
+
+**Amount of credit**
+
+(2) The person has a tax credit for the pay period equal to an amount calculated using the formula—
+
+|  |
+| --- |
+| total donations × 33 1/3%. |
+
+**Definition of item in formula**
+
+(3) In the formula, **total donations** is the total amount of all payroll donations made by the person in the pay period.
+
+**Maximum credit**
+
+(4) Despite subsection (2), the amount of the tax credit must not be more than the amount of tax for the person's pay for the period.
+
+**Non-refundable credits**
+
+(5) A credit under this section is a non-refundable tax credit to which [section LA 4(1)](#DLM1517899) (When total tax credit more than income tax liability) applies for the tax year in which the period falls.
+
+**No refunds for donations**
+
+(6) A person who has a tax credit under this section may not make an application under [section 41A](../1994/166-tax-administration-act-1994.md#DLM351302) of the Tax Administration Act 1994 for any refund relating to the amount of a payroll donation.
+
+**Meaning of pay for payroll donation purposes**
+
+(7) For the purposes of this section, and [sections LD 8(1)](#DLM2781418) and [24Q](../1994/166-tax-administration-act-1994.md#DLM2687906) of the Tax Administration Act 1994, **pay**, for a person,—
+
+- (a) means an amount referred to in [section RD 5(1)(a) or (b)(i)](#DLM1519947) (Salary or wages); and
+- (b) includes any similar amount earned by an employee in the normal course of their employment; and
+- (c) excludes a benefit or grant, a payment of fees, a payment of compensation for accident or loss of employment or services, an amount paid for attendant care, or any other similar benefit in money.
+
+amount , amount of tax , employee , employer , employer monthly schedule , employment , non-refundable tax credit , pay , pay period , PAYE income payment , PAYE income payment form , payroll donation , salary or wages , tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section LD 4: added, on 6 January 2010, by [section 323](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400848) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2781412"></a>
+
+#### LD 5 Calculating amount of tax credit and filing particulars
+
+**Employer's responsibility**
+
+(1) The employer of a person who makes a payroll donation in a pay period must calculate the amount of the person's tax credit for the pay period under [section LD 4](#DLM2781407), and include the amount in the particulars described in section LD 4(1)(a).
+
+**Credit extinguished**
+
+(2) The tax credit is extinguished if—
+
+- (a) the Commissioner does not receive an employer monthly schedule and PAYE income payment form for the relevant payroll donation:
+- (b) the relevant particulars filed are incorrect.
+
+**When matters corrected**
+
+(3) Despite subsection (2), the credit is restored to the person if the relevant matter is corrected and, for the purposes of this section, it is as if the error had never been made.
+
+amount , Commissioner , employer , employer monthly schedule , pay period , PAYE income payment form , payroll donation , tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section LD 5: added, on 6 January 2010, by [section 323](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400848) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2781414"></a>
+
+#### LD 6 When donation is paid to ineligible recipient
+
+**When this section applies**
+
+(1) This section applies for the purposes of [section LD 4](#DLM2781407) when the employer or PAYE intermediary transfers the person's payroll donation to an entity that is not a donee organisation.
+
+**Credit extinguished**
+
+(2) The tax credit is extinguished.
+
+**Consequences when credit extinguished**
+
+(3) The consequences that arise when a tax credit is extinguished under subsection (2) are—
+
+- (a) the amount of the credit is included in the person's tax credits for PAYE income payments under [section LB 1](#DLM1517915) (Tax credits for PAYE income payments) for the tax year in which the pay period falls:
+- (b) when the extinguishing of the credit results in a shortfall in an amount of tax for a PAYE income payment, [section RD 4](#DLM1519944) (Payment of amounts of tax to Commissioner) applies to the shortfall.
+
+amount , amount of tax , donee organisation , employer , pay period , PAYE income payment , payroll donation , tax credit , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section LD 6: added, on 6 January 2010, by [section 323](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400848) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2781416"></a>
+
+#### LD 7 When donation returned to person
+
+**When this section applies**
+
+(1) This section applies for the purposes of [section LD 4](#DLM2781407) when the amount of a payroll donation is, for whatever reason, returned to the person.
+
+**Treatment of credit**
+
+(2) The tax credit is extinguished.
+
+**Consequences when credit extinguished**
+
+(3) The consequences that arise when a tax credit is extinguished under subsection (2) are—
+
+- (a) the amount of the credit is included in the person's tax credits for PAYE income payments under [section LB 1](#DLM1517915) (Tax credits for PAYE income payments) for the tax year in which the pay period falls:
+- (b) when the extinguishing of the credit results in a shortfall in an amount of tax for a PAYE income payment, [section RD 4](#DLM1519944) (Payment of amounts of tax to Commissioner) applies to the shortfall.
+
+amount , amount of tax , pay period , PAYE income payment , payroll donation , tax credit , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section LD 7: added, on 6 January 2010, by [section 323](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400848) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2781418"></a>
+
+#### LD 8 Meaning and ranking of payroll donation
+
+**Meaning**
+
+(1) A **payroll donation**, for a pay period and employer who agrees to offer payroll giving to their employees, is an amount that a person asks their employer to transfer from the amount of the person's pay for the period to a donee organisation.
+
+**Priorities of amounts withheld and other deductions**
+
+(2) A person may make a payroll donation for a pay period only after satisfying—
+
+- (a) any tax obligation they may have:
+- (b) any statutory or legal requirement they may be obliged to meet from their PAYE income payment.
+
+amount , donee organisation , pay , pay period , PAYE income payment , payroll donation
+
+<details><summary>Amendment history</summary>
+
+- Section LD 8: added, on 6 January 2010, by [section 323](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400848) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -73889,7 +74085,7 @@ amount of tax , Commissioner , employee , employer , ESCT rules , FBT , FBT rule
 (1) The **PAYE rules** means—
 
 - (a) [section BC 1](#DLM1512331) (Non-filing and filing taxpayers); and
-- (b) [sections LA 6](#DLM1517903) (Remaining refundable credits: PAYE, RWT, and certain other items) and LB 1 (Tax credits for PAYE income payments); and
+- (b) [sections LA 6](#DLM1517903), [LB 1](#DLM1517915), and [LD 4](#DLM2781407) (which relate to tax credits); and
 - (c) sections [RD 3](#DLM1519941) to RD 24; and
 - (d) sections [RP 2](#DLM1520503) to RP 16 (which relate to PAYE intermediaries); and
 - (e) sections 15C to 15M, 24, 24B to 24P, 48, and 133, Part 9, and sections [167](../1994/166-tax-administration-act-1994.md#DLM357456) to 169 of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
@@ -73905,6 +74101,12 @@ amount of tax , Commissioner , employee , employer , ESCT rules , FBT , FBT rule
 employer , PAYE income payment , PAYE rules
 
 2004 No 35 ss NC 15(4), OB 1 **PAYE rules**
+
+<details><summary>Amendment history</summary>
+
+- Section RD 2(1)(b): substituted, on 6 January 2010, by [section 502](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401082) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519941"></a>
 
@@ -74328,6 +74530,26 @@ amount of tax , employee , employer , pay , PAYE rules , salary or wages
 <details><summary>Amendment history</summary>
 
 - Section RD 13(1)(a): substituted (with effect on 1 April 2008) on 6 October 2009, by [section 509(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2781804"></a>
+
+#### RD 13B Adjustments for payroll donations
+
+**When this section applies**
+
+(1) This section applies when an employee makes a payroll donation for a pay period for which they have a tax credit under [section LD 4](#DLM2781407) (Tax credits for payroll donations).
+
+**Subtracting amount of tax credit**
+
+(2) The employer or PAYE intermediary must subtract the amount of the tax credit from the amount of tax for the employee's PAYE income payment for the pay period and record the information in the relevant employer monthly schedule.
+
+employee , employer , employer monthly schedule , pay period , PAYE income payment , PAYE intermediary , payroll donation , tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section RD 13B: inserted, on 6 January 2010, by [section 510](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401087) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -79330,11 +79552,20 @@ An employer must—
 - (a) keep a record of—
   - (i) the gross salary or wages of an employee for a pay period; and
   - (ii) the amounts of tax withheld by the employer for the pay period; and
+  - (iii) the amount of any payroll donations for the pay period; and
+  - (iv) the amount of any tax credit under [section LD 4](#DLM2781407) (Tax credits for payroll donations); and
 - (b) provide information a PAYE intermediary seeks in the time agreed by the employer and PAYE intermediary.
 
 amount of tax , employee , employer , gross , pay period , PAYE intermediary , salary or wages , tax withheld
 
 2004 No 35 s [NBA 4(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RD 8(a)(iii): added, on 6 January 2010, by [section 546](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401108) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 8(a)(iv): added, on 6 January 2010, by [section 546](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401108) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1520518"></a>
 
@@ -79438,6 +79669,7 @@ employee , employer , employer's superannuation cash contribution , ESCT , pay ,
 A PAYE intermediary must—
 
 - (a) calculate and withhold the amount of tax for a payment of salary or wages, and pay the amount to the Commissioner by electronic means and in the format required; and
+- (ab) transfer the amount of any payroll donation to the relevant recipient within the period described in [section 24Q](../1994/166-tax-administration-act-1994.md#DLM2687906) of the Tax Administration Act 1994; and
 - (b) provide an employer monthly schedule to the Commissioner by electronic means and in the format required; and
 - (c) provide a PAYE income payment form to the Commissioner if required; and
 - (d) keep the records referred to in [section 24](../1994/166-tax-administration-act-1994.md#DLM350722) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
@@ -79445,6 +79677,12 @@ A PAYE intermediary must—
 amount of tax , Commissioner , employer monthly schedule , pay , PAYE income payment form , PAYE intermediary , salary or wages
 
 2004 No 35 s [NBA 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RP 14(ab): inserted, on 6 January 2010, by [section 549](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401109) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1520531"></a>
 
@@ -80483,7 +80721,7 @@ In this Act, unless the context requires otherwise,—
 
 **CFC** has the same meaning as **controlled foreign company**
 
-**charitable or other public benefit gift** is defined in [section LD 3](#DLM1518022) (Meaning of charitable or other public benefit gift) for the purposes of subpart [LD](#DLM1518015) (Tax credits for charitable or other public benefit gifts)
+**charitable or other public benefit gift** is defined in [section LD 3](#DLM1518022) (Meaning of charitable or other public benefit gift) for the purposes of [sections LD 1 to LD 3](#DLM1518016) (which relate to tax credits for charitable or other public benefit gifts)
 
 **charitable organisation**—
 
@@ -81071,6 +81309,8 @@ In this Act, unless the context requires otherwise,—
 - (c) a company all the income of which is exempt income other than under [section CW 9](#DLM1513146) (Dividend derived by company from overseas) or CW 10 (Dividend within New Zealand wholly-owned group); or
 - (d) a company that, in New Zealand, is engaged solely in the business of life insurance referred to in [section EY 8(2)(c)](#DLM1515783) (Meaning of life insurance) and is not a company that maintains an FDP account because of an election made under [section OC 1](#DLM1518964) (General rules for companies with FDP accounts)
 
+**donee organisation** means an entity described in [section LD 3(2)](#DLM1518022) (Meaning of charitable or other public benefit gift) or listed in [schedule 32](#DLM1523393) (Recipients of charitable or other public benefit gifts)
+
 **double tax agreement** is defined in [section BH 1](#DLM1512385) (Double tax agreements)
 
 **early balance date** has the meaning given in [section YE 1(6)](#DLM1523164) (References to balance dates and years)
@@ -81144,7 +81384,11 @@ In this Act, unless the context requires otherwise,—
 - (b) the name of every person who was an employee of the employer at any time during the period to which the employer monthly schedule relates; and
 - (c) if supplied to the employer, the tax file number of each employee to whom paragraph (b) refers; and
 - (d) the tax code of each employee to whom a PAYE income payment that is not an extra pay is made; and
-- (e) for each employee in the month to which the schedule relates, the amount of gross earnings, the total amount of tax withheld, and the amount of earnings not liable to the earner premium; and
+- (e) for each employee in the month to which the schedule relates,—
+  - (i) the amount of gross earnings:
+  - (ii) the total amount of tax withheld:
+  - (iii) the total amount of tax credits under [section LD 4](#DLM2781407) (Tax credits for payroll donations):
+  - (iv) the amount of earnings not liable to the earner premium; and
 - (f) if applicable, particulars of child support and student loan deductions made; and
 - (g) for each employee in the month to which the schedule relates, if applicable, the amount of total KiwiSaver contribution deductions made under Part 3, subpart 1 of the KiwiSaver Act 2006; and
 - (h) for each employee in the month to which the schedule relates, if applicable, the amount of employer's superannuation cash contributions, less any ESCT payable under the ESCT rules; and
@@ -82745,6 +82989,7 @@ In this Act, unless the context requires otherwise,—
 **non-refundable tax credit** means—
 
 - (a) a tax credit under subpart [LC](#DLM1517928) (Tax credits for natural persons), excluding [section LC 6](#DLM1517972) (Tax credits for housekeeping):
+- (ab) a tax credit under [section LD 4](#DLM2781407) (Tax credits for payroll donations):
 - (b) a tax credit under subpart [LJ](#DLM1518099) (Tax credits for foreign income tax):
 - (c) a tax credit under subpart [LK](#DLM1518133) (Tax credits relating to attributed controlled foreign company income):
 - (d) a tax credit under subpart [LQ](#DLM1518325) (Tax credits of conduit tax relief companies):
@@ -82957,6 +83202,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) to credit them for the amount:
   - (iii) to deal with the amount in their interest or on their behalf, in some other way:
 - (b) for a dividend that is a bonus issue, means to issue shares or to give credit for the shares comprising the bonus issue:
+- (bb) is defined in [section LD 4(7)](#DLM2781407) (Tax credits for payroll donations) for the purposes of that section and [section LD 8(1)](#DLM2781418) (Meaning and ranking of payroll donation) and for [section 24Q](../1994/166-tax-administration-act-1994.md#DLM2687906) of the Tax Administration Act 1994
 - (c) is defined in [section RD 51(6)](#DLM1520091) (Calculation of all-inclusive pay) for the purposes of that section
 
 **pay period**, for an employee receiving regular payments of salary or wages, means the period for which any such payment is payable
@@ -82993,6 +83239,8 @@ In this Act, unless the context requires otherwise,—
 **payer**, in the RWT rules, means a person who makes a payment of resident passive income
 
 **payment relating to incapacity for work** is defined in [section CW 34(2)](#DLM1513243) (Compensation payments) for the purposes of that section
+
+**payroll donation** is defined in [section LD 8](#DLM2781418) (Meaning and ranking of payroll donation)
 
 **PCA** means policyholder credit account
 
@@ -84579,6 +84827,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **branch equivalent loss**: amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(23)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **cancellation**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(25)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **capital contribution**: inserted, on 1 April 2008, by [section 23(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **charitable or other public benefit gift**: amended, on 6 January 2010, by [section 557(26)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **charitable organisation** paragraph (a): amended, on 1 April 2008, by [section 550(7)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **child** paragraph (c): amended, on 1 April 2008, by [section 550(8)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **civil union partner**: amended, on 1 April 2009, by [section 36(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764982) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
@@ -84611,6 +84860,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **district health board**: repealed, on 1 October 2009, by [section 20(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **dividend** paragraph (a): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(43)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **dividend** paragraph (f): added (with effect on 1 April 2008), on 7 December 2009, by [section 118(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **donee organisation**: inserted, on 6 January 2010, by [section 557(45)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **emergency event**: inserted, on 6 October 2009, by [section 557(47)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(48)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employee** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(49)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -84621,6 +84871,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employer** paragraph (c)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(52)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer** paragraph (c)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(52)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer contribution**: inserted, on 1 April 2008, by [section 135(5)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section YA 1 **employer monthly schedule** paragraph (e): substituted, on 6 January 2010, by [section 557(53)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer monthly schedule** paragraph (h): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(54)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer-sourced superannuation savings** paragraph (a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer-sourced superannuation savings** paragraph (c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(b)(i)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -84744,6 +84995,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **non-filing taxpayer** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(130)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-integral fee**: inserted, on 1 April 2008, by [section 550(33)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **non-Kyoto greenhouse gas unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(131)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **non-refundable tax credit** paragraph (ab): inserted, on 6 January 2010, by [section 557(132)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident entertainer** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident entertainer** paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident seasonal worker**: inserted, on 6 October 2009, by [section 557(135)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -84770,8 +85022,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **partner’s interests**: inserted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **partnership**: substituted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **partnership share**: inserted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **pay** paragraph (bb): inserted, on 6 January 2010, by [section 557(145)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **PAYE income payment form** paragraph (h): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(146)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **PAYE income payment form** paragraph (i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(146)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **payroll donation**: inserted, on 6 January 2010, by [section 557(147)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **personal service rehabilitation payment**: inserted, on 1 April 2008, by [section 550(38)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **personal service rehabilitation payment** paragraph (a): substituted (with effect on 1 July 2008), on 6 October 2009, by [section 557(148)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **personal service rehabilitation payment** paragraph (c): substituted (with effect on 1 July 2008), on 6 October 2009, by [section 557(148)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -105671,7 +105925,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (25) *Amendments incorporated in the principal Act.*
 
-(26) In the definition of **charitable or other public benefit gift**, “subpart LD (Tax credits for charitable or other public benefit gifts)” is replaced by “sections LD 1 to LD 3 (which relate to tax credits for charitable or other public benefit gifts)”.
+(26) *Amendments incorporated in the principal Act.*
 
 (27) After the definition of **class**, the following is inserted:
 
@@ -105731,11 +105985,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
   .
 
-(45) After the definition of **dividend treated as interest**, the following is inserted:
-
-> **donee organisation** means an entity described in section LD 3(2) (Meaning of charitable or other public benefit gift) or listed in schedule 32 (Recipients of charitable or other public benefit gifts)
-
-.
+(45) *Amendments incorporated in the principal Act.*
 
 (46) After the definition of **early balance date**, the following is inserted:
 
@@ -105755,15 +106005,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (52) *Amendments incorporated in the principal Act.*
 
-(53) In the definition of **employer monthly schedule**, paragraph (e) is replaced by the following:
-
-> - (e) for each employee in the month to which the schedule relates,—
->   - (i) the amount of gross earnings:
->   - (ii) the total amount of tax withheld:
->   - (iii) the total amount of tax credits under section LD 4 (Tax credits for payroll donations):
->   - (iv) the amount of earnings not liable to the earner premium; and
-
-.
+(53) *Amendments incorporated in the principal Act.*
 
 (54) *Amendments incorporated in the principal Act.*
 
@@ -106055,11 +106297,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (131) *Amendments incorporated in the principal Act.*
 
-(132) In the definition of **non-refundable tax credit**, the following is inserted after paragraph (a):
-
-> - (ab) a tax credit under section LD 4 (Tax credits for payroll donations):
-
-.
+(132) *Amendments incorporated in the principal Act.*
 
 (133) In the definition of **non-refundable tax credit**, paragraph (g) is replaced by the following:
 
@@ -106093,19 +106331,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (144) *Amendments incorporated in the principal Act.*
 
-(145) In the definition of **pay**, after paragraph (b), the following is inserted:
-
-> - (bb) is defined in section LD 4(7) (Tax credits for payroll donations) for the purposes of that section and section LD 8(1) (Meaning and ranking of payroll donation) and for section 24Q of the Tax Administration Act 1994
-
-.
+(145) *Amendments incorporated in the principal Act.*
 
 (146) *Amendments incorporated in the principal Act.*
 
-(147) After the definition of **payment relating to incapacity for work**, the following is inserted:
-
-> **payroll donation** is defined in section LD 8 (Meaning and ranking of payroll donation)
-
-.
+(147) *Amendments incorporated in the principal Act.*
 
 (148) *Amendments incorporated in the principal Act.*
 
@@ -107485,7 +107715,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 5 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
+This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 6 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -107497,7 +107727,7 @@ This eprint has not been officialised. For more information about officialisatio
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 4–7](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226514), [10–20](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226517), [23–31](#DLM2516225), [40–45](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516243), [53–72](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226543), [80(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586205), [84–101](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226570), [102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209), [104(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578), [105–107](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516279), [110–113](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226589), [116](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516284), [117](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226591), [118(2)–(4), (7)–(17), (20), (24), (26), (27), (29), (31)–(33)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), [121](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226629), [122(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630), [123(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633), [125](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226636), [126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 5](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400115), [6](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400116), [9–12](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178405), [14](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266100), [15(1)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178412), [16](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178415), [17(2), (3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400130), [18](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400131), [19(1)-(3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132), [20](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400136), [22–27](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178417), [29–32](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400150), [34–40](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2120700), [41(1), (2), (3), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178430), [42–48](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400170), [50](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400193), [52–54](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178437), [56–62](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400207), [64](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178441), [68–72](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178446), [73(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400237), [76](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178451), [79–93](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400245), [95](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400264), [96(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265), [97](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400266), [98(1), (3), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400269), [99–101](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400270), [102(1), (3), (5), (7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273), [103(1), (3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274), [104(1), 104(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178460), [105(1), (3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400275), [106(1), (3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178465), [107–111](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178466), [112(2), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400281), [114–121](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178469), [123–131](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400292), , [132(2), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313), [133–148](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178483), [150–156](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178493), [160](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400358), [161(1)–(7), (9)-(17)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359), [162–172](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400360), [173(1)–(3), (5)–(9), (11), (13), (15)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386), [174–176](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400387), [177(1)–(4), (6)–(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392), [178(1)–(5), (7)–(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393), [179](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400394), [180](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400396), [181(1), (2), (4), (5), (8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397), [182–184](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178505), [188](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512), [195–198](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400492), [201–217](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400528), [218(1), (3)–(5), (7), (9), (10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549), [219–238](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400550), [239(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400575), [240](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400577), [241](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400578), [242(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400580), [243](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178558), [244](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178559), [246–261](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400588), [262(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400608), [263](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178566), [264(2), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400609), [265](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178567), [266](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178568), [268–291](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1826804), [293](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600), [294](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266501), [296(2), (3), (8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816), [297(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817), [298(1), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818), [299–306](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400819), [308](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830), [309](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400831), [311](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400836), [312](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400837), [314](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178621), [318](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400843), [321](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400846), [324(1), (2), (4), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861), [329–335](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400871), [336(1), (3), (5), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884), [337–346](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178634), [347(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178651), [349](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652), [350](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178653), [352–371](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178654), [376](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400925), [377](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400926), [378(1), (2), (4), (5), (7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400928), [379](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178677), [381(2), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932), [383](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400934), [385](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400940), [387](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178678), [388(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942), [389–391](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400943), [393–395](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400949), [397](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178680), [398](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681), [399(1)–(4), (6)–(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953), [400(2), (3), (6), (7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956), [401(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960), [403–409](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400964), [417](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400982), [419](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400986), [420(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400987), [421–437](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400990), [440–444](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401010), [445(1), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018), [446](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685), [447(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019), [448](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401020), [452(3), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024), [453](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401025), [455–457](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401029), [459(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034), [460(2)–(4), (7), (8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035), [461(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401039), [462–466](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401040), [468](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401049), [469(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401050), [470–482](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178687), [485](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401071), [486](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401071), [488–497](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401076), [499–501](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266313), [503–509](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178694), [511–530](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178699), [531(1), (2), (4)–(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098), [532–534](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178717), [536–545](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178719), [547](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178735), [548](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178736), [550–556](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401110), [557(5), (7)–(11), (14), (16), (22), (23), (25), (28)–(30), (32), (34), (36)–(43), (47)–(52), (54), (55), (57)–(64), (68)–(71), (74)–(80), (82), (84)–(86), (88), (89), (92)–(96), (98), (99), (104), (105), (108–110), (114), (117)–(119), (123), (125), (127)–(131), (134), (135), (137)–(144), (146), (148), (149), (156)–(160), (164)–(166), (170), (171), (173)–(176), (181)–(188), (191), (193), (195), (197)–(200), (202)–(204), (206), (208)–(217), (219), (222), (224), (225), (228), (229)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117), [558–562](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401494), [564](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178909), [567–570](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178911), [571–576](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545), [577(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401549), [578](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401550), [579(3)–(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917), [580–587](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178926), [589–593](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557)
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 5](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400115), [6](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400116), [9–12](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178405), [14](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266100), [15(1)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178412), [16](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178415), [17(2), (3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400130), [18](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400131), [19(1)-(3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132), [20](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400136), [22–27](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178417), [29–32](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400150), [34–40](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2120700), [41(1), (2), (3), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178430), [42–48](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400170), [50](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400193), [52–54](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178437), [56–62](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400207), [64](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178441), [68–72](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178446), [73(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400237), [74](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178450), [76](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178451), [79–93](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400245), [95](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400264), [96(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265), [97](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400266), [98(1), (3), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400269), [99–101](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400270), [102(1), (3), (5), (7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273), [103(1), (3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274), [104(1), 104(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178460), [105(1), (3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400275), [106(1), (3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178465), [107–111](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178466), [112(2), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400281), [114–121](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178469), [123–131](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400292), , [132(2), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313), [133–148](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178483), [150–156](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178493), [160](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400358), [161(1)–(7), (9)-(17)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359), [162–172](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400360), [173(1)–(3), (5)–(9), (11), (13), (15)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386), [174–176](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400387), [177(1)–(4), (6)–(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392), [178(1)–(5), (7)–(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393), [179](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400394), [180](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400396), [181(1), (2), (4), (5), (8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397), [182–184](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178505), [188](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512), [195–198](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400492), [201–217](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400528), [218(1), (3)–(5), (7), (9), (10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549), [219–238](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400550), [239(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400575), [240](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400577), [241](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400578), [242(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400580), [243](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178558), [244](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178559), [246–261](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400588), [262(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400608), [263](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178566), [264(2), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400609), [265](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178567), [266](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178568), [268–291](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1826804), [293](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600), [294](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266501), [296(2), (3), (8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816), [297(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817), [298(1), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818), [299–306](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400819), [308](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830), [309](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400831), [311](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400836), [312](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400837), [314](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178621), [318–323](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400843), [324(1), (2), (4), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861), [329–335](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400871), [336(1), (3), (5), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884), [337–346](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178634), [347(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178651), [349](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652), [350](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178653), [352–371](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178654), [376](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400925), [377](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400926), [378(1), (2), (4), (5), (7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400928), [379](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178677), [381(2), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932), [383](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400934), [385](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400940), [387](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178678), [388(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942), [389–391](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400943), [393–395](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400949), [397](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178680), [398](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681), [399(1)–(4), (6)–(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953), [400(2), (3), (6), (7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956), [401(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960), [403–409](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400964), [417](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400982), [419](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400986), [420(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400987), [421–437](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400990), [440–444](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401010), [445(1), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018), [446](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685), [447(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019), [448](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401020), [452(3), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024), [453](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401025), [455–457](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401029), [459(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034), [460(2)–(4), (7), (8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035), [461(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401039), [462–466](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401040), [468](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401049), [469(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401050), [470–482](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178687), [485](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401071), [486](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401071), [488–497](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401076), [499–530](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266313), [531(1), (2), (4)–(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098), [532–534](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178717), [536–556](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178719), [557(5), (7)–(11), (14), (16), (22), (23), (25), (26), (28)–(30), (32), (34), (36)–(43), (45), (47)–(55), (57)–(64), (68)–(71), (74)–(80), (82), (84)–(86), (88), (89), (92)–(96), (98), (99), (104), (105), (108–110), (114), (117)–(119), (123), (125), (127)–(131), (132), (134), (135), (137)–(149), (156)–(160), (164)–(166), (170), (171), (173)–(176), (181)–(188), (191), (193), (195), (197)–(200), (202)–(204), (206), (208)–(217), (219), (222), (224), (225), (228), (229)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117), [558–562](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401494), [564](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178909), [567–570](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178911), [571–576](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545), [577(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401549), [578](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401550), [579(3)–(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917), [580–587](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178926), [589–593](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557)
 
 Taxation (Business Tax Measures) Act 2009 (2009 No 5): [sections 4–22](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826010), [29– 31](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826034)
 
