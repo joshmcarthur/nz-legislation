@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2009-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2010-01-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2009
+**Version as at:** 7 January 2010
 
 **Assent:** 7 November 2006
 
@@ -3855,6 +3855,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 (2) After paying the claims referred to in subsection (1), the Assignee must next pay, to the extent that they remain unpaid, the following claims:
 
 - (a) subject to [section 276(1)](#DLM387294), all wages or salary of any employee, whether or not earned wholly or in part by way of commission, and whether payable for time or for piece work, in respect of services provided to the bankrupt during the 4 months before the adjudication:
+- (aa) subject to [section 276(1)](#DLM387294), all untransferred amounts of an employee's payroll donations by an employer or PAYE intermediary under [section 24Q](../1994/166-tax-administration-act-1994.md#DLM2687906) of the Tax Administration Act 1994 during the 4 months before the adjudication:
 - (b) subject to [section 276(1)](#DLM387294), any holiday pay payable to an employee on the termination of his or her employment before, or because of, the adjudication:
 - (c) subject to [section 276(1)](#DLM387294), any compensation for redundancy owed to an employee that accrues before, or because of, the adjudication:
 - (d) subject to [section 276(1)](#DLM387294), amounts deducted by the bankrupt from the wages or salary of an employee in order to satisfy obligations of the employee (including amounts payable to the Commissioner of Inland Revenue in accordance with [section 163(1)](../1991/142-child-support-act-1991.md#DLM256575) of the Child Support Act 1991 and [section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994 as applied by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992):
@@ -3882,6 +3883,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 <details><summary>Amendment history</summary>
 
+- Section 274(2)(aa): inserted, on 7 January 2010, by [section 863](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179069) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 274(5)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 274(5)(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 274(5)(d): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -7305,7 +7307,7 @@ The principal Act applies to any debtor who is admitted to the no asset procedur
 
 ### 1 General
 
-This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Act as at 17 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Act as at 7 January 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -7347,6 +7349,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Insolvency Amendment Act 2009](../2009/52-insolvency-amendment-act-2009.md#DLM1832117) (2009 No 52)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 863](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179069)
 
 Insolvency (Maximum Priority Amount) Order 2009 (SR 2009/228): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/228-insolvency-maximum-priority-amount-order-2009.md)
 
