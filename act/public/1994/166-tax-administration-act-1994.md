@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2010-01-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 7 January 2010
 
 **Assent:** 20 December 1994
 
@@ -2885,6 +2885,7 @@ shall be deemed to be given by the Commissioner to every partner in the partners
 - (e) is an employer to whom the FBT rules apply or is a person who provides any fringe benefit to any person who, in relation to any employer to whom the FBT rules apply, is an employee:
 - (eb) has a tax credit under section LH 2 of the Income Tax Act 2007:
 - (ec) is a listed research provider under section LH 15 of that Act:
+- (ed) is an employer to whom section RD 13B of that Act applies in relation to the treatment of a tax credit for a payroll donation:
 - (f) is a company that is an ICA company, a FDPA company, a BETA company, a BETA person, a PCA company, or a PCA person:
 - (fb) is a resident foreign trustee of a foreign trust in any income year,—
 
@@ -2900,6 +2901,7 @@ shall keep in New Zealand sufficient records in the English language to enable t
 - (kd) the person's compliance with section LH 15(1) of that Act, if the person is a listed research provider under section LH 15 of that Act, to show—
   - (i) they meet the start-up requirements and the other continuing requirements; and
   - (ii) the amounts derived and incurred by them in performing the research and development activities on behalf of other persons; and
+- (ke) the transfer under [section 24Q](#DLM2687906) of an amount of an employee's payroll donation to the recipient of the donation; and
 - (l) every employer’s superannuation contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the employer’s superannuation contribution , the occasion of making it, and any related tax credit under section MK 1(2) of the Income Tax Act 2007.; and
 - (lb) every retirement scheme contribution, and the taxable value of that contribution, made by the person to any retirement savings scheme, those records to include, without limiting the generality of the preceding provisions of this paragraph, details of the recipient of the retirement scheme contribution and the occasion of making it; and
 - (m) the financial position of the foreign trust,—
@@ -2969,20 +2971,24 @@ provided that the Commissioner may, on application in writing being made to the 
 - Section 22(1)(e): amended, on 1 April 2005, by [section 211(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2): amended, on 1 April 2005, by [section 211(2)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2): amended, on 1 April 2005, by [section 211(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 22(2) : amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)(b): substituted, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 22(2)(d):substituted, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 22(2)(g): substituted, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 22(2)(h):substituted, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Subsection (2)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Subsection (2)(d): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Subsection (2)(g): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(cb): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 189(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(d):substituted, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Subsection (2)(d): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)(eb): inserted, on 19 December 2007, by [section 189(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(ec): inserted, on 19 December 2007, by [section 189(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(ed): inserted, on 7 January 2010, by [section 605(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 22(2)(f): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(f): amended, on 1 April 2005, by [section 211(2)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)(fb): inserted, on 1 April 2005, by [section 211(2)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2)(g): substituted, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Subsection (2)(g): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 22(2)(h):substituted, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)(h): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)(j): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 605(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 22(2)(k): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -2990,14 +2996,12 @@ provided that the Commissioner may, on application in writing being made to the 
 - Section 22(2)(kb): inserted by [section 86(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186598) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 22(2)(kc): inserted, on 19 December 2007, by [section 189(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(kd): inserted, on 19 December 2007, by [section 189(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(ke): inserted, on 7 January 2010, by [section 605(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 22(2)(l): amended, on 1 April 2008, by [section 17](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107180) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 22(2)(l): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(l): amended, on 1 April 2005, by [section 211(2)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)(lb): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 189(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(m): inserted, on 1 April 2005, by [section 211(2)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 22(2): amended, on 1 April 2005, by [section 211(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(2) : amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2B): inserted, on 1 April 2005, by [section 211(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2C): inserted, on 1 October 2006, by [section 211(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -3113,7 +3117,7 @@ provided that the Commissioner may, on application in writing being made to the 
 
 #### 24 Records to be kept by employer or PAYE intermediary
 
-(1) An employer who makes a PAYE income payment to an employee must keep a proper record relating to the employee, showing the amount of the PAYE income payment before tax and the amount of the tax withheld from it, and must enter those amounts in the record at the time of making the PAYE income payment.
+(1) An employer who makes a PAYE income payment to an employee must keep a proper record relating to the employee, showing the amount of the PAYE income payment before tax and the amount of the tax withheld from it, and the amount of any payroll donation, and must enter those amounts in the record at the time of making the PAYE income payment.
 
 (1B) For a pay period in which a person acts as a PAYE intermediary for an employer in relation to an employee—
 
@@ -3130,6 +3134,7 @@ Provided that this subsection shall not require retention of any records, pay sh
 
 - Section 24 Heading: amended, by [section 87(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186599) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 24(1): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24(1): amended, on 7 January 2010, by [section 606](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401603) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 24(1B): inserted, by [section 87(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186599) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 24(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 24(2): amended, by [section 87(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186599) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -3491,6 +3496,33 @@ The Commissioner may vary the requirements set out in [RD 22](../2007/97-income-
 
 - Section 24P: inserted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 24P: amended (with effect on 1 April 2008), on 6 October 2009, by [section 609(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178940) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### **Payroll donations**
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 January 2010, by [section 610](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401607) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2687906"></a>
+
+#### 24Q Transfer of payroll donations by employers
+
+(1) This section applies for a pay period and employer who agrees to offer payroll giving to their employees, when a person asks their employer to transfer an amount of a payroll donation from the person's pay to a donee organisation.
+
+(2) The employer or PAYE intermediary must transfer the amount to the recipient of the donation on or by the relevant date required by [sections RA 15](../2007/97-income-tax-act-2007.md#DLM1519761) and [RD 4](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007 that occurs nearest to the expiry of 2 months after the end of the pay period. Until transferred to the recipient, the amount is held on trust for the person.
+
+(3) Before the transfer referred to in subsection (2) is made, the person must—
+
+- (a) ensure that the recipient of the donation is a donee organisation; and
+- (b) supply the employer with sufficient details of the recipient to enable the transfer to be made.
+
+<details><summary>Amendment history</summary>
+
+- Section 24Q: inserted, on 7 January 2010, by [section 610](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401607) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -14635,7 +14667,7 @@ Except so far as may be expressly provided to the contrary in this Act or the [I
 - Section 125, before the paragraphs, and paras (b) and (c) were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Section 125(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 125(d): amended (with effect on 1 April 2008), on 6 October 2009, by [section 669](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401676) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 125(d): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 669](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401676) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 125(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Paragraph (d) was amended, as from 1 April 1995, by section [42(a)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407424) Taxation (Remedial Provisions) Act 1996 (1996 No 159) by substituting the expression “section CB 5(1)(g)” for the expression “section CB 5(g)”.
 - Paragraph (d) was amended, as from 25 November 2003, by section [127](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232905) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the expression “CB 5(1)(g)” for the expression “CB 5(1)(g) and (i)”.
@@ -16456,7 +16488,7 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 
 - (a) evades the assessment or payment of tax by the taxpayer or another person under a tax law; or
 - (b) knowingly applies or permits the application of the amount of a deduction or withholding of tax made or deemed to be made under a tax law for any purpose other than in payment to the Commissioner; or
-- (c) knowingly does not make a deduction or withholding of tax required to be made by a tax law; or
+- (c) knowingly does not make a deduction, withholding of tax, or transfer of payroll donation required to be made by a tax law; or
 - (d) obtains a refund or payment of tax, knowing that the taxpayer is not lawfully entitled to the refund or payment under a tax law; or
 - (da) attempts to obtain a refund or payment of tax, knowing that the taxpayer is not lawfully entitled to the refund or payment under a tax law; or
 - (e) enables another person to obtain a refund or payment of tax, knowing that the other person is not lawfully entitled to the refund or payment under a tax law; or
@@ -16475,6 +16507,7 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 <details><summary>Amendment history</summary>
 
 - Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section [43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 141E(1)(c): substituted, on 7 January 2010, by [section 682](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401682) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (1)(da) was inserted, by section [52(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86450) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4). *See* section [52(4)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86450) of that Act as to when this amendment applies. *See* section [52(5)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86450) of that Act as to when this amendment does not apply.
 - Subsection (1)(e) was amended by section [52(2)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86450) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) (by substituting the words “law; or” for the expression “law,—”).
 - Subsection (1)(f) was inserted, by section [52(2)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86450) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) *See* section [52(4)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86450) of that Act as to when this amendment applies. *See* section [52(5)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86450) of that Act as to when this amendment does not apply.
@@ -22015,19 +22048,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 #### 605 Keeping of business and other records
 
-(1) After section 22(2)(ec), the following is inserted:
-
-> - (ed) is an employer to whom section RD 13B of that Act applies in relation to the treatment of a tax credit for a payroll donation:
-
-.
+(1) *Amendment(s) incorporated in the Act(s).*
 
 (2) *Amendment(s) incorporated in the Act(s).*
 
-(3) After section 22(2)(kd), the following is inserted:
-
-> - (ke) the transfer under section 24Q of an amount of an employee's payroll donation to the recipient of the donation; and
-
-.
+(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsection (2) applies for all income years beginning on or after 1 July 2009.
 
@@ -22599,7 +22624,7 @@ This Act is the Taxation (Consequential Rate Alignment and Remedial Matters) Act
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Act as at 8 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007.
+This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Act as at 7 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -22611,7 +22636,7 @@ This eprint has not been officialised. For more information about officialisatio
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 128](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226644), [129](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226649), [134(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656), [135–143](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517746)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 596–598](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564), [599(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401596), [600–604](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401597), [605(2), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602), [607–609](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401604), [612](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401612), [614–617](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178941), [620](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401620), [623–625](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624), [627](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401629), [628 (1)-(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630), [630–650](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401632), [651(1)-(3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654), [652–662](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401655), [664–678](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178951), [680](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178959), [683–702](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178960)
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 596–598](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564), [599(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401596), [600–604](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401597), [605–610](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602), [612](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401612), [614–617](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178941), [620](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401620), [623–625](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624), [627](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401629), [628 (1)-(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630), [630–650](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401632), [651(1)-(3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654), [652–662](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401655), [664–678](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178951), [680](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178959), [682–702](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401682)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 216](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451473), [217](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451474)
 
