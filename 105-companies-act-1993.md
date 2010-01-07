@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2010-01-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2009
+**Version as at:** 7 January 2010
 
 **Assent:** 28 September 1993
 
@@ -13439,6 +13439,7 @@ A liquidator of a company has power to—
 (2) After paying the claims referred to in subclause (1), the liquidator must next pay, to the extent that they remain unpaid, the following claims:
 
 - (a) subject to [clause 3(1)](#DLM323554), all wages or salary of any employee, whether or not earned wholly or in part by way of commission, and whether payable for time or for piece work, in respect of services provided to the company during the 4 months before the commencement of the liquidation:
+- (aa) subject to [clause 3(1)](#DLM323554), all untransferred amounts of an employee's payroll donations by an employer or PAYE intermediary under [section 24Q](../1994/166-tax-administration-act-1994.md#DLM2687906) of the Tax Administration Act 1994 during the 4 months before the commencement of the liquidation:
 - (b) subject to [clause 3(1)](#DLM323554), any holiday pay payable to an employee on the termination of his or her employment before, or because of, the commencement of the liquidation:
 - (c) subject to [clause 3(1)](#DLM323554), any compensation for redundancy owed to an employee that accrues before, or because of, the commencement of the liquidation:
 - (d) subject to [clause 3(1)](#DLM323554), amounts deducted by the company from the wages or salary of an employee in order to satisfy obligations of the employee (including amounts payable to the Commissioner of Inland Revenue in accordance with [section 163(1)](../1991/142-child-support-act-1991.md#DLM256575) of the Child Support Act 1991 and [section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994 as applied by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992):
@@ -13463,6 +13464,12 @@ A liquidator of a company has power to—
 - (e) duty payable within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
 Schedule 49 of the Income Tax Act 2007 (2007 No 97) says to amend sch 7 clause 5 paras (b) to (d) of the Companies Act. As clause 5 does not have any paragraphs, it seems likely that the amendment was supposed to be to sch 7 clause 1(5) paras (b) to (d). Entered into queries database
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 1(2)(aa): inserted, on 7 January 2010, by [section 862](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179067) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM323547"></a>
 
@@ -13613,7 +13620,7 @@ The continuing members of the committee, if not less than 2, may act even though
 
 #### 1 Modified application of Part 16 of this Act
 
-[Part 16](#DLM321666) of this Act applies to the liquidation of “” an overseas company, with the following modifications and exclusions:
+[Part 16](#DLM321666) of this Act applies to the liquidation of an overseas company, with the following modifications and exclusions:
 
 - (a) *\[Repealed\]*
 - (b) references to a company are to be taken as references to an overseas company:
@@ -13707,7 +13714,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Act as at 24 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Act as at 7 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -13720,6 +13727,8 @@ This eprint has not been officialised. For more information about officialisatio
 Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
 
 Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53): [sections 16–19](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 862](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179067)
 
 Companies (Maximum Priority Amount) Order 2009 (SR 2009/227): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/227-companies-maximum-priority-amount-order-2009.md)
 
