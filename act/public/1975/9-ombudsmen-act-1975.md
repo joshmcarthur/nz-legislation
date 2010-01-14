@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2009-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2010-01-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2009
+**Version as at:** 14 January 2010
 
 **Assent:** 26 June 1975
 
@@ -1039,6 +1039,7 @@ Section [13](#DLM431123)
 - Commerce Commission
 - Community arts providers designated under the [Arts Council of New Zealand Toi Aotearoa Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md)
 - Crown entities within the meaning of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (other than the Independent Police Conduct Authority)
+- Crown Fibre Holdings Limited
 - Crown Health Financing Agency
 - Crown Research Institutes
 - District Health Boards
@@ -1149,6 +1150,7 @@ Section [13](#DLM431123)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 14 January 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/399-ombudsmen-act-schedule-1-order-no-2-2009.md#DLM2616212) of the Ombudsmen Act (Schedule 1) Order (No 2) 2009 (SR 2009/399).
 - Schedule 1 Part 2: amended, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/354-ombudsmen-act-schedule-1-order-2009.md#DLM2539531) of the Ombudsmen Act (Schedule 1) Order 2009 (SR 2009/354).
 - Accident Compensation Corporation: this item was omitted and Accident Rehabilitation and Compensation Insurance Corporation was inserted, as from 1 July 1992, by section 170 Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
 - Accident Compensation Corporation: this item was inserted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
@@ -1601,7 +1603,7 @@ Section [33(1)](#DLM431202)
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Act as at 24 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Act as at 14 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1610,6 +1612,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Ombudsmen Act (Schedule 1) Order (No 2) 2009](../../../secondary-legislation/pco-drafted/2009/399-ombudsmen-act-schedule-1-order-no-2-2009.md#DLM2616206) (SR 2009/399)
 
 [Ombudsmen Act (Schedule 1) Order 2009](../../../secondary-legislation/pco-drafted/2009/354-ombudsmen-act-schedule-1-order-2009.md#DLM2539525) (SR 2009/354)
 
