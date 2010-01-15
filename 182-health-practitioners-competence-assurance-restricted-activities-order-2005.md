@@ -10,9 +10,9 @@ gazetted: "2005-06-30"
 
 # Health Practitioners Competence Assurance (Restricted Activities) Order 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/182-health-practitioners-competence-assurance-restricted-activities-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/182-health-practitioners-competence-assurance-restricted-activities-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/182-health-practitioners-competence-assurance-restricted-activities-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/182/en/2005-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/182-health-practitioners-competence-assurance-restricted-activities-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/182-health-practitioners-competence-assurance-restricted-activities-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/182-health-practitioners-competence-assurance-restricted-activities-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/182/en/2010-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2005
+**Version as at:** 15 January 2010
 
 Silvia Cartwright, Governor-General
 
@@ -60,18 +60,16 @@ The activities specified in the [Schedule](#DLM336031) are declared to be restri
 - 2 Clinical procedures involved in the insertion and maintenance of fixed and removable orthodontic or oral and maxillofacial prosthetic appliances.
 - 3 Prescribing of enteral or parenteral nutrition where the feed is administered through a tube into the gut or central venous catheter.
 - 4 Prescribing of an ophthalmic appliance, optical appliance, or ophthalmic medical device intended for remedial or cosmetic purposes or for the correction of a defect of sight.
-- 5 Performing a psychosocial intervention with an expectation of treating a serious mental illness, without the approval of a registered health practitioner.
+- 5 *\[Revoked\]*
 - 6 Applying high-velocity, low-amplitude manipulative techniques to cervical spinal joints.
 
+<details><summary>Amendment history</summary>
+
+- Schedule clause 5: revoked, on 15 January 2010, by [clause 4](../2009/396-health-practitioners-competence-assurance-restricted-activities-amendment-order.md#DLM2617013) of the Health Practitioners Competence Assurance (Restricted Activities) Amendment Order 2009 (SR 2009/396).
+
+</details>
+
 Diane Morcom,<br>Clerk of the Executive Council.
-
-<a id="DLM336033"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 August 2005, declares certain activities that constitute or form part of health services to be restricted activities in terms of [section 9](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203382) of the Health Practitioners Competence Assurance Act 2003.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -81,7 +79,7 @@ Date of notification in *Gazette*: 30 June 2005.
 
 ### 1 General
 
-This is a reprint of the Health Practitioners Competence Assurance (Restricted Activities) Order 2005. The reprint incorporates all the amendments to the order as at 1 July 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health Practitioners Competence Assurance (Restricted Activities) Order 2005. The reprint incorporates all the amendments to the order as at 15 January 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -93,7 +91,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -121,3 +119,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Health Practitioners Competence Assurance (Restricted Activities) Amendment Order 2009](../2009/396-health-practitioners-competence-assurance-restricted-activities-amendment-order.md#DLM2617006) (SR 2009/396)
