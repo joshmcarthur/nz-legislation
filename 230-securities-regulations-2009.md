@@ -10,7 +10,9 @@ gazetted: "2009-08-27"
 
 # Securities Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2009-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2010-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 January 2010
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 24th day of August 2009
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Economic Development.
 
 Pursuant to [sections 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [70AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce in accordance with [sections 70(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act, makes the following regulations.
 
@@ -753,7 +761,15 @@ SR 1983/121 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (c) the duty set out in [clause 8(1)](#DLM2285684) applies with respect to an auditor who is appointed or reappointed after 1 October 2009:
 - (d) the requirement to include the terms set out in [clause 9(2)](#DLM2285686) in the terms of appointment of an auditor applies with respect to an auditor who is appointed after 1 October 2009.
 
+(6) *See* also the clauses in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/395-securities-moratorium-regulations-2009.md) of the Securities (Moratorium) Regulations 2009, which are also deemed to be contained in every trust deed required for the purposes of the Act relating to debt securities (whether or not the trust deed was registered before the date of commencement of those regulations), where those regulations apply.
+
 SR 1983/121 [r 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(6): added, on 31 January 2010, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/395-securities-moratorium-regulations-2009.md) of the Securities (Moratorium) Regulations 2009 (SR 2009/395).
+
+</details>
 
 ### Deeds of participation
 
@@ -4628,134 +4644,53 @@ New regulation 1A: insert after [regulation 1](https://github.com/joshmcarthur/n
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM2291777"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 1 October 2009.
-
-These regulations (among other things) prescribe the following matters in respect of an offer of securities to the public:
-
-- the content of prospectuses that must be registered under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (the **Act**):
-- the content of investment statements that must be provided to subscribers before subscription:
-- rules and restrictions relating to advertisements:
-- the information that must be disclosed by issuers on request:
-- the content of trust deeds (for debt securities) and deeds of participation (for participatory securities).
-
-The [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) (the **1983 regulations**) continue in force until 30 June 2010 as an alternative means of compliance in certain situations. Under *regulations 50 to 56*, these regulations apply to an offer of securities unless the 1983 regulations apply in accordance with those provisions (for example, if a prospectus is registered before 1 October 2009 or the issuer elects to comply with those regulations).
-
-In many cases the provisions of the 1983 regulations have been carried forward in these regulations with no change of substance (but with certain changes to reflect current drafting practice).
-
-However, a number of substantive changes have been made. These changes are intended to—
-
-- • simplify and modernise the regulations so as to reduce compliance costs for issuers and simplify offer documents for investors; and
-- • fill gaps and correct inconsistencies in, and make other improvements to, the regulations.
-
-The changes do not depart from the current fundamental policy objectives.
-
-The main changes to the regulations are set out under the headings that follow.
-
-#### Simplified disclosure prospectuses
-
-These regulations provide for the use of simplified disclosure prospectuses in the following situations:
-
-- offers by a public issuer of equity securities, debt securities, or units in a unit trust that are of the same class as listed securities of the issuer:
-- offers by a public issuer of equity securities or debt securities that rank equally with, or in priority to, listed securities of the issuer in certain circumstances (for example, on the liquidation of the issuer or, in the case of equity securities, in the payment of a dividend).
-
-#### Changes to interpretation
-
-The changes to the regulation relating to interpretation—
-
-- • revoke definitions of terms that repeat definitions already set out in the Act (and so are already defined for the purposes of the regulations), are obsolete, or are redundant as a consequence of the other amendments; and
-- • better align the regulations with generally accepted accounting practice.
-
-#### Changes to Part relating to prospectuses
-
-These changes (in addition to providing for the use of simplified disclosure prospectuses)—
-
-- extend the short form prospectus requirements to cover offers of units in unit trusts; and
-- move the requirements relating to short form prospectuses into *[Schedules 7 to 9](#DLM2284291)*; and
-- modify the requirements relating to short form prospectuses to include certain features of the [Securities Act (Short Form Prospectus) Exemption Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/50-securities-act-short-form-prospectus-exemption-notice-2009.md) (for example, changes to requirements to enable companies that have relied on the notice provisions in [section 209](../../../act/public/1993/105-companies-act-1993.md#DLM321107) of the Companies Act 1993 to use a short form prospectus); and
-- remove obsolete references to the [Companies Act 1955](../../../act/public/1993/105-companies-act-1993.md#DLM319569); and
-- require disclosure of additional matters relating to a valuer’s potential conflicts of interest in providing valuations for a registered prospectus.
-
-#### Changes to Part relating to investment statements
-
-These changes—
-
-- • permit cross-referencing of contact details in the investment statement, so as to require less unnecessary repetition within an investment statement; and
-- • clarify that investment statements are subject to the advertisement provisions in *[Parts 3](#DLM2284216) and [4](#DLM2284218)*.
-
-#### Changes to Part relating to advertisements
-
-These changes—
-
-- • require an advertisement not to be inconsistent with an investment statement. In addition, the regulation that concerns consistency clarifies that it relates to the investment statement, prospectus, or disclosure statement for the securities to which the advertisement relates (rather than a document referred to in the advertisement); and
-- • apply *[regulation 26](#DLM2291550)* (which relates to asset disclosures) to participatory schemes, unit trusts, life insurance companies, and superannuation schemes. The regulation is also changed to enable advertisements to state the amounts of assets and liabilities if these amounts are contained in an interim statement of financial position that is contained in a registered prospectus or attached to a certificate that extends the life of a prospectus under [section 37A(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act. The regulation is also amended to clarify that it does not prevent an advertisement from containing or referring to a statement of financial position or summary statement of financial position prepared in accordance with generally accepted accounting practice; and
-- omit an obsolete regulation relating to capital; and
-- • restrict statements in advertisements that securities are secured for all kinds of securities, not just for participatory securities; and
-- allow, in the case of an advertisement containing prospective financial information, the principal assumptions and method of calculation to be contained in the advertisement rather than requiring those matters to be in the prospectus; and
-- • enable a director to authorise an agent to sign the certificate required for advertisements on his or her behalf; and
-- the provision that provides exceptions from the requirement for a certificate for an advertisement (*regulation 31*) is amended to clarify that the advertisement must contain all of the specified information that is applicable (but no other information). The exception is also amended to ensure that the requirement to provide contact details is technologically neutral; and
-- • provide that a publisher, an operator of a broadcasting station, or an exhibitor of a film who distributes an advertisement is liable under *[regulation 33](#DLM2291556)* only when the person knows, or ought reasonably to know, that a certificate has not been completed for the advertisement. This change reverses the current burden of proof. The offence is also extended to cover distributions of an advertisement by means of an Internet site.
-
-#### Changes to Part relating to restrictions on content of registered prospectuses and advertisements
-
-The main effects of the changes to this Part are to—
-
-- • prohibit a registered prospectus or an advertisement from implying (as well as stating) that investments in securities are safe or free from risk; and
-- • prohibit a registered prospectus or an advertisement from stating or implying that the prospectus, advertisement, or offer has been approved by the Securities Commission or Registrar of Companies; and
-- • revoke the prohibition on prospectuses or advertisements referring to securities as mortgage debentures; and
-- extend the provision relating to rates of interest and taxation of interest to cover all returns in the nature of income; and
-- clarify that an advertisement must not refer to any tax advantages in holding the securities unless a registered prospectus or disclosure statement that is referred to in the advertisement sets out a full statement of those advantages; and
-- • replace [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the 1983 regulations with a less prescriptive provision that is directed at any securities market (*[regulation 39](#DLM2291561)*).
-
-#### Changes to Part relating to miscellaneous provisions
-
-These changes remove redundant provisions ([regulations 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) and [28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) and (2) of the 1983 regulations). Certain provisions have been moved into this Part (for example, the provision relating to request disclosure).
-
-#### Changes to schedules relating to content of full registered prospectuses
-
-The changes to these schedules implement a number of common changes with the following effects:
-
-- disclosure of the price or other consideration to be paid or provided for the securities has been made more flexible to deal with situations where the price or other consideration is not a fixed amount:
-- • disclosure of the statute or other authority by or under which the issuer is incorporated or registered is required in some cases:
-- • the information that must be disclosed for directors, promoters, auditors, and advisers is made consistent for each type of security:
-- • only restrictions on directors’ powers need to be disclosed, not modifications and exceptions. This requirement is extended to other issuers as well as issuers that are companies under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569):
-- • the requirements for disclosure of the nature and use of assets of the issuer are extended to all principal assets, not just principal fixed assets. Whether or not the assets are subject to obligations in favour of third parties that affect the issuer’s right to dispose of the assets must also be disclosed:
-- • disclosure is now also required of fundamental uncertainties stated in an auditor’s report, and not only of qualifications:
-- • the requirements for disclosure of interests of directors, promoters, and managers are now consistent for each type of security:
-- • the prescriptive requirements as to the contents of financial statements for prospectuses for equity, debt, and participatory securities are removed. Instead, financial statements must comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and, accordingly, must comply with generally accepted accounting practice and be audited:
-- • summary financial statements must be prepared in accordance with FRS-43 (except in the case of superannuation schemes). In the case of superannuation schemes, the requirement to distinguish between realised and unrealised net gains or losses on investments is removed:
-- • interim financial statements must now comply with NZ IAS 34, and statements must also be included as to material changes since the audited financial statements and as to material related party transactions:
-- • references to the Companies Act 1955 and to memoranda or articles of association are removed throughout the schedules.
-
-In addition to these common changes, there are some further specific changes to these schedules as follows:
-
-- • registered prospectuses for equity securities must disclose the method of removal of directors and other methods by which directors may vacate office (as well as the method of appointment) if those methods are materially different from the method set out in the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) (unless the issuer is a party to a listing agreement with a registered exchange):
-- registered prospectuses for equity securities and participatory securities must contain prospective financial statements in circumstances where only a prospective statement of cash flows was required under the [1983 regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) (for example, in the context of an initial flotation of equity securities). However, prospective financial statements are not required if the directors of the issuer are of the opinion that those statements would be misleading:
-- • the requirement for registered prospectuses for participatory securities to provide all terms of the deed of participation is replaced with a requirement to state the date of the deed and a summary of its principal terms.
-
-#### Changes to schedule on investment statements
-
-This schedule is changed as follows:
-
-- • the names of directors of the issuer and of the manager must be disclosed in the investment statement:
-- • the investment statement must disclose the method by which a subscriber must pay any money, rather than the place at which payment must be made. This ensures that the disclosure requirement is technologically neutral:
-- the statement to the effect that the prospectus, and financial statements and other documents of, or relating to, the issuer or scheme are filed on a public register at the Companies Office now refers to the Internet site of the Companies Office:
-- • it is made clear that *[clause 20(a)](#DLM1862032)* (which relates to a statement describing the type of information that is required to be, or otherwise will be, available on request from the issuer) concerns information that relates to the issuer or the securities being offered.
-
-#### Other changes
-
-In addition,—
-
-- • the certificate for advertisements is amended to refer to the investment statement; and
-- • [Schedule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the 1983 regulations is revoked because it refers to information required by a section of the Act that has been repealed.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 27 August 2009.
 
-These regulations are administered by the Ministry of Economic Development.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 31 January 2010, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities (Moratorium) Regulations 2009 (SR 2009/395): [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/395-securities-moratorium-regulations-2009.md)
