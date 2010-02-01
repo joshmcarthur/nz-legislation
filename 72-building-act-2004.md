@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2009-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2010-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2009
+**Version as at:** 1 February 2010
 
 **Assent:** 24 August 2004
 
@@ -342,6 +342,12 @@ In this Act, unless the context otherwise requires,—
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of this Act
 
+**minor customisation**, in relation to an application for a building consent that incorporates plans and specifications that have national multiple-use approval, means a minor modification, addition, or variation to those plans and specifications that is permitted by regulations made under [section 402(1)(kc)](#DLM309069)
+
+**minor variation** means a minor modification, addition, or variation to a building consent that is permitted by regulations made under [section 402(1)(kd)](#DLM309069)
+
+**national multiple-use approval** means an approval issued by the chief executive under [section 30F](#DLM2719422)
+
 **natural hazard** has the meaning given to it by [section 71](#DLM306818)
 
 **network utility operator** means a person who—
@@ -504,6 +510,9 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **employee** paragraph (a): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 7 **estimated value**: amended, on 15 March 2008, by [section 6(2)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **large dam**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
+- Section 7 **minor customisation**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
+- Section 7 **minor variation**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
+- Section 7 **national multiple-use approval**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
 - Section 7 **network utility operator** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 7 **owner** paragraph (b)(ii): substituted, on 15 March 2008, by [section 6(3)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **prescribed fee**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
@@ -624,6 +633,7 @@ Under this Act, the chief executive—
 
 - (a) issues compliance documents and reviews those documents; and
 - (b) warns against, or bans the use of, particular building methods or products; and
+- (ba) determines applications for national multiple-use approvals; and
 - (c) specifies the kinds of applications for a building consent that must be copied to the New Zealand Fire Service Commission under [section 46](#DLM306382); and
 - (d) monitors and reports annually to the Minister in accordance with [section 169](#DLM307366); and
 - (e) publishes guidance information on the requirements of this Act and the building code; and
@@ -647,6 +657,7 @@ Under this Act, the chief executive—
 
 <details><summary>Amendment history</summary>
 
+- Section 11(ba): inserted, on 1 February 2010, by [section 6](../2009/25-building-amendment-act-2009.md#DLM1524724) of the Building Amendment Act 2009 (2009 No 25).
 - Section 11(f): amended, on 14 April 2005, by [section 16(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 11(h): amended, on 14 April 2005, by [section 3(4)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
 
@@ -746,7 +757,8 @@ Under this Act, a regional authority—
 
 - (a) that all building work must comply with the building code to the extent required by this Act:
 - (b) how compliance with the building code is to be established:
-- (c) that a project information memorandum must be obtained before a building consent is issued:
+- (ba) the effect of a national multiple-use approval and how to apply for one:
+- (c) when a project information memorandum is required and how to apply for one:
 - (d) when a building consent is required and how to apply for one:
 - (e) that an applicant for a building consent is liable to pay a levy to the chief executive if the application is granted:
 - (f) that restricted building work must be carried out or supervised by 1 or more licensed building practitioners:
@@ -761,6 +773,13 @@ Under this Act, a regional authority—
 - (o) for regional authorities to perform functions relating to dams.
 
 (2) This section is intended only as a guide to the general scheme and effect of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1)(ba): inserted, on 1 February 2010, by [section 7(1)](../2009/25-building-amendment-act-2009.md#DLM1524725) of the Building Amendment Act 2009 (2009 No 25).
+- Section 15(1)(c): substituted, on 1 February 2010, by [section 7(2)](../2009/25-building-amendment-act-2009.md#DLM1524725) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
 
 <a id="DLM306335"></a>
 
@@ -806,7 +825,8 @@ All building work must comply with the building code to the extent required by t
 - (a) compliance with regulations referred to in [section 20](#DLM306344):
 - (b) compliance with the provisions of a compliance document:
 - (c) a determination to that effect made by the chief executive under [subpart 1](#DLM307364) of Part 3:
-- (d) a current product certificate issued under [section 269](#DLM308249), if any relevant condition in that product certificate is met:
+- (ca) a current national multiple-use approval issued under [section 30F](#DLM2719422), if every relevant condition in that national multiple-use approval is met:
+- (d) a current product certificate issued under [section 269](#DLM308249), if every relevant condition in that product certificate is met:
 - (e) to the extent that compliance with a requirement imposed by regulations made under the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) or the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) is compliance with any particular provisions of the building code, a certificate issued under any of those regulations to the effect that any energy work complies with those requirements.
 
 (2) In considering whether something complies with the building code, a building consent authority or, as the case may be, a regional authority—
@@ -819,6 +839,8 @@ All building work must comply with the building code to the extent required by t
 <details><summary>Amendment history</summary>
 
 - Section 19(1): amended, on 14 April 2005, by [section 16(2)(b)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
+- Section 19(1)(ca): inserted, on 1 February 2010, by [section 8(1)](../2009/25-building-amendment-act-2009.md#DLM1524726) of the Building Amendment Act 2009 (2009 No 25).
+- Section 19(1)(d): amended, on 1 February 2010, by [section 8(2)](../2009/25-building-amendment-act-2009.md#DLM1524726) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -1040,6 +1062,192 @@ A person may comply with a compliance document in order to comply with the provi
 - (a) explain the reasons for his or her decision; or
 - (b) state where copies of that explanation may be obtained.
 
+### National multiple-use approvals
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2010, by [section 9](../2009/25-building-amendment-act-2009.md#DLM1524727) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
+
+<a id="DLM2719417"></a>
+
+#### 30A National multiple-use approval establishes compliance with building code
+
+(1) A national multiple-use approval establishes that the plans and specifications to which it relates comply with the building code.
+
+(2) To avoid doubt, a national multiple-use approval does not confer the right to carry out building work that requires a building consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 30A: inserted, on 1 February 2010, by [section 9](../2009/25-building-amendment-act-2009.md#DLM1524727) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
+
+<a id="DLM2719418"></a>
+
+#### 30B How to apply for national multiple-use approval
+
+(1) An application for a national multiple-use approval must—
+
+- (a) be made in writing; and
+- (b) be given, in the prescribed form and manner (if any), to the chief executive; and
+- (c) contain the prescribed information (if any); and
+- (d) be accompanied by plans and specifications that are—
+  - (i) required by regulations made under [section 402](#DLM309069); or
+  - (ii) if the regulations do not so require, required by the chief executive; and
+- (e) if the application relates to building work for which a compliance schedule is required, be accompanied by a list of all specified systems for the building; and
+- (f) contain or be accompanied by any other information that the chief executive reasonably requires.
+
+(2) An application for an amendment to a national multiple-use approval must be made as if it were an application for a national multiple-use approval, and [sections 30A to 30H](#DLM2719417) apply with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 30B: inserted, on 1 February 2010, by [section 9](../2009/25-building-amendment-act-2009.md#DLM1524727) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
+
+<a id="DLM2719419"></a>
+
+#### 30C Applications for national multiple-use approval relating to design work that is restricted building work
+
+(1) This section applies if an application for a national multiple-use approval is accompanied by plans and specifications that contain design work (relating to building work) that is design work of a kind declared by the Governor-General by Order in Council to be restricted building work for the purposes of this Act.
+
+(2) The design work referred to in subsection (1) must be carried out or supervised by 1 or more licensed building practitioners who are licensed to carry out or supervise that work.
+
+(3) The plans and specifications that contain the design work referred to in subsection (1) must be accompanied by a memorandum—
+
+- (a) provided by 1 or more licensed building practitioners who carried out or supervised that design work; and
+- (b) that identifies that design work; and
+- (c) that states—
+  - (i) that the design work complies with the building code; or
+  - (ii) whether waivers or modifications of the building code are required and, if so, what those waivers or modifications are.
+
+<details><summary>Amendment history</summary>
+
+- Section 30C: inserted, on 1 February 2010, by [section 9](../2009/25-building-amendment-act-2009.md#DLM1524727) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
+
+<a id="DLM2719420"></a>
+
+#### 30D Chief executive must decide whether to accept, for processing, application for national multiple-use approval
+
+(1) The chief executive must, as soon as practicable after receiving an application for a national multiple-use approval,—
+
+- (a) decide whether to accept that application for processing; and
+- (b) give written notice of his or her decision to the applicant; and
+- (c) if the chief executive decides to refuse to accept the application for processing, state the reasons for the refusal in the notice given under paragraph (b).
+
+(2) The chief executive may require further reasonable information in respect of the application.
+
+(3) The chief executive may refuse to accept for processing an application for a national multiple-use approval only if the chief executive is satisfied, on reasonable grounds, that the application—
+
+- (a) does not meet the requirements of this Act; or
+- (b) includes a building method or product in relation to which the chief executive has publicly notified a ban under [section 26](#DLM306354); or
+- (c) does not meet the prescribed eligibility criteria (if any) for a national multiple-use approval.
+
+<details><summary>Amendment history</summary>
+
+- Section 30D: inserted, on 1 February 2010, by [section 9](../2009/25-building-amendment-act-2009.md#DLM1524727) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
+
+<a id="DLM2719421"></a>
+
+#### 30E Processing application for national multiple-use approval
+
+(1) The chief executive must, after accepting for processing an application for a national multiple-use approval, decide whether to—
+
+- (a) issue the national multiple-use approval; or
+- (b) refuse to issue the national multiple-use approval.
+
+(2) If regulations made under [section 402(1)(kb)](#DLM309069) are in force, the chief executive must make the decision referred to in subsection (1) within the period of time prescribed in those regulations.
+
+(3) The chief executive may require further reasonable information in respect of an application for a national multiple-use approval before making the decision referred to in subsection (1), and any prescribed period of time within which that decision must be made is suspended until the chief executive receives that information.
+
+<details><summary>Amendment history</summary>
+
+- Section 30E: inserted, on 1 February 2010, by [section 9](../2009/25-building-amendment-act-2009.md#DLM1524727) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
+
+<a id="DLM2719422"></a>
+
+#### 30F Issue of national multiple-use approval
+
+(1) The chief executive must issue a national multiple-use approval if he or she is satisfied, on reasonable grounds, that—
+
+- (a) the application meets the requirements of [section 30B](#DLM2719418); and
+- (b) the applicant has paid the prescribed fee (if any); and
+- (c) the application meets the prescribed eligibility criteria for a national multiple-use approval (if any); and
+- (d) the application does not involve the use of a building method or product in relation to which the chief executive has publicly notified a ban under [section 26](#DLM306354); and
+- (e) if building work were properly completed in accordance with the plans and specifications that accompanied the application, that building work would comply with the building code.
+
+(2) A national multiple-use approval may be issued subject to—
+
+- (a) a waiver or modification of the building code; and
+- (b) 1 or more conditions, including, but not limited to, conditions that the approval applies only—
+  - (i) in specified regions; or
+  - (ii) in specified climates or conditions; or
+  - (iii) to specified aspects of the building work; or
+  - (iv) if the building work complies with specified requirements.
+
+<details><summary>Amendment history</summary>
+
+- Section 30F: inserted, on 1 February 2010, by [section 9](../2009/25-building-amendment-act-2009.md#DLM1524727) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
+
+<a id="DLM2719423"></a>
+
+#### 30G Refusal to issue national multiple-use approval
+
+If the chief executive is not satisfied of the matters in [section 30F](#DLM2719422), the chief executive must refuse to issue a national multiple-use approval and must give the applicant written notice of—
+
+- (a) the refusal; and
+- (b) the reasons for the refusal.
+
+<details><summary>Amendment history</summary>
+
+- Section 30G: inserted, on 1 February 2010, by [section 9](../2009/25-building-amendment-act-2009.md#DLM1524727) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
+
+<a id="DLM2719424"></a>
+
+#### 30H Suspension or revocation of national multiple-use approval
+
+(1) The chief executive may, at any time, suspend or revoke a national multiple-use approval, if the chief executive is satisfied that—
+
+- (a) the approval was obtained by fraud, misrepresentation, or the concealment of facts; or
+- (b) the approval no longer meets the prescribed eligibility criteria for a national multiple-use approval; or
+- (c) building work properly completed in accordance with the approval will no longer comply with the building code because of an amendment to the code.
+
+(2) Before revoking or suspending a national multiple-use approval the chief executive must give the holder of the approval a reasonable opportunity to be heard.
+
+(3) When suspending a national multiple-use approval, the chief executive must—
+
+- (a) give the holder of the approval a reasonable period to rectify the matter that led to the suspension of the national multiple-use approval; and
+- (b) lift the suspension if the chief executive is satisfied that the holder of the approval has rectified the matter within that period.
+
+(4) Despite subsections (1) and (3), the chief executive must not suspend or revoke a national multiple-use approval if—
+
+- (a) amendments are made to—
+  - (i) the prescribed eligibility criteria for a national multiple-use approval; or
+  - (ii) the building code; and
+- (b) the national multiple-use approval no longer meets the eligibility criteria, or complies with the building code, solely as a result of those amendments.
+
+(5) The limit in subsection (4) applies only during the period of 3 months after the date on which the amendments referred to in that subsection come into force.
+
+(6) The chief executive must record the suspension or revocation of a national multiple-use approval in the register of national multiple-use approvals.
+
+<details><summary>Amendment history</summary>
+
+- Section 30H: inserted, on 1 February 2010, by [section 9](../2009/25-building-amendment-act-2009.md#DLM1524727) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
+
 <a id="DLM306360"></a>
 
 ### Subpart 3 Building work—Project information memoranda and building consents
@@ -1057,8 +1265,14 @@ A person may comply with a compliance document in order to comply with the provi
 
 (2) Subsection (1) does not apply if—
 
-- (a) the building consent authority is the territorial authority for the district in which the proposed building work is to be situated (in which case the territorial authority must issue the project information memorandum for the building work and provide a copy of the memorandum to the owner); or
+- (a) the building consent authority is the territorial authority for the district in which the proposed building work is to be situated; or
 - (b) a project information memorandum has been issued before the application for a building consent is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2)(a): amended, on 1 February 2010, by [section 10](../2009/25-building-amendment-act-2009.md#DLM1524737) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
 
 <a id="DLM306363"></a>
 
@@ -1118,6 +1332,8 @@ An owner may apply to a territorial authority for a project information memorand
 
 #### 35 Content of project information memorandum
 
+(1AA) A project information memorandum must be issued in the prescribed form (if any).
+
 (1) A project information memorandum must include—
 
 - (a) information likely to be relevant to the proposed building work that identifies—
@@ -1157,6 +1373,7 @@ An owner may apply to a territorial authority for a project information memorand
 
 <details><summary>Amendment history</summary>
 
+- Section 35(1AA): inserted, on 1 February 2010, by [section 11](../2009/25-building-amendment-act-2009.md#DLM1524738) of the Building Amendment Act 2009 (2009 No 25).
 - Section 35(1)(h): amended, on 15 March 2008, by [section 10](../2008/4-building-amendment-act-2008.md#DLM1149769) of the Building Amendment Act 2008 (2008 No 4).
 - Section 35(1)(i): added, on 15 March 2008, by [section 10](../2008/4-building-amendment-act-2008.md#DLM1149769) of the Building Amendment Act 2008 (2008 No 4).
 
@@ -1164,25 +1381,52 @@ An owner may apply to a territorial authority for a project information memorand
 
 <a id="DLM306371"></a>
 
-#### 36 Territorial authority may attach development contribution notice to project information memorandum
+#### 36 Territorial authority may issue development contribution notice
 
-If a territorial authority considers that a development contribution under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) is payable by the owner, the territorial authority may attach to the project information memorandum a notice, in the prescribed form, to the effect that a code compliance certificate for the building work will not be issued unless the development contribution is paid (**development contribution notice**).
+(1) This section applies if a territorial authority considers that a development contribution under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) is payable by the owner.
+
+(2) The territorial authority must issue a notice, in the prescribed form, to the effect that a code compliance certificate for the building work will not be issued unless the development contribution is paid (**development contribution notice**).
+
+(3) The development contribution notice must be—
+
+- (a) attached to the project information memorandum; or
+- (b) if no project information memorandum has been applied for, provided to the building consent authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 36: substituted, on 1 February 2010, by [section 12](../2009/25-building-amendment-act-2009.md#DLM1524739) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
 
 <a id="DLM306372"></a>
 
-#### 37 Territorial authority must attach additional certificate to project information memorandum
+#### 37 Territorial authority must issue certificate if resource consent required
 
 (1) This section applies if a territorial authority considers that—
 
 - (a) a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) has not yet been obtained; and
-- (b) the resource consent will or may materially affect building work to which a project information memorandum relates.
+- (b) the resource consent will or may materially affect building work to which a project information memorandum or an application for a building consent relates.
 
-(2) The territorial authority must attach to the project information memorandum a certificate, in the prescribed form, to the effect that until the resource consent has been obtained—
+(2) The territorial authority must issue a certificate, in the prescribed form, to the effect that until the resource consent has been obtained—
 
 - (a) no building work may proceed; or
 - (b) building work may only proceed to the extent stated in the certificate.
 
+(3) The certificate must be—
+
+- (a) attached to the project information memorandum; or
+- (b) if no project information memorandum has been applied for, provided to the building consent authority.
+
 1991 No 150 s 35(1A)
+
+<details><summary>Amendment history</summary>
+
+- Section 37 heading: substituted, on 1 February 2010, by [section 13(1)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
+- Section 37(1)(b): amended, on 1 February 2010, by [section 13(2)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
+- Section 37(2): amended, on 1 February 2010, by [section 13(3)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
+- Section 37(3): added, on 1 February 2010, by [section 13(4)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
 
 <a id="DLM306373"></a>
 
@@ -1196,14 +1440,20 @@ If a project information memorandum contains information previously supplied to 
 
 #### 39 Territorial authority must advise New Zealand Historic Places Trust in certain circumstances
 
-(1) If the conditions set out in subsection (2) apply, a territorial authority must advise the New Zealand Historic Places Trust within 5 days after receiving an application for a project information memorandum.
+(1) This section applies if—
 
-(2) The conditions are—
+- (a) an application for a project information memorandum, or for a building consent, affects a registered historic place, historic area, wāhi tapu, or wāhi tapu area; and
+- (b) the territorial authority has not previously advised the New Zealand Historic Places Trust about the building work to which that application relates.
 
-- (a) that the application affects a registered historic place, historic area, wāhi tapu, or wāhi tapu area; and
-- (b) that the territorial authority has not previously issued a project information memorandum for the building work to which the application applies.
+(2) The territorial authority must advise the New Zealand Historic Places Trust within 5 days after receiving the application.
 
 1991 No 150 s 30(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 39: substituted, on 1 February 2010, by [section 14](../2009/25-building-amendment-act-2009.md#DLM1524743) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
 
 ### Building consents
 
@@ -1284,6 +1534,9 @@ If a project information memorandum contains information previously supplied to 
 - (b) be accompanied by plans and specifications that are—
   - (i) required by regulations made under [section 402](#DLM309069); or
   - (ii) if the regulations do not so require, required by a building consent authority; and
+- (ba) if a national multiple-use approval has been issued in relation to some or all of the plans and specifications required under paragraph (b), be accompanied by—
+  - (i) a copy of that national multiple-use approval; and
+  - (ii) details of any proposed minor customisations; and
 - (c) contain or be accompanied by any other information that the building consent authority reasonably requires; and
 - (d) be accompanied by the charge fixed by the building consent authority; and
 - (e) in the case of an application for a building consent that relates to restricted building work, state the name of each licensed building practitioner who, as far as the applicant is aware at the time the application is made, will be involved in carrying out or supervising the restricted building work that is the subject of the application; and
@@ -1298,30 +1551,71 @@ If a project information memorandum contains information previously supplied to 
     - (B) added to the building in the course of the building work:
     - (C) removed from the building in the course of the building work.
 
-(2) If an application for a building consent relates to design work (relating to building work) that is design work of a kind declared by the Governor-General by Order in Council to be restricted building work for the purposes of this Act, any plans and specifications referred to in subsection (1) that accompany the application must—
+(2) If an application for a building consent is accompanied by plans and specifications that contain design work (relating to building work) that is design work of a kind declared by the Governor-General by Order in Council to be restricted building work for the purposes of this Act, that design work must be carried out or supervised by 1 or more licensed building practitioners who are licensed to carry out or supervise that work.
 
-- (a) be prepared by, or under the supervision of, 1 or more licensed building practitioners; and
-- (b) be the subject of a memorandum—
-  - (i) prepared by 1 or more licensed building practitioners who carried out or supervised the restricted building work; and
-  - (ii) that identifies that work; and
-  - (iii) that is provided with the plans and specifications.
+(3) The plans and specifications that contain the design work referred to in subsection (2) must be accompanied by a memorandum—
 
-(3) *\[Repealed\]*
+- (a) provided by 1 or more licensed building practitioners who carried out or supervised that design work; and
+- (b) that identifies that design work; and
+- (c) that states—
+  - (i) that the design work complies with the building code; or
+  - (ii) whether waivers or modifications of the building code are required and, if so, what those waivers or modifications are.
 
-(4) The memorandum under subsection (2)(b) must state, if the restricted building work was to be properly completed in accordance with the plans and specifications that accompanied the application,—
+(4) An application for an amendment to a building consent must,—
 
-- (a) that the restricted building work will comply with the building code; or
-- (b) whether waivers or modifications are required to the building code and, if so, what those waivers or modifications are.
+- (a) in the case of a minor variation, be made in accordance with [section 45A](#DLM2719457); and
+- (b) in all other cases, be made as if it were an application for a building consent, and this section, and [sections 48 to 51](#DLM306384) apply with any necessary modifications.
 
-(5) An application for an amendment to a building consent must be made as if it were an application for a building consent, and this section applies with any necessary modifications.
+(5) *\[Repealed\]*
 
 1991 No 150 s 33(2), (4)
 
 <details><summary>Amendment history</summary>
 
-- Section 45(2): substituted, on 15 March 2008, by [section 11(1)](../2008/4-building-amendment-act-2008.md#DLM1149771) of the Building Amendment Act 2008 (2008 No 4).
-- Section 45(3): repealed, on 15 March 2008, by [section 11(2)](../2008/4-building-amendment-act-2008.md#DLM1149771) of the Building Amendment Act 2008 (2008 No 4).
-- Section 45(4): amended, on 15 March 2008, by [section 11(3)](../2008/4-building-amendment-act-2008.md#DLM1149771) of the Building Amendment Act 2008 (2008 No 4).
+- Section 45(1)(ba): inserted, on 1 February 2010, by [section 15(1)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
+- Section 45(2): substituted, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
+- Section 45(3): substituted, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
+- Section 45(4): substituted, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
+- Section 45(5): repealed, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
+
+<a id="DLM2719457"></a>
+
+#### 45A Minor variations to building consents
+
+(1) An application for a minor variation to a building consent—
+
+- (a) is not required to be made in the prescribed form; but
+- (b) must comply with all other applicable requirements of [section 45](#DLM306381).
+
+(2) [Sections 48 to 50](#DLM306384) apply, with all necessary modifications, to an application for a minor variation.
+
+(3) A building consent authority that grants a minor variation—
+
+- (a) must record the minor variation in writing; but
+- (b) is not required to issue an amended building consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 45A: inserted, on 1 February 2010, by [section 16](../2009/25-building-amendment-act-2009.md#DLM1524746) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
+
+<a id="DLM2719458"></a>
+
+#### 45B Changes to plans and specifications that have national multiple-use approval
+
+(1) When applying for a building consent in reliance on plans and specifications for which a national multiple-use approval has been issued, or for an amendment to such a building consent under [section 45(4)](#DLM306381), changes may be made to those plans and specifications if—
+
+- (a) the changes are permitted under the terms of the national multiple-use approval; or
+- (b) the changes are minor customisations permitted by regulations made under [section 402(1)(kc)](#DLM309069).
+
+(2) If any other changes are made to the plans and specifications referred to in subsection (1), the national multiple-use approval does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 45B: inserted, on 1 February 2010, by [section 16](../2009/25-building-amendment-act-2009.md#DLM1524746) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -1352,12 +1646,17 @@ If a project information memorandum contains information previously supplied to 
 
 #### 48 Processing application for building consent
 
-(1) A building consent authority must, within 20 working days after receiving an application for a building consent that complies with [section 45](#DLM306381),—
+(1) After receiving an application for a building consent that complies with [section 45](#DLM306381), a building consent authority must, within the time limit specified in subsection (1A),—
 
 - (a) grant the application; or
 - (b) refuse the application.
 
-(2) A building consent authority may, within the period specified in subsection (1), require further reasonable information in respect of the application, and, if it does so, the period is suspended until it receives that information.
+(1A) The time limit is—
+
+- (a) if the application includes plans and specifications in relation to which a national multiple-use approval has been issued, within 10 working days after receipt by the building consent authority of the application; and
+- (b) in all other cases, within 20 working days after receipt by the building consent authority of the application.
+
+(2) A building consent authority may, within the period specified in subsection (1A), require further reasonable information in respect of the application, and, if it does so, the period is suspended until it receives that information.
 
 (3) In deciding whether to grant or refuse an application for a building consent, the building consent authority must have regard to—
 
@@ -1367,6 +1666,14 @@ If a project information memorandum contains information previously supplied to 
 (4) Subsection (3) does not limit [section 49(1)](#DLM306385).
 
 1991 No 150 s 34(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 48(1): substituted, on 1 February 2010, by [section 17(1)](../2009/25-building-amendment-act-2009.md#DLM1524748) of the Building Amendment Act 2009 (2009 No 25).
+- Section 48(1A): inserted, on 1 February 2010, by [section 17(1)](../2009/25-building-amendment-act-2009.md#DLM1524748) of the Building Amendment Act 2009 (2009 No 25).
+- Section 48(2): amended, on 1 February 2010, by [section 17(2)](../2009/25-building-amendment-act-2009.md#DLM1524748) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
 
 <a id="DLM306385"></a>
 
@@ -1408,9 +1715,10 @@ If a building consent authority refuses to grant an application for a building c
 
 - (a) be issued in the prescribed form; and
 - (b) have attached to it a copy of—
-  - (i) the project information memorandum for the building work to which the building consent relates; and
+  - (i) the project information memorandum (if any) for the building work to which the building consent relates; and
   - (ii) a development contribution notice under [section 36](#DLM306371) (if any); and
   - (iii) a certificate issued under [section 37](#DLM306372) (if any); and
+- (ba) contain confirmation that the New Zealand Historic Places Trust has been notified under [section 39](#DLM306374) (if applicable); and
 - (c) if a compliance schedule is required as a result of the building work, state—
   - (i) the specified systems that must be covered by the compliance schedule; and
   - (ii) the performance standards for the specified systems that are required by the building code; and
@@ -1423,15 +1731,20 @@ If a building consent authority refuses to grant an application for a building c
 - (a) relieve the owner of the building or proposed building to which the building consent relates of any duty or responsibility under any other Act relating to or affecting the building or proposed building; or
 - (b) permit the construction, alteration, demolition, or removal of the building or proposed building if that construction, alteration, demolition, or removal would be in breach of any other Act.
 
-(3) If a building consent authority does not receive a project information memorandum from the territorial authority within the time required in [section 34(1)](#DLM306365) or, as the case may be, section 34(3), the building consent authority may issue the building consent despite subsection (1)(b)(i).
+(3) If a building consent authority does not, within the time limit for granting the building consent, receive from the territorial authority any document or information required for compliance with subsection (1)(b) or (ba), the building consent authority may grant the building consent despite that subsection.
 
-(4) However, the building consent authority must, on receiving the project information memorandum from the territorial authority, provide the owner with a copy of—
-
-- (a) the project information memorandum; and
-- (b) a development contribution notice under [section 36](#DLM306371) (if any); and
-- (c) a certificate issued under [section 37](#DLM306372) (if any).
+(4) However, the building consent authority must, on receiving the document or information referred to in subsection (3), provide the owner with the document or information.
 
 1991 No 150 s 35(1), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1)(b)(i): amended, on 1 February 2010, by [section 18(1)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
+- Section 51(1)(ba): inserted, on 1 February 2010, by [section 18(2)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
+- Section 51(3): substituted, on 1 February 2010, by [section 18(3)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
+- Section 51(4): substituted, on 1 February 2010, by [section 18(3)](../2009/25-building-amendment-act-2009.md#DLM1524749) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
 
 <a id="DLM306388"></a>
 
@@ -1697,11 +2010,12 @@ If a territorial authority grants a building consent subject to a waiver or modi
 
 (2) If this section applies, the chief executive may grant a waiver or modification only in a determination issued under [subpart 1](#DLM307364) of Part 3.
 
-(3) This section does not apply to a waiver or modification of the building code that relates to a new building.
+(3) This section does not apply to a waiver or modification of the building code that relates to a new building or that is contained in a national multiple-use approval.
 
 <details><summary>Amendment history</summary>
 
 - Section 69(1)(b): amended, on 15 March 2008, by [section 12](../2008/4-building-amendment-act-2008.md#DLM1149772) of the Building Amendment Act 2008 (2008 No 4).
+- Section 69(3): amended, on 1 February 2010, by [section 19](../2009/25-building-amendment-act-2009.md#DLM1524750) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -1788,7 +2102,7 @@ Despite [section 71](#DLM306818), a building consent authority that is a territo
 - (b) in the case of an application made by, or on behalf of, the owners of Māori land, the Registrar of the Maori Land Court; and
 - (c) in any other case, the Registrar-General of Land.
 
-(2) The notification under subsection (1)(a) or (b) must be accompanied by a copy of the project information memorandum that relates to the building consent in question.
+(2) The notification under subsection (1)(a) or (b) must be accompanied by a copy of any project information memorandum that has been issued and that relates to the building consent in question.
 
 (3) The notification under subsection (1)(c) must identify the natural hazard concerned.
 
@@ -1797,6 +2111,7 @@ Despite [section 71](#DLM306818), a building consent authority that is a territo
 <details><summary>Amendment history</summary>
 
 - Section 73(1): amended, on 15 March 2008, by [section 14](../2008/4-building-amendment-act-2008.md#DLM1149774) of the Building Amendment Act 2008 (2008 No 4).
+- Section 73(2): amended, on 1 February 2010, by [section 20](../2009/25-building-amendment-act-2009.md#DLM1524751) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -1806,7 +2121,7 @@ Despite [section 71](#DLM306818), a building consent authority that is a territo
 
 (1) On receiving a notification under [section 73](#DLM306820),—
 
-- (a) the Surveyor-General or the Registrar of the Maori Land Court, as the case may be, must enter in his or her records the particulars of the notification together with a copy of the project information memorandum that accompanied the notification:
+- (a) the Surveyor-General or the Registrar of the Maori Land Court, as the case may be, must enter in his or her records the particulars of the notification together with a copy of any project information memorandum that accompanied the notification:
 - (b) the Registrar-General of Land must record, as an entry on the certificate of title to the land on which the building work is carried out,—
   - (i) that a building consent has been granted under [section 72](#DLM306819); and
   - (ii) particulars that identify the natural hazard concerned.
@@ -1823,6 +2138,12 @@ Despite [section 71](#DLM306818), a building consent authority that is a territo
 
 1991 No 150 s 36(5), (6), (7)
 
+<details><summary>Amendment history</summary>
+
+- Section 74(1)(a): amended, on 1 February 2010, by [section 21](../2009/25-building-amendment-act-2009.md#DLM1524752) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
+
 ### Limitations and restrictions on building consents: Construction of building on 2 or more allotments
 
 <a id="DLM306823"></a>
@@ -1831,12 +2152,19 @@ Despite [section 71](#DLM306818), a building consent authority that is a territo
 
 (1) This section applies if—
 
-- (a) an application for a project information memorandum relates to the construction of a building on land that is comprised, or partly comprised, of 2 or more allotments of 1 or more existing subdivisions (whether comprised in the same certificate of title or not); and
+- (a) an application for a project information memorandum or for a building consent relates to the construction of a building on land that is comprised, or partly comprised, of 2 or more allotments of 1 or more existing subdivisions (whether comprised in the same certificate of title or not); and
 - (b) those allotments are held by the owner in fee simple.
 
-(2) The territorial authority must state in the project information memorandum that, as a condition of the grant of a building consent for the building work to which the project information memorandum relates, 1 or more of those allotments specified by the territorial authority (the **specified allotments**) must not be transferred or leased except in conjunction with any specified other or others of those allotments.
+(2) The territorial authority must issue a certificate that states that, as a condition of the grant of a building consent for the building work to which the application relates, 1 or more of those allotments specified by the territorial authority (the **specified allotments**) must not be transferred or leased except in conjunction with any specified other or others of those allotments.
 
 1991 No 150 s 37(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 75(1)(a): amended, on 1 February 2010, by [section 22(1)](../2009/25-building-amendment-act-2009.md#DLM1524753) of the Building Amendment Act 2009 (2009 No 25).
+- Section 75(2): substituted, on 1 February 2010, by [section 22(2)](../2009/25-building-amendment-act-2009.md#DLM1524753) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
 
 <a id="DLM306824"></a>
 
@@ -1855,7 +2183,7 @@ Despite [section 71](#DLM306818), a building consent authority that is a territo
 
 #### 77 Building consent must not be granted until condition is imposed under section 75
 
-(1) A building consent authority must not grant a building consent for building work to which [section 75](#DLM306823) applies until the territorial authority has issued a certificate imposing the condition referred to in section 75(2).
+(1) A building consent authority must not grant a building consent for building work to which [section 75](#DLM306823) applies until the territorial authority has issued the certificate under section 75(2).
 
 (2) The territorial authority must impose that condition if the building consent authority requests it to do so.
 
@@ -1866,17 +2194,32 @@ Despite [section 71](#DLM306818), a building consent authority that is a territo
 
 (4) The territorial authority must lodge a copy of the certificate with the Registrar-General of Land.
 
+(5) The building consent authority must note, on the building consent, the condition imposed in the certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 77(1): amended, on 1 February 2010, by [section 23(1)](../2009/25-building-amendment-act-2009.md#DLM1524755) of the Building Amendment Act 2009 (2009 No 25).
+- Section 77(5): added, on 1 February 2010, by [section 23(2)](../2009/25-building-amendment-act-2009.md#DLM1524755) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
+
 <a id="DLM306826"></a>
 
 #### 78 Registrar-General of Land must record entry on certificate of title when certificate is lodged under section 77
 
-(1) If a certificate referred to in [section 77(1)](#DLM306825) is lodged with the Registrar-General of Land, he or she must record, as an entry on each certificate of title for the specified allotments, that the certificate of title is subject to the condition referred to in [section 75(2)](#DLM306823).
+(1) If a certificate referred to in [section 77(1)](#DLM306825) is lodged with the Registrar-General of Land, he or she must record, as an entry on each certificate of title for the specified allotments, that the certificate of title is subject to the condition referred to in that certificate.
 
 (2) The Registrar-General of Land does not need to record the entry on the duplicate of the certificates of title.
 
 (3) Subsection (1) is subject to [section 82](#DLM306830).
 
 1991 No 150 s 37(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 78(1): amended, on 1 February 2010, by [section 24](../2009/25-building-amendment-act-2009.md#DLM1524756) of the Building Amendment Act 2009 (2009 No 25).
+
+</details>
 
 <a id="DLM306827"></a>
 
@@ -4464,7 +4807,8 @@ An authorised person supplied with a warrant under [section 206](#DLM307844)—
 - (a) a determination by the chief executive under [section 188](#DLM307386); or
 - (b) the chief executive's decision to—
   - (i) decline to register the person as a building consent authority; or
-  - (ii) take any action referred to in [section 203](#DLM307830).
+  - (ii) take any action referred to in [section 203](#DLM307830); or
+  - (iii) refuse to issue a national multiple-use approval.
 
 (2) The persons are,—
 
@@ -4472,12 +4816,17 @@ An authorised person supplied with a warrant under [section 206](#DLM307844)—
   - (i) the applicant for the determination; or
   - (ii) any other party; or
 - (b) in the case of an appeal under subsection (1)(b)(i), the applicant for registration; or
-- (c) in the case of an appeal under subsection (1)(b)(ii), the building consent authority concerned.
+- (c) in the case of an appeal under subsection (1)(b)(ii), the building consent authority concerned; or
+- (d) in the case of an appeal under subsection (1)(b)(iii), the applicant for the national multiple-use approval.
 
 <details><summary>Amendment history</summary>
 
 - Section 208(1)(b)(i): amended, on 15 March 2008, by [section 39(1)](../2008/4-building-amendment-act-2008.md#DLM1149806) of the Building Amendment Act 2008 (2008 No 4).
+- Section 208(1)(b)(ii): amended, on 1 February 2010, by [section 25(1)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
+- Section 208(1)(b)(iii): added, on 1 February 2010, by [section 25(1)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
+- Section 208(2)(c): amended, on 1 February 2010, by [section 25(2)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
 - Section 208(2)(c): amended, on 15 March 2008, by [section 39(2)](../2008/4-building-amendment-act-2008.md#DLM1149806) of the Building Amendment Act 2008 (2008 No 4).
+- Section 208(2)(d): added, on 1 February 2010, by [section 25(2)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -4544,10 +4893,7 @@ An authorised person supplied with a warrant under [section 206](#DLM307844)—
 
 (2) Subsection (1) does not apply in the case of dams.
 
-(3) A territorial authority must, in performing its functions as a building consent authority,—
-
-- (a) issue a project information memorandum before granting a building consent; and
-- (b) provide to the New Zealand Fire Service Commission a copy of every application for a building consent of a kind specified by notice under [section 46](#DLM306382).
+(3) A territorial authority must, in performing its functions as a building consent authority, provide to the New Zealand Fire Service Commission a copy of every application for a building consent of a kind specified by notice under [section 46](#DLM306382).
 
 (4) Subsection (1)—
 
@@ -4558,6 +4904,7 @@ An authorised person supplied with a warrant under [section 206](#DLM307844)—
 
 - Section 212 heading: amended, on 14 April 2005, by [section 17(1)](../2005/31-building-amendment-act-2005.md#DLM340870) of the Building Amendment Act 2005 (2005 No 31).
 - Section 212(1): amended, on 14 April 2005, by [section 17(2)](../2005/31-building-amendment-act-2005.md#DLM340870) of the Building Amendment Act 2005 (2005 No 31).
+- Section 212(3): substituted, on 1 February 2010, by [section 26](../2009/25-building-amendment-act-2009.md#DLM1524758) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -5649,6 +5996,7 @@ An application for accreditation under [section 263](#DLM308242) must—
 
 (1) The chief executive must establish and maintain the following registers:
 
+- (aaa) a register of national multiple-use approvals:
 - (a) a register of building consent authorities for the purposes of [section 191](#DLM307390):
 - (b) *\[Repealed\]*
 - (c) a register of accredited dam owners notified to the chief executive under [section 260](#DLM308235):
@@ -5676,6 +6024,7 @@ An application for accreditation under [section 263](#DLM308242) must—
 
 <details><summary>Amendment history</summary>
 
+- Section 273(1)(aaa): inserted, on 1 February 2010, by [section 27](../2009/25-building-amendment-act-2009.md#DLM1524759) of the Building Amendment Act 2009 (2009 No 25).
 - Section 273(1)(b): repealed, on 14 April 2005, by [section 20(1)](../2005/31-building-amendment-act-2005.md#DLM340873) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
@@ -5687,6 +6036,7 @@ An application for accreditation under [section 263](#DLM308242) must—
 The purpose of each register is—
 
 - (a) to enable members of the public to know,—
+  - (iaa) in the case of the register of national multiple-use approvals, the names and contact details of the persons who have been issued with national multiple-use approvals, together with a description of each approval and any conditions that have been imposed; and
   - (i) in the case of the register of building consent authorities, the names and contact details of those building consent authorities and, if applicable, the scope of their accreditation; and
   - (ii) *\[Repealed\]*
   - (iii) in the case of the register of accredited dam owners, the names and contact details of those dam owners; and
@@ -5696,6 +6046,7 @@ The purpose of each register is—
 
 <details><summary>Amendment history</summary>
 
+- Section 274(a)(iaa): inserted, on 1 February 2010, by [section 28](../2009/25-building-amendment-act-2009.md#DLM1524760) of the Building Amendment Act 2009 (2009 No 25).
 - Section 274(a)(ii): repealed, on 14 April 2005, by [section 20(2)](../2005/31-building-amendment-act-2005.md#DLM340873) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
@@ -7620,6 +7971,7 @@ Any civil proceedings against a building consent authority in respect of the per
 - (a) a compliance document:
 - (b) a determination made by the chief executive under [subpart 1](#DLM307364) of Part 3:
 - (c) a current product certificate issued under [subpart 7](#DLM308236) of Part 3:
+- (ca) a current national multiple-use approval issued under [section 30F](#DLM2719422) (including, in any particular case, any minor customisations permitted by regulations made under [section 402(1)(kc)](#DLM309069)):
 - (d) a code compliance certificate issued under [section 95](#DLM306852):
 - (e) a certificate issued under any regulations made under the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) or the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411).
 
@@ -7643,6 +7995,7 @@ Any civil proceedings against a building consent authority in respect of the per
 
 - Section 392 heading: amended, on 14 April 2005, by [section 16(2)(s)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 392(1): amended, on 14 April 2005, by [section 16(2)(o)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
+- Section 392(1)(ca): inserted, on 1 February 2010, by [section 29](../2009/25-building-amendment-act-2009.md#DLM1524761) of the Building Amendment Act 2009 (2009 No 25).
 - Section 392(2)(b): amended, on 14 April 2005, by [section 16(2)(q)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 392(2)(c): amended, on 14 April 2005, by [section 16(2)(q)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 392(3): amended, on 14 April 2005, by [section 16(2)(p)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
@@ -9502,7 +9855,7 @@ A territorial authority that issues a project information memorandum need not co
 
 ### 1 General
 
-This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 1 August 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 1 February 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -9514,7 +9867,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
