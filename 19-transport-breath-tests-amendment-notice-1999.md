@@ -10,9 +10,21 @@ gazetted: "1999-02-04"
 
 # Transport (Breath Tests) Amendment Notice 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/19-transport-breath-tests-amendment-notice-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/19-transport-breath-tests-amendment-notice-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/19-transport-breath-tests-amendment-notice-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/19/en/1999-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/19-transport-breath-tests-amendment-notice-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/19-transport-breath-tests-amendment-notice-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/19-transport-breath-tests-amendment-notice-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/19/en/2010-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [sections 2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) and [218](../../../act/public/1998/110-land-transport-act-1998.md#DLM435661) of the Land Transport Act 1998, the Minister of Police gives the following notice.
+**Version as at:** 3 February 2010
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This notice is administered by the New Zealand Police.
+
+<details><summary>Amendment history</summary>
+
+- Transport (Breath Tests) Amendment Notice 1999: revoked, on 3 February 2010, pursuant to [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/386-land-transport-breath-tests-notice-2009.md) of the Land Transport (Breath Tests) Notice 2009 (SR 2009/386).
+
+</details>
+
+Pursuant to [sections 2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) and [218](../../../act/public/1998/110-land-transport-act-1998.md#DLM435661) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), the Minister of Police gives the following notice.
 
 **Notice**
 
@@ -36,7 +48,7 @@ Pursuant to [sections 2](../../../act/public/1998/110-land-transport-act-1998.md
 
 #### 3 Approval of conclusive evidential breath-testing devices
 
-[Clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/389-transport-breath-tests-notice-no-2-1989.md) of the principal notice is amended by omitting the words “section 58(5) of the Transport Act 1962”, and substituting the words “section 77(5) of the Land Transport Act 1998”.
+[Clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/389-transport-breath-tests-notice-no-2-1989.md) of the principal notice is amended by omitting the words “[section 58(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)”, and substituting the words “[section 77(5)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434850) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)”.
 
 Dated at Wellington this 22nd day of January 1999.
 
@@ -50,8 +62,20 @@ C R Simich,<br>Minister of Police.
 
 This notice, which comes into force on 1 March 1999, updates references in the principal notice to take account of the enactment of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 4 February 1999.
 
-This notice is administered by the New Zealand Police.
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Transport (Breath Tests) Amendment Notice 1999 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Land Transport (Breath Tests) Notice 2009 (SR 2009/386): [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/386-land-transport-breath-tests-notice-2009.md)
