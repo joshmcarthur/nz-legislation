@@ -10,9 +10,9 @@ gazetted: "2004-07-22"
 
 # Health Practitioners (Quality Assurance Activity: Wairarapa District Health Board) Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/216-health-practitioners-quality-assurance-activity-wairarapa-district-health-board.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/216-health-practitioners-quality-assurance-activity-wairarapa-district-health-board.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/216-health-practitioners-quality-assurance-activity-wairarapa-district-health-board.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/216/en/2009-07-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/216-health-practitioners-quality-assurance-activity-wairarapa-district-health-board.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/216-health-practitioners-quality-assurance-activity-wairarapa-district-health-board.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/216-health-practitioners-quality-assurance-activity-wairarapa-district-health-board.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/216/en/2010-02-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 July 2009
+**Version as at:** 12 February 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -22,7 +22,7 @@ This notice is administered in the Ministry of Health.
 
 <details><summary>Amendment history</summary>
 
-- Health Practitioners (Quality Assurance Activity: Wairarapa District Health Board) Notice 2004: expired, on 12 July 2009, pursuant to [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Health Practitioners (Quality Assurance Activity: Wairarapa District Health Board) Notice 2004: revoked, on 12 February 2010 (after expiring on 12 July 2009), by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/7-health-practitioners-quality-assurance-activitieswairarapa-dhb-notice-2010.md) of the Health Practitioners (Quality Assurance Activities—Wairarapa DHB) Notice 2010 (SR 2010/7).
 
 </details>
 
@@ -93,22 +93,6 @@ Dated at Wellington this 12th day of July 2004.
 
 Hon Annette King,<br>Minister of Health.
 
-<a id="DLM274506"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which comes into force on the day after the date of its notification in the *Gazette*, declares the quality assurance activity called the Wairarapa District Health Board Quality Assurance Activity to be a protected quality assurance activity. The effect of this declaration is that, subject to certain exceptions,—
-
-- any information that becomes known solely as a result of the activity is confidential; and
-- any documents brought into existence solely for the purposes of the activity are confidential; and
-- the persons who engage in the activity in good faith are immune from civil liability.
-
-Under [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852) of the Health Practitioners Competence Assurance Act 2003, this notice remains in force for a period of 5 years after the date on which it is issued, unless it is sooner revoked.
-
-An earlier notice (SR 1998/334) declared the Wairarapa Health Medical Practitioners' Audit Activity to be a quality assurance activity under the provisions of the Medical Practitioners Act 1995, which have now been repealed by the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311). That notice has expired.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 22 July 2004.
@@ -117,14 +101,16 @@ Date of notification in *Gazette*: 22 July 2004.
 
 ### 1 General
 
-This is an eprint of the Health Practitioners (Quality Assurance Activity: Wairarapa District Health Board) Notice 2004. It incorporates all the amendments to the notice as at 12 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007.
+This is an eprint of the Health Practitioners (Quality Assurance Activity: Wairarapa District Health Board) Notice 2004. It incorporates all the amendments to the notice as at 12 February 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Health Practitioners (Quality Assurance Activity: Wairarapa District Health Board) Notice 2004 (SR 2010/7): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/7-health-practitioners-quality-assurance-activitieswairarapa-dhb-notice-2010.md)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852)
