@@ -10,9 +10,9 @@ gazetted: "2007-09-27"
 
 # Building Practitioners (Licensing Fees and Levy) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/299/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/299/en/2010-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2008
+**Version as at:** 15 February 2010
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Department of Building and Housing.
+
+<details><summary>Amendment history</summary>
+
+- Building Practitioners (Licensing Fees and Levy) Regulations 2007: revoked, on 15 February 2010, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/410-building-practitioners-licensing-fees-and-levy-regulations-2009.md) of the Building Practitioners (Licensing Fees and Levy) Regulations 2009 (SR 2009/410).
+
+</details>
 
 Pursuant to [section 402(1)(d) and (e)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister for Building and Construction, makes the following regulations.
 
@@ -176,7 +182,7 @@ Date of notification in *Gazette*: 27 September 2007.
 
 ### 1 General
 
-This is a reprint of the Building Practitioners (Licensing Fees and Levy) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 November 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Practitioners (Licensing Fees and Levy) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 15 February 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -188,7 +194,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -216,5 +222,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Building Practitioners (Licensing Fees and Levy) Regulations 2009 (SR 2009/410): [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/410-building-practitioners-licensing-fees-and-levy-regulations-2009.md)
 
 [Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645000) (SR 2008/359)
