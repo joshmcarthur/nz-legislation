@@ -10,15 +10,21 @@ gazetted: "2005-03-17"
 
 # Health Practitioners (Quality Assurance Activity: Hawkes Bay District Health Board) Notice 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/60-health-practitioners-quality-assurance-activity-hawkes-bay-district-health.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/60-health-practitioners-quality-assurance-activity-hawkes-bay-district-health.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/60-health-practitioners-quality-assurance-activity-hawkes-bay-district-health.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/60/en/2005-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/60-health-practitioners-quality-assurance-activity-hawkes-bay-district-health.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/60-health-practitioners-quality-assurance-activity-hawkes-bay-district-health.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/60-health-practitioners-quality-assurance-activity-hawkes-bay-district-health.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/60/en/2010-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2005
+**Version as at:** 23 February 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Health Practitioners (Quality Assurance Activity: Hawkes Bay District Health Board) Notice 2005: expired, on 23 February 2010, pursuant to [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+
+</details>
 
 Pursuant to [section 54](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852) of the Health Practitioners Competence Assurance Act 2003, the Minister of Health gives the following notice.
 
@@ -52,7 +58,7 @@ The Hawkes Bay District Health Board Quality Assurance Activity described in the
 
 ## Schedule Description of Hawkes Bay District Health Board Quality Assurance Activity
 
-[c1 3](#DLM319025)
+[cl 3](#DLM319025)
 
 <a id="DLM319027"></a>
 
@@ -90,22 +96,6 @@ Dated at Wellington this 23rd day of February 2005.
 
 Hon Annette King,<br>Minister of Health.
 
-<a id="DLM319030"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which comes into force on the day after the date of its notification in the *Gazette*, declares the quality assurance activity called the Hawkes Bay District Health Board Quality Assurance Activity to be a protected quality assurance activity. The effect of this declaration is that, subject to certain exceptions,—
-
-- any information that becomes known solely as a result of the activity is confidential; and
-- any documents brought into existence solely for the purposes of the activity are confidential; and
-- the persons who engage in the activity in good faith are immune from civil liability.
-
-Under [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852) of the Health Practitioners Competence Assurance Act 2003, this notice remains in force for a period of 5 years after the date on which it is issued, unless it is sooner revoked.
-
-An earlier notice (SR 1999/305) declared Healthcare Hawkes Bay's Clinical Review Programme to be a quality assurance activity under the provisions of the Medical Practitioners Act 1995, which have now been repealed by the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311). That notice has expired.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 17 March 2005.
@@ -114,7 +104,7 @@ Date of notification in *Gazette*: 17 March 2005.
 
 ### 1 General
 
-This is a reprint of the Health Practitioners (Quality Assurance Activity: Hawkes Bay District Health Board) Notice 2005. The reprint incorporates all the amendments to the notice as at 18 March 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health Practitioners (Quality Assurance Activity: Hawkes Bay District Health Board) Notice 2005. The reprint incorporates all the amendments to the notice as at 23 February 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -126,7 +116,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -154,3 +144,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852)
