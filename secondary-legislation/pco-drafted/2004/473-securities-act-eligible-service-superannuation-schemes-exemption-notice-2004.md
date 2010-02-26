@@ -10,9 +10,9 @@ gazetted: "2004-12-23"
 
 # Securities Act (Eligible Service Superannuation Schemes) Exemption Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/473-securities-act-eligible-service-superannuation-schemes-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/473-securities-act-eligible-service-superannuation-schemes-exemption-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/473-securities-act-eligible-service-superannuation-schemes-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/473/en/2004-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/473-securities-act-eligible-service-superannuation-schemes-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/473-securities-act-eligible-service-superannuation-schemes-exemption-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/473-securities-act-eligible-service-superannuation-schemes-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/473/en/2010-02-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2004
+**Version as at:** 26 February 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -40,11 +40,17 @@ This notice comes into force on the day after the date of its notification in th
 
 #### 3 Expiry
 
-This notice expires on the close of 28 February 2010.
+This notice expires on the close of 31 July 2014.
 
-2010-03-01
+2014-08-01
 
 [Securities Act (Eligible Service Superannuation Schemes) Exemption Notice 2004](#DLM310107)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 26 February 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/34-securities-act-eligible-service-superannuation-schemes-exemption-amendment.md) of the Securities Act (Eligible Service Superannuation Schemes) Exemption Amendment Notice 2010 (SR 2010/34).
+
+</details>
 
 <a id="DLM310114"></a>
 
@@ -164,6 +170,10 @@ C A N Beyer,<br>Member.
 
 ## Statement of reasons
 
+**Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **[Securities Act (Eligible Service Superannuation Schemes) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/34-securities-act-eligible-service-superannuation-schemes-exemption-amendment.md)**.
+
 This notice (which comes into force on the day after the date of its notification in the *Gazette* and expires on 28 February 2010) exempts certain superannuation schemes, subject to conditions, from [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 (the **Act**) in respect of offers of new membership. The schemes are listed in column A of the [Schedule](#DLM310145), with the persons to whom the superannuation benefits are offered under each scheme listed opposite in column B. Broadly, the purpose of the exemption is to extend to these schemes the benefit of the exemption contained in the [Securities Act (Employer Superannuation Schemes) Exemption Notice 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/215-securities-act-employer-superannuation-schemes-exemption-notice-2004.md) (the **2004 notice**). They do not fall within that notice because the individuals to whom membership of the respective schemes will be offered are not strictly employees.
 
 The Securities Commission (the **Commission**) considers that it is appropriate to grant the exemption because—
@@ -178,6 +188,10 @@ The Commission may add further registered superannuation schemes to the [Schedul
 
 However, it is not the Commission’s intention that this notice be made available to schemes offered to contractors generally.
 
+**Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **[Securities Act (Eligible Service Superannuation Schemes) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/34-securities-act-eligible-service-superannuation-schemes-exemption-amendment.md)**.
+
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 23 December 2004.
@@ -186,7 +200,7 @@ Date of notification in *Gazette*: 23 December 2004.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Eligible Service Superannuation Schemes) Exemption Notice 2004. The reprint incorporates all the amendments to the notice as at 24 December 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Eligible Service Superannuation Schemes) Exemption Notice 2004. The reprint incorporates all the amendments to the notice as at 26 February 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -198,7 +212,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -226,3 +240,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Act (Eligible Service Superannuation Schemes) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/34-securities-act-eligible-service-superannuation-schemes-exemption-amendment.md) (SR 2010/34)
