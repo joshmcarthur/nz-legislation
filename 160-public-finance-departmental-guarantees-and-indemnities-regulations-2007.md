@@ -10,9 +10,9 @@ gazetted: "2007-06-21"
 
 # Public Finance (Departmental Guarantees and Indemnities) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/160-public-finance-departmental-guarantees-and-indemnities-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/160-public-finance-departmental-guarantees-and-indemnities-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/160-public-finance-departmental-guarantees-and-indemnities-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/160/en/2008-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/160-public-finance-departmental-guarantees-and-indemnities-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/160-public-finance-departmental-guarantees-and-indemnities-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/160-public-finance-departmental-guarantees-and-indemnities-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/160/en/2010-02-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 May 2008
+**Version as at:** 26 February 2010
 
 Anand Satyanand, Governor-General
 
@@ -70,6 +70,16 @@ The types of guarantees or indemnities that a department may give under [section
 - (e) any guarantee or indemnity contained in the standard terms and conditions for the operation of—
   - (i) a Crown Bank Account that is opened, maintained, and operated at a bank or banks that the Minister may direct under [section 65R](../../../act/public/1989/44-public-finance-act-1989.md#DLM162942) of the Act; or
   - (ii) a Departmental Bank Account that is opened, maintained, and operated at a bank or banks that the Minister or the Treasury may direct under [section 65S](../../../act/public/1989/44-public-finance-act-1989.md#DLM162945) of the Act.
+- (f) any guarantee or indemnity contained in the standard terms and conditions for the purchase, licence, or use by the Crown of—
+  - (i) an Internet site:
+  - (ii) software:
+  - (iii) information technology tools, products, or services.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(f): added, on 26 February 2010, by [regulation 4](../2010/16-public-finance-departmental-guarantees-and-indemnities-amendment-regulations.md#DLM2744307) of the Public Finance (Departmental Guarantees and Indemnities) Amendment Regulations 2010 (SR 2010/16).
+
+</details>
 
 <a id="DLM439763"></a>
 
@@ -80,17 +90,9 @@ The types of guarantees or indemnities that a department may give under [section
 (2) The notice must—
 
 - (a) be accompanied by a copy of the guarantee or indemnity; and
-- (b) be given as soon as practicable after the guarantee of indemnity is given.
+- (b) be given as soon as practicable after the guarantee or indemnity is given.
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
-
-<a id="DLM1303466"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, prescribe the types of guarantees or indemnities that departments may give under [section 65ZE(1)](../../../act/public/1989/44-public-finance-act-1989.md#DLM162973) of the Public Finance Act 1989.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -100,7 +102,7 @@ Date of notification in *Gazette*: 21 June 2007.
 
 ### 1 General
 
-This is a reprint of the Public Finance (Departmental Guarantees and Indemnities) Regulations 2007. The reprint incorporates all the amendments to the Public Finance (Departmental Guarantees and Indemnities) Regulations 2007 as at 13 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Finance (Departmental Guarantees and Indemnities) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 26 February 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -112,7 +114,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -140,3 +142,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Public Finance (Departmental Guarantees and Indemnities) Amendment Regulations 2010](../2010/16-public-finance-departmental-guarantees-and-indemnities-amendment-regulations.md#DLM2744300) (SR 2010/16)
