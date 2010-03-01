@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2010-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2009
+**Version as at:** 1 March 2010
 
 **Assent:** 20 December 1989
 
@@ -5926,6 +5926,21 @@ A person does not breach a requirement of this Part if—
 
 </details>
 
+<a id="DLM2778800"></a>
+
+#### 157I Deposit taker must have current credit rating
+
+A deposit taker must have a current rating of its creditworthiness, or, if required by regulations made under [section 157K](#DLM1607356), the creditworthiness of the borrowing group of which the deposit taker is part, that—
+
+- (a) complies with the requirements prescribed by regulations made under [section 157K](#DLM1607356); and
+- (b) is given by an approved rating agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 157I: inserted, on 1 March 2010, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
 <a id="DLM1607355"></a>
 
 #### 157J Bank may approve rating agencies
@@ -8179,69 +8194,11 @@ Any authorisations or consents relating to the use of a restricted word that wer
 
 An application for registration as a registered bank under the principal Act that has been made, but not determined or withdrawn, before the date of commencement of this Act must continue to be dealt with in accordance with the principal Act and any regulations made under that Act as if this Act had not been enacted.
 
-**Reserve Bank of New Zealand Amendment Act 2008**
-
-2008-09-09
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Reserve Bank of New Zealand Amendment Act 2008](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106222).
-
-#### 2 Commencement
-
-(1) Sections 157M to 157O of the principal Act (as inserted by section 17 of this Act) come into force on 1 September 2009.
-
-(2) Section 157I of the principal Act (as inserted by section 17 of this Act) comes into force on 1 March 2010.
-
-(3) Section 157L of the principal Act (as inserted by section 17 of this Act) comes into force on a date to be appointed by the Governor-General by Order in Council.
-
-(4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
-
-#### 3 Principal Act amended
-
-This Act amends the Reserve Bank of New Zealand Act 1989.
-
-## Part 1 Amendments outside Part 6 of principal Act
-
-#### 17 New Part 5D inserted
-
-The following Part is inserted after section 156ZE:
-
-> ## Part 5D Deposit takers
->
-> ### Credit ratings
->
-> #### “157I Deposit taker must have current credit rating
->
-> A deposit taker must have a current rating of its creditworthiness, or, if required by regulations made under section 157K, the creditworthiness of the borrowing group of which the deposit taker is part, that—
->
-> - (a) complies with the requirements prescribed by regulations made under section 157K; and
-> - (b) is given by an approved rating agency.
->
-> ### Governance requirements
->
-> #### “157L Governance requirements
->
-> (1) If a deposit taker is a company or a building society,—
->
-> - (a) the governing body of the deposit taker must include at least 2 independent directors; and
-> - (b) the chairperson of the governing body of the deposit taker may not be an employee of either the deposit taker or a related party.
->
-> (2) If a deposit taker is a subsidiary, the constitution of the deposit taker must not include any provision under which directors of the deposit taker may act otherwise than in the best interests of the deposit taker.
->
-> (3) For the purposes of this section, **independent director** means a director that—
->
-> - (a) is not an employee of either the deposit taker or a related party; and
-> - (b) is not a director of a related party; and
-> - (c) does not, directly or indirectly, have a qualifying interest in more than 10% of the voting securities of the deposit taker or a related party.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Reserve Bank of New Zealand Act 1989. The reprint incorporates all the amendments to the Act as at 24 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Reserve Bank of New Zealand Act 1989. The reprint incorporates all the amendments to the Act as at 1 March 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
