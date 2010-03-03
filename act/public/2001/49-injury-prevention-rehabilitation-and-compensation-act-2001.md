@@ -1,5 +1,5 @@
 ---
-title: "Injury Prevention, Rehabilitation, and Compensation Act 2001"
+title: "Accident Compensation Act 2001"
 work: "act/public/2001/49"
 number: "2001 No 49"
 assent: "2001-09-19"
@@ -7,11 +7,13 @@ assent: "2001-09-19"
 
 <a id="DLM99493"></a>
 
-# Injury Prevention, Rehabilitation, and Compensation Act 2001
+# Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2010-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2010
+**Version as at:** 3 March 2010
+
+**Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
 **Assent:** 19 September 2001
 
@@ -23,11 +25,23 @@ A general outline of these changes is set out in the notes at the end of this re
 
 This Act is administered by the Department of Labour.
 
+<details><summary>Amendment history</summary>
+
+- Act name: substituted, on 3 March 2010, by [section 5(1)(a)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
+
 <a id="DLM99497"></a>
 
 #### 1 Title
 
-This Act is the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+This Act is the Accident Compensation Act 2001.
+
+<details><summary>Amendment history</summary>
+
+- Section 1: amended, on 3 March 2010, by [section 5(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
 
 <a id="DLM99498"></a>
 
@@ -191,8 +205,6 @@ This Act binds the Crown.
 
 **Earners' Account** means the Account described in [section 218](#DLM102831)
 
-**Earners' Account Residual levy** means the levy payable under [section 219(2)](#DLM102835)
-
 **earnings** means—
 
 - (a) earnings as an employee:
@@ -301,13 +313,17 @@ This Act binds the Crown.
 
 **Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
+**moped** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+
 **motor vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **Motor Vehicle Account** means the Account described in [section 213](#DLM102817)
 
-**Motor Vehicle Account Residual levy** means the levy payable under [section 214(3)](#DLM102821)
-
 **motor vehicle injury** has the meaning set out in [sections 29](#DLM100925) and [35](#DLM100947)
+
+**motorcycle** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+
+**Motorcycle Safety levy** means the levy payable under [section 214(3)](#DLM102821)
 
 **New Zealand** has the meaning set out in [section 16](#DLM100656)
 
@@ -454,10 +470,6 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (a) means a process of active change and support with the goal of restoring, to the extent provided under [section 70](#DLM101406), a claimant's health, independence, and participation; and
 - (b) comprises treatment, social rehabilitation, and vocational rehabilitation
 
-**Residual Claims Account** means the Account described in [section 192](#DLM102452)
-
-**Residual Claims levy** means the levy payable under [section 193](#DLM102454)
-
 **road** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **scope of practice** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
@@ -530,6 +542,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **dental technician**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **dentist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **Earners' Account Residual levy**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **employee** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **employee** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **employee** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -549,6 +562,10 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **medical radiation technologist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **midwife**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **moped**: inserted, on 3 March 2010, by [section 6(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 6(1) **Motor Vehicle Account Residual levy**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 6(1) **motorcycle**: inserted, on 3 March 2010, by [section 6(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 6(1) **Motorcycle Safety levy**: inserted, on 3 March 2010, by [section 6(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **New Zealand superannuation qualification age**: substituted, on 12 October 2001, by [section 77](84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 6(1) **New Zealand superannuation qualification age** paragraph (b): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 6(1) **nurse**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -568,6 +585,8 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **registered health professional**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **registered health professional** paragraph (a): amended, on 1 August 2008, by [section 4(2)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106395) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 6(1) **registered medical practitioner**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **Residual Claims Account**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 6(1) **Residual Claims levy**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **scope of practice**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **Self-Employed Work Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 6(1) **source deduction payment**: repealed, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -701,9 +720,9 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 <a id="DLM100632"></a>
 
-#### 12 Earnings as an employee: Work Account levy payable under section 168 and Residual Claims levy payable under section 193
+#### 12 Earnings as an employee: Work Account levy payable under section 168
 
-For the purpose of calculating the Work Account levy payable under [section 168](#DLM101876) and the Residual Claims levy payable under [section 193](#DLM102454), **earnings as an employee** does not include any payment of—
+For the purpose of calculating the Work Account levy payable under [section 168](#DLM101876), **earnings as an employee** does not include any payment of—
 
 - (a) first week compensation; or
 - (b) weekly compensation.
@@ -712,7 +731,9 @@ For the purpose of calculating the Work Account levy payable under [section 168]
 
 <details><summary>Amendment history</summary>
 
+- Section 12 heading: amended, on 3 March 2010, by [section 7(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417513) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 12 heading: amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 12: amended, on 3 March 2010, by [section 7(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417513) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 12: amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
@@ -1060,7 +1081,7 @@ This Part uses and defines the following key terms:
 
 - (a) payments made by or through the Corporation (or a subsidiary of the Corporation) or the Department of Labour to those persons for a personal injury described in subsection (1), whether made before or after the commencement of this section, are deemed to be entitlements paid under the 1992 Act to the extent that the correct amounts were paid:
 - (b) for the purpose of paragraph (a), it does not matter whether or not the payment is a payment made in the belief that section 8(3) of the 1992 Act provided cover:
-- (c) entitlements available as a result of cover deemed by this section are subject to Part 13 of the Accident Insurance Act 1998 and [Part 11](#DLM104145) of the Injury Prevention, Rehabilitation, and Compensation Act 2001:
+- (c) entitlements available as a result of cover deemed by this section are subject to Part 13 of the Accident Insurance Act 1998 and [Part 11](#DLM104145) of this Act:
 - (d) [Part 5](#DLM101816) applies to decisions made by or on behalf of the Corporation between 15 July 2003 and the commencement of this section on claims made under section 8(3) of the 1992 Act for which cover is deemed by this section, and Part 5 applies as if those decisions had been made on the date of the commencement of this section.
 
 (5) However, the following provisions apply to civil proceedings brought before or after the commencement of this section seeking general damages for mental or nervous shock suffered by a person as an outcome of any act described in subsection (1) (the **proceedings**):
@@ -1076,6 +1097,7 @@ This Part uses and defines the following key terms:
 <details><summary>Amendment history</summary>
 
 - Section 21A: inserted, on 11 May 2005, by [section 8](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347077) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 21A(4)(c): amended, on 3 March 2010, by [section 5(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -1425,30 +1447,13 @@ This Part uses and defines the following key terms:
 
 #### 31 Ministerial advisory panel on work-related gradual process, disease, or infection
 
-(1) The Minister must appoint a person to convene and chair a ministerial advisory panel (the **panel**) on work-related gradual process, disease, or infection.
-
-(2) The function of the panel is to provide independent and specialist advice to the Minister on any matter relating to work-related gradual process, disease, or infection.
-
-(3) The panel must keep under review and may advise the Minister on—
-
-- (a) whether [Schedule 2](#DLM105458) should be amended:
-- (b) how the Corporation deals with claims for cover for personal injury caused by work-related gradual process, disease, or infection:
-- (c) the definition of work-related gradual process, disease, or infection.
-
-(4) Subsection (3) does not limit subsection (2).
-
-(5) In appointing members to the panel, the Minister must—
-
-- (a) have regard to the need to appoint persons who have recognised expertise (including medical expertise) in occupational health and safety; and
-- (b) consult, as the Minister considers appropriate, bodies, organisations, and agencies that have an expertise or interest in matters that come within the panel's function.
-
-(6) The costs of, and incidental to, the administration and operation of the panel are payable by the Corporation out of the Work Account.
-
 <details><summary>Amendment history</summary>
 
-- Section 31(6): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 31: repealed, on 3 March 2010, by [section 10](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417516) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM100934"></a>
 
@@ -4076,7 +4081,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 (1) The Corporation must maintain and operate—
 
 - (a) a Work Account for the purpose set out in [section 167](#DLM101870):
-- (b) a Residual Claims Account for the purpose set out in [section 192](#DLM102452):
+- (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) a Motor Vehicle Account for the purpose set out in [section 213](#DLM102817):
 - (e) an Earners' Account for the purpose set out in [section 218](#DLM102831):
@@ -4090,6 +4095,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 <details><summary>Amendment history</summary>
 
 - Section 166(1)(a): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 166(1)(b): repealed, on 3 March 2010, by [section 14](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417523) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 166(1)(c): repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 166(1)(g): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
@@ -4107,29 +4113,40 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 #### 167 Application and source of funds
 
-(1) The purpose of the Work Account is to finance entitlements provided under this Act by the Corporation to employees, private domestic workers, and self-employed persons for work-related personal injuries (other than entitlements funded from the Residual Claims Account).
+(1) The purpose of the Work Account is to—
+
+- (a) finance entitlements provided under this Act by the Corporation to employees, private domestic workers, and self-employed persons for work-related personal injuries; and
+- (b) finance the following entitlements that are required to be provided in respect of persons whose entitlements would have been provided from the Employers' Account under the Accident Rehabilitation and Compensation Insurance Act 1992:
+  - (i) entitlements for work injuries (as defined in the Accident Rehabilitation and Compensation Insurance Act 1992) suffered before 1 July 1999; and
+  - (ii) entitlements for non-work injuries to earners suffered before 1 July 1992.
 
 (2) The funds for the Work Account are to be derived from—
 
-- (a) levies payable, under [sections 168](#DLM101876), [168A](#DLM101878), [168B](#DLM101883), and [211](#DLM102814), by employers, private domestic workers, and self-employed persons; and
-- (b) payments made to the Corporation in respect of obligations taken on by the Corporation under section 7 of the Accident Insurance (Transitional Provisions) Act 2000 in relation to the accident insurance contracts of employers and private domestic workers, and for self-employed persons.
+- (a) levies payable under [sections 168](#DLM101876), [168A](#DLM101878), [168B](#DLM101883), and [211](#DLM102814) by employers, private domestic workers, and self-employed persons; and
+- (b) payments made to the Corporation in respect of obligations taken on by the Corporation under section 7 of the Accident Insurance (Transitional Provisions) Act 2000 in relation to the accident insurance contracts of employers and private domestic workers, and for self-employed persons; and
+- (c) premiums continued by or payable under [Part 11](#DLM104145).
 
 (3) The funds in the Work Account must be applied to meet the costs of—
 
-- (a) entitlements in respect of employees, private domestic workers, and self-employed persons for work-related personal injuries (other than entitlements funded from the Residual Claims Account); and
-- (b) entitlements in respect of employees, private domestic workers, and self-employed persons for personal injury caused by work-related gradual process, disease, or infection if—
-  - (i) the employment task, or employment in the particular environment, giving rise to that personal injury was performed or occurred on or after 1 July 1999; and
-  - (ii) the claimant was an employee, a private domestic worker, or self-employed when performing that task or in that environment (regardless of whether the claimant was an employee, a private domestic worker, or self-employed at the date on which the personal injury is regarded as having been suffered); and
-- (c) entitlements in respect of obligations, under accident insurance contracts of employers and private domestic workers, and for self-employed persons, taken on by the Corporation under section 7 of the Accident Insurance (Transitional Provisions) Act 2000; and
-- (d) entitlements that are required to be provided in accordance with [Part 11](#DLM104145) in respect of persons whose entitlements would have been provided from the Self-Employed Work Account under the Accident Insurance Act 1998; and
-- (e) entitlements, in respect of employers, private domestic workers, and self-employed persons that, immediately before 1 April 2007, would have been funded from the Self-Employed Work Account or the Employers' Account; and
+- (a) entitlements in respect of employees, private domestic workers, and self-employed persons for work-related personal injuries; and
+- (b) entitlements in respect of obligations, under accident insurance contracts of employers and private domestic workers, and for self-employed persons, taken on by the Corporation under section 7 of the Accident Insurance (Transitional Provisions) Act 2000; and
+- (c) entitlements that are required to be provided in accordance with [Part 11](#DLM104145) in respect of persons whose entitlements would have been provided from the Self-Employed Work Account under the Accident Insurance Act 1998; and
+- (d) entitlements in respect of employers, private domestic workers, and self-employed persons that, immediately before 1 April 2007, would have been funded from the Self-Employed Work Account or the Employers' Account; and
+- (e) entitlements that, immediately before the commencement of [section 21](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417533) of the Accident Compensation Amendment Act 2010, would have been funded from the Residual Claims Account as it was immediately before that commencement; and
 - (f) administering the Account; and
 - (g) audits and assessments referred to in [section 175](#DLM102418); and
 - (h) any other expenditure authorised by this Act.
 
+(4) Regulations made under this Act may prescribe, in relation to a prescribed period, a portion of the levies payable under [sections 168](#DLM101876), [168A](#DLM101878), [168B](#DLM101883), and [211](#DLM102814) to provide for or, to the extent that it is necessary, to provide separately for,—
+
+- (a) the purposes of subsection (3)(a) to (d) and (f) to (h):
+- (b) the purposes of subsection (3)(e), (f), and (h) and the purpose specified in [section 169AA(1)(a)](#DLM2793261).
+
+(5) Those regulations may also relate to the same or different prescribed periods.
+
 <details><summary>Amendment history</summary>
 
-- Section 167: substituted, on 1 April 2007, by [section 4](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405288) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 167: substituted, on 3 March 2010, by [section 15](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417524) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -4201,15 +4218,60 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 (1) Levies are to be paid under [sections 168](#DLM101876), [168A](#DLM101878), and [168B](#DLM101883) at a rate or rates prescribed in regulations made under this Act, and must be related in whole or in part to—
 
-- (a) the amount of earnings paid, estimated to be paid, or deemed by regulations to have been paid by an employer to the employer's employees for that period; or
-- (b) the amount of earnings received for that period as a private domestic worker or deemed by regulations to have been received as a private domestic worker for that period; or
+- (a) the amount of earnings paid, estimated to be paid, or deemed by regulations to have been paid by an employer to the employer's employees; or
+- (b) the amount of earnings received as a private domestic worker or deemed by regulations to have been received as a private domestic worker; or
 - (c) the level of earnings (other than earnings as an employee) derived, estimated to be derived, or deemed by regulations to be derived, by a self-employed person.
 
-(2) The extent of funds to be derived from levies under [sections 168](#DLM101876), [168A](#DLM101878), and [168B](#DLM101883) is to be calculated so that the cost of all claims under the Work Account is fully funded.
+(2) Regulations made under this Act may—
+
+- (a) establish a system or systems for either or both of the following:
+  - (i) the experience rating of employers, private domestic workers, or self-employed persons:
+  - (ii) risk sharing between employers, private domestic workers, or self-employed persons, on the one hand, and the Corporation on the other; and
+- (b) adjust the levies under [sections 168](#DLM101876), [168A](#DLM101878), [168B](#DLM101883), and [211](#DLM102814) in relation to a particular employer, private domestic worker, or self-employed person on the basis of that system or those systems.
+
+(3) The systems referred to in subsection (2) may include no-claims bonuses, higher or lower levies, and claim thresholds.
+
+(4) None of the following applies, or can be made to apply, to the portion of the levies payable under [sections 168](#DLM101876), [168A](#DLM101878), [168B](#DLM101883), and [211](#DLM102814) that is necessary to achieve the purpose specified in [section 169AA(1)(a)](#DLM2793261):
+
+- (a) any of the systems referred to in subsection (2):
+- (b) [section 175](#DLM102418).
 
 <details><summary>Amendment history</summary>
 
 - Section 169: substituted, on 1 April 2007, by [section 6](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405292) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 169(1)(a): amended, on 3 March 2010, by [section 16(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417526) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 169(1)(b): amended, on 3 March 2010, by [section 16(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417526) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 169(2): substituted, on 3 March 2010, by [section 16(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417526) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 169(3): added, on 3 March 2010, by [section 16(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417526) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 169(4): added, on 3 March 2010, by [section 16(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417526) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
+
+<a id="DLM2793261"></a>
+
+#### 169AA Basis on which funds to be calculated
+
+(1) The extent of funds to be derived from levies under [sections 168](#DLM101876), [168A](#DLM101878), and [168B](#DLM101883) is to be calculated to achieve the following purposes:
+
+- (a) the residual amount is to be completely paid off or funded no later than 31 March 2019:
+- (b) the cost of all claims under the Work Account is fully funded.
+
+(2) The Minister may, by notice in the *Gazette*, specify the residual amount.
+
+(3) The Minister's power under subsection (2) may be exercised only once.
+
+(4) In this section, **residual amount** means the amount that—
+
+- (a) is specified by the Minister; and
+- (b) represents, among other things, as at 30 June 2009, the sum of—
+  - (i) the estimated value of the outstanding claims liability for the Residual Claims Account (minus the value of any accrued assets); and
+  - (ii) the estimated value of the Corporation's potential liability (minus the value of any accrued assets) in respect of future claims for cover for personal injury caused by work-related gradual process, disease, or infection by persons who,—
+    - (A) before 1 July 1999, may have been exposed to a particular property or characteristic of their employment tasks or environment that causes, or contributes to the cause of, the personal injury; but
+    - (B) by 30 June 2009, have not suffered the personal injury.
+
+<details><summary>Amendment history</summary>
+
+- Section 169AA: inserted, on 3 March 2010, by [section 17](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417527) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -4236,7 +4298,10 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 #### 170 Classification of industries or risks
 
-(1) The Corporation must classify an employer and a self-employed person in an industry or risk class that most accurately describes their activity, being an industry or risk class set out in regulations made under this Act for the purposes of setting levies payable under [sections 168](#DLM101876), [168B](#DLM101883), and [211](#DLM102814).
+(1) The Corporation must classify an employer and a self-employed person in an industry or risk class that most accurately describes their activity, being an industry or risk class set out in regulations made under this Act for the following purposes:
+
+- (a) setting levies payable under [sections 168](#DLM101876), [168B](#DLM101883), and [211](#DLM102814):
+- (b) setting those levies to include a portion that is necessary to achieve the purpose specified in [section 169AA(1)(a)](#DLM2793261).
 
 (2) If an employer is engaged in 2 or more activities, the Corporation must classify all the employer's employees in the classification unit for whichever of those activities attracts the highest levy rate under the regulations.
 
@@ -4251,7 +4316,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 (4) Regulations made under this Act must prescribe a Work Account levy for each industry or risk class defined under subsection (1).
 
-(4A) The regulations referred to in subsection (4)—
+(4A) The regulations referred to in subsection (4) that relate to an industry or risk class defined under subsection (1)(a)—
 
 - (a) may, until the end of the 2009–10 tax year, prescribe the levies at different rates for employers and self-employed persons classified in the same industry or risk class; and
 - (b) must, until the end of the 2009–10 tax year, prescribe the levies at a rate that does not increase or decrease the levy rate payable by employers or self-employed persons in a particular industry or particular risk class by more than 25% of the rate payable in the previous tax year; and
@@ -4272,10 +4337,11 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 <details><summary>Amendment history</summary>
 
-- Section 170(1): substituted, on 1 April 2007, by [section 8(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405296) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 170(1): substituted, on 3 March 2010, by [section 18(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417530) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 170(3): amended, on 22 October 2003, by [section 4](../2003/80-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2003.md#DLM217616) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2003 (2003 No 80).
 - Section 170(4): substituted, on 1 April 2007, by [section 8(2)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405296) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 170(4A): inserted, on 1 April 2007, by [section 8(2)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405296) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 170(4A): amended, on 3 March 2010, by [section 18(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417530) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 170(5): amended, on 1 April 2007, by [section 8(3)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405296) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 170(6): substituted, on 1 April 2007, by [section 8(4)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405296) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 170(8): amended, on 1 April 2007, by [section 8(5)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405296) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
@@ -4687,237 +4753,131 @@ by allowing accredited employers (after consulting their employees or their empl
 
 (1) If a shareholder-employee purchases agreed weekly compensation under [section 190](#DLM102445), the employer of the shareholder-employee is not required to pay the Work Account levy in respect of the earnings of that employee.
 
-(2) Nothing in subsection (1) affects the employer's obligation to pay the Residual Claims levy in respect of the earnings of that employee.
+(2) However, subsection (1) does not affect the employer's obligation to pay the portion of the Work Account levy referred to in [section 167(4)](#DLM101870) that is payable in respect of the earnings of that employee.
 
 <details><summary>Amendment history</summary>
 
 - Section 191 heading: amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 191(1): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 191(2): substituted, on 3 March 2010, by [section 20](../2010/1-accident-compensation-amendment-act-2010.md#DLM2738203) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
 ### Residual Claims Account
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 3 March 2010, by [section 21](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417533) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
+
 <a id="DLM102452"></a>
 
 #### 192 Application and source of funds
 
-(1) The purpose of the Residual Claims Account is to finance entitlements referred to in subsection (2) that are required to be provided in respect of persons whose entitlements would have been provided from the Employers' Account under the Accident Rehabilitation and Compensation Insurance Act 1992.
-
-(2) Subsection (1) applies to entitlements in respect of—
-
-- (a) work injuries (as defined in the Accident Rehabilitation and Compensation Insurance Act 1992) suffered before 1 July 1999; and
-- (b) non-work injuries to earners suffered before 1 July 1992.
-
-(3) The purpose of the Residual Claims Account is also to pay the costs relating to the injuries referred to in subsection (5)(c).
-
-(4) The funds for the Residual Claims Account are to be derived from—
-
-- (a) the prescribed Residual Claims levy in relation to a prescribed period; and
-- (b) premiums continued by or payable under [Part 11](#DLM104145).
-
-(5) The funds in the Residual Claims Account must be applied to meet the costs of—
-
-- (a) entitlements in respect of earners who suffered a work injury (within the meaning of the Accident Rehabilitation and Compensation Insurance Act 1992) before 1 July 1999; and
-- (b) entitlements in respect of earners who suffered a personal injury by accident (other than a motor vehicle injury) for which the person had cover under the Accident Compensation Act 1972 or the Accident Compensation Act 1982; and
-- (c) contributions to entitlements in respect of persons who suffered an injury on or after 1 July 1999 that are attributed to the Corporation in accordance with the cost allocation provisions in sections 107 to 113 and 451 of the Accident Insurance Act 1998, as continued by [Part 10](#DLM104120) of this Act, because the injury was caused, or contributed to, before 1 July 1999; and
-- (d) administering the Account; and
-- (e) any other expenditure authorised by this Act.
-
-(6) The funds in the Residual Claims Account must also be applied to meet the costs of entitlements for personal injury caused by work-related gradual process, disease, or infection if—
-
-- (a) the employment task, or employment in the particular environment, giving rise to that personal injury was performed or occurred before 1 July 1999; and
-- (b) the claimant was an employee or self-employed when performing that task or in that environment (regardless of whether the claimant was an employee or self-employed at the date on which the personal injury is regarded as having been suffered).
-
-1998 No 114 s 303
-
 <details><summary>Amendment history</summary>
 
-- Section 192(6): added, on 1 July 2005, by [section 33](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347221) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 192: repealed, on 3 March 2010, by [section 21](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417533) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM102454"></a>
 
 #### 193 Liability to pay Residual Claims levy
 
-(1) An employer and a self-employed person must pay to the Corporation, in accordance with this Act and regulations made under it, a levy for the purpose of fully funding no later than 30 June 2014 the outstanding claims liability, as recognised by the Corporation from time to time, for the Residual Claims Account.
-
-(2) Regulations relating to the levy may prescribe methods of calculating the levy if a payment relates to a period of less than 1 year.
-
-(3) A levy must relate to a prescribed period.
-
-(4) An employer must pay the levy—
-
-- (a) by the date specified for payment, whether in an invoice or other appropriate document given to the employer by the Corporation or an agent of the Corporation; or
-- (b) if the Commissioner is acting as an agent of the Corporation, by 31 May in each year.
-
-(5) A self-employed person or employer of a shareholder-employee must pay the levy in accordance with the following provisions:
-
-- (a) a self-employed person must pay the levy by the date specified for payment, whether in an invoice or other appropriate document given to the self-employed person by the Corporation or an agent of the Corporation:
-- (b) however, if the Commissioner is acting as an agent of the Corporation, a self-employed person or employer of a shareholder-employee must pay the levy on or before the date for payment on which income tax not previously due and payable is due and payable as specified in [section RA 3](../2007/97-income-tax-act-2007.md#DLM1519731) of the Income Tax Act 2007.
-
-(6) If the Commissioner is acting as an agent of the Corporation, an employer must file a statement with the Commissioner by 31 May in each year setting out the total amount of earnings as an employee paid by the employer.
-
-(7) If the Commissioner is acting as an agent of the Corporation, a self-employed person must, within the time in which the person is required to furnish a return of income under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), deliver to the Commissioner a statement of the person's earnings as a self-employed person for the tax year.
-
-(8) *\[Repealed\]*
-
-(9) For the purposes of this section, **employer** includes—
-
-- (a) an employer to whom [section RD 16](../2007/97-income-tax-act-2007.md#DLM1519974) of the Income Tax Act 2007 applies; and
-- (b) *\[Repealed\]*
-- (c) an employer who makes a payment of an amount to which [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies; and
-- (d) a private domestic worker.
-
-(10) [Sections 195](#DLM102465) and [196](#DLM102467) apply to private domestic workers as if they were both the employer and the employee.
-
-1998 No 114 s 304
-
 <details><summary>Amendment history</summary>
 
-- Section 193(5)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 193(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 193(8): repealed, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 193(9)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 193(9)(b): repealed, on 11 May 2005, by [section 34](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347222) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 193(9)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 193(9)(c): amended, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 193(9)(d): added, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 193(10): added, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 193: repealed, on 3 March 2010, by [section 21](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417533) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM102464"></a>
 
 #### 194 Rate of levy
 
-The Residual Claims levy must be paid at the rate or rates prescribed by regulations made under this Act.
+<details><summary>Amendment history</summary>
 
-1998 No 114 s 305
+- Section 194: repealed, on 3 March 2010, by [section 21](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417533) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM102465"></a>
 
 #### 195 Classification of industries or risk
 
-(1) The Corporation must classify an employer and a self-employed person in an industry or risk class that most accurately describes their activity, being an industry or risk class set out in regulations made under this Act for the purposes of setting levies payable under [section 193](#DLM102454).
-
-(2) If an employer is engaged in 2 or more activities, the Corporation must classify all the employer's employees in the classification unit for whichever of those activities attracts the highest levy rate under the regulations.
-
-(3) Despite subsection (2), the Corporation may classify an employer's employees in separate classification units for different activities if the employer meets the threshold (if any) specified in regulations and if—
-
-- (a) the employer so requests; and
-- (b) the employer is engaged in 2 or more distinct and independent activities; and
-- (c) each of those activities provides services or products to external customers in such a way that each activity could, without adaptation, continue on its own without the other activities; and
-- (d) accounting records are maintained by the employer to the satisfaction of the Corporation that—
-  - (i) demonstrate the separate management and operation of each activity; and
-  - (ii) allocate to each activity the earnings of employees engaged solely in that activity.
-
-(4) Regulations made under this Act must prescribe a levy for each industry or risk class defined under subsection (1).
-
-(5) The Corporation must decide which industry or risk class is appropriate in relation to any employer or self-employed person by whom a levy is payable, and [section 239](#DLM102899) applies if the classes defined by the regulations do not specifically cover a particular activity.
-
-(6) The Corporation must separately account for the amounts collected from each industry or risk class under [section 193](#DLM102454) and the amounts expended for the purposes of [section 192(5)](#DLM102452) in respect of employers or self-employed persons within each industry or risk class.
-
-(7) If costs relating to a particular claim are attributable to more than 1 industry or risk class, the Corporation must apportion those costs in a way that reasonably represents the relative costs to each of those industry or risk classes.
-
-(8) Nothing in this section prevents the Corporation from making arrangements to enable employers and self-employed persons to carry out self-assessments for the purposes of this section.
-
-1998 No 114 s 306; SR 1999/385 r 4
-
 <details><summary>Amendment history</summary>
 
-- Section 195(3): amended, on 22 October 2003, by [section 6](../2003/80-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2003.md#DLM217618) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2003 (2003 No 80).
+- Section 195: repealed, on 3 March 2010, by [section 21](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417533) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM102467"></a>
 
 #### 196 Classification of employees engaged in 2 or more activities
 
-(1) If [section 195(3)](#DLM102465) applies, an employee who is engaged in 2 or more activities must be classified in the industry or risk class for whichever of those activities attracts the higher or highest levy rate under the regulations.
+<details><summary>Amendment history</summary>
 
-(2) If a particular activity accounts for 5% or less of an employee's earnings for the year, then that activity need not be considered when determining the correct industry or risk class under subsection (1).
+- Section 196: repealed, on 3 March 2010, by [section 21](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417533) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
-(3) Subsection (2) applies only if the employer maintains records that are sufficient and accurate enough to satisfy the Corporation that the apportionment of total earnings is correct.
+</details>
 
-SR 1999/385 r 5
+*\[Repealed\]*
 
 <a id="DLM102468"></a>
 
 #### 197 Classification of self-employed persons engaged in 2 or more activities
 
-(1) A self-employed person who is engaged in 2 or more activities must be classified in the industry or risk class for whichever of those activities attracts the higher or highest levy rate under the regulations.
+<details><summary>Amendment history</summary>
 
-(2) If a particular activity accounts for 5% or less of the person's earnings for the year, then that activity need not be considered when determining the correct industry or risk class under subsection (1).
+- Section 197: repealed, on 3 March 2010, by [section 21](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417533) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
-(3) Subsection (2) applies only if the self-employed person maintains records that are sufficient and accurate enough to satisfy the Corporation that apportionment of total earnings is correct.
+</details>
 
-SR 1999/385 r 5
+*\[Repealed\]*
 
 <a id="DLM102469"></a>
 
 #### 198 Residual Claims levy where 2 or more employers
 
-(1) If a person's earnings as an employee for a tax year are paid by 2 or more employers, and those earnings exceed the specified maximum,—
-
-- (a) each employer must pay a Residual Claims levy on all such earnings paid by the employer (up to the specified maximum); but
-- (b) each employer may apply in writing to the Corporation for a pro rata refund, taking into account the specified maximum and the proportions of levy paid and payable by the employers in respect of the person's earnings.
-
-(2) An employer is not entitled to a refund under subsection (1)(b) after the expiry of 4 years from the date on which the relevant statement for the tax year is required to be delivered by the employer.
-
 <details><summary>Amendment history</summary>
 
-- Section 198(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 198(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 198: repealed, on 3 March 2010, by [section 21](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417533) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM102472"></a>
 
 #### 199 Promotion of employer involvement
 
-(1) The Corporation must take all practicable steps to ensure, in carrying out its duties in relation to the Residual Claims Account, that employers are involved to the extent practicable in the rehabilitation of injured persons covered by the Account.
-
-(2) In this section, **employers** means—
-
-- (a) the employer who employed the injured person at the time the personal injury was suffered; and
-- (b) employers in the same industry class as that employer.
-
-(3) Any policy direction given by the Minister under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 in respect of the Corporation's duties in relation to the Residual Claims Account may specify which steps may or should be followed (which may include contracting out some or all of the Corporation's duties or functions in relation to that Account).
-
-1998 No 114 s 307
-
 <details><summary>Amendment history</summary>
 
-- Section 199(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 199: repealed, on 3 March 2010, by [section 21](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417533) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM102475"></a>
 
 #### 200 Residual Claims levy not payable on earnings over specified maximum
 
-(1) Except as provided in subsection (2), nothing in this Act requires an employer to pay a Residual Claims levy on earnings of an employee that exceed the specified maximum.
-
-(1A) Nothing in this Act requires a private domestic worker to pay a Residual Claims levy on his or her relevant earnings that exceed the specified maximum. For the purpose of this subsection, the relevant earnings are the person's earnings as a private domestic worker together with his or her earnings as an employee (other than as a private domestic worker).
-
-(2) If a person's earnings as an employee for a tax year are paid by 2 or more employers, and the total of those earnings exceeds the specified maximum,—
-
-- (a) each employer must pay a Residual Claims levy on all earnings paid by the employer up to the specified maximum; but
-- (b) each employer may apply in writing to the Corporation for a pro rata refund of the excess levy paid, to be calculated according to the proportions of earnings paid to the employee by each employer.
-
-(3) An employer is not entitled to a refund under subsection (2)(b) after the expiry of a period of 4 years beginning from the close of the tax year in respect of which the relevant Residual Claims levy was payable.
-
-SR 1999/196 r 6J
-
 <details><summary>Amendment history</summary>
 
-- Section 200(1A): inserted, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 200(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 200(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 200: repealed, on 3 March 2010, by [section 21](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417533) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 ### Self-Employed Work Account
 
@@ -5151,7 +5111,13 @@ SR 1999/196 r 6J
 
 #### 212 Earner levies for self-employed persons who purchase weekly compensation
 
-A self-employed person who purchases weekly compensation under [section 209](#DLM102811) must continue to pay the earner levy required by [section 219(1)](#DLM102835) and the Earners' Account Residual levy required by section 219(2).
+A self-employed person who purchases weekly compensation under [section 209](#DLM102811) must continue to pay the earner levy required by [section 219(1)](#DLM102835).
+
+<details><summary>Amendment history</summary>
+
+- Section 212: amended, on 3 March 2010, by [section 22](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417534) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
 
 ### Motor Vehicle Account
 
@@ -5159,14 +5125,17 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 #### 213 Application and source of funds
 
-(1) The purpose of the Motor Vehicle Account is to finance entitlements provided under this Act in respect of motor vehicle injuries.
+(1) The purpose of the Motor Vehicle Account is to—
+
+- (a) finance entitlements provided under this Act in respect of motor vehicle injuries; and
+- (b) finance the cost of programmes to improve the safety of moped and motorcycle riders from the levy referred to in subsection (2)(d).
 
 (2) The funds for the Motor Vehicle Account are to be derived from—
 
 - (a) levies to be paid by every registered owner of a motor vehicle; and
 - (b) levies to be paid by every person who holds a trade licence issued under [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986; and
 - (c) a levy to be paid in accordance with [section 214(4)](#DLM102821); and
-- (d) the prescribed Motor Vehicle Account Residual levy; and
+- (d) the prescribed Motorcycle Safety levy; and
 - (e) premiums payable under [Part 11](#DLM104145) that relate to motor vehicle injuries.
 
 (3) The levy payable under subsection (2)(c) is payable—
@@ -5180,19 +5149,33 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 - (a) entitlements in respect of persons who have cover for personal injury that is a motor vehicle injury; and
 - (b) entitlements that are required to be provided in accordance with [Part 11](#DLM104145) in respect of persons whose entitlements would have been provided from the Motor Vehicle Account under the Accident Insurance Act 1998; and
+- (ba) claims that would have been provided from the Motor Vehicle Account under the Accident Rehabilitation and Compensation Insurance Act 1992; and
 - (c) administering the Account; and
 - (d) any other expenditure authorised by this Act.
 
-(6) The purpose of the Motor Vehicle Account Residual levy under subsection (2)(d) is to fund the cost of claims that would have been provided from the Motor Vehicle Account under the Accident Rehabilitation and Compensation Insurance Act 1992.
+(6) To avoid doubt,—
+
+- (a) subsection (1)(b) does not limit or affect [section 263](#DLM103143); and
+- (b) [section 263](#DLM103143) (except section 263(3)(b)) applies to the programmes referred to in subsection (1)(b) as if the references to measures in section 263 were references to the programmes.
+
+(7) Regulations made under this Act may prescribe, in relation to a prescribed period, a portion of the levies (except the Motorcycle Safety levy) to provide for or, to the extent that it is necessary, to provide separately for,—
+
+- (a) the purposes of subsection (5)(a), (b), (c), and (d):
+- (b) the purposes of subsection (5)(ba), (c), and (d) and the purpose specified in [section 215(1)(a)](#DLM102823).
 
 1998 No 114 s 291
 
 <details><summary>Amendment history</summary>
 
+- Section 213(1): substituted, on 3 March 2010, by [section 23(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417535) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 213(2)(c): substituted, on 1 July 2003, by [section 5(1)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198335) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 213(2)(d): substituted, on 3 March 2010, by [section 23(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417535) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 213(3): substituted, on 1 July 2003, by [section 5(2)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198335) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 213(3)(a): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 213(4): repealed, on 1 July 2003, by [section 5(2)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198335) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 213(5)(ba): inserted, on 3 March 2010, by [section 23(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417535) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 213(6): substituted, on 3 March 2010, by [section 23(4)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417535) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 213(7): added, on 3 March 2010, by [section 23(4)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417535) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -5204,7 +5187,9 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 (2) A person who holds a trade licence issued under [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 must pay levies at an annual or other rate or rates prescribed in regulations made under this Act.
 
-(3) A registered owner of a motor vehicle and a person who holds a trade licence issued under [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 must pay, in accordance with this Act and regulations made under it, the prescribed Motor Vehicle Account Residual levy.
+(3) A registered owner of a motor vehicle that is a moped or motorcycle must pay, in accordance with this Act and regulations made under it, the prescribed Motorcycle Safety levy.
+
+(3A) Subsection (3) does not limit or affect subsection (1).
 
 (4) The levy payable under [section 213(2)(c)](#DLM102817) is payable—
 
@@ -5224,6 +5209,8 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 <details><summary>Amendment history</summary>
 
+- Section 214(3): substituted, on 3 March 2010, by [section 24](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773708) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 214(3A): inserted, on 3 March 2010, by [section 24](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773708) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 214(4): added, on 1 July 2003, by [section 6](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198336) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 214(4A): inserted, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 214(4B): inserted, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
@@ -5235,29 +5222,54 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 #### 215 Basis on which funds to be calculated
 
-The extent of funds to be derived under [section 213(2)](#DLM102817) is to be calculated to achieve the following:
+(1) The extent of funds to be derived under [section 213(2)](#DLM102817) is to be calculated to achieve the following purposes:
 
-- (a) the outstanding claims liability for the Motor Vehicle Account as at 30 June 1999, as recognised by the Corporation from time to time, is to be fully funded no later than 30 June 2014 by the prescribed Motor Vehicle Account levy:
-- (b) the cost of all other claims under the Motor Vehicle Account is to be fully funded.
+- (a) the residual amount is to be completely paid off or funded no later than 30 June 2019:
+- (b) the cost of all claims under the Motor Vehicle Account is to be fully funded.
 
-1998 No 114 s 293
+(2) Subsection (1) does not apply to the Motorcycle Safety levy.
+
+(3) The Minister may, by notice in the *Gazette*, specify the residual amount.
+
+(4) The Minister's power under subsection (3) may be exercised only once.
+
+(5) In this section, **residual amount** means the amount that—
+
+- (a) is specified by the Minister; and
+- (b) represents, among other things, as at 30 June 2009, the estimated value of the outstanding claims liability for the Motor Vehicle Account (minus the value of any accrued assets) in respect of the claims described in [section 213(5)(ba)](#DLM102817).
+
+<details><summary>Amendment history</summary>
+
+- Section 215: substituted, on 3 March 2010, by [section 25](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417537) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
 
 <a id="DLM102824"></a>
 
 #### 216 Levy categories
 
-Regulations made under this Act may establish a system for differential levies in relation to all or any of the following or categories of the following:
+(1) Regulations made under this Act may establish a system for differential levies in relation to all or any of the following or categories of the following:
 
 - (a) motor vehicles:
 - (b) registered owners of motor vehicles:
 - (c) persons who hold trade licences under [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
 - (d) fuel in respect of which a levy is payable under [section 213(2)(c)](#DLM102817).
 
+(2) The regulations may also classify all or any of the following, or categories of the following, into classes that most accurately describe their risk rating and may impose levies at different rates in relation to those classes in accordance with the system of differential levies referred to in subsection (1):
+
+- (a) motor vehicles:
+- (b) registered owners of motor vehicles:
+- (c) persons who hold trade licences under [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+
+(3) Subsection (2) does not limit subsection (1).
+
 1998 No 114 s 294
 
 <details><summary>Amendment history</summary>
 
-- Section 216(d): added, on 1 July 2003, by [section 7](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198337) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 216(1)(d): added, on 1 July 2003, by [section 7](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198337) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 216(2): added, on 3 March 2010, by [section 26](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417540) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 216(3): added, on 3 March 2010, by [section 26](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417540) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -5272,7 +5284,7 @@ Regulations made under this Act may establish a system for differential levies i
 - (a) in the manner prescribed by regulations made under this Act; or
 - (b) in the absence of regulations for the time being in force for the purpose of paragraph (a), with any excise or excise-equivalent duty that is payable on that fuel.
 
-(3) The levy payable under [section 214(3)](#DLM102821) is payable in the prescribed manner.
+(3) The Motorcycle Safety levy is payable in the prescribed manner.
 
 (4) Any person who receives any payment of any motor vehicle levy payable to the Corporation must pay that levy to the Corporation not later than the end of the month after the month in which that levy is received.
 
@@ -5290,6 +5302,7 @@ Regulations made under this Act may establish a system for differential levies i
 <details><summary>Amendment history</summary>
 
 - Section 217(2): substituted, on 1 July 2003, by [section 8(1)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198338) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 217(3): substituted, on 3 March 2010, by [section 27](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773709) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 217(4A): inserted, on 1 July 2003, by [section 8(2)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198338) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 217(6): added, on 1 July 2003, by [section 8(3)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198338) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 
@@ -5313,7 +5326,7 @@ Regulations made under this Act may establish a system for differential levies i
 (3) The funds for the Earners' Account are to be derived from—
 
 - (a) levies payable under [section 219](#DLM102835) (including premiums payable by virtue of [Part 11](#DLM104145)); and
-- (b) the prescribed Earners' Account Residual levy payable under [section 219(2)](#DLM102835); and
+- (b) *\[Repealed\]*
 - (c) levies payable by persons under [section 223](#DLM102844) (the purchase of weekly compensation by non-earners); and
 - (d) payments made to the Corporation in respect of obligations for non-work injury taken on by the Corporation under section 7 of the Accident Insurance (Transitional Provisions) Act 2000 in relation to accident insurance contracts for self-employed persons.
 
@@ -5324,17 +5337,24 @@ Regulations made under this Act may establish a system for differential levies i
 - (c) weekly compensation required to be provided to a person covered by [section 223](#DLM102844); and
 - (d) entitlements that are required to be provided in accordance with [Part 11](#DLM104145) in respect of persons whose entitlements would have been provided from the Earners' Account under the Accident Insurance Act 1998; and
 - (e) entitlements in respect of obligations for non-work injury taken on by the Corporation under section 7 of the Accident Insurance (Transitional Provisions) Act 2000 in relation to accident insurance contracts for self-employed persons; and
+- (ea) claims that would have been provided from the Earners' Account under the Accident Rehabilitation and Compensation Insurance Act 1992; and
 - (f) administering the Account; and
 - (g) any other expenditure authorised by this Act.
 
-(5) The purpose of the Earners' Account Residual levy under subsection (3)(b) is to fund the cost of claims that would have been provided from the Earners' Account under the Accident Rehabilitation and Compensation Insurance Act 1992.
+(5) Regulations made under this Act may prescribe, in relation to a prescribed period, a portion of the levies to provide for or, to the extent that it is necessary, to provide separately for,—
+
+- (a) the purposes of subsection (4)(a) to (e), (f), and (g):
+- (b) the purposes of subsection (4)(ea), (f), and (g) and the purpose specified in [section 220A(1)(a)](#DLM2794626).
 
 1998 No 114 s 282
 
 <details><summary>Amendment history</summary>
 
 - Section 218(1)(d): substituted, on 1 July 2005, by [section 37](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347225) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 218(3)(b): repealed, on 3 March 2010, by [section 28(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417542) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 218(4)(b): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 218(4)(ea): inserted, on 3 March 2010, by [section 28(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417542) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 218(5): substituted, on 3 March 2010, by [section 28(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417542) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -5344,11 +5364,17 @@ Regulations made under this Act may establish a system for differential levies i
 
 (1) An earner must pay, in accordance with this Act and regulations made under it, levies to fund the Earners' Account.
 
-(2) An earner must pay, in accordance with this Act and regulations made under it, the prescribed Earners' Account Residual levy.
+(2) *\[Repealed\]*
 
 (3) A levy must relate to a prescribed period.
 
 1998 No 114 s 283
+
+<details><summary>Amendment history</summary>
+
+- Section 219(2): repealed, on 3 March 2010, by [section 29](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417543) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
 
 <a id="DLM102836"></a>
 
@@ -5356,18 +5382,45 @@ Regulations made under this Act may establish a system for differential levies i
 
 (1) Levies must be paid under [section 219](#DLM102835) at a rate or rates prescribed by regulations made under this Act and must be related in whole or in part to the level of earnings derived or deemed by regulation to be derived by the earner or category of earner.
 
-(2) The extent of funds to be derived from levies under [section 219](#DLM102835) is to be calculated to achieve the following:
-
-- (a) the outstanding claims liability of the Earners' Account as at 30 June 1999, as recognised by the Corporation from time to time, is to be fully funded no later than 30 June 2014 by the prescribed Earners' Account Residual levy:
-- (b) the cost of all other claims under the Earners' Account is to be fully funded by levies.
+(2) *\[Repealed\]*
 
 1998 No 114 s 284
+
+<details><summary>Amendment history</summary>
+
+- Section 220(2): repealed, on 3 March 2010, by [section 30](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417544) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
+
+<a id="DLM2794626"></a>
+
+#### 220A Basis on which funds to be calculated
+
+(1) The extent of funds to be derived from levies under [section 219](#DLM102835) is to be calculated to achieve the following purposes:
+
+- (a) the residual amount is to be completely paid off or funded no later than 31 March 2019:
+- (b) the cost of all claims under the Earners' Account is to be fully funded by levies.
+
+(2) The Minister may, by notice in the *Gazette*, specify the residual amount.
+
+(3) The Minister's power under subsection (2) may be exercised only once.
+
+(4) In this section, **residual amount** means the amount that—
+
+- (a) is specified by the Minister; and
+- (b) represents, among other things, as at 30 June 2009, the estimated value of the outstanding claims liability for the Earners' Account (minus the value of any accrued assets) in respect of the claims described in [section 218(4)(ea)](#DLM102831).
+
+<details><summary>Amendment history</summary>
+
+- Section 220A: inserted, on 3 March 2010, by [section 31](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417545) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
 
 <a id="DLM102837"></a>
 
 #### 221 Collection of levies by deduction from employee earnings
 
-(1) For the purpose of enabling the collection of the levies (including the Earners' Account Residual levy) payable under [section 219](#DLM102835) by instalments,—
+(1) For the purpose of enabling the collection of the levies payable under [section 219](#DLM102835) by instalments,—
 
 - (a) when an employer or a PAYE intermediary for an employer makes a payment to an employee that is included in the earnings of the person as an employee of the employer, the employer or person must, at the time of making that payment, make a deduction in accordance with this section from that amount on account of the levy payable:
 - (b) when a private domestic worker receives earnings that are earned in that person's capacity as a private domestic worker, the private domestic worker must, at the time of receiving that payment, make a deduction in accordance with this section from that amount on account of the levy payable.
@@ -5378,6 +5431,7 @@ Regulations made under this Act may establish a system for differential levies i
 
 <details><summary>Amendment history</summary>
 
+- Section 221(1): amended, on 3 March 2010, by [section 32](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417548) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 221(1)(a): amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 167(1)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187133) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 221(1)(a): amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 167(1)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187133) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 221(3): added, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 167(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187133) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -5387,11 +5441,17 @@ Regulations made under this Act may establish a system for differential levies i
 
 <a id="DLM102842"></a>
 
-#### 222 Payment of Earners' Account levy and Earners' Account Residual levy by self-employed persons
+#### 222 Payment of Earners' Account levy by self-employed persons
 
 (1) A self-employed person must pay the levies payable under [section 219](#DLM102835) by the date specified for payment, whether in an invoice or other appropriate document given to the self-employed person by the Corporation or an agent of the Corporation.
 
 (2) [Schedule 4](#DLM105479) applies to any payment made under subsection (1) if the Commissioner collects the levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 222 heading: amended, on 3 March 2010, by [section 33](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417549) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
 
 ### Purchase of weekly compensation for periods outside employment
 
@@ -5614,12 +5674,9 @@ Regulations made under this Act may establish a system for differential levies i
 - (a) the specified maximum for the earner levy reduced by the person's earnings as an employee for the tax year; and
 - (b) the person's earnings as a self-employed person for the tax year.
 
-(4) If the person's earnings as an employee for the tax year exceed the specified maximum in relation to the Earners' Account Residual levy, the person is not obliged to pay the levy on the person's earnings as a self-employed person for the tax year.
+(4) *\[Repealed\]*
 
-(5) If the person's earnings as an employee for the tax year do not exceed the specified maximum, the Earners' Account Residual levy payable is to be calculated on an amount equal to the lesser of—
-
-- (a) the specified maximum for the Earners' Account Residual levy reduced by the person's earnings as an employee for the tax year; and
-- (b) the person's earnings as a self-employed person for the tax year.
+(5) *\[Repealed\]*
 
 SR 1999/196 rr 12–13
 
@@ -5630,24 +5687,18 @@ SR 1999/196 rr 12–13
 - Section 231(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 231(3)(a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 231(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 231(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 231(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 231(5)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 231(5)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 231(4): repealed, on 3 March 2010, by [section 35](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417551) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 231(5): repealed, on 3 March 2010, by [section 35](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417551) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
 <a id="DLM102874"></a>
 
-#### 232 Residual Claims levy and Work Account levy payable by employers on disposal or cessation of business or when ceasing to employ
+#### 232 Work Account levy payable by employers on disposal or cessation of business or when ceasing to employ
 
-(1) This section applies to every employer who disposes of or otherwise ceases carrying on a business in respect of which the employer is liable to pay a Residual Claims levy or a Work Account levy or who continues the business as a self-employed person without employing any other person.
+(1) This section applies to every employer who disposes of or otherwise ceases carrying on a business in respect of which the employer is liable to pay a Work Account levy or who continues the business as a self-employed person without employing any other person.
 
-(2) An employer must, by the 15th day of the second month after the month in which the employer disposes of or ceases carrying on the business or continues the business as a self-employed person without employing any other person,—
-
-- (a) notify the Corporation of the date of disposal or cessation of the business or of continuing the business as a self-employed person without employing any other person; and
-- (b) deliver to the Corporation the statement referred to in [section 193](#DLM102454) for that part of the last tax year during which the employer was in business; and
-- (c) pay to the Corporation the Residual Claims levy in respect of the earnings required to be specified in that statement.
+(2) An employer must comply with subsection (3) by the 15th day of the second month after the month in which the employer disposes of or ceases carrying on the business or continues the business as a self-employed person without employing any other person.
 
 (3) An employer must—
 
@@ -5660,12 +5711,11 @@ SR 1999/196 r 19
 
 <details><summary>Amendment history</summary>
 
+- Section 232 heading: amended, on 3 March 2010, by [section 36(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417552) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 232 heading: amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 232(1): amended, on 3 March 2010, by [section 36(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417552) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 232(1): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 232(2)(a): amended, on 1 July 2005, by [section 42](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347230) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 232(2)(b): amended, on 1 July 2005, by [section 42](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347230) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 232(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 232(2)(c): amended, on 1 July 2005, by [section 42](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347230) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 232(2): substituted, on 3 March 2010, by [section 36(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417552) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 232(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 232(4): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 232(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -5680,35 +5730,14 @@ SR 1999/196 r 19
 
 - (a) deliver to the Commissioner a statement of the person's earnings as a self-employed person for the tax year concerned, within the applicable time within which a return for that tax year is required to be furnished to the Commissioner under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); and
 - (b) pay to the Corporation, on or before the due date,—
-  - (i) the Earners' Account Residual levy, at the rate prescribed, to the extent that it applied to the person's earnings as a self-employed person in that tax year; and
-  - (ii) the Residual Claims levy, at the rate prescribed, to the extent that it applied to the person's earnings as a self-employed person in that tax year.
-
-(2) Every such self-employed person must also—
-
-- (a) notify the Corporation of the fact that he or she has ceased deriving earnings as a self-employed person, and of the date of that cessation, in such manner and at such time as is required by the Corporation from time to time; and
-- (b) on request from the Corporation, deliver to the Corporation a statement of the person's earnings as a self-employed person for the tax year concerned; and
-- (c) pay to the Corporation, on or before the due date,—
   - (i) the Work Account levy, at the rate prescribed, to the extent that it applied to the person's earnings as a self-employed person in that tax year; and
   - (ii) the earner levy, at the rate prescribed, to the extent that it applied to the person's earnings as a self-employed person in that tax year.
 
-(3) *\[Repealed\]*
-
-SR 1999/196 r 20
+(2) The provisions of this section (other than subsection (1)(b)(ii)) and [sections 239](#DLM102899) and [329(1)(b)](#DLM103497) apply, with any necessary modifications, to private domestic workers.
 
 <details><summary>Amendment history</summary>
 
-- Section 233 heading: amended, on 1 July 2005, by [section 43(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347231) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 233 heading: amended, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 233(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 233(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 233(1)(b): amended, on 1 July 2005, by [section 43(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347231) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 233(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 233(1)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 233(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 233(2)(c)(i): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 233(2)(c)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 233(2)(c)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 233(3): repealed, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 233: substituted, on 3 March 2010, by [section 37](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417553) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -5726,22 +5755,13 @@ SR 1999/196 r 20
 
 #### 235 Collection of levies from self-employed and employers
 
-(1) [Clause 10](#DLM106109) of Schedule 4 applies to—
-
-- (a) the collection of the Earners' Account Residual levy from self-employed persons and from private domestic workers; and
-- (b) the collection of the Residual Claims levy from self-employed persons, from private domestic workers, and from employers.
-
-(2) For the purposes of subsection (1),—
-
-- (a) references to earner levy in [clause 10](#DLM106109) of Schedule 4 must be read as references to the Residual Claims levy or the Earners' Account Residual levy, as the case may be:
-- (b) references to earners in clause 10 of Schedule 4 must be read as references to employers or self-employed persons, as the case may be.
-
 <details><summary>Amendment history</summary>
 
-- Section 235(1)(a): amended, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 235(1)(b): amended, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 235: repealed, on 3 March 2010, by [section 38](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417555) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM102894"></a>
 
@@ -5795,7 +5815,7 @@ No obligation to pay any levy, and no right to receive or recover any levy, is s
 
 #### 239 Corporation to define risk classification and decide levy if activity not classified by regulations
 
-(1) This section applies if none of the classifications of industry or risk defined by the regulations made for the purposes of either, or both, of [sections 170](#DLM101890) (Work Account levies) and [195](#DLM102465) (Residual Claims Account levies) specifically applies to the activity of a particular employer or self-employed person.
+(1) This section applies if none of the classifications of industry or risk defined by the regulations made for the purposes of [section 170](#DLM101890) (Work Account) specifically applies to the activity of a particular employer or self-employed person.
 
 (2) When this section applies,—
 
@@ -5806,7 +5826,7 @@ No obligation to pay any levy, and no right to receive or recover any levy, is s
 
 <details><summary>Amendment history</summary>
 
-- Section 239(1): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 239(1): amended, on 3 March 2010, by [section 39](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417556) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -5919,6 +5939,15 @@ SR 1999/196 r 27
 
 (4) The Corporation may request the Commissioner to provide any information relating to an employer's, self-employed person's, or private domestic worker's industry classification and the total amount paid by an employer or a private domestic worker as earnings as an employee, or as earnings as a shareholder-employee to whom [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies, or (in the case of a self-employed person) the earnings as a self-employed person that the Corporation may specify for the purposes of this section.
 
+(4A) The Corporation may also request the Commissioner to provide any of the following information:
+
+- (a) whether an employer, self-employed person, private domestic worker, or shareholder-employee to whom [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies has a tax agent and, if so, the tax agent's name and contact details:
+- (b) for an employer, self-employed person, private domestic worker, or shareholder-employee to whom [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies who is an individual, whether the individual is deceased and, if so,—
+  - (i) the individual's date of death; and
+  - (ii) the name and contact details of the administrator or executor of the individual's estate.
+
+(4B) In this section, **tax agent** has the same meaning as in [section 3](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994.
+
 (5) The Commissioner, as agent for the Corporation, is authorised to comply with requests made under this section.
 
 (6) Any information provided by the Commissioner under this section must be provided under an agreement between the chief executive of the Corporation and the Commissioner.
@@ -5932,6 +5961,8 @@ SR 1999/196 r 27
 - Section 246(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 246(3): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 246(4): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 246(4A): inserted, on 3 March 2010, by [section 40](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417557) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 246(4B): inserted, on 3 March 2010, by [section 40](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417557) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -6281,27 +6312,30 @@ All money received by the Corporation for injury prevention purposes under [sect
 
 #### 265 Ancillary powers of Corporation
 
-(1) The Corporation may provide services, in addition to services required to be provided under this Act, on a commercial basis, but only if—
+(1) In addition to services required to be provided under this Act, the Corporation may provide services under subsection (2) or (4)—
+
+- (a) that are outside the functions of the Corporation under [section 262](#DLM103141) (as long as the services are consistent with the purposes of this Act):
+- (b) whether or not the services are provided to a person who would not otherwise have cover under this Act.
+
+(2) The Corporation may provide services on a commercial basis, but only if—
 
 - (a) the service is provided by a Crown entity subsidiary of the Corporation; and
 - (b) the provision of the service is a viable commercial proposition for the Crown entity subsidiary; and
 - (c) the service being provided is one that is consistent with the role and functions of the Corporation under this Act; and
 - (d) any decision to provide the service, and the provision of the service, is consistent with any relevant policy direction given by the Minister under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004.
 
-(1A) To avoid doubt, the Corporation may provide services under subsection (1)—
+(3) Subsection (2) applies despite [section 97(a)](../2004/115-crown-entities-act-2004.md#DLM330342) of the Crown Entities Act 2004.
 
-- (a) that are outside the functions of the Corporation under [section 262](#DLM103141), provided that the services are consistent with the purposes of the Act:
-- (b) whether or not the services are provided to a person who would not otherwise have cover under this Act.
+(4) The Corporation may provide government services or payments funded by an appropriation by Parliament, other than on a commercial basis, but only if—
 
-(2) This section applies despite [section 97(a)](../2004/115-crown-entities-act-2004.md#DLM330342) of the Crown Entities Act 2004.
+- (a) the service being provided is one that is consistent with the role and functions of the Corporation under this Act; and
+- (b) any decision to provide the service, and the provision of the service, is consistent with any relevant policy direction given by the Minister under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004.
+
+(5) All money received by the Corporation from an appropriation by Parliament for the purposes of subsection (4), and the expenditure of that money, must be allocated and managed through the Accounts if it is reasonable and practicable to do so; but otherwise it must be applied, accounted for, and reported on separately from the Accounts.
 
 <details><summary>Amendment history</summary>
 
-- Section 265(1)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 265(1)(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 265(1)(d): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 265(1A): inserted, on 1 August 2008, by [section 26](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107527) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
-- Section 265(2): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 265: substituted, on 3 March 2010, by [section 41](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417559) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -6498,7 +6532,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 (3) Costs in relation to a claim that is associated with more than 1 Account must be apportioned, if practicable, to the relevant Accounts in a way that reasonably represents the relative costs to each Account of the claim concerned.
 
-(3A) The costs of claims for personal injury caused by work-related gradual process, disease, or infection to which [section 167(3)(b)](#DLM101870) or [section 192(6)](#DLM102452) applies may be apportioned to the Work Account and the Residual Claims Account in a way that the Corporation considers appropriate having regard to the exposure period of the claimant to the injury-causing agent.
+(3A) *\[Repealed\]*
 
 (3B) The Minister may, without complying with [section 115(2)](../2004/115-crown-entities-act-2004.md#DLM330364) of the Crown Entities Act 2004, direct the Corporation to attribute in full, or apportion in part, to the Non-Earners' Account the costs of lump sum compensation for permanent impairment caused by gradual process, disease, or infection.
 
@@ -6513,8 +6547,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 <details><summary>Amendment history</summary>
 
-- Section 274(3A): inserted, on 11 May 2005, by [section 45](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347234) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 274(3A): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 274(3A): repealed, on 3 March 2010, by [section 42](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417561) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 274(3B): inserted, on 11 May 2005, by [section 45](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347234) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 274(3B): amended, on 1 August 2008, by [section 27](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107528) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 274(5)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -6587,6 +6620,36 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 <details><summary>Amendment history</summary>
 
 - Section 278: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+<a id="DLM2795333"></a>
+
+#### 278A Annual financial condition report
+
+(1) The Corporation must—
+
+- (a) prepare an annual report on its financial condition as soon as practicable after the end of each financial year; and
+- (b) provide the report to the Minister.
+
+(2) The purpose of the report is to—
+
+- (a) provide advice in relation to the Corporation's operations, financial condition, and liabilities; and
+- (b) discuss the implications of any material risks to the Corporation that have been identified in the report.
+
+(3) The report must—
+
+- (a) be prepared in accordance with generally accepted practice within the insurance sector in New Zealand; and
+- (b) contain the information required to achieve the purpose in subsection (2).
+
+(4) The Minister must—
+
+- (a) provide a copy of the report to the Minister of Finance; and
+- (b) after complying with paragraph (a) but within 5 working days after receiving the report from the Corporation or, if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament, present the report to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 278A: inserted, on 3 March 2010, by [section 43](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417562) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -6868,12 +6931,13 @@ Injury-related statistics are a separate class of official statistics under [sec
 
 #### 291 Ministerial advisory panel
 
-(1) The Minister designated under [section 289(2)](#DLM103417) must appoint a person to convene and chair a ministerial advisory panel comprising stakeholder representatives in the injury sector, including surveillance experts, agency data providers, and users.
+<details><summary>Amendment history</summary>
 
-(2) The ministerial advisory panel must provide independent purchase advice directly to the designated Minister on—
+- Section 291: repealed, on 3 March 2010, by [section 44](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417564) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
-- (a) the direction the information manager is taking or has taken under this Part; and
-- (b) the strategy of the information manager under this Part.
+</details>
+
+*\[Repealed\]*
 
 ### Purchase agreements
 
@@ -7704,18 +7768,19 @@ For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recom
 
 #### 329 Regulations relating to levies
 
-For the purposes of [Part 6](#DLM101861), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
+(1) For the purposes of [Part 6](#DLM101861), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
 
 - (a) specifying, in relation to levies, the maximum amounts and deemed minimum amounts of earnings for levy purposes:
 - (b) prescribing earnings deemed,—
   - (i) for the purposes of [section 169(1)](#DLM101885), to have been paid by an employer to the employer's employees or earned by a self-employed person; or
-  - (ii) for the purposes of [sections 169(1)](#DLM101885) and [193](#DLM102454), to have been earned as a private domestic worker:
+  - (ii) for the purposes of [section 169(1)](#DLM101885), to have been earned as a private domestic worker:
 - (c) prescribing the rates of levies (including maximum and minimum levies) and specifying the manner in which the Corporation is to determine the levies payable:
+- (ca) prescribing the terms and conditions of the system or systems of experience rating or of risk sharing referred to in [section 169(2)](#DLM101885):
 - (d) prescribing the period to which any levies relate:
 - (e) prescribing, in relation to levies, any discounts to be allowed and any adjustments to be made:
 - (f) prescribing classifications, and categories of earners, for levy purposes:
-- (g) prescribing classifications of industries and risks for the purposes of [sections 170](#DLM101890) and [195](#DLM102465):
-- (h) specifying the threshold that must be met for the purpose of multiple classification in [sections 170](#DLM101890) and [195](#DLM102465), being a threshold based on the liable earnings of groups of employees or the overall levy payable by the employer:
+- (g) prescribing classifications of industries and risks for the purposes of [section 170](#DLM101890):
+- (h) specifying the threshold that must be met for the purpose of multiple classification in [section 170](#DLM101890), being a threshold based on the liable earnings of groups of employees or the overall levy payable by the employer:
 - (i) prescribing the rate of interest payable on any amount under [section 250(3)](#DLM103117) and the method by which the prescribed rate is to be applied (for example, 7.5% compounding monthly on the outstanding amount unpaid):
 - (j) providing for levy adjustments and any matters relating to audits of safety management practices referred to in [section 175(7)](#DLM102418):
 - (k) prescribing, in relation to the levy payable under [section 213(2)(c)](#DLM102817),—
@@ -7724,24 +7789,42 @@ For the purposes of [Part 6](#DLM101861), the Governor-General may, on the recom
   - (iii) the rate or rates at which the levy is payable:
   - (iv) the manner in which the levy is to be collected and paid to the Corporation:
   - (v) the persons or classes of person who are entitled to a refund under [section 255(1A)](#DLM103126), the extent to which any amount of levy may be refunded, the manner in which persons must apply for a refund, and the manner in which refunds are to be paid:
-- (l) establishing a system for differential levies, for the purposes of the Motor Vehicle Account, for categories referred to in [section 216](#DLM102824):
-- (m) prescribing the manner of payment of the Motor Vehicle Account Residual levy for the purposes of [section 217(3)](#DLM102826):
+- (l) establishing a system for differential levies, for the purposes of the Motor Vehicle Account, for categories referred to in—
+  - (i) [section 216(1)](#DLM102824); or
+  - (ii) [section 216(2)](#DLM102824):
+- (m) setting, in relation to a prescribed period, a portion of the Work Account, the Motor Vehicle Account, or the Earners' Account that is necessary to achieve,—
+  - (i) in the case of the Work Account, the purpose specified in [section 169AA(1)(a)](#DLM2793261); and
+  - (ii) in the case of the Motor Vehicle Account, the purpose specified in [section 215(1)(a)](#DLM102823); and
+  - (iii) in the case of the Earners' Account, the purpose specified in [section 220A(1)(a)](#DLM2794626):
+- (ma) prescribing the manner of payment of the Motorcycle Safety levy for the purposes of [section 217(3)](#DLM102826):
 - (n) prescribing classes of levy payers for the purposes of the Treatment Injury Account:
 - (o) prescribing exempt amounts of levy for the purpose of [section 244](#DLM103106), which amounts may differ depending on whether the amount invoiced is for—
   - (i) a single type of levy; or
   - (ii) 2 or more different types of levies; or
   - (iii) both.
 
+(2) Regulations made under subsection (1)(ca) may—
+
+- (a) specify the types of claims to which the system or systems of experience rating or of risk sharing referred to in [section 169(2)](#DLM101885) apply; and
+- (b) make different provision for different classes of levy payers or in respect of different industries or levies.
+
 1998 No 114 s 407
 
 <details><summary>Amendment history</summary>
 
-- Section 329(b): substituted, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 329(g): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 329(j): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 329(k): substituted, on 28 June 2003, by [section 12](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198342) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
-- Section 329(n): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
-- Section 329(o): added, on 1 April 2006, by [section 56(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347248) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 329(1)(b): substituted, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 329(1)(b)(ii): amended, on 3 March 2010, by [section 45(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 329(1)(ca): inserted, on 3 March 2010, by [section 45(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 329(1)(g): amended, on 3 March 2010, by [section 45(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 329(1)(h): amended, on 3 March 2010, by [section 45(4)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 329(1)(j): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 329(1)(k): substituted, on 28 June 2003, by [section 12](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198342) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 329(1)(l): substituted, on 3 March 2010, by [section 45(5)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 329(1)(m): substituted, on 3 March 2010, by [section 45(6)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 329(1)(ma): inserted, on 3 March 2010, by [section 45(6)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 329(1)(n): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 329(1)(o): added, on 1 April 2006, by [section 56(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347248) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 329(2): added, on 3 March 2010, by [section 45(7)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -7749,13 +7832,14 @@ For the purposes of [Part 6](#DLM101861), the Governor-General may, on the recom
 
 #### 330 Consultation requirements for regulations relating to classifications, risk rating, or treatment injury
 
-The Minister may not make any recommendation in respect of regulations made under [section 329(f) or (g) or (l) or (m)](#DLM103497), or in relation to the Treatment Injury Account, without first consulting such persons or organisations as the Minister considers appropriate having regard to the subject matter of the proposed regulations.
+The Minister may not make any recommendation in respect of regulations made under [section 329(f) or (g) or (l)(i) or (ma)](#DLM103497), or in relation to the Treatment Injury Account, without first consulting such persons or organisations as the Minister considers appropriate having regard to the subject matter of the proposed regulations.
 
 1998 No 114 s 408
 
 <details><summary>Amendment history</summary>
 
 - Section 330 heading: amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 330: amended, on 3 March 2010, by [section 46](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773710) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 330: amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
@@ -11288,19 +11372,15 @@ For the purpose of [section 221(1)](#DLM102837), the employer of a shareholder-e
 
 </details>
 
-<a id="DLM105497"></a>
+<a id="DLM2795385"></a>
 
 #### 7
 
-An employer who makes a payment to a shareholder-employee must,—
-
-- (a) within the time within which the employer is required to furnish a return of income under [section 33](../1994/166-tax-administration-act-1994.md#DLM351027) of the Tax Administration Act 1994, deliver a statement of the total amount of shareholder-employee earnings paid or payable by the employer for the tax year to which the return relates; and
-- (b) pay, by the date that income tax not previously due and payable is due and payable by the employer as specified in [section RA 3](../2007/97-income-tax-act-2007.md#DLM1519731) of the Income Tax Act 2007, the Residual Claims levy payable on such shareholder-employee earnings by virtue of [section 193](#DLM102454) or [Part 11](#DLM104145) calculated at the rate prescribed in regulations made under this Act, and the earner levy payable by virtue of [section 219](#DLM102835) calculated at the rates prescribed by regulations made under this Act.
+An employer who makes a payment to a shareholder-employee must, within the time within which the employer is required to furnish a return of income under [section 33](../1994/166-tax-administration-act-1994.md#DLM351027) of the Tax Administration Act 1994, deliver a statement of the total amount of shareholder-employee earnings paid or payable by the employer for the tax year to which the return relates.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 7(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Schedule 4 clause 7(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 7: substituted, on 3 March 2010, by [section 47(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -11398,14 +11478,13 @@ Nothing in [clause 14](#DLM106115) limits the application of the remission, reli
 Except as provided in [clause 19](#DLM106125), every person who has earnings as an employee in a tax year and is subject to the provisions of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) as it relates to income statements or the requirements to furnish a return of income must—
 
 - (a) deliver to the Commissioner a statement of the person's earnings as an employee for the tax year, within the applicable time within which the return, income statement, or other relevant information is required under the Tax Administration Act 1994 to be furnished to the Commissioner; and
-- (b) pay to the Commissioner, on or before the due date,—
-  - (i) an earner levy, at the rate prescribed, on such earnings as do not exceed the specified maximum; and
-  - (ii) an Earners' Account Residual levy, at the rate prescribed, on such earnings as do not exceed the specified maximum.
+- (b) pay to the Commissioner, on or before the due date, an earner levy, at the rate prescribed, on any earnings that do not exceed the specified maximum.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 16: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Schedule 4 clause 16(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Schedule 4 clause 16(b): substituted, on 3 March 2010, by [section 47(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -11425,10 +11504,11 @@ The amount of any levy payable under this Act and [clause 16](#DLM106117) must h
 
 #### 18
 
-If the sum of the levy deductions from a person's earnings as an employee on account of the earner levy and Earners' Account Residual levy payable by the person exceeds the amount of the earner levy or Earners' Account Residual levy payable on the specified maximum of the levy, the Corporation or its agent must refund the excess to the employee.
+If the sum of the levy deductions from a person's earnings as an employee on account of the earner levy payable by the person exceeds the amount of the earner levy payable on the specified maximum of the levy, the Corporation or its agent must refund the excess to the employee.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 18: amended, on 3 March 2010, by [section 47(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 4 clause 18: amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(9)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Schedule 4 clause 18: amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(9)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
@@ -11440,11 +11520,12 @@ If the sum of the levy deductions from a person's earnings as an employee on acc
 
 If a person with earnings as an employee is not required to furnish a return of income or an income statement under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), and does not in fact do so,—
 
-- (a) the amount of the earner levy and Earners' Account Residual levy payable under [clause 16](#DLM106117) is to be treated as equal to the total of the deductions required to be made (if any) from those earnings by the person's employer or by a PAYE intermediary under [section 221](#DLM102837); and
+- (a) the amount of the earner levy payable under [clause 16](#DLM106117) is to be treated as equal to the total of the deductions required to be made (if any) from those earnings by the person's employer or by a PAYE intermediary under [section 221](#DLM102837); and
 - (b) the person need not deliver a statement of earnings as an employee under clause 16.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 19(a): amended, on 3 March 2010, by [section 47(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 4 clause 19(a): amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(10)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
@@ -11453,7 +11534,13 @@ If a person with earnings as an employee is not required to furnish a return of 
 
 #### 20
 
-If the Corporation is satisfied that the amount of levy payable by a person under [clause 19](#DLM106125) exceeds the amount that would be payable if the levy amount were determined under [clause 16](#DLM106117), the Corporation must refund to the person the amount of the excess or, at the Corporation's option, credit the excess in payment of any earner levy or Earners' Account Residual levy due and unpaid by the person.
+If the Corporation is satisfied that the amount of levy payable by a person under [clause 19](#DLM106125) exceeds the amount that would be payable if the levy amount were determined under [clause 16](#DLM106117), the Corporation must refund to the person the amount of the excess or, at the Corporation's option, credit the excess in payment of any earner levy due and unpaid by the person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 20: amended, on 3 March 2010, by [section 47(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
 
 <a id="DLM106128"></a>
 
@@ -12412,11 +12499,98 @@ This Act is the Injury Prevention, Rehabilitation, and Compensation Amendment Ac
 
 The amendments in sections 21 to 23, 25, and 34 of this Act apply only in respect of an invoice or other appropriate document that is given to a person by the Corporation or an agent of the Corporation on or after 1 August 2008 in respect of any levy payable under the principal Act.
 
+**Accident Compensation Amendment Act 2010**
+
+2010-03-02
+
+see section 2
+
+<a id="DLM2795361"></a>
+
+#### 1 Title
+
+This Act is the Accident Compensation Amendment Act 2010.
+
+<a id="DLM2795362"></a>
+
+#### 2 Commencement
+
+(1) The following provisions come into force on 1 July 2010:
+
+- (a) section 6(2):
+- (b) section 8:
+- (c) section 9:
+- (d) sections 11 to 13:
+- (e) section 19:
+- (f) section 34:
+- (g) section 47(1) and Part 1 of Schedule 1:
+- (h) sections 53 to 61.
+
+(2) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+## Part 2 Miscellaneous provisions
+
+### Validation
+
+<a id="DLM2798301"></a>
+
+#### 48 Validation of disclosure of information for assessment of levies
+
+(1) Every disclosure of the information specified in subsection (2) by the Commissioner of Inland Revenue to the Accident Compensation Corporation under section 85E of the Tax Administration Act 1994 that was made before the commencement of this section must be taken to be, and always to have been, lawful.
+
+(2) The information referred to in subsection (1) is as follows:
+
+- (a) whether an employer, self-employed person, private domestic worker, or shareholder-employee to whom section RD 3(2) to (4) of the Income Tax Act 2007 applies has a tax agent and, if so, the tax agent's name and contact details:
+- (b) for an employer, self-employed person, private domestic worker, or shareholder-employee to whom section RD 3(2) to (4) of the Income Tax Act 2007 applies who is an individual, whether the individual is deceased and, if so,—
+  - (i) the individual's date of death; and
+  - (ii) the name and contact details of the administrator or executor of the individual's estate.
+
+(3) In this section, **tax agent** has the same meaning as in section 3 of the Tax Administration Act 1994.
+
+### Transitional provisions for levies
+
+<a id="DLM2795373"></a>
+
+#### 50 Transfer of assets and liabilities to Work Account
+
+All assets and liabilities of the Residual Claims Account as it was immediately before the commencement of this section are, on that commencement, transferred to the Work Account.
+
+<a id="DLM2795374"></a>
+
+#### 51 Sections 330 and 331 of principal Act do not apply to making of regulations for Earners' Account, Motor Vehicle Account, or Work Account
+
+Sections 330 and 331 of the principal Act do not apply to the making of regulations in relation to—
+
+- (a) the Earners' Account or the Work Account for the 2010–11 tax year:
+- (b) the Motor Vehicle Account (including the Motorcycle Safety levy) for the period that starts on 1 July 2010 and ends on 30 June 2011.
+
+<a id="DLM2795375"></a>
+
+#### 52 Levies continue to be payable
+
+(1) This section applies to the amounts of levy that were, or will become, payable to the Residual Claims Account, the Motor Vehicle Account, or the Earners' Account as they were immediately before the commencement of this section.
+
+(2) The amounts to which this section applies—
+
+- (a) continue to be due and payable; and
+- (b) must be paid,—
+  - (i) in the case of the Residual Claims levy, to the Work Account; and
+  - (ii) in the case of the Motor Vehicle Account Residual levy, to the Motor Vehicle Account; and
+  - (iii) in the case of the Earners' Account Residual levy, to the Earners' Account.
+
+<a id="DLM2795378"></a>
+
+#### 62 Members of ministerial advisory panels not entitled to compensation
+
+(1) Nothing in this Act entitles a member of the ministerial advisory panel referred to in section 31 or 291 of the principal Act to any compensation in respect of the repeal of those sections and the removal of the panel, or for any fees or allowances that would otherwise be payable for the remainder of the term of an appointment affected by the repeals.
+
+(2) In this section, **member** includes the chair of the ministerial advisory panel referred to in section 31 or 291 of the principal Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 1 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 3 March 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -12456,6 +12630,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Accident Compensation Amendment Act 2010](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417500) (2010 No 1)
 
 Customs and Excise Amendment Act 2009 (2009 No 61): [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md)
 
