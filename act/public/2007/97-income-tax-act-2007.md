@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2010
+**Version as at:** 3 March 2010
 
 **Assent:** 1 November 2007
 
@@ -23214,18 +23214,14 @@ deduction , employer's superannuation cash contribution , ESCT , income year , p
 - (a) the following levy or premium:
   - (i) a levy to fund the Work Account under [section 168](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101876) of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
   - (ii) an employer’s premium to fund the Employers’ Account under section 281B of the Accident Insurance Act 1998:
-- (b) a Residual Claims levy under—
-  - (i) [section 193](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102454) of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
-  - (ii) section 304 of the Accident Insurance Act 1998:
+- (b) *\[Repealed\]*
 - (c) the following levy or premium:
   - (i) a levy to fund the Work Account under [section 168B](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101883) or 211 of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
   - (ii) a premium to fund the Self-Employed Work Account under section 300 of the Accident Insurance Act 1998:
 - (d) the following levy or premium:
   - (i) a levy to fund the Earners’ Account under [section 219(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
   - (ii) a premium to fund the Earners’ Account under section 283(1) of the Accident Insurance Act 1998:
-- (e) the following levy:
-  - (i) an Earners’ Account Residual levy under [section 219(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
-  - (ii) an Earners’ Account levy under section 283(2) of the Accident Insurance Act 1998:
+- (e) an Earners' Account levy under section 283(2) of the Accident Insurance Act 1998:
 - (f) a levy to meet the costs of the Regulator under section 236 of the Accident Insurance Act 1998:
 - (g) a contribution to the Insolvent Insurers Fund under section 246 or 247 of the Accident Insurance Act 1998:
 - (h) a levy or penalty payable to the Non-Compliers Fund under section 263 of the Accident Insurance Act 1998:
@@ -23234,6 +23230,13 @@ deduction , employer's superannuation cash contribution , ESCT , income year , p
 ACC levy or premium , Commissioner , deduction , employer , income year , pay , time bar
 
 2004 No 35 s [EF 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EF 3(5)(b): repealed, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section EF 3(5)(e): substituted, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
 
 <a id="DLM1514784"></a>
 
@@ -107742,7 +107745,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 1 February 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
+This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 3 March 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -107751,6 +107754,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 4–7](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226514), [10–20](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226517), [23–31](#DLM2516225), [40–45](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516243), [53–72](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226543), [74–76](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516260), [78(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203), [80(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586205), [84–101](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226570), [102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209), [104(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578), [105–107](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516279), [110–117](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226589), [118(2)–(4), (7)–(17), (20), (24), (26), (27), (29), (31)–(33)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), [121](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226629), [122(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630), [123(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633), [125](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226636), [126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641)
 
