@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2010-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2010-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 January 2010
+**Version as at:** 3 March 2010
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -381,7 +381,7 @@ Order deemed expired on close of 22 February 2011 unless confirmed prior to that
 - (b) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a single person who has been granted a living alone payment is 65% of the weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union, both of whom are qualified to receive New Zealand superannuation:
 - (c) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a single person who has not been granted a living alone payment is 60% of the weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union, both of whom are qualified to receive New Zealand superannuation.
 
-(2) In this section, **earner levies** means the levies payable under [section 219(1) and (2)](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+(2) In this section, **earner levies** means the levies payable under [section 219(1)](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
 1990 No 26 [s 13A(3)(a)–(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
@@ -393,6 +393,7 @@ Order deemed expired on close of 22 February 2011 unless confirmed prior to that
 - Section 16(1)(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 16(1)(c): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 16(2): added, on 11 May 2005, by [section 63(4)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347257) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 16(2): amended, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -2815,7 +2816,7 @@ Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Cr
 
 ### 1 General
 
-This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001. The reprint incorporates all the amendments to the Act as at 5 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001. The reprint incorporates all the amendments to the Act as at 3 March 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2855,6 +2856,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
 
 [New Zealand Superannuation and Retirement Income Amendment Act 2009](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609400) (2009 No 40)
 
