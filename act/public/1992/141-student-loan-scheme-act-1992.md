@@ -9,9 +9,9 @@ assent: "1992-12-21"
 
 # Student Loan Scheme Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/141-student-loan-scheme-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/141-student-loan-scheme-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/141/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/141-student-loan-scheme-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/141-student-loan-scheme-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/141/en/2010-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 7 March 2010
 
 **Assent:** 21 December 1992
 
@@ -37,8 +37,8 @@ Be it enacted by the Parliament of New Zealand as follows:
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
-- Subsection (3) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 1(2): substituted, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 1(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -50,46 +50,15 @@ Be it enacted by the Parliament of New Zealand as follows:
 
 **assessable income**
 
-<details><summary>Amendment history</summary>
-
-- income: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- Assessable income: this definition was omitted, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-
-</details>
-
 **borrower** means any person who has received a student loan and who has not fully repaid that loan
 
 **challenge**, for the purposes of [Part 5](#DLM288286) of this Act, has the meaning given to it in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994:.
 
-<details><summary>Amendment history</summary>
-
-- Challenge: inserted, as from 1 October 1996, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
-
-</details>
-
 **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
-
-<details><summary>Amendment history</summary>
-
-- Chief Executive: this definition was inserted, as from 19 September 2000, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33).
-
-</details>
 
 **collection** includes administration of a zero loan balance by the Commissioner for the purposes of determining whether the borrower is entitled to an interest write-off or interest reduction or refund under this Act
 
-<details><summary>Amendment history</summary>
-
-- Collection: this definition was inserted by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
-
-</details>
-
 **Commissioner** means the Commissioner of Inland Revenue as defined in the Tax Administration Act 1994
-
-<details><summary>Amendment history</summary>
-
-- Commissioner: amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “Tax Administration Act 1994” for “Inland Revenue Department Act 1974”.
-
-</details>
 
 **department** means the Inland Revenue Department
 
@@ -105,13 +74,6 @@ Be it enacted by the Parliament of New Zealand as follows:
 
 **income year**
 
-<details><summary>Amendment history</summary>
-
-- year: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- Income year: this definition was omitted, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-
-</details>
-
 **interim repayment** means any repayment required to be made in accordance with [sections 26 to 28](#DLM287619) of this Act
 
 **IRD loan balance** means the total amount outstanding under all loans—
@@ -121,28 +83,9 @@ Be it enacted by the Parliament of New Zealand as follows:
 
 and includes any increase under [section 103](#DLM288864)
 
-<details><summary>Amendment history</summary>
-
-- IRD loan balance: paragraph (b) of this definition was amended by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) by substituting “collection” for “administration”, with application as from the income year commencing on 1 April 2000.
-- IRD loan balance: this definition was substituted, as from 1 April 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-
-</details>
-
 **lender** means Her Majesty the Queen in right of New Zealand and acting through and by the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-<details><summary>Amendment history</summary>
-
-- Lender: this definition was amended, as from 19 September 2000, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting “Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964” for “Minister of Education”.
-
-</details>
-
 **loan balance** means the total amount outstanding under all loans obtained by the borrower under the student loan scheme, and includes any increase under [section 103](#DLM288864)
-
-<details><summary>Amendment history</summary>
-
-- Loan balance: this definition was amended, as from 1 April 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by adding “, and includes any increase under section 103”.
-
-</details>
 
 **loan contract** means any loan agreement or contract entered into by the lender and the borrower under the student loan scheme
 
@@ -154,39 +97,15 @@ and includes any increase under [section 103](#DLM288864)
 
 **New Zealand based** has the meaning set out in subsection (2)
 
-<details><summary>Amendment history</summary>
-
-- New Zealand based: this definition was inserted, as from 1 April 2007, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-
-</details>
-
 **non-resident** means a person who is not resident in New Zealand in terms of section YD 1 of the Income Tax Act 2007
 
 **overseas based** has the meaning set out in subsection (3)
 
-<details><summary>Amendment history</summary>
-
-- overseas based: this definition was inserted, as from 1 April 2007, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-
-</details>
-
 **overseas based repayment obligation** means a repayment obligation imposed under [Part 3](#DLM287651) of this Act
-
-<details><summary>Amendment history</summary>
-
-- Non-resident repayment obligation: this definition was amended, as from 1 April 2007, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “overseas based” for “non-resident”.
-
-</details>
 
 **PAYE intermediary** means a PAYE intermediary as defined in section YA 1 of the Income Tax Act 2007.
 
 **penal charge** means a charge imposed under [section 86](#DLM288668) of this Act
-
-<details><summary>Amendment history</summary>
-
-- Penal charge: this definition was inserted, as from , by section 2 Student Loan Scheme Amendment Act 1993 (1993 No 12) by substituting “section 86” for “section 87”.
-
-</details>
 
 **penal repayment obligation** means an obligation imposed under [section 85](#DLM288666) of this Act
 
@@ -195,23 +114,11 @@ and includes any increase under [section 103](#DLM288864)
 - (a) any penalty chargeable under the loan contract for failure to pay any repayment obligation:
 - (b) any penalty or additional charge or other late payment charge chargeable under this Act or under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (as applied by this Act):
 
-<details><summary>Amendment history</summary>
-
-- Penalty: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “Tax Administration Act 1994” for “Income Tax Act 1976”.
-
-</details>
-
 **periodic payer** means a borrower who is obliged to make interim repayments in accordance with [sections 26 to 28](#DLM287619) of this Act
 
 **primary employment earnings**, in relation to an employee and to any pay period, means **primary employment earnings** as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
 **repayment code** means the repayment code specified in [section 17B](#DLM287471)
-
-<details><summary>Amendment history</summary>
-
-- repayment code: this definition was inserted by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) with application for pay periods ending as from 25 November 2003.
-
-</details>
 
 **repayment deduction** means any amount required to be deducted from salary or wages in accordance with [Part 2](#DLM287430) of this Act
 
@@ -220,26 +127,12 @@ and includes any increase under [section 103](#DLM288864)
 - (a) in the case of a borrower who is New Zealand based for the whole of the tax year, any repayment obligation assessed by the Commissioner under [Part 2](#DLM287430) of this Act:
 - (b) in the case of a borrower who is overseas based for the whole or part of the tax year, any repayment obligation assessed by the Commissioner under [Part 3](#DLM287651) of this Act:
 
-<details><summary>Amendment history</summary>
-
-- Repayment obligation: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
-- Repayment obligation: paragraph (a) of this definition was amended, as from 1 April 2007, by [section 4(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “New Zealand based” for “a resident”.
-- Repayment obligation: paragraph (b) of this definition was amended, as from 1 April 2007, by [section 4(6)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “overseas based” for “a non-resident”.
-
-</details>
-
 **repayment percentage** means 10 percent or such other rate as may be determined by regulations made under [section 87](#DLM288673) of this Act
 
 **repayment threshold** means,—
 
 - (a) in respect of the tax year ending with the 31st day of March 1993, $12,670:
 - (b) in respect of the tax year ending with the 31st day of March 1994 and each subsequent tax year, $13,104 or such other amount as may be determined by regulations made under [section 87](#DLM288673) of this Act:
-
-<details><summary>Amendment history</summary>
-
-- Repayment threshold: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
-
-</details>
 
 **resident** means a person who is resident in New Zealand in terms of section YD 1 of the Income Tax Act 2007
 
@@ -270,51 +163,74 @@ and includes any increase under [section 103](#DLM288864)
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **Assessable income**: omitted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **base interest rate**: repealed, on 1 April 2008, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Base interest rate: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
+- Section 2(1) **Base interest rate**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **Challenge**: inserted, on 1 October 1996, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 2(1) **Chief Executive**: inserted, on 19 September 2000, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 2 **Collection**: inserted by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 2(1) **Commissioner**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) **employee**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Employee: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “paragraph (a) of the definition of **employee** in section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- Employee: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 2(1) **Employee**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **Employee**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **employer**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Employer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “paragraph (a) of the definition of **employer** in section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- Employer: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “paragraphs (a) and (b) of the definition of **employer** in section OB 1 of the Income Tax Act 2004” for “paragraph (a) of the definition of **employer** in section OB 1 of the Income Tax Act 1994”.
-- Extra emolument: this definition was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 2 (1) **Employer**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **Employer**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **Extra emolument**: substituted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **extra emolument**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Extra emolument: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
-- Gross income: this definition was substituted, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-- Gross income: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 2(1) **Extra emolument**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **Gross income**: substituted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **Gross income**: inserted by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
 - Section 2(1) **gross income**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2 **income**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) **income-tested benefit**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Income-tested benefit: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- Income-tested benefit: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 2(1) **Income-tested benefit**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **Income-tested benefit**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **interest adjustment rate**: repealed, on 1 April 2008, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Interest adjustment rate: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever it appears.
-- Net income: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 2(1) **Interest adjustment rate**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35) .
+- Section 2(1) **Income year**: omitted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2 **IRD loan balance** paragraph (b): amended by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
+- Section 2(1) **IRD loan balance**: substituted, on 1 April 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 2(1) **Lender**: amended, on 19 September 2000, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 2(1) **Loan balance**: amended, on 1 April 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 2(1) **Net income**: inserted by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
 - Section 2(1) **net income**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Net income: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 2(1) **Net income**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **New Zealand based**: inserted, on 1 April 2007, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 2(1) **non-resident**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Non-resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OE 1 of the Income Tax Act 1994” for “section 241 of the Income Tax Act 1976”.
-- Non-resident: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- PAYE intermediary: this definition was inserted by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from 1 April 2004
+- Section 2(1) **Non-resident**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **Non-resident**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **overseas based**: inserted, on 1 April 2007, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 2 **Non-resident repayment obligation**: amended, on 1 April 2007, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 2(1) **PAYE intermediary**: inserted by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) of the Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from 1 April 2004
 - Section 2(1) **PAYE intermediary**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- PAYE intermediary: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 2(1) **PAYE intermediary**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **primary employment earnings**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Primary employment earnings: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- Primary employment earnings: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 2(1) **Penal charge**: inserted, by section 2 of the Student Loan Scheme Amendment Act 1993 (1993 No 12).
+- Section 2 **Penalty**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **Primary employment earnings**: amended, on 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **Primary employment earnings**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **repayment code**: inserted by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) with application for pay periods ending as from 25 November 2003.
 - Section 2(1) **resident**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OE 1 of the Income Tax Act 1994” for “section 241 of the Income Tax Act 1976”.
-- Resident: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 2(1) **Resident:** amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **Resident**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **Repayment obligation**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2 **Repayment obligation**paragraph (a): of this definition was amended, as from 1 April 2007, by [section 4(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “New Zealand based” for “a resident”.
+- Section 2(1) **Repayment obligation** paragraph (b): amended, on 1 April 2007, by [section 4(6)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 2(1) **Repayment threshold**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **salary or wages**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Salary or wages: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- Salary or wages: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 2(1) **Salary or wages**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **Salary or wages**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **secondary employment earnings**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- secondary employment earnings: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- secondary employment earnings: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
-- tax year: this definition was inserted, as from 1 April 2005, by [section 161](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356200) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 2(1) **secondary employment earnings**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **secondary employment earnings**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **tax year**: inserted, on 1 April 2005, by [section 161](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356200) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 2(1) **tax year**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **total interest rate**: substituted, on 1 April 2008, by [section 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- total interest rate: this definition was substituted, as from 22 December 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Subsections (2) and (3) were inserted, as from 1 April 2007, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 2(1) **total interest rate**: substituted, on 22 December 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 2(2):: inserted, on 1 April 2007, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 2(3): inserted, on 1 April 2007, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 2(1) **year**: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -334,7 +250,7 @@ and includes any increase under [section 103](#DLM288864)
 
 <details><summary>Amendment history</summary>
 
-- Section 2A was inserted, as from 17 May 2006, by [section 59(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19). *See* [section 59(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of that Act as to TeachNZ scholarships entered into before 17 May 2006.
+- Section 2A: inserted, on 17 May 2006, by [section 59(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19). *See* [section 59(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of that Act as to TeachNZ scholarships entered into before 17 May 2006.
 
 </details>
 
@@ -406,8 +322,8 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 8 was amended, as from 19 September 2000, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting the words “chief executive” for the words “Secretary of Education” wherever they appear.
-- The heading to section 8 was amended, as from 19 September 2000, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting the words “chief executive” for the words “Secretary of Education”. *See* [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of that Act for transitional provisions relating to transfer of loans entered into before 31 December 1999.
+- Section 8: amended, on 19 September 2000, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Heading to section 8: amended, on 19 September 2000, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
 
 </details>
 
@@ -421,7 +337,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 9 was amended, as from 19 September 2000, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting the words “chief executive” for the words “Secretary of Education”. Subsection (2) was amended by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of that Act by substituting the words “chief executive's” for the words “Secretary of Education's”. The heading of section 9 was also amended, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting the words “chief executive” for the words “Secretary of Education”. *See* [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) [Student Loan Scheme Amendment Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) (2000 No 33) for the transitional provisions relating to transfer of loans entered into before 31 December 1999.
+- Section 9: amended, on 19 September 2000, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
 
 </details>
 
@@ -437,7 +353,7 @@ The chief executive may extend—
 
 <details><summary>Amendment history</summary>
 
-- Section 10 was amended, as from 19 September 2000, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting the words “chief executive” for the words “Secretary of Education”. *See* [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) [Student Loan Scheme Amendment Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) (2000 No 33) for the transitional provisions relating to transfer of loans entered into before 31 December 1999.
+- Section 10: amended, on 19 September 2000, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
 
 </details>
 
@@ -456,7 +372,7 @@ The chief executive may extend—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 19 September 2000, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting the words “chief executive” for wherever the words “Secretary of Education” occured. *See* [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) [Student Loan Scheme Amendment Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) (2000 No 33) for the transitional provisions relating to transfer of loans entered into before 31 December 1999.
+- Section 11(1): amended, on 19 September 2000, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
 
 </details>
 
@@ -480,7 +396,7 @@ Notwithstanding [section 4](#DLM287414) of this Act or any provision of the loan
 
 <details><summary>Amendment history</summary>
 
-- This heading was amended, as from 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “New Zealand based borrowers” for “borrowers resident in New Zealand”.
+- Part 2 heading: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -490,15 +406,19 @@ Notwithstanding [section 4](#DLM287414) of this Act or any provision of the loan
 
 (1) The repayment obligation of each New Zealand based borrower in respect of a tax year shall be the amount by which the borrower's net income for the tax year exceeds the repayment threshold multiplied by the repayment percentage.
 
-(2) Notwithstanding subsection (1) of this section, the repayment obligation for any tax year shall not exceed the amount of the IRD loan balance on the last day of that tax year.
+(2) However, if the borrower was overseas based for part of the relevant tax year, then (in calculating that borrower’s repayment obligation under subsection (1)) only the net income that the borrower derived during the period that the borrower was New Zealand based during that tax year must be taken into account.
+
+(3) Despite subsections (1) and (2), the repayment obligation for any tax year must not exceed the amount of the IRD loan balance on the last day of that tax year.
 
 <details><summary>Amendment history</summary>
 
-- Section 14 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
-- The heading to section 14 was amended, as from 1 April 2007, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “New Zealand based borrowers” for “resident borrowers”.
-- Subsection (1) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting “net” for “assessable” with application as from 1 April 1997.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year”.
-- Subsection (1) was amended, as from 1 April 2007, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “New Zealand based” for “resident”.
+- Section 14: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Heading to section 14: amended, on 1 April 2007, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 14(1): amended, by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 14(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 14(1): amended, on 1 April 2007, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 14(2): substituted, on 7 March 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 14(3): added, on 7 March 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
@@ -518,7 +438,7 @@ Notwithstanding [section 4](#DLM287414) of this Act or any provision of the loan
 
 <details><summary>Amendment history</summary>
 
-- Section 14A was inserted, as from 1 April 2007, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 14A: inserted, on 1 April 2007, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 14A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -545,16 +465,16 @@ Notwithstanding [section 4](#DLM287414) of this Act or any provision of the loan
 <details><summary>Amendment history</summary>
 
 - Section 15(1): substituted, on 8 December 2009, by [section 168(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517772) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “Tax Administration Act 1994” for “Income Tax Act 1976”.
-- Subsection (1) was amended by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/105-student-loan-scheme-amendment-act-no-2-1998.md) Student Loan Scheme Amendment Act (No 2) 1998 (1998 No 105), by substituting “Unless section 33A(1) of the Tax Administration Act 1994 applies, as” for “As” with application to Student Loan repayment obligations as from the 1999-2000 income year.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year”.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Subsection (1) was substituted, as from 1 April 2007, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by inserting “or the Tax Administration Act 1994”.
-- Subsection (3) was substituted by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/105-student-loan-scheme-amendment-act-no-2-1998.md) Student Loan Scheme Amendment Act (No 2) 1998 (1998 No 105) with application to Student Loan repayment obligations as from the 1999-2000 income year.
-- Subsection (3)(c) was amended, as from 1 April 2007, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by adding “; or”.
-- Subsection (3)(d) was inserted, as from 1 April 2007, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (5) was inserted, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 15(1): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 15(1): amended by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/105-student-loan-scheme-amendment-act-no-2-1998.md) of the Student Loan Scheme Amendment Act (No 2) 1998 (1998 No 105).
+- Section 15(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 15(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 15(1): substituted, on 1 April 2007, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 15(3): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 15(3): substituted by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/105-student-loan-scheme-amendment-act-no-2-1998.md) of the Student Loan Scheme Amendment Act (No 2) 1998 (1998 No 105) with application to Student Loan repayment obligations as from the 1999-2000 income year.
+- Section 15(3)(c): amended, on 1 April 2007, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 15(3)(d): inserted, on 1 April 2007, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 15(5): inserted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 15(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -571,17 +491,17 @@ Notwithstanding [section 4](#DLM287414) of this Act or any provision of the loan
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 16 was substituted, by [section 255(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116870) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Heading to section 16: substituted, by [section 255(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116870) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
 - Section 16 heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- The heading to section 16 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- The heading to section 16 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Sections 21, 33, 34, 36 to 39, 41 to 44, 63, 79, 80, 92, 106 to 111, 113, and 114 of the Tax Administration Act 1994 and sections GC 1, IB 1, IB 4, and KB 2 of the Income Tax Act 1994” for the words “Part 2 of the Income Tax Act 1976”.
+- Heading to section 16: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Heading to section 16: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 16: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 16 was amended by section 31 Income Tax Act 1994 Amendment Act (No 3) 1995 (1995 No 71) by omitting the expression “GC 1”, with application to tax on income derived as from 1 April 1996.
-- Section 16 was amended, by [section 255(2)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116870) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by inserting after the expression “92” the expression “92A”, with application as from the 2002-03 income year.
-- Section 16 was amended, by [section 255(2)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116870) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words “section KB 2 and paragraph (b) of the definition of applicable basic tax rate in section OB 1” for the expression “sections IB 1, IB 4, and KB 2”, with application as from the 2002-03 income year.
-- Section 16 was amended, by [section 255(2)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116870) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by inserting after the expression “92” the expression “92A”, with application as from the 2002-03 income year.
-- Section 16 was amended, by [section 255(2)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116870) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the words “section KB 2 and paragraph (b) of the definition of applicable basic tax rate in section OB 1” for the expression “sections IB 1, IB 4, and KB 2”, with application as from the 2002-03 income year.
-- Section 16 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 16: amended, by section 31 of the Income Tax Act 1994 Amendment Act (No 3) 1995 (1995 No 71).
+- Section 16: amended, by [section 255(2)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116870) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 16: amended, by [section 255(2)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116870) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 16: amended, by [section 255(2)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116870) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 16: amended, by [section 255(2)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116870) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 16: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -607,14 +527,16 @@ Notwithstanding [section 4](#DLM287414) of this Act or any provision of the loan
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by substituting the words “Sections 17B to 25” for the words “Sections 18 to 25” with application for pay periods ending as from 25 November 2003.
-- Subsection (1)(a) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the word “gross” for the word “assessable” with application as from 1 April 1997.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words words “tax year” for the words “income year” wherever they appear.
+- Section 17(1): amended, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 17(1)(a): amended by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 17(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 17(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
-- Subsection (2) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Subsection (2)(a) and (b) was repealed, as from 1 April 1999, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/105-student-loan-scheme-amendment-act-no-2-1998.md) Student Loan Scheme Amendment Act (No 2) 1998 (1998 No 105).
-- Subsection (2)(b) was substituted, and subsections (2)(c) and (d) were inserted, as from 1 April 1995, by section 2 Student Loan Scheme Amendment Act 1995 (1995 No 26).
+- Section 17(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 17(2):amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) the Income Tax Act 2004 (2004 No 35).
+- Section 17(2)(a):: repealed, on 1 April 1999, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/105-student-loan-scheme-amendment-act-no-2-1998.md) of the Student Loan Scheme Amendment Act (No 2) 1998 (1998 No 105).
+- Section 17(2)(b): repealed, on 1 April 1999, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/105-student-loan-scheme-amendment-act-no-2-1998.md) of the Student Loan Scheme Amendment Act (No 2) 1998 (1998 No 105).
+- Section 17(2)(b): substituted, and subsections (2)(c) and (d) were inserted, as from 1 April 1995, by section 2 Student Loan Scheme Amendment Act 1995 (1995 No 26).
+- Section 17(2)(b): substituted, and subsections (2)(c) and (d): inserted, on 1 April 1995, by section 2 of the Student Loan Scheme Amendment Act 1995 (1995 No 26).
 
 </details>
 
@@ -626,9 +548,9 @@ For the purpose of the application of the PAYE rules of the Income Tax Act 2007 
 
 <details><summary>Amendment history</summary>
 
-- Section 17B was inserted by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) with application for pay periods ending as from 25 November 2003.
+- Section 17B: inserted by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) with application for pay periods ending as from 25 November 2003.
 - Section 17B: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 17B was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 17B: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -648,10 +570,10 @@ For the purpose of the application of the PAYE rules of the Income Tax Act 2007 
 
 <details><summary>Amendment history</summary>
 
-- Section 18 was substituted by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) with application for pay periods ending as from 25 November 2003.
-- Section 18 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 18: substituted by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) with application for pay periods ending as from 25 November 2003.
+- Section 18: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 18(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2)(b) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 18(2)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -659,9 +581,9 @@ For the purpose of the application of the PAYE rules of the Income Tax Act 2007 
 
 #### 19 Employer or PAYE intermediary to make repayment deductions
 
-(1) If a borrower has given a notice under [section 18](#DLM287474) to an employer, each time the employer, or a person acting as a PAYE intermediary for the employer, pays an amount to the borrower by way of salary or wages for an tax year, the employer or the person must make a deduction from that amount.
+(1) If a borrower has given a notice under [section 18](#DLM287474), or the Commissioner has given a notice under [section 20A](#DLM2803004), to an employer, each time the employer, or a person acting as a PAYE intermediary for the employer, pays an amount to the borrower by way of salary or wages for an tax year, the employer or the person must make a deduction from that amount.
 
-(2) The deduction shall be made at the standard deduction rate or, if the employer is aware that a special deduction rate applies, at that rate.
+(2) The deduction shall be made at the standard deduction rate or, if the employer is aware that a special deduction rate or an increased repayment deduction rate applies, at that rate.
 
 (3) The repayment deductions made under this section shall be in addition to any tax deductions required to be made under the PAYE rules of the Income Tax Act 2007.
 
@@ -669,13 +591,15 @@ For the purpose of the application of the PAYE rules of the Income Tax Act 2007 
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 19 was amended by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting “or PAYE intermediary” after “Employer” with application as from 1 April 2004.
-- Subsection (1) was substituted by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from 1 April 2004.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Subsection (2) was amended, as from 28 March 2007, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by inserting “the employer is aware that” after “if”.
+- Section 19 heading: amended by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) of the Student Loan Scheme Amendment Act 2003 (2003 No 7).
+- Section 19(1): substituted by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) of the Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from 1 April 2004.
+- Section 19(1): amended, on 7 March 2010, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 19(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 19(2): amended, on 7 March 2010, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 19(2): amended, on 28 March 2007, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 19(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “the PAYE rules of the Income Tax Act 1994” for “Part 11 of the Income Tax Act 1976”.
-- Subsection (3) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 19(3): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 19(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -699,6 +623,43 @@ For the purpose of the application of the PAYE rules of the Income Tax Act 2007 
 
 (3) If the repayment percentage is changed by regulations made under [section 87](#DLM288673) of this Act, the standard deduction rate shall change accordingly.
 
+<a id="DLM2803004"></a>
+
+#### 20A Standard deduction rate may be increased in certain circumstances
+
+(1) This section applies if—
+
+- (a) the amount of a borrower's repayment deductions in the current tax year or in any tax year prior to the current tax year is, or was, less than the amount required under this Act; or
+- (b) a borrower has failed to pay any amount that has become due and payable in accordance with this Act.
+
+(2) If this section applies, the Commissioner may, in relation to the borrower, issue an increased repayment deduction rate notice that—
+
+- (a) varies the standard deduction rate by increasing it up to a maximum rate of 15 cents in each complete dollar; and
+- (b) specifies the total amount payable by the borrower (which may include any penalties, interest, or other amount that has become due and payable); and
+- (c) requires the borrower's employers to make repayment deductions at the increased rate until those repayment deductions equal the amount specified under paragraph (b).
+
+(3) If the Commissioner issues an increased repayment deduction rate notice, the Commissioner must send that notice, together with a notice that complies with [section 18(2)](#DLM287474), directly to the borrower's employers.
+
+(4) The increased repayment deduction rate applies until the earlier of the date on which—
+
+- (a) the repayment deductions made in accordance with the increased repayment deduction rate notice equal the amount specified in subsection (2)(b); or
+- (b) the Commissioner notifies the employer otherwise.
+
+(5) An increased repayment deduction rate notice issued in relation to a borrower under this section revokes—
+
+- (a) any special repayment deduction rate certificate previously issued to that borrower; and
+- (b) any notice previously given to an employer by that borrower in accordance with [section 18](#DLM287474).
+
+(6) The Commissioner must give a borrower a copy of any notice that is given to that borrower's employers under this section as soon as practicable after it is issued.
+
+(7) Nothing in this section limits the application of [sections 53 to 55D](#DLM288194).
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 7 March 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+
+</details>
+
 <a id="DLM287486"></a>
 
 #### 21 Special deduction rates
@@ -714,15 +675,15 @@ For the purpose of the application of the PAYE rules of the Income Tax Act 2007 
 
 <details><summary>Amendment history</summary>
 
-- Section 21 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
-- Subsection (1) was substituted, as from 2 September 1996, by [section 46](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407430) Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 21: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 21(1): substituted, on 2 September 1996, by [section 46](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407430) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 21(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 21(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section NC 14 of the Income Tax Act 1994” for the words “section 351 of the Income Tax Act 1976”.
-- Subsection (2) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the word “net” for the word “assessable” with application as from 1 April 1997.
-- Subsection (2) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 21(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 21(2): amended, by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 21(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 21(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section NC 14 of the Income Tax Act 1994” for the words “section 351 of the Income Tax Act 1976”.
+- Section 21(3): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -744,8 +705,8 @@ Notwithstanding [section 20](#DLM287485) of this Act, where a repayment deductio
 
 <details><summary>Amendment history</summary>
 
-- Section 23 was amended, as from 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964” for the words “Director-General of Social Welfare”.
-- Section 23 was further amended, as from 19 September 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33) by omitting the words “of the department for the time being responsible for the administration of the Social Security Act 1964”.
+- Section 23: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 23: further amended, on 19 September 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
 
 </details>
 
@@ -759,7 +720,7 @@ Notwithstanding [section 20](#DLM287485) of this Act, where a repayment deductio
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting the words “or PAYE intermediary” after the words “Every employer” with application as from 1 April 2004.
+- Section 24(1): amended by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) of the Student Loan Scheme Amendment Act 2003 (2003 No 7).
 
 </details>
 
@@ -781,28 +742,28 @@ and every employer, PAYE intermediary, and employee shall comply with the requir
 
 <details><summary>Amendment history</summary>
 
-- Section 25 was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
-- Section 25 heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- The heading to section 25 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Section 25(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 1997, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by inserting the words “as defined in section OZ 1(1)” after the words “PAYE rules” where they first appear.
-- Subsection (1) was amended by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting the words “, PAYE intermediary,” after the words “every employer” with application as from 1 April 2004.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in both places they appear.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section OB 1” for the words “section OZ 1(1)”.
-- Section 25(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(b) was amended by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by substituting the words “deductions; and” for the expression “deductions,—” with application for pay periods ending as from 25 November 2003.
-- Subsection (1)(c) was inserted by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) with application for pay periods ending as from 25 November 2003.
-- Section 25(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the expression “sections 143A(1)(d) and (e) and 143B(1)(d), and Part 9 (except section 146)” for the expression “sections 194 and 206”.
-- Subsection (2) was amended, as from 1 April 1997, by [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by omitting the words “and sections 143A(1)(d) and (e) and 143B(1)(d), and Part 9 (except section 146) of the Tax Administration Act 1994”.
-- Subsection (2) was amended by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) by omitting the expression “NC 17,” with application as from the 2002–03 income year.
-- Subsection (2) was amended by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by substituting the expression “and NC 16” for the expression “, NC 16, and” with application as from the 2002–03 income year.
-- Subsection (2) was amended by [section 110(1)(a)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149782) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by substituting the expression “BC 2” for the expression “IC 1, IC 2, IC 3” with application as from 17 October 2002.
-- It was proposed that subsection (2) was to be amended by [section 110(1)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149782) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by substituting the expression “and NC 17” for the expression “NC 17, and OB 4” with application as from 17 October 2002.
-- Subsection (2) was to be amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the words “and sections 143A(1)(d) and (e) and 143B(1)(d), and Part 9 (except section 146) of the Tax Administration Act 1994”. However, this amendment appears to be redundant as those words had already been repealed as from 1 April 1997, see above.
-- Subsection (2) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “sections BC 1, LD 1(2) and (3), NC 2(1), NC 6, NC 7, NC 16, and NC 17 of the Income Tax Act 2004” for the words “sections BC 2, LD 1(2), LD 1(3), NC 2(1), NC 6, NC 7, and NC 16 of the Income Tax Act 1994”.
-- Section 25(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 25: substituted, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 25 heading: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Heading to section 25: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 25(1): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 25(1): amended, on 1 April 1997, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 25(1): amended, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) of the Student Loan Scheme Amendment Act 2003 (2003 No 7).
+- Section 25(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 25(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 25(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 25(1)(b): amended by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 25(1)(c): inserted by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) with application for pay periods ending as from 25 November 2003.
+- Section 25(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 25(2): amended, on 1 April 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 25(2): amended, on 1 April 1997, by [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 25(2): amended by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) of the Student Loan Scheme Amendment Act 2003 (2003 No 7).
+- Section 25(2): amended by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 25(2): amended by [section 110(1)(a)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149782) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 25(2): amended, by [section 110(1)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149782) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 25(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 25(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 25(3): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 25(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -822,8 +783,8 @@ and every employer, PAYE intermediary, and employee shall comply with the requir
 
 <details><summary>Amendment history</summary>
 
-- Subsection 26 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” wherever they appear.
-- Subsection (4) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words “net income for” for the words “income derived in” with application as from 1 April 1997.
+- Section 26 was amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 26(4): amended, by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 
 </details>
 
@@ -837,11 +798,11 @@ and every employer, PAYE intermediary, and employee shall comply with the requir
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words “net income for” for the words “income derived in” with application as from 1 April 1997.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” in both places they appear.
-- Section 27(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
-- Subsection (2) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 27(1): amended, by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 27(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 27(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 27(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 27(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -862,42 +823,42 @@ and every periodic payer shall comply with the requirements of that Part to the 
 
 (3) Notwithstanding subsection (1) of this section,—
 
-- (a) sections RC 3 and RC 5(2) of the Income Tax Act 2007 and section LB 2 of that Act (which provides that provisional tax is to be credited against a taxpayer's income tax liability) shall not apply to any amount of interim repayments; and
-- (b) section RC 5(3) of the Income Tax Act 2007 (which relates to amounts of instalments where return not furnished)—
+- (a) [sections RC 3](../2007/97-income-tax-act-2007.md#DLM1519805) and [RC 5(2)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007 and section LB 2 of that Act (which provides that provisional tax is to be credited against a taxpayer's income tax liability) shall not apply to any amount of interim repayments; and
+- (b) [section RC 5(3)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007 (which relates to amounts of instalments where return not furnished)—
   - (i) shall apply only where the periodic payer's residual repayment obligation for the second preceding tax year exceeds $1,000; and
   - (ii) Shall apply as if, where the return for the immediately preceding tax year, or an estimate of the residual repayment obligation, is not furnished by the due date for payment of the third instalment, the periodic payer is deemed to have furnished a statement showing an estimate of the residual repayment obligation for that tax year equal to the amount of any interim repayments paid by the periodic payer on or before that date; and
-- (c) section RC 8 of the Income Tax Act 2007 (under which a provisional taxpayer may use the GST ratio method to determine an amount of provisional tax payable) shall not apply to any amount of interim payments; and
-- (d) section RC 9(4)(a)(i) and (ii) and (b)(i) of the Income Tax Act 2007 (which provide for exceptions to the requirements of section RC 9(3) of that Act) shall not apply to any amount of interim payments; and
-- (e) section RC 9(5) of the Income Tax Act 2007 (which provides for payments of provisional tax by a provisional taxpayer who pays GST on a 6-monthly basis) shall not apply to any amount of interim payments; and
-- (f) sections RC 11, RC 16 to RC 19, RC 24, and RC 31 of the Income Tax Act 2007 (which provide for the use by a provisional taxpayer of the GST ratio method) shall not apply to any amount of interim payments.
+- (c) [section RC 8](../2007/97-income-tax-act-2007.md#DLM1519816) of the Income Tax Act 2007 (under which a provisional taxpayer may use the GST ratio method to determine an amount of provisional tax payable) shall not apply to any amount of interim payments; and
+- (d) [section RC 9(4)(a)(i) and (ii) and (b)(i)](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007 (which provide for exceptions to the requirements of section RC 9(3) of that Act) shall not apply to any amount of interim payments; and
+- (e) [section RC 9(5)](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007 (which provides for payments of provisional tax by a provisional taxpayer who pays GST on a 6-monthly basis) shall not apply to any amount of interim payments; and
+- (f) [sections RC 11](../2007/97-income-tax-act-2007.md#DLM1519833), [RC 16 to RC 19](../2007/97-income-tax-act-2007.md#DLM1519846), [RC 24](../2007/97-income-tax-act-2007.md#DLM1519886), and [RC 31](../2007/97-income-tax-act-2007.md#DLM1519902) of the Income Tax Act 2007 (which provide for the use by a provisional taxpayer of the GST ratio method) shall not apply to any amount of interim payments.
 
 <details><summary>Amendment history</summary>
 
-- Section 28 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
-- Section 28(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “The provisional tax rules of the Income Tax Act 1994” for the words “Part 12 of the Income Tax Act 1976”.
-- Subsection (2) was amended by [section 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) Student Loan Scheme Amendment Act 1997 (1997 No 79) by inserting the words “and of the Tax Administration Act 1994” with application as from the 1998-99 income year.
-- Section 28(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (3) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” wherever they appear.
-- Subsection (3)(a) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
-- Section 28(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 28(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 28(2): amended by [section 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) of the Student Loan Scheme Amendment Act 1997 (1997 No 79).
+- Section 28(2)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 28(3)(a): substituted, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 28(3)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 28(3)(a): amended, on 1 October 2007, by [section 300(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (3)(a) was amended by [section 2(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) Student Loan Scheme Amendment Act 1997 (1997 No 79) by substituting the expression “(1)(a)” for the expression “(1)” with application as from the 1998-99 income year.
-- Subsection (3)(a) was amended by section [2(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) Student Loan Scheme Amendment Act 1997 (1997 No 79) by substituting the expression “LD 7” for the expression “LD 6” with application as from the 1998-99 income year.
-- Subsection (3)(a) was amended, by [section 256(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116871) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words “a taxpayer's income tax liability” for the words “tax assessment”, with application as from the 2002-03 income year.
-- Section 28(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(3)(a): amended by [section 2(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) of the Student Loan Scheme Amendment Act 1997 (1997 No 79).
+- Section 28(3)(a): amended by [section 2(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) of the Student Loan Scheme Amendment Act 1997 (1997 No 79).
+- Section 28(3)(a): amended, by [section 256(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116871) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 28(3)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 28(3)(b): amended, on 1 October 2007, by [section 300(1)(b)(i)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (3)(b) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Section MB 5 of the Income Tax Act 1994” for the words “Section 381 of the Income Tax Act 1976”.
-- Subsection (3)(b) was amended by [section 2(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) Student Loan Scheme Amendment Act 1997 (1997 No 79) by substituting the expression “MB 2(1)(b)” for the expression “MB 5” with application as from the 1998-99 income year.
+- Section 28(3)(b): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 28(3)(b): amended by [section 2(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) of the Student Loan Scheme Amendment Act 1997 (1997 No 79).
 - Section 28(3)(b)(ii): amended, on 1 October 2007, by [section 300(1)(b)(ii)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 28(3)(c): added, on 1 October 2007, by [section 300(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 28(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(3)(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 28(3)(d): added, on 1 October 2007, by [section 300(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 28(3)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(3)(d): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 28(3)(e): added, on 1 October 2007, by [section 300(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 28(3)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(3)(e): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 28(3)(f): added, on 1 October 2007, by [section 300(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 28(3)(f): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 28(3)(f): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -917,7 +878,7 @@ and every periodic payer shall comply with the requirements of that Part to the 
 
 <details><summary>Amendment history</summary>
 
-- Section 29 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” wherever they appear.
+- Section 29: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -925,7 +886,7 @@ and every periodic payer shall comply with the requirements of that Part to the 
 
 #### 30 Payment of terminal repayment obligation
 
-(1) A terminal repayment obligation for a tax year that is not previously due and payable is due and payable on the borrower's **terminal tax date**, as defined in section YA 1 of the Income Tax Act 2007, for the tax year.
+(1) A terminal repayment obligation for a tax year that is not previously due and payable is due and payable on the borrower's **terminal tax date**, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, for the tax year.
 
 (2) Notwithstanding subsection (1) of this section, where an assessment is not made until after the due date of the terminal repayment obligation, or is increased after the due date of the terminal repayment obligation, the Commissioner may, having regard to the circumstances of the case and if the Commissioner thinks it equitable to do so, fix a new date for the payment of the terminal repayment obligation, or part thereof, or of the increase, as the case may be, and the date so fixed shall be deemed to be the due date for the purposes of this Part of this Act.
 
@@ -934,14 +895,14 @@ and every periodic payer shall comply with the requirements of that Part to the 
 <details><summary>Amendment history</summary>
 
 - Section 30(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Schedule 13 to the Income Tax Act 1994” for the words “Schedule 8 to the Income Tax Act 1976”.
-- Subsection (1) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by omitting the word “income” with application as from 1 April 1997.
-- Subsection (1) was substituted by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
-- Subsection (1) was substituted by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/60-student-loan-scheme-amendment-act-1999.md) Student Loan Scheme Amendment Act 1999 (1999 No 60) with application as from the 1997-98 and subsequent income years.
-- Subsection (1) was substituted by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from the 2002–03 income year.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 30(1): amended, on 1 April 1995, by [section YB 1](../2007/97-income-tax-act-2007.md#DLM1522999) of the Income Tax Act 1994 (1994 No 164).
+- Section 30(1): amended, by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 30(1): substituted by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) of the Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
+- Section 30(1): substituted by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/60-student-loan-scheme-amendment-act-1999.md) of the Student Loan Scheme Amendment Act 1999 (1999 No 60) with application as from the 1997-98 and subsequent income years.
+- Section 30(1): substituted by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) of the Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from the 2002–03 income year.
+- Section 30(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 30(1): amendedon 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 30(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -951,8 +912,8 @@ and every periodic payer shall comply with the requirements of that Part to the 
 
 <details><summary>Amendment history</summary>
 
-- This heading was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “*tax year*” for “*income year*”.
-- Part 3 (comprising sections 31 to 36) was substituted by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13). The previous headings read “Collection of repayments from borrowers who are non-resident for whole or part of income year” and “Borrowers who are non-resident for whole of tax year”.
+- This heading: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Part 3 (comprising sections 31 to 36): substituted, by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -968,8 +929,8 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Part 3 (comprising sections 31 to 36) was substituted by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 31(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Part 3 (comprising sections 31 to 36): substituted by a new Part 3 (comprising sections 31 to 36B), on 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -989,11 +950,11 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 32 was substituted, as from 1 April 1993, by section 3 Student Loan Scheme Amendment Act 1993 (1993 No 12).
-- Section 32 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
-- Subsection (2) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year”.
-- Subsection (3) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax years” for “income years”.
-- Part 3 (comprising sections 31 to 36) was substituted by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 32: substituted, on 1 April 1993, by section 3 of the Student Loan Scheme Amendment Act 1993 (1993 No 12).
+- Section 32: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 32(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 32(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Part 3 (comprising sections 31 to 36): substituted, by a new Part 3 (comprising sections 31 to 36B), on 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1003,10 +964,10 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 32A and 32B were inserted, as from 1 April 1993, by section 3 Student Loan Scheme Amendment Act 1993 (1993 No 12).
-- Section 32A was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
-- Subsection (2) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year”.
-- Part 3 (comprising sections 31 to 36) was substituted by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 32A: inserted, on 1 April 1993, by section 3 of the Student Loan Scheme Amendment Act 1993 (1993 No 12).
+- Section 32A: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 32A(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Part 3 (comprising sections 31 to 36): substituted, by a new Part 3 (comprising sections 31 to 36B), on 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1018,10 +979,11 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections 32A and 32B were inserted, as from 1 April 1993, by section 3 Student Loan Scheme Amendment Act 1993 (1993 No 12).
-- Section 32B was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
-- Subsections (2) and (3) were amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year”.
-- Part 3 (comprising sections 31 to 36) was substituted by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 32B: inserted, on 1 April 1993, by section 3 of the Student Loan Scheme Amendment Act 1993 (1993 No 12).
+- Section 32B: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 32B(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 32B(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Part 3 (comprising sections 31 to 36): substituted by a new Part 3 (comprising sections 31 to 36B), on 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1056,8 +1018,8 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Part 3 (comprising sections 31 to 36) was substituted by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 33(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Part 3 (comprising sections 31 to 36): substituted, by a new Part 3 (comprising sections 31 to 36B), on 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1099,9 +1061,9 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year”.
-- Subsection (2) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Part 3 (comprising sections 31 to 36) was substituted by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 34(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 34(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Part 3 (comprising sections 31 to 36): substituted, by a new Part 3 (comprising sections 31 to 36B), on 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1119,11 +1081,11 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Section 35 was substituted, as from 1 April 1993, by section 4 Student Loan Scheme Amendment Act 1993 (1993 No 12).
-- The heading to section 35 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Section 35 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
-- Subsection (2)(b) was substituted, and subsection (2)(c) was inserted by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
-- Part 3 (comprising sections 31 to 36) was substituted by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 35: substituted, on 1 April 1993, by section 4 of the Student Loan Scheme Amendment Act 1993 (1993 No 12).
+- Heading to section 35: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 35: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 35(2)(b): substituted, and subsection (2)(c): inserted, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Part 3 (comprising sections 31 to 36): substituted, by a new Part 3 (comprising sections 31 to 36B), on 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1140,7 +1102,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Part 3 (comprising sections 31 to 36) was substituted by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Part 3 (comprising sections 31 to 36) : substituted, by a new Part 3 (comprising sections 31 to 36B), on 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1158,7 +1120,7 @@ If a borrower is overseas based for part, but not the whole, of a tax year as a 
 
 <details><summary>Amendment history</summary>
 
-- Part 3 (comprising sections 31 to 36) was substituted by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Part 3 (comprising sections 31 to 36): substituted, by a new Part 3 (comprising sections 31 to 36B), on 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1178,7 +1140,7 @@ If a borrower is overseas based for part, but not the whole, of a tax year as a 
 
 <details><summary>Amendment history</summary>
 
-- Part 3 (comprising sections 31 to 36) was substituted by a new Part 3 (comprising sections 31 to 36B), as from 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Part 3 (comprising sections 31 to 36): substituted, by a new Part 3 (comprising sections 31 to 36B), on 1 April 2007, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1207,13 +1169,13 @@ If a borrower is overseas based for part, but not the whole, of a tax year as a 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 22 December 2005, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122) by adding “; and”. *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Subsection (1) was amended, as from 1 April 2007, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “6” for “3”.
-- Subsection (1)(b) was amended, as from 1 April 2007, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “overseas based” for “non-resident”.
-- Subsection (1)(c) was inserted, as from 22 December 2005, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Subsection (2) was substituted, as from 22 December 2005, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Subsection (2) was amended, as from 1 April 2007, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “6” for “3”.
-- Subsection (3) was repealed, as from 22 December 2005, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 37(1): amended, on 22 December 2005, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 37(1): amended, on 1 April 2007, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 37(1)(b): amended, on 1 April 2007, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 37(1)(c): inserted, on 22 December 2005, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 37(2): substituted, on 22 December 2005, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 32(2): amended, on 1 April 2007, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 32(3): repealed, on 22 December 2005, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
 </details>
 
@@ -1225,7 +1187,7 @@ Where any borrower to whom [section 37](#DLM287900) of this Act applies returns 
 
 <details><summary>Amendment history</summary>
 
-- The heading for section 38 was amended, as from 22 December 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122) by substituting the word “Borrower” for the words “Non-resident borrower”. *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Heading for section 38: amended, on 22 December 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
 </details>
 
@@ -1233,8 +1195,8 @@ Where any borrower to whom [section 37](#DLM287900) of this Act applies returns 
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96), with application as from the income year commencing on 1 April 2000.
-- This heading was substituted, as from 22 December 2005, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). The heading previously read “Full interest write-off”. *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Heading: inserted, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96), with application as from the income year commencing on 1 April 2000.
+- Heading: substituted, on 22 December 2005, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
 </details>
 
@@ -1245,13 +1207,14 @@ Where any borrower to whom [section 37](#DLM287900) of this Act applies returns 
 (1) A borrower is entitled to the full interest write-off set out in [section 38AK](#DLM287955) if—
 
 - (a) the borrower satisfies the 183-day requirement in [section 38AB](#DLM287915); or
-- (b) the Commissioner grants an exemption to the borrower under [section 38AE](#DLM287923) or [section 38AJ](#DLM287940).
+- (b) the Commissioner grants an exemption to the borrower under [section 38AE](#DLM287923), [38AJ](#DLM287940), or [38AJA](#DLM2804427).
 
 (2) The conditions in [section 38AK(2)](#DLM287955) apply to subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 38AA: inserted, on 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AA(1)(b): amended, on 7 March 2010, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
@@ -1270,7 +1233,7 @@ Where any borrower to whom [section 37](#DLM287900) of this Act applies returns 
 
 <details><summary>Amendment history</summary>
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 38AB: inserted, on 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
 </details>
 
@@ -1289,11 +1252,12 @@ Where any borrower to whom [section 37](#DLM287900) of this Act applies returns 
 
 (4) A borrower who has had a 184-day absence ceases to be entitled to the full interest write-off set out in [section 38AK](#DLM287955) for the first day within the 184-day absence and, subject to [section 38AB](#DLM287915), for each subsequent day.
 
-(5) Subsection (4) is subject to the Commissioner granting an exemption to a borrower under [section 38AE](#DLM287923) or [section 38AJ](#DLM287940).
+(5) Subsection (4) is subject to the Commissioner granting an exemption to a borrower under [section 38AE](#DLM287923), [38AJ](#DLM287940), or [38AJA](#DLM2804427).
 
 <details><summary>Amendment history</summary>
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 38AC: inserted, on 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AC(5): amended, on 7 March 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
@@ -1305,7 +1269,7 @@ For the purposes of [sections 38AB to 38AK](#DLM287915), if a borrower is person
 
 <details><summary>Amendment history</summary>
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 38AD: inserted, on 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
 </details>
 
@@ -1316,11 +1280,12 @@ For the purposes of [sections 38AB to 38AK](#DLM287915), if a borrower is person
 (1) On the application of a borrower who does not satisfy the 183-day requirement in [section 38AB](#DLM287915), the Commissioner may, if the Commissioner considers that it is fair and reasonable to do so, grant an exemption to the 183-day requirement to that borrower if the principal reason that the borrower does not satisfy the 183-day requirement is because—
 
 - (a) the borrower was personally absent from New Zealand in the service in any capacity of the Government of New Zealand; or
-- (b) the borrower was personally absent from New Zealand because he or she was working as a volunteer or for token payment for a charitable organisation named in regulations made under this Act (**charity**); or
+- (b) the borrower was personally absent from New Zealand because he or she was working as a volunteer or for token payment for a charitable organisation that, at the time the borrower did that work, was named in regulations made under this Act (**charity**); or
 - (c) of an unexpected delay; or
 - (d) of an unplanned personal absence; or
 - (e) the borrower is required to be personally absent from New Zealand because of the borrower's employment or occupation; or
-- (f) the borrower was personally absent from New Zealand because the borrower accompanied his or her wife or husband, civil union partner, or de facto partner (**partner**) overseas.
+- (f) the borrower was personally absent from New Zealand because the borrower accompanied his or her wife or husband, civil union partner, or de facto partner (**partner**) overseas; or
+- (g) the borrower was personally absent from New Zealand because he or she was in 1 or more of Niue, the Cook Islands, Tokelau, or the Ross Dependency.
 
 (2) If the Commissioner grants an exemption under subsection (1), the Commissioner must specify either—
 
@@ -1342,12 +1307,22 @@ For the purposes of [sections 38AB to 38AK](#DLM287915), if a borrower is person
 
 (7) The conditions in [section 38AI](#DLM287937) apply to subsection (1)(f).
 
-(8) A borrower who applies to the Commissioner under this section must supply the Commissioner with all information, and in the manner, that the Commissioner may reasonably require in order to establish whether 1 of the grounds for the grant of an exemption in subsection (1)(a) to (f) applies.
+(7A) The conditions in [section 38AIA](#DLM2804417) apply to subsection (1)(g).
+
+(8) A borrower who applies to the Commissioner under this section must supply the Commissioner with all information, and in the manner, that the Commissioner may reasonably require in order to establish whether 1 of the grounds for the grant of an exemption in subsection (1)(a) to (g) applies.
+
+(9) Subsections (1)(g) and (7A) apply with effect from 31 March 2009.
 
 <details><summary>Amendment history</summary>
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Subsection (3A) was inserted, as from 1 April 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AE: inserted, on 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AE(1)(b): amended, on 7 March 2010, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 38AE(1)(f): amended, on 7 March 2010, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 38AE(1)(g): added, on 7 March 2010, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 38AE(3A): inserted, on 1 April 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AE(7A): inserted, on 7 March 2010, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 38AE(8): amended, on 7 March 2010, by [section 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 38AE(9): added, on 7 March 2010, by [section 10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
@@ -1359,13 +1334,15 @@ An applicant under [section 38AE(1)(b)](#DLM287923) must—
 
 - (a) provide proof that the work he or she did as a volunteer or for token payment for a charitable organisation was 1 or more of the following:
   - (i) work to relieve poverty, hunger, sickness, or the ravages of war or natural disaster; or
-  - (ii) work to improve the economy of a country that is recognised by the United Nations as a developing country; or
-  - (iii) work to raise the educational standards of a country that is recognised by the United Nations as a developing country; and
+  - (ii) work to improve the economy of a country that is listed on the Organisation for Economic Cooperation and Development’s list of countries receiving development assistance; or
+  - (iii) work to raise the educational standards of a country that is listed on the Organisation for Economic Cooperation and Development’s list of countries receiving development assistance; and
 - (b) provide the Commissioner with the information described in [section 14A(2)](#DLM287439), and [section 14A(3) and (4)](#DLM287439) applies accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Section 38AEA was inserted, as from 1 April 2007, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AEA: inserted, on 1 April 2007, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AEA(a)(ii): amended, on 7 March 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 38AEA(a)(iii): amended, on 7 March 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
@@ -1388,7 +1365,7 @@ An applicant under [section 38AE(1)(c)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 38AF: inserted, on 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
 </details>
 
@@ -1406,7 +1383,7 @@ An applicant under [section 38AE(1)(d)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 38AG: inserted, on 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
 </details>
 
@@ -1425,9 +1402,9 @@ An applicant under [section 38AE(1)(e)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Paragraph (c)(i) was substituted, as from 28 March 2007, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13). *See* [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of that Act for the requirement of paragraph (c)(i) applying to a borrower.
-- Section 38AH(c)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 38AH: inserted, on 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AH paragraph (c)(i): substituted, on 28 March 2007, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AH(c)(i): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1445,11 +1422,35 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
     - (A) in the service in any capacity of the Government of New Zealand; or
     - (B) because he or she was working as a volunteer or for token payment for a charitable organisation named in regulations made under this Act; or
   - (ii) the applicant's partner satisfies the conditions in [section 38AH](#DLM287934); or
-  - (iii) the applicant's partner satisfies the conditions in [section 38AJ(2)](#DLM287940).
+  - (iii) the applicant's partner satisfies the conditions in [section 38AJ(2)](#DLM287940); or
+  - (iv) the applicant's partner satisfies the conditions in [section 38AJA(4)](#DLM2804427).
 
 <details><summary>Amendment history</summary>
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 38AI: inserted, on 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AI(d)(iii): amended, on 7 March 2010, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 38AI(d)(iv): added, on 7 March 2010, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+
+</details>
+
+<a id="DLM2804417"></a>
+
+#### 38AIA Conditions to Niue, Cook Islands, Tokelau, and Ross Dependency exemption
+
+(1) An applicant under [section 38AE(1)(g)](#DLM287923) must—
+
+- (a) provide proof that he or she—
+  - (i) was personally present in 1 or more of New Zealand, Niue, the Cook Islands, Tokelau, or the Ross Dependency for a period of 183 or more consecutive days after 31 March 2009 (a **183-day period**); and
+  - (ii) was personally present in New Zealand, Niue, the Cook Islands, Tokelau, or the Ross Dependency for the first day of the 183-day period; and
+  - (iii) was not personally absent from New Zealand, Niue, the Cook Islands, Tokelau, and the Ross Dependency for a period, or periods in the aggregate, of more than 31 days during a period of what would otherwise have been a 183-day period; and
+- (b) pay his or her repayment obligation in full when, or before, it falls due each tax year; and
+- (c) provide the Commissioner with the information described in [section 14A(2), and section 14A(3) and (4)](#DLM287439) apply accordingly.
+
+(2) In specifying under [section 38AE(2)](#DLM287923) when, or the basis on which, an applicant under section 38AE(1)(g) is treated as being personally present in New Zealand for the purposes of [section 38AB](#DLM287915), the Commissioner must apply [sections 38AC(1) to (4)](#DLM287918) and [38AD](#DLM287921) as if references in those sections to “New Zealand” are references to “New Zealand (which includes Niue, the Cook Islands, Tokelau, and the Ross Dependency)”, and [section 38AK(2)(b)](#DLM287955) must be interpreted accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 38AIA: inserted, on 7 March 2010, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
@@ -1479,16 +1480,70 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- The heading to section 38AJ was amended, as from 1 April 2007, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “study at post-graduate or under-graduate level overseas” for “post-graduate study overseas”.
-- Subsection (1) was amended, as from 1 April 2007, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by inserting “or under-graduate” after “post-graduate”.
-- Subsection (2)(a) was amended, as from 1 April 2007, by section [15(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by omitting “post-graduate” in the first place it appears.
-- Subsection (2)(a) was amended, as from 1 April 2007, by [section 15(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by inserting “or under-graduate” after “post-graduate” in the second place it appears.
-- Subsection (2)(b) was amended, as from 1 April 2007, by [section 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by omitting “post-graduate”.
-- Subsection (2)(c) was amended, as from 1 April 2007, by [section 15(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by inserting “; and”.
-- Subsection (2)(d) was inserted, as from 1 April 2007, by [section 15(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (4) was amended, as from 1 April 2007, by [section 15(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by inserting “or under-graduate” after “post-graduate”.
-- Subsection (4) was amended, as from 1 April 2007, by [section 15(6)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “level 7,” for “levels”.
+- Section 38AJ: inserted, on 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Heading to section 38AJ: amended, on 1 April 2007, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(1): amended, on 1 April 2007, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(2)(a): amended, on 1 April 2007, by [section 15(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(2)(a): amended, on 1 April 2007, by [section 15(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(2)(b): amended, on 1 April 2007, by [section 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(2)(c): amended, on 1 April 2007, by [section 15(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(2)(d): inserted, on 1 April 2007, by [section 15(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(4): amended, on 1 April 2007, by [section 15(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AJ(4); amended, on 1 April 2007, by [section 15(6)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+
+</details>
+
+<a id="DLM2804427"></a>
+
+#### 38AJA Power of Commissioner to grant exemption to borrowers undertaking full-time overseas study
+
+(1) On the application of a borrower who does not satisfy the 183-day requirement in [section 38AB](#DLM287915), the Commissioner may, if the Commissioner considers that it is fair and reasonable to do so, grant an exemption to the 183-day requirement to that borrower if either subsection (2) or (3) applies.
+
+(2) This subsection applies if the principal reason that the borrower does not satisfy the 183-day requirement is that the borrower is undertaking study that—
+
+- (a) the borrower is enrolled in with a New Zealand tertiary education provider; and
+- (b) if it is completed successfully, will count towards a qualification offered by a New Zealand tertiary education provider; and
+- (c) is assessed by the NZQA as being equivalent to level 7 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under [section 253(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+- (d) is full-time and undertaken overseas as part of either—
+  - (i) a formal exchange programme approved by the New Zealand Government; or
+  - (ii) a formal agreement between a New Zealand tertiary education provider and an overseas tertiary provider.
+
+(3) This subsection applies if the principal reason that the borrower does not satisfy the 183-day requirement is that the borrower is undertaking study that—
+
+- (a) the borrower is enrolled in with a New Zealand tertiary education provider; and
+- (b) if it is completed successfully, will count towards a qualification offered by a New Zealand tertiary education provider; and
+- (c) is assessed by the NZQA as being equivalent to level 8 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under [section 253(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+- (d) is full-time and undertaken overseas; and
+- (e) cannot be completed in New Zealand.
+
+(4) An applicant under subsection (1)—
+
+- (a) must provide the Commissioner with evidence from the applicant's New Zealand tertiary education provider verifying that the applicant's study meets the requirements of either—
+  - (i) subsection (2)(b), (c), and (d)(i) or (ii); or
+  - (ii) subsection (3)(b) to (e); and
+- (b) must supply the Commissioner with all other information, and in the manner, that the Commissioner may reasonably require in order to establish whether the ground for the grant of an exemption under subsection (1) applies; and
+- (c) must provide the Commissioner with the information specified in [section 14A(2), and section 14A(3) and (4)](#DLM287439) apply accordingly.
+
+(5) If the Commissioner grants an exemption under subsection (1), the Commissioner must specify either—
+
+- (a) the start and end dates for the period for which the relevant borrower is treated as being personally present in New Zealand for the purposes of [section 38AB](#DLM287915); or
+- (b) the conditions that must apply or be met in order for the relevant borrower to be treated as being personally present in New Zealand for the purposes of [section 38AB](#DLM287915).
+
+(6) In this section,—
+
+**NZQA** means the New Zealand Qualifications Authority established under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+
+**overseas tertiary provider** means an institution or organisation that—
+
+- (a) provides tertiary education or training; and
+- (b) is based in a country other than New Zealand; and
+- (c) is registered by an appropriate education authority in that country.
+
+(7) This section applies with effect from 31 March 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 38AJA: inserted, on 7 March 2010, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
@@ -1502,12 +1557,13 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 - (a) applies only to days on or after 1 April 2006 on which a borrower—
   - (i) is personally present in New Zealand in accordance with the requirements of [sections 38AB to 38AD](#DLM287915); or
-  - (ii) is treated as being personally present in New Zealand under [section 38AB(2)](#DLM287915) or [section 38AE(2)](#DLM287923) or [section 38AJ(3)](#DLM287940); and
+  - (ii) is treated as being personally present in New Zealand under [section 38AB(2)](#DLM287915), [38AE(2)](#DLM287923), [38AJ(3)](#DLM287940), or [38AJA(5)](#DLM2804427); and
 - (b) does not apply to the days on which a borrower is personally present in New Zealand but is treated as being personally absent from New Zealand under [section 38AC(2)](#DLM287918).
 
 <details><summary>Amendment history</summary>
 
-- Sections 38AA to 38AK were inserted, as from 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 38AK: inserted, on 22 December 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 38AK(2)(a)(ii): amended, on 7 March 2010, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
@@ -1532,7 +1588,29 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Section 38AL was inserted, as from 28 March 2007, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38AL: inserted, on 28 March 2007, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+
+</details>
+
+<a id="DLM2804443"></a>
+
+#### 38AM Full interest write-off for quick repayment of loan balance
+
+(1) This section applies to a borrower who—
+
+- (a) satisfies the 183-day requirement in [section 38AB(1) and (2)](#DLM287915); and
+- (b) fully repays his or her loan balance before the end of the 183-day period.
+
+(2) The amount of interest calculated on the loan balance of a borrower to whom this section applies must be reduced to zero for the period—
+
+- (a) beginning on the first day of the 183-day period; and
+- (b) ending on the day on which the borrower fully repays his or her loan balance.
+
+(3) This section applies with effect from 31 March 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 38AM: inserted, on 7 March 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
@@ -1540,8 +1618,8 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 22 December 2005, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- This heading was repealed, as from 1 April 2007, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Heading: inserted, on 22 December 2005, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Heading: repealed, on 1 April 2007, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1551,10 +1629,10 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Sections 38A to 38D were inserted by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000. *See* [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of that Act for transitional provision relating to interest write-offs for the 2000/01 income year.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year”.
-- Subsection (1)(a) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Sections 38A to 41 were repealed, as from 1 April 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38A: inserted, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on.
+- Section 38A(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 38A(1)(a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 38A: repealed, on 1 April 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1566,9 +1644,9 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Sections 38A to 38D were inserted by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000. *See* section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of that Act for transitional provision relating to interest write-offs for the 2000/01 income year.
-- Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year”.
-- Sections 38A to 41 were repealed, as from 1 April 2007, by section [17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38B: inserted, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on.
+- Section 38B(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 38B: repealed, on 1 April 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1580,9 +1658,10 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Sections 38A to 38D were inserted by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000. *See* [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of that Act for transitional provision relating to interest write-offs for the 2000/01 income year.
-- Paragraphs (a) and (b) were amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
-- Sections 38A to 41 were repealed, as from 1 April 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38C: inserted, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 38C paragraph (a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 38C paragraph (b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 38C: repealed, on 1 April 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1594,11 +1673,12 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Sections 38A to 38D were inserted by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000. *See* [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of that Act for transitional provision relating to interest write-offs for the 2000/01 income year.
-- Section 38D was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year” wherever they appear.
-- Subsection (1)(c) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Subsections (1)(c) and (2) were amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year”.
-- Sections 38A to 41 were repealed, as from 1 April 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 38D: inserted by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on.
+- Section 38D: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 38D(1)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 38D(1)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 38D(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 38D: repealed, on 1 April 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1608,8 +1688,8 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- The heading “Base interest write-off” was substituted for the heading “Interest Reduction”, as from 15 December 2000, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
-- This heading was repealed, as from 1 April 2007, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Heading: substituted, on 15 December 2000, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
+- Heading: repealed, on 1 April 2007, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1619,11 +1699,12 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Section 39 was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting “net” for “assessable” with application as from 1 April 1997.
-- Sections 39 to 41 were substituted, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000. *See* [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of that Act for transitional provision relating to interest write-offs for the 2000/01 income year.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year”.
-- Subsection (2)(a) and (b) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Sections 38A to 41 were repealed, as from 1 April 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 39: amended, by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 39: substituted, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 39(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 39(2)(a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 39(2)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 39: repealed, on 1 April 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1633,7 +1714,7 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 1 April 2007, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Heading: repealed, on 1 April 2007, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1643,10 +1724,10 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Sections 39 to 41 were substituted, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000. *See* [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of that Act for transitional provision relating to interest write-offs for the 2000/01 income year.
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year”.
-- Subsection (2) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
-- Sections 38A to 41 were repealed, as from 1 April 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 40: substituted, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on.
+- Section 40(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 40(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 40: repealed, on 1 April 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1658,15 +1739,15 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was substituted, as from 1 April 1993, by section 5 Student Loan Scheme Amendment Act 1993 (1993 No 12).
-- Paragraph (c) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting “taxable” for “his or her assessable” with application as from 1 April 1997.
-- Paragraph (c) was amended, as from 1 April 1999, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/60-student-loan-scheme-amendment-act-1999.md) Student Loan Scheme Amendment Act 1999 (1999 No 60) by substituting “taxable income, or has responded to an income statement or other return prescribed by the Commissioner for the purpose of this section” for “taxable income”.
-- Sections 39 to 41 were substituted, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000. *See* section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of that Act for transitional provision relating to interest write-offs for the 2000/01 income year.
-- Paragraph (b) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year”.
-- Subsection (1)(b) was amended, as from 22 December 2005, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122) by adding “; and”. *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Subsection (1)(c) was inserted, as from 22 December 2005, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Subsection (2) was inserted, as from 22 December 2005, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Sections 38A to 41 were repealed, as from 1 April 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 41 paragraph (b): substituted, on 1 April 1993, by section 5 of the Student Loan Scheme Amendment Act 1993 (1993 No 12).
+- Section 41 paragraph (c): amended, by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 41 paragraph (c): amended, on 1 April 1999, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/60-student-loan-scheme-amendment-act-1999.md) of the Student Loan Scheme Amendment Act 1999 (1999 No 60).
+- Section 41: substituted, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 41 paragraph (b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 41(1)(b): amended, on 22 December 2005, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 41(1)(c): inserted, on 22 December 2005, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 41(2): inserted, on 22 December 2005, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 41: repealed, on 1 April 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1694,9 +1775,9 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (4) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section 120 of the Tax Administration Act 1994” for the words “section 34A of the Income Tax Act 1976”.
-- Subsection (4) was substituted, as from 1 October 1996, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 42(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 42(4): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 42(4): substituted, on 1 October 1996, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -1714,9 +1795,10 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
-- Subsection (2) was amended, as from 1 October 1996, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting “by proceedings under Part 8A of the Tax Administration Act 1994” for “on objection”.
-- Subsections (3) and (4) were inserted, as from 28 March 2007, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 43(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 43(2): amended, on 1 October 1996, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 43(3): inserted, on 28 March 2007, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 43(4): inserted, on 28 March 2007, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1731,7 +1813,7 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 - (a) any part of a terminal repayment obligation; or
 - (b) any part of an instalment of an interim repayment; or
 - (c) any part of an overseas based repayment obligation; or
-- (d) any amount, being a loan balance or interest, that is payable as a result of a demand made under a loan contract.
+- (d) any amount, being a loan balance or interest, that is payable as a result of a demand made under a loan contract; or
 - (e) any underestimation penalty imposed under [section 44A](#DLM288139).
 
 (2) The late payment penalty the borrower is liable to pay under subsection (1) of this section is—
@@ -1753,14 +1835,6 @@ An applicant under [section 38AE(1)(f)](#DLM287923) must—
 
 and includes the amount of any late payment penalty payable under this section
 
-<details><summary>Amendment history</summary>
-
-- Amount of the default: this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
-- Amount of the default: paragraph (d) of this definition was amended, as from 1 April 2007, by [section 19(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “an overseas based” for “a non-resident”.
-- Amount of the default: paragraph (d) of this definition was amended, as from 1 April 2007, by [section 19(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “overseas based” for “non-resident” in the second place it appears.
-
-</details>
-
 **due date** means—
 
 - (a) for a terminal repayment obligation, the date specified in schedule 3 of the Income Tax Act 2007 or any later date specified in the notice of assessment:
@@ -1770,18 +1844,21 @@ and includes the amount of any late payment penalty payable under this section
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a) of the original section 44 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section 140 of the Tax Administration Act 1994” for “section 370 of the Income Tax Act 1976”.
-- Subsection (2)(b) of the original section 44 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section 143 of the Tax Administration Act 1994” for “section 384 of the Income Tax Act 1976”.
-- Subsection (2)(c) of the original section 44 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section 187 of the Tax Administration Act 1994” for “section 421 of the Income Tax Act 1976”.
-- Section 44 was substituted by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) with application to any amount due as from 7 February 1996.
-- Subsection (1)(c) was amended, as from 1 April 2007, by section [19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “an overseas based” for “a non-resident”.
-- Subsection (1)(e) was inserted by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
-- Subsection (2)(a) and (b) was amended, as from 1 April 2007, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “1.5%” for “2%”.
-- Section 44(3) **due date** paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 44(3) **due date** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Due date: paragraphs (a) and (b) of this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 13 of the Income Tax Act 2004” for “Schedule 13 to the Income Tax Act 1994” wherever it appears.
-- Due date: paragraph (d) of this definition was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Due date: paragraph (d) of this definition was amended, as from 1 April 2007, by [section 19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “an overseas based” for “a non-resident”.
+- Section 44: substituted by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63) with application to any amount due as from 7 February 1996.
+- Section 44(1)(c): amended, on 1 April 2007, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44(1)(d): amended, on 7 March 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 44(1)(e): inserted by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) of the Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
+- Section 44(2)(a): amended, on 1 April 2007, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44(2)(b): amended, on 1 April 2007, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44(3) **amount of the default** paragraph (d): amended, on 1 April 2007, by [section 19(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44(3) **amount of the default** paragraph (d): amended, on 1 April 2007, by [section 19(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44(3) **amount of the default**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 44(3) **due date** paragraph (a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 44(3) **due date** paragraph (a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 44(3) **due date** paragraph (b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 44(3) **due date** paragraph (b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 44(3) **due date** paragraph (d): amended, on 1 April 2007, by [section 19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44(3) **due date** paragraph (d): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -1821,20 +1898,21 @@ the Commissioner shall, to the extent that the penalty is higher than it would o
 
 <details><summary>Amendment history</summary>
 
-- Section 44A was inserted by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
-- Subsection (1) (that part before paragraph (a)) was amended by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by inserting the word “interim” before the word “repayment” with application to estimated interim repayment obligations arising as from the 1998-99 income year.
-- Subsection (1)(a) was amended by [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by inserting the word “residual” before the word “repayment” where it first appears with application to estimated interim repayment obligations arising as from the 1998-99 income year.
-- Subsection (1)(a) was amended by [section 9(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by inserting the word “interim” before the word “repayment” where it secondly appears with application to estimated interim repayment obligations arising as from the 1998-99 income year.
-- Subsection (1)(b) was amended by [section 9(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by inserting the word “residual” before the word “repayment” with application to estimated interim repayment obligations arising as from the 1998-99 income year.
-- Subsection (1)(b) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (2) item “a” was amended by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by inserting the word “residual” before the word “repayment” with application to estimated interim repayment obligations arising as from the 1998-99 income year.
-- Subsections (2) and (3) were amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” wherever they appear.
-- Subsection (3) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Subsection (3) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in both places they appear.
-- Section 44A(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 44A(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “schedule 13, part A, of the Income Tax Act 2004” for the words “Schedule 13 Part A of the Income Tax Act 1994” wherever they appear.
-- Section 44A(4)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 44A: inserted, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) of the Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
+- Section 44A(1) (that part before paragraph (a)): amended by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(1)(a): amended by [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(1)(a): amended, by [section 9(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(1)(b): amended, by [section 9(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(1)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(2) item “a”: amended by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) of the Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124).
+- Section 44A(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(3)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 44A(3)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 44A(4): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 44A(4)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1851,7 +1929,7 @@ the Commissioner shall, to the extent that the penalty is higher than it would o
 
 <details><summary>Amendment history</summary>
 
-- Section 44B was inserted, as from 28 March 2007, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 44B: inserted, on 28 March 2007, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1865,8 +1943,8 @@ The Commissioner shall, as soon as practicable after charging a penalty, give th
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 22 December 2005, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- This heading was repealed, as from 1 April 2007, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Heading: inserted, on 22 December 2005, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Heading: repealed, on 1 April 2007, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1876,8 +1954,8 @@ The Commissioner shall, as soon as practicable after charging a penalty, give th
 
 <details><summary>Amendment history</summary>
 
-- Sections 45A to 45D were inserted, as from 22 December 2005, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Sections 45A to 45D were repealed, as from 1 April 2007, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 45A: inserted, on 22 December 2005, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 45A: repealed, on 1 April 2007, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1889,8 +1967,8 @@ The Commissioner shall, as soon as practicable after charging a penalty, give th
 
 <details><summary>Amendment history</summary>
 
-- Sections 45A to 45D were inserted, as from 22 December 2005, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Sections 45A to 45D were repealed, as from 1 April 2007, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 45B: inserted, on 22 December 2005, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 45B: repealed, on 1 April 2007, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1902,8 +1980,8 @@ The Commissioner shall, as soon as practicable after charging a penalty, give th
 
 <details><summary>Amendment history</summary>
 
-- Sections 45A to 45D were inserted, as from 22 December 2005, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Sections 45A to 45D were repealed, as from 1 April 2007, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 45C: inserted, on 22 December 2005, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 45C: repealed, on 1 April 2007, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1915,8 +1993,8 @@ The Commissioner shall, as soon as practicable after charging a penalty, give th
 
 <details><summary>Amendment history</summary>
 
-- Sections 45A to 45D were inserted, as from 22 December 2005, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Sections 45A to 45D were repealed, as from 1 April 2007, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 45D: inserted, on 22 December 2005, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 45D: repealed, on 1 April 2007, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -1940,10 +2018,10 @@ The Commissioner shall, as soon as practicable after charging a penalty, give th
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “Sections 156 to 165 and section 211 of the Tax Administration Act 1994” for “Sections 399 to 408 of the Income Tax Act 1976”.
-- Subsection (2) was amended, as from 28 March 2007, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by omitting “and section 211”.
-- Subsection (2)(b) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section 162” for “section 405”.
-- Subsection (2)(c) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “sections 164 and 165” for “sections 407 and 408”.
+- Section 46(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 46(2): amended, on 28 March 2007, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 46(2)(b): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 46(2)(c): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -1976,8 +2054,8 @@ Any payment made under this Act shall be deemed to have been made on the date on
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Subsection (2) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “that tax year” for the words “that income year”.
+- Section 49(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 49(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -1992,8 +2070,8 @@ Any payment in respect of a repayment obligation must be off-set—
 
 <details><summary>Amendment history</summary>
 
-- Section 50 was substituted by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
-- Section 50 was substituted, as from 28 March 2007, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 50: substituted by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 50: substituted, on 28 March 2007, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -2015,7 +2093,7 @@ Any payment in respect of a repayment obligation must be off-set—
 
 (3) The Commissioner may refrain from collecting payment of a repayment obligation (or part of a repayment obligation) if that repayment obligation (or part of a repayment obligation)—
 
-- (a) is more than $20 but less than $333; and
+- (a) is more than $20 but less than $334; and
 - (b) has not been paid by the due date (as that term is defined in section 44).
 
 (4) Any amount that, under subsection (3), the Commissioner does not collect from a borrower is subject to interest at the total interest rate on the daily amount outstanding (except to the extent that this Act otherwise requires).
@@ -2025,8 +2103,7 @@ Any payment in respect of a repayment obligation must be off-set—
 <details><summary>Amendment history</summary>
 
 - Section 51: substituted, on 1 October 2007, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 51 was amended by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting “or a PAYE intermediary” after “an employer” in both places it occurs with application as from 1 April 2004.
-- Paragraph (a) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
+- Section 51(3)(a): amended, on 7 March 2010, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
@@ -2047,7 +2124,7 @@ Any payment in respect of a repayment obligation must be off-set—
 
 <details><summary>Amendment history</summary>
 
-- Section 51A was inserted, as from 28 March 2007, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 51A: inserted, on 28 March 2007, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -2068,7 +2145,7 @@ Any payment in respect of a repayment obligation must be off-set—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was inserted, as from 1 April 1997, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 52(3): inserted, on 1 April 1997, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2096,9 +2173,10 @@ Any payment in respect of a repayment obligation must be off-set—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 28 March 2007, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by omitting “in writing”.
-- Subsections (1A) and (1B) were inserted, as from 28 March 2007, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (4) was inserted, as from 1 April 1997, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 53(1): amended, on 28 March 2007, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 53(1A): inserted, on 28 March 2007, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 53(B): inserted, on 28 March 2007, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 53(4): inserted, on 1 April 1997, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2108,7 +2186,7 @@ Any payment in respect of a repayment obligation must be off-set—
 
 (1) A borrower may apply to the Commissioner for 1 or more of the following:
 
-- (a) hardship relief for the tax year immediately prior to the current tax year:
+- (a) hardship relief for any tax year prior to the current tax year:
 - (b) hardship relief for the current tax year:
 - (c) hardship relief for the next tax year.
 
@@ -2124,83 +2202,90 @@ Any payment in respect of a repayment obligation must be off-set—
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 and 55 were substituted, as from 1 April 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 54: substituted, on 1 April 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 54(1)(a): substituted, on 7 March 2010, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
 <a id="DLM288200"></a>
 
-#### 55 Commissioner may refund or reduce amounts deducted or paid for repayment obligation
+#### 55 Hardship relief for any tax year prior to current tax year
 
-If an application has been made under [section 54](#DLM288198), the Commissioner may, for any period the Commissioner considers equitable, do either or both of the following:
+(1) If an application is made under [section 54(1)(a)](#DLM288198), the Commissioner may, for any period the Commissioner considers equitable, retrospectively decrease that borrower's repayment obligation for any tax year prior to the current tax year if the Commissioner—
 
-- (a) refund any amount that was deducted or paid to meet a repayment obligation in the tax year immediately prior to the current tax year if the Commissioner—
-  - (i) is satisfied that payment of that repayment obligation is causing serious hardship to the borrower; or
-  - (ii) considers that there are other special reasons that make it fair and reasonable to do so:
-- (b) reduce any amount that must be deducted or paid in order to meet the repayment obligation assessed or to be assessed for the current tax year or the next tax year if the Commissioner—
-  - (i) is satisfied that the amount being deducted or paid, or to be deducted or paid, has caused or will cause serious hardship to the borrower; or
-  - (ii) considers that there are other special reasons that make it fair and reasonable to do so.
+- (a) is satisfied that payment of that repayment obligation is causing, or would cause, serious hardship to the borrower; or
+- (b) considers that there are other special reasons that make it fair and reasonable to do so.
+
+(2) Except as set out in [section 55A](#DLM288205), the Commissioner must not refund any amount that was deducted or paid (if any) to meet a repayment obligation for any tax year prior to the current tax year.
 
 <details><summary>Amendment history</summary>
 
-- Section 55 was substituted by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
-- Section 55 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year” in both places it appears.
-- Section 55 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” in both places it appears.
-- Sections 54 and 55 were substituted, as from 1 April 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 55: substituted, on 7 March 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
 <a id="DLM288205"></a>
 
-#### 55A Effect of Commissioner's decision under section 55(a)
+#### 55A Hardship relief for tax year immediately prior to current tax year may include refund
 
-(1) If the Commissioner refunds any amount to a borrower under section [55(a)](#DLM288200), the Commissioner must—
+(1) If an application is made under [section 54(1)(a)](#DLM288198), the Commissioner may, for any period the Commissioner considers equitable, refund any amount that was deducted or paid to meet a repayment obligation in the tax year immediately prior to the current tax year if the Commissioner—
+
+- (a) is satisfied that payment of that repayment obligation is causing, or would cause, serious hardship to the borrower; or
+- (b) considers that there are other special reasons that make it fair and reasonable to do so.
+
+(2) If the Commissioner refunds any amount to a borrower under subsection (1), the Commissioner must—
 
 - (a) retrospectively decrease that borrower's repayment obligation for the relevant tax year; and
 - (b) refund the whole or part of the portion of the repayment obligation that is the difference in assessment amounts.
 
-(2) A refund that is made under this section must be made in the manner required under [section 184A](../1994/166-tax-administration-act-1994.md#DLM358789) of the Tax Administration Act 1994.
+(3) A refund that is made under this section must be made in the manner required under [section 184A](../1994/166-tax-administration-act-1994.md#DLM358789) of the Tax Administration Act 1994.
 
 <details><summary>Amendment history</summary>
 
-- Sections 55A to 55D were inserted, as from 1 April 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 55A: substituted, on 7 March 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
 <a id="DLM288207"></a>
 
-#### 55B Effect of Commissioner's decision under section 55(b)
+#### 55B Hardship relief for current tax year or next tax year
 
-(1) If the Commissioner reduces the amount to be deducted or paid by a borrower under [section 55(b)](#DLM288200), the Commissioner must, as appropriate, do 1 of the following:
+(1) If an application is made under [section 54(1)(b) or (c)](#DLM288198), the Commissioner may, for any period the Commissioner considers equitable, reduce any amount that must be deducted or paid in order to meet the repayment obligation assessed or to be assessed for the current tax year or the next tax year if the Commissioner—
 
-- (a) issue to that borrower a special repayment deduction rate certificate that varies the standard deduction rate in accordance with the Commissioner's decision under [section 55(b)](#DLM288200) and, when assessed, reduce that borrower's repayment obligation accordingly; or
-- (b) reduce the percentage payable by that borrower under [section 27(1)](#DLM287623) in accordance with the Commissioner's decision under [section 55(b)](#DLM288200) and, when assessed, reduce that borrower's repayment obligation accordingly; or
-- (c) reduce that borrower's repayment obligation under [section 34](#DLM287680) in accordance with the Commissioner's decision under [section 55(b)](#DLM288200).
+- (a) is satisfied that the amount being deducted or paid, or to be deducted or paid, has caused or will cause serious hardship to the borrower; or
+- (b) considers that there are other special reasons that make it fair and reasonable to do so.
 
-(2) If the Commissioner reduces the amount to be deducted from, or paid by, a borrower to zero, [section 18](#DLM287474) does not apply to that borrower for the period for which that reduction applies.
+(2) If the Commissioner reduces the amount to be deducted or paid by a borrower under subsection (1), the Commissioner must, as appropriate, do 1 of the following:
 
-(3) If a borrower has given his or her employer notice in accordance with [section 18](#DLM287474) and the Commissioner subsequently reduces the amount to be deducted from, or paid by, a borrower to zero, the borrower must give a copy of the special repayment deduction rate certificate to his or her employer as soon as practicable after it is issued.
+- (a) issue to that borrower a special repayment deduction rate certificate that varies the standard deduction rate in accordance with the Commissioner's decision under subsection (1) and, when assessed, reduce that borrower's repayment obligation accordingly; or
+- (b) reduce the percentage payable by that borrower under [section 27(1)](#DLM287623) in accordance with the Commissioner's decision under subsection (1) and, when assessed, reduce that borrower's repayment obligation accordingly; or
+- (c) reduce that borrower's repayment obligation under [section 34](#DLM287680) in accordance with the Commissioner's decision under subsection (1).
 
-(4) [Section 24F](../1994/166-tax-administration-act-1994.md#DLM1253917) of the Tax Administration Act 1994 applies, with all necessary modifications, to any special deduction rate certificate issued under this section.
+(3) If the Commissioner reduces the amount to be deducted from, or paid by, a borrower to zero, [section 18](#DLM287474) does not apply to that borrower for the period for which that reduction applies.
+
+(4) If a borrower has given his or her employer notice in accordance with [section 18](#DLM287474) and the Commissioner subsequently reduces the amount to be deducted from, or paid by, a borrower to zero, the borrower must give a copy of the special repayment deduction rate certificate to his or her employer as soon as practicable after it is issued.
+
+(5) [Section 24F](../1994/166-tax-administration-act-1994.md#DLM1253917) of the Tax Administration Act 1994 applies, with all necessary modifications, to any special repayment deduction rate certificate issued under this section.
 
 <details><summary>Amendment history</summary>
 
-- Sections 55A to 55D were inserted, as from 1 April 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 55B(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 55B: substituted, on 7 March 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
 <a id="DLM288209"></a>
 
-#### 55C Effect of Commissioner's decision under section 55
+#### 55C Effect of Commissioner's decision under section 55, 55A, or 55B
 
-(1) Any amount that, as a result of a decision under [section 55](#DLM288200), the Commissioner has refunded to, or not collected from, a borrower is subject to interest at the total interest rate on the daily amount outstanding (except to the extent that this Act otherwise requires).
+(1) Any amount that, as a result of a decision under [section 55](#DLM288200), [55A](#DLM288205), or [55B](#DLM288207), the Commissioner has refunded to, or not collected from, a borrower is subject to interest at the total interest rate on the daily amount outstanding (except to the extent that this Act otherwise requires).
 
 (2) [Section 56](#DLM288214) or [57](#DLM288222), as appropriate, applies to a borrower who, as a result of the Commissioner refraining from deducting or collecting any amount from that borrower, or reducing that borrower's repayment obligation, has had deductions made, or has made payments, in excess of that borrower's repayment obligations as set out in [section 56(1)(a) to (e)](#DLM288214) or [section 57(1)](#DLM288222).
 
 <details><summary>Amendment history</summary>
 
-- Sections 55A to 55D were inserted, as from 1 April 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 55C: inserted, on 1 April 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 55C heading: amended, on 7 March 2010, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 55C(1): amended, on 7 March 2010, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
@@ -2211,7 +2296,7 @@ If an application has been made under [section 54](#DLM288198), the Commissioner
 (1) A borrower who applies for hardship relief under [section 54](#DLM288198) must inform the Commissioner as soon as practicable if there is a change in the borrower's circumstances that—
 
 - (a) means that any information supplied to the Commissioner under [section 54](#DLM288198) is incorrect or inaccurate; or
-- (b) may affect whether or not a borrower would have been, or will continue to be, granted hardship relief under [section 55](#DLM288200).
+- (b) may affect whether or not a borrower would have been, or will continue to be, granted hardship relief under [section 55](#DLM288200), [55A](#DLM288205), or [55B](#DLM288207).
 
 (2) The Commissioner may, at the end of a tax year, review any decision he or she made during that year to grant hardship relief to a borrower.
 
@@ -2222,7 +2307,8 @@ If an application has been made under [section 54](#DLM288198), the Commissioner
 
 <details><summary>Amendment history</summary>
 
-- Sections 55A to 55D were inserted, as from 1 April 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 55D: inserted, on 1 April 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 55D(1)(b): amended, on 7 March 2010, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
@@ -2230,7 +2316,7 @@ If an application has been made under [section 54](#DLM288198), the Commissioner
 
 <a id="DLM288214"></a>
 
-#### 56 Excess repayments made by residents
+#### 56 Excess repayments made by borrowers
 
 (1) Where for any tax year a borrower has—
 
@@ -2264,13 +2350,15 @@ the Commissioner shall—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” wherever they appear.
-- Subsection (1)(f) was amended by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/8-student-loan-scheme-amendment-act-1998.md) Student Loan Scheme Amendment Act 1998 (1998 No 8) by substituting the words “and apply any amount not so credited in accordance with either subsection (1A) or (1B)” for the expression “; and” with application to an overpayment arising as from 1 April 1998.
-- Subsection (1)(g) was repealed by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/8-student-loan-scheme-amendment-act-1998.md) Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
-- Subsections (1A) and (1B) were inserted by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/8-student-loan-scheme-amendment-act-1998.md) Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
-- Subsection (2) was amended by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/8-student-loan-scheme-amendment-act-1998.md) Student Loan Scheme Amendment Act 1998 (1998 No 8) by substituting the expression “(1A)(b)” for the expression “(1)(g)” with application to an overpayment arising as from 1 April 1998.
-- Subsection (2A) was inserted by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/8-student-loan-scheme-amendment-act-1998.md) Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
-- Subsection (2B) was inserted by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/60-student-loan-scheme-amendment-act-1999.md) Student Loan Scheme Amendment Act 1999 (1999 No 60) with application to amounts paid in excess of borrowers' repayment obligations that arise as from 1 April 2000.
+- Section 56 heading: amended, on 7 March 2010, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 56(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 56(1)(f): amended by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/8-student-loan-scheme-amendment-act-1998.md) of the Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
+- Section 56(1)(g): repealed by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/8-student-loan-scheme-amendment-act-1998.md) of the Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
+- Section 56(1A): inserted by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/8-student-loan-scheme-amendment-act-1998.md) of the Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
+- Section 56(1B): inserted by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/8-student-loan-scheme-amendment-act-1998.md) of the Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
+- Section 56(2): amended by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/8-student-loan-scheme-amendment-act-1998.md) of the Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
+- Section 56(2A): inserted by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/8-student-loan-scheme-amendment-act-1998.md) of the Student Loan Scheme Amendment Act 1998 (1998 No 8) with application to an overpayment arising as from 1 April 1998.
+- Section 56(2B): inserted by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/60-student-loan-scheme-amendment-act-1999.md) of the Student Loan Scheme Amendment Act 1999 (1999 No 60) with application to amounts paid in excess of borrowers' repayment obligations that arise as from 1 April 2000.
 
 </details>
 
@@ -2293,10 +2381,10 @@ the Commissioner shall—
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 57 was amended, as from 1 April 2007, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “overseas based borrower” for “non-resident”.
-- Subsection (1) was amended, as from 1 April 2007, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “overseas based” for “non-resident” in each place it appears.
-- Subsection (1)(a) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Subsection (2A) was inserted by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/105-student-loan-scheme-amendment-act-no-2-1998.md) Student Loan Scheme Amendment Act (No 2) 1998 (1998 No 105) with application to amounts paid in excess of borrowers' repayment obligations arising as from 1 April 2000.
+- Heading to section 57: amended, on 1 April 2007, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 57(1): amended, on 1 April 2007, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 57(1)(a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 57(2A): inserted by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/105-student-loan-scheme-amendment-act-no-2-1998.md) of the Student Loan Scheme Amendment Act (No 2) 1998 (1998 No 105) with application to amounts paid in excess of borrowers' repayment obligations arising as from 1 April 2000.
 
 </details>
 
@@ -2311,7 +2399,7 @@ the Commissioner shall—
 
 <details><summary>Amendment history</summary>
 
-- Sections 57A to 57D were inserted, as from 22 December 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 57A: inserted, on 22 December 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
 </details>
 
@@ -2323,7 +2411,7 @@ No refund may be made under [section 56](#DLM288214) or [section 57](#DLM288222)
 
 <details><summary>Amendment history</summary>
 
-- Sections 57A to 57D were inserted, as from 22 December 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 57B: inserted, on 22 December 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
 </details>
 
@@ -2345,7 +2433,7 @@ No refund may be made under [section 56](#DLM288214) or [section 57](#DLM288222)
 
 <details><summary>Amendment history</summary>
 
-- Sections 57A to 57D were inserted, as from 22 December 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 57C: inserted, on 22 December 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
 </details>
 
@@ -2371,7 +2459,7 @@ No refund may be made under [section 56](#DLM288214) or [section 57](#DLM288222)
 
 <details><summary>Amendment history</summary>
 
-- Sections 57A to 57D were inserted, as from 22 December 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 57D: inserted, on 22 December 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
 </details>
 
@@ -2410,8 +2498,8 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 
 <details><summary>Amendment history</summary>
 
-- Section 58A was inserted, as from 22 December 2005, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Subsection (1) was amended, as from 28 March 2007, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “any tax year” for “the tax year ending on 31 March 2006 or any prior tax year”.
+- Section 58A: inserted, on 22 December 2005, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 58A(1): amended, on 28 March 2007, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -2423,7 +2511,7 @@ A refund of repayment obligation or interest that has been paid in excess of the
 
 <details><summary>Amendment history</summary>
 
-- Section 59 was substituted by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 59: substituted by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
 
 </details>
 
@@ -2444,7 +2532,7 @@ the IRD loan balance shall be reduced to zero.
 <details><summary>Amendment history</summary>
 
 - Section 60(c): amended, on 1 October 2007, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Paragraph (c) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
+- Section 60 paragraph (c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -2455,7 +2543,7 @@ the IRD loan balance shall be reduced to zero.
 (1) Subsection (2) applies if—
 
 - (a) the Commissioner notifies a borrower of the borrower's outstanding IRD loan balance; and
-- (b) the borrower pays that loan balance in full (including interest charged to the date of notification) within 15 days of the date of notification.
+- (b) the borrower pays that loan balance in full (including interest charged to the date of notification) within 30 days of the date of notification.
 
 (2) The Commissioner must cancel the interest that accrues between the date of a notification and the date on which the payment is received.
 
@@ -2463,7 +2551,8 @@ the IRD loan balance shall be reduced to zero.
 
 <details><summary>Amendment history</summary>
 
-- Section 60A was inserted, as from 27 March 1998, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/8-student-loan-scheme-amendment-act-1998.md) Student Loan Scheme Amendment Act 1998 (1998 No 8).
+- Section 60A: inserted, on 27 March 1998, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/8-student-loan-scheme-amendment-act-1998.md) of the Student Loan Scheme Amendment Act 1998 (1998 No 8).
+- Section 60A(1)(b): amended, on 7 March 2010, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 
 </details>
 
@@ -2486,10 +2575,10 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 61 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Section 61 was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting “net” for “assessable” with application as from 1 April 1997.
-- Section 61 was amended by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) by inserting, after the formula in paragraph (b), “; and” and by inserting paragraph (c), with application as from the income year commencing on 1 April 2000.
-- Section 61 was substituted, as from 1 April 2007, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Heading to section 61: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 61: amended, by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 61: amended, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 61: substituted, on 1 April 2007, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -2534,24 +2623,24 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 19 September 2000, by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting “chief executive” for “Secretary of Education”.
-- Subsection (1A) was inserted by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
-- Subsection (1A) was amended, as from 1 April 2007, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by omitting “subsection (2)(ab) and”.
-- Subsection (2) was substituted, as from 26 November 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/108-student-loan-scheme-amendment-act-no-3-1998.md) Student Loan Scheme Amendment Act (No 3) 1998 (1998 No 108).
-- Subsection (2) was amended, as from 19 September 2000, by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting “chief executive” for “Secretary of Education”.
-- Subsection (2)(ab) was inserted by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
-- Subsection (2)(ab) was repealed, as from 1 April 2007, by [section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (2AA) was inserted by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
-- Subsection (2AA) was repealed, as from 1 April 2007, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (2A) was inserted, as from 26 November 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/108-student-loan-scheme-amendment-act-no-3-1998.md) Student Loan Scheme Amendment Act (No 3) 1998 (1998 No 108).
-- Subsection (2A) was amended, as from 19 September 2000, by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting “chief executive” for “Secretary of Education”.
-- Subsection (2A) was amended, as from 19 September 2000, by [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 by substituting “specified department” for “Ministry of Education”.
-- Subsection (4) was amended, as from 19 September 2000, by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting “chief executive” for “Secretary of Education”.
-- Subsection (4) was amended, as from 19 September 2000, by [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 by substituting “specified department” for “Ministry of Education”.
-- Subsection (5) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section 82(5)(g) of the Tax Administration Act 1994” for “section 13(4)(bc) of the Inland Revenue Department Act 1974”.
-- Subsection (5) was amended, as from 1 April 1995, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/108-student-loan-scheme-amendment-act-no-3-1998.md) Student Loan Scheme Amendment Act (No 3) 1998 (1998 No 108) by substituting “section 81(4)(g)” for “section 82(5)(g)”.
-- Subsection (5) was amended, as from 19 September 2000, by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting “chief executive” for “Secretary of Education”.
-- Subsection (6) was inserted, as from 19 September 2000, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 62(1): amended, on 19 September 2000, by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 62(1A): inserted, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 62(1A): amended, on 1 April 2007, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 62(2): substituted, on 26 November 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/108-student-loan-scheme-amendment-act-no-3-1998.md) of the Student Loan Scheme Amendment Act (No 3) 1998 (1998 No 108).
+- Section 62(2): amended, on 19 September 2000, by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 62(2)(ab): inserted by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 62(2)(ab): repealed, on 1 April 2007, by [section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 62(2AA): inserted, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 62(2AA): repealed, on 1 April 2007, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 62(2A): inserted, on 26 November 1998, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/108-student-loan-scheme-amendment-act-no-3-1998.md) of the Student Loan Scheme Amendment Act (No 3) 1998 (1998 No 108).
+- Section 62(2A): amended, on 19 September 2000, by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 62(2A): amended, on 19 September 2000, by [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000.
+- Section 62(4): amended, onm 19 September 2000, by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 62(4): amended, on 19 September 2000, by [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000.
+- Section 62(5): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 62(5): amended, on 1 April 1995, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/108-student-loan-scheme-amendment-act-no-3-1998.md) of the Student Loan Scheme Amendment Act (No 3) 1998 (1998 No 108).
+- Section 62(5): amended, on 19 September 2000, by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
+- Section 62(6): inserted, on 19 September 2000, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33).
 
 </details>
 
@@ -2581,7 +2670,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Sections 62A and 62B were inserted, as from 28 March 2007, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 62A: inserted, on 28 March 2007, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -2593,7 +2682,7 @@ In accordance with, and for the purpose set out in, [section 280I](https://githu
 
 <details><summary>Amendment history</summary>
 
-- Sections 62A and 62B were inserted, as from 28 March 2007, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 62B: inserted, on 28 March 2007, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -2611,7 +2700,7 @@ A loan contract entered into by a borrower (whether before or after the commence
 
 <details><summary>Amendment history</summary>
 
-- Section 63A was inserted, as from 19 September 2000, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) Student Loan Scheme Amendment Act 2000 (2000 No 33). *See* [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of that Act which states that nothing in [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) applies to or affects any loan contract that is the subject of proceedings commenced before 5 October 1999.
+- Section 63A: inserted, on 19 September 2000, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/33-student-loan-scheme-amendment-act-2000.md) of the Student Loan Scheme Amendment Act 2000 (2000 No 33).
 
 </details>
 
@@ -2621,7 +2710,7 @@ A loan contract entered into by a borrower (whether before or after the commence
 
 <details><summary>Amendment history</summary>
 
-- The heading to Part 5 was substituted, as from 1 October 1996, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Heading to Part 5: substituted, on 1 October 1996, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2633,7 +2722,7 @@ Any borrower whose repayment obligation has been assessed under [Part 2](#DLM287
 
 <details><summary>Amendment history</summary>
 
-- Section 64 was amended, as from 1 October 1996, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the word “challenge” for the words “object to”.
+- Section 64: amended, on 1 October 1996, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2645,8 +2734,8 @@ Any borrower who is charged with interest in a tax year may, on the ground that 
 
 <details><summary>Amendment history</summary>
 
-- Section 65 was amended, as from 1 October 1996, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the word “challenge” for the words “object to”.
-- Section 65 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
+- Section 65: amended, on 1 October 1996, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 65: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -2656,12 +2745,12 @@ Any borrower who is charged with interest in a tax year may, on the ground that 
 
 A borrower may challenge a decision by the Commissioner—
 
-- (a) not to grant that borrower an exemption to the 183-day requirement under [section 38AE(1)](#DLM287923) or [section 38AJ](#DLM287940), on the ground that that decision is not fair and reasonable:
-- (b) that the conditions in [section 38AF](#DLM287930), [38AG](#DLM287932), [38AH](#DLM287934), [38AI](#DLM287937), or [38AJ(2)](#DLM287940) are not satisfied by that borrower, on the ground that that decision is erroneous:
-- (c) specifying the start and end dates for the period for which that borrower is treated as being personally present in New Zealand under [section 38AE(2)(a)](#DLM287923) or [section 38AJ(3)(a)](#DLM287940), on the ground that those dates are—
+- (a) not to grant that borrower an exemption to the 183-day requirement under [section 38AE(1)](#DLM287923), [38AJ](#DLM287940), or [38AJA](#DLM2804427), on the ground that that decision is not fair and reasonable:
+- (b) that the conditions in [section 38AEA](#DLM287928), [38AF](#DLM287930), [38AG](#DLM287932), [38AH](#DLM287934), [38AI](#DLM287937), [38AIA](#DLM2804417), [38AJ(2)](#DLM287940), or [38AJA(4)](#DLM2804427) are not satisfied by that borrower, on the ground that that decision is erroneous:
+- (c) specifying the start and end dates for the period for which that borrower is treated as being personally present in New Zealand under [section 38AE(2)(a)](#DLM287923), [38AJ(3)(a)](#DLM287940), or [38AJA(5)(a)](#DLM2804427), on the ground that those dates are—
   - (i) not fair and reasonable; or
   - (ii) erroneous:
-- (d) specifying the conditions that must apply or be met in order for that borrower to be treated as being personally present in New Zealand under [section 38AE(2)(b)](#DLM287923) or [section 38AJ(3)(b)](#DLM287940), on the ground that those conditions are—
+- (d) specifying the conditions that must apply or be met in order for that borrower to be treated as being personally present in New Zealand under [section 38AE(2)(b)](#DLM287923), [38AJ(3)(b)](#DLM287940), or [38AJA(5)(b)](#DLM2804427), on the ground that those conditions are—
   - (i) not fair and reasonable; or
   - (ii) erroneous.
 - (e) not to reduce the amount of interest calculated on an eligible borrower's loan balance under [section 38AL](#DLM287957), on the ground that that decision was not fair and reasonable:
@@ -2671,8 +2760,12 @@ A borrower may challenge a decision by the Commissioner—
 
 <details><summary>Amendment history</summary>
 
-- Section 65A was inserted, as from 22 December 2005, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Paragraphs (e) and (f) were inserted, as from 28 March 2007, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 65A: inserted, on 22 December 2005, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 65A(a): amended, on 7 March 2010, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 65A(b): amended, on 7 March 2010, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 65A(c): amended, on 7 March 2010, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 65A(d): amended, on 7 March 2010, by [section 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 65A(e): inserted, on 28 March 2007, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -2689,7 +2782,7 @@ challenge the notice given to the person under [section 45](#DLM288154) of this 
 
 <details><summary>Amendment history</summary>
 
-- Section 66 was amended, as from 1 October 1996, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the word “challenge” for the words “object to”.
+- Section 66: amended, on 1 October 1996, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2699,8 +2792,8 @@ challenge the notice given to the person under [section 45](#DLM288154) of this 
 
 <details><summary>Amendment history</summary>
 
-- Sections 66A and 66B were inserted, as from 22 December 2005, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Section 66A was repealed, as from 1 April 2007, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 66A: inserted, on 22 December 2005, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 66A: repealed, on 1 April 2007, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -2714,7 +2807,7 @@ A borrower may challenge a decision by the Commissioner under [section 57D](#DLM
 
 <details><summary>Amendment history</summary>
 
-- Sections 66A and 66B were inserted, as from 22 December 2005, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 66B: inserted, on 22 December 2005, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
 </details>
 
@@ -2726,8 +2819,8 @@ Any employer or PAYE intermediary who is required to make a repayment deduction 
 
 <details><summary>Amendment history</summary>
 
-- Section 67 was amended, as from 1 October 1996, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the word “challenge” for the words “object to”.
-- Section 67 was amended by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting the words “or PAYE intermediary” after the words “Any employer” with application as from 1 April 2004.
+- Section 67: amended, on 1 October 1996, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 67: amended by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) of the Student Loan Scheme Amendment Act 2003 (2003 No 7).
 
 </details>
 
@@ -2748,7 +2841,7 @@ challenge the assessment.
 
 <details><summary>Amendment history</summary>
 
-- Section 68 was substituted, as from 1 October 1996, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 68: substituted, on 1 October 1996, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2760,8 +2853,8 @@ A challenge under any of [sections 64 to 68](#DLM288288) may be made only by or 
 
 <details><summary>Amendment history</summary>
 
-- Section 69 was amended, as from 1 October 1996, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the words “A challenge” for the words “An objection”.
-- Section 69 was substituted, as from 22 December 2005, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 69: amended, on 1 October 1996, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 69: substituted, on 22 December 2005, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 
 </details>
 
@@ -2775,7 +2868,7 @@ A challenge under any of [sections 64 to 68](#DLM288288) may be made only by or 
 
 <details><summary>Amendment history</summary>
 
-- Sections 69A and 69B were inserted, as from 1 October 1996, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 69A: inserted, on 1 October 1996, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2792,7 +2885,7 @@ confers a right to challenge the rate of interest charged under a loan contract.
 
 <details><summary>Amendment history</summary>
 
-- Sections 69A and 69B were inserted, as from 1 October 1996, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 69B: inserted, on 1 October 1996, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2802,7 +2895,7 @@ confers a right to challenge the rate of interest charged under a loan contract.
 
 <details><summary>Amendment history</summary>
 
-- Sections 70 to 76 were repealed, as from 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63). *See* [section 17(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of that Act for transitional provisions.
+- Section 70: repealed, on 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2814,7 +2907,7 @@ confers a right to challenge the rate of interest charged under a loan contract.
 
 <details><summary>Amendment history</summary>
 
-- Sections 70 to 76 were repealed, as from 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63). *See* [section 17(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of that Act for transitional provisions.
+- Section 71: repealed, on 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2826,7 +2919,7 @@ confers a right to challenge the rate of interest charged under a loan contract.
 
 <details><summary>Amendment history</summary>
 
-- Sections 70 to 76 were repealed, as from 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63). *See* [section 17(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of that Act for transitional provisions.
+- Section 72: repealed, on 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2838,7 +2931,7 @@ confers a right to challenge the rate of interest charged under a loan contract.
 
 <details><summary>Amendment history</summary>
 
-- Sections 70 to 76 were repealed, as from 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63). *See* [section 17(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of that Act for transitional provisions.
+- Section 73: repealed, on 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2850,7 +2943,7 @@ confers a right to challenge the rate of interest charged under a loan contract.
 
 <details><summary>Amendment history</summary>
 
-- Sections 70 to 76 were repealed, as from 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63). *See* [section 17(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of that Act for transitional provisions.
+- Section 74: repealed, on 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2862,11 +2955,11 @@ confers a right to challenge the rate of interest charged under a loan contract.
 
 <details><summary>Amendment history</summary>
 
-- The original subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “the Taxation Review Authorities Act 1994” for the words “Part 2 of the Inland Revenue Department Act 1974”.
-- The original subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Sections 120, 128, 129, 135, 136, and 137 of the Tax Administration Act 1994” for the words “Sections 32 to 35 of the Income Tax Act 1976”.
-- The original subsection (3) was further amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section 126 of the Tax Administration Act 1994, except that section 120 of that Act” for the words “section 30 of the Income Tax Act 1976, except that section 34A”.
-- The original subsection (4) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Section 139 of the Income Tax Act 1994” for the words “section 398 of the Income Tax Act 1976”. It was further amended by the same provision by substituting the words “section 126 of the Tax Administration Act 1994” for the words “Section 30 of the Income Tax Act 1976”.
-- Sections 70 to 76 were repealed, as from 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63). *See* [section 17(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of that Act for transitional provisions.
+- The original section 75 subsection (1): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- The original section 75 subsection (3): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- The original section 75 subsection (3): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- The original section 75 subsection (4): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 75: repealed, on 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2878,7 +2971,7 @@ confers a right to challenge the rate of interest charged under a loan contract.
 
 <details><summary>Amendment history</summary>
 
-- Sections 70 to 76 were repealed, as from 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63). *See* [section 17(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of that Act for transitional provisions.
+- Section 76: repealed, on 1 October 1996, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2906,13 +2999,14 @@ confers a right to challenge the rate of interest charged under a loan contract.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1997, by [section 18(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the words “every borrower commits” for the words “every person commits”.
-- Subsection (1)(a) to (c) was repealed, as from 1 April 1997, by [section 18(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Subsection (1)(d) was amended, as from 1 April 1997, by [section 18(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by omitting the words “, or wilfully fails to supply information to the Commissioner as required by section 24 of this Act,”.
-- Subsection (1)(d) was amended by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting the words “or a PAYE intermediary” after the words “an employer” with application as from 1 April 2004.
-- Subsection (1)(e) was amended, as from 1 April 1997, by [section 18(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by omitting the words “or negligently fails to supply information to the Commissioner as required by section 24 of this Act”.
-- Subsection (1)(e) was amended by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting the words “or a PAYE intermediary” after the words “an employer” with application as from 1 April 2004.
-- Subsections (2) and (3) were repealed, as from 1 April 1997, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 77(1): amended, on 1 April 1997, by [section 18(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 77(1)(a) to (c): repealed, on 1 April 1997, by [section 18(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 77(1)(d): amended, on 1 April 1997, by [section 18(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 77(1)(d): amended, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) of the Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from 1 April 2004.
+- Section 77(1)(e): amended, on 1 April 1997, by [section 18(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 77(1)(e): amended, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) of the Student Loan Scheme Amendment Act 2003 (2003 No 7 with application as from 1 April 2004.
+- Section 77(2) and (3) were repealed, as from 1 April 1997, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 77(2): repealed, on 1 April 1997, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2935,9 +3029,9 @@ confers a right to challenge the rate of interest charged under a loan contract.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed, as from 1 April 1997, by [section 19(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Subsection (2) was amended, as from 1 April 1997, by [section 19(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the words “Every borrower who commits an offence against section 77(1)(d) of this Act” for the words “Every person who commits an offence against section 77(1)(a) or section 77(1)(c) or section 77(1)(d) of this Act”.
-- Subsection (3) was amended, as from 1 April 1997, by [section 19(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the words “Every borrower” for the words “Every person”.
+- Section 78(1): repealed, on 1 April 1997, by [section 19(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 78(2): amended, on 1 April 1997, by [section 19(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 78(3): amended, on 1 April 1997, by [section 19(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2974,19 +3068,20 @@ confers a right to challenge the rate of interest charged under a loan contract.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 1 April 1997, by [section 20(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the words “Being a borrower, wilfully” for the words “Wilfully”.
-- Subsection (1)(b) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section 157 of the Tax Administration Act 1994” for the words “section 400 of the Income Tax Act 1976”.
-- Subsection (1)(b) and (c) was repealed, as from 1 April 1997, by [section 20(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Subsection (1)(d) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section 157 of the Tax Administration Act 1994” for the words “section 400 of the Income Tax Act 1976”.
-- Subsection (1)(d) was repealed, as from 1 April 1997, by [section 20(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Subsection (1)(e) was amended, as from 1 April 1997, by section [20(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the words “any borrower” for the words “any person”.
-- Subsection (3)(a) was amended, as from 1 April 1997, by [section 20(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by inserting the words “Being a borrower,”.
-- Subsection (3)(b) was amended, as from 1 April 1997, by [section 20(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by inserting the words “Being a borrower,”. It was further amended by [section 20(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the same Act by omitting the words “own or any other person's”.
-- Subsection (3)(c) was amended, as from 1 April 1997, by [section 20(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by inserting the words “Being a borrower,”.
-- Subsection (3)(d) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section 157 of the Tax Administration Act 1994” for the words “section 400 of the Income Tax Act 1976”.
-- Subsection (3)(d) was repealed, as from 1 April 1997, by [section 20(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Subsection (3)(e) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section 157 of the Tax Administration Act 1994” for the words “section 400 of the Income Tax Act 1976”.
-- Subsection (3)(e) was repealed, as from 1 April 1997, by [section 20(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(a): amended, on 1 April 1997, by [section 20(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(b): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 79(1)(b): repealed, on 1 April 1997, by [section 20(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(c): repealed, on 1 April 1997, by [section 20(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(d): amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section 157 of the Tax Administration Act 1994” for the words “section 400 of the Income Tax Act 1976”.
+- Section 79(1)(d): repealed, on 1 April 1997, by [section 20(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(1)(e): amended, on 1 April 1997, by [section 20(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(a): amended, on 1 April 1997, by [section 20(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(b): amended, on 1 April 1997, by [section 20(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(c): amended, on 1 April 1997, by [section 20(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(d): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 79(3)(d): repealed, on 1 April 1997, by [section 20(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 79(3)(e): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 79(3)(e): repealed, on 1 April 1997, by [section 20(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -2996,7 +3091,7 @@ confers a right to challenge the rate of interest charged under a loan contract.
 
 <details><summary>Amendment history</summary>
 
-- Section 80 was repealed, as from 1 April 1997, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 80: repealed, on1 April 1997, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -3062,7 +3157,7 @@ If any borrower evades, or attempts to evade, or does any act with intent to eva
 
 <details><summary>Amendment history</summary>
 
-- Section 85 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “sections 186 to 191 and section 193 of the Tax Administration Act 1994” for the words “sections 420 to 424 and 426 of the Income Tax Act 1976”, and by substituting the words “section 188 of the Tax Administration Act 1994” for the words “section 422 of the Income Tax Act 1976”.
+- Section 85: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -3072,8 +3167,8 @@ If any borrower evades, or attempts to evade, or does any act with intent to eva
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “sections 186 to 194 of the Tax Administration Act 1994” for the words “sections 369 and 420 to 426 of the Income Tax Act 1976”. It was further amended by the same provision by substituting the words “section 188 of the Tax Administration Act 1994” for the words “section 422 of the Income Tax Act 1976”.
-- Section 86 was repealed, as from 1 April 1997, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 86(1): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164) amended, by the same provision.
+- Section 86: repealed, on 1 April 1997, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
 </details>
 
@@ -3085,7 +3180,7 @@ If any borrower evades, or attempts to evade, or does any act with intent to eva
 
 <details><summary>Amendment history</summary>
 
-- This heading was amended, as from 28 March 2007, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “and miscellaneous matters” for “, amendments to other Acts, and transitional provisions”.
+- This heading: amended, on 28 March 2007, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3105,7 +3200,7 @@ If any borrower evades, or attempts to evade, or does any act with intent to eva
 
 - (ab) specifying a formula or methodology, and other requirements, in accordance with which the total interest rate must be set or reset for the purposes of this Act:
 - (ac) determining, in accordance with the formula or methodology and requirements specified under paragraph (ab), the total interest rate that is to apply in respect of any tax year
-- (b) amending any amount specified in [section 32](#DLM287661) of this Act:
+- (b) *\[Repealed\]*
 - (ba) *\[Repealed\]*
 - (bb) specifying a list of charitable organisations for the purposes of [section 38AE(1)(b)](#DLM287923):
 - (c) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $500:
@@ -3115,25 +3210,27 @@ If any borrower evades, or attempts to evade, or does any act with intent to eva
 
 (3) *\[Repealed\]*
 
-(4) The Commissioner shall notify any borrower affected by any regulation made under subsection (1)(a) or subsection (1)(ac) or subsection (1)(b) of this section of the effect of the regulation.
+(4) The Commissioner shall notify any borrower affected by any regulation made under subsection (1)(a) of the effect of the regulation.
 
 (5) Such notification shall be, in accordance with the loan contract, either by notice in writing to the borrower or by advertisement in the public notices section of the major New Zealand metropolitan newspapers.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Subsection (1)(a)(ii) and (iii) was repealed, as from 22 December 2005, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 87(1)(a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 87(1)(a)(ii): repealed, on 22 December 2005, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 87(1)(a)(iii): repealed, on 22 December 2005, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
 - Section 87(1)(ab): substituted, on 1 April 2008, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 87(1)(ac): substituted, on 1 April 2008, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (1)(ab) and (ac) was inserted, as from 22 December 2005, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Subsection (1)(ba) was inserted by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
-- Subsection (1)(ba) was repealed, as from 1 April 2007, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Subsection (1)(bb) was inserted, as from 22 December 2005, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Subsections (2) and (3) were amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Subsections (2) and (3) were repealed, as from 22 December 2005, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Subsection (4) was amended by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) by inserting, after “or subsection (1)(b)”, “or subsection (1)(ba)”, with application as from the income year commencing on 1 April 2000.
-- Subsection (4) was amended, as from 22 December 2005, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122) by inserting “or subsection (1)(ac)” after “subsection (1)(a)”. *See* [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-- Subsection (4) was amended, as from 1 April 2007, by [section 37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by omitting “or subsection (1)(ba)”.
+- Section 87(1)(b): repealed, on 7 March 2010, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 87(1)(ba): inserted by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
+- Section 87(1)(ba): repealed, on 1 April 2007, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 87(1)(bb): inserted, on 22 December 2005, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 87(2): repealed, on 22 December 2005, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 87(3): repealed, on 22 December 2005, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 87(4): amended, on 7 March 2010, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 87(4): amended, on 1 April 2007, by [section 37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 87(4): amended, on 22 December 2005, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of the Student Loan Scheme Amendment Act 2005 (2005 No 122).
+- Section 87(4): amended on 15 December 2000 by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
 
 </details>
 
@@ -3159,8 +3256,8 @@ If any borrower evades, or attempts to evade, or does any act with intent to eva
 
 <details><summary>Amendment history</summary>
 
-- Section 88 was repealed, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-- Section 88 was inserted, as from 28 March 2007, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 88: repealed, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 88: inserted, on 28 March 2007, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3170,7 +3267,7 @@ If any borrower evades, or attempts to evade, or does any act with intent to eva
 
 <details><summary>Amendment history</summary>
 
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112): inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3201,8 +3298,8 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 89 was repealed, as from 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 89: repealed, on 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 89: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3216,9 +3313,9 @@ The Commissioner is not obliged to issue any new non-resident repayment obligati
 
 <details><summary>Amendment history</summary>
 
-- Section 90 was substituted, as from 1 April 1993, by section 6 Student Loan Scheme Amendment Act 1993 (1993 No 12).
-- Section 90 was repealed, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 90: substituted, on 1 April 1993, by section 6 of the Student Loan Scheme Amendment Act 1993 (1993 No 12).
+- Section 90: repealed, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 90: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3253,8 +3350,8 @@ Keith left New Zealand on 31 March 2005 with a loan balance of $20,000. The Comm
 
 <details><summary>Amendment history</summary>
 
-- Sections 91 to 95 were repealed, as from 1 April 1995, by section YB 3(1) Income Tax Act 1994 (1994 No 164). *See* section YB 5 as to the transitional provisions. It appears that the preceding heading “Amendments to the Inland Revenue Department Act 1974” should also have been repealed.
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 91: repealed, on 1 April 1995, by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).
+- Section 91: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3273,10 +3370,10 @@ Keith left New Zealand on 31 March 2005 with a loan balance of $20,000. The Comm
 
 <details><summary>Amendment history</summary>
 
-- Section 92(2) was repealed, as from 1 April 1993, by section 3(2)(d) Inland Revenue Department Amendment Act 1993 (1993 No 11).
-- Section 92(3) was repealed, as from 1 April 1993, by section 3(2)(d) Inland Revenue Department Amendment Act 1993 (1993 No 11).
-- Sections 91 to 95 were repealed, as from 1 April 1995, by section YB 3(1) Income Tax Act 1994 (1994 No 164). *See* section YB 5 as to the transitional provisions. It appears that the preceding heading “Amendments to the Inland Revenue Department Act 1974” should also have been repealed.
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 92(2): repealed, on 1 April 1993, by section 3(2)(d) of the Inland Revenue Department Amendment Act 1993 (1993 No 11).
+- Section 92(3): repealed, on 1 April 1993, by section 3(2)(d) of the Inland Revenue Department Amendment Act 1993 (1993 No 11).
+- Section 92: repealed, on 1 April 1995, by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).
+- Section 92: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3295,8 +3392,8 @@ Keith left New Zealand on 31 March 2005 with a loan balance of $20,000. The Comm
 
 <details><summary>Amendment history</summary>
 
-- Sections 91 to 95 were repealed, as from 1 April 1995, by section YB 3(1) Income Tax Act 1994 (1994 No 164). *See* section YB 5 as to the transitional provisions. It appears that the preceding heading “Amendments to the Inland Revenue Department Act 1974” should also have been repealed.
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 93: repealed, on 1 April 1995, by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).
+- Section 93: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3314,8 +3411,8 @@ The amnesty condition for a borrower referred to in [section 93(1)(a)(i)](#DLM28
 
 <details><summary>Amendment history</summary>
 
-- Sections 91 to 95 were repealed, as from 1 April 1995, by section YB 3(1) Income Tax Act 1994 (1994 No 164). *See* section YB 5 as to the transitional provisions. It appears that the preceding heading “Amendments to the Inland Revenue Department Act 1974” should also have been repealed.
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 94: repealed, on 1 April 1995, by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).
+- Section 94: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3334,8 +3431,8 @@ The amnesty condition for a borrower referred to in [section 93(1)(a)(i)](#DLM28
 
 <details><summary>Amendment history</summary>
 
-- Sections 91 to 95 were repealed, as from 1 April 1995, by section YB 3(1) Income Tax Act 1994 (1994 No 164). *See* section YB 5 as to the transitional provisions. It appears that the preceding heading “Amendments to the Inland Revenue Department Act 1974” should also have been repealed.
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 95: repealed, on 1 April 1995, by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).
+- Section 95: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3355,8 +3452,8 @@ The amnesty condition for a borrower referred to in [section 93(1)(a)(i)](#DLM28
 
 <details><summary>Amendment history</summary>
 
-- Sections 96 to 102 were repealed, as from 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 96: repealed, on 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 96: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3377,8 +3474,8 @@ The amnesty condition for a borrower referred to in [section 93(1)(a)(i)](#DLM28
 
 <details><summary>Amendment history</summary>
 
-- Sections 96 to 102 were repealed, as from 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 96: repealed, on 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 96: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3390,9 +3487,9 @@ The Commissioner may reduce any instalment to be paid by a borrower under any of
 
 <details><summary>Amendment history</summary>
 
-- Section 98 was substituted, as from 1 April 1993, by section 7 Student Loan Scheme Amendment Act 1993 (1993 No 12).
-- Sections 96 to 102 were repealed, as from 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 98: substituted, on 1 April 1993, by section 7 of the Student Loan Scheme Amendment Act 1993 (1993 No 12).
+- Section 98: repealed, on 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 98: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3402,8 +3499,8 @@ The Commissioner may reduce any instalment to be paid by a borrower under any of
 
 <details><summary>Amendment history</summary>
 
-- Section 98A was inserted, as from 1 April 1993, by section 2 Student Loan Scheme Amendment Act (No 2) 1993 (1993 No 136).
-- Sections 96 to 102 were repealed, as from 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 98A: inserted, on 1 April 1993, by section 2 of the Student Loan Scheme Amendment Act (No 2) 1993 (1993 No 136).
+- Section 98A: repealed, on 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3417,10 +3514,10 @@ An amount paid by a borrower under [section 94](#DLM288826) at any time when tha
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 99 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax” for “income”.
-- Section 99 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
-- Sections 96 to 102 were repealed, as from 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- The heading to section 99: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 99: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 99: repealed, on 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 99: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3435,10 +3532,10 @@ The amnesty condition for a borrower referred to in [section 93(1)(a)(ii)](#DLM2
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 100 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
+- The heading to section 100: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 100 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” in both places they appear.
-- Sections 96 to 102 were repealed, as from 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 100: repealed, on 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 100: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3453,10 +3550,10 @@ If the Commissioner is satisfied that a borrower has breached the relevant amnes
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 101 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Section 101 was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Sections 96 to 102 were repealed, as from 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- The heading to section 101: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 101: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 101: repealed, on 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 101: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3480,9 +3577,9 @@ If the Commissioner is satisfied that a borrower has breached the relevant amnes
 
 <details><summary>Amendment history</summary>
 
-- Section 102 was inserted, as from 1 October 1996, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63).
-- Sections 96 to 102 were repealed, as from 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 102: inserted, on 1 October 1996, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) of the Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Section 102: repealed, on 1 April 2007, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 102: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3498,7 +3595,7 @@ If the Commissioner is satisfied that a borrower has breached the relevant amnes
 
 <details><summary>Amendment history</summary>
 
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 103: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3513,7 +3610,7 @@ A borrower may challenge a decision of the Commissioner—
 
 <details><summary>Amendment history</summary>
 
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 104: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3525,7 +3622,7 @@ The Commissioner must apply this Act to borrowers to whom [sections 93 to 105](#
 
 <details><summary>Amendment history</summary>
 
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 105: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3548,7 +3645,7 @@ The Commissioner must apply this Act to borrowers to whom [sections 93 to 105](#
 
 <details><summary>Amendment history</summary>
 
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 106: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3569,7 +3666,7 @@ The Commissioner must apply this Act to borrowers to whom [sections 93 to 105](#
 
 <details><summary>Amendment history</summary>
 
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 107: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3591,7 +3688,7 @@ The Commissioner must apply this Act to borrowers to whom [sections 93 to 105](#
 
 <details><summary>Amendment history</summary>
 
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 108: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3609,7 +3706,7 @@ The Commissioner must apply this Act to borrowers to whom [sections 93 to 105](#
 
 <details><summary>Amendment history</summary>
 
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 109: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3638,7 +3735,7 @@ The Commissioner must apply this Act to borrowers to whom [sections 93 to 105](#
 
 <details><summary>Amendment history</summary>
 
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 110: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3656,7 +3753,7 @@ The Commissioner must apply this Act to borrowers to whom [sections 93 to 105](#
 
 <details><summary>Amendment history</summary>
 
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 111: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3675,7 +3772,7 @@ the repealed provision must be treated as continuing in effect for the purpose o
 
 <details><summary>Amendment history</summary>
 
-- Parts 8 (comprising sections 89 to 105) and 9 (sections 106 to 112) were inserted, as from 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 112: inserted, on 1 April 2007, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
 
@@ -3701,7 +3798,7 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 (5) [Sections 121](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369490) and [122](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369491) are treated as coming into force on 4 June 2004.
 
-(6) Section [281](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370700) is treated as coming into force on 1 July 2004.
+(6) [Section 281](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370700) is treated as coming into force on 1 July 2004.
 
 (7) [Sections 230(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405), [234](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370409), and [270](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370465) are treated as coming into force on 21 December 2004.
 
@@ -3755,43 +3852,43 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (1) This Act comes into force on the day after the date on which it receives the Royal assent, except as provided in this section.
 
-(2) Sections 102 and 118(20) come into force on the day that the New Zealand Superannuation and Retirement Income Amendment Act 2009 comes into force.
+(2) [Sections 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) and 118(20) come into force on the day that the New Zealand Superannuation and Retirement Income Amendment Act 2009 comes into force.
 
-(3) Section 164 is treated as coming into force on 1 April 1995.
+(3) [Section 164](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226714) is treated as coming into force on 1 April 1995.
 
-(4) Sections 149, 150, 151, 152, 153, 155, 157, 158, 160, 161, 162(2), (5), (6), (7), (8), and (9), and 163, and schedule 2, rows 1, and 3 to 13 are treated as coming into force on 1 April 2005.
+(4) [Sections 149](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226674), [150](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517751), [151](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517752), [152](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226675), [153](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226676), [155](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226683), [157](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226687), [158](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226688), [160](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226689), [161](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226690), [162(2), (5), (6), (7), (8), and (9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226692), and [163](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226711), and schedule 2, rows 1, and 3 to 13 are treated as coming into force on 1 April 2005.
 
-(5) Sections 146 and 162(3) are treated as coming into force on 1 July 2007.
+(5) [Sections 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) and 162(3) are treated as coming into force on 1 July 2007.
 
-(6) Section 159 and schedule 2, row 2 are treated as coming into force on 1 October 2007.
+(6) [Section 159](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517754) and [schedule 2](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226718), row 2 are treated as coming into force on 1 October 2007.
 
-(7) Section 154 is treated as coming into force on 19 December 2007.
+(7) [Section 154](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226682) is treated as coming into force on 19 December 2007.
 
-(8) Section 162(4) is treated as coming into force on 25 February 2008.
+(8) [Section 162(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226692) is treated as coming into force on 25 February 2008.
 
-(9) Section 156 is treated as coming into force on 4 March 2008.
+(9) [Section 156](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517753) is treated as coming into force on 4 March 2008.
 
-(10) Sections 4, 6, 7, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 26, 29, 31, 40, 41, 42, 44, 45, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 80(1), 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 104(1), 105, 106, 107, 110, 111, 112, 113, 116, 117, 118(2), (3), (4), (7), (8), (9), (10), (11), (12), (13), (14), (15), (16), (17), (24), (26), (27), (29), (31), (32), and (33), 121, 122(1), 123(1), 125, 126, 135, 139, and schedule 1, rows 2 to 17, 20, 22, 23, and 27 to 44 are treated as coming into force on 1 April 2008.
+(10) [Sections 4](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226514), [6](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226515), [7](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226516), [10](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226517), [11](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226518), [12](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226519), [13](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226525), [14](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516218), [15](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226526), [16](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516219), [17](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516220), [18](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516221), [20](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516224), [26](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226532), [29](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516231), [31](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226533), [40](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516243), [41](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226534), [42](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226535), [44](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226537), [45](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516244), [53](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226543), [54](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547), [55](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226549), [56](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226550), [57](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226551), [58](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226554), [59](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555), [60](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226556), [61](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226557), [62](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226560), [63](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516258), [64](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226561), [65](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516259), [66](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226562), [67](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226563), [68](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226564), [69](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226566), [70](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226567), [71](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226568), [72](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226569), [80(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586205), [84](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226570), [85](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226571), [86](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226573), [87](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516264), [88](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516265), [89](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516266), [90](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516267), [91](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516268), [92](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516269), [93](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516270), [94](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516271), [95](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516272), [96](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516273), [97](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516274), [98](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516275), [99](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516276), [100](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516277), [101](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516278), [104(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578), [105](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516279), [106](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516280), [107](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226584), [110](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226589), [111](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226590), [112](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516282), [113](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516283), [116](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516284), [117](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226591), [118(2), (3), (4), (7), (8), (9), (10), (11), (12), (13), (14), (15), (16), (17), (24), (26), (27), (29), (31), (32), and (33)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), [121](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226629), [122(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630), [123(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633), [125](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226636), [126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641), [135](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517746), [139](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226659), and [schedule 1](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226716), rows 2 to 17, 20, 22, 23, and 27 to 44 are treated as coming into force on 1 April 2008.
 
-(11) Sections 19, 30, 43, and schedule 1, row 21 are treated as coming into force on 1 April 2009.
+(11) [Sections 19](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516223), [30](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516232), [43](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226536), and [schedule 1](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226716), row 21 are treated as coming into force on 1 April 2009.
 
-(12) Sections 23, 24, 25, 27, 28, and schedule 1, row 18 are treated as coming into force on 30 June 2009.
+(12) [Sections 23](../2007/97-income-tax-act-2007.md#DLM2516225), [24](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516227), [25](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516228), [27](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516229), [28](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516230), and [schedule 1](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226716), row 18 are treated as coming into force on 30 June 2009.
 
-(13) Sections 147 and 165 are treated as coming into force on 1 July 2009.
+(13) [Sections 147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226671) and [165](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226715) are treated as coming into force on 1 July 2009.
 
-(14) Sections 166 and 167 are treated as coming into force on 7 October 2009.
+(14) [Sections 166](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517769) and [167](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517770) are treated as coming into force on 7 October 2009.
 
-(15) Sections 74, 75, and 76 come into force on 7 January 2010.
+(15) [Sections 74](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516260), [75](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516261), and [76](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516262) come into force on 7 January 2010.
 
-(16) Sections 78(1), 114, 115, 118(21), and schedule 1, row 35 come into force on 1 February 2010.
+(16) [Sections 78(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203), [114](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2587146), [115](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586210), [118(21)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), and [schedule 1](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226716), row 35 come into force on 1 February 2010.
 
-(17) Sections 8, 9, 21, 22, 39, 46, 47, 48, 49, 50, 51, 52, 83, 103, 104(2), 108, 109, 118(5), (18), (22), (23), (25), and (36), 120, 122(2), (4), (5), and (6), 123(2) and (3), 124, 130, 131, 132, 133, and 134(1), (2), (3), (4), (5), (6), and (7), and schedule 1, rows 24 to 26 come into force on 1 April 2010.
+(17) [Sections 8](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516216), [9](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516217), [21](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226530), [22](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226531), [39](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516242), [46](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516245), [47](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516246), [48](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516247), [49](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516248), [50](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255), [51](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516256), [52](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516257), [83](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516263), [103](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577), [104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578), [108](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226587), [109](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516281), [118(5), (18), (22), (23), (25), and (36)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), [120](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517733), [122(2), (4), (5), and (6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630), [123(2) and (3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633), [124](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517737), [130](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226650), [131](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226651), [132](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517743), [133](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226655), and [134(1), (2), (3), (4), (5), (6), and (7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656), and [schedule 1](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226716), rows 24 to 26 come into force on 1 April 2010.
 
-(18) Sections 32, 33, 34, 35, 36, 37, 38, 118(6), (19), (28), and (34), and schedule 1, row 19 come into force on 1 July 2010.
+(18) [Sections 32](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516233), [33](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516234), [34](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516235), [35](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516236), [36](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516237), [37](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516238), [38](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239), [118(6), (19), (28), and (34)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), and [schedule 1](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226716), row 19 come into force on 1 July 2010.
 
-(19) Sections 77, 78(2), (3), and (5), 118(35), 119, 122(3), and schedule 1, row 37 comes into force on 1 April 2011.
+(19) [Sections 77](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586202), [78(2), (3), and (5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203), [118(35)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), [119](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586226), [122(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630), and [schedule 1](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226716), row 37 comes into force on 1 April 2011.
 
-(20) Sections 73, 78(4) and (6), 79, 80(2), 81, 82, 118(30) and (40), and schedule 1, row 36 come into force on 1 April 2013.
+(20) [Sections 73](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586201), [78(4) and (6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203), [79](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586204), [80(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586205), [81](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586207), [82](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586208), [118(30) and (40)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), and [schedule 1](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226716), row 36 come into force on 1 April 2013.
 
 ## Part 5 Amendments to other Acts
 
@@ -3801,7 +3898,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 168 Commissioner to assess borrower's repayment obligation
 
-(1) *Amendment(s) incorporated in the principal Act(s).*
+(1) *Amendment(s) incorporated in the principal [Act(s)](#DLM286951).*
 
 (2) Subsection (1) applies for the 2009–10 and later income years.
 
@@ -3809,7 +3906,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 ### 1 General
 
-This is an eprint of the Student Loan Scheme Act 1992. It incorporates all the amendments to Act as at 8 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Student Loan Scheme Act 1992. It incorporates all the amendments to Act as at 7 March 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3818,6 +3915,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) (2010 No 3)
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [section 168](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517772)
 
