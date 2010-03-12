@@ -10,9 +10,9 @@ gazetted: "2009-11-26"
 
 # Tariff (Specified AANZFTA Parties) Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/351/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/351/en/2010-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2010
+**Version as at:** 12 March 2010
 
 Anand Satyanand, Governor-General
 
@@ -56,11 +56,13 @@ The following countries that are parties to the AANZFTA are declared to be speci
 - (c) Myanmar:
 - (d) Philippines:
 - (e) Singapore:
+- (ea) Thailand:
 - (f) Viet Nam.
 
 <details><summary>Amendment history</summary>
 
 - Clause 3(ba): inserted, on 1 January 2010, by [clause 4](422-tariff-specified-aanzfta-parties-amendment-order-2009.md#DLM2630507) of the Tariff (Specified AANZFTA Parties) Amendment Order 2009 (SR 2009/422).
+- Clause 3(ea): inserted, on 12 March 2010, by [clause 4](../2010/18-tariff-specified-aanzfta-partiesthailand-amendment-order-2010.md#DLM2740454) of the Tariff (Specified AANZFTA Parties—Thailand) Amendment Order 2010 (SR 2010/18).
 
 </details>
 
@@ -74,7 +76,7 @@ Date of notification in *Gazette*: 26 November 2009.
 
 ### 1 General
 
-This is a reprint of the Tariff (Specified AANZFTA Parties) Order 2009. The reprint incorporates all the amendments to the order as at 1 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Tariff (Specified AANZFTA Parties) Order 2009. The reprint incorporates all the amendments to the order as at 12 March 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -114,5 +116,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Tariff (Specified AANZFTA Parties—Thailand) Amendment Order 2010](../2010/18-tariff-specified-aanzfta-partiesthailand-amendment-order-2010.md#DLM2740447) (SR 2010/18)
 
 [Tariff (Specified AANZFTA Parties) Amendment Order 2009](422-tariff-specified-aanzfta-parties-amendment-order-2009.md#DLM2630500) (SR 2009/422)
