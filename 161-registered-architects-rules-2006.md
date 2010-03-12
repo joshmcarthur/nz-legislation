@@ -10,15 +10,15 @@ gazetted: "2006-06-29"
 
 # Registered Architects Rules 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2008-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2010-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2008
+**Version as at:** 12 March 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Registered Architects Rules 2006 are administered by the Department of Building and Housing.
+These rules are administered by the Department of Building and Housing.
 
 Pursuant to [section 67](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344071) of the Registered Architects Act 2005, the New Zealand Registered Architects' Board makes the following rules.
 
@@ -182,10 +182,17 @@ For the purpose of [rule 7](#DLM388476), a **complex building** is a building th
 - (c) contain or be accompanied by—
   - (i) a statutory declaration taken by a solicitor, Justice of the Peace, or notary public signed by the applicant to the effect that all the information is accurate and any evidence provided is genuine; and
   - (ii) a statement of the applicant's agreement to be bound by these rules as amended from time to time; and
-- (d) be accompanied by the charge for application for registration as set out in [Schedule 2](#DLM388999); and
-- (e) if the academic or other relevant qualifications of the applicant are, or include, qualifications that are not of a kind recognised by the Board, be accompanied by the qualification equivalency assessment charge as set out in [Schedule 2](#DLM388999).
+- (d) be accompanied by the applicable charge for application for initial registration as set out in [Schedule 2](#DLM388999); and
+- (e) if the applicant's academic or other relevant qualifications or work history and practical experience are not of a kind recognised by the Board, be accompanied by the equivalency assessment charge as set out in [Schedule 2](#DLM388999).
 
 (3) The applicant must provide all information in writing and must provide 3 copies of that information.
+
+<details><summary>Amendment history</summary>
+
+- Rule 8(2)(d): amended, on 12 March 2010, by [rule 4(1)](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783507) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+- Rule 8(2)(e): substituted, on 12 March 2010, by [rule 4(2)](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783507) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+
+</details>
 
 <a id="DLM388479"></a>
 
@@ -196,11 +203,18 @@ An applicant, other than an applicant to whom [rule 10](#DLM388480) applies, mus
 - (a) evidence of the following (if applicable):
   - (i) academic and other relevant qualifications; and
   - (ii) current registration on other registered architect registers; and
+  - (iia) previous registration as a registered architect or as an architect in New Zealand under the [Act](../../../act/public/2005/38-registered-architects-act-2005.md#DLM343165) or the Architects Act 1963; and
   - (iii) results from other relevant competency assessments; and
   - (iv) professional development activities undertaken; and
 - (b) a chronological summary of the applicant's work history and other practical experience (including a description of previous employment positions and architectural activities) prior to, and subsequent to, completing his or her academic or other relevant qualifications; and
 - (c) any other information that the applicant wishes to be considered (which may include a statement of self-review reflecting on development as a professional architect and work samples from recent professional architectural activities); and
 - (d) annotations explaining how the information demonstrates that the applicant meets the minimum standard for registration.
+
+<details><summary>Amendment history</summary>
+
+- Rule 9(a)(iia): inserted, on 12 March 2010, by [rule 5](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783508) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+
+</details>
 
 <a id="DLM388480"></a>
 
@@ -253,7 +267,7 @@ An assessment panel must evaluate each application for registration to assess wh
 (1) An assessment panel must evaluate an application in the following way:
 
 - (a) carry out a preliminary evaluation of the information provided and assess whether or not the panel needs more information to complete the assessment; and
-- (b) if the applicant's academic or other relevant qualifications are, or include, qualifications that are not of a kind recognised by the Board, carry out a qualification equivalency assessment; and
+- (b) if the applicant's academic or other relevant qualifications or work history and practical experience are not of a kind recognised by the Board, carry out an equivalency assessment, which may include an interactive assessment with the applicant by any meeting method; and
 - (c) unless the panel considers it unnecessary, carry out an interactive assessment with the applicant by any meeting method; and
 - (d) if the panel thinks it necessary, invite the applicant to provide, within a specified period,—
   - (i) any additional supporting information; and
@@ -266,6 +280,12 @@ An assessment panel must evaluate each application for registration to assess wh
 (2) The assessment panel may take these steps in a different order, repeat or combine any steps, or take additional steps to carry out the assessment.
 
 (3) After completing the actions required by subclause (1), the assessment panel must make a recommendation to the Board on the application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 13(1)(b): substituted, on 12 March 2010, by [rule 6](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783509) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+
+</details>
 
 <a id="DLM388485"></a>
 
@@ -283,11 +303,18 @@ The Board must, after considering the assessment panel's recommendations and [se
 - (b) implement the decision to register the applicant by—
   - (i) registering him or her; and
   - (ii) entering his or her name in the register; and
-  - (iii) issuing a certificate of registration to the applicant on payment by him or her of the charge for the issue of a certificate of registration set out in [Schedule 2](#DLM388999); and
-- (c) rebate to the applicant any part of the charge for the application for registration for which a rebate applies under [Schedule 2](#DLM388999) (if not already rebated); and
+  - (iii) issuing a certificate of registration to the applicant on payment by him or her of the applicable charge for the issue of a certificate of registration set out in [Schedule 2](#DLM388999); and
+- (c) *\[Revoked\]*
 - (d) without limiting [section 12(1)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344007) of the Act, inform the applicant of the date of his or her next assessment.
 
 (2) An initial certificate of registration is current until the following 30 June.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15(1)(b)(iii): amended, on 12 March 2010, by [rule 7(1)](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783510) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+- Rule 15(1)(c): revoked, on 12 March 2010, by [rule 7(2)](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783510) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+
+</details>
 
 <a id="DLM388487"></a>
 
@@ -308,7 +335,13 @@ The Board, if declining an application, must—
 
 #### 17 How to apply for certificate of registration
 
-A person may request a certificate of registration from the Board by paying the charge for the issue of a certificate of registration set out in [Schedule 2](#DLM388999).
+A person may request a certificate of registration from the Board by paying the applicable charge for the issue of a certificate of registration set out in [Schedule 2](#DLM388999).
+
+<details><summary>Amendment history</summary>
+
+- Rule 17: amended, on 12 March 2010, by [rule 8](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783511) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+
+</details>
 
 <a id="DLM388490"></a>
 
@@ -320,7 +353,18 @@ The Board must issue a certificate of registration to a person who applies in ac
 
 #### 19 Term for which certificates of registration issued
 
-Certificates of registration are issued for a 1-year period that begins on 1 July and ends on 30 June of the following year.
+(1) Certificates of registration are issued for a year, or part of a year, that—
+
+- (a) begins on 1 July in a particular year or, if the applicant is not currently registered on 1 July of that year, the applicant's registration date under subclause (2); and
+- (b) ends on 30 June in the following year.
+
+(2) The **applicant's registration date** is the date on which the person is registered under [section 8](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344003) of the Act or on which the applicant's registration is revived after a period of suspension.
+
+<details><summary>Amendment history</summary>
+
+- Rule 19: substituted, on 12 March 2010, by rule 9 of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+
+</details>
 
 <a id="DLM388492"></a>
 
@@ -379,22 +423,63 @@ Before undertaking an assessment of a person's continued registration, the Board
 - (b) the supporting information set out in subclause (2); and
 - (c) a statement signed by the candidate to the effect that all the information is accurate and any evidence provided is genuine.
 
-(2) A candidate must provide the following supporting information:
+(2) A candidate must provide the following supporting information to the extent that the Board does not already hold it:
 
 - (a) a declaration that appropriate professional development activities have been undertaken annually; and
 - (b) evidence of the professional development activities undertaken since his or her last assessment; and
 - (c) details of the results of any assessments gained from the professional development activities undertaken since his or her last assessment; and
 - (d) any other information that the candidate wishes to be considered (which may include a statement of self-review reflecting on development as a professional architect, and work samples from recent professional architectural activities).
 
-(3) The applicant must provide all information in writing.
+(3) The candidate must provide all information in writing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 24(2): amended, on 12 March 2010, by [rule 10(1)](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783515) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+- Rule 24(3): amended, on 12 March 2010, by [rule 10(2)](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783515) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+
+</details>
+
+<a id="DLM2808818"></a>
+
+#### 24A Charges for assessment for continued registration
+
+The applicable charge or charges for assessment for continued registration set out in [Schedule 2](#DLM388999) are payable by the candidate.
+
+<details><summary>Amendment history</summary>
+
+- Rule 24A: inserted, on 12 March 2010, by [rule 11](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783516) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+
+</details>
 
 ### Way in which continued registration must be evaluated and decisions made and implemented
 
+<a id="DLM2808821"></a>
+
+#### 25AAA Assessment without evaluation panel
+
+(1) If the Board is satisfied, on the basis of the information provided under [rule 24](#DLM388901) and the information described in rule 24 that it holds, that the candidate has demonstrated that he or she meets the minimum standard for continued registration, the Board must decide to renew the candidate's registration.
+
+(2) If the Board assesses a candidate as meeting the minimum standard for continued registration under subclause (1), [rules 25 to 29](#DLM388903) do not apply.
+
+<details><summary>Amendment history</summary>
+
+- Rule 25AAA: inserted, on 12 March 2010, by [rule 12](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783518) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+
+</details>
+
 <a id="DLM388903"></a>
 
-#### 25 Evaluation panel must evaluate continued registration
+#### 25 Evaluation of continued registration by evaluation panel
 
-An evaluation panel must evaluate each candidate for continued registration to assess whether or not the candidate has demonstrated that he or she meets the minimum standard for continued registration.
+(1) This rule and [rules 26 to 29](#DLM388904) apply if for any reason the Board is not satisfied in accordance with [rule 25AAA](#DLM2808821) that a candidate has demonstrated that he or she meets the minimum standard for continued registration.
+
+(2) If this rule applies, an evaluation panel must evaluate the candidate to assess whether the candidate has demonstrated that he or she meets the minimum standard for continued registration.
+
+<details><summary>Amendment history</summary>
+
+- Rule 25: substituted, on 12 March 2010, by [rule 13](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783520) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+
+</details>
 
 <a id="DLM388904"></a>
 
@@ -404,11 +489,19 @@ An evaluation panel must evaluate each candidate for continued registration to a
 
 - (a) carry out a preliminary evaluation of the information provided and assess whether or not more information is needed to complete the assessment; and
 - (b) if the panel thinks it necessary, invite the candidate to provide, within a specified period, additional information in support of continued registration; and
-- (c) evaluate the information provided.
+- (c) if the panel considers it necessary, carry out an interactive assessment with the candidate by any meeting method; and
+- (d) evaluate the information provided and the results of any interactive assessment.
 
 (2) The evaluation panel may take these steps in a different order, repeat or combine any steps, or take additional steps to carry out the assessment.
 
 (3) After completing the actions required by subclause (1), the evaluation panel must make a recommendation to the Board on the candidate's continued registration.
+
+<details><summary>Amendment history</summary>
+
+- Rule 26(1)(c): substituted, on 12 March 2010, by [rule 14](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783522) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+- Rule 26(1)(d): added, on 12 March 2010, by [rule 14](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783522) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+
+</details>
 
 <a id="DLM388905"></a>
 
@@ -449,9 +542,9 @@ The Board may only vary a recommendation of the evaluation panel if first—
 
 (1) The Board must—
 
-- (a) notify the candidate of the Board's decisions under [rule 27](#DLM388905) and the reasons for those decisions; and
-- (b) if the decision is to renew the candidate's registration, inform the candidate of the next date for assessment for continued registration; and
-- (c) if the decision is that the candidate does not meet the minimum standard for continued registration, suspend the candidate's registration.
+- (a) notify the candidate of the Board's decision under [rule 25AAA](#DLM2808821) or [27](#DLM388905) and the reasons for that decision; and
+- (b) if the decision is, under [rule 25AAA](#DLM2808821) or [27](#DLM388905), to renew the candidate's registration, inform the candidate of the next date for assessment for continued registration; and
+- (c) if the decision is, under [rule 27](#DLM388905), that the candidate does not meet the minimum standard for continued registration, suspend the candidate's registration.
 
 (2) However, the Board must not suspend a candidate's registration until the expiry of a period of at least 28 working days after the notification of the decision.
 
@@ -459,6 +552,12 @@ The Board may only vary a recommendation of the evaluation panel if first—
 
 - (a) the candidate's registration may be renewed should he or she, within 12 months of the date on which his or her registration was suspended, or any further period that the Board may determine, apply under [rule 31](#DLM388909) and satisfy the Board that he or she meets the minimum standard for continued registration; and
 - (b) if the candidate does not satisfy the Board that he or she meets the minimum standard for continued registration within the period referred to in paragraph (a), the candidate's registration will be cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Rule 30(1): substituted, on 12 March 2010, by [rule 15](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783523) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+
+</details>
 
 <a id="DLM388909"></a>
 
@@ -599,8 +698,15 @@ If the Board proposes to suspend or cancel a person's registration under [sectio
 A person may require that his or her registration be suspended by written notice to the Board that—
 
 - (a) states the required period of suspension; and
-- (b) is given no less than 7 working days before the commencement of that period; and
-- (c) is accompanied by the charge for voluntary suspension set out in [Schedule 2](#DLM388999).
+- (b) is given no less than 7 working days before the commencement of that period.
+- (c) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Rule 41(b): amended, on 12 March 2010, by [rule 16(1)](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783524) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+- Rule 41(c): revoked, on 12 March 2010, by [rule 16(2)](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783524) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+
+</details>
 
 <a id="DLM388926"></a>
 
@@ -1209,113 +1315,59 @@ An assessment form for an applicant for registration or candidate for continued 
 
 <a id="DLM388999"></a>
 
-## Schedule 2 Charges and rebates for services
+## Schedule 2 Charges for services
 
-[rr 8](#DLM388478), [17](#DLM388489), [35](#DLM388916), [41](#DLM388925)
-
-<a id="DLM1570100"></a>
-
-##### *Initial registration*
-
-|  |  |  |
-| --- | --- | --- |
-| **Charge or rebate** |  | **Amount (incl GST)**<br>**($)** |
-| Application for registration |  | 2,036.25 |
-|  | *Less the following rebate if applicable:* |  |
-|  | If there is no interactive assessment | 1,417.50 |
-| Qualification equivalency assessment |  | 1,687.50 |
-
-<a id="DLM1570102"></a>
-
-##### *Certificates of registration*
-
-|  |  |
-| --- | --- |
-| **Charge** | **Amount (incl GST)**<br>**($)** |
-| Issue of certificate of registration | 551.25 |
-
-<a id="DLM1570104"></a>
-
-##### *Review of registration assessment procedures*
-
-|  |  |
-| --- | --- |
-| **Charge** | **Amount (incl GST)**<br>**($)** |
-| Review of registration assessment procedures | 843.75 |
-
-<a id="DLM1570106"></a>
-
-##### *Voluntary suspension*
-
-|  |  |
-| --- | --- |
-| **Charge** | **Amount (incl GST)**<br>**($)** |
-| For voluntary suspension | 168.75 |
+[rr 8](#DLM388478), [15](#DLM388486), [17](#DLM388489), [24A](#DLM2808818), [35](#DLM388916)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 1 June 2007, by [rule 4(1)](../2007/144-registered-architects-amendment-rules-2007.md#DLM438850) of the Registered Architects Amendment Rules 2007 (SR 2007/144).
-- Schedule 2: amended, on 1 June 2007, by [rule 4(2)](../2007/144-registered-architects-amendment-rules-2007.md#DLM438850) of the Registered Architects Amendment Rules 2007 (SR 2007/144).
+- Schedule 2: substituted, on 12 March 2010, by [rule 17](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783525) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
 
 </details>
+
+<a id="DLM2808839"></a>
+
+#### Initial registration
+
+| **Charge** | **Amount (incl GST)**<br>**($)** |
+| --- | --- |
+| Application for initial registration, if there is an interactive assessment | 2036.25 |
+| Application for initial registration, if there is no interactive assessment | 618.75 |
+| Application for initial registration, if the applicant was previously registered as a registered architect or as an architect under the [Act](../../../act/public/2005/38-registered-architects-act-2005.md#DLM343165) or the Architects Act 1963 | 618.75 |
+| Equivalency assessment | 1687.50 |
+| Equivalency assessment, if there is no interactive assessment | 506.25 |
+
+<a id="DLM2808841"></a>
+
+#### Certificates of registration
+
+| **Charge** | **Amount (incl GST)**<br>**($)** |
+| --- | --- |
+| Certificate of registration issued for a period of 1 year, or a period less than 1 year but greater than 6 months | 551.25 |
+| Certificate of registration issued for a period of 6 months or less | 275.62 |
+
+<a id="DLM2808843"></a>
+
+#### Continued registration
+
+| **Charge** | **Amount (incl GST)**<br>**($)** |
+| --- | --- |
+| Assessment for continued registration in accordance with [rules 25 to 29](#DLM388903) if there is no interactive assessment | 112.50 |
+| Interactive assessment under [rule 26](#DLM388904) | 506.25 |
+
+<a id="DLM2808845"></a>
+
+#### Review of registration assessment procedures
+
+| **Charge** | **Amount (incl GST)**<br>**($)** |
+| --- | --- |
+| Review of registration assessment procedures | 843.75 |
 
 Dated at Wellington this 23rd day of June 2006.
 
 R Pynenburg,<br>Chairperson.
 
 Deborah Cranko,<br>Deputy Chairperson.
-
-<a id="DLM389404"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 July 2006, provide for—
-
-- how the titles of “registered architect” and “architect” should be used:
-- matters relating to the registration of persons as registered architects:
-- a code of ethical conduct for registered architects:
-- a complaints and disciplinary process for registered architects:
-- various other matters relating to the functions of the New Zealand Registered Architects' Board, for example, appointments of persons to carry out functions under the rules and the rule-making procedure.
-
-*[Part 1](#DLM388469)* provides for the use of the titles of “registered architect” and “architect”. Under the [Registered Architects Act 2005](../../../act/public/2005/38-registered-architects-act-2005.md#DLM343165) (the **Act**), only registered architects (and persons with overseas qualifications or titles if doing so in accordance with the rules) may use the title “registered architect” or certain words, initials, or abbreviations of that title. This Part provides that—
-
-- the preferred forms of the title are “registered architect” and “architect”:
-- persons may use overseas qualifications or titles that contain the words “registered architect” or “architect” if they also state the jurisdiction of the overseas awarding agency in parentheses afterwards.
-
-*[Part 2](#DLM388472)* provides for matters relating to the registration of persons as registered architects, including—
-
-- the initial registration of persons as registered architects under [section 8](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344003) of the Act, including—
-  - the minimum standard for registration as a registered architect:
-  - how to apply for registration and how assessments of applications are carried out, and the charges for registration:
-- certificates of registration, and the application requirements, process, and charges for certificates:
-- the assessment for continued registration of registered architects under [section 12](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344007) of the Act, including—
-  - the minimum standard for continued registration as a registered architect:
-  - the minimum frequency of assessments, which in general (see *[rule 32](#DLM388911)* for an exception) is at least every 5 years for each registered architect:
-  - how assessments are carried out:
-- an ability for persons to obtain an internal review of the procedures used in assessing initial registration or continued registration (which are in addition to rights of appeal for decisions on registration contained in [section 38](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344038) of the Act):
-- process requirements that apply if the Board suspends or cancels registration under the Act for failure to pay fines or costs for disciplinary matters:
-- how a person may require his or her registration to be suspended (voluntary suspension) and the permitted periods of suspension:
-- the additional matters to be shown in the register, the form of the register, and requirements for amendments to the register.
-
-*[Part 3](#DLM388932)* contains the code of ethical conduct that applies to all registered architects. Under the Act, a breach of the code is a ground for disciplining a registered architect. The code sets minimum standards of ethical conduct. These include—
-
-- standards related to the public, for example, a duty not to represent professional services in a misleading or deceptive manner:
-- standards relating to clients, for example, a duty to perform work with care and diligence:
-- a general professional duty to act with honesty and fairness:
-- duties owed to other registered architects, for example, a duty not to maliciously or unfairly criticise another registered architect's work.
-
-*[Part 4](#DLM388950)* contains the disciplinary process for registered architects. The grounds for disciplining registered architects and the possible disciplinary actions are contained in [sections 25](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) and [26](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344023) of the Act. Rights of appeal are contained in [section 38](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344038) of the Act. This Part includes—
-
-- how to complain about a registered architect or former registered architect and when the Board may inquire into something on its own:
-- requirements for an initial investigation of each complaint to determine whether it should proceed, and the grounds for not proceeding at this stage:
-- if the complaint or an inquiry proceeds, requirements for an investigating committee to investigate and make a recommendation about whether the complaint or inquiry should be referred to a full disciplinary committee. The investigating committee may explore alternative dispute resolution processes as part of this investigation:
-- requirements for the disciplinary committee to hear each matter referred to it and the way in which it must do so.
-
-*[Part 5](#DLM388975)* provides for the appointment of the various persons that carry out functions under the rules, and to whom the Board will delegate these responsibilities, and related general procedures.
-
-*[Part 6](#DLM388992)* contains the requirements for making, amending, and revoking rules.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -1325,7 +1377,7 @@ Date of notification in *Gazette*: 29 June 2006.
 
 ### 1 General
 
-This is a reprint of the Registered Architects Rules 2006. The reprint incorporates all the amendments to the Registered Architects Rules 2006 as at 8 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Registered Architects Rules 2006. The reprint incorporates all the amendments to the rules as at 12 March 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1337,7 +1389,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1365,5 +1417,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Registered Architects Amendment Rules 2010](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783500) (SR 2010/52)
 
 Registered Architects Amendment Rules 2007 (SR 2007/144)
