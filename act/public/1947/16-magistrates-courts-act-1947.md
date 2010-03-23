@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2010-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 23 March 2010
 
 **Assent:** 24 October 1947
 
@@ -215,7 +215,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 (1) The Governor-General may from time to time, by warrant under his hand, appoint fit and proper persons to be District Court Judges to exercise civil and criminal jurisdiction within New Zealand.
 
-(2) The maximum number of Judges is 140.
+(2) The maximum number of Judges is 156.
 
 (2A) For the purposes of subsection (2),—
 
@@ -238,6 +238,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 - Section 5: substituted, on 1 April 1980, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 5(2): substituted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/42-district-courts-amendment-act-2004.md) of the District Courts Amendment Act 2004 (2004 No 42).
+- Section 5(2): amended, on 23 March 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/6-district-courts-district-court-judges-amendment-act-2010.md) of the District Courts (District Court Judges) Amendment Act 2010 (2010 No 6).
 - Section 5(2A): inserted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/42-district-courts-amendment-act-2004.md) of the District Courts Amendment Act 2004 (2004 No 42).
 - Section 5(2B): inserted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/42-district-courts-amendment-act-2004.md) of the District Courts Amendment Act 2004 (2004 No 42).
 - Section 5(3)(b): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
@@ -4431,7 +4432,7 @@ Date of notification in *Gazette*: 17 July 2008.
 
 ### 1 General
 
-This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Act 1947. The reprint incorporates all the amendments to the Act as at 23 March 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -4471,6 +4472,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[District Courts (District Court Judges) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/6-district-courts-district-court-judges-amendment-act-2010.md) (2010 No 6)
 
 Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59): [section 8(2)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329)
 
