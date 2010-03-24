@@ -10,7 +10,7 @@ gazetted: "2010-04-01"
 
 # Health and Disability Services (Safety) Standards Notice 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/84/en/2010-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/84/en/2010-03-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Pursuant to [section 13](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120545) of the Health and Disability Services (Safety) Act 2001 and after complying with the requirements of [section 18](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120550) of that Act, the Minister of Health gives the following notice.
 
@@ -20,7 +20,7 @@ Pursuant to [section 13](../../../act/public/2001/93-health-and-disability-servi
 
 #### 1 Title
 
-This notice is the Health and Disability Services (Safety) Standards Notice 2010.
+This notice is the Health and Disability Services (Standards) Notice 2010.
 
 <a id="DLM2825005"></a>
 
