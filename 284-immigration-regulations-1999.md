@@ -10,9 +10,9 @@ gazetted: "1999-08-26"
 
 # Immigration Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2009-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2010-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2009
+**Version as at:** 25 March 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 23rd day of August 1999
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered in the Department of Labour.
+These regulations are administered by the Department of Labour.
 
 Pursuant to [section 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -48,7 +48,7 @@ In these regulations, unless the context otherwise requires,—
 
 **the Act** means the Immigration Act 1987
 
-**appropriate fee** means the fee (if any) prescribed in respect of the relevant application or appeal in [Schedule 3](#DLM292748) of these regulations.
+**appropriate fee** means the fee (if any) prescribed in respect of the relevant application or appeal in [Schedule 3](#DLM292748).
 
 Expressions defined in the Act have the meanings so defined.
 
@@ -68,7 +68,7 @@ Expressions defined in the Act have the meanings so defined.
 
 (3) Where the principal applicant or only applicant is a person under the age of 17 years, the application must also be signed by a parent or guardian of that applicant.
 
-(4) Except as provided in [regulation 20](#DLM291997) (which relates to applications involving family members), an application under this Part of these regulations must relate to 1 person only.
+(4) Except as provided in [regulation 20](#DLM291997) (which relates to applications involving family members), an application under this Part must relate to 1 person only.
 
 (5) Where an application includes more than 1 person, the requirements of these regulations are to be read as applying to each such person, except that any dependent child under the age of 17 years who is included in the application need not sign the application.
 
@@ -78,7 +78,7 @@ Expressions defined in the Act have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 21 June 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/94-immigration-amendment-regulations-no-2-2001.md) Immigration Amendment Regulations (No 2) 2001 (SR 2001/94) by inserting the words “(except as otherwise provided under regulation 3A)”.
+- Regulation 3(1): amended, on 21 June 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/94-immigration-amendment-regulations-no-2-2001.md) of the Immigration Amendment Regulations (No 2) 2001 (SR 2001/94).
 
 </details>
 
@@ -86,7 +86,7 @@ Expressions defined in the Act have the meanings so defined.
 
 #### 3A Applications made otherwise than on approved form
 
-(1) Despite [regulation 3](#DLM291961)—
+(1) Despite [regulation 3](#DLM291961),—
 
 - (a) a person may request an immigration officer or a visa officer to consider an application for a visa or a permit made otherwise than on an approved form; and
 - (b) the immigration officer or visa officer may if he or she thinks fit agree to the request.
@@ -129,8 +129,8 @@ Expressions defined in the Act have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3A was inserted, as from 21 June 2001, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/94-immigration-amendment-regulations-no-2-2001.md) Immigration Amendment Regulations (No 2) 2001 (SR 2001/94).
-- Subclause (2)(ea) was inserted, as from 28 June 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) Immigration Amendment Regulations 2004 (SR 2004/156).
+- Regulation 3A: inserted, on 21 June 2001, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/94-immigration-amendment-regulations-no-2-2001.md)  of the Immigration Amendment Regulations (No 2) 2001 (SR 2001/94).
+- Regulation 3A(2)(ea): inserted, on 28 June 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) of the Immigration Amendment Regulations 2004 (SR 2004/156).
 
 </details>
 
@@ -143,13 +143,13 @@ Expressions defined in the Act have the meanings so defined.
 (1) An application for a residence visa under [section 14B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be tendered to a visa officer together with—
 
 - (a) the applicant's valid passport or travel document, or, if this is unavailable, a birth certificate or other identity document; and
-- (b) two passport-sized photographs of the applicant; and
+- (b) 2 passport-sized photographs of the applicant; and
 - (c) an original or certified copy of the full birth certificate of the applicant, or, if this is unobtainable, an original or certified copy of an identity card; and
 - (d) the appropriate fee (if any); and
 - (e) such information and evidence as is required by the approved application form to be tendered in order to demonstrate that the applicant fits the category or categories of Government residence policy under which the application is being put forward; and
 - (f) the applicant's fully completed and acceptable medical certificate, which must be less than 3 months old; and
 - (g) except in the case of a pregnant woman or a child under the age of 11 years, the applicant's fully completed and acceptable X-ray certificate, which must be less than 3 months old; and
-- (h) except in the case of an applicant under the age of 17 years, a police or similar certificate, less than 6 months old, indicating the applicant's record of convictions or lack of a record of convictions for the applicant's country of citizenship and for each country in which the applicant has lived for 12 months or more during the past 10 years, except where the authorities of any such country will not generally provide such certificates; and
+- (h) except in the case of an applicant under the age of 17 years, a Police or similar certificate, less than 6 months old, indicating the applicant's record of convictions or lack of a record of convictions for the applicant's country of citizenship and for each country in which the applicant has lived for 12 months or more during the past 10 years, except where the authorities of any such country will not generally provide such certificates; and
 - (i) such other information, evidence, and submissions as the applicant considers demonstrate fully that the applicant is eligible to be issued with a residence visa in terms of the applicable Government residence policy.
 
 (2) The visa officer processing the application may, before determining the application,—
@@ -160,7 +160,7 @@ Expressions defined in the Act have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(g) was amended, as from 4 April 2005, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/326-immigration-amendment-regulations-no-3-2004.md) Immigration Amendment Regulations (No 3) 2004 (SR 2004/326) by substituting the expression “11 years” for the expression “12 years”.
+- Regulation 4(1)(g): amended, on 4 April 2005, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/326-immigration-amendment-regulations-no-3-2004.md) of the Immigration Amendment Regulations (No 3) 2004 (SR 2004/326).
 
 </details>
 
@@ -182,10 +182,10 @@ Expressions defined in the Act have the meanings so defined.
 
 #### 6 Application for temporary visa
 
-(1) An application for a temporary visa under [section 14D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act (other than an application to which [regulation 6A](#DLM1656048) applies) must be tendered to a visa officer together with—
+(1) An application for a temporary visa under [section 14D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act (other than an application to which [regulation 6A](#DLM1656048) or [6B](#DLM2832502) applies) must be tendered to a visa officer together with—
 
 - (a) the applicant's valid passport or travel document, or, where this is unavailable, a birth certificate or other identity document; and
-- (b) one passport-sized photograph of the applicant; and
+- (b) 1 passport-sized photograph of the applicant; and
 - (ba) such information and evidence as is required by the approved application form to be tendered in order to demonstrate that the applicant fits the category or categories of Government immigration policy under which the application is being put forward; and
 - (c) the appropriate fee (if any); and
 - (d) evidence of funds for maintenance in New Zealand, or evidence of sponsorship; and
@@ -200,37 +200,46 @@ Expressions defined in the Act have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(1): amended, on 25 March 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) of the Immigration Amendment Regulations 2010 (SR 2010/30).
 - Regulation 6(1): amended, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/302-immigration-amendment-regulations-no-3-2008.md) of the Immigration Amendment Regulations (No 3) 2008 (SR 2008/302).
-- Subclause (1)(ba) was inserted, as from 28 June 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) Immigration Amendment Regulations 2004 (SR 2004/156).
+- Regulation 6(1)(ba): inserted, on 28 June 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) of the Immigration Amendment Regulations 2004 (SR 2004/156).
 
 </details>
 
 <a id="DLM1656048"></a>
 
-#### 6A Applications for temporary visa under China working holiday scheme
+#### 6A Application for temporary visa under certain working holiday schemes
 
-(1) An application for a temporary visa under [section 14D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act made by a citizen of China under the China working holiday scheme must—
+(1) This regulation applies to the following applications for a temporary visa under [section 14D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act:
 
-- (a) be tendered online; and
-- (b) use the appropriate electronic form provided on the Internet site of the Department of Labour.
+- (a) an application made under the China working holiday scheme:
+- (b) an application made under the Taiwan working holiday scheme:
+- (c) an application made under the Argentina working holiday scheme:
+- (d) an application made under the Chile working holiday scheme.
 
-(2) A form provided under subclause (1)(b) must require the applicant to state—
+(2) An application must be—
 
-- (a) the applicant's name; and
-- (b) the applicant's date of birth; and
-- (c) details of the applicant's passport or other travel document, including confirmation that the applicant is a citizen of China; and
-- (d) details of any current or any previous visa or permit held by the applicant; and
-- (e) any information required to determine whether the visa should be issued.
+- (a) tendered online; and
+- (b) in the appropriate electronic form provided on the Internet site of the Department of Labour.
 
-(3) An application under subclause (2) must be completed by the applicant—
+(3) The form must require the applicant to—
 
-- (a) acknowledging that the details supplied in support of the application are true and correct to the best of the applicant's knowledge; and
-- (b) agreeing that if the applicant's circumstances change before any visa is issued the applicant will notify a visa officer or immigration officer of that change in circumstances; and
-- (c) paying the prescribed fee (if any) for the visa applied for, or arranging for its payment in a manner satisfactory to the visa officer or immigration officer.
+- (a) state the applicant's name; and
+- (b) state the applicant's date of birth; and
+- (c) state the details of the applicant's passport or other travel document, including confirmation that the applicant is, as the case may be,—
+  - (i) a citizen of China; or
+  - (ii) a person who holds a Taiwan passport and has household registration under the laws of Taiwan; or
+  - (iii) a citizen of Argentina; or
+  - (iv) a citizen of Chile; and
+- (d) state any information required to determine whether the visa should be issued; and
+- (e) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant's knowledge; and
+- (f) agree that, if the applicant's circumstances change before any visa is issued, the applicant will notify a visa officer or an immigration officer of that change in circumstances.
 
-(4) The visa officer or immigration officer processing the application may, before determining the application, require the applicant to do 1 or more of the following:
+(4) The applicant must pay the prescribed fee (if any) for the visa applied for, or arrange for its payment in a manner satisfactory to the visa officer or immigration officer.
 
-- (a) produce the applicant's valid passport or travel document:
+(5) The visa officer or immigration officer who processes the application may, before determining the application, require the applicant to do 1 or more of the following:
+
+- (a) produce the applicant's valid passport or other travel document:
 - (b) produce any evidence or information required by the visa officer or immigration officer to be tendered in order to determine whether the visa should be issued (including the physical production of documents):
 - (c) produce details and evidence of funds for maintenance while in New Zealand or details of sponsorship:
 - (d) produce details of travel tickets or evidence of onward travel arrangements from New Zealand:
@@ -238,7 +247,41 @@ Expressions defined in the Act have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6A: inserted, on 1 October 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/302-immigration-amendment-regulations-no-3-2008.md) of the Immigration Amendment Regulations (No 3) 2008 (SR 2008/302).
+- Regulation 6A: substituted, on 25 March 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) of the Immigration Amendment Regulations 2010 (SR 2010/30).
+
+</details>
+
+<a id="DLM2832502"></a>
+
+#### 6B Application for temporary visa under Silver Fern Job Search policy
+
+(1) An application for a temporary visa under [section 14D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act under the Silver Fern Job Search policy must be—
+
+- (a) tendered online; and
+- (b) in the appropriate electronic form provided on the Internet site of the Department of Labour.
+
+(2) The form must require the applicant to—
+
+- (a) state the applicant's name; and
+- (b) state the applicant's date of birth; and
+- (c) state the details of the applicant's passport or other travel document; and
+- (d) state any information required to determine whether the visa should be issued; and
+- (e) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant's knowledge; and
+- (f) agree that, if the applicant's circumstances change before any visa is issued, the applicant will notify a visa officer or an immigration officer of that change in circumstances.
+
+(3) The applicant must pay the prescribed fee (if any) for the visa applied for.
+
+(4) The visa officer or immigration officer who processes the application may, before determining the application, require the applicant to do 1 or more of the following:
+
+- (a) produce the applicant's valid passport or other travel document:
+- (b) produce any evidence or information required by the visa officer or immigration officer to be tendered in order to determine whether the visa should be issued (including the physical production of documents):
+- (c) produce details and evidence of funds for maintenance while in New Zealand or details of sponsorship:
+- (d) produce details of travel tickets or evidence of onward travel arrangements from New Zealand:
+- (e) appear before an immigration officer for an interview.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6B: inserted, on 25 March 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) of the Immigration Amendment Regulations 2010 (SR 2010/30).
 
 </details>
 
@@ -249,7 +292,7 @@ Expressions defined in the Act have the meanings so defined.
 (1) An application for a limited purpose visa under [section 14DA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be tendered to a visa officer together with—
 
 - (a) the applicant's valid passport or travel document, or, if this is unavailable, a birth certificate or other identity document; and
-- (b) one passport-sized photograph of the applicant; and
+- (b) 1 passport-sized photograph of the applicant; and
 - (ba) such information and evidence as is required by the approved application form to be tendered in order to demonstrate that the applicant fits the category or categories of Government immigration policy under which the application is being put forward; and
 - (c) the appropriate fee (if any); and
 - (d) evidence of funds for maintenance in New Zealand, or evidence of sponsorship; and
@@ -265,7 +308,7 @@ Expressions defined in the Act have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(ba) was inserted, as from 28 June 2004, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) Immigration Amendment Regulations 2004 (SR 2004/156).
+- Regulation 7(1)(ba): inserted, on 28 June 2004, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) of the Immigration Amendment Regulations 2004 (SR 2004/156).
 
 </details>
 
@@ -276,7 +319,7 @@ Expressions defined in the Act have the meanings so defined.
 (1) An application for a transit visa under [section 14E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be tendered to a visa officer together with—
 
 - (a) the applicant's valid passport or travel document; and
-- (b) one passport-sized photograph of the applicant; and
+- (b) 1 passport-sized photograph of the applicant; and
 - (c) the appropriate fee (if any); and
 - (d) travel tickets or evidence of onward travel arrangements relevant to the journey or journeys to which the application relates; and
 - (e) a confirmed travel itinerary, including relevant arrival and departure times; and
@@ -292,7 +335,7 @@ Expressions defined in the Act have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 8 December 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
+- Heading: inserted, on 8 December 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) of the Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
 
 </details>
 
@@ -311,7 +354,7 @@ Expressions defined in the Act have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8A was inserted, as from 8 December 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
+- Regulation 8A: inserted, on 8 December 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) of the Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
 
 </details>
 
@@ -332,16 +375,16 @@ Expressions defined in the Act have the meanings so defined.
 
 #### 10 Application for residence permit by temporary permit holder or exempt person
 
-(1) An a application for a residence permit under [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or [section 17(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be tendered to an immigration officer at an office of the Department of Labour together with—
+(1) An application for a residence permit under [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or [section 17(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be tendered to an immigration officer at an office of the Department of Labour together with—
 
 - (a) the applicant's valid passport or certificate of identity or, if this is unavailable, evidence of the applicant's current permit or exempt status, as the case may require; and
-- (b) two passport-sized photographs of the applicant; and
+- (b) 2 passport-sized photographs of the applicant; and
 - (c) an original or certified copy of the full birth certificate of the applicant, or, if this is unobtainable, an original or certified copy of an identity card; and
 - (d) the appropriate fee (if any); and
 - (e) such information and evidence as is required by the approved application form to be tendered in order to demonstrate that the applicant fits the category or categories of Government residence policy under which the application is being put forward; and
 - (f) the applicant's fully completed and acceptable medical certificate, which must be less than 3 months old; and
 - (g) except in the case of a pregnant woman or a child under the age of 11 years, the applicant's fully completed and acceptable X-ray certificate, which must be less than 3 months old; and
-- (h) except in the case of an applicant under the age of 17 years, a police or similar certificate, less than 6 months old, indicating the applicant's record of convictions or lack of a record of convictions for the applicant's country of citizenship and for each country in which the applicant has lived for 12 months or more during the past 10 years, except where the authorities of any such country will not generally provide such certificates; and
+- (h) except in the case of an applicant under the age of 17 years, a Police or similar certificate, less than 6 months old, indicating the applicant's record of convictions or lack of a record of convictions for the applicant's country of citizenship and for each country in which the applicant has lived for 12 months or more during the past 10 years, except where the authorities of any such country will not generally provide such certificates; and
 - (i) such other information, evidence, and submissions as the applicant considers demonstrate fully that the applicant is eligible to be granted a residence permit in terms of the applicable Government residence policy.
 
 (2) The immigration officer processing the application may, before determining the application, require the applicant—
@@ -352,7 +395,7 @@ Expressions defined in the Act have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(g) was amended, as from 4 April 2005, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/326-immigration-amendment-regulations-no-3-2004.md) Immigration Amendment Regulations (No 3) 2004 (SR 2004/326) by substituting the expression “11 years” for the expression “12 years”.
+- Regulation 10(1)(g): amended, on 4 April 2005, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/326-immigration-amendment-regulations-no-3-2004.md) of the Immigration Amendment Regulations (No 3) 2004 (SR 2004/326).
 
 </details>
 
@@ -397,9 +440,57 @@ Expressions defined in the Act have the meanings so defined.
 - (b) in the case of an applicant for a work permit or a student permit, to undergo such medical examination as the officer may require:
 - (c) to appear before an immigration officer for an interview.
 
+(3) Despite subclause (1), an application to which that subclause applies made under the Taiwan working holiday scheme, the Argentina working holiday scheme, or the Chile working holiday scheme must be tendered in accordance with [regulation 13A](#DLM2832504).
+
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(aa) was inserted, as from 28 June 2004, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) Immigration Amendment Regulations 2004 (SR 2004/156).
+- Regulation 13(1)(aa): inserted, on 28 June 2004, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) of the Immigration Amendment Regulations 2004 (SR 2004/156).
+- Regulation 13(3): added, on 25 March 2010, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) of the Immigration Amendment Regulations 2010 (SR 2010/30).
+
+</details>
+
+<a id="DLM2832504"></a>
+
+#### 13A Application for temporary permit by certain persons under certain working holiday schemes
+
+(1) This regulation applies to an application for a temporary permit under [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [25(1)(c) or (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), or [30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act—
+
+- (a) made under one of the following schemes:
+  - (i) the Taiwan working holiday scheme:
+  - (ii) the Argentina working holiday scheme:
+  - (iii) the Chile working holiday scheme; and
+- (b) made by a person who is in New Zealand (other than on arrival in New Zealand at a Customs place).
+
+(2) An application must be—
+
+- (a) tendered online; and
+- (b) in the appropriate electronic form provided on the Internet site of the Department of Labour.
+
+(3) The form must require the applicant to—
+
+- (a) state the applicant's name; and
+- (b) state the applicant's date of birth; and
+- (c) state the details of the applicant's passport or other travel document, including confirmation that the applicant is, as the case may be,—
+  - (i) a person who holds a Taiwan passport and has household registration under the laws of Taiwan; or
+  - (ii) a citizen of Argentina; or
+  - (iii) a citizen of Chile; and
+- (d) state any information required to determine whether the permit should be granted; and
+- (e) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant's knowledge; and
+- (f) agree that, if the applicant's circumstances change before any permit is granted, the applicant will notify an immigration officer of that change in circumstances.
+
+(4) The applicant must pay the prescribed fee (if any) for the permit applied for, or arrange for its payment in a manner satisfactory to the immigration officer.
+
+(5) The immigration officer who processes the application may, before determining the application, require the applicant to do 1 or more of the following:
+
+- (a) produce the applicant's valid passport or other travel document:
+- (b) produce any evidence or information required by the immigration officer to be tendered in order to determine whether the permit should be granted (including the physical production of documents):
+- (c) produce details and evidence of funds for maintenance while in New Zealand or details of sponsorship:
+- (d) produce details of travel tickets or evidence of onward travel arrangements from New Zealand:
+- (e) appear before an immigration officer for an interview.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13A: inserted, on 25 March 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) of the Immigration Amendment Regulations 2010 (SR 2010/30).
 
 </details>
 
@@ -435,7 +526,7 @@ Expressions defined in the Act have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(aa) was inserted, as from 28 June 2004, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) Immigration Amendment Regulations 2004 (SR 2004/156).
+- Regulation 15(1)(aa): inserted, on 28 June 2004, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) of the Immigration Amendment Regulations 2004 (SR 2004/156).
 
 </details>
 
@@ -512,22 +603,20 @@ Where any application for a visa or a permit is made otherwise than in a situati
 
 (4) For the purposes of this regulation—
 
-- (a) a dependent child is a child who is totally or substantially reliant on the adult applicant or the adult applicant's spouse or partner for financial support, whether living with them or not:
+- (a) a **dependent child** is a child who is totally or substantially reliant on the adult applicant or the adult applicant's spouse or partner for financial support, whether living with them or not:
 - (b) **partner**, in relation to an applicant, means the civil union partner or de facto partner of the applicant.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20 was substituted, as from 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/237-immigration-amendment-regulations-no-4-2001.md) Immigration Amendment Regulations (No 4) 2001 (SR 2001/237).
-- Subclause (1) was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting “A child who is not married or in a civil union and” for the words “An unmarried person”.
-- Subclause (2) was amended, as from 29 September 2003, by [regulation 3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/211-immigration-amendment-regulations-no-3-2003.md) Immigration Amendment Regulations (No 3) 2003 (SR 2003/211) by omitting the words “spouse or de facto”.
-- Subclause (2) was amended, as from 29 September 2003, by [regulation 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/211-immigration-amendment-regulations-no-3-2003.md) Immigration Amendment Regulations (No 3) 2003 (SR 2003/211) by substituting the word “partner” for the words “spouse or partner”.
-- Subclause (2) was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting “spouse or partner” for the word “partner” in both places where they appear.
-- Subclause (3) was amended, as from 29 September 2003, by [regulation 3(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/211-immigration-amendment-regulations-no-3-2003.md) Immigration Amendment Regulations (No 3) 2003 (SR 2003/211) by omitting the words “spouse or de facto”.
-- Subclause (3) was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting “spouse or partner” for the word “partner”.
-- Subclause (4)(a) was amended, as from 29 September 2003, by [regulation 3(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/211-immigration-amendment-regulations-no-3-2003.md) Immigration Amendment Regulations (No 3) 2003 (SR 2003/211) by omitting the words “spouse or de facto”.
-- Subclause (4)(a) was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting “spouse or partner” for the word “partner”.
-- Subclause (4)(b) was substituted, as from 29 September 2003, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/211-immigration-amendment-regulations-no-3-2003.md) Immigration Amendment Regulations (No 3) 2003 (SR 2003/211).
-- Subclause (4)(b) was substituted, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 20: substituted, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/237-immigration-amendment-regulations-no-4-2001.md) of the Immigration Amendment Regulations (No 4) 2001 (SR 2001/237).
+- Regulation 20(1): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 20(2): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 20(2): amended, on 29 September 2003, by [regulation 3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/211-immigration-amendment-regulations-no-3-2003.md) of the Immigration Amendment Regulations (No 3) 2003 (SR 2003/211).
+- Regulation 20(3): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 20(3): amended, on 29 September 2003, by [regulation 3(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/211-immigration-amendment-regulations-no-3-2003.md) of the Immigration Amendment Regulations (No 3) 2003 (SR 2003/211).
+- Regulation 20(4)(a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 20(4)(a): amended, on 29 September 2003, by [regulation 3(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/211-immigration-amendment-regulations-no-3-2003.md) of the Immigration Amendment Regulations (No 3) 2003 (SR 2003/211).
+- Regulation 20(4)(b): substituted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -559,13 +648,13 @@ Subject to any special direction to the contrary, every student permit and every
   - (i) funds held in New Zealand by or on behalf of or in trust for the holder; or
   - (ii) an acceptable form of financial undertaking by a third party supplied to a visa officer before arrival in New Zealand; or
   - (iii) a current approved undertaking relating to maintenance or accommodation supplied by a sponsor in terms of [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act; or
-  - (iv) financial assistance available to the holder under any multilateral or bilateral aid programme administered in New Zealand by a Government department or statutory body; and
+  - (iv) financial assistance available to the holder under any multilateral or bilateral aid programme administered in New Zealand by a government department or statutory body; and
 - (b) that, at all times during the currency of the permit, the holder has the means to travel to a country to which the holder has a right of entry, such means to be in the form of—
   - (i) a fully-paid travel ticket to any such country; or
   - (ii) sufficient funds held in New Zealand by or on behalf of or in trust for the holder (being funds additional to any sum required under paragraph (a)) to purchase any such ticket; or
   - (iii) an acceptable form of financial undertaking by a third party supplied to a visa officer before arrival in New Zealand; or
   - (iv) a current approved undertaking relating to repatriation supplied by a sponsor in terms of [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act; or
-  - (v) financial assistance available to the holder under any multilateral or bilateral aid programme administered in New Zealand by a Government department or statutory body; and
+  - (v) financial assistance available to the holder under any multilateral or bilateral aid programme administered in New Zealand by a government department or statutory body; and
 - (c) that the holder attends the place of study or training endorsed on the permit by an immigration officer (or, if no such endorsement is made, the place endorsed on the visa by a visa officer); and
 - (d) that the holder makes satisfactory progress, as determined by the Ministry of Education or other relevant national or governing body, in the course of study or training endorsed on the permit by an immigration officer (or, if no such endorsement is made, the course endorsed on the visa by a visa officer); and
 - (e) that the holder pays all or any fees that may be fixed from time to time and that are payable by the holder in respect of the course of study or training undertaken or to be undertaken.
@@ -574,15 +663,18 @@ Subject to any special direction to the contrary, every student permit and every
 
 #### 23 Maximum period of currency of temporary permits
 
-Subject to any special direction to the contrary, a temporary permit may not be granted for a period exceeding—
+(1) Subject to any special direction to the contrary, a temporary permit may not be granted for a period exceeding—
 
 - (a) in the case of a visitor's permit, 12 months:
 - (b) in the case of a work permit, 5 years:
 - (c) in the case of a student permit, 4 years.
 
+(2) Despite subclause (1)(a), a visitor's permit granted under the temporary retirement category may be granted for a period not exceeding 24 months.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 23(b): amended, on 28 July 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
+- Regulation 23(1)(b): amended, on 28 July 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
+- Regulation 23(2): added, on 25 March 2010, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) of the Immigration Amendment Regulations 2010 (SR 2010/30).
 
 </details>
 
@@ -631,7 +723,7 @@ The classes of persons specified in [Part 2](#DLM292701) of Schedule 1 are exemp
 
 #### 27 Visiting forces exempt from passport requirement
 
-(1) A member of the armed forces of any country, or a member of the crew of any craft used for the transporting to New Zealand of members of the armed forces of any country, is exempt from the requirement to produce a passport or certificate of identity pursuant to [section 126(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or [section 126(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act if—
+(1) A member of the armed forces of any country, or a member of the crew of any craft used for the transporting to New Zealand of members of the armed forces of any country, is exempt from the requirement to produce a passport or certificate of identity pursuant to [section 126(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or section 126(2)(b) of the Act if—
 
 - (a) members of that armed force are in New Zealand at the request or with the consent of the Government of New Zealand; and
 - (b) that member's presence in New Zealand is in the ordinary course of that member's duty or employment.
@@ -642,7 +734,7 @@ The classes of persons specified in [Part 2](#DLM292701) of Schedule 1 are exemp
 
 #### 28 Exemptions from need for arrival and departure cards
 
-The following persons are exempt from the requirement to surrender an arrival card pursuant to [section 126(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act and the requirement to surrender a departure card pursuant to [section 126(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act:
+The following persons are exempt from the requirement to surrender an arrival card pursuant to [section 126(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act and the requirement to surrender a departure card pursuant to section 126(2)(a) of the Act:
 
 - (a) members of the armed forces of any country, and members of the crew of any craft used for the transporting to New Zealand of members of the armed forces of any country, who—
   - (i) are, under [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act, temporarily exempt from the requirement to hold a permit; and
@@ -681,7 +773,7 @@ The following persons are exempt from the requirement to surrender an arrival ca
 (2) The appellant must ensure that the appeal form and the appropriate fee are received by the Removal Review Authority at its Wellington address (being PO Box 1674, Wellington), or are filed at its street address—
 
 - (a) within 42 days after the day on which the person became unlawfully within New Zealand; or
-- (b) within 42 days after the day on which the person received notification under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act of confirmation of the decision to decline to issue a permit, in the case of a person who, while still lawfully in New Zealand, had lodged an application under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) for reconsideration of a decision to decline another temporary permit; or
+- (b) within 42 days after the day on which the person received notification under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act of confirmation of the decision to decline to issue a permit, in the case of a person who, while still lawfully in New Zealand, had lodged an application under section 31 for reconsideration of a decision to decline another temporary permit; or
 - (c) within 42 days after the day on which the person is served with a notice under [section 70(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act; or
 - (d) in the case of a person to whom [section 70(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act applies, before 1 October 2000.
 
@@ -697,7 +789,7 @@ The following persons are exempt from the requirement to surrender an arrival ca
 
 <details><summary>Amendment history</summary>
 
-- Subclause (5) was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting “civil union or de facto relationship” for the words “relationship in the nature of marriage (which may include same sex couples),”.
+- Regulation 30(5): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -709,7 +801,7 @@ The following persons are exempt from the requirement to surrender an arrival ca
 
 #### 31 Methods of notification
 
-(1) Notification under [regulations 32, 34, and 35](#DLM292428) for the purposes of [Part 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act is to be by way of personal service, or by registered post (which includes a system of recorded delivery including by courier), or by facsimile copy sent to the relevant office.
+(1) Notification under [regulations 32](#DLM292428),[34](#DLM292430), and [35](#DLM292431) for the purposes of [Part 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act is to be by way of personal service, or by registered post (which includes a system of recorded delivery including by courier), or by facsimile copy sent to the relevant office.
 
 (2) In the case of notification by facsimile copy, the notification is to be treated as having been made as soon as the machine sending the facsimile copy prints a report indicating that the transmission has been received by the machine at the relevant office intended to receive the facsimile copy.
 
@@ -729,7 +821,7 @@ The following persons are exempt from the requirement to surrender an arrival ca
 
 #### 33 Application for review of security risk certificate
 
-(1) Every application under [section 114I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or [section 114I(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act to the Inspector-General of Intelligence and Security for the review of a security risk certificate issued by the Director of Security must be made on a form approved for the purpose under [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act and obtainable free of charge.
+(1) Every application under [section 114I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or section 114I(2) of the Act to the Inspector-General of Intelligence and Security for the review of a security risk certificate issued by the Director of Security must be made on a form approved for the purpose under [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act and obtainable free of charge.
 
 (2) The form must be completed and signed by the person seeking the review or by their representative.
 
@@ -769,15 +861,15 @@ The following persons are exempt from the requirement to surrender an arrival ca
 
 #### 36 Certificate where immigration officer requires information
 
-(1) A certificate by an immigration officer under [section 64(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act (indicating that the officer has good cause to suspect that a particular person is in New Zealand unlawfully) must be in [form 1](#DLM292706) in Schedule 2.
+(1) A certificate by an immigration officer under [section 64(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act (indicating that the officer has good cause to suspect that a particular person is in New Zealand unlawfully) must be in [form 1](#DLM292706) of Schedule 2.
 
-(2) A certificate by an immigration officer under [section 64(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act (indicating that the officer has good cause to suspect that any particular premises are being occupied or have been occupied by a person who is in New Zealand unlawfully) must be in [form 2](#DLM292708) in Schedule 2.
+(2) A certificate by an immigration officer under [section 64(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act (indicating that the officer has good cause to suspect that any particular premises are being occupied or have been occupied by a person who is in New Zealand unlawfully) must be in [form 2](#DLM292708) of Schedule 2.
 
 <a id="DLM292434"></a>
 
 #### 37 Request by immigration officer for surrender of documents held by third party
 
-(1) A request by an immigration officer under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act for the surrender of a document by a third party must be made in [form 3](#DLM292710) in Schedule 2.
+(1) A request by an immigration officer under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act for the surrender of a document by a third party must be made in [form 3](#DLM292710) of Schedule 2.
 
 (2) The form must be signed by the immigration officer and served personally on the person to whom it is addressed or on a representative of the body corporate to which it is addressed.
 
@@ -785,29 +877,29 @@ The following persons are exempt from the requirement to surrender an arrival ca
 
 #### 38 Removal order
 
-A removal order made under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 4](#DLM292712) in Schedule 2.
+A removal order made under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 4](#DLM292712) of Schedule 2.
 
 <a id="DLM292436"></a>
 
 #### 39 Notice of cancellation of removal order made in respect of person not in New Zealand
 
-A notice of cancellation of a removal order to be sent under [section 58(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act, to a person who has already been removed from or has left New Zealand, must be in [form 5](#DLM292717) in Schedule 2.
+A notice of cancellation of a removal order to be sent under [section 58(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act, to a person who has already been removed from or has left New Zealand, must be in [form 5](#DLM292717) of Schedule 2.
 
 <a id="DLM292437"></a>
 
 #### 40 Warrants of commitment
 
-(1) A warrant of commitment issued by a District Court Judge under [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 6](#DLM292719) in Schedule 2.
+(1) A warrant of commitment issued by a District Court Judge under [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 6](#DLM292719) of Schedule 2.
 
-(2) A warrant of commitment issued by a District Court Judge under [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 7](#DLM292723) in Schedule 2.
+(2) A warrant of commitment issued by a District Court Judge under [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 7](#DLM292723) of Schedule 2.
 
-(3) A warrant of commitment issued by a District Court Judge under [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 8](#DLM292727) in Schedule 2.
+(3) A warrant of commitment issued by a District Court Judge under [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 8](#DLM292727) of Schedule 2.
 
-(4) A warrant of commitment issued by a District Court Judge under [section 114O(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 9](#DLM292731) in Schedule 2.
+(4) A warrant of commitment issued by a District Court Judge under [section 114O(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 9](#DLM292731) of Schedule 2.
 
-(5) A warrant of commitment issued by a Registrar or Deputy Registrar under [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 10](#DLM292736) in Schedule 2.
+(5) A warrant of commitment issued by a Registrar or Deputy Registrar under [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 10](#DLM292736) of Schedule 2.
 
-(6) A warrant of commitment issued by a District Court Judge under [section 128B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 11](#DLM292740) in Schedule 2.
+(6) A warrant of commitment issued by a District Court Judge under [section 128B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be in [form 11](#DLM292740) of Schedule 2.
 
 <a id="DLM292438"></a>
 
@@ -837,9 +929,9 @@ A person who arrives in New Zealand at a place at which no immigration officer i
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3) was amended, as from 30 July 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179) by substituting “the Pacific (ie, in Apia, Honiara, Niue, Nuku'alofa, Port Moresby, Port Vila, Rarotonga, Suva, or Tarawa) or Sydney” for “Sydney, Apia, Nuku'alofa, or Suva”.
-- Subclause (4) was substituted, as from 1 July 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
-- Subclause (5) was revoked, as from 1 July 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
+- Regulation 42(3): amended, on 30 July 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) of the Immigration Amendment Regulations (No 3) 2007 (SR 2007/179).
+- Regulation 42(4): substituted, on 1 July 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) of the Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
+- Regulation 42(5): revoked, on 1 July 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) of the Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
 
 </details>
 
@@ -862,11 +954,8 @@ A person who arrives in New Zealand at a place at which no immigration officer i
 - Regulation 43(2): amended, on 28 July 2008, by [regulation 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 - Regulation 43(2): amended, on 28 July 2008, by [regulation 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 - Regulation 43(3): substituted, on 28 July 2008, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
-- Subclause (3) was inserted, as from 1 July 2003, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
-- Subclause (3) was substituted, as from 30 July 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179).
 - Regulation 43(3A): revoked, on 28 July 2008, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
-- Subclause (3A) was inserted, as from 30 July 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179).
-- Subclause (4) was inserted, as from 8 December 2003, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
+- Regulation 43(4): added, on 8 December 2003, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) of the Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
 
 </details>
 
@@ -880,7 +969,7 @@ A person who arrives in New Zealand at a place at which no immigration officer i
 - (b) an application under the Government Residence Policy for Victims of Domestic Violence:
 - (c) an application by a person who, on a previous application made on or after 1 July 2003, has already paid the fee specified in item 7(d)(i), 7(e)(i), or 7(h) of [Part 1](#DLM292754) of Schedule 3.
 
-(2) The fee for any application for a long-term business visa or permit specified in item 7(h) of [Part 1](#DLM292754) of Schedule 3, or for a work visa or work permit of a kind specified in item 7(d)(i) or 7(e)(i) of [Part 1](#DLM292754) of Schedule 3, is reduced by $90 in the following cases:
+(2) The fee for any application for a long-term business visa or permit specified in item 7(h) of [Part 1](#DLM292754) of Schedule 3, or for a work visa or work permit of a kind specified in item 7(d)(i) or 7(e)(i) of Part 1 of Schedule 3, is reduced by $90 in the following cases:
 
 - (a) an application by a citizen of Samoa:
 - (b) a subsequent application by a person who, on a previous application made on or after 1 July 2003, has already paid the fee specified in item 7(d)(i), 7(e)(i), or 7(h) of [Part 1](#DLM292754) of Schedule 3.
@@ -889,16 +978,12 @@ A person who arrives in New Zealand at a place at which no immigration officer i
 
 <details><summary>Amendment history</summary>
 
-- Regulation 43A was inserted, as from 1 July 2003, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
+- Regulation 43A: inserted, on 1 July 2003, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) of the Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
 - Regulation 43A(1): amended, on 28 July 2008, by [regulation 6(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 - Regulation 43A(1)(c): amended, on 28 July 2008, by [regulation 6(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
-- Subclause (1)(c) was amended, as from 30 July 2007, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179) by substituting “item 6(d)(i), 6(e)(i), or 6(g)” for “item 3(d)(i) or 3(e)(i) or 3(g)”.
 - Regulation 43A(2): amended, on 28 July 2008, by [regulation 6(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 - Regulation 43A(2): amended, on 28 July 2008, by [regulation 6(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
-- Subclause (2) was amended, as from 30 July 2007, by [regulation 6(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179) by substituting “6(g)” for “3(g)”.
-- Subclause (2) was amended, as from 30 July 2007, by [regulation 6(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179) by substituting “item 6(d)(i) or 6(e)(i)” for “item 3(d)(i) or 3(e)(i)”.
 - Regulation 43A(2)(b): amended, on 28 July 2008, by [regulation 6(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
-- Subclause (2)(b) was amended, as from 30 July 2007, by [regulation 6(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179) by substituting “item 6(d)(i), 6(e)(i), or 6(g)” for “item 3(d)(i) or 3(e)(i) or 3(g)”.
 
 </details>
 
@@ -925,10 +1010,9 @@ A person who arrives in New Zealand at a place at which no immigration officer i
 
 <details><summary>Amendment history</summary>
 
-- Subclause (A1) was inserted, as from 1 July 2003, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
-- Subclause (1) was amended, as from 2 April 2002, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/72-immigration-amendment-regulations-2002.md) Immigration Amendment Regulations 2002 (SR 2002/72) by substituting the expression “item 14” for the expression “item 13”.
-- Subclause (1) was amended, as from 1 July 2003, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) Immigration Amendment Regulations (No 2) 2003 (SR 2003/119) by substituting the words “of $90” for the words “(as set out in item 14 in Part 1 of Schedule 3)”.
-- Subclause (2)(aa) was inserted, as from 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/222-immigration-amendment-regulations-no-3-2001.md) Immigration Amendment Regulations (No 3) 2001 (SR 2001/222).
+- Regulation 44(A1): inserted, on 1 July 2003, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) of the Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
+- Regulation 44(1): amended, on 1 July 2003, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) of the Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
+- Regulation 44(2)(aa): inserted, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/222-immigration-amendment-regulations-no-3-2001.md) of the Immigration Amendment Regulations (No 3) 2001 (SR 2001/222).
 
 </details>
 
@@ -959,9 +1043,8 @@ A person who arrives in New Zealand at a place at which no immigration officer i
 
 <details><summary>Amendment history</summary>
 
-- Regulation 45 was substituted, as from 1 July 2000, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/91-immigration-amendment-regulations-2000.md) Immigration Amendment Regulations 2000 (SR 2000/91).
-- Regulation 45 was substituted, as from 8 December 2003, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
-- Subclauses (1)(c) and (2)(b) were revoked, as from 30 July 2007, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179).
+- Regulation 45: substituted, on 8 December 2003, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) of the Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
+- Regulation 45(1)(c): revoked, on 30 July 2007, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) of the Immigration Amendment Regulations (No 3) 2007 (SR 2007/179).
 - Regulation 45(2): substituted, on 28 July 2008, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 - Regulation 45(3): amended, on 28 July 2008, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 
@@ -980,10 +1063,8 @@ A person who arrives in New Zealand at a place at which no immigration officer i
 
 <details><summary>Amendment history</summary>
 
-- Regulation 45A was substituted, as from 8 December 2003, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
+- Regulation 45A: substituted, on 8 December 2003, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) of the Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
 - Regulation 45A(1): amended, on 28 July 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
-- Regulation 45A was inserted, as from 1 July 2000, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/91-immigration-amendment-regulations-2000.md) Immigration Amendment Regulations 2000 (SR 2000/91).
-- Regulation 45A was amended, as from 2 April 2002, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/72-immigration-amendment-regulations-2002.md) Immigration Amendment Regulations 2002 (SR 2002/72) by inserting the words “or family quota category” after the words “family category”.
 
 </details>
 
@@ -997,13 +1078,13 @@ The fees and levies imposed by these regulations are inclusive of the goods and 
 
 #### 47 Imposition of bonds
 
-(1) Where, in accordance with [section 14D(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act, an immigration or a visa officer determines that as a precondition to the issue of a visitor's visa a bond is to be paid in accordance with [section 148B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act, then, depending upon the region within which is located the country of citizenship of the applicant for the visa, the bond payable is that set out in Schedule [4](#DLM292789).
+(1) Where, in accordance with [section 14D(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act, an immigration or a visa officer determines that as a precondition to the issue of a visitor's visa a bond is to be paid in accordance with [section 148B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act, then, depending upon the region within which is located the country of citizenship of the applicant for the visa, the bond payable is that set out in [Schedule 4](#DLM292789).
 
 (2) No bond may be imposed in respect of a dependent child of an adult applicant for a visitor's visa who is included in that adult applicant's application. For the purposes of this subclause a **dependent child** is a child under 20 years of age who is not married or in a civil union and who is dependent on the adult applicant.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was substituted, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 47(2): substituted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -1037,7 +1118,7 @@ The regulations set out in [Schedule 5](#DLM292792) are revoked.
 
 #### 51 Persons in New Zealand unlawfully as at 1 October 1999
 
-(1) A notice under [section 70(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act, notifying a person that the person is obliged to leave New Zealand or appeal to the Removal Review Authority under [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act within 42 days, must be in [form 12](#DLM292744) in Schedule 2.
+(1) A notice under [section 70(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act, notifying a person that the person is obliged to leave New Zealand or appeal to the Removal Review Authority under [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act within 42 days, must be in [form 12](#DLM292744) of Schedule 2.
 
 (2) An appeal to the Removal Review Authority under [section 70(3)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) must be made on a form approved for the purpose under [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act and obtainable free of charge, which form must be signed by the appellant.
 
@@ -1058,7 +1139,7 @@ The regulations set out in [Schedule 5](#DLM292792) are revoked.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (6) was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “civil union or de facto relationship” for the words “relationship in the nature of marriage (which may include same sex couples)”.
+- Regulation 51(6): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -1066,7 +1147,7 @@ The regulations set out in [Schedule 5](#DLM292792) are revoked.
 
 #### 52 Savings in respect of persons appealing against removal order served before 1 October 1999
 
-Despite the revocation by [regulation 49](#DLM292474) of these regulations of the Immigration Regulations 1991, regulations 25, 26, and 32(4) of those regulations (which relate to appeals to the Removal Review Authority and the refund of fees in the case of a successful appeal) continue to apply for the purposes of any right of appeal that [section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act allows to be exercised under the former [sections 63A and 63B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act.
+Despite the revocation by [regulation 49](#DLM292474) of these regulations of the Immigration Regulations 1991, regulations 25, 26, and 32(4) of those regulations (which relate to appeals to the Removal Review Authority and the refund of fees in the case of a successful appeal) continue to apply for the purposes of any right of appeal that [section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act allows to be exercised under the former [sections 63A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and [63B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act.
 
 <a id="DLM292480"></a>
 
@@ -1079,21 +1160,21 @@ Despite the revocation by [regulation 49](#DLM292474) of these regulations of th
 [r 24](#DLM292416)
 
 - A. *Persons exempt from requirement to obtain temporary visa or residence visa:*
-- 1. Persons who are exempt under the Act or under these regulations from the requirement to hold a permit.
-- 2. Persons who hold a current permanent residence visa (including a resident return visa) issued by the Government of the Commonwealth of Australia.
+- 1 Persons who are exempt under the Act or under these regulations from the requirement to hold a permit.
+- 2 Persons who hold a current permanent residence visa (including a resident return visa) issued by the Government of the Commonwealth of Australia.
 
 <details><summary>Amendment history</summary>
 
-- Part 1 clause A.2 was substituted, as from 12 October 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/286-immigration-amendment-regulations-no-2-2006.md) Immigration Amendment Regulations (No 2) 2006 (SR 2006/286).
+- Schedule 1 clause A.2: substituted, on 12 October 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/286-immigration-amendment-regulations-no-2-2006.md) of the Immigration Amendment Regulations (No 2) 2006 (SR 2006/286).
 
 </details>
 
 - B. *Persons exempt from requirement to obtain temporary visa:*
-- 1. Citizens of the countries specified in subparagraph (i) or subparagraph (ii) below where—
+- 1 Citizens of the countries specified in subparagraph (i) or subparagraph (ii) below where—
   - (a) any such person is seeking a visitor's permit current for no longer than the period specified in the appropriate subparagraph; and
   - (b) the purpose of the visit is not for medical consultation or treatment:
-    - (i) *six months:* British citizens and other British passport holders who produce evidence of the right to reside permanently in the United Kingdom:
-    - (ii) *three months:* Citizens of—
+    - (i) *6 months:* British citizens and other British passport holders who produce evidence of the right to reside permanently in the United Kingdom:
+    - (ii) *3 months:* citizens of—
 
       |  |
       | --- |
@@ -1121,7 +1202,6 @@ Despite the revocation by [regulation 49](#DLM292474) of these regulations of th
       | Israel |
       | Italy |
       | Japan |
-      |  |
       | Korea, Republic of |
       | Kuwait |
       | Latvia |
@@ -1132,7 +1212,6 @@ Despite the revocation by [regulation 49](#DLM292474) of these regulations of th
       | Malta |
       | Mexico |
       | Monaco |
-      |  |
       | Netherlands |
       | Norway |
       | Oman |
@@ -1149,43 +1228,46 @@ Despite the revocation by [regulation 49](#DLM292474) of these regulations of th
       | Spain |
       | Sweden |
       | Switzerland |
-      |  |
-      |  |
       | United Arab Emirates |
       | United States of America (including Nationals of USA) |
       | Uruguay |
-      | Vatican City, State of the |
-      |  |
+      | Vatican City, State of the. |
 
 <details><summary>Amendment history</summary>
 
-- Part 1 clause B.1(b)(ii) was amended, as from 1 March 2000, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/397-immigration-amendment-regulations-no-6-1999.md) Immigration Amendment Regulations (No 6) 1999 (SR 1999/397) by inserting the items “Andorra, Principality of”; “Hungary”; “San Marino, Republic of”; “Slovenia”; “Vatican City, State of the”; and “Zimbabwe”.
-- Part 1 clause B.1(b)(ii) was amended, as from 1 December 2000, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/219-immigration-amendment-regulations-no-2-2000.md) Immigration Amendment Regulations (No 2) 2000 (SR 2000/219) by inserting the item “Mexico”.
-- Part 1 clause B.1(b)(ii) was amended, as from 1 January 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/259-immigration-amendment-regulations-no-3-2000.md) Immigration Amendment Regulations (No 3) 2000 (SR 2000/259) by omitting the items “Czech Republic” and “Thailand”.
-- Part 1 clause B.1(b)(ii) was amended, as from 1 January 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/417-immigration-amendment-regulations-no-2-2002.md) Immigration Amendment Regulations (No 2) 2002 (SR 2002/417) by inserting the item “Czech Republic”.
-- Part 1 clause B.1(b)(ii) was amended, as from 21 February 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/13-immigration-amendment-regulations-2003.md) Immigration Amendment Regulations 2003 (SR 2003/13) by omitting the item “Zimbabwe”.
-- Part 1 clause B.1(b)(ii) was amended, as from 8 December 2003, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348) by omitting the items “Kiribati”, “Nauru” and “Tuvalu”.
-- Part 1 clause B.1(b)(ii) was amended, as from 30 July 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/223-immigration-amendment-regulations-no-2-2004.md) Immigration Amendment Regulations (No 2) 2004 (SR 2004/223) by substituting the item “Israel (other than persons travelling to New Zealand in any official Israeli Government capacity)” for the item “Israel”.
-- Part 1 clause B.1(b)(ii) was amended, as from 1 April 2005, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/63-immigration-amendment-regulations-2005.md) Immigration Amendment Regulations 2005 (SR 2005/63) by inserting the items “Cyprus”, “Estonia”, “Latvia”, “Lithuania”, “Poland”, and “Slovak Republic”..
-- Part 1 Clause B.1(b)(ii) was amended, as from 30 July 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/169-immigration-amendment-regulations-no-2-2007.md) Immigration Amendment Regulations (No 2) 2007 (SR 2007/169) by inserting the items “Bulgaria” and “Romania”.
-- Part 1 Clause B.1(b)(ii)(1) was amended, as from 8 July 2005, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/204-immigration-amendment-regulations-no-3-2005.md) Immigration Amendment Regulations 2005 (SR 2005/204) by substituting the item “Israel” for the item “Israel (other than persons travelling to New Zealand in any official Israeli Government capacity)”.
+- Schedule 1 clause B.1(b)(ii): amended, on 30 July 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/169-immigration-amendment-regulations-no-2-2007.md) of the Immigration Amendment Regulations (No 2) 2007 (SR 2007/169).
+- Schedule 1 clause B.1(b)(ii): amended, on 8 July 2005, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/204-immigration-amendment-regulations-no-3-2005.md) of the Immigration Amendment Regulations (No 3) 2005 (SR 2005/204).
+- Schedule 1 clause B.1(b)(ii): amended, on 1 April 2005, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/63-immigration-amendment-regulations-2005.md) of the Immigration Amendment Regulations 2005 (SR 2005/63).
+- Schedule 1 clause B.1(b)(ii): amended, on 30 July 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/223-immigration-amendment-regulations-no-2-2004.md) of the Immigration Amendment Regulations (No 2) 2004 (SR 2004/223).
+- Schedule 1 clause B.1(b)(ii): amended, on 8 December 2003, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) of the Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
+- Schedule 1 clause B.1(b)(ii): amended, on 21 February 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/13-immigration-amendment-regulations-2003.md) of the Immigration Amendment Regulations 2003 (SR 2003/13).
+- Schedule 1 clause B.1(b)(ii): amended, on 1 January 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/417-immigration-amendment-regulations-no-2-2002.md) of the Immigration Amendment Regulations (No 2) 2002 (SR 2002/417).
+- Schedule 1 clause B.1(b)(ii): amended, on 1 January 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/259-immigration-amendment-regulations-no-3-2000.md) of the Immigration Amendment Regulations (No 3) 2000 (SR 2000/259).
+- Schedule 1 clause B.1(b)(ii): amended, on 1 December 2000, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/219-immigration-amendment-regulations-no-2-2000.md) of the Immigration Amendment Regulations (No 2) 2000 (SR 2000/219).
+- Schedule 1 clause B.1(b)(ii): amended, on 1 March 2000, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/397-immigration-amendment-regulations-no-6-1999.md) of the Immigration Amendment Regulations (No 6) 1999 (SR 1999/397).
 
 </details>
 
-- 2. Residents of Hong Kong travelling on Hong Kong Special Administrative Region or British National (Overseas) passports where—
+- 2 Residents of Hong Kong travelling on Hong Kong Special Administrative Region or British National (Overseas) passports where—
   - (a) any such person is seeking a visitor's permit current for no longer than 3 months; and
   - (b) the purpose of the visit is not for medical consultation or treatment.
-- 3. Persons travelling on a United Nations laissez-passer who are seeking a visitor's permit current for no longer than 3 months, being a laissez-passer issued by the Secretariat of the United Nations pursuant to either—
+- 3 Persons travelling on a United Nations laissez-passer who are seeking a visitor's permit current for no longer than 3 months, being a laissez-passer issued by the Secretariat of the United Nations pursuant to either—
   - (a) the United Nations Convention on the Privileges and Immunities of the United Nations, done at New York on 13 February 1946; or
   - (b) the United Nations Convention on the Privileges and Immunities of the Specialised Agencies of the United Nations, done at New York on 21 November 1947.
-- 4. Permanent residents of Taiwan travelling on Taiwanese passports where—
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause B.3: added, on 1 October 2001, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/222-immigration-amendment-regulations-no-3-2001.md) of the Immigration Amendment Regulations (No 3) 2001 (SR 2001/222).
+
+</details>
+
+- 4 Permanent residents of Taiwan travelling on Taiwanese passports where—
   - (a) any such person is seeking a visitor's permit for no longer than 3 months; and
   - (b) the purpose of the visit is not for medical consultation or treatment.
 
 <details><summary>Amendment history</summary>
 
-- Part 1 clause B 3 was inserted, as from 1 October 2001, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/222-immigration-amendment-regulations-no-3-2001.md) Immigration Amendment Regulations (No 3) 2001 (SR 2001/222).
-- Schedule 1 subpart B clause 4: added, on 30 November 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/363-immigration-amendment-regulations-no-2-2009.md) of the Immigration Amendment Regulations (No 2) 2009 (SR 2009/363).
+- Schedule 1 clause B.4: added, on 30 November 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/363-immigration-amendment-regulations-no-2-2009.md) of the Immigration Amendment Regulations (No 2) 2009 (SR 2009/363).
 
 </details>
 
@@ -1203,6 +1285,12 @@ Citizens of the Commonwealth of Australia.
 
 [r 26(3)(a)](#DLM292418)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: substituted, on 27 July 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
+
+</details>
+
 One or more courses of study or training undertaken by participants of the following working holiday schemes, the total duration of those courses not being more than 6 calendar months:
 
 - (a) Canada:
@@ -1211,19 +1299,11 @@ One or more courses of study or training undertaken by participants of the follo
 - (d) Taiwan:
 - (e) United Kingdom.
 
-<details><summary>Amendment history</summary>
-
-- Schedule 1 Part 3: substituted, on 27 July 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
-
-</details>
-
 <a id="DLM2242502"></a>
 
 ### Part 4 Courses of study or training for holders of temporary permit under working holiday schemes generally
 
 [r 26(3)(a)](#DLM292418)
-
-One or more courses of study or training in New Zealand, the total duration of those courses not being more than 3 calendar months.
 
 <details><summary>Amendment history</summary>
 
@@ -1231,11 +1311,19 @@ One or more courses of study or training in New Zealand, the total duration of t
 
 </details>
 
+One or more courses of study or training in New Zealand, the total duration of those courses not being more than 3 calendar months.
+
 <a id="DLM2242503"></a>
 
 ### Part 5 Courses of study or training for holders of other temporary permits
 
 [r 26(3)(b)](#DLM292418)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: added, on 27 July 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
+
+</details>
 
 <a id="DLM2242504"></a>
 
@@ -1249,12 +1337,6 @@ Any training (other than an apprenticeship or a cadetship) provided by an employ
 
 One single course of study or training of not more than 3 calendar months' duration.
 
-<details><summary>Amendment history</summary>
-
-- Schedule 1 Part 5: added, on 27 July 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
-
-</details>
-
 <a id="DLM292705"></a>
 
 ## Schedule 2 Forms
@@ -1267,11 +1349,11 @@ One single course of study or training of not more than 3 calendar months' durat
 
 [Section 64(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Immigration Act 1987
 
-(This certificate is to be completed in duplicate. The original may be retained by the officer or employee of the department of State or other body specified in the first column of the [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 for the purposes of recording the fact that any information given was in response to this certificate. The duplicate copy is retained by the immigration officer.)
+\[*This certificate is to be completed in duplicate. The original may be retained by the officer or employee of the department of State or other body specified in the first column of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 for the purposes of recording the fact that any information given was in response to this certificate. The duplicate copy is retained by the immigration officer.*\]
 
-TO: \[*name of department or other body*\]
+**To** \[*name of department or other body*\]
 
-I, \[*name*\], an immigration officer, holding warrant of designation  \_\_\_\_ , issued by the chief executive of the Department of Labour, certify that I have good cause to suspect that \[*name*\], also known as \[*name*\], is in New Zealand unlawfully.
+I, \[*name*\], an immigration officer, holding warrant of designation No  \_\_\_\_ , issued by the chief executive of the Department of Labour, certify that I have good cause to suspect that \[*name*\], also known as  \_\_\_\_ , is in New Zealand unlawfully.
 
 In terms of [section 64(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, I call on you to produce for my inspection and allow me to copy any record or other information held by and reasonably available to your organisation that tends to establish the present whereabouts of the person named above or that person's whereabouts at any time in the past.
 
@@ -1287,11 +1369,11 @@ Signature of immigration officer:<br>Date:
 
 [Section 64(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Immigration Act 1987
 
-(This certificate is to be completed in duplicate. The original may be retained by the officer or employee of the department of State or other body specified in the first column of the [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 for the purposes of recording the fact that any information given was in response to this certificate. The duplicate copy is retained by the immigration officer.)
+\[*This certificate is to be completed in duplicate. The original may be retained by the officer or employee of the department of State or other body specified in the first column of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 for the purposes of recording the fact that any information given was in response to this certificate. The duplicate copy is retained by the immigration officer.*\]
 
-TO: \[*name of department or other body*\]
+**To** \[*name of department or other body*\]
 
-I, \[*name*\], an immigration officer, holding warrant of designation  \_\_\_\_ , issued by the chief executive of the Department of Labour, certify that I have good cause to suspect that the premises at \[*address*\] are being occupied or have been occupied (whether for residential purposes or otherwise) by a person who is in New Zealand unlawfully.
+I, \[*name*\], an immigration officer, holding warrant of designation No  \_\_\_\_ , issued by the chief executive of the Department of Labour, certify that I have good cause to suspect that the premises at \[*address*\] are being occupied or have been occupied (whether for residential purposes or otherwise) by a person who is in New Zealand unlawfully.
 
 In terms of [section 64(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, I call on you to produce for my inspection and allow me to copy any record or other information held by and reasonably available to your organisation that tends to establish the name of the present occupier or any of the present occupiers of the premises, or the name of the occupier or any of the occupiers of the premises at any time in the past.
 
@@ -1307,19 +1389,19 @@ Signature of immigration officer:<br>Date:
 
 [Section 66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Immigration Act 1987
 
-TO: \[*name or organization*\]
+**To** \[*name or organisation*\]
 
-Of: \[*address*\]
+of \[*address*\]
 
 I have good cause to suspect that you are in possession of a passport or certificate of identity relating to \[*name*\], who I have good cause to suspect is in New Zealand unlawfully and is liable to be removed from New Zealand under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987.
 
-If you are in possession of the above document, then pursuant to section 66(1) of the Immigration Act 1987 I require you to surrender it to me by either delivering it personally or posting it to the following address within 7 days \[*Office, Street and number or PO Box, Town*\].
+If you are in possession of the above document, then pursuant to section 66(1) of the Immigration Act 1987 I require you to surrender it to me by either delivering it personally or posting it to the following address within 7 days: \[*office, street and number or PO Box, town*\].
 
 If you are the holder of the above document and you do not surrender that document to me in accordance with this request you are liable to prosecution and fine under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
 
 Surrendering the document in accordance with this request does not expose you to any legal liability because, under [section 66(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, no action may be brought in any court in respect of your surrender of the above document despite anything in any other Act or rule of law.
 
-Signed:<br>Immigration officer<br>Name:<br>Date:
+Signed:<br>(Immigration officer)<br>Name:<br>Date:
 
 <a id="DLM292712"></a>
 
@@ -1329,56 +1411,58 @@ Signed:<br>Immigration officer<br>Name:<br>Date:
 
 [Section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Immigration Act 1987
 
-TO: \[*full name*\]
+**To** \[*full name*\]
 
-\*AND TO: the following  \_\_\_\_  dependent children under 17 years of age:
+\***and to** the following dependent children under 17 years of age:
 
 |  |  |
 | --- | --- |
-| (1) | (4) |
-| (2) | (5) |
-| (3) | (6) |
+| (1)  \_\_\_\_ | (4)  \_\_\_\_ |
+| (2)  \_\_\_\_ | (5)  \_\_\_\_ |
+| (3)  \_\_\_\_ | (6) \_\_\_\_ |
 
-\[*\*delete if not applicable*\]
+\[*\*Delete if not applicable*.\]
 
-Acting pursuant to [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, I \[*full name*\], an immigration officer, designated by the chief executive of the Department of Labour for the purpose of making removal orders, am satisfied that YOU (and the named dependent child/children\*) ARE IN NEW ZEALAND UNLAWFULLY on the grounds that—
+Acting pursuant to [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, I, \[*full name*\], an immigration officer, designated by the chief executive of the Department of Labour for the purpose of making removal orders, am satisfied that **you** (and the named dependent child/children\*) **are in New Zealand unlawfully** on the grounds that—
 
-- (a) You are not a New Zealand citizen; and
-- (b) You do not hold a permit to be in New Zealand; and
-- (c) You are not exempt under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) from the requirement to hold a permit;—
+- (a) you are not a New Zealand citizen; and
+- (b) you do not hold a permit to be in New Zealand; and
+- (c) you are not exempt under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) from the requirement to hold a permit;—
 
-AND THAT YOU ARE LIABLE TO BE REMOVED FROM NEW ZEALAND under Part 2 of the Immigration Act 1987 on the grounds that—
+**and that you are liable to be removed from New Zealand** under Part 2 of the Immigration Act 1987 on the grounds that—
 
-- (\*(a) You have been in New Zealand unlawfully for a period of longer than 42 consecutive days and you do not have an appeal pending before the Removal Review Authority or a court; or
-- (\*(b) You have been in New Zealand unlawfully for a period of longer than 42 consecutive days since the day on which you received notification under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 of confirmation of a decision to decline to grant you a permit and you do not have an appeal pending before the Removal Review Authority or a court; or
-- (\*(c) ou have had an appeal to the Removal Review Authority or the Courts declined and you are still in New Zealand 7 days after that decision was notified to you; or
-- (\*(d) You are in New Zealand unlawfully by reason of the expiry of a limited purpose permit; or
-- (\*(e) You are in New Zealand while a previously executed removal order is still in force in respect of you; or
-- (\*(f) You are in New Zealand unlawfully by reason of the expiry of a temporary permit granted for purposes associated with the [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) ([section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987); or
-- (\*(g) You are a person in respect of whom a security risk certificate has been confirmed ([section 114K(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987).
+- (\*(a) you have been in New Zealand unlawfully for a period of longer than 42 consecutive days and you do not have an appeal pending before the Removal Review Authority or a court; or
+- (\*(b) you have been in New Zealand unlawfully for a period of longer than 42 consecutive days since the day on which you received notification under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 of confirmation of a decision to decline to grant you a permit and you do not have an appeal pending before the Removal Review Authority or a court; or
+- (\*(c) you have had an appeal to the Removal Review Authority or the courts declined and you are still in New Zealand 7 days after that decision was notified to you; or
+- (\*(d) you are in New Zealand unlawfully by reason of the expiry of a limited purpose permit; or
+- (\*(e) you are in New Zealand while a previously executed removal order is still in force in respect of you; or
+- (\*(f) you are in New Zealand unlawfully by reason of the expiry of a temporary permit granted for purposes associated with the [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) ([section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987); or
+- (\*(g) you are a person in respect of whom a security risk certificate has been confirmed ([section 114K(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987).
 
-\[\**delete those not applicable*\]
+\[\**Delete those not applicable*.\]
 
-SINCE YOU (AND THE NAMED DEPENDENT CHILD/CHILDREN\*) HAVE NOT RESPONDED VOLUNTARILY TO THE OBLIGATION TO LEAVE NEW ZEALAND CONTAINED IN [SECTION 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) OF THE IMMIGRATION ACT 1987, YOUR REMOVAL WILL NOW BE EFFECTED BY THE STATE.
+**Since you (and the named dependent child/children\*) have not responded voluntarily to the obligation to leave New Zealand contained in [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, your removal will now be effected by the State.**
 
-THIS REMOVAL ORDER AUTHORISES ANY MEMBER OF THE POLICE TO TAKE YOU (AND THE NAMED DEPENDENT CHILD/CHILDREN\*) INTO CUSTODY AND PLACE YOU (AND HIM/HER/THEM) ON BOARD ANY CRAFT THAT IS LEAVING NEW ZEALAND, FOR THE PURPOSE OF EFFECTING YOUR (AND HIS/HER/THEIR) REMOVAL FROM NEW ZEALAND IN ACCORDANCE WITH [SECTION 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) OF THE IMMIGRATION ACT 1987.
+**This removal order authorises any constable to take you (and the named dependent child/children\*) into custody and place you (and him/her/them\*) on board any craft that is leaving New Zealand, for the purpose of effecting your (and his/her/their) removal from New Zealand in accordance with [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987.**
 
-THIS REMOVAL ORDER REMAINS IN FORCE FOR 5 YEARS (UNLESS YOU ARE UNDER 17 YEARS OF AGE, IN WHICH CASE IT REMAINS IN FORCE UNTIL YOU ARE REMOVED FROM NEW ZEALAND).
+**This removal order remains in force for 5 years (unless you are under 17 years of age, in which case it remains in force until you are removed from New Zealand).**
 
-Dated this \[*day, month, year*\].
+Dated: \[*day, month, year*\].
 
-Signed:<br>Immigration officer designated by the chief executive of the Department of Labour for the purpose of making removal orders
+Signed:<br>(Immigration officer designated by the chief executive of the Department of Labour for the purpose of making removal orders)
 
-NOTE: You have the right to contact a solicitor or counsel or other adviser (or, if you are under 17 years of age and not married or in a civil union, a responsible adult)
+**Note:** You have the right to contact a solicitor or counsel or other adviser (or, if you are under 17 years of age and not married or in a civil union, a responsible adult).
+
+\_\_\_\_
 
 This removal order served on \[*name*\] by personal service on \[*date*\] at \[*place*\].
 
-Signed:<br>Immigration officer
+Signed:<br>(Immigration officer)
 
 <details><summary>Amendment history</summary>
 
-- Form 4 was amended, as from 26 April 2005, by section [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the word “unmarried” where it first appeared.
-- Form 4 was amended, as from 26 April 2005, by section [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “(or, if you are under 17 years of age and not married or in a civil union, a responsible adult)” for the words “(or, if you are under 17 years of age and unmarried, a responsible adult)”.
+- Schedule 2 form 4: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 form 4: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -1390,11 +1474,11 @@ Signed:<br>Immigration officer
 
 [Section 58(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Immigration Act 1987
 
-TO: \[*name of person named in removal order who is now overseas*\] of \[*overseas address*\].
+**To** \[*name of person named in removal order who is now overseas*\] of \[*overseas address*\].
 
 You are notified, pursuant to [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, that the removal order served personally on you on \[*date*\] is cancelled with effect on and from the date of this notice.
 
-Signed:<br>Immigration officer designated by the chief executive of the Department of Labour for the purpose of making removal orders<br>Date:
+Signed:<br>(Immigration officer designated by the chief executive of the Department of Labour for the purpose of making removal orders)<br>Date:
 
 <a id="DLM292719"></a>
 
@@ -1404,32 +1488,34 @@ Signed:<br>Immigration officer designated by the chief executive of the Departme
 
 [Section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Immigration Act 1987
 
-To every member of the Police (*or* To \[*full name*\], member of the Police), and to \[*the person in charge of any specified premises or the Manager of any specified prison*\] \[*name*\] (in this warrant called the subject), of \[*address and occupation, if known*\] was arrested under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 and brought before me pursuant to [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act.
+**To** every constable (*or* **To** \[*full name*\], constable), and to \[*the person in charge of any specified premises or the Manager of any specified prison*\] \[*name*\] (in this warrant called the subject), of \[*address and occupation, if known*\] was arrested under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 and brought before me pursuant to [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act.
 
-I HEREBY ORDER that the subject be detained for a period of  \_\_\_\_ days, unless earlier ordered to be released by any court, or unless earlier required to be delivered up by any member of the Police for the purpose of executing a removal order or for the purpose of any court appearance, and I DIRECT YOU, the said member(s) of the Police, to deliver the subject to \[*specified premises or prison*\], and you, the said \[*person in charge or Manager*\] to receive the subject into your custody and detain the subject until so ordered to be released or required to be delivered up.
+**I hereby order** that the subject be detained for a period of  \_\_\_\_ days, unless earlier ordered to be released by any court, or unless earlier required to be delivered up by any constable for the purpose of executing a removal order or for the purpose of any court appearance, and **I direct you**, the said constable(s), to deliver the subject to \[*specified premises or prison*\], and you, the said \[*person in charge or Manager*\], to receive the subject into your custody and detain the subject until so ordered to be released or required to be delivered up.
 
 Dated at \[*place, day, month, year*\].
 
-District Court Judge
+Signature:<br>(District Court Judge)
+
+\_\_\_\_
 
 Subject brought before me on—
 
 \[*date*\] and warrant extended for a further  \_\_\_\_  days until  \_\_\_\_ .
 
-Signature:<br>District Court Judge
+Signature:<br>(District Court Judge)
 
 \[*date*\] and warrant extended for a further  \_\_\_\_  days until  \_\_\_\_ .
 
-Signature:<br>District Court Judge
+Signature:<br>(District Court Judge)
 
 \[*date*\] and warrant extended for a further  \_\_\_\_  days until  \_\_\_\_ .
 
-Signature:<br>District Court Judge
+Signature:<br>(District Court Judge)
 
 <details><summary>Amendment history</summary>
 
-- Form 6 was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting “*prison*” for “*penal institution*” in both places where they appear. *See* [clause 2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Form 6 was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting “*Manager*” for “*Superintendent*” in both places where it appears. *See* [clause 2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Schedule 2 form 6: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 form 6: amended, on 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -1441,18 +1527,18 @@ Signature:<br>District Court Judge
 
 [Section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Immigration Act 1987
 
-To every member of the Police (*or* To \[*full name*\] member of the Police), and to the Manager of \[*specified prison*\] \[*name*\] (in this warrant called the subject), of \[*address and occupation, if known*\] was arrested under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 and brought before me pursuant to [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act.
+**To** every constable (*or* **To** \[*full name*\], constable), and to the Manager of \[*specified prison*\] \[*name*\] (in this warrant called the subject), of \[*address and occupation, if known*\] was arrested under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 and brought before me pursuant to [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act.
 
-I HEREBY ORDER that the subject be detained until ordered to be released by any court, or until required to be delivered up by any member of the Police in accordance with [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 for deportation, and I DIRECT YOU, the said member(s) of the Police, to deliver the subject to \[*specified prison*\] and you, the said Superintendent, to receive the subject into your custody and detain the subject until so ordered to be released or required to be delivered up.
+**I hereby order** that the subject be detained until ordered to be released by any court, or until required to be delivered up by any constable in accordance with [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 for deportation, and **I direct you**, the said constable(s), to deliver the subject to \[*specified prison*\] and you, the said Manager, to receive the subject into your custody and detain the subject until so ordered to be released or required to be delivered up.
 
 Dated at \[*place, day, month, year*\].
 
-District Court Judge
+Signature:<br>(District Court Judge)
 
 <details><summary>Amendment history</summary>
 
-- Form 7 was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “*prison*” for the words “*penal institution*” in both places where they appear.
-- Form 7 was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent” in both places where it appears. *See* [clause 2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Schedule 2 form 7: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 form 7: amended, on 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -1464,25 +1550,27 @@ District Court Judge
 
 [Section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Immigration Act 1987
 
-To every member of the Police (*or* To \[*full name*\] member of the Police), and to the Manager of \[*specified prison*\] \[*name*\] (in this warrant called the subject), of \[*address and occupation, if known*\] was arrested under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 and brought before me pursuant to [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act.
+**To** every constable (*or* **To** \[*full name*\], constable), and to the Manager of \[*specified prison*\] \[*name*\] (in this warrant called the subject), of \[*address and occupation, if known*\] was arrested under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 and brought before me pursuant to [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act.
 
-I HEREBY ORDER that the subject be detained until ordered to be released by the Deportation Review Tribunal or by any court, or until required to be delivered up by any member of the Police in accordance with [section 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 for deportation or for the purpose of any court appearance, and I DIRECT YOU, the said member(s) of the Police, to deliver the subject to \[*specified prison*\] and you, the said Superintendent, to receive the subject into your custody and detain the subject until so ordered to be released or required to be delivered up.
+**I hereby order** that the subject be detained until ordered to be released by the Deportation Review Tribunal or by any court, or until required to be delivered up by any constable in accordance with [section 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 for deportation or for the purpose of any court appearance, and **I direct you**, the said constable(s), to deliver the subject to \[*specified prison*\] and you, the said Manager, to receive the subject into your custody and detain the subject until so ordered to be released or required to be delivered up.
 
 If within 28 days the subject has not been deported from New Zealand, the subject must be brought before a District Court Judge to consider whether this warrant should be extended by periods of up to 7 days.
 
 Dated at \[*place, day, month, year*\].
 
-District Court Judge
+Signature:<br>(District Court Judge)
+
+\_\_\_\_
 
 Subject brought before me on—
 
 \[*date*\] and ordered to be further detained until  \_\_\_\_ .
 
-Signature:<br>District Court Judge
+Signature:<br>(District Court Judge)
 
 \[*date*\] and ordered to be further detained until  \_\_\_\_ .
 
-Signature:<br>District Court Judge
+Signature:<br>(District Court Judge)
 
 \[*date*\] and ordered to be further detained until  \_\_\_\_ .
 
@@ -1490,8 +1578,8 @@ Signature:<br>District Court Judge
 
 <details><summary>Amendment history</summary>
 
-- Form 8 was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “*prison*” for the words “*penal institution*” in both places where they appear. *See* [clause 2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Form 8 was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent” in both places where it appears. *See* [clause 2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Schedule 2 form 8: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 form 8: amended, on 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -1503,17 +1591,16 @@ Signature:<br>District Court Judge
 
 [Section 114O(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Immigration Act 1987
 
-To every member of the Police (*or* To \[*full name*\] member of the Police), and to the Manager of \[*specified prison*\] \[*name*\] (in this warrant called the subject), a citizen of \[*Country, if known*\], was detained pursuant to [section 114G(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, and is to be detained for more than 48 hours.
+**To** every constable (*or* **To** \[*full name*\], constable), and to the Manager of \[*specified prison*\] \[*name*\] (in this warrant called the subject), a citizen of \[*country, if known*\], was detained pursuant to [section 114G(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, and is to be detained for more than 48 hours.
 
-I DIRECT YOU, the said member(s) of the Police, to deliver the subject to \[*specified prison*\] and you, the said \[*Manager*\] to receive the subject into your custody and detain the subject until required by a member of the Police to deliver up the person in accordance with the provisions of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) relating to the execution of a removal order or a deportation order, or unless earlier notified in writing by an immigration officer or member of the Police that the subject should be released in accordance with [section 114O(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987.
+**I direct you**, the said constable(s), to deliver the subject to \[*specified prison*\] and you, the said \[*Manager*\] to receive the subject into your custody and detain the subject until required by a constable to deliver up the person in accordance with the provisions of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) relating to the execution of a removal order or a deportation order, or unless earlier notified in writing by an immigration officer or constable that the subject should be released in accordance with [section 114O(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987.
 
-Signature:<br>District Court Judge<br>Date:<br>District Court at \[*place*\]
+Signature:<br>(District Court Judge)<br>Date:<br>District Court at \[*place*\]
 
 <details><summary>Amendment history</summary>
 
-- Form 9 was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “*prison*” for the words “*penal institution*” in both places where they appear. *See* [clause 2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Form 9 was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent”. *See* [clause 2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
-- Form 9 was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “*Manager*” for the word “*Superintendent*”. *See* [clause 2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Schedule 2 form 9: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 form 9: amended, on 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -1525,28 +1612,30 @@ Signature:<br>District Court Judge<br>Date:<br>District Court at \[*place*\]
 
 [Sections 128(7) and (13B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and [128A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Immigration Act 1987
 
-To every member of the Police (*or* To \[*full name*\], member of the Police), and to \[*the person in charge of any specified approved premises or the Manager if any specified prison*\] \[*name*\] (in this warrant called the subject), a citizen of \[*Country, if known*\], was detained pursuant to [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, and is to be detained for more than 48 hours.
+**To** every constable (*or* **To** \[*full name*\], constable), and to \[*the person in charge of any specified approved premises or the Manager of any specified prison*\] \[*name*\] (in this warrant called the subject), a citizen of \[*country, if known*\], was detained pursuant to [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, and is to be detained for more than 48 hours.
 
-I DIRECT YOU, the said member(s) of the Police, to deliver the subject to \[*specified premises or prison*\] and you, the said \[*person in charge or Manager*\], to receive the subject into your custody and detain the subject for an initial period of 28 days (subject to any extension under [section 128(13B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act and to any recalculation required by [section 128A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act) unless sooner required by a member of the Police to deliver up the subject in accordance with [section 128(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 to be placed on a craft that is leaving New Zealand, or unless the subject is ordered by a District Court Judge to be sooner released pursuant to [section 128A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, or until notified in writing by an immigration officer that the subject may be released in accordance with [section 128(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act.
+**I direct you**, the said constable(s), to deliver the subject to \[*specified premises or prison*\], and you, the said \[*person in charge or Manager*\], to receive the subject into your custody and detain the subject for an initial period of 28 days (subject to any extension under [section 128(13B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act and to any recalculation required by [section 128A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act) unless sooner required by a constable to deliver up the subject in accordance with section 128(11) of the Immigration Act 1987 to be placed on a craft that is leaving New Zealand, or unless the subject is ordered by a District Court Judge to be sooner released pursuant to section 128A(4) of that Act, or until notified in writing by an immigration officer that the subject may be released in accordance with section 128(14) of that Act.
 
-Signature:<br>Registrar (*or* Deputy Registrar)<br>Date:<br>District Court \[*place*\]
+Signature:<br>(Registrar (*or* Deputy Registrar))<br>Date:<br>District Court \[*place*\]
 
-EXTENSION OF WARRANT pursuant to [section 128(13B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or [section 128A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 where appropriate, by reason of extension to warrant being sought to allow removal from New Zealand or by reason of duration of review proceedings:
+\_\_\_\_
+
+**Extension of warrant** pursuant to [section 128(13B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or [section 128A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 where appropriate, by reason of extension to warrant being sought to allow removal from New Zealand or by reason of duration of review proceedings:
 
 Subject brought before me on—
 
 \[*date*\] and warrant extended for a further  \_\_\_\_  days until  \_\_\_\_ .
 
-Signature:<br>District Court Judge
+Signature:<br>(District Court Judge)
 
 \[*date*\] and warrant extended for a further  \_\_\_\_  days until  \_\_\_\_ .
 
-Signature:<br>District Court Judge
+Signature:<br>(District Court Judge)
 
 <details><summary>Amendment history</summary>
 
-- Form 10 was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “*prison*” for the words “*penal institution*”. *See* [clause 2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Form 10 was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “*Manager*” for the word “*Superintendent*” in both places where it appears. *See* [clause 2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Schedule 2 form 10: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 form 10: amended, on 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -1558,32 +1647,34 @@ Signature:<br>District Court Judge
 
 [Section 128B(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Immigration Act 1987
 
-To every member of the Police (*or* To \[*full name*\], member of the Police), and to \[*the person in charge of any specified approved premises or the Manager if any specified prison*\] \[*name*\] in this warrant called the subject), a citizen of \[*Country, if known*\], was detained pursuant to [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of Immigration Act 1987, and is to be detained for more than 48 hours.
+**To** every constable (*or* **To** \[*full name*\], constable), and to \[*the person in charge of any specified approved premises or the Manager of any specified prison*\] \[*name*\] (in this warrant called the subject), a citizen of \[*country, if known*\], was detained pursuant to [section 128B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, and is to be detained for more than 48 hours.
 
-I DIRECT YOU, the said member(s) of the Police, to deliver the subject to \[*specified premises or prison*\], and you, the said \[*person in charge or Manager*\], to receive the subject into your custody and detain the subject for an initial period of 28 days (subject to any extension under [section 128B(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act) or until notified in writing by an immigration officer that the subject may be released in accordance with [section 128B(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, or until the expiry of 48 hours after [section 128B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act ceases to apply to the subject pursuant to paragraph (b) or paragraph (c) of subsection (5) of that section.
+**I direct you**, the said constable(s), to deliver the subject to \[*specified premises or prison*\], and you, the said \[*person in charge or Manager*\], to receive the subject into your custody and detain the subject for an initial period of 28 days (subject to any extension under [section 128B(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act) or until notified in writing by an immigration officer that the subject may be released in accordance with section 128B(5)(a) of the Immigration Act 1987, or until the expiry of 48 hours after section 128B of that Act ceases to apply to the subject pursuant to paragraph (b) or paragraph (c) of subsection (5) of that section.
 
 Dated at \[*place, day, month, year*\].
 
-District Court Judge
+Signature:<br>(District Court Judge)
+
+\_\_\_\_
 
 Subject brought before me on—
 
 \[*date*\] and warrant extended for a further  \_\_\_\_  days until  \_\_\_\_ .
 
-Signature:<br>District Court Judge
+Signature:<br>(District Court Judge)
 
 \[*date*\] and warrant extended for a further  \_\_\_\_  days until  \_\_\_\_ .
 
-Signature:<br>District Court Judge
+Signature:<br>(District Court Judge)
 
 \[*date*\] and warrant extended for a further  \_\_\_\_  days until  \_\_\_\_ .
 
-Signature:<br>District Court Judge
+Signature:<br>(District Court Judge)
 
 <details><summary>Amendment history</summary>
 
-- Form 11 was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “*prison*” for the words “*penal institution*” in both places where they appear. *See* [clause 2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
-- Form 11 was amended, as from 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “*Manager*” for the word “*Superintendent*” in both places where it appears. *See* [clause 2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) Corrections Act Commencement Order 2005 (SR 2005/52).
+- Schedule 2 form 11: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 form 11: amended, on 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -1595,43 +1686,45 @@ Signature:<br>District Court Judge
 
 [Section 70(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Immigration Act 1987
 
-TO: \[*full name*\]
+**To** \[*full name*\]
 
-\*AND TO: the following  \_\_\_\_  dependent children under 17 years of age:
+\***and to** the following dependent children under 17 years of age:
 
 |  |  |
 | --- | --- |
-| (1) | (4) |
-| (2) | (5) |
-| (3) | (6) |
+| (1)  \_\_\_\_ | (4)  \_\_\_\_ |
+| (2)  \_\_\_\_ | (5)  \_\_\_\_ |
+| (3)  \_\_\_\_ | (6) \_\_\_\_ |
 
-\[*\*delete if not applicable*\]
+\[*\*Delete if not applicable*.\]
 
-Acting pursuant to [section 70(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, I, \[*full name*\], an immigration officer, am satisfied that YOU (and the named dependent child/children) WERE IN NEW ZEALAND UNLAWFULLY IMMEDIATELY BEFORE 1 OCTOBER 1999, THAT NO REMOVAL ORDER WAS IN FORCE IN RESPECT OF YOU (or the named dependent child/children) AT THAT TIME AND THAT YOU ARE STILL IN NEW ZEALAND UNLAWFULLY on the grounds that—
+Acting pursuant to [section 70(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, I, \[*full name*\], an immigration officer, am satisfied that **you** (and the named dependent child/children) **were in New Zealand unlawfully immediately before 1 October 1999, that no removal order was in force in respect of you** (or the named dependent child/children) **at that time and that you are still in New Zealand unlawfully** on the grounds that—
 
 - (a) you are not a New Zealand citizen; and
 - (b) you do not hold a permit to be in New Zealand; and
 - (c) you are not exempt under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) from the requirement to hold a permit.
 
-I THEREFORE GIVE YOU NOTICE THAT YOU ARE OBLIGED TO LEAVE NEW ZEALAND WITHIN 42 DAYS AFTER THE DATE OF SERVICE OF THIS NOTICE, OR INSTEAD TO APPEAL TO THE REMOVAL REVIEW AUTHORITY UNDER [SECTION 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) OF THE IMMIGRATION ACT 1987 (which relates to exceptional circumstances of a humanitarian nature). IF YOU WISH TO APPEAL YOU MUST DO SO WITHIN 42 DAYS AFTER THE SERVICE OF THIS NOTICE ON YOU.
+**I therefore give you notice that you are obliged to leave New Zealand within 42 days after the date of service of this notice, or instead to appeal to the Removal Review Authority under [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987** (which relates to exceptional circumstances of a humanitarian nature). **If you wish to appeal you must do so within 42 days after the service of this notice on you**.
 
-IF YOU DO NOT EITHER LEAVE NEW ZEALAND OR APPEAL WITHIN 42 DAYS AFTER SERVICE OF THIS NOTICE ON YOU, OR IF YOUR APPEAL IS UNSUCCESSFUL, WITHIN 7 DAYS OF THAT APPEAL DECISION BEING NOTIFIED TO YOU, AN IMMIGRATION OFFICER MAY, AFTER THAT TIME, MAKE AND SERVE A REMOVAL ORDER ON YOU UNDER [SECTION 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) OF THE IMMIGRATION ACT 1987. That removal order will authorise any member of the Police to take you (and the named dependent child/children) into custody and place you (and him/her/them) on board any craft for the purpose of effecting your (and his/her/their) removal from New Zealand in accordance with [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987.
+**If you do not either leave New Zealand or appeal within 42 days after service of this notice on you, or if your appeal is unsuccessful, within 7 days of that appeal decision being notified to you, an immigration officer may, after that time, make and serve a removal order on you under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987.** That removal order will authorise any constable to take you (and the named dependent child/children) into custody and place you (and him/her/them) on board any craft for the purpose of effecting your (and his/her/their) removal from New Zealand in accordance with [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987.
 
-AS AN ADDITIONAL CONSEQUENCE OF A REMOVAL ORDER BEING MADE AND SERVED ON YOU, AND YOU BEING REMOVED FROM NEW ZEALAND, IF YOU ARE 17 YEARS OF AGE OR MORE YOU WILL NOT BE ALLOWED TO COME BACK TO NEW ZEALAND FOR A PERIOD OF 5 YEARS. If you leave voluntarily you will be able to apply to come back at any time.
+**As an additional consequence of a removal order being made and served on you, and you being removed from New Zealand, if you are 17 years of age or more you will not be allowed to come back to New Zealand for a period of 5 years.** If you leave voluntarily you will be able to apply to come back at any time.
 
 If your appeal to the Removal Review Authority is unsuccessful, unless you further appeal, you will have 7 days after the date on which you receive notification of the Removal Review Authority's decision in which to leave New Zealand voluntarily before an immigration officer may make and serve a removal order and you may be removed from New Zealand.
 
-Dated:
-
-Signed:<br>Immigration officer
-
-This notice (or copy) served on \[*name*\] by personal service on \[*date*\] at \[*place*\].
-
-Signed:<br>Immigration officer
+Dated:<br>Signed:<br>(Immigration officer)
 
 \_\_\_\_
 
-ADVICE FOR PERSON NAMED IN NOTICE OF UNLAWFUL STATUS IN NEW ZEALAND
+This notice (or copy) served on \[*name*\] by personal service on \[*date*\] at \[*place*\].
+
+Signed:<br>(Immigration officer)
+
+|  |
+| --- |
+| \_\_\_\_ |
+
+**Advice for person named in notice of unlawful status in New Zealand**
 
 You may, within 42 days after the service of this notice on you, appeal to the Removal Review Authority if you think there are exceptional circumstances of a humanitarian nature that mean you should be allowed to remain in New Zealand. An appeal form is available free of charge from any branch office of the New Zealand Immigration Service.
 
@@ -1639,7 +1732,8 @@ You have the right to ask a lawyer or other adviser (or, in the case of children
 
 <details><summary>Amendment history</summary>
 
-- Form 12 was amended, as from 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by omitting the word “unmarried”.
+- Schedule 2 form 12: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 form 12 : amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -1672,6 +1766,7 @@ You have the right to ask a lawyer or other adviser (or, in the case of children
 |  | (h) | Pacific access category | 650 | 650 | – |
 |  | (i) | refugee family support category | 490 | 490 | 690 |
 |  | (j) | residence from work category | 700 | – | – |
+|  | (ja) | parent retirement category | 2,600 | 2,600 | 2,600 |
 |  | (k) | any other category | 700 | 700 | 1,200 |
 | 2 | Expression of interest, under the skilled migrant category, in invitation to apply for residence— |  |  |  |  |
 |  | (a) | written paper notification | 500 | 500 | 500 |
@@ -1702,6 +1797,7 @@ You have the right to ask a lawyer or other adviser (or, in the case of children
 |  |  | - (ii) client of approved destination status travel agents (China only) | – | – | 40 |
 |  |  | - (iii) Bangkok (citizens of Thailand) only | – | – | 60 |
 |  |  | - (iv) other | 60 | 60 | 60 |
+|  | (j) | temporary retirement category | 2,600 | 2,600 | 2,600 |
 | 8 | Application for limited purpose permit or visa— |  |  |  |  |
 |  | (a) | visa for study purposes | 200 | 150 | 200 |
 |  | (b) | further permit for study purposes | 200 | – | – |
@@ -1739,12 +1835,14 @@ You have the right to ask a lawyer or other adviser (or, in the case of children
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 1 clause 1(b): substituted, on 27 July 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
-- Schedule 3 Part 1 clause 1(c): substituted, on 27 July 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
-- Schedule 3 Part 1 clause 1(d): substituted, on 27 July 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
-- Schedule 3 Part 1 clause 3: substituted, on 27 July 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
-- Schedule 3 Part 1 clause 6: inserted, on 1 October 2008, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
-- Schedule 3 Part 1 clause 10: inserted, on 1 October 2008, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
+- Schedule 3 item 1(b): substituted, on 27 July 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
+- Schedule 3 item 1(c): substituted, on 27 July 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
+- Schedule 3 item 1(d): substituted, on 27 July 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
+- Schedule 3 item 1(ja): inserted, on 25 March 2010, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) of the Immigration Amendment Regulations 2010 (SR 2010/30).
+- Schedule 3 item 3: substituted, on 27 July 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
+- Schedule 3 item 6: brought into force, on 1 October 2008, by [regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
+- Schedule 3 item 7(j): added, on 25 March 2010, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) of the Immigration Amendment Regulations 2010 (SR 2010/30).
+- Schedule 3 item 10: brought into force, on 1 October 2008, by [regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 
 </details>
 
@@ -1767,14 +1865,14 @@ You have the right to ask a lawyer or other adviser (or, in the case of children
 | Skilled migrant category or general skills category | 300 | 150 |
 | Residence from work category | 300 | 150 |
 | Family category (excluding Samoan citizens and refugee-associated persons specified in [regulation 45A](#DLM292465)) | 300 | 150 |
+| Parent retirement category | 300 | 150 |
 | Pacific access category | 150 | 150 |
 | Special residence policy for Zimbabwean citizens | 300 | 150 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 2 Investor 1 category: inserted, on 27 July 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
-- Schedule 3 Part 2 Investor 2 category: inserted, on 27 July 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
-- Schedule 3 Part 2 Entrepreneur Plus category: inserted, on 27 July 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
+- Schedule 3 Part 2: amended, on 25 March 2010, by [regulation 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) of the Immigration Amendment Regulations 2010 (SR 2010/30).
+- Schedule 3 Part 2: amended, on 27 July 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) of the Immigration Amendment Regulations 2009 (SR 2009/179).
 
 </details>
 
@@ -1782,15 +1880,18 @@ You have the right to ask a lawyer or other adviser (or, in the case of children
 
 ## Schedule 4 Bonds
 
-Reg [47(1)](#DLM292470)
+[r 47(1)](#DLM292470)
 
-| **Region Within Which is Located Country of Citizenship of Visa Applicant** | **Bond**<br>**$** |
+| **Region within which is located country of citizenship of visa applicant** | **Bond**<br>**($)** |
 | --- | --- |
 | Pacific\* | 2,000 |
 | Asia (excluding India and Pakistan, but including Japan, Indonesia, the Philippines, and Papua New Guinea) | 3,000 |
 | The Americas, the Caribbean, and Iceland | 4,000 |
 | Western Europe, Eastern Europe, Middle East, India, Pakistan, Africa | 5,000 |
-| \* The Pacific area includes American Samoa, Australia, Fiji, French Polynesia, Guam, Kiribati, Marshall Islands, Federated States of Micronesia, Palau, Saipan, Samoa, Solomon Islands, and Tonga, but does not include Hawaii, Indonesia, Japan, Papua New Guinea, or the Philippines. |  |
+
+|  |
+| --- |
+| \* The Pacific area includes American Samoa, Australia, Fiji, French Polynesia, Guam, Kiribati, Marshall Islands, Federated States of Micronesia, Palau, Saipan, Samoa, Solomon Islands, and Tonga, but does not include Hawaii, Indonesia, Japan, Papua New Guinea, or the Philippines. |
 
 <a id="DLM292792"></a>
 
@@ -1798,23 +1899,35 @@ Reg [47(1)](#DLM292470)
 
 [r 49](#DLM292474)
 
-| **Title** | **Statutory Regulations**<br>**Serial Number** |
-| --- | --- |
-| Immigration Regulations 1991 | 1991/241 |
-| Immigration Regulations 1991, Amendment No 2 | 1993/164 |
-| Immigration Regulations 1991, Amendment No 3 | 1993/327 |
-| Immigration Regulations 1991, Amendment No 4 | 1994/124 |
-| Immigration Regulations 1991, Amendment No 5 | 1995/25 |
-| Immigration Regulations 1991, Amendment No 6 | 1995/203 |
-| Immigration Regulations 1991, Amendment No 8 | 1996/372 |
-| Immigration Amendment Regulations 1997 | 1997/118 |
-| Immigration Amendment Regulations 1998 | 1998/111 |
-| Immigration Amendment Regulations (No 2) 1998 | 1998/165 |
-| Immigration Amendment Regulations (No 3) 1998 | 1998/259 |
-| Immigration Amendment Regulations 1999 | 1999/65 |
-| Immigration Amendment Regulations (No 2) 1999 | 1999/140 |
-| Immigration Amendment Regulations (No 3) 1999 | 1999/171 |
-| Immigration Amendment Regulations (No 4) 1999 | 1999/213 |
+**Immigration Regulations 1991 (SR 1991/241)**
+
+**Immigration Regulations 1991, Amendment No 2 (SR 1993/164)**
+
+**Immigration Regulations 1991, Amendment No 3 (SR 1993/327)**
+
+**Immigration Regulations 1991, Amendment No 4 (SR 1994/124)**
+
+**Immigration Regulations 1991, Amendment No 5 (SR 1995/25)**
+
+**Immigration Regulations 1991, Amendment No 6 (SR 1995/203)**
+
+**Immigration Regulations 1991, Amendment No 8 (SR 1996/372)**
+
+**Immigration Amendment Regulations 1997 (SR 1997/118)**
+
+**Immigration Amendment Regulations 1998 (SR 1998/111)**
+
+**Immigration Amendment Regulations (No 2) 1998 (SR 1998/165)**
+
+**Immigration Amendment Regulations (No 3) 1998 (SR 1998/259)**
+
+**Immigration Amendment Regulations 1999 (SR 1999/65)**
+
+**Immigration Amendment Regulations (No 2) 1999 (SR 1999/140)**
+
+**Immigration Amendment Regulations (No 3) 1999 (SR 1999/171)**
+
+**Immigration Amendment Regulations (No 4) 1999 (SR 1999/213)**
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -1826,24 +1939,97 @@ Date of notification in the *Gazette*: 26 August 1999.
 
 ### 1 General
 
-This is an eprint of the Immigration Regulations 1999. It incorporates all the amendments to the regulations as at 30 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Immigration Regulations 1999. The reprint incorporates all the amendments to the regulations as at 25 March 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) (SR 2010/30)
 
 [Immigration Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/363-immigration-amendment-regulations-no-2-2009.md) (SR 2009/363)
 
 [Immigration Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) (SR 2009/179)
 
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
+
 [Immigration Amendment Regulations (No 3) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/302-immigration-amendment-regulations-no-3-2008.md) (SR 2008/302)
 
 [Immigration Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) (SR 2008/173)
 
-[Immigration Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/16-immigration-amendment-regulations-2008.md) (SR 2008/16)
+[Immigration Amendment Regulations (No 3) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) (SR 2007/179)
 
-[Immigration Amendment Regulations (No 4) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) (SR 2007/316)
+[Immigration Amendment Regulations (No 2) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/169-immigration-amendment-regulations-no-2-2007.md) (SR 2007/169)
+
+[Immigration Amendment Regulations (No 2) 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/286-immigration-amendment-regulations-no-2-2006.md) (SR 2006/286)
+
+[Immigration Amendment Regulations (No 3) 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/204-immigration-amendment-regulations-no-3-2005.md) (SR 2005/204)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004)
+
+[Immigration Amendment Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/63-immigration-amendment-regulations-2005.md) (SR 2005/63)
+
+[Immigration Amendment Regulations (No 3) 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/326-immigration-amendment-regulations-no-3-2004.md) (SR 2004/326)
+
+[Immigration Amendment Regulations (No 2) 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/223-immigration-amendment-regulations-no-2-2004.md) (SR 2004/223)
+
+Corrections Act 2004 (2004 No 50): [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137)
+
+[Immigration Amendment Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) (SR 2004/156)
+
+[Immigration Amendment Regulations (No 4) 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) (SR 2003/348)
+
+[Immigration Amendment Regulations (No 3) 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/211-immigration-amendment-regulations-no-3-2003.md) (SR 2003/211)
+
+[Immigration Amendment Regulations (No 2) 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) (SR 2003/119)
+
+[Immigration Amendment Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/13-immigration-amendment-regulations-2003.md) (SR 2003/13)
+
+[Immigration Amendment Regulations (No 2) 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/417-immigration-amendment-regulations-no-2-2002.md) (SR 2002/417)
+
+[Immigration Amendment Regulations (No 4) 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/237-immigration-amendment-regulations-no-4-2001.md) (SR 2001/237)
+
+[Immigration Amendment Regulations (No 3) 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/222-immigration-amendment-regulations-no-3-2001.md) (SR 2001/222)
+
+[Immigration Amendment Regulations (No 2) 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/94-immigration-amendment-regulations-no-2-2001.md) (SR 2001/94)
+
+[Immigration Amendment Regulations (No 3) 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/259-immigration-amendment-regulations-no-3-2000.md) (SR 2000/259)
+
+[Immigration Amendment Regulations (No 2) 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/219-immigration-amendment-regulations-no-2-2000.md) (SR 2000/219)
+
+[Immigration Amendment Regulations (No 6) 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/397-immigration-amendment-regulations-no-6-1999.md) (SR 1999/397)
