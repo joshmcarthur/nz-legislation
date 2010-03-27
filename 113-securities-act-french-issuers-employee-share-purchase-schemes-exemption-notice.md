@@ -10,15 +10,21 @@ gazetted: "2005-04-28"
 
 # Securities Act (French Issuers Employee Share Purchase Schemes) Exemption Notice 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/113-securities-act-french-issuers-employee-share-purchase-schemes-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/113-securities-act-french-issuers-employee-share-purchase-schemes-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/113-securities-act-french-issuers-employee-share-purchase-schemes-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/113/en/2005-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/113-securities-act-french-issuers-employee-share-purchase-schemes-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/113-securities-act-french-issuers-employee-share-purchase-schemes-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/113-securities-act-french-issuers-employee-share-purchase-schemes-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/113/en/2010-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 April 2005
+**Version as at:** 27 March 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (French Issuers Employee Share Purchase Schemes) Exemption Notice 2005: revoked, on 27 March 2010, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/70-securities-act-french-issuers-employee-share-purchase-schemes-exemption-notice.md) of the Securities Act (French Issuers Employee Share Purchase Schemes) Exemption Notice 2010 (SR 2010/70).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -163,6 +169,10 @@ J Diplock,<br>Chairperson.
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Securities Act (French Issuers Employee Share Purchase Schemes) Exemption Notice 2010.**
+
 This notice comes into force on 1 May 2005 and expires on 30 April 2010.
 
 The notice replaces the Securities Act (French Issuers Employee Share Purchase Schemes) Exemption Notice (No 2) 2000.
@@ -187,6 +197,10 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 - some French issuers are unable to comply with the OESPS Exemption Notice. This is because the offers involve a particular vehicle for offering securities to employees, known as a Fonds Commun de Placement d'Enterprise, that is not covered by that notice. However, the Commission is satisfied that the policy of the OESPS Exemption Notice should apply in this case; and
 - the conditions of the exemptions are consistent with those in the OESPS Exemption Notice.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Securities Act (French Issuers Employee Share Purchase Schemes) Exemption Notice 2010.**
+
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 28 April 2005.
@@ -195,7 +209,7 @@ Date of notification in *Gazette*: 28 April 2005.
 
 ### 1 General
 
-This is a reprint of the Securities Act (French Issuers Employee Share Purchase Schemes) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 29 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (French Issuers Employee Share Purchase Schemes) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 27 March 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -207,7 +221,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -235,3 +249,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (French Issuers Employee Share Purchase Schemes) Exemption Notice 2010 (SR 2010/70): [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/70-securities-act-french-issuers-employee-share-purchase-schemes-exemption-notice.md)
