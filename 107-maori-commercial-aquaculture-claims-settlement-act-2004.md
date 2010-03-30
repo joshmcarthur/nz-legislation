@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Maori Commercial Aquaculture Claims Settlement Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/107/en/2008-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/107/en/2010-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2008
+**Version as at:** 30 March 2010
 
 **Assent:** 21 December 2004
 
@@ -104,6 +104,8 @@ In this Act, unless the context otherwise requires,—
 
 **recognised iwi organisation** has the same meaning as in [section 5](78-maori-fisheries-act-2004.md#DLM311475) of the Maori Fisheries Act 2004
 
+**regional agreement** means an agreement of a kind described in [section 29A](#DLM2854009) (whether entered into before, on, or after the date of commencement of the [Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015600))
+
 **regional council** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **reservation** has the same meaning as in [section 186C](../1996/88-fisheries-act-1996.md#DLM397982) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
@@ -130,6 +132,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **new space** paragraph (da): inserted, on 28 September 2008, by [section 4(4)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
 - Section 4 **new space** paragraph (e)(iii): amended, on 28 September 2008, by [section 4(5)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
 - Section 4 **new space** paragraph (f): added, on 28 September 2008, by [section 4(5)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 **regional agreement**: inserted, on 30 March 2010, by [section 5](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015612) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
 - Section 4 **regional council**: inserted, on 28 September 2008, by [section 4(6)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
 
 </details>
@@ -141,6 +144,7 @@ In this Act, unless the context otherwise requires,—
 (1) In this Act, unless the context otherwise requires, **settlement assets**—
 
 - (a) means authorisations relating to aquaculture activities, coastal permits to occupy space for aquaculture activities, or the financial equivalent of the authorisations or the permits, transferred or paid or to be transferred or paid to the trustee under this Act; and
+- (ab) includes payments of money and the transfer of any other benefit to the trustee or an iwi aquaculture organisation under a regional agreement; and
 - (b) includes any authorisation held by the trustee, an iwi aquaculture organisation, or a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) wholly owned by 1 or more iwi aquaculture organisations in the same region if—
   - (i) the authorisation was transferred in exchange for an authorisation referred to in paragraph (a) or received under a previous transfer to which this paragraph applied; and
   - (ii) notice of both transfers was received by the regional council on the same day; and
@@ -157,6 +161,12 @@ In this Act, unless the context otherwise requires,—
 
 - (a) from the trustee to an iwi aquaculture organisation or a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) wholly owned by 1 or more iwi aquaculture organisations in the same region; or
 - (b) from an iwi aquaculture organisation or a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) wholly owned by 1 or more iwi aquaculture organisations in the same region to another iwi aquaculture organisation or company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) wholly owned by 1 or more iwi aquaculture organisations in the same region.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1)(ab): inserted, on 30 March 2010, by [section 6](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015615) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+
+</details>
 
 <a id="DLM324395"></a>
 
@@ -393,9 +403,19 @@ The Crown's obligations under [sections 22 to 31](#DLM324521) apply and must be 
 
 - (a) by the making of Orders in Council under [section 25](#DLM324524):
 - (b) by purchasing and transferring to the trustee on or after 1 January 2008 established marine farms:
+- (ba) by entering into a regional agreement:
 - (c) by paying to the trustee on or after 1 January 2013 amounts equivalent, in part or in full, to the value of the pre-commencement space.
 
+(3A) If a regional agreement includes a provision of a kind referred to in [section 29A(3)(b)](#DLM2854009) or is otherwise conditional, the Crown is taken to have complied with subsection (1) in the way specified in subsection (3)(ba) only if the agreement becomes unconditional.
+
 (4) To avoid doubt, subsection (3) does not require the Crown at any particular time to comply with subsection (1) in any particular way or combination of ways specified in subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 22(3)(ba): inserted, on 30 March 2010, by [section 7(1)](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015617) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+- Section 22(3A): inserted, on 30 March 2010, by [section 7(2)](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015617) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+
+</details>
 
 <a id="DLM324522"></a>
 
@@ -498,6 +518,36 @@ Before making a payment under [section 22(3)(c)](#DLM324521), the Minister of Fi
 - (a) on a date specified in the right of first refusal for that purpose; or
 - (b) if no date is specified, then 30 days after the right of first refusal is given to the trustee.
 
+<a id="DLM2854009"></a>
+
+#### 29A Regional agreements
+
+(1) The Crown may enter into an agreement (including by deed) in respect of 1 or more regions of regional councils, or of 1 or more harbours listed in [Schedule 2](#DLM324702), with the parties specified in subsection (2) if the Crown and those parties all agree that the Crown's obligation under [section 22(1)](#DLM324521) will be satisfied in respect of those regions and harbours on the terms set out in the agreement.
+
+(2) The parties referred to in subsection (1) are—
+
+- (a) the iwi aquaculture organisations of all iwi whose area of interest includes a region or harbour covered by the agreement; or
+- (b) for any iwi referred to in paragraph (a) that do not have iwi aquaculture organisations, the recognised iwi organisations of those iwi.
+
+(3) A regional agreement must include—
+
+- (a) the trustee as a party to the agreement in order to confirm that the agreement has been entered into by the parties specified in subsection (2); or
+- (b) a provision that the agreement is conditional on the trustee confirming that the agreement has been entered into by those parties.
+
+(4) To avoid doubt, a regional agreement is enforceable as a contract in accordance with its terms.
+
+(5) [Section 22(3)(c)](#DLM324521) does not prevent the Crown from making a payment to the trustee under a regional agreement before 1 January 2013.
+
+(6) No court or tribunal has jurisdiction to inquire into the quantification or the adequacy of the benefits to be provided by or under a regional agreement.
+
+(7) However, subsection (6) does not exclude the jurisdiction of a court or tribunal in respect of the interpretation or enforcement of a regional agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 30 March 2010, by [section 8](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015618) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+
+</details>
+
 <a id="DLM324531"></a>
 
 #### 30 Entry on iwi aquaculture register
@@ -523,13 +573,19 @@ Before making a payment under [section 22(3)(c)](#DLM324521), the Minister of Fi
 
 (3) Registered settlement assets allocation entitlements are created under this Act for the sole purpose of calculating the amount of settlement assets to be allocated to iwi under this Act.
 
-(4) A registered settlement assets allocation entitlement binds the iwi concerned in relation to all allocations of settlement assets within the regional coastline or harbour concerned.
+(4) A registered settlement assets allocation entitlement binds the iwi concerned in relation to the allocation of settlement assets within the regional coastline or harbour concerned as determined by the trustee in accordance with [section 45(4)](#DLM324550) or [Schedule 1](#DLM324574).
 
 (5) However, the registered settlement assets allocation entitlements do not—
 
 - (a) bind the iwi to which they relate or any other iwi in any matter that is before the Waitangi Tribunal, the Maori Land Court, or any other court, other than under this Act; or
 - (b) bind, compromise, advantage or disadvantage, or operate as a precedent for any other matter; or
 - (c) affect any customary rights, aboriginal title rights, or any rights arising under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) in relation to any other matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(4): substituted, on 30 March 2010, by [section 9](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015620) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+
+</details>
 
 ### Iwi aquaculture organisations
 
@@ -546,10 +602,17 @@ Before making a payment under [section 22(3)(c)](#DLM324521), the Minister of Fi
 
 - (a) directly receive and hold, on behalf of its iwi, settlement assets allocated to the iwi by the trustee under this Act:
 - (b) if relevant, enter into agreements with other iwi aquaculture organisations in relation to the allocation of settlement assets:
+- (ba) enter into regional agreements:
 - (c) establish companies to undertake aquaculture activities:
 - (d) perform other functions contemplated by or provided for by or under this Act.
 
 (3) An iwi aquaculture organisation must not undertake commercial aquaculture activities except through a separate enterprise that is responsible to the organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2)(ba): inserted, on 30 March 2010, by [section 10](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015621) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+
+</details>
 
 <a id="DLM324535"></a>
 
@@ -611,7 +674,16 @@ The trustee is the trustee of the trust.
 
 (2) The trustee may undertake additional activities for related or ancillary purposes (such as facilitating and co-ordinating the development and use of settlement assets, and representing the interests of iwi) if the iwi concerned agree to the trustee doing so.
 
-(3) The reasonable costs and expenses of the trustee in performing its duties under subsection (1) are to be paid out of money appropriated by Parliament for that purpose.
+(2A) The trustee may also enter into a regional agreement or otherwise agree to be bound by a regional agreement, and perform obligations and exercise rights under or in relation to the agreement.
+
+(3) The reasonable costs and expenses of the trustee in performing its duties under subsection (1) or its obligations referred to in subsection (2A) are to be paid out of money appropriated by Parliament for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(2A): inserted, on 30 March 2010, by [section 11(1)](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015622) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+- Section 38(3): amended, on 30 March 2010, by [section 11(2)](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015622) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+
+</details>
 
 <a id="DLM324543"></a>
 
@@ -682,9 +754,24 @@ The iwi aquaculture register must be available for access upon request by—
 
 <a id="DLM324549"></a>
 
-#### 44 Entitlements to be determined and allocations to be made on regional basis
+#### 44 Determinations and allocations generally
 
-The trustee must make its determinations as to settlement assets allocation entitlements and its allocation of settlement assets separately on the basis of the region of each regional council and each harbour listed in [Schedule 2](#DLM324702).
+(1) The trustee must make its determinations as to settlement assets allocation entitlements and its allocation of settlement assets separately on the basis of the region of each regional council and each harbour listed in [Schedule 2](#DLM324702).
+
+(2) However, if a written agreement referred to in [section 45(4)](#DLM324550) covers more than 1 region or harbour, the trustee may make its determinations as to settlement assets allocation entitlements and its allocation of settlement assets collectively on the basis of the regions and harbours covered by the agreement.
+
+(3) For a region or harbour, the trustee must make either—
+
+- (a) a single determination for all of the settlement assets of the region or harbour; or
+- (b) 1 or more determinations for the settlement assets of the region or harbour covered by a regional agreement and a single determination for all the other settlement assets of the region or harbour.
+
+(4) The trustee may amend a determination to give effect to a written agreement referred to in [section 45(4)](#DLM324550) to the extent that the agreement relates to settlement assets under a regional agreement that was entered into after the written agreement and, if it does so, the amendment becomes a determination of settlement assets allocation entitlements.
+
+<details><summary>Amendment history</summary>
+
+- Section 44: substituted, on 30 March 2010, by [section 12](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015623) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+
+</details>
 
 <a id="DLM324550"></a>
 
@@ -716,7 +803,7 @@ In reaching an agreement for the purposes of [sections 48](#DLM324553) and [49](
 
 #### 47 Basis of allocation of settlement assets
 
-(1) If by the end of the 12-month period specified in [section 45(4)](#DLM324550) the iwi aquaculture organisations have not made a written agreement, the trustee must determine settlement assets allocation entitlements in accordance with this section and [Schedule 1](#DLM324574).
+(1) If by the end of the 12-month period specified in [section 45(4)](#DLM324550) the iwi aquaculture organisations for a region have not made a written agreement for all of the settlement assets of the region, the trustee must determine, in accordance with this section and [Schedule 1](#DLM324574), settlement assets allocation entitlements for any settlement assets for which no written agreement has been made.
 
 (2) When allocating coastal settlement assets, the trustee must allocate to each iwi the same proportion of settlement assets for the regional coastline that the iwi coastline bears to the total regional coastline as described in a settlement assets allocation entitlement determined in accordance with [section 31](#DLM324532) and [Schedule 1](#DLM324574).
 
@@ -728,6 +815,12 @@ In reaching an agreement for the purposes of [sections 48](#DLM324553) and [49](
 - (b) to agree on the proportion of the harbour settlement assets for the harbour that must be attributed to each iwi and used subsequently by the iwi aquaculture organisation of each iwi in submitting claims for settlement assets allocation entitlements for that harbour.
 
 (5) If, after negotiating in good faith, the iwi aquaculture organisations cannot reach agreement under subsection (4), they may enter into the dispute resolution process provided for in [sections 52 to 55](#DLM324564).
+
+<details><summary>Amendment history</summary>
+
+- Section 47(1): substituted, on 30 March 2010, by [section 13](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015625) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+
+</details>
 
 <a id="DLM324553"></a>
 
@@ -1246,7 +1339,7 @@ The calculation of coastline lengths must be based on the following decision rul
 
 ### 1 General
 
-This is a reprint of the Maori Commercial Aquaculture Claims Settlement Act 2004. The reprint incorporates all the amendments to the Act as at 28 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Commercial Aquaculture Claims Settlement Act 2004. The reprint incorporates all the amendments to the Act as at 30 March 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1258,7 +1351,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1286,6 +1379,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015600) (2010 No 8)
 
 [Maori Commercial Aquaculture Claims Settlement Amendment Act 2008](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629407) (2008 No 94)
 
