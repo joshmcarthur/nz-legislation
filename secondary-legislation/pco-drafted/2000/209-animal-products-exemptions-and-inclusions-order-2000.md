@@ -10,9 +10,9 @@ gazetted: "2000-10-19"
 
 # Animal Products (Exemptions and Inclusions) Order 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/209/en/2009-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/209/en/2010-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 November 2009
+**Version as at:** 31 March 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -221,7 +221,7 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 
 <a id="DLM9847"></a>
 
-#### 8A Domestic dairy processors
+#### 8A Dairy processors
 
 (1) A risk management programme is not required for dairy processors who—
 
@@ -229,25 +229,47 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 - (b) process dairy material for the domestic market or Australia only; and
 - (c) process the dairy material in accordance with a food safety programme approved under the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md).
 
-(2) The exemption under this clause does not obviate the need for a risk management programme if the processed product is intended to be exported other than to Australia (whether or not the export would require an official assurance).
+(2) The exemption under subclause (1) does not obviate the need for a risk management programme if the processed product is intended to be exported other than to Australia (whether or not the export would require an official assurance).
+
+(3) A risk management programme is not required for dairy processors in relation to the transporting of dairy material or dairy product for export without official assurances or for the domestic market.
+
+(4) In subclause (3), **transporting**—
+
+- (a) means transporting by vehicle or any other mode of transport; and
+- (b) includes transferring dairy material or dairy product between vehicles or any other mode of transport used.
 
 <details><summary>Amendment history</summary>
 
 - Clause 8A: inserted, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 8A heading: amended, on 31 March 2010, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2009 (SR 2009/293).
+- Clause 8A(2): amended, on 31 March 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2009 (SR 2009/293).
+- Clause 8A(3): added, on 31 March 2010, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2009 (SR 2009/293).
+- Clause 8A(4): added, on 31 March 2010, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2009 (SR 2009/293).
 
 </details>
 
 <a id="DLM9849"></a>
 
-#### 8B Processing of dairy material for animal consumption
+#### 8B Processing of dairy material or dairy product for animal consumption
 
 (1) A risk management programme is not required for the processing of dairy material for animal consumption if the processing occurs at a place or premises where no other operations requiring a risk management programme take place.
 
-(2) The exemption in this clause does not obviate the need for a risk management programme if the processed product is intended for export (whether or not the export would require an official assurance).
+(2) The exemption in subclause (1) does not obviate the need for a risk management programme if the processed product is intended for export (whether or not the export would require an official assurance).
+
+(3) A risk management programme is not required for the transporting of dairy material or dairy product for animal consumption for export without official assurances or for the domestic market.
+
+(4) In subclause (3), **transporting**—
+
+- (a) means transporting by vehicle or any other mode of transport; and
+- (b) includes transferring dairy material or dairy product between vehicles or any other mode of transport used.
 
 <details><summary>Amendment history</summary>
 
 - Clause 8B: inserted, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 8B heading: amended, on 31 March 2010, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2009 (SR 2009/293).
+- Clause 8B(2): amended, on 31 March 2010, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2009 (SR 2009/293).
+- Clause 8B(3): added, on 31 March 2010, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2009 (SR 2009/293).
+- Clause 8B(4): added, on 31 March 2010, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2009 (SR 2009/293).
 
 </details>
 
@@ -618,7 +640,7 @@ Date of notification in *Gazette*: 19 October 2000.
 
 ### 1 General
 
-This is a reprint of the Animal Products (Exemptions and Inclusions) Order 2000. The reprint incorporates all the amendments to the order as at 2 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Products (Exemptions and Inclusions) Order 2000. The reprint incorporates all the amendments to the order as at 31 March 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
