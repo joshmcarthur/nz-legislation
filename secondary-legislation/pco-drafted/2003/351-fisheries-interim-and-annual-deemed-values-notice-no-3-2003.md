@@ -10,9 +10,9 @@ gazetted: "2003-12-04"
 
 # Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/351/en/2009-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/351/en/2010-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2009
+**Version as at:** 31 March 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -82,15 +82,24 @@ This notice applies to fish taken on or after 1 April 2004.
 
 #### 6 Annual deemed values
 
-(1) The annual deemed values to be demanded by the chief executive under [section 76(2A) and (2B)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396546) of the Act for the stocks specified in the first column of [Schedule 1](#DLM227941) are the amounts per kilogram specified for those stocks in the third column of that schedule.
+(1) The annual deemed values to be demanded by the chief executive under [section 76(2A) and (2B)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396546) of the Act for the stocks specified in the first column of [Schedule 1](#DLM227941) are the amounts per kilogram specified in the third column of Schedule 1.
 
-(2) Subclause (1) is subject to subclause (3).
+(2) Subclause (1) is subject to subclauses (3) and (4).
 
-(3) The annual deemed values to be demanded by the chief executive under [section 76(2A) and (2B)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396546) of the Act for the stocks specified in the first column of [Schedule 2](#DLM1936108) are the amounts per kilogram specified for those stocks in the third column of that schedule for the appropriate level of catch specified in the second column of that schedule.
+(3) The annual deemed values to be demanded by the chief executive under [section 76(2A) and (2B)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396546) of the Act for all stocks of red crab (CHC), giant spider crab (GSC), and king crab (KIC) are as follows:
+
+- (a) for so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 20%, the amounts per kilogram specified for those stocks in the third column of Schedule 1 (the **basic annual deemed value**):
+- (b) for so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% but not more than 40%, 120% of the basic annual deemed value:
+- (c) for so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% but not more than 60%, 140% of the basic annual deemed value:
+- (d) for so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 60% but not more than 80%, 160% of the basic annual deemed value:
+- (e) for so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 80% but not more than 100%, 180% of the basic annual deemed value:
+- (f) for so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 100%, 200% of the basic annual deemed value.
+
+(4) The annual deemed values to be demanded by the chief executive under [section 76(2A) and (2B)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396546) of the Act for all stocks specified in [Schedule 2](#DLM1936108) are the amounts per kilogram specified for those stocks in the third column of that schedule for the appropriate level of catch specified in the second column of that schedule.
 
 <details><summary>Amendment history</summary>
 
-- Clause 6: substituted, on 31 March 2009, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/54-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) of the Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003 Amendment Notice 2009 (SR 2009/54).
+- Clause 6: substituted, on 31 March 2010 (applying on and from the fishing year commencing on 1 April 2010), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/59-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) of the Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003 Amendment Notice 2010 (SR 2010/59).
 
 </details>
 
@@ -250,17 +259,6 @@ This notice applies to fish taken on or after 1 April 2004.
 | --- | --- | --- | --- | --- |
 | BYA1, BYA2, BYA3, BYA4, BYA5, BYA7, BYA8, BYA9 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 100% |  | The amount per kilogram specified for that stock in the third column of [Schedule 1](#DLM227941) |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 100% |  | 0.84 |
-| CHC1, CHC2, CHC3, CHC4, CHC5, CHC6, CHC7, CHC8, CHC9, CHC10, GSC1, GSC3, GSC5, GSC6A, GSC6B, GSC10, KIC1, KIC2, KIC3, KIC4, KIC5, KIC6, KIC7, KIC8, KIC9, KIC10 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amount per kilogram specified for that stock in the third column of [Schedule 1](#DLM227941) |
-|  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% but not more than 20% |  | 8.00 |  |
-|  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% but not more than 30% |  | 10.00 |  |
-|  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 30% but not more than 40% |  | 12.00 |  |
-|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% but not more than 50% |  | 14.00 |
-|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 50% but not more than 60% |  | 16.00 |
-|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 60% but not more than 70% |  | 18.00 |
-|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 70% but not more than 80% |  | 20.00 |
-|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 80% but not more than 90% |  | 22.00 |
-|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 90% but not more than 100% |  | 24.00 |
-|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 100% |  | 26.00 |
 | DAN1, DAN2, DAN3, DAN4, DAN5, DAN7, DAN8, DAN9 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 100% |  | The amount per kilogram specified for that stock in the third column of [Schedule 1](#DLM227941) |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 100% |  | 0.84 |
 | DSU1, DSU2, DSU3, DSU4, DSU5, DSU7, DSU8, DSU9 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 100% |  | The amount per kilogram specified for that stock in the third column of [Schedule 1](#DLM227941) |
@@ -288,6 +286,12 @@ This notice applies to fish taken on or after 1 April 2004.
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 80% but not more than 100% |  | 72.00 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 100% |  | 80.00 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 31 March 2010 (applying on and from the fishing year commencing on 1 April 2010), by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/59-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) of the Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003 Amendment Notice 2010 (SR 2010/59).
+
+</details>
+
 Dated at Wellington this 27th day of November 2003.
 
 Pete Hodgson,<br>Minister of Fisheries.
@@ -300,7 +304,7 @@ Date of notification in *Gazette*: 4 December 2003.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003. The reprint incorporates all the amendments to the notice as at 31 March 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003. The reprint incorporates all the amendments to the notice as at 31 March 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -340,6 +344,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003 Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/59-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) (SR 2010/59)
 
 [Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003 Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/54-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) (SR 2009/54)
 
