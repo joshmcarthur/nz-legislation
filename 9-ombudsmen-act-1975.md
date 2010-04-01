@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2010-01-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 January 2010
+**Version as at:** 1 April 2010
 
 **Assent:** 26 June 1975
 
@@ -1116,6 +1116,7 @@ Section [13](#DLM431123)
 - The Pacific Islands Polynesian Education Foundation Board
 - The Parliamentary Service
 - Pharmaceutical Management Agency
+- Plumbers, Gasfitters, and Drainlayers Board
 - The Police
 - Privacy Commissioner
 - Public Trust
@@ -1150,6 +1151,7 @@ Section [13](#DLM431123)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Schedule 1 Part 2: amended, on 14 January 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/399-ombudsmen-act-schedule-1-order-no-2-2009.md#DLM2616212) of the Ombudsmen Act (Schedule 1) Order (No 2) 2009 (SR 2009/399).
 - Schedule 1 Part 2: amended, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/354-ombudsmen-act-schedule-1-order-2009.md#DLM2539531) of the Ombudsmen Act (Schedule 1) Order 2009 (SR 2009/354).
 - Accident Compensation Corporation: this item was omitted and Accident Rehabilitation and Compensation Insurance Corporation was inserted, as from 1 July 1992, by section 170 Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
@@ -1603,7 +1605,7 @@ Section [33(1)](#DLM431202)
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Act as at 14 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1634,3 +1636,5 @@ Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 2
 State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330): [clause 4](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292)
 
 State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md)
+
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
