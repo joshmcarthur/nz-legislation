@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2010-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 January 2010
+**Version as at:** 1 April 2010
 
 **Assent:** 4 December 1964
 
@@ -5843,7 +5843,7 @@ If a person, other than a child, dies and the deceased person is survived by—
 - (b) A child or children whom he or she is liable in law to maintain; or
 - (c) Any other dependent child or dependent children (whether dependent on the deceased or any other person) aged 16 years or 17 years of whom the deceased person was the parent—
 
-the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,820.08 to meet the deceased person's reasonable funeral expenses if—
+the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,855.75 to meet the deceased person's reasonable funeral expenses if—
 
 - (d) Those funeral expenses cannot be paid from the aggregate of—
   - (i) The deceased's assessable estate before the payment of any other debts; and
@@ -5856,6 +5856,7 @@ the chief executive may, in the chief executive's discretion, pay a funeral gran
 - The words “Director-General” in the previous section 61DB were substituted for “Commission”, as from 23 June 1987, pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
 - Sections 61D to 61DE were substituted, as from 1 August 1991, by section [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) Social Security Amendment Act (No 2) 1991 (1991 No 78)
 - The heading to section 61DB was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or partner” after “spouse”.
+- Section 61DB: amended, on 1 April 2010 (applying only in respect of persons who die on or after 1 April 2010), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Section 61DB: amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Section 61DB was amended, as from 1 April 1993, by regulation 2(a) Social Security (Rates of Benefits and Allowances Order 1993 (SR 1993/67) by substituting “$1,016” for “$1,000”.
 - Section 61DB was amended, as from 1 April 1994, by regulation 2(a) Social Security (Rates of Benefits and Allowances Order 1994 (SR 1994/38) by substituting “$1,030” for “$1,016”.
@@ -5887,7 +5888,7 @@ the chief executive may, in the chief executive's discretion, pay a funeral gran
 
 #### 61DC Payment of funeral grants where there is no surviving spouse or partner or children
 
-If a person, other than a child, dies and section [61DB](#DLM362709) of this Act does not apply, the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,820.08 to meet the deceased person's reasonable funeral expenses if those funeral expenses cannot be paid from the deceased's assessable estate before the payment of any other debts.
+If a person, other than a child, dies and section [61DB](#DLM362709) of this Act does not apply, the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,855.75 to meet the deceased person's reasonable funeral expenses if those funeral expenses cannot be paid from the deceased's assessable estate before the payment of any other debts.
 
 <details><summary>Amendment history</summary>
 
@@ -5896,6 +5897,7 @@ If a person, other than a child, dies and section [61DB](#DLM362709) of this Act
 - The words “in the Director-General's discretion” in the previous section 61DC were substituted, as from 23 June 1987, for “in its discretion” pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
 - Sections 61D to 61DE were substituted, as from 1 August 1991, by section [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) Social Security Amendment Act (No 2) 1991 (1991 No 78)
 - The heading to section 61DC was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or partner” after “spouse”.
+- Section 61DC: amended, on 1 April 2010 (applying only in respect of persons who die on or after 1 April 2010), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Section 61DC: amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Section 61DC: amended, on 1 April 2008, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Section 61DC was amended, as from 1 April 1993, by regulation 2(b) Social Security (Rates of Benefits and Allowances Order 1993 (SR 1993/67) by substituting “$1,016” for “$1,000”.
@@ -5922,7 +5924,7 @@ If a person, other than a child, dies and section [61DB](#DLM362709) of this Act
 
 #### 61DD Children's funeral grants
 
-If a child dies the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,820.08 to meet the deceased child's reasonable funeral expenses if—
+If a child dies the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,855.75 to meet the deceased child's reasonable funeral expenses if—
 
 - (a) Those funeral expenses cannot be paid from the aggregate of—
   - (i) The deceased child's assessable estate before the payment of any other debts; and
@@ -5935,6 +5937,7 @@ If a child dies the chief executive may, in the chief executive's discretion, pa
 - The words “Director-General” were substituted, as from 23 June 1987, for “Commission” pursuant to section [2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) Social Security Amendment Act 1987 (1987 No 106).
 - The words “in the Director-General's discretion” were substituted, as from 23 June 1987, for “in its discretion” pursuant to section [2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) Social Security Amendment Act 1987 (1987 No 106).
 - Sections 61D to 61DE were substituted, as from 1 August 1991, by section [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 61DD: amended, on 1 April 2010 (applying only in respect of persons who die on or after 1 April 2010), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Section 61DD: amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Section 61DD: amended, on 1 April 2008, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Section 61DD was amended, as from 1 April 1993, by regulation 2(c) Social Security (Rates of Benefits and Allowances Order 1993 (SR 1993/67) by substituting “$1,016” for “$1,000”.
@@ -11988,10 +11991,18 @@ Sections [18](#DLM361057), [20](#DLM361064)
 
 ss [21](#DLM361067), [24](#DLM361097)
 
+|  |  |  |
+| --- | --- | --- |
+| 1 | To a beneficiary with 1 or more dependent children | $278.04 a week, subject to Income Test 1 |
+| 2 | To a beneficiary without any dependent children | $202.20 a week, subject to Income Test 1 |
+| 3 | For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children. |  |
+
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 3 clause 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 3 clause 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 3 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 3 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 3 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 3 was substituted, as from 1 April 1989, by section [36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 13).
@@ -12021,26 +12032,31 @@ ss [21](#DLM361067), [24](#DLM361097)
 
 </details>
 
-|  |  |  |
-| --- | --- | --- |
-| 1 | To a beneficiary with 1 or more dependent children | $272.70 a week, subject to Income Test 1 |
-| 2 | To a beneficiary without any dependent children | $198.31 a week, subject to Income Test 1 |
-| 3 | For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children. |  |
-
 <a id="DLM366390"></a>
 
 ## Schedule 4 Maximum rates of orphans' benefits and unsupported childs' benefits
 
 Section [29A](#DLM361617)
 
+| 1. (a) In respect of a child aged 14 years or over | $188.88 a week |
+| --- | --- |
+| (b) In respect of a child aged over 10 years and under 14 years | $172.77 a week |
+| (c) In respect of a child aged over 5 years and under 10 years | $156.56 a week |
+| (d) In respect of a child aged under 5 years | $134.91 a week |
+| 2. The amount specified in clause 1 of this Schedule shall be diminished by $1 for every complete $1 of the annual income of the child (other than personal earnings of the child) in excess of 50 percent of the appropriate amount specified under that clause. |  |
+
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 1(a): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 4 clause 1(a): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 4 clause 1(a): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 4 clause 1(b): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 4 clause 1(b): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 4 clause 1(b): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 4 clause 1(c): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 4 clause 1(c): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 4 clause 1(c): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 4 clause 1(d): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 4 clause 1(d): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 4 clause 1(d): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 4 was substituted, as from 20 July 1983, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/138-social-security-amendment-act-1983.md) Social Security Amendment Act 1983 (1983 No 138).
@@ -12077,13 +12093,6 @@ Section [29A](#DLM361617)
 
 </details>
 
-| 1. (a) In respect of a child aged 14 years or over | $185.25 a week |
-| --- | --- |
-| (b) In respect of a child aged over 10 years and under 14 years | $169.45 a week |
-| (c) In respect of a child aged over 5 years and under 10 years | $153.55 a week |
-| (d) In respect of a child aged under 5 years | $132.32 a week |
-| 2. The amount specified in clause 1 of this Schedule shall be diminished by $1 for every complete $1 of the annual income of the child (other than personal earnings of the child) in excess of 50 percent of the appropriate amount specified under that clause. |  |
-
 <a id="DLM366523"></a>
 
 ## Schedule 5 Rates of family benefits
@@ -12102,20 +12111,39 @@ Section [34](#DLM361635)
 
 Sections [42](#DLM361810), [43](#DLM361823)
 
+|  |  |
+| --- | --- |
+| 1. (a) To a single beneficiary under the age of 18 years without dependent children | $196.35 a week, subject to Income Test 1. |
+| (b) To any other single beneficiary without dependent children | $242.63 a week, subject to Income Test 1. |
+| (c) To a single beneficiary with 1 or more dependent children | $318.75 a week subject to Income Test 1 |
+| (d) |  |
+| (e) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $202.20 a week, subject to Income Test 2. |
+| (f) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is not granted a benefit in his or her own right | $202.20 a week, increased by $202.20 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1. |
+| (g) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is granted, in his or her own right, a veteran's pension | $202.20 a week, subject to Income Test 1. |
+| Provided that, in computing the income of any beneficiary for the purpose of this Schedule, the chief executive shall—<br>- (a) Disregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; and<br>- (b) Disregard all of the income of a totally blind beneficiary earned by the beneficiary's own efforts. |  |
+| 2. Maximum amount from all sources where subsidy paid on earnings of blind invalid, in every case | $312.20 a week, increased by $40.43 a week if the beneficiary is a single person. |
+
 <details><summary>Amendment history</summary>
 
+- Schedule 6 clause 1(a): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 6 clause 1(a): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 1(a): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 clause 1(b): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 6 clause 1(b): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 1(b): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 clause 1(c): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 6 clause 1(c): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 1(c): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 clause 1(e): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 6 clause 1(e): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 1(e): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 clause 1(f): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 6 clause 1(f): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 1(f): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 clause 1(g): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 6 clause 1(g): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 1(g): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 6 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 6 was substituted, as from 1 October 1986, by section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) Social Security Amendment Act 1986 (1986 No 39).
@@ -12156,18 +12184,6 @@ Sections [42](#DLM361810), [43](#DLM361823)
 
 </details>
 
-|  |  |
-| --- | --- |
-| 1. (a) To a single beneficiary under the age of 18 years without dependent children | $192.58 a week, subject to Income Test 1. |
-| (b) To any other single beneficiary without dependent children | $237.97 a week, subject to Income Test 1. |
-| (c) To a single beneficiary with 1 or more dependent children | $312.62 a week subject to Income Test 1 |
-| (d) |  |
-| (e) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $198.31 a week, subject to Income Test 2. |
-| (f) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is not granted a benefit in his or her own right | $198.31 a week, increased by $198.31 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1. |
-| (g) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is granted, in his or her own right, a veteran's pension | $198.31 a week, subject to Income Test 1. |
-| Provided that, in computing the income of any beneficiary for the purpose of this Schedule, the chief executive shall—<br>- (a) Disregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; and<br>- (b) Disregard all of the income of a totally blind beneficiary earned by the beneficiary's own efforts. |  |
-| 2. Maximum amount from all sources where subsidy paid on earnings of blind invalid, in every case | $308.31 a week, increased by $39.66 a week if the beneficiary is a single person. |
-
 <a id="DLM366562"></a>
 
 ## Schedule 7 Rates of miners' benefits and miners' widows' benefits
@@ -12190,6 +12206,18 @@ Section [49](#DLM361853), [53](#DLM361870)
 ## Schedule 8 Rates of benefit payable to person receiving a sickness benefit immediately before 1 July 1998
 
 Section [55(3)](#DLM361935)
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| 1. | (a) |  |  |
+|  | (aa) | To a single beneficiary of or over the age of 18 years and under the age of 25 years without dependent children | $147.34 a week, subject to Income Test 3. |
+|  | (b) | To any other single beneficiary without dependent children | $153.47 a week, subject to Income Test 3. |
+|  | (c) | To a single beneficiary with 1 dependent child | $211.82 a week, subject to Income Test 3. |
+|  | (d) | To a single beneficiary with 2 or more dependent children | $231.09 a week, subject to Income Test 3. |
+|  | (e) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $139.54 a week, subject to Income Test 4. |
+|  | (f) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $139.54 a week, increased by $139.54 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 3. |
+|  | (g) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran's pension) | $139.54 a week, subject to Income Test 3. |
+| 2. | Maximum increase in respect of a housekeeper |  | $122.78 a week. |
 
 <details><summary>Amendment history</summary>
 
@@ -12222,42 +12250,57 @@ Section [55(3)](#DLM361935)
 
 </details>
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| 1. | (a) |  |  |
-|  | (aa) | To a single beneficiary of or over the age of 18 years and under the age of 25 years without dependent children | $147.34 a week, subject to Income Test 3. |
-|  | (b) | To any other single beneficiary without dependent children | $153.47 a week, subject to Income Test 3. |
-|  | (c) | To a single beneficiary with 1 dependent child | $211.82 a week, subject to Income Test 3. |
-|  | (d) | To a single beneficiary with 2 or more dependent children | $231.09 a week, subject to Income Test 3. |
-|  | (e) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $139.54 a week, subject to Income Test 4. |
-|  | (f) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $139.54 a week, increased by $139.54 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 3. |
-|  | (g) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran's pension) | $139.54 a week, subject to Income Test 3. |
-| 2. | Maximum increase in respect of a housekeeper |  | $122.78 a week. |
-
 <a id="DLM366597"></a>
 
 ## Schedule 9 Rates of unemployment benefits and sickness benefits
 
 Sections [60JA](#DLM362362), [99](#DLM365254)
 
+|  |  |  |  |
+| --- | --- | --- | --- |
+| 1. | (aa) | To a single beneficiary under the age of 20 who is—<br>- (i) Living with a parent (as that term is defined in section [3(1)](#DLM359124)); and<br>- (ii) Whose benefit commenced on or after 1 July 1998. | $129.41 a week, subject to Income Test 3. |
+|  | (a) | To any other single beneficiary under the age of 25 years without dependent children | $161.76 a week, subject to Income Test 3. |
+|  | (b) | To any other single beneficiary without dependent children | $194.12 a week, subject to Income Test 3. |
+|  | (c) | To a single beneficiary with 1 or more dependent children | $278.04 a week, subject to Income Test 3 |
+|  | (d) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $161.76 a week, subject to Income Test 4 |
+|  | (e) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is not granted a benefit in his or her own right | $161.76 a week, increased by $161.76 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 3 |
+|  | (f) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a veteran's pension | $161.76 a week, subject to Income Test 3 |
+|  | (g) |  |  |
+|  | (h) |  |  |
+|  | (i) |  |  |
+|  | (j) |  |  |
+| 2. | Maximum increase in respect of a housekeeper |  | $161.76 a week. |
+| 3. |  |  |  |
+| 4. |  |  |  |
+| 5. | Special rate of benefit for persons to whom section [99(4)](#DLM365254) applies |  | $161.76 a week, subject to Income Test 4 |
+
 <details><summary>Amendment history</summary>
 
+- Schedule 9 clause 1(aa): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 9 clause 1(aa): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(aa): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 1(a): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 9 clause 1(a): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(a): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 1(b): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 9 clause 1(b): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(b): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 1(c): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 9 clause 1(c): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(c): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 1(d): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 9 clause 1(d): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(d): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 1(e): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 9 clause 1(e): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(e): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 1(f): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 9 clause 1(f): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(f): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 9 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 5: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 9 clause 5: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 5: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 9 was substituted, as from 1 April 1989, by section [36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 13).
@@ -12319,24 +12362,6 @@ Sections [60JA](#DLM362362), [99](#DLM365254)
 
 </details>
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| 1. | (aa) | To a single beneficiary under the age of 20 who is—<br>- (i) Living with a parent (as that term is defined in section [3(1)](#DLM359124)); and<br>- (ii) Whose benefit commenced on or after 1 July 1998. | $126.92 a week, subject to Income Test 3. |
-|  | (a) | To any other single beneficiary under the age of 25 years without dependent children | $158.65 a week, subject to Income Test 3. |
-|  | (b) | To any other single beneficiary without dependent children | $190.39 a week, subject to Income Test 3. |
-|  | (c) | To a single beneficiary with 1 or more dependent children | $272.70 a week, subject to Income Test 3 |
-|  | (d) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $158.65 a week, subject to Income Test 4 |
-|  | (e) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is not granted a benefit in his or her own right | $158.65 a week, increased by $158.65 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 3 |
-|  | (f) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a veteran's pension | $158.65 a week, subject to Income Test 3 |
-|  | (g) |  |  |
-|  | (h) |  |  |
-|  | (i) |  |  |
-|  | (j) |  |  |
-| 2. | Maximum increase in respect of a housekeeper |  | $158.65 a week. |
-| 3. |  |  |  |
-| 4. |  |  |  |
-| 5. | Special rate of benefit for persons to whom section [99(4)](#DLM365254) applies |  | $158.65 a week, subject to Income Test 4 |
-
 <a id="DLM366655"></a>
 
 ## Schedule 10 Special income exemption in respect of sick benefits from friendly or like society (New Zealand Superannuation payable under section [16](#DLM361050) of this Act, invalids', widows', domestic purposes, and sickness benefits only)
@@ -12378,16 +12403,16 @@ Section [67](#DLM363160)
 
 Section [69](#DLM363181)
 
+|  |  |
+| --- | --- |
+| Maximum rate \_\_\_\_ | $1 a week. |
+
 <details><summary>Amendment history</summary>
 
 - Schedule 12 was substituted, as from 28 September 1982, by section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) Social Security Amendment Act 1982 (1982 No 16).
 - Schedule 12 was substituted, as from 20 July 1983, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/138-social-security-amendment-act-1983.md) Social Security Amendment Act 1983 (1983 No 138).
 
 </details>
-
-|  |  |
-| --- | --- |
-| Maximum rate \_\_\_\_ | $1 a week. |
 
 <a id="DLM366666"></a>
 
@@ -12455,10 +12480,18 @@ Section [124(4)](#DLM365476)
 
 ss [27B](#DLM361221), [27C](#DLM361260), [27H](#DLM361324)
 
+|  |  |  |
+| --- | --- | --- |
+| 1 | To a beneficiary with 1 or more dependent children | $278.04 a week, subject to Income Test 1 |
+| 2 | To a beneficiary without any dependent children | $202.20 a week, subject to Income Test 1 |
+| 3 | For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children. |  |
+
 <details><summary>Amendment history</summary>
 
+- Schedule 16 clause 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 16 clause 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 16 clause 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 16 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 16 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 16 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 16 was amended, as from 1 April 1999, by clause 3 Social Security (Rates of Benefits and Allowances) Order 1999 (SR 1999/58) by substituting “211.82”, “231.09”, and “154.04” for “211.04”, “230.24”, and “'153.47” respectively.
@@ -12475,32 +12508,44 @@ ss [27B](#DLM361221), [27C](#DLM361260), [27H](#DLM361324)
 
 </details>
 
-|  |  |  |
-| --- | --- | --- |
-| 1 | To a beneficiary with 1 or more dependent children | $272.70 a week, subject to Income Test 1 |
-| 2 | To a beneficiary without any dependent children | $198.31 a week, subject to Income Test 1 |
-| 3 | For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children. |  |
-
 <a id="DLM366684"></a>
 
 ## Schedule 17 Rates of domestic purposes benefits
 
 Sections [27G](#DLM361308), [27H](#DLM361324)
 
+|  |  |
+| --- | --- |
+| 1. To a single beneficiary under the age of 18 years without dependent children | $196.35 a week, subject to Income Test 1. |
+| 2. To any other single beneficiary without dependent children | $242.63 a week, subject to Income Test 1. |
+| 3. To a single beneficiary with 1 or more dependent children | $318.75 a week, subject to Income Test 1 |
+| 4. |  |
+| 5. To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit (other than New Zealand superannuation or a veteran's pension) | $202.20 a week, subject to Income Test 2. |
+| 6. To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $202.20 a week, subject to Income Test 1. |
+| 7. To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, New Zealand superannuation or a veteran's pension) | $202.20 a week, subject to Income Test 1. |
+| 8. Notwithstanding anything in clauses 5 to 7 of this Schedule, the rate of the domestic purposes benefit paid to a beneficiary under any provision of those clauses shall not be less than the aggregate of the rates of domestic purposes benefits that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive a domestic purposes benefit; but the rate of benefit payable by virtue of this clause shall not exceed $202.20 a week. |  |
+
 <details><summary>Amendment history</summary>
 
+- Schedule 17 clause 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 17 clause 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 17 clause 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 17 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 17 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 17 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 17 clause 3: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 17 clause 3: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 17 clause 3: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 17 clause 5: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 17 clause 5: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 17 clause 5: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 17 clause 6: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 17 clause 6: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 17 clause 6: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 17 clause 7: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 17 clause 7: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 17 clause 7: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 17 clause 8: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 17 clause 8: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 17 clause 8: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 17 was substituted, as from 1 October 1986, by section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) Social Security Amendment Act 1986 (1986 No 39).
@@ -12537,17 +12582,6 @@ Sections [27G](#DLM361308), [27H](#DLM361324)
 - Schedule 17: clauses 1 to 3 and 5 to 8 were amended, as from 1 April 2007, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60) by substituting “180.54”, “223.10”, “293.08”, “185.92”, “185.92”, “185.92”, and “185.92” for “175.91”, “217.38”, “285.57”, “181.16”, “181.16”, “181.16”, and “181.16”, respectively.
 
 </details>
-
-|  |  |
-| --- | --- |
-| 1. To a single beneficiary under the age of 18 years without dependent children | $192.58 a week, subject to Income Test 1. |
-| 2. To any other single beneficiary without dependent children | $237.97 a week, subject to Income Test 1. |
-| 3. To a single beneficiary with 1 or more dependent children | $312.62 a week, subject to Income Test 1 |
-| 4. |  |
-| 5. To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit (other than New Zealand superannuation or a veteran's pension) | $198.31 a week, subject to Income Test 2. |
-| 6. To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $198.31 a week, subject to Income Test 1. |
-| 7. To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, New Zealand superannuation or a veteran's pension) | $198.31 a week, subject to Income Test 1. |
-| 8. Notwithstanding anything in clauses 5 to 7 of this Schedule, the rate of the domestic purposes benefit paid to a beneficiary under any provision of those clauses shall not be less than the aggregate of the rates of domestic purposes benefits that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive a domestic purposes benefit; but the rate of benefit payable by virtue of this clause shall not exceed $198.31 a week. |  |
 
 <a id="DLM366918"></a>
 
@@ -12917,12 +12951,21 @@ Every accommodation supplement assessed under this Schedule shall be rounded up 
 
 Section [39B](#DLM361667), [69C](#DLM363196)
 
+|  |  |
+| --- | --- |
+| 1. Rate of child disability allowance | $42.94 a week. |
+| 2. Maximum rate of disability allowance under section [69C(1)](#DLM363196) | $56.98 a week. |
+| 3. Rate of special disability allowance under section [69C(5)](#DLM363196) | $35.55 a week. |
+
 <details><summary>Amendment history</summary>
 
+- Schedule 19 clause 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 19 clause 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 19 clause 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 19 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 19 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 19 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 19 clause 3: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 19 clause 3: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 19 clause 3: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 19 was substituted, as from 7 November 1984, by section 4(1) Social Security Amendment Act (No 2) 1984 (1984 No 19).
@@ -12946,12 +12989,6 @@ Section [39B](#DLM361667), [69C](#DLM363196)
 - Schedule 19: clauses 1 to 3 were amended, as from 1 April 2007, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60) by substituting “39.47”, “52.38”, and “32.69” for “38.46”, “51.04”, and “31.85”, respectively.
 
 </details>
-
-|  |  |
-| --- | --- |
-| 1. Rate of child disability allowance | $42.11 a week. |
-| 2. Maximum rate of disability allowance under section [69C(1)](#DLM363196) | $55.88 a week. |
-| 3. Rate of special disability allowance under section [69C(5)](#DLM363196) | $34.87 a week. |
 
 <a id="DLM367157"></a>
 
@@ -12985,10 +13022,16 @@ Section [27N(1)](#DLM361399)
 
 Section [75(3)](#DLM363920), [(4)](#DLM363920)
 
+| 1. To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of a benefit (other than New Zealand superannuation, a veteran's pension, an orphan's benefit, or an unsupported child's benefit) | $35.55 a week. |
+| --- | --- |
+| 2. To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of New Zealand superannuation under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) | An amount which, after income tax is withheld pursuant to tax code “M” (as specified in [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994) is equal to $35.55 a week. |
+
 <details><summary>Amendment history</summary>
 
+- Schedule 22 clause 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 22 clause 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 22 clause 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 22 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 22 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 22 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 22 clause 2: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -13029,10 +13072,6 @@ Section [75(3)](#DLM363920), [(4)](#DLM363920)
 - Schedule 22: clause 2 was amended, as from 1 April 2007, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60) by substituting “32.69” for “31.85”.
 
 </details>
-
-| 1. To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of a benefit (other than New Zealand superannuation, a veteran's pension, an orphan's benefit, or an unsupported child's benefit) | $34.87 a week. |
-| --- | --- |
-| 2. To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of New Zealand superannuation under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) | An amount which, after income tax is withheld pursuant to tax code “M” (as specified in [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994) is equal to $34.87 a week. |
 
 <a id="DLM367400"></a>
 
@@ -13080,12 +13119,21 @@ Section [69A](#DLM363187)
 
 Section [60G](#DLM362169)
 
+|  |  |
+| --- | --- |
+| 1. To a single beneficiary | $161.76 a week, subject to Income Test 3. |
+| 2. To a beneficiary who is married or in a civil union or in a de facto relationship and whose spouse or partner is granted, in his or her own right, an independent youth benefit | $161.76 a week, subject to Income Test 4. |
+| 3. To any other beneficiary who is married or in a civil union or in a de facto relationship and | $161.76 a week, subject to Income Test 3. |
+
 <details><summary>Amendment history</summary>
 
+- Schedule 26 clause 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 26 clause 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 26 clause 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 26 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 26 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 26 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 26 clause 3: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 26 clause 3: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 26 clause 3: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 26 was inserted, as from 1 December 1990, by section [23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) Social Security Amendment Act (No 2) 1990 (1990 No 74)
@@ -13114,12 +13162,6 @@ Section [60G](#DLM362169)
 - Schedule 26: clauses 1 to 3 were amended, as from 1 April 2007, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60) by substituting “148.73” for “144.92”, respectively.
 
 </details>
-
-|  |  |
-| --- | --- |
-| 1. To a single beneficiary | $158.65 a week, subject to Income Test 3. |
-| 2. To a beneficiary who is married or in a civil union or in a de facto relationship and whose spouse or partner is granted, in his or her own right, an independent youth benefit | $158.65 a week, subject to Income Test 4. |
-| 3. To any other beneficiary who is married or in a civil union or in a de facto relationship and | $158.65 a week, subject to Income Test 3. |
 
 <a id="DLM367436"></a>
 
@@ -13483,10 +13525,10 @@ ss [61DB](#DLM362709), [61DD](#DLM362759), [61EA(3)](#DLM362856), [69C(1)](#DLM3
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | For a single person without dependent children | $952.21 |
-| 2 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $1,586.63 |
-| 3 | For a sole parent with 1 dependent child | $1,250.28 |
-| 4 | For any other sole parent | $1,343.07 |
+| 1 | For a single person without dependent children | $970.87 |
+| 2 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $1,617.73 |
+| 3 | For a sole parent with 1 dependent child | $1,274.79 |
+| 4 | For any other sole parent | $1,369.39 |
 
 <a id="DLM367718"></a>
 
@@ -13495,11 +13537,11 @@ ss [61DB](#DLM362709), [61DD](#DLM362759), [61EA(3)](#DLM362856), [69C(1)](#DLM3
 |  |  |  |
 | --- | --- | --- |
 |  |  | Per week |
-| 5 | For a single person aged 16 or 17 years without dependent children | $434.94 |
-| 6 | For any other single person without dependent children | $499.88 |
-| 7 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $726.04 |
-| 8 | For a sole parent with 1 dependent child | $606.57 |
-| 9 | For any other sole parent | $639.05 |
+| 5 | For a single person aged 16 or 17 years without dependent children | $443.46 |
+| 6 | For any other single person without dependent children | $509.68 |
+| 7 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $740.27 |
+| 8 | For a sole parent with 1 dependent child | $618.46 |
+| 9 | For any other sole parent | $651.58 |
 
 <a id="DLM367720"></a>
 
@@ -13508,40 +13550,54 @@ ss [61DB](#DLM362709), [61DD](#DLM362759), [61EA(3)](#DLM362856), [69C(1)](#DLM3
 |  |  |  |
 | --- | --- | --- |
 |  |  | Per week |
-| 10 | For a single person aged 16 or 17 years without dependent children | $470.03 |
-| 11 | For any other single person without dependent children | $544.02 |
-| 12 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $791.53 |
-| 13 | For a sole parent with 1 dependent child | $655.54 |
-| 14 | For any other sole parent | $690.65 |
+| 10 | For a single person aged 16 or 17 years without dependent children | $479.24 |
+| 11 | For any other single person without dependent children | $554.68 |
+| 12 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $807.04 |
+| 13 | For a sole parent with 1 dependent child | $668.39 |
+| 14 | For any other sole parent | $704.19 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 31 clause 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 31 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 31 clause 3: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 3: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 3: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 31 clause 4: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 4: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 4: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 31 clause 5: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 5: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 5: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 31 clause 6: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 6: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 6: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 31 clause 7: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 7: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 7: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 31 clause 8: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 8: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 8: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 31 clause 9: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 9: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 9: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 31 clause 10: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 10: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 10: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 31 clause 11: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 11: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 11: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 31 clause 12: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 12: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 12: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 31 clause 13: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 13: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 13: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 31 clause 14: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Schedule 31 clause 14: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 31 clause 14: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 31: clauses 1 to 14 were amended, as from 1 April 2005, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42) by substituting “843.17”, “1404.94”, “1107.11”, “1189.27”, “385.13”, “442.64”, “642.90”, “537.12”, “565.88”, “416.21”, “478.37”, “694.81”, “580.48”, and “611.56” for “821”, “1,368”, “1,078”, “1,158”, “375”, “431”, “626”, “523”, “551”, “405.27”, “465.79”, “686.54”, “565.22”, and “598.48”, respectively.
@@ -13627,13 +13683,17 @@ Date of notification in *Gazette*: 26 February 2009.
 
 ### 1 General
 
-This is an eprint of the Social Security Act 1964. It incorporates all the amendments to the Act as at 5 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Social Security Act 1964. It incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21): [clauses 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md)
 
 War Pensions Amendment Act 2009 (2009 No 41): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md)
 
