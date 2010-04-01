@@ -10,15 +10,21 @@ gazetted: "2005-04-07"
 
 # Securities Act (ABN AMRO Equity Derivatives New Zealand Limited) Exemption Notice 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/85-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/85-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/85-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/85/en/2008-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/85-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/85-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/85-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/85/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2008
+**Version as at:** 1 April 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (ABN AMRO Equity Derivatives New Zealand Limited) Exemption Notice 2005: expired, on 1 April 2010, by [clause 3](#DLM323116).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -175,6 +181,10 @@ M Chen,<br>Member.
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Securities Act (ABN AMRO Equity Derivatives New Zealand Limited) Exemption Amendment Notice 2008.**
+
 This notice, which comes into force on the day after its notification in the *Gazette* and expires on 31 March 2010, exempts ABN AMRO Equity Derivatives New Zealand Limited, subject to conditions, from certain prospectus requirements of the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) in respect of certain securities called rolling instalments.
 
 The Securities Commission considers that it is appropriate to grant the exemption because the exemption is consistent with Commission policy. In particular—
@@ -184,6 +194,10 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 
 The exemption will allow ABN AMRO Equity Derivatives New Zealand Limited to offer rolling instalments to the public under a registered prospectus that contains information tailored to suit the nature of the product, which is intended to result in investors receiving information that is more relevant and useful than some of the information that would be required to be disclosed if the exemption were not granted.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Securities Act (ABN AMRO Equity Derivatives New Zealand Limited) Exemption Amendment Notice 2008.**
+
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 7 April 2005.
@@ -192,7 +206,7 @@ Date of notification in *Gazette*: 7 April 2005.
 
 ### 1 General
 
-This is a reprint of the Securities Act (ABN AMRO Equity Derivatives New Zealand Limited) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 31 March 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (ABN AMRO Equity Derivatives New Zealand Limited) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 1 April 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -204,7 +218,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -234,3 +248,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Securities Act (ABN AMRO Equity Derivatives New Zealand Limited) Exemption Amendment Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/78-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption.md) (SR 2008/78)
+
+Securities Act (ABN AMRO Equity Derivatives New Zealand Limited) Exemption Notice 2005 (SR 2005/85): [clause 3](#DLM323116)
