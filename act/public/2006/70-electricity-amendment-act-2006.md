@@ -9,13 +9,17 @@ assent: "2006-12-04"
 
 # Electricity Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/70-electricity-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/70-electricity-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/70-electricity-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/70/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/70-electricity-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/70-electricity-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/70-electricity-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/70/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2010
 
 **Assent:** 4 December 2006
 
-This Act is administered by the Ministry of Economic Development.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-The Parliament of New Zealand enacts as follows:
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Economic Development.
 
 <a id="DLM394645"></a>
 
@@ -30,6 +34,12 @@ This Act is the Electricity Amendment Act 2006.
 (1) Section [1](#DLM394645), this section, sections [3](#DLM394647), [6(1) to (3)](#DLM394651), [7](#DLM394688), [9](#DLM394690) (except subsection [(3)](#DLM394690)), [10](#DLM394691), [26(1)](#DLM396271), [27](#DLM396272), [29](#DLM396278) to [31](#DLM396280), and [42](#DLM396292) come into force on the day after the date on which this Act receives the Royal assent.
 
 (2) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Electricity Amendment Act 2006 (except sections 1, 2, 3, 6(1)-(3), 7, 9(1), (2), and (4), 10, 26(1), 27, 29–31, and 42) brought into force, on 1 April 2010, by the [Electricity Amendment Act 2006 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/35-electricity-amendment-act-2006-commencement-order-2010.md#DLM2759116) (SR 2010/35).
+
+</details>
 
 <a id="DLM394647"></a>
 
@@ -451,7 +461,7 @@ Parts [9 to 12](../1992/122-electricity-act-1992.md#DLM282865) are repealed and 
 >
 > - (a) prescribe for each class of registration the minimum standards for registration (including standards relating to required competence, qualifications, and experience) that persons must meet in order to be registered as registered persons and to be issued with practising licences; and
 > - (b) prescribe for each class of registration the terms and conditions subject to which persons are registered as registered persons; and
-> - (c) prescribe for each class of registration the telins and conditions subject to which practising licences are issued; and
+> - (c) prescribe for each class of registration the terms and conditions subject to which practising licences are issued; and
 > - (d) prescribe requirements relating to the completion of competence programmes in respect of persons who—
 >   - (i) apply for practising licences or provisional licences; or
 >   - (ii) hold practising licences or provisional licences; or
@@ -694,7 +704,7 @@ Parts [9 to 12](../1992/122-electricity-act-1992.md#DLM282865) are repealed and 
 >
 > (3) The conditions referred to in subsection (2)(b) and (c) may be in addition to, or instead of, any other limits that would otherwise apply in respect of the class of registration concerned.
 >
-> (4) The Board may, by written notice to a registered person, revoke, amend, or add to any teiiii or condition imposed under subsection (1).
+> (4) The Board may, by written notice to a registered person, revoke, amend, or add to any term or condition imposed under subsection (1).
 >
 > (5) Subsection (1)(a) is subject to subsection (4) and section 107.
 >
@@ -745,7 +755,7 @@ Parts [9 to 12](../1992/122-electricity-act-1992.md#DLM282865) are repealed and 
 > - (a) the Board's decision; and
 > - (b) the person's right of appeal to a District Court against the decision.
 >
-> (4) For the purposes of subsection (1)(c), the Board may, if it thinks fit, disregard a breach of a teiiii or condition of the practising licence.
+> (4) For the purposes of subsection (1)(c), the Board may, if it thinks fit, disregard a breach of a term or condition of the practising licence.
 >
 > (5) The Board may require a registered person to complete a competence programme before it renews that person's practising licence (regardless of whether or not the Board is satisfied of the matters referred to in subsection (1)(a) to (d)) if the person is required to complete a competence programme when applying for a renewal of the licence in accordance with a condition or requirement imposed by a notice published under section 85.
 >
@@ -941,7 +951,7 @@ Parts [9 to 12](../1992/122-electricity-act-1992.md#DLM282865) are repealed and 
 >
 > #### 115 Employer licence
 >
-> (1) A person is, on application in the prescribed folin (if any) and on payment of the prescribed fee (if any), entitled to be issued with an employer licence by the Board if the person satisfies the Board that the person will at all times maintain a system of operation—
+> (1) A person is, on application in the prescribed form (if any) and on payment of the prescribed fee (if any), entitled to be issued with an employer licence by the Board if the person satisfies the Board that the person will at all times maintain a system of operation—
 >
 > - (a) that complies with the requirements that are prescribed by regulations; and
 > - (b) that is sufficient to ensure that employees of that person who do, or assist in doing, prescribed electrical work—
@@ -1122,11 +1132,11 @@ Parts [9 to 12](../1992/122-electricity-act-1992.md#DLM282865) are repealed and 
 >
 > #### 128 Matters to be contained in register
 >
-> (1) The register must contain all of the following information, to the extent that the infolmation is relevant, for each registered person:
+> (1) The register must contain all of the following information, to the extent that the information is relevant, for each registered person:
 >
 > - (a) full name; and
 > - (b) street address, telephone number, and email address (if any); and
-> - (c) the following infonnation about the status and history of the person's registration and practising licence (if any):
+> - (c) the following information about the status and history of the person's registration and practising licence (if any):
 >   - (i) the class or classes of registration in respect of which the person is registered; and
 >   - (ii) the date on which the person was first registered in respect of each of those classes; and
 >   - (iii) whether, in respect of each of those classes, the person holds a current practising licence; and
@@ -1159,7 +1169,7 @@ Parts [9 to 12](../1992/122-electricity-act-1992.md#DLM282865) are repealed and 
 >
 > - (a) all of the information referred to in subsection (1), to the extent that the information is relevant, in relation to a person who was formerly a registered person; and
 > - (b) all of the information referred to in subsection (2), to the extent that the information is relevant, in relation to a person who was formerly a provisional licence holder or formerly an employer licence holder; and
-> - (c) all other infounation and documentation that is prescribed as information and documentation that must be included in the register.
+> - (c) all other information and documentation that is prescribed as information and documentation that must be included in the register.
 >
 > (4) The register may contain any other information or documentation that the Registrar considers necessary or desirable for the purposes of the register.
 >
@@ -1258,7 +1268,7 @@ Parts [9 to 12](../1992/122-electricity-act-1992.md#DLM282865) are repealed and 
 >   - (i) required to do so by regulations made under section 169; or
 >   - (ii) directed to do so by the Board.
 >
-> (2) For the purposes of subsection (1)(b), the Board may direct the Registrar to restrict public access to any infoiination or documents referred to in that paragraph if, in the opinion of the Board, it is not necessary, or it is not desirable, for the information or documents to be publicly available.
+> (2) For the purposes of subsection (1)(b), the Board may direct the Registrar to restrict public access to any information or documents referred to in that paragraph if, in the opinion of the Board, it is not necessary, or it is not desirable, for the information or documents to be publicly available.
 >
 > #### 138 Search of register
 >
@@ -1487,7 +1497,7 @@ Parts [9 to 12](../1992/122-electricity-act-1992.md#DLM282865) are repealed and 
 > (3) An order under subsection (2) continues in force until—
 >
 > - (a) the investigator determines that the complaint should not be considered by the Board; or
-> - (b) the Board detemiines that it should not exercise its disciplinary powers under section 147M; or
+> - (b) the Board determines that it should not exercise its disciplinary powers under section 147M; or
 > - (c) the Board does any of the things authorised by section 147M.
 >
 > (4) The Board may make an order under subsection (2) on the recommendation of the investigator or on its own motion.
@@ -1697,7 +1707,7 @@ Parts [9 to 12](../1992/122-electricity-act-1992.md#DLM282865) are repealed and 
 > - (a) any decision of the Board to decline to register the person or to decline to issue a licence to the person or to decline to renew the licence of the person:
 > - (b) any decision of the Board to decline to issue a limited certificate under section 78 to the person or to decline to renew the limited certificate of the person:
 > - (c) any decision of the Board to suspend or cancel the person's registration or licence:
-> - (d) any decision of the Board to impose any term or condition in relation to the person's registration or licence or to vary any of those teaks or conditions:
+> - (d) any decision of the Board to impose any term or condition in relation to the person's registration or licence or to vary any of those terms or conditions:
 > - (e) any decision, direction, or order under any of sections 108, 109, 120, 133, 137, and 153 or Part 11 (except section 147C).
 >
 > (2) For the purposes of this Part, any decision of the Plumbers, Gasfitters, and Drainlayers Board acting under this Act must be treated as a decision of the Board.
@@ -1770,7 +1780,7 @@ Section [149](../1992/122-electricity-act-1992.md#DLM283199) is repealed and the
 > - (a) to designate classes of registration for the purposes of Part 10:
 > - (b) to specify for each of those classes the prescribed electrical work that a person is authorised to do, or assist in doing, by virtue of being a registered person of a particular class and holding a current practising licence:
 > - (c) to prescribe the minimum standards for registration for each of those classes that persons must meet in order to be registered as registered persons and to be issued with practising licences:
-> - (d) to prescribe the temis and conditions subject to which persons are registered and licences are issued:
+> - (d) to prescribe the terms and conditions subject to which persons are registered and licences are issued:
 > - (e) to prescribe standards or requirements relating to competent and safe work practices and the testing of those practices:
 > - (f) to recognise appropriate overseas qualifications, certificates, registration, or licences for the purposes of registering persons and issuing licences under Part 10:
 > - (g) to consider applications for registration and licences under Part 10, and to register persons and issue licences in proper cases:
@@ -1939,7 +1949,7 @@ Sections [160 to 163](../1992/122-electricity-act-1992.md#DLM283339) are repeale
 >
 > - (a) the person takes an action knowing that the action is reasonably likely to cause serious harm to any person or significant property damage; and
 > - (b) the action is contrary to a provision of this Act; and
-> - (c) the person fails to take all practicable steps to prevent the serious halm or significant property damage.
+> - (c) the person fails to take all practicable steps to prevent the serious harm or significant property damage.
 >
 > (2) Every person commits an offence if—
 >
@@ -2457,8 +2467,18 @@ The definition of **infringement notice** in section [2(1)](../1957/87-summary-p
 
 .
 
-**Legislative history**
+**Notes**
 
-21 November 2006 Divided from Energy Safety Review Bill (Bill 269-2) as Bill 269-3B
+### 1 General
 
-23 November 2006 Third reading
+This is an eprint of the Electricity Amendment Act 2006. The eprint incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Electricity Amendment Act 2006 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/35-electricity-amendment-act-2006-commencement-order-2010.md#DLM2759116) (SR 2010/35)
