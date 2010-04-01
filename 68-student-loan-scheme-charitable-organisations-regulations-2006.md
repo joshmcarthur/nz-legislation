@@ -10,9 +10,9 @@ gazetted: "2006-03-30"
 
 # Student Loan Scheme (Charitable Organisations) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/68/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/68/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2009
+**Version as at:** 1 April 2010
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Student Loan Scheme (Charitable Organisations) Regulations 2006 is administered by the Inland Revenue Department.
+These regulations are administered by the Inland Revenue Department.
 
 Pursuant to [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -91,6 +91,7 @@ These regulations come into force on 1 April 2006.
 | New Zealand Vietnam Health Trust |
 | OMF New Zealand |
 | Oxfam International |
+| Partners Relief and Development NZ |
 | Pax Christi International |
 | Pioneers (New Zealand) |
 | Presbyterian Church of Aotearoa New Zealand |
@@ -124,6 +125,7 @@ These regulations come into force on 1 April 2006.
 
 <details><summary>Amendment history</summary>
 
+- Schedule Partners Relief and Development NZ: inserted, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/28-student-loan-scheme-charitable-organisations-amendment-regulations-2010.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2010 (SR 2010/28).
 - Schedule Australian Volunteers International: inserted, on 1 April 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/29-student-loan-scheme-charitable-organisations-amendment-regulations-2009.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2009 (SR 2009/29).
 - Schedule Bright Hope International Trust: inserted, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/46-student-loan-scheme-charitable-organisations-amendment-regulations-2007.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2007 (SR 2007/46).
 - Schedule Campus Crusade for Christ, New Zealand: revoked, on 1 April 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/29-student-loan-scheme-charitable-organisations-amendment-regulations-2009.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2009 (SR 2009/29).
@@ -152,7 +154,7 @@ Date of notification in *Gazette*: 30 March 2006.
 
 ### 1 General
 
-This is a reprint of the Student Loan Scheme (Charitable Organisations) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 April 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Loan Scheme (Charitable Organisations) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -164,7 +166,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -192,6 +194,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Student Loan Scheme (Charitable Organisations) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/28-student-loan-scheme-charitable-organisations-amendment-regulations-2010.md) (SR 2010/28)
 
 [Student Loan Scheme (Charitable Organisations) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/29-student-loan-scheme-charitable-organisations-amendment-regulations-2009.md) (SR 2009/29)
 
