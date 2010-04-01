@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2010-01-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 January 2010
+**Version as at:** 1 April 2010
 
 **Assent:** 7 November 2006
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Insolvency Act 2006 is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Economic Development.
 
 <a id="DLM385802"></a>
 
@@ -2489,7 +2489,7 @@ If the bankrupt does not appear for the examination at the appointed time and ha
 
 #### 182 Assignee may examine company documents, personnel, and shareholders
 
-(1) If authorised by the court, the Assignee or a person appointed by the Assignee may exercise the powers set out in subsection (2) in relation to a company that is deemed to be controlled by the bankrupt and an associate or associates according to the criteria listed in section YC 1 of the Income Tax Act 2007.
+(1) If authorised by the court, the assignee or a person appointed by the assignee may exercise the power set out in subsection (2) in relation to a company that is associated with the bankrupt under [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007.
 
 (2) The Assignee may—
 
@@ -2502,7 +2502,7 @@ If the bankrupt does not appear for the examination at the appointed time and ha
 
 <details><summary>Amendment history</summary>
 
-- Section 182(1): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 182(1): substituted, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -7307,7 +7307,7 @@ The principal Act applies to any debtor who is admitted to the no asset procedur
 
 ### 1 General
 
-This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Act as at 7 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -7350,7 +7350,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 [Insolvency Amendment Act 2009](../2009/52-insolvency-amendment-act-2009.md#DLM1832117) (2009 No 52)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 863](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179069)
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902), [863](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179069)
 
 Insolvency (Maximum Priority Amount) Order 2009 (SR 2009/228): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/228-insolvency-maximum-priority-amount-order-2009.md)
 
