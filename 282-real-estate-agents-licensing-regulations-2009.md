@@ -10,7 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Licensing) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2009-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2010
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Sir Peter Blanchard, Administrator of the Government
 At Wellington this 28th day of September 2009
 
 Present:<br>His Excellency the Administrator of the Government in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [section 156](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152166) of the Real Estate Agents Act 2008, His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -86,15 +94,13 @@ see reg 4(3) above — reg 12(2) only
 
 #### 5 Transitional forms
 
-The forms in [Schedule 1](#DLM2375708) specified in the first column of the following table must be used in respect of the matters specified in the third column:
+<details><summary>Amendment history</summary>
 
-|  |  |  |
-| --- | --- | --- |
-| **Form** | **Relevantsection of Act** | **Matter** |
-| [T1](#DLM2375720) | [166](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152180) | Application for renewal of a licence (where an individual is deemed to be licensed as an agent) |
-| [T2](#DLM2375722) | [166](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152180) | Application for renewal of a licence (where a company is deemed to be licensed as an agent) |
-| [T3](#DLM2375724) | [167](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152181) | Application for renewal of a licence (where an individual is deemed to be licensed as a branch manager) |
-| [T4](#DLM2375726) | [167](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152181) | Application for renewal of a licence (where an individual is deemed to be licensed as a salesperson) |
+- Regulation 5: expired, on 1 April 2010, by [regulation 4(1)](#DLM2377628).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM2377630"></a>
 
@@ -258,587 +264,11 @@ The [Real Estate Agents Regulations 1977](https://github.com/joshmcarthur/nz-leg
 
 [r 5](#DLM2375713)
 
-<a id="DLM2375720"></a>
+<details><summary>Amendment history</summary>
 
-### Form T1 Application for renewal of licence by individual deemed to be licensed agent
+- Schedule 1: expired, on 1 April 2010, by [regulation 4(1)](#DLM2377628).
 
-[Section 166](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152180), Real Estate Agents Act 2008
-
-###### **Real Estate Agents Authority**
-
-###### Licence history
-
-I am deemed to hold an agent’s licence under the [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900).
-
-Licence registration number:
-
-###### Details of applicant
-
-Surname:
-
-Given name(s):
-
-Other names: \[*specify any other name(s) that you use or have used*\]
-
-Date of birth:
-
-Home address:
-
-Business address:
-
-Address for communications: \[*specify preferred address for communications. If your preferred address for communications is not the home address or business address specified above, provide details of your preferred address for communications (for example, specify an email address or postal address).*\]
-
-###### Telephone numbers
-
-Business:
-
-Home:
-
-Mobile:
-
-Fax:
-
-###### Identification
-
-Driver licence number: \[*number*\], version number: \[*number*\]
-
-**or**
-
-Passport number: \[*number*\], nationality as shown on passport: \[*nationality*\]
-
-###### Current workplace (if any)
-
-Name and address of real estate agency business:
-
-Name of franchise group or marketing group under which the above real estate agency business operates (if any):
-
-###### Continuing education (if any)
-
-\[*Select the paragraph below that applies.*\]
-
-I have completed the following continuing education as required by the Real Estate Agents Authority: \[*specify details*\]. My evidence that I have completed that continuing education is \[*specify proof of continuing education as required by the Registrar*\].
-
-***or***
-
-I am not required to complete any continuing education because \[*specify reason*\].
-
-###### Other matters
-
-\[*Strike out the following paragraph if it does not apply.*\]
-
-I have not been convicted, whether in New Zealand or another country, of a crime involving dishonesty (or of a crime that, if committed in New Zealand, would be a crime involving dishonesty) within the 10 years preceding this application.
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-I have not been convicted of an offence under [section 14](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96911), [17 to 22](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96942), or [24](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96950) of the Fair Trading Act 1986 within the 5 years preceding this application.
-
-###### \[*Select the paragraph below that applies.*\]
-
-There are no unsatisfied judgments against me in any court.
-
-***or***
-
-Judgments obtained against me that are still unsatisfied are on the list attached to this application.
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-My licence or certificate of approval has not been cancelled within the preceding 5 years and my licence is not suspended.
-
-I am/am not\* subject to an order made, or a notice given, under the law of a country, State, or territory outside New Zealand within the preceding 5 years that prohibits me from acting as an agent, a branch manager, or a salesperson (or equivalent) in that country, State, or territory.
-
-|  |
-| --- |
-| \*Select one. |
-
-Details (if you are subject to an order or notice): \[*specify details of the order or notice to which you are subject (if any), and provide reasons why you are still a fit and proper person to hold a licence*\].
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-I am not an officer of a licensee company, a chief executive officer of a licensee company, or a branch manager who has been disqualified from holding a licence or whose licence has been suspended under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md).
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-I am not prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated body under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508).
-
-###### I am/am not\* a lawyer or conveyancing practitioner who is subject to the provisions of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
-
-|  |
-| --- |
-| \*Select one. |
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-I am not an undischarged bankrupt nor am I subject to [subpart 4 of Part 5](../../../act/public/2006/55-insolvency-act-2006.md#DLM387707) of the Insolvency Act 2006.
-
-###### There are/are no\* other circumstances that would or might make me not a fit and proper person to hold a licence.
-
-|  |
-| --- |
-| \*Select one. |
-
-Details of other circumstances (if applicable): \[*specify details of any other circumstances that would or might make you not a fit and proper person to hold a licence*\].
-
-###### Referees
-
-\[*Provide the names, addresses, and telephone numbers of 2 referees who have known you for at least 12 months and who are not related to you. One referee must be a current licensee. The other referee must not be a current or former licensee or have held an agent's licence or a branch manager's or salesperson's certificate of approval under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md).*\]
-
-Name:
-
-Postal address:
-
-Telephone number:
-
-Name:
-
-Postal address:
-
-Telephone number:
-
-###### Consent and certification
-
-I consent to the making of inquiries to, and the exchange of information with, the authorities in New Zealand or in any participating jurisdiction regarding matters relevant to this application.
-
-I certify that the above particulars are true and correct.
-
-Date:
-
-Signature:
-
-Name: \[*print name*\]
-
-(applicant)
-
-**Notes**
-
-- (1) This form must be used to renew for the first time a licence that was originally issued under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) and that is deemed by [section 166](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152180) of the Real Estate Agents Act 2008 to be a licence under that Act. [Form 7](#DLM2375741) must be used for all subsequent licence renewals.
-- (2) A copy of this application, together with the prescribed fee, and any supporting documents (including sufficient authorisation to release information concerning the applicant's criminal history and any proof of continuing education undertaken that is required by the Registrar) must be sent to the Registrar. Fees are prescribed by the Authority by *Gazette* notice and can be found on the Authority's Internet site.
-- (3) A person who does not have either a driver licence or passport as proof of identity must contact the Registrar, who may agree to accept some other form of proof on a case-by-case basis and at the discretion of the Registrar.
-- (4) An applicant who provides misleading or false information commits an offence and is liable to a penalty of a fine not exceeding $40,000.
-
-<a id="DLM2375722"></a>
-
-### Form T2 Application for renewal of agent’s licence by company deemed to be licensed agent
-
-[Section 166](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152180), Real Estate Agents Act 2008
-
-###### **Real Estate Agents Authority**
-
-###### Licence history
-
-The company is deemed to hold an agent’s licence under the [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900).
-
-Licence registration number:
-
-###### Details of applicant company
-
-Company name:
-
-Trading name of business:
-
-Name of franchise group or marketing group (if any):
-
-Address of registered office:
-
-Address of principal place of business (if different from above):
-
-Address for communications: \[*specify preferred address for communications. If the preferred address for communications is not one of the addresses specified above, provide details of the preferred address for communications (for example, specify an email address or postal address).*\]
-
-Contact person for inquiries about this application:
-
-Telephone number:
-
-Email address:
-
-###### Officer(s) of the company licensed as agent
-
-Details of the officer/officers\* of the company who is/are\* licensed as an agent as required by [section 44(2)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152017) of the Real Estate Agents Act 2008 are:
-
-|  |
-| --- |
-| \*Select one. |
-
-\[*List the name, position in company, and licence registration number of each officer.*\]
-
-###### All officers of the company
-
-Details of all officers of the company, including the officer(s) listed above, are:
-
-\[*List the following details of all officers of the company (or persons who will be officers of the company if this application is granted):*
-
-- *name of officer:*
-- *position in company:*
-- *any other name(s) that are used or have been used:*
-- *address:*
-- *telephone number:*
-- *mobile number:*
-- *email address:*
-- *driver licence number and version number or passport number and nationality as shown on the passport:*
-- *the names, addresses, and telephone numbers of 2 referees who have known the officer for at least 12 months and who are not related to the officer. One referee may be a current licensee. The other referee must not be a current or former licensee or have held an agent's licence or a branch manager's or salesperson's certificate of approval under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md).*\]
-
-Every officer identified above is, by reason of his or her personal character and financial position, a proper person to be an officer of a licensee company for the purposes of [section 43(1)(c)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152015) of the Real Estate Agents Act 2008.
-
-\[*If any officer of the company is unable to fulfil the criteria to be a proper person, strike out the above paragraph and provide the name of the officer, their position in the company, and details explaining why the officer is not, or may not be, a proper person by reason of personal character or financial position.*\]
-
-###### Other matters
-
-\[*Select the paragraph below that applies.*\]
-
-There are no unsatisfied judgments against the company in any court.
-
-***or***
-
-Judgments obtained against the company that are still unsatisfied are on the list attached to this application.
-
-###### Consent and certification
-
-I consent to the making of inquiries to, and the exchange of information with, the authorities in New Zealand or in any participating jurisdiction regarding matters relevant to this application.
-
-I certify that the above particulars are true and correct and that I am duly authorised to make this application.
-
-Date:
-
-Signature:
-
-Name: \[*print name*\]
-
-Position in the company:
-
-**Notes**
-
-- (1) This form must be used to renew for the first time a licence that was originally issued under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) and that is deemed by [section 166](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152180) of the Real Estate Agents Act 2008 to be a licence under that Act. [Form 8](#DLM2375743) must be used for all subsequent licence renewals.
-- (2) A copy of this application, together with the prescribed fee, and any supporting documents (including sufficient authorisation to release information concerning the criminal history of **every officer of the company**) must be sent to the Registrar. Fees are prescribed by the Authority by *Gazette* notice and can be found on the Authority's Internet site.
-- (3) If a person does not have either a driver licence or passport as proof of identity, the Registrar may agree to accept some other form of proof on a case-by-case basis and at the discretion of the Registrar.
-- (4) An applicant who provides misleading or false information commits an offence and is liable to a penalty, in the case of an individual, of a fine not exceeding $40,000 or, in the case of a company, of a fine not exceeding $100,000.
-
-<a id="DLM2375724"></a>
-
-### Form T3 Application for renewal of licence by individual deemed to be licensed branch manager
-
-[Section 167](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152181), Real Estate Agents Act 2008
-
-###### **Real Estate Agents Authority**
-
-###### Licence history
-
-I am deemed to hold a branch manager's licence under the [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900).
-
-Licence registration/Certificate of approval\* number:
-
-|  |
-| --- |
-| \*Select one. |
-
-###### Details of applicant
-
-Surname:
-
-Given name(s):
-
-Other names: \[*specify any other name(s) that you use or have used*\]
-
-Date of birth:
-
-Home address:
-
-Business address:
-
-Address for communications: \[*specify preferred address for communications. If your preferred address for communications is not the home address or business address specified above, provide details of your preferred address for communications (for example, specify an email address or postal address).*\]
-
-###### Telephone numbers
-
-Business:
-
-Home:
-
-Mobile:
-
-Fax:
-
-###### Identification
-
-Driver licence number: \[*number*\], version number: \[*number*\]
-
-**or**
-
-Passport number: \[*number*\], nationality as shown on passport: \[*nationality*\]
-
-###### Current workplace (if any)
-
-Name and address of real estate agency business:
-
-Name of franchise group or marketing group under which the above real estate agency business operates (if any):
-
-###### Continuing education (if any)
-
-\[*Select the paragraph below that applies.*\]
-
-I have completed the following continuing education as required by the Real Estate Agents Authority: \[*specify details*\]. My evidence that I have completed that continuing education is \[*specify proof of continuing education as required by the Registrar*\].
-
-***or***
-
-I am not required to complete any continuing education because \[*specify reason*\].
-
-###### Other matters
-
-\[*Strike out the following paragraph if it does not apply.*\]
-
-I have not been convicted, whether in New Zealand or another country, of a crime involving dishonesty (or of a crime that, if committed in New Zealand, would be a crime involving dishonesty) within the 10 years preceding this application.
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-I have not been convicted of an offence under [section 14](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96911), [17 to 22](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96942), or [24](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96950) of the Fair Trading Act 1986 within the 5 years preceding this application.
-
-###### \[*Select the paragraph below that applies.*\]
-
-There are no unsatisfied judgments against me in any court.
-
-***or***
-
-Judgments obtained against me that are still unsatisfied are on the list attached to this application.
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-My licence or certificate of approval has not been cancelled within the preceding 5 years and my licence is not suspended.
-
-I am/am not\* subject to an order made, or a notice given, under the law of a country, State, or territory outside New Zealand within the preceding 5 years that prohibits me from acting as an agent, a branch manager, or a salesperson (or equivalent) in that country, State, or territory.
-
-|  |
-| --- |
-| \*Select one. |
-
-Details (if you are subject to an order or notice): \[*specify details of the order or notice to which you are subject (if any), and provide reasons why you are still a fit and proper person to hold a licence*\].
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-I am not an officer of a licensee company, a chief executive officer of a licensee company, or a branch manager who has been disqualified from holding a licence or whose licence has been suspended under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md).
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-I am not prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated body under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508).
-
-###### I am/am not\* a lawyer or conveyancing practitioner who is subject to the provisions of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
-
-|  |
-| --- |
-| \*Select one. |
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-I am not an undischarged bankrupt nor am I subject to [subpart 4 of Part 5](../../../act/public/2006/55-insolvency-act-2006.md#DLM386494) of the Insolvency Act 2006.
-
-###### There are/are no\* other circumstances that would or might make me not a fit and proper person to hold a licence.
-
-|  |
-| --- |
-| \*Select one. |
-
-Details of other circumstances (if applicable): \[*specify details of any other circumstances that would or might make you not a fit and proper person to hold a licence*\].
-
-###### Referees
-
-\[*Provide the names, addresses, and telephone numbers of 2 referees who have known you for at least 12 months and who are not related to you. One referee must be a current licensee. The other referee must not be a current or former licensee or have held an agent's licence or a branch manager's or salesperson's certificate of approval under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md).*\]
-
-Name:
-
-Postal address:
-
-Telephone number:
-
-Name:
-
-Postal address:
-
-Telephone number:
-
-###### Consent and certification
-
-I consent to the making of inquiries to, and the exchange of information with, the authorities in New Zealand or in any participating jurisdiction regarding matters relevant to this application.
-
-I certify that the above particulars are true and correct.
-
-Date:
-
-Signature:
-
-Name: \[*print name*\]
-
-(applicant)
-
-**Notes**
-
-- (1) This form must be used to renew for the first time a licence that is deemed by[section 167](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152181) of the Real Estate Agents Act 2008 to be a licence under that Act. [Form 7](#DLM2375741) must be used for all subsequent licence renewals.
-- (2) A copy of this application, together with the prescribed fee, and any supporting documents (including sufficient authorisation to release information concerning the applicant's criminal history and any proof of continuing education undertaken that is required by the Registrar) must be sent to the Registrar. Fees are prescribed by the Authority by *Gazette* notice and can be found on the Authority's Internet site.
-- (3) A person who does not have either a driver licence or passport as proof of identity must contact the Registrar, who may agree to accept some other form of proof on a case-by-case basis and at the discretion of the Registrar.
-- (4) An applicant who provides misleading or false information commits an offence and is liable to a penalty of a fine not exceeding $40,000.
-
-<a id="DLM2375726"></a>
-
-### Form T4 Application for renewal of licence by individual deemed to be licensed salesperson
-
-[Section 167,](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152181) Real Estate Agents Act 2008
-
-###### **Real Estate Agents Authority**
-
-###### Licence history
-
-I am deemed to hold a salesperson's licence under the [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900).
-
-Licence registration/Certificate of approval\* number:
-
-|  |
-| --- |
-| \*Select one. |
-
-###### Details of applicant
-
-Surname:
-
-Given name(s):
-
-Other names: \[*specify any other name(s) that you use or have used*\]
-
-Date of birth:
-
-Home address:
-
-Business address:
-
-Address for communications: \[*specify preferred address for communications. If your preferred address for communications is not the home address or business address specified above, provide details of your preferred address for communications (for example, specify an email address or postal address).*\]
-
-###### Telephone numbers
-
-Business:
-
-Home:
-
-Mobile:
-
-Fax:
-
-###### Identification
-
-Driver licence number: \[*number*\], version number: \[*number*\]
-
-**or**
-
-Passport number: \[*number*\], nationality as shown on passport: \[*nationality*\]
-
-###### Current workplace (if any)
-
-Name and address of real estate agency business:
-
-Name of franchise group or marketing group under which the above real estate agency business operates (if any):
-
-Name of agent or branch manager who will supervise my work (if applicable):
-
-Address of supervising agent or branch manager:
-
-Telephone number:
-
-Licence registration number:
-
-###### Continuing education (if any)
-
-\[*Select the paragraph below that applies.*\]
-
-I have completed the following continuing education as required by the Real Estate Agents Authority: \[*specify details*\]. My evidence that I have completed that continuing education is \[*specify proof of continuing education as required by the Registrar*\].
-
-***or***
-
-I am not required to complete any continuing education because \[*specify reason*\].
-
-###### Other matters
-
-\[*Strike out the following paragraph if it does not apply.*\]
-
-I have not been convicted, whether in New Zealand or another country, of a crime involving dishonesty (or of a crime that, if committed in New Zealand, would be a crime involving dishonesty) within the 10 years preceding this application.
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-I have not been convicted of an offence under [section 14](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96911), [17 to 22](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96942), or [24](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96950) of the Fair Trading Act 1986 within the 5 years preceding this application.
-
-###### \[*Select the paragraph below that applies.*\]
-
-There are no unsatisfied judgments against me in any court.
-
-***or***
-
-Judgments obtained against me that are still unsatisfied are on the list attached to this application.
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-My licence or certificate of approval has not been cancelled within the preceding 5 years and my licence is not suspended.
-
-I am/am not\* subject to an order made, or a notice given, under the law of a country, State, or territory outside New Zealand within the preceding 5 years that prohibits me from acting as an agent, a branch manager, or a salesperson (or equivalent) in that country, State, or territory.
-
-|  |
-| --- |
-| \*Select one. |
-
-Details (if you are subject to an order or notice): \[*specify details of the order or notice to which you are subject (if any), and provide reasons why you are still a fit and proper person to hold a licence*\].
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-I am not an officer of a licensee company, a chief executive officer of a licensee company, or a branch manager who has been disqualified from holding a licence or whose licence has been suspended under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md).
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-I am not prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated body under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508).
-
-###### I am/am not\* a lawyer or conveyancing practitioner who is subject to the provisions of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
-
-|  |
-| --- |
-| \*Select one. |
-
-###### \[*Strike out the following paragraph if it does not apply.*\]
-
-I am not an undischarged bankrupt nor am I subject to [subpart 4 of Part 5](../../../act/public/2006/55-insolvency-act-2006.md#DLM386494) of the Insolvency Act 2006.
-
-###### There are/are no\* other circumstances that would or might make me not a fit and proper person to hold a licence.
-
-|  |
-| --- |
-| \*Select one. |
-
-Details of other circumstances (if applicable): \[*specify details of any other circumstances that would or might make you not a fit and proper person to hold a licence*\].
-
-###### Referees
-
-\[*Provide the names, addresses, and telephone numbers of 2 referees who have known you for at least 12 months and who are not related to you. One referee may be a current licensee. The other referee must not be a current or former licensee or have held an agent's licence or a branch manager's or salesperson's certificate of approval under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md).*\]
-
-Name:
-
-Postal address:
-
-Telephone number:
-
-Name:
-
-Postal address:
-
-Telephone number:
-
-###### Consent and certification
-
-I consent to the making of inquiries to, and the exchange of information with, the authorities in New Zealand or in any participating jurisdiction regarding matters relevant to this application.
-
-I certify that the above particulars are true and correct.
-
-Date:
-
-Signature:
-
-Name: \[*print name*\]
-
-(applicant)
-
-**Notes**
-
-- (1) This form must be used to renew for the first time a licence that is deemed by [section 167](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152181) of the Real Estate Agents Act 2008 to be a licence under that Act. [Form 7](#DLM2375741) must be used for all subsequent licence renewals.
-- (2) A copy of this application, together with the prescribed fee, and any supporting documents (including sufficient authorisation to release information concerning the applicant's criminal history and any proof of continuing education undertaken that is required by the Registrar) must be sent to the Registrar. Fees are prescribed by the Authority by *Gazette* notice and can be found on the Authority's Internet site.
-- (3) A person who does not have either a driver licence or passport as proof of identity must contact the Registrar, who may agree to accept some other form of proof on a case-by-case basis and at the discretion of the Registrar.
-- (4) An applicant who provides misleading or false information commits an offence and is liable to a penalty of a fine not exceeding $40,000.
+</details>
 
 <a id="DLM2375710"></a>
 
@@ -1708,36 +1138,53 @@ Membership of the Royal Institution of Chartered Surveyors as a member or fellow
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM2377639"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which (except for *[regulation 12](#DLM2375701)*) come into force on 17 November 2009, prescribe—
-
-- the qualifications necessary before a person is entitled to be licensed as an agent, a branch manager, or a salesperson under the [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900) (the **Act**); and
-- the qualifications required in order to renew an agent's, branch manager's, or salesperson's licence; and
-- the processes that must be followed, and the forms that must be used, when applying to renew an existing licence or obtain a new licence; and
-- how to object to an application for a licence; and
-- the changes of circumstance that a licensee must notify to the Registrar.
-
-The forms in *[Schedule 1](#DLM2375708)* must be used to renew, for the first time, a licence or certificate of approval that was originally issued under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) and that is deemed by [section 166](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152180) or [section 167](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152181) to be a licence under the Act. The schedule that contains these forms will automatically expire on 31 March 2010, by which date all deemed licences will have either been renewed or lapsed. After the initial renewal of a deemed licence using the appropriate form in *[Schedule 1](#DLM2375708)*, licensees must then use *[form 7](#DLM2375741) in Schedule 2* for all subsequent applications to renew their licence.
-
-In relation to the prescribed qualifications for existing licensees and applicants for new licences, the following regulations apply:
-
-- *[regulation 11](#DLM2375716)* applies to applicants for a new licence in the period 17 November 2009 to 30 June 2010. This regulation automatically expires at the close of 30 June 2010, after which date only persons holding the qualifications specified in *[regulation 12](#DLM2375701)* will be eligible to obtain a new licence:
-- *[regulation 12](#DLM2375701)* comes into force on 1 July 2010. It sets out the qualification that must be held by an applicant for a new agent's, branch manager's, or salesperson's licence, from that date forward. Subclause (2) of this regulation provides that the successful completion of certain papers toward a Graduate Diploma in Business Studies (Real Estate) at Massey University, or a combination of polytechnic modules and certain of those papers, qualifies a person to apply for a branch manager's or agent's licence under this regulation. This subclause expires at the end of 31 December 2010, meaning a person who applies for a new branch manager's or agent's licence after that date will no longer be able to rely on those papers to establish his or her eligibility to be granted a new licence:
-- *regulation 13* applies to existing licensees who wish to renew their licence. A person who already holds a licence is not required to obtain the same qualifications that a person who applies for a new licence must hold. Rather, *[regulation 13](#DLM2377612)* provides that the qualifications required in order to renew a licence are the training, qualifications, or experience that entitled the licensee to obtain their licence (or certificate of approval under the 1976 Act) in the first place.
-
-The Act, which also comes fully into force on 17 November 2009, replaces the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) and introduces a new regulatory regime for the real estate industry. In addition to these regulations, the following 3 instruments form part of that regulatory regime:
-
-- the Real Estate Agents (Audit) Regulations 2009:
-- the Real Estate Agents (Complaints and Discipline) Regulations 2009:
-- the Real Estate Agents (Duties of Licensees) Regulations 2009.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 October 2009.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Real Estate Agents (Licensing) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Real Estate Agents (Licensing) Regulations 2009 (SR 2009/282): [regulation 4(1)](#DLM2377628)
