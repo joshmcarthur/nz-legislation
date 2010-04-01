@@ -2,6 +2,7 @@
 title: "Electricity Amendment Regulations 1999"
 work: "secondary-legislation/pco-drafted/1999/369"
 number: "SR 1999/369"
+made: "1999-10-18"
 gazetted: "1999-10-21"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1999-10-21"
 
 # Electricity Amendment Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/369/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/369/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Commerce.
+
+<details><summary>Amendment history</summary>
+
+- Electricity Amendment Regulations 1999: revoked, on 1 April 2010, pursuant to [regulation 120](../2010/36-electricity-safety-regulations-2010.md#DLM2763776) of the Electricity (Safety) Regulations 2010 (SR 2010/36).
+
+</details>
 
 PURSUANT to section [169](../../../act/public/1992/122-electricity-act-1992.md#DLM283361) of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -228,42 +241,22 @@ MARIE SHROFF,
 
 Clerk of the Executive Council.
 
-<a id="DLM301510"></a>
-
-## Explanatory Note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, make miscellaneous amendments to the [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md).
-
-*Regulation [2](#DLM300784)* updates an existing electrical code of practice and inserts definitions of new codes of practice.
-
-*Regulation [3](#DLM300791)* clarifies regulation [3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the principal regulations by correcting a wrong word.
-
-*Regulation [4](#DLM300792)* adds methods by which certain installations may be checked and tested before electricity is re-supplied.
-
-*Regulation [5](#DLM300793)* amends regulation [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) so that the Electrical Workers' Registration Board may prescribe 1 form for certification of prescribed electrical work and is no longer required to prescribe a number of forms.
-
-*Regulation [6](#DLM300794)* amends regulation [69](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) by stipulating that works, electrical installations, fittings, electrical appliances, and associated equipment must be electrically safe or, for particular items, must comply with particular requirements.
-
-*Regulation [7](#DLM300795)* amends regulation [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) by redefining the safety requirements that must be met for certain fittings and electrical appliances; if met, the fittings and appliances are deemed to comply with regulation [69](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) (requiring electrical safety).
-
-*Regulation [8](#DLM300796)* removes the current requirement in regulation [78(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) for plugs and sockets for electric ranges.
-
-*Regulation [9](#DLM300797)* amends regulation [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) by applying a New Zealand standard to certain works and electrical installations; if met, the works and installations are deemed to comply with regulation [69](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) (requiring electrical safety).
-
-*Regulations [10](#DLM300798) and [11](#DLM300799)* revoke regulations [95](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) and [96](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the principal regulations which impose notification requirements for the existence of certain installations and for the completion of construction or addition to high voltage conductors of electric lines.
-
-*Regulation [12](#DLM301500)* amends regulation [100(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) so that a sale or offer to sell a fitting or electrical appliance that carries a mark of compliance but does not in fact comply, is an offence.
-
-*Regulation [13](#DLM301501)* amends regulation [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) and permits the Secretary to recognise organisations or compliance regimes that may certify or approve “declared articles”. “Declared articles” are those stated by the Secretary to require the Secretary's approval before being sold in New Zealand. Fittings or electrical appliances which are approved or certified by an organisation or regime recognised by the Secretary are deemed to have been approved for sale by the Secretary.
-
-*Regulation [14](#DLM301502)* inserts *new regulation [101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)* which permits the Secretary, by notice in the *Gazette*, to specify fittings or electrical appliances that must not be sold, or offered for sale, before the supplier of the fitting or appliance has made a declaration of compliance. The Secretary may prescribe a form of declaration of compliance, and must notify that form in the *Gazette*. A declaration of compliance must include a statement by the supplier that the fitting or appliance complies with regulation [69](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) and must refer to, or specify, documents which sustain that statement.
-
-*Regulation [16](#DLM301505)* revokes Schedule [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the principal regulations, which specifies types or categories of fittings or electrical appliances as declared articles.
-
-*Regulation [17](#DLM301506)* replaces that part of Schedule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) which prescribes fees payable under Parts 2 and 3.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 21 October 1999.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Electricity Amendment Regulations 1999. The eprint incorporates all the amendments to the regulations as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Electricity (Safety) Regulations 2010 (SR 2010/36): [regulation 120](../2010/36-electricity-safety-regulations-2010.md#DLM2763776)
