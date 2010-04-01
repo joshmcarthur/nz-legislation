@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2010-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2010
+**Version as at:** 1 April 2010
 
 **Assent:** 20 December 1994
 
@@ -2355,9 +2355,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 (1C) For the purpose of subsection (1B) and [sections 143(2)](#DLM356684) and [143A(2)](#DLM356691)—
 
-- (a) in determining whether a non-resident is controlled by a New Zealand resident—
-  - (i) anything held by a person who is resident in New Zealand, or is a controlled foreign company, and is associated with the New Zealand resident is treated as being held by the New Zealand resident; and
-  - (ii) a person is treated as being associated with the New Zealand resident if the person and the New Zealand resident are associated under subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), interpreted as if “relative? had the meaning set out in paragraph (a) of the definition in section YA 1, or the rules for the 1988 version provisions of that Act; and
+- (a) in determining whether a non-resident is controlled by a New Zealand resident, the New Zealand resident is treated as holding anything held by a person who is resident in New Zealand, or is a controlled foreign company, and is associated with the New Zealand resident; and
 - (b) a law of a foreign country that relates to the secrecy of information must be ignored.
 
 (1D) If information in writing is required, or books and documents must be produced, the Commissioner may require that the information be furnished, or the books and documents be produced, to a particular office of the Department.
@@ -2379,11 +2377,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 - Section 17(1B): substituted, on 25 November 2003, by [section 105(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232672) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 17(1C): inserted, on 26 March 2003, by [section 85](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186597) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 17(1C): amended, on 25 November 2003, by [section 105(2)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232672) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 17(1C)(a)(i): amended, on 25 November 2003, by [section 105(2)(b)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232672) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 17(1C)(a)(i): amended, on 21 December 2004, by [section 89](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326261) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 17(1C)(a)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 599(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401596) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 17(1C)(a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 17(1C)(a)(ii): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 17(1C)(a): substituted, on 1 April 2010, by [section 599(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401596) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 17(1D): inserted, on 26 March 2003, by [section 85](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186597) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
@@ -3169,6 +3163,7 @@ Provided that this subsection shall not require retention of any records, pay sh
 - (a) ‘M’ for primary employment earnings when the employee is not entitled to a tax credit under [section LC 4](../2007/97-income-tax-act-2007.md#DLM1517955) or [LC 13](../2007/97-income-tax-act-2007.md#DLM1949201) of the Income Tax Act 2007:
 - (ab) “ME” for primary employment earnings when the employee is entitled to a tax credit under [section LC 13](../2007/97-income-tax-act-2007.md#DLM1949201) of the Income Tax Act 2007:
 - (b) ‘ML’ for primary employment earnings when the employee is entitled to a tax credit under section LC 4 of the Income Tax Act 2007:
+- (bb) “SB” for secondary employment earnings for an employee whose annual income is not more than $14,000:
 - (c) “S” for secondary employment earnings for an employee whose annual income is not more than $48,000:
 - (d) “SH” for secondary employment earnings for an employee whose annual income is more than $48,000 but is not more than $70,000:
 - (e) “ST” for secondary employment earnings for an employee whose annual income is more than $70,000:
@@ -3186,6 +3181,7 @@ Provided that this subsection shall not require retention of any records, pay sh
 - Section 24B: inserted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 24B(3)(a): amended, on 1 April 2009, by [section 39(a)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764987) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)(ab): inserted, on 1 April 2009, by [section 39(b)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764987) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 24B(3)(bb): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 130(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226650) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 24B(3)(c): substituted, on 1 April 2009, by [section 16(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)(c): substituted, on 1 October 2008, by [section 18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 24B(3)(d): substituted, on 1 April 2009, by [section 16(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
@@ -3197,15 +3193,13 @@ Provided that this subsection shall not require retention of any records, pay sh
 
 <a id="DLM1253911"></a>
 
-#### 24C Tax code for payment that includes income-tested benefit
+#### 24C Tax code for payment that includes income-tested benefits
 
-If an employee receives a PAYE income payment of an income-tested benefit and a PAYE income payment that does not consist of an income-tested benefit, the tax code ‘S’ applies to the payment that does not consist of an income-tested benefit.
-
-2004 No 35 [s NC 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) proviso
+An employee who receives a PAYE income payment of an income-tested benefit and a PAYE income payment that does not consist of an income-tested benefit may choose, for their non-benefit income, a tax code set out in [section 24B(3)(bb)](#DLM1252632), (c), (d), or (e) that is relevant to their circumstances.
 
 <details><summary>Amendment history</summary>
 
-- Section 24C: inserted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24C: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 131(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226651) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -3526,6 +3520,30 @@ The Commissioner may vary the requirements set out in [RD 22](../2007/97-income-
 
 </details>
 
+### RWT rates, certificates, and records
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 132(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517743) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+<a id="DLM2878422"></a>
+
+#### 25A Use of inconsistent RWT rates
+
+(1) This section applies when the Commissioner considers that a person who receives a payment of resident passive income consisting of interest has chosen in relation to the payment an RWT rate that is inconsistent with their marginal tax rate.
+
+(2) The Commissioner may notify the payer of the interest of the inconsistent rate and provide the payer with the RWT rate for the person.
+
+(3) The payer must use the RWT rate provided by the Commissioner in relation to the person as soon as reasonably practicable after the date of notification. However, if the person subsequently notifies the payer of a different RWT rate, the payer must apply the rate notified by the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 25A: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 132(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517743) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
 <a id="DLM350728"></a>
 
 #### 25 RWT withholding certificates
@@ -3754,13 +3772,13 @@ A person who receives from a payment of resident passive income, that is interes
 
 <a id="DLM1261636"></a>
 
-#### 28B Investor to advise portfolio tax rate entity of investor's tax file number
+#### 28B Notification of investors’ tax rates
 
-A resident of New Zealand who is an investor in a portfolio tax rate entity must give notice of the person's tax file number to the entity within 1 month of the date of a request from the entity for the tax file number.
+A New Zealand resident who is an investor in a multi-rate PIE must provide their tax file number to the PIE within 1 month of the date of a request from the PIE for the number.
 
 <details><summary>Amendment history</summary>
 
-- First section 28B: inserted, on 1 April 2008, by [section 191](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172148) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- First section 28B: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 611(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401610) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -3781,11 +3799,12 @@ A resident of New Zealand who is an investor in a portfolio tax rate entity must
 
 #### 28C Person advising retirement savings scheme of retirement scheme prescribed rate
 
-A person who gives a notice that the retirement scheme prescribed rate for the person and an income year is less than 39% must include the person's tax file number in the notice.
+A person who gives a notice that the retirement scheme prescribed rate for the person and an income year is less than 38% must include the person's tax file number in the notice.
 
 <details><summary>Amendment history</summary>
 
 - Section 28C: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 192](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172150) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 28C: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 133(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226655) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -3991,47 +4010,37 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 <a id="DLM350795"></a>
 
-#### 31B Portfolio tax rate entity to give statement to investors and request information
+#### 31B Notification requirements for PIEs
 
-(1) *\[Repealed\]*
+(1) An entity choosing under [section HM 71](../2007/97-income-tax-act-2007.md#DLM2888874) of the Income Tax Act 2007 to become a PIE must notify the Commissioner of the election. The notice must be in the prescribed electronic format.
 
-(2) A portfolio tax rate entity must give to an investor in the entity who has a portfolio investor exit period a notice giving information that the Commissioner considers relevant for each portfolio calculation period in which the portfolio exit period falls, if the portfolio calculation period is more than a day.
-
-(2B) A portfolio tax rate entity must give a notice required by subsection (2)—
-
-- (a) by the end of the month following the quarter in which an investor has a portfolio exit period, if the investor has a prescribed investor rate of more than zero and invests in an entity that pays tax under [section HL 22](../2007/97-income-tax-act-2007.md#DLM1517576) of the Income Tax Act 2007:
-- (b) by 30 June, if the investor is not an investor referred to in paragraph (a) and invests in a portfolio tax rate entity that pays tax under [section HL 22](../2007/97-income-tax-act-2007.md#DLM1517576) or [HL 24](../2007/97-income-tax-act-2007.md#DLM1517580) of that Act:
-- (c) by 30 June, or 2 months after the end of the entity's income year if that date is after 30 June, if the investor invests in a portfolio tax rate entity that pays tax under [section HL 23](../2007/97-income-tax-act-2007.md#DLM1517578) of that Act.
-
-(2C) For the purposes of subsection (2B)(a), if the quarter is a second or third quarter, the portfolio tax rate entity may provide a combined notice for the affected period.
-
-(3) If subsection (2) does not apply to an investor in a portfolio tax rate entity, the entity must give to the investor information that the Commissioner considers relevant for each tax year in a notice—
-
-- (a) by the 30 June after the end of the tax year, if paragraph (b) does not apply; or
-- (b) by the end of the second month following the month in which the corresponding income year for the portfolio tax rate entity ends, if the corresponding income year ends after the tax year.
-
-(4) A portfolio tax rate entity must at least once in each tax year give a notice to an investor in the entity requesting that the investor provide the entity with the investor's prescribed investor rate.
-
-(5) A portfolio tax rate entity must, as soon as practicable after an investor joins, give a notice to the investor requesting that the investor provide the entity with the investor's tax file number.
+(2) A PIE choosing under [section HM 29](../2007/97-income-tax-act-2007.md#DLM2888768) of that Act to cancel PIE status must notify the Commissioner of the election. The notice must be in the prescribed electronic format and be provided within 1 month of the cancellation of PIE status.
 
 <details><summary>Amendment history</summary>
 
-- Section 31B: inserted, on 1 October 2007, by [section 180](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401598) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 31B(1): repealed (with effect on 1 October 2007), on 6 October 2009, by [section 612(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401612) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 31B(1): amended, on 1 October 2007, by [section 52(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 31B(1)(a): repealed, on 1 October 2007, by [section 52(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 31B(1)(b): repealed, on 1 October 2007, by [section 52(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 31B(2): substituted, on 1 October 2007, by [section 52(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 31B(2B): substituted (with effect on 1 October 2007), on 6 October 2009, by [section 612(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401612) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 31B(2B): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 195](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172154) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 31B(2B): inserted, on 1 October 2007, by [section 52(3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 31B(2C): inserted (with effect on 1 October 2007), on 6 October 2009, by [section 612(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401612) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 31B(3): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 195](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172154) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 31B(3): amended (with effect on 1 October 2007), on 6 October 2009, by [section 612(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401612) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 31B(3)(a): amended, on 1 October 2007, by [section 52(4)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 31B(3)(b): amended, on 1 October 2007, by [section 52(5)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 31B(4): amended, on 1 October 2007, by [section 52(6)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 31B(5): added, on 29 May 2008, by [section 54](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328107) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 31B: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 613(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401613) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2878441"></a>
+
+#### 31C Notification requirements for multi-rate PIEs
+
+(1) This section sets out the notice requirements for a multi-rate PIE in relation to its investors or a proxy for investors in a multi-rate PIE. The notices must contain the information that the Commissioner considers relevant for a calculation period.
+
+(2) For an exiting investor and a PIE that calculates and pays tax using the quarterly calculation option under section HM 43 of the Income Tax Act 2007, the notice must be provided for each calculation period in which the exit period falls. The notice must be given by the end of the month following the quarter in which the exit period ends.
+
+(3) For an investor not referred to in subsection (2) who invests in a PIE that calculates and pays tax using the provisional tax calculation option under section HM 44 of that Act, the PIE must notify the investor by 30 June after the end of the tax year, or within 2 months after the end of the PIE's income year if that date is after 30 June.
+
+(4) For an investor not referred to in subsections (2) and (3) who invests in a PIE that calculates and pays tax using the quarterly or exit calculation options under sections HM 42 and HM 43 of that Act, the PIE must notify the investor by 30 June after the end of the tax year.
+
+(5) The PIE must, at least once in a tax year, ask an investor to provide their tax rate under sections HM 56 to HM 59 of that Act.
+
+(6) The PIE must ask a person when they become an investor to provide their tax file number to the PIE. For each investor for whom no tax file number is held, the PIE must, at least once in a tax year, ask the investor to provide their tax file number.
+
+<details><summary>Amendment history</summary>
+
+- Section 31C: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 613(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401613) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -4488,11 +4497,11 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 #### 33 Returns of income
 
-(1) In each tax year, a taxpayer, other than a taxpayer to whom [section 33A](#DLM351039) applies or a portfolio tax rate entity who makes payments of income tax under section HL 22 or HL 24 of the Income Tax Act 2007, must furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed.
+(1) In each tax year, a taxpayer, other than a taxpayer to whom [section 33A](#DLM351039) applies or a multi-rate PIE that calculates income tax using the exit calculation or quarterly calculation option under [sections HM 42](../2007/97-income-tax-act-2007.md#DLM2888801) and [HM 43](../2007/97-income-tax-act-2007.md#DLM2888803) of the Income Tax Act 2007, must furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed.
 
-(1B) In an income year, a trust, society or institution to which section CW 41 or CW 42 of the Income Tax Act 2007 applies, may furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed if the trust, society or institution receives a taxable Maori authority distribution.
+(1B) In an income year, a trust, society or institution to which [section CW 41](../2007/97-income-tax-act-2007.md#DLM1513269) or [CW 42](../2007/97-income-tax-act-2007.md#DLM1513271) of the Income Tax Act 2007 applies, may furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed if the trust, society or institution receives a taxable Maori authority distribution.
 
-(1C) A portfolio tax rate entity or portfolio investor proxy who makes payments of income tax under section HL 22 or HL 24 of the Income Tax Act 2007 must furnish to the Commissioner the returns for which the entity is responsible under [section 57B](#DLM351593).
+(1C) A multi-rate PIE or a proxy for an investor in the entity that calculates income tax using the exit calculation or quarterly calculation options under [sections HM 42](../2007/97-income-tax-act-2007.md#DLM2888801) and [HM 43](../2007/97-income-tax-act-2007.md#DLM2888803) of that Act must provide returns for which the entity is responsible under [section 57B](#DLM351593).
 
 (2) A return must contain a notice of the assessment required to be made under [section 92](#DLM354189).
 
@@ -4502,23 +4511,15 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 <details><summary>Amendment history</summary>
 
-- Section 33: amended, on 1 July 1996, by section 4 of the Tax Administration Amendment Act 1996 (1996 No 19).
-- Section 33: substituted by section 433 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Section 33(2): substituted by [section 8(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431931) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 33: substituted, by [section 192](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116776) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 33 heading: amended (with effect from 1 October 2007), on 19 December 2007, by [section 196(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Heading to section 33: amended, by [section 89(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 33(1): amended, on 1 April 2008, by [section 196(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 33(1): amended (with effect from 1 October 2007), on 19 December 2007, by [section 196(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 33(1): amended, on 1 October 2007, by [section 182](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401601) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 33(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 33(1): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 618(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401618) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 33(1B): inserted, by [section 89(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33(1B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33(1B): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 33(1B): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33(1C): inserted (with effect from 1 October 2007), on 19 December 2007, by [section 196(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 33(1C): amended, on 1 April 2008, by [section 196(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 33(1C): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 618(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401618) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 33(3): inserted by [section 89(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33(4): added, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -4544,16 +4545,19 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
   - (iii) income from employment from which the earner premium or earner levy is not withheld or deducted correctly; and
   - (iv) interest or a dividend that is resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies (other than interest for which an RWT withholding certificate did not have to be prepared under [section 25(7)](#DLM350728)), from which RWT has been withheld at a rate other than that specified in—
     - (AA) *\[Repealed\]*
-    - (A) schedule 1, part D, table 2, row 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $48,000 but not more than $70,000; or
+    - (AAA) [schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part D, table 2, row 5 or 6 of the Income Tax Act 2007 if that person's annual gross income is more than $14,000 but not more than $48,000; or
+    - (A) [schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part D, table 2, row 4 of the Income Tax Act 2007 if that person’s annual gross income is more than $48,000 but not more than $70,000; or
     - (BA) *\[Repealed\]*
-    - (B) schedule 1, part D, table 2, row 4 or 5 of the Income Tax Act 2007 if that person’s annual gross income is more than $70,000; and
+    - (B) schedule 1, part D, table 2, row 1, 2, or 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $70,000; and
   - (v) income from employment being extra emoluments from which tax has been withheld at a rate other than that specified in—
     - (AA) *\[Repealed\]*
-    - (A) schedule 2, part B, table 1, row 2 of the Income Tax Act 2007 if that person's annual gross income is more than $48,000 but not more than $70,000; or
+    - (AAA) [schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), part B, row 2 of the Income Tax Act 2007 if that person's annual gross income is more than $14,000 but not more than $48,000; or
+    - (A) schedule 2, part B, table 1, row 3 of the Income Tax Act 2007 if that person's annual gross income is more than $48,000 but not more than $70,000; or
     - (BA) *\[Repealed\]*
-    - (B) schedule 2, part B, table 1, row 3 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
+    - (B) schedule 2, part B, table 1, row 4 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
   - (vi) income from employment being secondary employment earnings from which tax has been withheld at a rate other than that specified in—
     - (AA) *\[Repealed\]*
+    - (AAA) [schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), part A, clause 4 of the Income Tax Act 2007 if that person's annual gross income is more than $14,000 but not more than $48,000; or
     - (A) schedule 2, part A, clause 5 of the Income Tax Act 2007 if that person's annual gross income is more than $48,000 but not more than $70,000; or
     - (BA) *\[Repealed\]*
     - (B) schedule 2, part A, clause 6 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
@@ -4648,30 +4652,37 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(b)(iv): amended, by [section 126(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356046) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 33A(1)(b)(iv)(AA): repealed, on 1 April 2009, by [section 17(1)(a)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(iv)(AAA): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 134(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 33A(1)(b)(iv)(A): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 134(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(iv)(A): amended, on 1 April 2009, by [section 17(1)(b)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(A): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(A): amended (with effect from 1 April 2008), on 29 May 2008, by [section 56(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(A): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(iv)(BA): repealed, on 1 April 2009, by [section 17(1)(c)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(BA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(c)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(iv)(B): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 134(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(iv)(B): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(d)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(B): amended (with effect from 1 April 2008), on 29 May 2008, by [section 56(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(B): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(v): substituted, by [section 16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
 - Section 33A(1)(b)(v)(AA): repealed, on 1 April 2009, by [section 17(1)(d)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(e)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(v)(AAA): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 134(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 33A(1)(b)(v)(A): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 134(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(v)(A): amended, on 1 April 2009, by [section 17(1)(e)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(A): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(f)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(b)(v)(A): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(v)(BA): repealed, on 1 April 2009, by [section 17(1)(f)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(BA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(g)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(v)(B): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 134(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(v)(B): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(h)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(b)(v)(B): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(vi): substituted, by [section 16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
 - Section 33A(1)(b)(vi)(AA): repealed, on 1 April 2009, by [section 17(1)(g)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vi)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(i)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(vi)(AAA): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 134(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(1)(b)(vi)(A): amended, on 1 April 2009, by [section 17(1)(h)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vi)(A): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(j)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(vi)(A): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -4977,15 +4988,13 @@ shall in all Courts and in all proceedings (including proceedings before a Taxat
 
 <a id="DLM351136"></a>
 
-#### 36AB Electronic format of returns by portfolio investment entity
+#### 36AB Electronic return requirements for multi-rate PIEs
 
-(1) The Commissioner must prescribe one or more electronic formats in which a return required under [section 57B](#DLM351593) must be furnished by a portfolio tax rate entity or portfolio investor proxy.
-
-(2) A format prescribed under subsection (1) is subject to the conditions specified by the Commissioner, whether generally or in a particular case.
+The Commissioner must prescribe 1 or more electronic formats in which a return required under [section 57B](#DLM351593) must be provided by a multi-rate PIE or a proxy for an investor in the PIE. The Commissioner may specify conditions relating to the format, either general or in a particular case.
 
 <details><summary>Amendment history</summary>
 
-- Section 36AB: inserted, on 1 October 2007, by [section 184](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401603) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 36AB: substituted, on 1 April 2010 (applying for the 2009–10 and later income years), by [section 621(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401621) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -5186,7 +5195,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 (1) Instead of furnishing a tax year return under [section 33](#DLM351027) on the basis of a corresponding income year that ends on 31 March, a taxpayer (other than a taxpayer to whom [section 33A(1)](#DLM351039) or (5) applies) may, with the consent of the Commissioner, elect to furnish a return based on a corresponding income year that ends with the date of the annual balance of the taxpayer's accounts.
 
-(1B) A portfolio tax rate entity that does not make payments of tax under section HL 23 of the Income Tax Act 2007 must not make an election under subsection (1).
+(1B) A multi-rate PIE that does not calculate and pay tax using the provisional tax calculation option under [section HM 44](../2007/97-income-tax-act-2007.md#DLM2888805) of the Income Tax Act 2007 must not make an election under subsection (1).
 
 (2) *\[Repealed\]*
 
@@ -5200,8 +5209,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 38(1): amended, by [section 15(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431944) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 38(1): amended, by [section 63(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39081) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 38(1): substituted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 38(1B): inserted, on 1 October 2007, by [section 185](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401605) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 38(1B): amended, on 1 April 2008, by [section 201](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172164) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 38(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 622(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401623) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 38 (2): repealed, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -6472,80 +6480,46 @@ Every authorised savings institution shall, not later than 15 May in each year,�
 
 <a id="DLM351593"></a>
 
-#### 57B Portfolio tax rate entities and portfolio investor proxies to make returns, file annual reconciliation statement
+#### 57B Return requirements for multi-rate PIEs
 
-(1) A person who is a portfolio tax rate entity or portfolio investor proxy in a tax year and who has not made an election under [section HL 23](../2007/97-income-tax-act-2007.md#DLM1517578) or [HL 24](../2007/97-income-tax-act-2007.md#DLM1517580) of the Income Tax Act 2007 for the tax year must perform the responsibilities referred to in subsection (4)—
+(1) This section sets out the return requirements for a multi-rate PIE or a proxy for an investor in the PIE.
 
-- (a) for a portfolio calculation period in the tax year; and
-- (b) by the day that is the end of the month beginning from the end of the portfolio calculation period.
+(2) The responsibilities for each period are—
 
-(2) A person who is a portfolio tax rate entity or portfolio investor proxy in a tax year and who has made an election under [section HL 23](../2007/97-income-tax-act-2007.md#DLM1517578) of the Income Tax Act 2007 for the tax year must perform the responsibilities of a provisional taxpayer under the provisional tax rules.
+- (a) to file a return in the prescribed form showing—
+  - (i) the amount of the tax liability of the entity for the period; and
+  - (ii) further information that the Commissioner considers relevant; and
+- (b) to pay an amount of tax equal to the PIE’s tax liability for the investor for the period.
 
-(3) A person who is a portfolio tax rate entity or portfolio investor proxy in a tax year and who has made an election under [section HL 24](../2007/97-income-tax-act-2007.md#DLM1517580) of the Income Tax Act 2007 for the tax year must perform the responsibilities referred to in subsection (4),—
+(3) If the PIE does not calculate and pay its tax liability using the exit calculation or provisional tax calculation option in [section HM 42](../2007/97-income-tax-act-2007.md#DLM2888801) or [HM 44](../2007/97-income-tax-act-2007.md#DLM2888805) of the Income Tax Act 2007 for a tax year, the PIE must carry out their responsibilities for a calculation period in the tax year by the end of the month that follows the month in which the calculation period ends.
 
-- (a) for an investor with a portfolio investor exit period in the tax year,—
-  - (i) for the portfolio investor exit period; and
-  - (ii) by the day given by subsection (3B) for the portfolio investor exit period; and
-- (b) for the investors who hold portfolio investor interests at the end of the tax year,—
-  - (i) for the tax year; and
-  - (ii) by the end of the month beginning from the end of the tax year.
+(4) If the PIE calculates and pays its income tax liability using the provisional tax calculation option under [section HM 44](../2007/97-income-tax-act-2007.md#DLM2888805) of that Act for a tax year, the PIE must carry out their responsibilities for the tax year as a person with a provisional tax liability under the provisional tax rules.
 
-(3B) A person who is required to perform responsibilities under subsection (3)(a) for a portfolio investor exit period must perform them by the day that is—
+(5) If the PIE calculates and pays its income tax liability using the exit calculation option under [section HM 42](../2007/97-income-tax-act-2007.md#DLM2888801) of that Act for a tax year, the PIE must carry out their responsibilities—
 
-- (a) the end of the 1-month period beginning from the end of the portfolio investor exit period, if paragraph (b) does not apply; or
-- (b) the 15 January following the end of the portfolio investor exit period, if the portfolio investor exit period ends in November.
+- (a) for an exiting investor whose exit period falls in the tax year, for the exit period by—
+  - (i) the end of the month that follows the month in which the exit period ends:
+  - (ii) 15 January after the end of the exit period, if the period ends in November; and
+- (b) for an investor who holds an investor interest at the end of the tax year, for the tax year by the end of the month after the end of the tax year.
 
-(4) The responsibilities of a person for each period are to—
+(6) If the PIE voluntarily makes a payment of income tax under [section HM 45](../2007/97-income-tax-act-2007.md#DLM2888807) of that Act for a period in a tax year that is not included in a return required under subsection (5), the PIE must file a return in the prescribed form as described in subsection (2)—
 
-- (a) file a return in the prescribed form showing—
-  - (i) the amount of the portfolio entity tax liability of the person for the period; and
-  - (ii) *\[Repealed\]*
-  - (iii) further information that the Commissioner considers relevant; and
-- (b) pay an amount of income tax for the tax year equal to the portfolio entity tax liability of the person for the period.
+- (a) the end of the month that follows the month in which the period ends:
+- (b) 15 January after the end of the period, if the period ends in November.
 
-(5) A person who is a portfolio tax rate entity or portfolio investor proxy in a tax year must file for the tax year a return in the prescribed form showing—
+(7) For a tax year, the PIE must file a return in the prescribed form in relation to information prescribed by the Commissioner—
 
-- (a) the income tax paid by the person for the tax year; and
-- (b) further information that the Commissioner considers relevant.
-
-(6) A person required by subsection (5) to file a return must file the return—
-
-- (a) by 30 June of the calendar year in which the tax year ends, if—
-  - (i) the person has a corresponding income year that does not end after the end of the tax year; and
-  - (ii) the person is a portfolio tax rate entity or portfolio investor proxy at the end of that corresponding income year; or
-- (b) by the end of the second month following the month in which the corresponding income year for the portfolio tax rate entity ends, if—
-  - (i) the portfolio tax rate entity has a corresponding income year that ends after the end of the tax year; and
-  - (ii) the person is a portfolio tax rate entity or portfolio investor proxy at the end of that corresponding income year; or
-- (c) by the end of the third month following the month in which the entity ceases to be a portfolio tax rate entity or portfolio investor proxy, if the person ceases to be a portfolio tax rate entity or portfolio investor proxy in the corresponding year.
-
-(7) A person who is a portfolio tax rate entity or portfolio investor proxy and makes a payment of income tax under section HL 25 of the Income Tax Act 2007 for a period in an income year that is not included in a return required by subsection (3) must file a tax return for the period—
-
-- (a) in the prescribed form showing—
-  - (i) the amount of the payment for the period; and
-  - (ii) the information concerning the payment that would be required in a return under subsection (3); and
-  - (iii) further information that the Commissioner considers relevant; and
-- (b) by the day that is—
-  - (i) the end of the month beginning from the end of the month in which the period ends, if subparagraph (ii) does not apply; or
-  - (ii) the 15 January following the end of the period, if the period ends in November.
+- (a) by the 30 June after the end of the tax year if—
+  - (i) the PIE has a corresponding income year that does not end after the end of the tax year; and
+  - (ii) the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
+- (b) by the end of the 2nd month after that in which the PIE’s corresponding income year ends, if—
+  - (i) the PIE has a corresponding income year that ends after the end of the tax year; and
+  - (ii) the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
+- (c) by the end of the 3rd month after that in which the PIE loses PIE status, if the cessation occurs in the corresponding income year.
 
 <details><summary>Amendment history</summary>
 
-- Section 57B: inserted, on 1 October 2007, by [section 188](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401608) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 57B(1): amended, on 1 April 2008, by [section 207(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 57B(1)(b): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 207(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 57B(2): amended, on 1 April 2008, by [section 207(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 57B(3): amended, on 1 April 2008, by [section 207(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 57B(3)(a)(ii): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 207(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 57B(3B) subsection number and section: substituted (with effect on 1 October 2007), on 6 October 2009, by [section 625(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401626) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 57B first subsection (7): inserted (with effect from 1 October 2007), on 19 December 2007, by [section 207(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 57B(4)(a)(ii): repealed, on 1 October 2007, by [section 55(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408507) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 57B(4)(b): amended (with effect from 1 October 2007), on 19 December 2007, by [section 207(8)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 57B(6)(a): substituted, on 1 October 2007, by [section 55(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408507) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 57B(6)(b): substituted, on 1 October 2007, by [section 55(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408507) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 57B(6)(c): added, on 1 October 2007, by [section 55(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408507) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 57B(6)(c): amended (with effect on 1 October 2007), on 6 October 2009, by [section 625(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401626) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 57B second subsection (7): added (with effect from 1 October 2007), on 19 December 2007, by [section 207(9)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 57B second subsection (7): amended, on 1 April 2008, by [section 207(10)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 57B: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 626(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -6676,7 +6650,7 @@ provided that, unless the Commissioner requires, no person shall be required to 
 
 (1B) A resident foreign trustee of a foreign trust who makes the disclosure required by [section 59B](#DLM351802) is exempt from the requirements of subsection (1).
 
-(1C) A portfolio tax rate entity that does not make payments of tax under [section HL 23](../2007/97-income-tax-act-2007.md#DLM1517578) of the Income Tax Act 2007 is required to make a disclosure under subsection (1) in the prescribed form by the due date for the entity's return under [section 57B(6)](#DLM351593)for the tax year.
+(1C) A multi-rate PIE that does not calculate and pay tax using the provisional tax calculation option under [section HM 44](../2007/97-income-tax-act-2007.md#DLM2888805) of the Income Tax Act 2007 must make a disclosure under subsection (1) in the prescribed form within the time allowed by [section 37](#DLM351161) for filing its return for the corresponding tax year under [section 57B(7)](#DLM351593).
 
 (2) The Commissioner may exempt any person or class of persons from the requirements of subsection (1) where, in the opinion of the Commissioner, disclosure by that person or class or classes of persons is not necessary for the administration of the international tax rules.
 
@@ -6698,9 +6672,7 @@ provided that, unless the Commissioner requires, no person shall be required to 
 - Section 61(1) proviso: amended (with effect on 1 April 2008), on 6 October 2009, by [section 628(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 61(1) proviso: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 61(1B): inserted, on 1 October 2006, by [section 222](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370297) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 61(1C): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 628(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 61(1C): inserted (with effect from 1 October 2007), on 19 December 2007, by [section 208(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172174) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 61(1C): amended, on 1 April 2008, by [section 208(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172174) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 61(1C): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 628(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -10125,9 +10097,9 @@ is to be treated for all purposes under this Part as if it had been given within
 - (c) none of the following applies:
   - (i) the Commissioner notifies the disputant that, in the Commissioner's opinion, the disputant in the course of the dispute has committed an offence under an Inland Revenue Act that has had an effect of delaying the completion of the disputes process:
   - (ii) the Commissioner has reasonable grounds to believe that the disputant may take steps in relation to the existence or location of the disputant's assets to avoid or delay the collection of tax from the disputant:
-  - (iii) the Commissioner has reasonable grounds to believe that a person who is, under the 1988 version provisions in subpart YB of the Income Tax Act 2007, an associated person of the disputant may take steps in relation to the existence or location of the disputant's assets to avoid or delay the collection of tax from the disputant:
+  - (iii) the Commissioner has reasonable grounds to believe that a person who is an associated person of the disputant may take steps in relation to the existence or location of the disputant's assets to avoid or delay the collection of tax from the disputant:
   - (iv) the disputant has begun judicial review proceedings in relation to the dispute:
-  - (v) a person who is, under the 1988 version provisions in subpart YB of the Income Tax Act 2007, an associated person of the disputant and is involved in another dispute with the Commissioner involving similar issues has begun judicial review proceedings in relation to the other dispute:
+  - (v) a person who is an associated person of the disputant and is involved in another dispute with the Commissioner involving similar issues has begun judicial review proceedings in relation to the other dispute:
   - (vi) during the disputes process, the disputant receives from the Commissioner a requirement under a statute to produce information relating to the dispute and fails to comply with the requirement within a period that is specified in the requirement:
   - (vii) the disputant elects under [section 89E](#DLM353174) to have the dispute heard by a Taxation Review Authority acting in its small claims jurisdiction:
   - (viii) the disputant and the Commissioner agree in writing that they have reached a position in which the dispute would be resolved more efficiently by being submitted to the court or Taxation Review Authority without completion of the disputes process:
@@ -10152,8 +10124,8 @@ is to be treated for all purposes under this Part as if it had been given within
 <details><summary>Amendment history</summary>
 
 - Section 89N: inserted by [section 103(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326282) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89N(1)(c)(iii): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 89N(1)(c)(v): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 89N(1)(c)(iii): substituted, on 1 April 2010, by [section 645(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401648) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 89N(1)(c)(v): substituted, on 1 April 2010, by [section 645(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401648) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 89N(1)(c)(vi): amended, on 3 April 2006, by [section 235(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370410) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89N(1)(c)(vi): amended, on 3 April 2006, by [section 235(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370410) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89N(5): substituted, on 3 April 2006, by [section 235(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370410) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -11174,9 +11146,9 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (3B) A determination does not apply for a person and an income year beginning before the date of the determination unless the person chooses that the determination apply for the income year.
 
-(3C) Subsection (3D) applies to a portfolio tax rate entity that makes payments of tax under [section HL 22](../2007/97-income-tax-act-2007.md#DLM1517576) of the Income Tax Act 2007.
+(3C) Subsection (3D) applies to a multi-rate PIE that calculates and pays its income tax liability under the quarterly calculation option as set out in [section HM 43](../2007/97-income-tax-act-2007.md#DLM2888803) of the Income Tax Act 2007.
 
-(3D) A determination does not apply for the portfolio tax rate entity for a quarter beginning before the date of the determination unless the PIE chooses that the determination apply for the quarter.
+(3D) A determination does not apply for the multi-rate PIE for a quarter beginning before the date of the determination unless the PIE chooses that the determination apply for the quarter and all following quarters in the income year.
 
 (4) A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
 
@@ -11194,8 +11166,8 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 - Section 91AAO(2)(b)(i): substituted, on 1 April 2008, by [section 228(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3): substituted (with effect from 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3B): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 91AAO(3C): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 651(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAO(3D): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 651(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAO(3C): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 651(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAO(3D): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 651(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAO(5): substituted (with effect from 1 April 2007), on 19 December 2007, by [section 228(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -16218,7 +16190,7 @@ the Commissioner may, for the purpose of imposing a penalty, treat an amount up 
 
 - (a) a taxpayer's tax position in respect of a tax type in a return period is adjusted by the Commissioner, and the tax effect of the adjustment is a tax shortfall; and
 - (b) linked to the adjustment, the Commissioner adjusts another taxpayer's tax position in respect of the same tax type in the same return period, and the tax effect of the further adjustment is an entitlement to a refund or an increased refund of tax or a reduction in tax to pay; and
-- (c) the 2 taxpayers are associated persons within the meaning of [sections YB 2](../2007/97-income-tax-act-2007.md#DLM1523001), [YB 8 to YB 14](../2007/97-income-tax-act-2007.md#DLM1523014), [YB 16](../2007/97-income-tax-act-2007.md#DLM1523034), [YB 17](../2007/97-income-tax-act-2007.md#DLM1523036), and [YB 19](../2007/97-income-tax-act-2007.md#DLM1523042) of the Income Tax Act 2007,—
+- (c) the 2 taxpayers are associated persons,—
 
 the Commissioner may, for the purpose of imposing a penalty, treat an amount up to the refund, or increased refund, or reduction, of tax as though it were tax paid by the taxpayer referred to in paragraph (a) in the return period, and in so doing reduce that taxpayer's tax shortfall.
 
@@ -16238,7 +16210,7 @@ the Commissioner may, for the purpose of imposing a penalty, treat an amount up 
 - (f) for the period to which the adjustments described in paragraphs (a) and (c) relate, taxpayer A and taxpayer B are members of the same internal software development group, as that term is defined in [section LH 17](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172726) of that Act; and
 - (g) the tax credits described in paragraphs (a) and (c) relate to expenditure or depreciation loss under subpart LH incurred while taxpayer A and taxpayer B are members of the same internal software development group, as that term is defined in [section LH 17](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172726) of that Act.
 
-(7D) If this subsection applies because of subsection (7C) of this Act, then, for the purposes of imposing a penalty, the Commissioner may treat an amount that is less than or equal to taxpayer B's refund amount, described in subsection (7C)(e), as an amount of tax paid by taxpayer A. Treating the amount as tax paid by taxpayer A for the purposes of imposing a penalty reduces taxpayer A's shortfall.
+(7D) If this subsection applies because of subsection (7C), then, for the purposes of imposing a penalty, the Commissioner may treat an amount that is less than or equal to taxpayer B's refund amount, described in subsection (7C)(e), as an amount of tax paid by taxpayer A. Treating the amount as tax paid by taxpayer A for the purposes of imposing a penalty reduces taxpayer A's shortfall.
 
 (8) The Commissioner may treat the companies in a wholly-owned group as if they were a single taxpayer for the purposes of determining a tax shortfall.
 
@@ -16281,12 +16253,11 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 - Section 141(5): substituted, by [section 92(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412924) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141(7): amended, on 1 April 2008, by [section 250(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7)(b): amended, on 1 April 2008, by [section 250(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141(7)(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 141(7)(c): amended, by [section 74(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70839) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 141(7)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 141(7)(c): substituted, on 1 April 2010, by [section 679(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401680) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141(7B): inserted, on 1 April 2008, by [section 250(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7C): inserted, on 19 December 2007, by [section 250(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7D): inserted, on 19 December 2007, by [section 250(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141(7D): amended, on 1 April 2010, by [section 679(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401680) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141(9): amended, by [section 92(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412924) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141(11): substituted, by section 474(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Section 141(11): repealed, by [section 227](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116818) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
@@ -16476,7 +16447,7 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 (3B) The penalty payable for taking an abusive tax position is reduced to 20% of the resulting tax shortfall if—
 
 - (a) the taxpayer is a party to an arrangement to which [section 141EB](#DLM356477) applies and becomes liable to a shortfall penalty for an abusive tax position as a result of that arrangement, irrespective of whether a promoter penalty has been imposed in respect of the arrangement; and
-- (b) the sum of the tax shortfall from the arrangement for the taxpayer and the tax shortfalls from the arrangement for persons with whom the taxpayer is associated under [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions) is less than $50,000; and
+- (b) the sum of the tax shortfall from the arrangement for the taxpayer and the tax shortfalls from the arrangement for persons with whom the taxpayer is associated is less than $50,000; and
 - (c) the taxpayer has independent advice stating that the taxpayer's tax position is not an abusive tax position.
 
 (4) This section applies to a taxpayer if the taxpayer has taken an unacceptable tax position.
@@ -16500,8 +16471,7 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 - Section 141D: substituted, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 141D(1): amended, by [section 127(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186769) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141D(3B): inserted, by [section 127(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186769) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to arrangements entered into as from 26 March 2003.
-- Section 141D(3B)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 141D(3B)(b): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 141D(3B)(b): substituted, on 1 April 2010, by [section 681](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401681) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141D(4): substituted, on 1 April 2008, by [section 253(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172238) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141D(4): substituted, by [section 127(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186769) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Section 141D(7): amended, by [section 90(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149715) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
@@ -22656,6 +22626,30 @@ This Act is the Taxation (Consequential Rate Alignment and Remedial Matters) Act
 
 ## Part 2 Amendments to Tax Administration Act 1994
 
+<a id="DLM2878401"></a>
+
+#### 134 Annual returns of income not required
+
+(1) *Amendment(s) incorporated in the [Act(s)](#DLM348342).*
+
+(2) *Amendment(s) incorporated in the [Act(s)](#DLM348342).*
+
+(3) *Amendment(s) incorporated in the [Act(s)](#DLM348342).*
+
+(4) *Amendment(s) incorporated in the [Act(s)](#DLM348342).*
+
+(5) *Amendment(s) incorporated in the [Act(s)](#DLM348342).*
+
+(6) *Amendment(s) incorporated in the [Act(s)](#DLM348342).*
+
+(7) *Amendment(s) incorporated in the [Act(s)](#DLM348342).*
+
+(8) *Amendment(s) incorporated in the [Act(s)](#DLM348342).*
+
+(9) Subsections (1), (2), (3), (4), (5), (6), and (7) apply for the 2010–11 and later income years.
+
+(10) Subsection (8) applies for the 2009–10 and later income years.
+
 <a id="DLM2655107"></a>
 
 #### 135 Certificates about trees
@@ -22668,13 +22662,13 @@ This Act is the Taxation (Consequential Rate Alignment and Remedial Matters) Act
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Act as at 7 March 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007.
+This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
@@ -22682,9 +22676,9 @@ Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
 
-Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 128](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226644), [129](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226649), [134(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656), [135–143](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517746)
+Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 128–143](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226644)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 596–598](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564), [599(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401596), [600–604](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401597), [605–610](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602), [612](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401612), [614–617](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178941), [620](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401620), [623–625](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624), [627](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401629), [628 (1)-(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630), [630–650](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401632), [651(1)-(3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654), [652–662](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401655), [664–678](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178951), [680](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178959), [682–702](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401682)
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 596–628](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564), [630–702](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401632)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 216](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451473), [217](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451474)
 
