@@ -9,9 +9,9 @@ assent: "1960-10-25"
 
 # Unit Trusts Act 1960
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 April 2010
 
 **Assent:** 25 October 1960
 
@@ -35,7 +35,7 @@ An Act to provide for regulating the operations of unit trusts
 
 #### 2 Interpretation
 
-(1) In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,
 
 **Bank** means a person carrying on in New Zealand the business of banking
 
@@ -99,7 +99,7 @@ An Act to provide for regulating the operations of unit trusts
 
 **Trust deed**, in relation to any unit trust, means the trust deed that sets out the trusts governing the unit trust; and includes every instrument that varies those trusts, or affects the powers, duties, or functions of the trustee or manager of the unit trust
 
-**Trustee**, in relation to any unit trust, means—
+**Trustee**, in relation to any unit trust, means
 
 - (a) The trustee in which is vested any money, investments, and other property that are for the time being subject to the trusts governing the unit trust; or
 - (b) If any money, investments, and other property that are for the time being subject to the trusts governing the unit trust are vested in a nominated person, the trustee that appointed the nominated person; or
@@ -113,7 +113,7 @@ An Act to provide for regulating the operations of unit trusts
 
 **Unit holder**, in relation to any unit trust, means any person (other than the manager) who is the lawful holder of a certificate evidencing that he has an interest in the unit trust; and includes a purchaser of or a subscriber for such an interest who is entitled to have a certificate issued to him in accordance with section [13](#DLM325460) of this Act
 
-**Unit trust** means any scheme or arrangement, whether made before or after the commencement of this Act, that is established under New Zealand law and that is made for the purpose or has the effect of providing facilities for the participation, as beneficiaries under a trust, by subscribers or purchasers as members of the public and not as an association, in income and gains (whether in the nature of capital or income) arising from the money, investments, and other property that are for the time being subject to the trust; but does not include—
+**Unit trust** means any scheme or arrangement, whether made before or after the commencement of this Act, that is established under New Zealand law and that is made for the purpose or has the effect of providing facilities for the participation, as beneficiaries under a trust, by subscribers or purchasers as members of the public and not as an association, in income and gains (whether in the nature of capital or income) arising from the money, investments, and other property that are for the time being subject to the trust; but does not include
 
 - (a) A trust for the benefit of debenture holders; or
 - (b) The Common Fund of Public Trust; or
@@ -152,7 +152,7 @@ An Act to provide for regulating the operations of unit trusts
 
 (1) There shall be a manager and a trustee of every unit trust.
 
-(2) Subject to the provisions of this Act, the company that is the manager of any unit trust—
+(2) Subject to the provisions of this Act, the company that is the manager of any unit trust
 
 - (a) Shall have vested in it the powers of management of the investments and other property that are subject to the trusts governing that unit trust; and
 - (b) Shall have the function (whether as principal or by an agent) of issuing or offering interests in the unit trust to the public for subscription or purchase, or of inviting the public to subscribe for or purchase such interests, or both of those functions; and
@@ -160,17 +160,12 @@ An Act to provide for regulating the operations of unit trusts
 
 (3) Subject to this Act, the trustee of a unit trust must have vested in it or in 1 or more nominated persons of the trustee or in 1 or more nominees of a nominated person of the trustee the investments and other property that are for the time being subject to the trusts governing the unit trust.
 
-(4) A trustee corporation or company or bank must not act as trustee of a unit trust, and a company must not act as manager of a unit trust if the persons who are deemed by section YC 1 of the Income Tax Act 2007 to control the manager or proposed manager, and the persons who are deemed by that section to control the trustee or proposed trustee are the same persons.
+(4) A trustee corporation or company or bank must not act as a trustee of a unit trust, and a company must not act as manager of a unit trust if those 2 persons are associated with each other under [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was substituted, as from 1 October 1997, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/101-unit-trusts-amendment-act-1996.md) Unit Trusts Amendment Act 1996 (1996 No 101).
 - Subsection (3) was substituted, as from 3 June 1998, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
-- In the original subsection (4) a reference to section 7 of the Income Tax Act 1976 was substituted for section 3 of the repealed Land and Income Tax Act 1954.
-- Subsection (4) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OD1 of the Income Tax Act 1994” for the words “section 7 of the Income Tax Act 1976”.
-- Subsection (4) was substituted, as from 3 June 1998, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
-- Section 3(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (4) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 3(4): substituted, on 1April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -178,10 +173,10 @@ An Act to provide for regulating the operations of unit trusts
 
 #### 4 Restriction as to manager
 
-(1) Every manager of a unit trust shall be either—
+(1) Every manager of a unit trust shall be either
 
 - (a) A company within the meaning of the Companies Act 1955, other than a private company; or
-- (b) A company within the meaning of the Companies Act 1993 that is—
+- (b) A company within the meaning of the Companies Act 1993 that is
   - (i) A reporting entity within the meaning of the Financial Reporting Act 1993; or
   - (ii) An exempt company within the meaning of the Financial Reporting Act 1993 that complies with the requirements of that Act as if it were a reporting entity.
 
@@ -208,7 +203,7 @@ An Act to provide for regulating the operations of unit trusts
 
 #### 5 Restrictions as to trustee
 
-Every trustee of a unit trust shall be—
+Every trustee of a unit trust shall be
 
 - (a) A trustee corporation within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md); or
 - (b) A company or bank approved for that purpose by the Minister either generally or in respect of a particular unit trust.
@@ -231,7 +226,7 @@ Every trustee of a unit trust shall be—
 
 #### 6A Restrictions as to nominated person
 
-A person must not be nominated by a trustee under section [6](#DLM325434) if—
+A person must not be nominated by a trustee under section [6](#DLM325434) if
 
 - (a) The person is the manager or proposed manager of the unit trust in respect of which the nomination relates; or
 - (b) The persons who are deemed by section YC 1 of the Income Tax Act 2007 to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominated person are the same persons.
@@ -262,7 +257,7 @@ A person must not be nominated by a trustee under section [6](#DLM325434) if—
 
 #### 6C Restrictions as to nominee
 
-A person must not be appointed nominee by a nominated person under section [6B](#DLM325439) if—
+A person must not be appointed nominee by a nominated person under section [6B](#DLM325439) if
 
 - (a) The person is the manager or proposed manager of the unit trust in respect of which the appointment relates; or
 - (b) The persons who are deemed by section YC 1 of the Income Tax Act 2007 to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominee are the same persons.
@@ -293,7 +288,7 @@ The [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 #### 8 Appointment of trustee
 
-No manager of a unit trust, and no person as agent of such a manager, shall issue or offer to the public for subscription or purchase any interest in a unit trust, or invite the public to subscribe for or purchase such an interest, unless—
+No manager of a unit trust, and no person as agent of such a manager, shall issue or offer to the public for subscription or purchase any interest in a unit trust, or invite the public to subscribe for or purchase such an interest, unless
 
 - (a) Provision has been made in a deed for the appointment of a trustee of the unit trust and for such other matters as are prescribed by this Act and by any regulations made thereunder; and
 - (b) A trustee eligible in accordance with section [5](#DLM325433) of this Act has accepted appointment as trustee of the unit trust and has executed the trust deed; and
@@ -327,7 +322,7 @@ No manager of a unit trust, and no person as agent of such a manager, shall issu
 
 (1) Notwithstanding any rule of law or anything to the contrary in the trust deed governing any unit trust, the manager of the unit trust shall not have power to remove the trustee thereof; but may apply to the Court for an order providing for the removal of that trustee.
 
-(2) The Minister shall have power—
+(2) The Minister shall have power
 
 - (a) To remove the trustee of any unit trust in any case where the trustee was approved by the Minister under paragraph [(b)](#DLM325433) of section 5 of this Act; or
 - (b) To apply to the Court for the removal of the trustee of any unit trust.
@@ -340,10 +335,10 @@ No manager of a unit trust, and no person as agent of such a manager, shall issu
 
 (1) Every manager of a unit trust, not being an issuer within the meaning of section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), shall cause to be sent annually, to every person who is a unit holder at the date of the statement, an audited statement of accounts in respect of the unit trust, together with a summary of any amendments of the trust deed that have been made since the date of the last statement.
 
-(2) Every manager of a unit trust that is an issuer within the meaning of section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) shall cause to be sent annually, to every person who is a unit holder at the balance date of the unit trust,—
+(2) Every manager of a unit trust that is an issuer within the meaning of section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) shall cause to be sent annually, to every person who is a unit holder at the balance date of the unit trust,
 
 - (a) A copy of the financial statements registered under that Act; and
-- (b) A copy of the auditor's report on those statements registered under that Act—
+- (b) A copy of the auditor's report on those statements registered under that Act
 
 in respect of the trust, together with a summary of any amendments of the trust deed that have been made since the last balance date of the unit trust.
 
@@ -361,11 +356,11 @@ in respect of the trust, together with a summary of any amendments of the trust 
 (1) The following provisions shall be implied in every trust deed relating to a unit trust, notwithstanding anything to the contrary in the deed:
 
 - (a) That the manager of the unit trust shall use its best endeavours to ensure that the unit trust is carried on in a proper and efficient manner:
-- (b) That the manager of the unit trust shall—
+- (b) That the manager of the unit trust shall
   - (i) Make available upon demand to the trustee thereof for inspection the whole of the manager's books and papers and all books and papers relating to the unit trust:
   - (ii) Give to the trustee of the unit trust such information as that trustee requires with respect to all matters relating to the unit trust or to any business of the manager, or to any property of the manager (whether acquired before or after the date of the trust deed), or otherwise relating to the affairs of the manager:
 - (c) That the trustee of the unit trust shall not act on any direction of the manager to acquire any property for the unit trust or dispose of any property of the unit trust if, in the trustee's opinion conveyed in writing to the manager, the proposed acquisition or disposal is manifestly not in the interests of the unit holders; and the trustee shall not be liable to the unit holders or to the manager for so refusing to act on any direction of the manager:
-- (d) That the manager of a unit trust shall,—
+- (d) That the manager of a unit trust shall,
   - (i) On request in writing of the trustee, or of either one-tenth in number of the unit holders, or of a unit holder or unit holders holding (at the date of the receipt by the manager of the request) not less than one-tenth of the value of the interests in the unit trust then held by unit holders, summon a meeting of unit holders to be held in accordance with section [18](#DLM325468) of this Act, by sending by post a notice specifying the time and place of the meeting to every unit holder at his last known address not later than 14 days before the date of the proposed meeting:
   - (ii) Lay before the meeting copies of the last statements and summaries filed with the District Registrar in accordance with paragraph [(b)](#DLM325471) of subsection (1) of section 20 of this Act and subsection [(2)](#DLM325471) of that section.
 
@@ -474,7 +469,7 @@ Provided that nothing in this subsection shall make it necessary to apply to the
 
 (1) The Court may, on the application of the trustee of a unit trust, or any unit holder, or of the Minister, order that the manager be removed from that office.
 
-(2) The manager of any unit trust shall cease to hold that office if—
+(2) The manager of any unit trust shall cease to hold that office if
 
 - (a) The trustee certifies that it is in the interest of the unit holders that the manager should do so; or
 - (b) The unit holders, at a meeting held pursuant to section [18](#DLM325468) of this Act, so direct.
@@ -511,7 +506,7 @@ Provided that nothing in this subsection shall make it necessary to apply to the
 
 #### 21 Appointment of inspectors
 
-(1) One or more inspectors to investigate and report on the affairs of any unit trust and its manager may be appointed by—
+(1) One or more inspectors to investigate and report on the affairs of any unit trust and its manager may be appointed by
 
 - (a) The Minister; or
 - (b) The High Court on application made either by one-tenth in number of the unit holders of the unit trust or by a unit holder or unit holders holding at the date of the application not less than one-tenth of the value of the interests in the unit trust then held by unit holders.
@@ -551,7 +546,7 @@ Provided that nothing in this subsection shall make it necessary to apply to the
 
 (1) The trustee of a unit trust and the manager thereof shall each have the same duty to observe care and diligence in the performance of its duties as any other trustee, and shall each be entitled to the same indemnities and relief as any other trustee.
 
-(2) Any provision in a trust deed governing a unit trust or in any other instrument shall be void so far as it would have the effect of—
+(2) Any provision in a trust deed governing a unit trust or in any other instrument shall be void so far as it would have the effect of
 
 - (a) Exempting the trustee or manager or any director or officer of the trustee or manager from liability for breach of trust where it or he fails to show the degree of care and diligence required of it or him in that capacity, having regard to the provisions of the trust deed and the powers, authorities, or discretions conferred thereby:
 - (b) Indemnifying the trustee or manager or any such director or officer from any such liability.
@@ -560,7 +555,7 @@ Provided that nothing in this subsection shall make it necessary to apply to the
 
 #### 25 Offences
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000,000 who—
+(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000,000 who
 
 - (a) Issues any interest in a unit trust or offers any such interest to the public for subscription or purchase, or invites the public to subscribe for or purchase such an interest, in contravention of any provision of this Act; or
 - (b) continues any activities related to any unit trust in contravention of subsection [(3)](#DLM325470) of section 19 of this Act.
@@ -775,13 +770,17 @@ If the statement by the manager of the unit trust is issued after any date on wh
 
 ### 1 General
 
-This is an eprint of the Unit Trusts Act 1960. It incorporates all the amendments to the Unit Trusts Act 1960 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Unit Trusts Act 1960. The eprint incorporates all the amendments to the Act as at 1April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
