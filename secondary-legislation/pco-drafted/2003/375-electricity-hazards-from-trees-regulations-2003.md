@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Electricity (Hazards from Trees) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/375/en/2003-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/375/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2003
+**Version as at:** 1 April 2010
 
 Dame Sian Elias, Administrator of the Government
 
@@ -741,7 +741,13 @@ These regulations do not affect the right to compensation under [section 58](../
 
 #### 39 Safety clearance distances for conductors of overhead electric lines
 
-These regulations do not affect the obligation to comply with [regulation 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the Electricity Regulations 1997.
+<details><summary>Amendment history</summary>
+
+- Regulation 39: revoked, on 1 April 2010, by [regulation 121(2)](../2010/36-electricity-safety-regulations-2010.md#DLM2763777) of the Electricity (Safety) Regulations 2010 (SR 2010/36).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM233495"></a>
 
@@ -822,82 +828,6 @@ The Trees (Electric Lines) Regulations 1986 (SR 1986/315) are revoked.
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM234705"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, provide for the control of trees adjacent to conductors.
-
-*[Regulation 4](#DLM233411)* contains definitions. Key definitions include **dispensation zone**, **growth limit zone**, **notice zone**, and **works owner**.
-
-*[Part 1](#DLM233443)* (*[regulations 5 to 28](#DLM233445)*) deals with the control of trees.
-
-[Regulation 5](#DLM233445) imposes a general requirement on every works owner that is an electricity operator to give to every consumer, who is supplied with electricity by that works owner, specified information concerning the dangers posed by contact between trees and live conductors and the operation of certain aspects of the regulations.
-
-[Regulation 6](#DLM233447) enables a works owner who becomes aware of a tree encroaching the notice zone but not the growth limit zone to give a hazard warning notice to the tree owner.
-
-[Regulation 7](#DLM233448) describes the purpose of a hazard warning notice, prescribes the details that it must contain, and the method of its delivery.
-
-[Regulation 8](#DLM233450) describes the circumstances where a works owner either may, or must, give a cut or trim notice to the owner of a tree which is encroaching the growth limit zone.
-
-[Regulation 9](#DLM233451) describes the purpose of a cut or trim notice, prescribes the details that it must contain, and the method of its delivery.
-
-[Regulation 10](#DLM233452) sets out the obligations of a tree owner, on receipt of a cut or trim notice, to cause the tree to be cut or trimmed in accordance with the requirements of that regulation.
-
-[Regulation 11](#DLM233453) requires the works owner to meet the reasonable costs of the first cut or trim in the circumstances described in that regulation.
-
-[Regulation 12](#DLM233455) requires any tree owner who is required to cause a tree to be cut or trimmed to also remove or tidy any debris that falls on adjoining land, unless an arbitrator orders otherwise.
-
-[Regulation 13](#DLM233456) empowers a works owner to sever and remove any tree roots which are within 0.5 metres of an underground conductor.
-
-[Regulation 14](#DLM233457) specifies the obligations of a works owner to take certain steps to remove danger to persons or property as a consequence of trees contacting, or posing a serious hazard to, conductors.
-
-[Regulation 15](#DLM233459) enables an owner or occupier of land to give a no-interest tree notice to a works owner in certain circumstances described in that regulation.
-
-[Regulation 16](#DLM233460) describes the purpose and effect of a no-interest tree notice. In broad terms, the purpose of the no-interest tree notice is to notify a works owner that the owner or occupier of the land on which the tree is growing has no interest in the tree, which enables the works owner to remove or trim the tree if the works owner receives permission to enter on the land. If the tree is not removed or trimmed within a certain period, and it causes damage to any works of the works owner, the owner or occupier of the land who gave the notice is not liable for the costs of remedying the damage.
-
-[Regulation 17](#DLM233461) provides for the rescinding of a no-interest tree notice in certain circumstances.
-
-[Regulation 18](#DLM233462) sets out rules governing consultation about the removal of trees on roads where the tree is believed to have an amenity value.
-
-[Regulation 19](#DLM233464) enables a tree owner, who has received a hazard warning notice or a cut or trim notice from a works owner, to apply to the works owner for a dispensation from cutting or trimming a tree so that it does not encroach the notice zone. The regulation goes on to deal with the effect of a dispensation and the method of application.
-
-[Regulation 20](#DLM233465) provides criteria governing the grant or refusal of dispensations, the form in which a dispensation may be given, and provides time limits for making a decision on receiving an application for a dispensation.
-
-[Regulation 21](#DLM233466) makes further provision concerning dispensations, including the date a dispensation comes into effect, the duration of the dispensation, and the circumstances in which it may be revoked or overridden.
-
-[Regulation 22](#DLM233468) provides for arbitration in the event that a tree owner is dissatisfied with the decision of a works owner to refuse to grant a dispensation, or is dissatisfied with the terms of the dispensation.
-
-[Regulation 23](#DLM233470) deals with the manner in which a hazard warning notice or a cut or trim notice is to be given to a tree owner.
-
-[Regulation 24](#DLM233471) deals with the manner in which a no-interest tree notice or an application for a dispensation is to be given to a works owner.
-
-[Regulation 25](#DLM233472) deals with the manner in which an application may be made to an arbitrator.
-
-[Regulation 26](#DLM233474) prescribes various offences that may be committed by tree owners.
-
-[Regulation 27](#DLM233475) prescribes various offences that may be committed by works owners.
-
-[Regulation 28](#DLM233476) deals with the civil liability of tree owners arising out of, or connected with, a failure to comply with the provisions of these regulations.
-
-[Part 2](#DLM233477) ([regulations 29 to 37](#DLM233479)) deals with the appointment of arbitrators, the functions, duties, and powers of arbitrators, decision-making by arbitrators, the conduct of proceedings before arbitrators, evidence tendered in connection with arbitrations, rehearings, remuneration of arbitrators, and the protections and privileges of arbitrators.
-
-[Part 3](#DLM233492) ([regulations 38 to 42](#DLM233493)) deals with miscellaneous matters.
-
-[Regulation 38](#DLM233493) provides that these regulations do not affect the right to compensation under the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857).
-
-[Regulation 39](#DLM233494) provides that these regulations do not affect the obligation to comply with certain regulations dealing with safety clearance distances for conductors of overhead electric lines.
-
-[Regulation 40](#DLM233495) provides that these regulations do not affect any other claims that a works owner may have against a tree owner in respect of any damage caused to works by a tree owner.
-
-[Regulation 41](#DLM233496) provides that these regulations do not affect the operation of certain agreements between works owners and tree owners dealing with the trimming or felling of trees and the costs arising from such trimming or felling.
-
-[Regulation 42](#DLM233498) deals with revocations.
-
-The [Schedule](#DLM233499) specifies growth limit zones.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 18 December 2003.
@@ -906,7 +836,7 @@ Date of notification in *Gazette*: 18 December 2003.
 
 ### 1 General
 
-This is a reprint of the Electricity (Hazards from Trees) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 19 December 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity (Hazards from Trees) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -946,3 +876,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electricity (Safety) Regulations 2010 (SR 2010/36): [regulation 121](../2010/36-electricity-safety-regulations-2010.md#DLM2763777)
