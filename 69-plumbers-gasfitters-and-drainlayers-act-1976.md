@@ -9,9 +9,9 @@ assent: "1976-12-07"
 
 # Plumbers, Gasfitters, and Drainlayers Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/69/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/69/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 April 2010
 
 **Assent:** 7 December 1976
 
@@ -20,6 +20,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Health
+
+<details><summary>Amendment history</summary>
+
+- Plumbers, Gasfitters, and Drainlayers Act 1976: repealed, on 1 April 2010, by [section 186(1)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397799) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+
+</details>
 
 An Act to consolidate and amend the law relating to the registration of plumbers and gasfitters, and to make provision for the registration of drainlayers
 
@@ -2210,12 +2216,16 @@ The Board may from time to time appoint 1 or more committees of the Board, and�
 
 ### 1 General
 
-This is an eprint of the Plumbers, Gasfitters, and Drainlayers Act 1976. It incorporates all the amendments to the Plumbers, Gasfitters, and Drainlayers Act 1976 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Plumbers, Gasfitters, and Drainlayers Act 1976. It incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 186(1)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397799)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
