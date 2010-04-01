@@ -2,6 +2,7 @@
 title: "Plumbers, Gasfitters, and Drainlayers Regulations 1977"
 work: "secondary-legislation/pco-drafted/1977/67"
 number: "SR 1977/67"
+made: "1977-03-28"
 gazetted: "1977-03-31"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1977-03-31"
 
 # Plumbers, Gasfitters, and Drainlayers Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/67/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/67/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Department of Health
+**Version as at:** 1 April 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+These regulations are administered in the Ministry of Health
+
+<details><summary>Amendment history</summary>
+
+- Plumbers, Gasfitters, and Drainlayers Regulations 1977: revoked, on 1 April 2010, by [section 186(2)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397799) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+
+</details>
 
 PURSUANT to the [Plumbers, Gasfitters, and Drainlayers Regulations Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md), His Excellency the Governor-General, acting by and with the consent and advice of the Executive Council, hereby makes the following regulations.
 
@@ -46,7 +59,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Suitably qualified auditor: this definition was inserted, as from 1 April 1993, by regulation 2 Plumbers, Gasfitters, and Drainlayers Regulations 1977, Amendment No 4 (SR 1993/74).
-- Suitably qualified auditor: this definition was amended, as from 7 September 2000, by section [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+- Suitably qualified auditor: this definition was amended, as from 7 September 2000, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
 
 </details>
 
@@ -86,12 +99,12 @@ In these regulations, unless the context otherwise requires,—
 
 (7) Every examination for candidates for registration as craftsman plumbers or as craftsman gasfitters shall consist of 2 parts, each comprising 1 written paper of not less than 3 hours' duration.
 
-(8) Every examination for candidates for registration as plumbers or as gasfitters, prescribed by subclause [(3)](#DLM56136) or subclause [(4)](#DLM56136) of this regulation, shall consist of 2 parts, namely:
+(8) Every examination for candidates for registration as plumbers or as gasfitters, prescribed by subclause (3) or subclause (4) of this regulation, shall consist of 2 parts, namely:
 
 - (a) Two written papers, each of not less than 3 hours' duration:
 - (b) A practical test of workmanship.
 
-(9) Every examination for candidates for registration as plumbers and as gasfitters, prescribed by subclause [(5)](#DLM56136) of this regulation, shall consist of 2 parts, namely:
+(9) Every examination for candidates for registration as plumbers and as gasfitters, prescribed by subclause (5) of this regulation, shall consist of 2 parts, namely:
 
 - (a) Three written papers, each of not less than 3 hours' duration:
 - (b) A practical test of workmanship.
@@ -142,9 +155,9 @@ Each examination may be passed as a whole or in its parts; but no candidate shal
 - (c) The Registrar may, if he thinks fit, permit any person who is within 3 months of completing any period referred to in regulation [5](#DLM56137) of these regulations to present himself for the examination to which the relevant period relates:
 - (d) The Registrar may, if he thinks fit, reduce any period referred to in regulation [5](#DLM56137) of these regulations in the case of a person—
   - (i) Who has served an apprenticeship wholly or partly, or has been employed, in any trade other than the trade in which he seeks to be examined under these regulations; or
-  - (ii) To whom paragraph [(b)](#DLM56141) of this subclause applies and who began an apprenticeship in the plumbing trade or in the gasfitting trade before the commencement of the Act.
+  - (ii) To whom paragraph (b) of this subclause applies and who began an apprenticeship in the plumbing trade or in the gasfitting trade before the commencement of the Act.
 
-(2) Notwithstanding anything in regulations [3 to 5](#DLM56135) of these regulations or in subclause [(1)](#DLM56141) of this regulation, the Examining Authority may permit any person to undergo that part of any examination that consists of a practical test of workmanship by stages during the currency or after the expiration of any period specified in regulation [5](#DLM56137) of these regulations, in such manner, at such place or places, under the supervision of such person or persons, and with the result of each stage authenticated by such evidence as the Examining Authority may require, and subject to such other conditions as it may see fit to impose.
+(2) Notwithstanding anything in regulations [3 to 5](#DLM56135) of these regulations or in subclause (1) of this regulation, the Examining Authority may permit any person to undergo that part of any examination that consists of a practical test of workmanship by stages during the currency or after the expiration of any period specified in regulation [5](#DLM56137) of these regulations, in such manner, at such place or places, under the supervision of such person or persons, and with the result of each stage authenticated by such evidence as the Examining Authority may require, and subject to such other conditions as it may see fit to impose.
 
 <a id="DLM56142"></a>
 
@@ -173,30 +186,30 @@ Each examination may be passed as a whole or in its parts; but no candidate shal
   - (viii) Procedures for recording the completion of any work and the persons responsible for that work:
   - (ix) Procedures for monitoring the work:
   - (x) Procedures for recording and investigating injuries to employees or any other persons, or damage to any property, occurring as a result of the carrying out of the work:
-  - (xi) Remedial and preventative action in relation to subparagraph [(x)](#DLM56144) of this paragraph:
+  - (xi) Remedial and preventative action in relation to subparagraph (x) of this paragraph:
   - (xii) The location and address of each place of work from which the holder of the licence operates and that is intended to be covered by the licence:
   - (xiii) The person on the staff of the holder of the licence who is the contact person for the purposes of the licence; and
-- (b) That the holder of the licence has in place in that person's organisation the procedures outlined in subparagraphs [(iv)](#DLM56144), [(vii)](#DLM56144), [(viii)](#DLM56144), [(ix)](#DLM56144), and [(x)](#DLM56144) of paragraph (a) of this subclause.
+- (b) That the holder of the licence has in place in that person's organisation the procedures outlined in subparagraphs (iv), (vii), (viii), (ix), and (x) of paragraph (a) of this subclause.
 
 (2) Every application for an employer licence shall be accompanied by—
 
-- (a) A manual, or a copy of the manual, that sets out, in relation to the system of operation that the applicant proposes to maintain, the matters referred to in paragraph [(a)](#DLM56144) of subclause (1) of this regulation; and
-- (b) Except where subclause [(5)](#DLM56144) of this regulation applies, a report prepared by an independent and suitably qualified auditor certifying that the manual covers the requirements listed in paragraph [(a)](#DLM56144) of subclause (1) of this regulation and that the applicant has in place the procedures referred to in paragraph [(b)](#DLM56144) of subclause (1) of this regulation.
+- (a) A manual, or a copy of the manual, that sets out, in relation to the system of operation that the applicant proposes to maintain, the matters referred to in paragraph (a) of subclause (1) of this regulation; and
+- (b) Except where subclause (5) of this regulation applies, a report prepared by an independent and suitably qualified auditor certifying that the manual covers the requirements listed in paragraph (a) of subclause (1) of this regulation and that the applicant has in place the procedures referred to in paragraph (b) of subclause (1) of this regulation.
 
 (3) Every application shall be made to the chief executive of the Ministry of Economic Development.
 
 (4) Before the grant of an employer licence the applicant shall pay the prescribed fee to the chief executive of the Ministry of Economic Development.
 
-(5) Accreditation to a relevant quality assurance standard which incorporates the matters identified in paragraph [(a)](#DLM56144) of subclause (1) of this regulation shall be deemed to be compliance with subclause [(1)](#DLM56144) of this regulation.
+(5) Accreditation to a relevant quality assurance standard which incorporates the matters identified in paragraph (a) of subclause (1) of this regulation shall be deemed to be compliance with subclause (1) of this regulation.
 
 (6) The holder of an employer licence shall, at intervals of not more than 12 months beginning on the date of the grant of the licence, supply to the chief executive of the Ministry of Economic Development a copy of a certificate from an independent and suitably qualified auditor that the manual is being adhered to and that the procedures are being maintained, and are effective, and remain appropriate.
 
-(7) The holder of an employer licence to which subclause [(5)](#DLM56144) of this regulation applies shall, at intervals of not more than 12 months beginning on the date of the grant of the licence, supply to the chief executive of the Ministry of Economic Development a copy of a certificate from an independent and suitably qualified auditor that the holder of the licence still meets the relevant quality assurance standard.
+(7) The holder of an employer licence to which subclause (5) of this regulation applies shall, at intervals of not more than 12 months beginning on the date of the grant of the licence, supply to the chief executive of the Ministry of Economic Development a copy of a certificate from an independent and suitably qualified auditor that the holder of the licence still meets the relevant quality assurance standard.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6A was inserted, as from 1 April 1993, by regulation 3 Plumbers, Gasfitters, and Drainlayers Regulations 1977, Amendment No 4 (SR 1993/74)\\.
-- Subclauses (3), (4), (6) and (7) were amended, as from 7 September 2000, by section [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+- Subclauses (3), (4), (6) and (7) were amended, as from 7 September 2000, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
 
 </details>
 
@@ -222,9 +235,9 @@ A certificate of registration issued under section [31](https://github.com/joshm
 
 (1) A limited certificate issued to an apprentice gasfitter, or to an apprentice plumber, or to an apprentice plumber-gasfitter, shall continue in force until the period of apprenticeship is completed or the apprenticeship is otherwise determined.
 
-(2) Subject to subclause [(1)](#DLM56150) of this regulation, every limited certificate shall continue in force during the year or years in respect of which it is issued or renewed.
+(2) Subject to subclause (1) of this regulation, every limited certificate shall continue in force during the year or years in respect of which it is issued or renewed.
 
-(3) Subject to subclause [(1)](#DLM56150) of this regulation, a limited certificate may be issued or renewed for any period of years not exceeding 5, and may, subject to the approval of the Postmaster-General, be through any Post Office.
+(3) Subject to subclause (1) of this regulation, a limited certificate may be issued or renewed for any period of years not exceeding 5, and may, subject to the approval of the Postmaster-General, be through any Post Office.
 
 (4) Any person who is entitled to renew a limited certificate shall be deemed to have obtained such renewal when he has applied for it and paid the prescribed fee.
 
@@ -286,7 +299,7 @@ A fee shall be payable by a person who wishes the Board to certify that that per
 
 - Regulation 11 was substituted, as from 18 February 1987, by regulation 2 Plumbers, Gasfitters, and Drainlayers Regulations 1977, Amendment No 3 (SR 1987/11).
 - Regulation 11 was further substituted, as from 1 April 1993, by regulation 5 Plumbers, Gasfitters, and Drainlayers Regulations 1977, Amendment No 4 (SR 1993/74).
-- Regulation 11 was revoked, as from 21 October 1999, by section [13(1)](../../../act/public/1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md#DLM48953) Plumbers, Gasfitters, and Drainlayers Amendment Act 1999 (1999 No 138). *See* section [13(2)](../../../act/public/1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md#DLM48953) of that Act as to fees continuing to be payable.
+- Regulation 11 was revoked, as from 21 October 1999, by [section 13(1)](../../../act/public/1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md#DLM48953) Plumbers, Gasfitters, and Drainlayers Amendment Act 1999 (1999 No 138). *See* section [13(2)](../../../act/public/1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md#DLM48953) of that Act as to fees continuing to be payable.
 
 </details>
 
@@ -866,7 +879,7 @@ Reg [11](#DLM56159)
 - Schedule 8 was substituted, as from 1 April 1994, by regulation 3(1) Plumbers, Gasfitters, and Drainlayers Regulations 1977, Amendment No 5 (SR 1994/27).
 - Schedule 8 was further substituted, as from 1 April 1996, by regulation 3 Plumbers, Gasfitters, and Drainlayers Regulations 1977, Amendment No 6 (SR 1996/16).
 - Item 4(c), (d), (g), (i), (k), (l), (m), and (n) was amended, as from 1 April 1999, by regulation [2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/55-plumbers-gasfitters-and-drainlayers-amendment-regulations-1999.md) Plumbers, Gasfitters, and Drainlayers Amendment Regulations 1999 (SR 1999/55) by substituting the expression “78.45” for the expression “58.45”. Item 4(e) was also amended by regulation [2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/55-plumbers-gasfitters-and-drainlayers-amendment-regulations-1999.md) of those regulations by substituting the expression “74.00” for the expression “54.00”.
-- Schedule 8 was revoked, as from 21 October 1999, by section [13(1)](../../../act/public/1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md#DLM48953) Plumbers, Gasfitters, and Drainlayers Amendment Act 1999 (1999 No 138). *See* section [13(2)](../../../act/public/1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md#DLM48953) of that Act as to fees continuing to be payable.
+- Schedule 8 was revoked, as from 21 October 1999, by [section 13(1)](../../../act/public/1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md#DLM48953) Plumbers, Gasfitters, and Drainlayers Amendment Act 1999 (1999 No 138). *See* section [13(2)](../../../act/public/1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md#DLM48953) of that Act as to fees continuing to be payable.
 
 </details>
 
@@ -874,30 +887,22 @@ P G MILLEN,
 
 Clerk of the Executive Council.
 
-<a id="DLM56859"></a>
-
-## Explanatory Note
-
-*This note is not part of the regulation, but is intended to indicate their general effect.*
-
-These amendments consolidate and amend the Plumbers and Gasfitters Regulations 1966, consequent upon the enactment of the [Plumbers, Gasfitters and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md).
-
-Regulation [1](#DLM56124) relates to the Title and commencement. The regulations come into force on 1 April 1977.
-
-Regulation [2](#DLM56125) is interpretative.
-
-Regulation [3 to 6](#DLM56135) make provision by the New Zealand Trades Certificates Board of examination of persons seeking registration under the [Plumbers, Gasfitters and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md).
-
-Regulation [7](#DLM56148) prescribes the form of the various registers to be kept under the Act, and the particulars to be recorded in the registers.
-
-Regulation empowers the Plumbers, Gasfitters, and drainlayers Board to prescribe the form of licences and certificates to be registered be issued under the Act.
-
-Regulation [10](#DLM56152) requires the Register of the Board to give notice of a decision of the Board, and of its reasons for it,to every person who is entitled to appeal against that decision.
-
-Regulation [11](#DLM56159) prescribes the fees payable in respect of various matters under the Act.
-
-Regulation [12](#DLM56163) consequentially revokes the Plumbers and Gasfitters Regulations 1966 and their amendments.
-
 Issued under the authority of the Regulations Act.
 
 Date of notification in *Gazette*: 31 March 1977.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Plumbers, Gasfitters, and Drainlayers Regulations 1977. It incorporates all the amendments to the regulations as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 186(2)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397799)
