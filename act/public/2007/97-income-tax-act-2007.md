@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 March 2010
+**Version as at:** 1 April 2010
 
 **Assent:** 1 November 2007
 
@@ -338,9 +338,21 @@ amount , basic tax rate , filing taxpayer , income tax liability , schedular inc
 
 (3) If a person has more than 1 kind of schedular income for a tax year, their **schedular income tax liability** for the year is the total of the amounts calculated for each kind of schedular income.
 
-amount , income , income tax liability , schedular income , schedular income tax liability , tax year
+**Income tax liability of multi-rate PIEs**
+
+(4) The income tax liability for a tax year of a multi-rate PIE is determined under subpart HM (Portfolio investment entities).
+
+amount , income , income tax liability , multi-rate PIE , schedular income , schedular income tax liability , tax year
 
 2004 No 35 s [BC 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section BC 7(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 4(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section BC 7(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 4(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section BC 7 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 4(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1512355"></a>
 
@@ -878,7 +890,7 @@ An amount that a person derives from disposing of land is income of the person i
 
 - (a) the person uses the land as a landfill before disposing of the land; and
 - (b) at the time of disposal, the land is not being used as a landfill; and
-- (c) the person acquiring the land is not an associated person under subpart [YB](#DLM1522997) (Associated persons and nominees) to the extent to which those rules apply for the purposes of the whole of this Act, excluding the 1973, 1988, and 1990 version provisions; and
+- (c) the person acquiring the land is not an associated person; and
 - (d) the person gives written notice to the Commissioner of an election that the land be subject to this section by the day that is the later of the following:
   - (i) the day that is 12 months after the day on which the person acquires the land:
   - (ii) 24 June 2006; and
@@ -888,6 +900,12 @@ An amount that a person derives from disposing of land is income of the person i
 associated person , Commissioner , dispose
 
 2004 No 35 s [CB 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CB 8(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 7(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1512421"></a>
 
@@ -1365,45 +1383,44 @@ amount , dispose , income , standing timber
 
 <a id="DLM1512473"></a>
 
-#### CB 26 Certain disposals by portfolio investment entities
+#### CB 26 Disposal of certain shares by portfolio investment entities
 
 **When this section applies**
 
 (1) This section applies when—
 
-- (a) a portfolio investment entity or the New Zealand Superannuation Fund (the **entity**) disposes of a share in a company; and
-- (b) [section CX 55](#DLM1513475) (Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund) applies to the income from the disposal; and
-- (c) a dividend from the share is—
+- (a) the income from the disposal by a person (the **entity**) of the share is excluded income under [section CX 55](#DLM1513475) (Proceeds from disposal of investment shares); and
+- (b) a dividend from the share is—
   - (i) declared before the disposal; and
   - (ii) paid to a holder of the share who, after the disposal, becomes entitled to the dividend.
 
 **Income**
 
-(2) The entity is treated as deriving an amount calculated using the formula—
+(2) The entity is treated as deriving an amount of income calculated using the formula—
 
-(declaration shares − distribution shares) × distribution.
+|  |
+| --- |
+| (shares at declaration – shares on distribution) × dividend. |
 
 **Definition of items in formula**
 
 (3) In the formula,—
 
-- (a) **declaration shares** is the number of shares held by the entity when the dividend is declared:
-- (b) **distribution shares** is the number of shares for which the entity derives a dividend:
-- (c) **distribution** is,—
-  - (i) for a share issued by a company that has an imputation credit account, the amount of the dividend that is not fully imputed as described in [section RF 9(2)](#DLM1520331) (When dividends fully imputed or fully credited); or
-  - (ii) otherwise, the amount of the dividend.
+- (a) **shares at declaration** is the number of shares held by the entity when the dividend is declared:
+- (b) **shares on distribution** is the number of shares for which the entity derives a dividend:
+- (c) **dividend** is the amount of the dividend per share or, for a share issued by an ICA company, the amount of the dividend per share that is not fully imputed.
 
 **Positive result**
 
-(4) The amount calculated using the formula must be more than zero.
+(4) The result of the formula must be a positive amount.
 
-amount , company , dividend , imputation credit account , income , portfolio investment entity , share
+amount , company , dividend , excluded income , fully imputed , ICA company , income , pay , portfolio investment entity , share
 
-2004 No 35 s [CB 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2007 No 97 [s CB 26](#DLM1512473)
 
 <details><summary>Amendment history</summary>
 
-- Section CB 26: substituted, on 1 April 2008, by [section 314](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172365) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CB 26: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 8(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400118) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -2186,8 +2203,8 @@ arrangement , close company , company , market value , pay , services , share , 
 
 - (a) the recipient at any relevant time—
   - (i) holds shares in the company; or
-  - (ii) is associated with a shareholder; or
-  - (iii) is the trustee of a trust, and a beneficiary of the trust is either a shareholder or the spouse, civil union partner, or de facto partner of a shareholder; and
+  - (ii) is associated with a shareholder; and
+  - (iii) *\[Repealed\]*
 - (b) the company makes the transfer because of that shareholding of the relevant shareholder.
 
 **Indication that test met**
@@ -2217,6 +2234,13 @@ arrangement , close company , company , market value , pay , services , share , 
 arrangement , associated person , company , co-operative company , deduction , share , shareholder , statutory producer board , transfer of value , trustee
 
 2004 No 35 s [CD 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CD 6(1)(a)(ii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 13(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178411) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 6(1)(a)(iii): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 13(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178411) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1512556"></a>
 
@@ -2620,7 +2644,7 @@ company , director , dividend , employee , fringe benefit , non-executive direct
 **counted associate** means—
 
 - (a) a person associated with the shareholder other than merely by virtue of being a relative; or
-- (b) a spouse, civil union partner or de facto partner, or minor child of the shareholder, or a trustee of a trust under which a spouse, civil union partner or de facto partner, or minor child of the shareholder is a beneficiary
+- (b) a spouse, civil union partner or de facto partner, or minor child of the shareholder, or a trustee of a trust under which a spouse, civil union partner or de facto partner, or minor child of the shareholder has benefited or is eligible to benefit
 
 **fifteen percent capital reduction** means the circumstance in which the total amount paid by the company on account of the cancellation (or on account of any other pro rata cancellation of participating shares in the company occurring at the same time) is at least 15% of the market value of all participating shares in the company at the time the company first gave notice to shareholders of the cancellation
 
@@ -2660,6 +2684,7 @@ amount , associated person , available subscribed capital , cancellation , Commi
 
 <details><summary>Amendment history</summary>
 
+- Section CD 22(9) **counted associate** paragraph (b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 15(1)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178412) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 22(9) **non-participating redeemable share** paragraph (b)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 15(1)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178412) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -2819,7 +2844,7 @@ amount , available capital distribution amount , available subscribed capital , 
 (1) This section applies when—
 
 - (a) a transfer of value is made by a company (the **first company**) to another company (the **associated company**); and
-- (b) in the absence of this section, the transfer would be a dividend under [section CD 6(1)(a)(ii)](#DLM1512553), because the associated company is associated with a shareholder in the first company, or under [CD 6(1)(a)(iii)](#DLM1512553), because the associated company is the trustee of a trust of which a shareholder in the first company, or a shareholder’s spouse, civil union partner, or de facto partner, is a beneficiary.
+- (b) in the absence of this section, the transfer would be a dividend under [section CD 6(1)(a)(ii)](#DLM1512553) because the associated company is associated with a shareholder in the first company.
 
 **Intra-group property arrangements worth $10,000 or less**
 
@@ -2866,6 +2891,7 @@ amount , assessable income , associated person , company , dividend , income yea
 
 <details><summary>Amendment history</summary>
 
+- Section CD 27(1)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 17(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400130) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 27(3)(a)(ii): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 17(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400130) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 27 list of defined terms **FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 17(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400130) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -3068,9 +3094,9 @@ amalgamated company , amalgamating company , amalgamation , amount , dividend , 
 (3) Subsection (2) does not apply if—
 
 - (a) the person is a portfolio investment entity, an entity eligible to be a portfolio investment entity, or a life insurance company; and
-- (b) the FIF is a foreign investment vehicle.
+- (b) the FIF is a foreign PIE equivalent.
 
-amount , attributing interest , company , comparative value method , cost method , deemed rate of return method , direct income interest , dividend , fair dividend rate method , FIF income , foreign investment fund , foreign investment vehicle , grey list company , income year , life insurance , liquidation , loss , pay , portfolio investment entity
+amount , attributing interest , company , comparative value method , cost method , deemed rate of return method , direct income interest , dividend , fair dividend rate method , FIF income , foreign investment fund , foreign PIE equivalent , grey list company , income year , life insurance , liquidation , loss , pay , portfolio investment entity
 
 2004 No 35 s [CD 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -3085,8 +3111,10 @@ amount , attributing interest , company , comparative value method , cost method
 - Section CD 36(2): added (with effect on 1 April 2008), on 6 October 2009, by [section 19(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 19(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(3): added (with effect on 1 April 2008), on 6 October 2009, by [section 19(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36(3)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 19(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms **direct income interest**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 19(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 36 list of defined terms **foreign investment vehicle**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 19(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36 list of defined terms **foreign investment vehicle**: repealed, on 1 April 2010, by [section 19(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 19(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms **grey list company**: inserted, on 1 April 2008, by [section 315(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172373) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 36 list of defined terms **income year**: inserted, on 1 April 2008, by [section 315(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172373) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 36 list of defined terms **life insurance**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 19(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -3607,17 +3635,25 @@ This subsection is overridden by subsection (6).
 - (a) the amount of the **capital gains** item in the formula in subsection (1) to the extent derived after 31 March 1988; and
 - (b) the amount of the **capital property distributed** item, minus the amount of the **cost** item, in the formula.
 
+**Associated persons transactions**
+
+(10B) No capital gain amount is derived or capital loss amount incurred by a company after 31 March 2010 on disposing of property under an arrangement with an associated person. This subsection is overridden by subsection (10C).
+
+**Close company liquidations**
+
+(10C) Subsection (10B) does not apply if—
+
+- (a) the company is a close company; and
+- (b) the associated person is not a company; and
+- (c) the disposal is on the liquidation of the company.
+
 **Related person transactions**
 
-(11) No capital gain amount is derived or capital loss amount is incurred by a company after 31 March 1988 on disposing of property under an arrangement with a related person. This subsection is overridden by subsections (7)(c) and (12).
+(11) *\[Repealed\]*
 
 **Close companies liquidations**
 
-(12) Subsection (11) does not apply if—
-
-- (a) the company is a close company; and
-- (b) the related person is not a company; and
-- (c) the disposal is on the liquidation of the company.
+(12) *\[Repealed\]*
 
 **Reinvested exempt dividends**
 
@@ -3632,47 +3668,49 @@ This subsection is overridden by subsection (6).
   - (i) an amount paid before 11 June 1965 is treated as described in [section CZ 9(2)(a)](#DLM1513521); or
   - (ii) an issue of a share before 1 April 1988 is treated as described in [section CZ 9(2)(b)](#DLM1513521).
 
+**Relationship with section CZ 9B**
+
+(14B) For capital gain amounts derived or capital loss amounts incurred between 1 April 1988 and 31 March 2010, *see* [section CZ 9B](#DLM2892900) (Available capital distribution amount: 1988 to 2010).
+
 **Meaning of related person**
 
-(15) In subsections (11) and (12), **related person** means a person related to a company (the **first company**) because 1 of the following applies to the person and the company:
-
-- (a) the person owns, can control, directly or indirectly, or has the right to acquire 20% or more of the first company’s ordinary shares; or
-- (b) the person owns, can control, directly or indirectly, or has the right to acquire 20% or more of the voting rights of shareholders in the first company; or
-- (c) the person is a company and the first company owns, can control, directly or indirectly, or has the right to acquire 20% or more of the ordinary shares in the person; or
-- (d) the person is a company and the first company owns, can control, directly or indirectly, or has the right to acquire 20% or more of the voting rights of shareholders in the company; or
-- (e) the person is a company and 20% or more of the shares or voting rights in the person are owned or controlled by persons that also own, control, or have the right to acquire 20% or more of the shares or voting rights in the first company; or
-- (f) the person is a partner or co-venturer of the first company; or
-- (g) the person is the trustee of a trust and the first company, or a person who is a related person of the first company under this subsection, benefits or can benefit under the trust, directly or indirectly; or
-- (h) the person is a partnership and 1 or more persons, that are related persons of the first company under this subsection, are entitled to 50% or more of the partnership’s assets or profits or are able to control the partnership.
+(15) *\[Repealed\]*
 
 **Look-through relatives and nominees**
 
-(16) For the purposes of subsection (15), a person is treated as holding anything held by—
-
-- (a) their spouse, civil union partner, or de facto partner; or
-- (b) their child; or
-- (c) a child of their spouse, civil union partner, or de facto partner; or
-- (d) a spouse, civil union partner, or de facto partner of their child or of a child of their spouse, civil union partner, or de facto partner.
+(16) *\[Repealed\]*
 
 **Look-through interposed companies**
 
-(17) For the purposes of subsection (15)(e), if shares or voting rights in a company are owned or controlled by another company, a look-through approach must be applied. The look-through approach requires that—
-
-- (a) the shares or voting rights are treated as if owned or controlled by the shareholders in the other company; and
-- (b) if a shareholder in the other company is a company, that shareholder’s portion of the shares or voting rights are treated as if owned or controlled by the shareholders in the shareholder company; and
-- (c) the approach is applied in the same way to any chain of companies, whatever the length of the chain.
+(17) *\[Repealed\]*
 
 **Meaning of capital property**
 
 (18) In this section, **capital property** means property of the company that is not revenue account property.
 
-amalgamated company , amalgamating company , amalgamation , amount , available capital distribution amount , available subscribed capital , bonus issue , capital property , close company , company , dividend , income , liquidation , non-taxable bonus issue , ordering rule , pay , related person , relative , resident in New Zealand , revenue account property , share , shareholder , tax year , trustee
+amalgamated company , amalgamating company , amalgamation , amount , available capital distribution amount , available subscribed capital , bonus issue , capital property , close company , company , dividend , income , liquidation , non-taxable bonus issue , ordering rule , pay , relative , resident in New Zealand , revenue account property , share , shareholder , tax year , trustee
 
 2004 No 35 s [CD 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section CD 44(11): amended (with effect on 1 April 2008), on 7 December 2009, by [section 6](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226515) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section CD 44(10B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 21(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(10B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 21(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(10C) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 21(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(10C): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 21(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(11) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to [section 21(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(11): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 21(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(12) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to [section 21(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(12): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 21(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(14B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 21(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(14B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 21(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(15) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to [section 21(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(15): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 21(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(16) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to [section 21(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(16): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 21(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(17) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to [section 21(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(17): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 21(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44 list of defined terms **related person**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -4687,13 +4725,25 @@ amount , income
 
 <a id="DLM1512872"></a>
 
-#### CP 1 Portfolio investor allocated income
+#### CP 1 Attributed income of investors in multi-rate PIEs
 
-The amount of portfolio investor allocated income of a person who is an investor in a portfolio tax rate entity is income of the person in the income year that includes the end of the entity’s income year for which the person is allocated the income.
+**When this section applies**
 
-amount , income , income year , investor , portfolio investor allocated income , portfolio tax rate entity
+(1) This section applies when a multi-rate PIE attributes an amount of income for an income year calculated under [section HM 36](#DLM2888787) (Calculating amounts attributed to investors) to a person who is an investor in the PIE.
 
-2004 No 35 s [CP 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+**Income**
+
+(2) The amount is income of the person in the income year of the person in which the PIE’s income year ends.
+
+amount , income , income year , investor , multi-rate PIE , PIE
+
+2007 No 97 [s CP 1](#DLM1512872)
+
+<details><summary>Amendment history</summary>
+
+- Section CP 1: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 28(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400147) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1512874"></a>
 
@@ -7227,16 +7277,17 @@ commercial bill , exempt income , interest , local authority , money lent , New 
 
 **Non-application to dividends derived by certain PIEs**
 
-(3) This section does not apply to a dividend derived by a portfolio tax rate entity.
+(3) This section does not apply to a dividend derived by a multi-rate PIE.
 
-company , dividend , deductible foreign equity distribution , exempt income , fixed-rate foreign equity , portfolio tax rate entity , resident in New Zealand
+company , dividend , deductible foreign equity distribution , exempt income , fixed-rate foreign equity , multi-rate PIE , portfolio tax rate entity , resident in New Zealand
 
 <details><summary>Amendment history</summary>
 
 - Section CW 9: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 41(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178430) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CW 9(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 41(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178430) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CW 9(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 41(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178430) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CW 9(3): added (with effect on 1 April 2008), on 6 October 2009, by [section 41(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178430) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 9(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 41(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178430) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 9 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 41(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178430) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -7409,7 +7460,7 @@ CTR additional dividend , CTR credit , CTR holding company , dividend , exempt i
 - (a) approve a territory for the purpose of this section:
 - (b) withdraw the approval of a territory for the purpose of this section.
 
-1990 version provisions , amount , associated , business , company , dividend , double tax agreement , exempt income , foreign exempt entity , foreign exempt partnership , foreign exempt person , income , insurance , interest , land , pay , personal property lease payment , qualifying foreign equity investor , recognised exchange , resident in New Zealand , royalty , share , tax
+amount , associated , business , company , dividend , double tax agreement , exempt income , foreign exempt entity , foreign exempt partnership , foreign exempt person , income , insurance , interest , land , pay , personal property lease payment , qualifying foreign equity investor , recognised exchange , resident in New Zealand , royalty , share , tax
 
 2004 No 35 s [CW 11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -7430,6 +7481,7 @@ CTR additional dividend , CTR credit , CTR holding company , dividend , exempt i
 - Section CW 12(4) **foreign exempt person** paragraph (f): added, on 1 April 2008, by [section 328(3)(c)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172396) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 12(5)(a): substituted, on 1 April 2008, by [section 328(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172396) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 12(5)(b): substituted, on 1 April 2008, by [section 328(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172396) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12 list of defined terms **1990 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -8992,18 +9044,25 @@ Commissioner , excluded income , goods , GST , GST payable , output tax , pay , 
 
 **Relationship with subpart [RD](#DLM1519932)**
 
-(4) Sections [RD 25](#DLM1519997) to RD 63 (which relate to fringe benefit tax) deal with the calculation of the taxable value of fringe benefits.
+(4) Sections [RD 25](#DLM1519997)to RD 63 (which relate to fringe benefit tax) deal with the calculation of the taxable value of fringe benefits.
 
 **Arrangements**
 
-(5) A benefit may be treated as being provided by an employer to an employee under—
+(5) A benefit may be treated for the purposes of the FBT rules as being provided by an employer to an employee under—
 
 - (a) [section GB 31](#DLM1516985) (FBT arrangements: general):
 - (b) [section GB 32](#DLM1516989) (Benefits provided to employee’s associates).
 
-arrangement , associated person , employee , employer , employment , fringe benefit , unclassified benefit
+arrangement , associated person , employee , employer , employment , FBT rules , fringe benefit , unclassified benefit
 
 2004 No 35 s [CX 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CX 2(5): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 51(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400198) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 2 list of defined terms **FBT rules**: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 51(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400198) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1513335"></a>
 
@@ -9037,8 +9096,8 @@ assessable income , employee , employer , employment , fringe benefit
 
 (2) Subsection (1) does not apply to—
 
-- (a) a payment of a premium on a life insurance policy that is excluded from being expenditure on account of an employee under [section CE 5(3)(f) to (i)](#DLM1512790) (Meaning of expenditure on account of an employee):
-- (b) an allowance that is exempt income under [section CW 17](#DLM1513183) (Expenditure on account, and reimbursement, of employees) to the extent to which it is made to enable the employee to provide a benefit to another person.
+- (a) a payment of a premium on a life insurance policy that is excluded from being expenditure on account of an employee under  [section CE 5(3)(f) to (i)](#DLM1512790) (Meaning of expenditure on account of an employee):
+- (b) an allowance that is exempt income under  [section CW 17](#DLM1513183) (Expenditure on account, and reimbursement, of employees) to the extent to which it is made to enable the employee to provide a benefit to another person.
 
 **Exempt cash payment not fringe benefit**
 
@@ -9144,9 +9203,9 @@ employee , employer , fringe benefit , subsidised transport
 
 - (a) as an employee share loan:
 - (b) under a share purchase scheme:
-- (c) by a superannuation fund to the extent to which the value of the loan constitutes income of the fund under [section CS 18](#DLM1512953) (Value of loan treated as fund income):
+- (c) by a superannuation fund to the extent to which the value of the loan constitutes income of the fund under  [section CS 18](#DLM1512953) (Value of loan treated as fund income):
 - (d) as an advance of salary and wages, if,—
-  - (i) in the period for which the employer is required to forward a return to the Commissioner under sections [RD 25](#DLM1519997) to RD 63 (which relate to fringe benefit tax), the total outstanding of such advances to the employee is no more than $2,000; and
+  - (i) in the period for which the employer is required to forward a return to the Commissioner under sections [RD 25](#DLM1519997)to RD 63 (which relate to fringe benefit tax), the total outstanding of such advances to the employee is no more than $2,000; and
   - (ii) the contract of employment does not require the employer to make the advance.
 
 **Loan owing**
@@ -9192,7 +9251,7 @@ arrangement , associated person , employee , employer , employment-related loan 
 
 #### CX 12 Services for members of Parliament
 
-A fringe benefit arises when travel, accommodation, attendance, and communications services are exempt income under [section CW 31](#DLM1513236) (Services for members of Parliament).
+A fringe benefit arises when travel, accommodation, attendance, and communications services are exempt income under  [section CW 31](#DLM1513236) (Services for members of Parliament).
 
 exempt income , fringe benefit
 
@@ -9236,7 +9295,7 @@ contribution , employee , employer , fringe benefit , sickness , accident , or d
 
 #### CX 15 Contributions to funeral trusts
 
-A fringe benefit arises when an employer makes a contribution to a fund in the circumstances described in [section CW 45](#DLM1513277) (Funeral trusts).
+A fringe benefit arises when an employer makes a contribution to a fund in the circumstances described in  [section CW 45](#DLM1513277) (Funeral trusts).
 
 contribution , employer , fringe benefit
 
@@ -9252,7 +9311,7 @@ contribution , employer , fringe benefit
 
 **Exclusion**
 
-(2) This section does not apply to a premium or contribution described in [section CZ 15](#DLM1513535) (Accident insurance contracts before 1 July 2000).
+(2) This section does not apply to a premium or contribution described in  [section CZ 15](#DLM1513535) (Accident insurance contracts before 1 July 2000).
 
 **Meaning of specified insurance premium**
 
@@ -9313,12 +9372,12 @@ contribution , employee , employer , friendly society , fringe benefit , life in
 
 (4) Subsection (2) applies to non-cash benefits that would,—
 
-- (a) in the absence of [section CD 32](#DLM1512646) (Employee benefits), be dividends under [section CD 4](#DLM1512548) (Transfers of value generally) if provided to a person in their capacity as a shareholder:
-- (b) in the absence of [section CX 4](#DLM1513337), be unclassified benefits if provided to a person in their capacity as an employee.
+- (a) in the absence of  [section CD 32](#DLM1512646) (Employee benefits), be dividends under  [section CD 4](#DLM1512548) (Transfers of value generally) if provided to a person in their capacity as a shareholder:
+- (b) in the absence of  [section CX 4](#DLM1513337) , be unclassified benefits if provided to a person in their capacity as an employee.
 
 **Notice of election**
 
-(5) The company or trustee must give notice to the Commissioner of the election referred to in subsection (2) in the time allowed for filing a fringe benefit tax return for the period in which the benefit was provided.
+(5) The company or trustee must give notice to the Commissioner of the election referred to in subsection (2)in the time allowed for filing a fringe benefit tax return for the period in which the benefit was provided.
 
 Commissioner , company , dividend , employee , employment , FBT rules , fringe benefit , fringe benefit tax , group investment fund , investor , non-executive director , notice , return , share , shareholder , trustee , unclassified benefit
 
@@ -9332,7 +9391,7 @@ Commissioner , company , dividend , employee , employment , FBT rules , fringe b
 
 (1) This section applies when—
 
-- (a) a benefit provided to an associated person of an employee would be treated as a fringe benefit under [section GB 32](#DLM1516989) (Benefits provided to employee’s associates) in the absence of [section CX 4](#DLM1513337); and
+- (a) a benefit provided to an associated person of an employee would be treated as a fringe benefit under  [section GB 32](#DLM1516989) (Benefits provided to employee’s associates) in the absence of  [section CX 4](#DLM1513337); and
 - (b) the employer is a company; and
 - (c) the associated person is also associated with a shareholder in the company; and
 - (d) the associated person is not a company; and
@@ -9358,12 +9417,12 @@ associated person , company , dividend , employee , employer , FBT rules , fring
 (1) A benefit that an employer provides to an employee in connection with their employment is not a fringe benefit to the extent to which it removes the need that would otherwise exist for the employer to pay the employee an allowance of 1 of the following kinds:
 
 - (a) an allowance that, if it had been paid,—
-  - (i) would have been exempt income under [section CW 17](#DLM1513183) (Expenditure on account, and reimbursement, of employees); and
+  - (i) would have been exempt income under  [section CW 17](#DLM1513183) (Expenditure on account, and reimbursement, of employees); and
   - (ii) would have been paid for reasons other than to enable the employee to provide a benefit to another person; or
 - (b) an allowance that reimburses the employee for transport costs that—
   - (i) would have been incurred both in connection with their employment and for the benefit of the employer in travelling between home and work; and
-  - (ii) would have been attributable to any 1 or more of the factors set out in [section CW 18(3)](#DLM1513185) (Allowance for additional transport costs); or
-  - (c) an amount that, if it had been paid, would have been exempt income under [section CW 17B](#DLM2539604) (Relocation payments).
+  - (ii) would have been attributable to any 1 or more of the factors set out in  [section CW 18(3)](#DLM1513185) (Allowance for additional transport costs); or
+  - (c) an amount that, if it had been paid, would have been exempt income under  [section CW 17B](#DLM2539604) (Relocation payments).
 
 **Temporary change in workplace**
 
@@ -9408,7 +9467,7 @@ employee , employer , subsidised transport
 (1) The private use of a business tool that an employer provides to an employee, and the availability for private use of such a business tool, is not a fringe benefit if—
 
 - (a) the business tool is provided mainly for business use; and
-- (b) the cost of the business tool to the employer, including the amount of any deduction for the cost of the business tool that the employer may make under [section 20(3)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), is no more than $5,000.
+- (b) the cost of the business tool to the employer, including the amount of any deduction for the cost of the business tool that the employer may make under  [section 20(3)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479)of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) , is no more than $5,000.
 
 **Use away from employer’s premises**
 
@@ -9422,7 +9481,7 @@ business tool , business use , employee , employer , fringe benefit
 
 #### CX 22 Benefits to non-executive directors
 
-A transfer of value to a non-executive director that is a dividend under [section CD 20(2)](#DLM1512590) (Benefits of shareholder-employees or directors) is not a fringe benefit if it is made solely because of their capacity as a non-executive director.
+A transfer of value to a non-executive director that is a dividend under  [section CD 20(2)](#DLM1512590) (Benefits of shareholder-employees or directors) is not a fringe benefit if it is made solely because of their capacity as a non-executive director.
 
 dividend , fringe benefit , non-executive director , transfer of value
 
@@ -9463,7 +9522,7 @@ A benefit that an employer provides to an employee is not a fringe benefit to th
 
 - (a) is related to the employee’s health or safety; and
 - (b) is aimed at hazard management in the workplace as contemplated in the Health and Safety in Employment Act 1992; and
-- (c) would be excluded by [section CX 23](#DLM1513380) from being a fringe benefit if provided on the employer’s premises.
+- (c) would be excluded by  [section CX 23](#DLM1513380) from being a fringe benefit if provided on the employer’s premises.
 
 employee , employer , employment , fringe benefit
 
@@ -9482,7 +9541,7 @@ employee , employer , employment , fringe benefit
 
 **When employer provides charge facilities**
 
-(2) Subsection (1) does not apply, and the benefit provided is a fringe benefit, if a charitable organisation provides a benefit to an employee by way of short-term charge facilities and the value of the benefit from the short-term charge facilities for the employee in a tax year is more than 5% of the employee’s salary or wages for the tax year.
+(2) Subsection (1)does not apply, and the benefit provided is a fringe benefit, if a charitable organisation provides a benefit to an employee by way of short-term charge facilities and the value of the benefit from the short-term charge facilities for the employee in a tax year is more than 5% of the employee’s salary or wages for the tax year.
 
 **Meaning of short-term charge facilities**
 
@@ -9490,7 +9549,7 @@ employee , employer , employment , fringe benefit
 
 - (a) enables an employee of a charitable organisation to obtain goods or services that have no connection with the organisation or its operations by buying or hiring the goods or services or charging the cost of the goods or services to an account; and
 - (b) places the liability for some or all of the payment for the goods or services on the organisation; and
-- (c) is not a fringe benefit under [section CX 10](#DLM1513350).
+- (c) is not a fringe benefit under  [section CX 10](#DLM1513350).
 
 business , charitable organisation , employee , employment , fringe benefit , pay , short-term charge facility
 
@@ -9510,7 +9569,7 @@ employee , fringe benefit , income tax , income year , PAYE income payment , qua
 
 #### CX 27 Assistance with tax returns
 
-An employer’s assistance with the preparation of an employee’s income statement or return of income is not a fringe benefit when the expenditure incurred in providing the assistance is expenditure for which the employee would have been allowed a deduction, if it had been incurred by the employee, under [section DB 3](#DLM1513576) (Determining tax liabilities).
+An employer’s assistance with the preparation of an employee’s income statement or return of income is not a fringe benefit when the expenditure incurred in providing the assistance is expenditure for which the employee would have been allowed a deduction, if it had been incurred by the employee, under  [section DB 3](#DLM1513576) (Determining tax liabilities).
 
 deduction , employee , employer , fringe benefit , income statement , return of income
 
@@ -9536,17 +9595,17 @@ accommodation , employee , employer , employment , fringe benefit
 
 **When not fringe benefit**
 
-(1) A benefit in a form of entertainment described in [section DD 2](#DLM1513812) (Limitation rule) that an employer provides to an employee is not a fringe benefit. This subsection is overridden by subsection (2).
+(1) A benefit in a form of entertainment described in  [section DD 2](#DLM1513812) (Limitation rule) that an employer provides to an employee is not a fringe benefit. This subsection is overridden by subsection (2).
 
 **When is fringe benefit**
 
-(2) A benefit in a form of entertainment described in [section DD 2](#DLM1513812) that an employer provides to an employee is a fringe benefit if—
+(2) A benefit in a form of entertainment described in  [section DD 2](#DLM1513812) that an employer provides to an employee is a fringe benefit if—
 
 - (a) the employee does not receive or use it in the course of employment; and
 - (b) the employee does not receive or use it as a necessary consequence of their employment duties; and
 - (c) either—
   - (i) the employee may choose when to receive or use the benefit; or
-  - (ii) the entertainment is of a kind described in [section DD 7](#DLM1513823) (Entertainment outside New Zealand).
+  - (ii) the entertainment is of a kind described in  [section DD 7](#DLM1513823) (Entertainment outside New Zealand).
 
 employee , employer , employment , fringe benefit
 
@@ -9684,7 +9743,7 @@ employee , motor vehicle , private use
 
 **Unclassified benefit** means a fringe benefit that arises if an employer provides an employee with a benefit in connection with their employment that is—
 
-- (a) not a benefit referred to in any of sections [CX 6](#DLM1513342) to CX 16; and
+- (a) not a benefit referred to in any of sections [CX 6](#DLM1513342)to CX 16; and
 - (b) not a benefit excluded under this subpart.
 
 employee , employer , employment , fringe benefit , unclassified benefit
@@ -9706,7 +9765,7 @@ employee , employer , employment , fringe benefit , unclassified benefit
 
 **Exclusion: car**
 
-(2) Subsection (1) does not apply to a car.
+(2) Subsection (1)does not apply to a car.
 
 **Exclusion: private use**
 
@@ -9773,7 +9832,7 @@ amount , excluded income , life insurance policy , offered or entered into in Ne
 
 **Excluded income**
 
-(2) Income that the natural person or persons derive from carrying on the business outside New Zealand is excluded income to the extent to which it is income not referred to in any of [section YD 4(7)](#DLM1523142) or (10) to (12) (Classes of income treated as having New Zealand source).
+(2) Income that the natural person or persons derive from carrying on the business outside New Zealand is excluded income to the extent to which it is income not referred to in any of  [section YD 4(7)](#DLM1523142)or (10) to (12) (Classes of income treated as having New Zealand source).
 
 amount , business , excluded income , general insurance , income , insurance contract , New Zealand , pay , resident in New Zealand
 
@@ -9789,9 +9848,9 @@ amount , business , excluded income , general insurance , income , insurance con
 
 (1) The consideration that a person derives from disposing of shares or trust interests in a controlled petroleum mining entity is excluded income of the person.
 
-**Application of [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)**
+**Application of  [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)**
 
-(2) [Section 65](../1994/166-tax-administration-act-1994.md#DLM351823) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) applies when this section applies.
+(2) [Section 65](../1994/166-tax-administration-act-1994.md#DLM351823)of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) applies when this section applies.
 
 consideration , controlled petroleum mining entity , dispose , excluded income , share
 
@@ -9813,27 +9872,27 @@ excluded income , farm-in expenditure , farm-out arrangement , farm-out party , 
 
 #### CX 44 Disposal of mining shares
 
-**When subsection (2) applies**
+**When subsection (2)applies**
 
-(1) Subsection (2) applies when—
+(1) Subsection (2)applies when—
 
 - (a) a mining company derives an amount from disposing of a mining share; and
 - (b) the disposal is to a person other than a mining company or a mining holding company; and
-- (c) the company has an excess amount because the amount derived from disposing of the share is more than the cost of the share calculated under [section DU 11(2)](#DLM1514127) (Disposal of mining shares by company); and
-- (d) the excess amount would, in the absence of this section, be income of the company under any of sections [CB 1](#DLM1512399) to CB 5 (which relate to income from business or trade-like activities).
+- (c) the company has an excess amount because the amount derived from disposing of the share is more than the cost of the share calculated under  [section DU 11(2)](#DLM1514127) (Disposal of mining shares by company); and
+- (d) the excess amount would, in the absence of this section, be income of the company under any of sections [CB 1](#DLM1512399)to CB 5 (which relate to income from business or trade-like activities).
 
 **Excluded income**
 
 (2) The excess amount is excluded income of the company to the extent to which it is, or is to be, used for mining purposes in the prescribed period.
 
-**When subsection (4) applies**
+**When subsection (4)applies**
 
 (3) Subsection (4) applies when—
 
 - (a) a mining company (the **seller**) derives an amount from disposing of a mining share; and
 - (b) the disposal is to a mining company or to a mining holding company (the **buyer**); and
-- (c) the seller has an excess amount because the amount derived from disposing of the share is more than the cost of the share calculated under [section DU 11(2)](#DLM1514127); and
-- (d) the excess amount would, in the absence of this section, be income of the seller under any of sections [CB 1](#DLM1512399) to CB 5.
+- (c) the seller has an excess amount because the amount derived from disposing of the share is more than the cost of the share calculated under  [section DU 11(2)](#DLM1514127); and
+- (d) the excess amount would, in the absence of this section, be income of the seller under any of sections [CB 1](#DLM1512399)to CB 5.
 
 **Excluded income**
 
@@ -9852,8 +9911,8 @@ amount , excluded income , income , mining company , mining holding company , mi
 (1) Subsection (2) applies when—
 
 - (a) a company derives an amount from disposing of a mining share; and
-- (b) an amount of the reinvestment profit of the company is used in calculating the deduction for the cost of the mining share under [section DU 11(2)](#DLM1514127) (Disposal of mining shares by company); and
-- (c) some or all of the amount derived from the disposal would, in the absence of this section, be income of the company under [section CU 14](#DLM1513006) (Recovery of reinvestment profit on disposal of mining shares).
+- (b) an amount of the reinvestment profit of the company is used in calculating the deduction for the cost of the mining share under  [section DU 11(2)](#DLM1514127) (Disposal of mining shares by company); and
+- (c) some or all of the amount derived from the disposal would, in the absence of this section, be income of the company under  [section CU 14](#DLM1513006) (Recovery of reinvestment profit on disposal of mining shares).
 
 **Excluded income**
 
@@ -9865,8 +9924,8 @@ amount , excluded income , income , mining company , mining holding company , mi
 
 - (a) a company (the **seller**) derives an amount from disposing of a mining share; and
 - (b) the disposal is to a mining company or to a mining holding company (the **buyer**); and
-- (c) an amount of the reinvestment profit of the seller is used in calculating the deduction for the cost of the mining share under [section DU 11(2)](#DLM1514127); and
-- (d) some or all of the amount derived from the disposal would, in the absence of this section, be income of the seller under [section CU 14](#DLM1513006).
+- (c) an amount of the reinvestment profit of the seller is used in calculating the deduction for the cost of the mining share under  [section DU 11(2)](#DLM1514127); and
+- (d) some or all of the amount derived from the disposal would, in the absence of this section, be income of the seller under  [section CU 14](#DLM1513006).
 
 **Excluded income**
 
@@ -9877,9 +9936,9 @@ amount , excluded income , income , mining company , mining holding company , mi
 (5) Subsection (6) applies when—
 
 - (a) a company derives an amount from disposing of a mining share; and
-- (b) the disposal is of the kind described in [section CU 20](#DLM1513025) (Mining company or mining holding company liquidated); and
-- (c) an amount of the reinvestment profit of the company is used in calculating the deduction for the cost of the mining share under [section DU 11(2)](#DLM1514127); and
-- (d) some or all of the amount derived from the disposal would, in the absence of this section, be income of the company under [section CU 14](#DLM1513006).
+- (b) the disposal is of the kind described in  [section CU 20](#DLM1513025) (Mining company or mining holding company liquidated); and
+- (c) an amount of the reinvestment profit of the company is used in calculating the deduction for the cost of the mining share under  [section DU 11(2)](#DLM1514127); and
+- (d) some or all of the amount derived from the disposal would, in the absence of this section, be income of the company under  [section CU 14](#DLM1513006).
 
 **Excluded income**
 
@@ -9895,7 +9954,7 @@ amount , company , deduction , excluded income , income , mining company , minin
 
 **When this section applies**
 
-(1) This section applies when an amount would, in the absence of this section, be income of a company under [section CU 16](#DLM1513010) (Recovery of reinvestment profit on repayment of loans).
+(1) This section applies when an amount would, in the absence of this section, be income of a company under  [section CU 16](#DLM1513010) (Recovery of reinvestment profit on repayment of loans).
 
 **Excluded income**
 
@@ -9921,7 +9980,7 @@ amount , company , excluded income , income , mining purposes , prescribed perio
   - (ii) is a grant-related suspensory loan; and
 - (c) the payment is not in the nature of an advance or loan; and
 - (d) the payment is made to the person in relation to—
-  - (i) expenditure that they incur and for which they would be allowed a deduction in the absence of [section DF 1](#DLM1513884) (Government grants to businesses):
+  - (i) expenditure that they incur and for which they would be allowed a deduction in the absence of  [section DF 1](#DLM1513884) (Government grants to businesses):
   - (ii) expenditure that they incur in acquiring, constructing, installing, or extending an asset for which they have an amount of depreciation loss.
 
 **Excluded income**
@@ -9933,7 +9992,7 @@ amount , company , excluded income , income , mining purposes , prescribed perio
 (3) This section does not apply to a grant made under the Agriculture Recovery Programme for the Lower North Island and Eastern Bay of Plenty, to the extent to which the grant relates to expenditure—
 
 - (a) incurred by the recipient before the grant; and
-- (b) for which the recipient would be allowed a deduction in the absence of [section DF 1](#DLM1513884).
+- (b) for which the recipient would be allowed a deduction in the absence of  [section DF 1](#DLM1513884).
 
 amount , business , deduction , depreciation loss , excluded income , grant-related suspensory loan , local authority , pay , public authority
 
@@ -9970,7 +10029,7 @@ amount , business , deduction , depreciation loss , excluded income , grant-rela
 - (d) the liability referred to in paragraph (c)(i) is forgiven or otherwise remitted—
   - (i) as a prerequisite for the payment of the new start grant; and
   - (ii) before the date that is 18 months after the end of the period for which the declaration applies; and
-- (e) the amount of the remitted liability is income of the person under [section CG 2](#DLM1512832) (Remitted amounts).
+- (e) the amount of the remitted liability is income of the person under  [section CG 2](#DLM1512832) (Remitted amounts).
 
 **Excluded income**
 
@@ -10078,7 +10137,7 @@ excluded income , government screen production payment , grant-related suspensor
 
 #### CX 48D Tax credits for expenditure on research and development
 
-The amount of a tax credit that a person has under [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development) is excluded income of the person.
+The amount of a tax credit that a person has under  [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development) is excluded income of the person.
 
 amount , excluded income , tax credit
 
@@ -10150,7 +10209,7 @@ excluded income , income year , non-resident , non-resident passive income , ret
 
 #### CX 51 Income equalisation schemes
 
-A refund under [section EH 8](#DLM1514837) (Refund of excess deposit), EH 42 (Refund of excess deposit), or EH 68 (Refund of excess deposit) is excluded income.
+A refund under  [section EH 8](#DLM1514837)(Refund of excess deposit), EH 42 (Refund of excess deposit), or EH 68 (Refund of excess deposit) is excluded income.
 
 excluded income
 
@@ -10190,7 +10249,7 @@ amount , emissions unit , excluded income , income , pre-1990 forest land , pre-
 
 #### CX 52 Refund from environmental restoration account
 
-A refund to a person under [section EK 9](#DLM1515184) (Refund of payment if excess, lacking details) is excluded income of the person.
+A refund to a person under  [section EK 9](#DLM1515184) (Refund of payment if excess, lacking details) is excluded income of the person.
 
 excluded income
 
@@ -10234,117 +10293,138 @@ amount , excluded income , share-lending arrangement , share-lending collateral
 
 <a id="DLM1513475"></a>
 
-#### CX 55 Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund
+#### CX 55 Proceeds from disposal of investment shares
 
 **What this section applies to**
 
-(1) This section applies to an amount of income derived by an entity referred to in subsection (1B) from the disposal of a share, other than a non-participating redeemable share, issued by a company—
+(1) This section applies in an income year to the following entities unless the entity is assured, under an arrangement with another person, of having a gain on the disposal:
 
-- (a) resident in New Zealand and not treated under a double tax agreement as not resident in New Zealand; or
-- (b) resident in Australia and—
-  - (i) not treated as resident in a country other than Australia under an agreement between Australia and the other country that would be a double tax agreement if negotiated between New Zealand and the other country; and
-  - (ii) included in an index that is an approved index under the ASX Market Rules, made under Chapter 7 of the Corporations Act 2001 (Aust); and
-  - (iii) required under the Income Tax Assessment Act 1997 (Aust) and Income Tax Assessment Act 1936 (Aust) to maintain a franking account.
-
-**Entities**
-
-(1B) The entities referred to in subsection (1) are—
-
-- (a) a portfolio investment entity:
+- (a) a portfolio investment entity other than a life fund PIE:
 - (b) the New Zealand Superannuation Fund:
-- (c) a life insurer in relation to that part of the life insurer that is a portfolio investment-linked life fund.
-
-**When this section does not apply**
-
-(1C) This section does not apply if the entity is assured, under an arrangement with another person, of having a gain on the disposal.
+- (c) a life insurer.
 
 **Excluded income**
 
-(2) The amount is excluded income of the portfolio investment entity or the New Zealand Superannuation Fund or life insurer, as applicable.
+(2) An amount that the entity derives from the disposal in the income year of a share issued by a company referred to in subsection (3) is—
 
-amount , arrangement , company , double tax agreement , excluded income , income , non-participating redeemable share , portfolio investment entity , portfolio investment-linked life fund , resident in Australia , resident in New Zealand , share
+- (a) excluded income of the entity for the income year, if the entity is described in subsection (1)(a) or (b); or
+- (b) excluded income of the entity for the income year to the extent to which the amount is actuarially determined to be policyholder base income, if the entity is a life insurer.
 
-2004 No 35 s [CX 44C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+**Particular company**
+
+(3) The company referred to in subsection (2) is,—
+
+- (a) at all times in the income year, a company resident in New Zealand and not treated under and for the purposes of a double tax agreement as not resident in New Zealand; or
+- (b) a company that meets the following requirements:
+  - (i) a company that, at all times in the income year, is resident in Australia and not treated as resident in a country other than Australia under an agreement between Australia and the other country, that would be a double tax agreement if negotiated between New Zealand and the other country; and
+  - (ii) a company that, at the start of the income year or at the time the shares are first acquired in the income year, is included in an approved index under the ASX Market Rules made under Chapter 7 of the Corporations Act 2001 (Aust); and
+  - (iii) a company that, at all times in the income year, is required under the Income Tax Assessment Act 1997 (Aust) and the Income Tax Assessment Act 1936 (Aust) to maintain a franking account.
+
+**Non-participating redeemable shares**
+
+(4) This section does not apply to a non-participating redeemable share.
+
+actuarially determined , amount , arrangement , company , double tax agreement , excluded income , income , income year , life fund PIE , life insurer , non-participating redeemable sharepolicyholder base income portfolio investment entity , resident in Australia , resident in New Zealand , share
 
 <details><summary>Amendment history</summary>
 
-- Section CX 55(1) heading: substituted, on 1 April 2008, by [section 335(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172409) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 55(1): substituted, on 1 April 2008, by [section 335(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172409) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 55(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 62](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400220) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CX 55(1B) heading: inserted, on 1 April 2008, by [section 335(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172409) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 55(1B): inserted, on 1 April 2008, by [section 335(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172409) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 55(1C) heading: inserted, on 1 April 2008, by [section 335(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172409) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 55(1C): inserted, on 1 April 2008, by [section 335(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172409) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 55(2): amended, on 1 April 2008, by [section 335(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172409) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 55 list of defined terms **portfolio investment-linked life fund**: inserted, on 1 April 2008, by [section 335(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172409) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CX 55: substituted, on 1 April 2010, by [section 63(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400221) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
 <a id="DLM1513477"></a>
 
-#### CX 56 Portfolio investor allocated income and distributions of income by portfolio investment entities
+#### CX 56 Attributed income of certain investors in multi-rate PIEs
 
-**Portfolio investor allocated income**
+**When this section applies**
 
-(1) Portfolio investor allocated income derived under [section CP 1](#DLM1512872) (Portfolio investor allocated income) in a portfolio calculation period in an income year by an investor in a portfolio tax rate entity is excluded income of the investor if—
+(1) This section applies when an investor in a multi-rate PIE derives income attributed under  [section CP 1](#DLM1512872) (Attributed income of investors in multi-rate PIEs) in an income year, and—
 
-- (a) the prescribed investor rate for the investor and the portfolio calculation period is more than zero; and
-- (b) the prescribed investor rate for the investor and the portfolio calculation period is not more than the portfolio investor rate for the investor and the portfolio calculation period when the entity calculates in relation to the portfolio investor allocated income—
-  - (i) the portfolio entity tax liability of the entity; or
-  - (ii) the amount of a payment under [section HL 25](#DLM1517582) (Optional payments of tax by portfolio tax rate entities) that the entity intends to be a final payment of the portfolio entity tax liability of the entity in relation to the portfolio investor allocated income; and
-- (c) for a portfolio tax rate entity making payments of tax under [section HL 22](#DLM1517576) (Payments of tax by portfolio tax rate entity making no election), the portfolio investor allocated income is not allocated to a portfolio allocation period that includes part of a portfolio investor exit period for the investor.
+- (a) the prescribed investor rate for the investor in the relevant calculation period is more than zero; and
+- (b) that rate is not more than the tax rate notified under [section HM 60](#DLM2888843) (Notified rates) in relation to the investor when the PIE calculates—
+  - (i) its income tax liability under [section HM 47](#DLM2888811) (Calculation of tax liability or tax credit of multi-rate PIEs) in relation to the income; or
+  - (ii) a voluntary payment under [section HM 45](#DLM2888807) (Voluntary payments) that is intended to be a final payment of its income tax liability in relation to the income.
 
-**Distribution by portfolio tax rate entities**
+**When this section does not apply**
 
-(2) An amount of income derived by an investor as a distribution or dividend of a portfolio tax rate entity is excluded income of the investor.
+(2) This section does not apply when—
 
-**Distribution by portfolio investment entity that is not portfolio tax rate entity**
+- (a) the PIE calculates its income tax liability using the quarterly calculation option under [section HM 43](#DLM2888803) (Quarterly calculation option) and the amount is attributed to an investor who is treated under [section HM 61](#DLM2888845) (Certain exiting investors zero-rated) as zero-rated:
+- (b) an amount of attributed PIE income is derived by a trustee who has chosen a prescribed investor rate referred to in [schedule 6](#DLM2918738), table 1, row 5 or 7 (Prescribed rates: PIE investments and retirement scheme contributions), as applicable.
 
-(3) An amount of income derived in an income year by an investor as a distribution or dividend of a portfolio listed company is—
+**Excluded income**
 
-- (a) excluded income of the investor, if the investor is a New Zealand resident who—
-  - (i) is a natural person or a trustee; and
-  - (ii) does not include the amount as income in a return of income for the income year:
-- (b) excluded income of the investor, if paragraph (a) does not apply, to the extent to which the amount of the distribution is more than the total of the following:
-  - (i) the amount of the distribution that is fully imputed as described in [section RF 9(2)](#DLM1520331) (When dividends fully imputed or fully credited):
-  - (ii) the amount of the distribution that is fully credited for FDP as described in [section RF 9(4)](#DLM1520331).
+(3) The amount is excluded income of the investor.
 
-**When trustees choose 19.5% portfolio investor rate**
-
-(4) Subsection (1) does not apply in relation to portfolio investor allocated income derived by a trustee who has chosen a portfolio investor rate of 19.5%.
-
-amount , distribution dividend , excluded income , income , income year , investor , New Zealand resident , portfolio investment entity , portfolio investor allocated income , portfolio listed company portfolio rate portfolio tax rate entity , prescribed investment rate , return of income , zero-rated investor
-
-2004 No 35 s [CX 44D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+amount , attribution period , calculation period , excluded income , income , income tax liability , income year , investor , multi-rate PIE , pay , PIE , prescribed investor rate , quarter
 
 <details><summary>Amendment history</summary>
 
-- Section CX 56(1) heading: substituted, on 1 April 2008, by [section 336(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172410) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 56(1): substituted, on 1 April 2008, by [section 336(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172410) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 56(2): amended, on 1 April 2008, by [section 336(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172410) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 56(3): amended, on 1 April 2008, by [section 336(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172410) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 56(3)(a)(i): substituted, on 1 April 2008, by [section 336(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172410) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 56(4) heading: added (with effect on 1 April 2009), on 6 October 2009, by [section 64](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178441) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CX 56(4): added (with effect on 1 April 2009), on 6 October 2009, by [section 64](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178441) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CX 56 list of defined terms **dividend**: substituted, on 1 April 2008, by [section 336(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172410) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CX 56: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 65(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400224) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 56(2)(b): amended, on 1 April 2010 (applying for income years beginning on or after 1 April 2010), by [section 8(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516216) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+<a id="DLM2891825"></a>
+
+#### CX 56B Distributions to investors in multi-rate PIEs
+
+An amount of income derived by an investor in a multi-rate PIE as a distribution of or dividend of the PIE is excluded income of the investor.
+
+amount , dividend , excluded income , income , investor , multi-rate PIE
+
+<details><summary>Amendment history</summary>
+
+- Section CX 56B: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 65(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400224) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2891827"></a>
+
+#### CX 56C Distributions to investors by listed PIEs
+
+**Resident investors**
+
+(1) If an investor in a listed PIE derives an amount in an income year as a distribution by or dividend of the PIE, the amount is excluded income of the investor if they—
+
+- (a) are resident; and
+- (b) are a natural person or a trustee; and
+- (c) do not include the amount as income in a return of income for the income year.
+
+**Imputed dividends**
+
+(2) If subsection (1)(a) to (c) does not apply to the investor, the amount is excluded income to the extent to which the amount of the distribution or dividend is more than the amount that is fully credited as described in [section CD 43(26)](#DLM1512674) (Available subscribed capital amount).
+
+amount , dividend , excluded income , income year , investor , listed PIE , PIEresident return of income , trustee
+
+<details><summary>Amendment history</summary>
+
+- Section CX 56C: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 65(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400224) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
 <a id="DLM1513479"></a>
 
-#### CX 57 Credits for certain fees by portfolio tax rate entities
+#### CX 57 Credits for investment fees
 
 **When this section applies**
 
-(1) This section applies when a credit for fees is allocated to an investor as a member of a portfolio investor class by a portfolio tax rate entity and the credit is included in the calculation of the entity’s portfolio entity tax liability under [section HL 21](#DLM1517562) (Portfolio entity tax liability and tax credits of portfolio tax rate entity for period) for the investor, the portfolio investor class, and a portfolio calculation period.
+(1) This section applies when—
+
+- (a) a multi-rate PIE includes a credit for fees in the calculation of its tax liability under [section HM 47](#DLM2888811) (Calculation of tax liability or tax credit of multi-rate PIEs) in relation to an investor in an investor class of the PIE; and
+- (b) an amount of the credit is attributed to the investor as a member of the class.
 
 **Excluded income**
 
-(2) The amount is excluded income of the investor.
+(2) The amount allocated is excluded income of the investor.
 
-amount , excluded income , investor , portfolio calculation period , portfolio entity tax liability , portfolio investor class , portfolio tax rate entity
+amount , excluded income , investor , investor class , multi-rate PIE , PIE
 
-2004 No 35 s [CX 44E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<details><summary>Amendment history</summary>
+
+- Section CX 57: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 66(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400231) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 ### Minors’ beneficiary income
 
@@ -10352,7 +10432,7 @@ amount , excluded income , investor , portfolio calculation period , portfolio e
 
 #### CX 58 Amounts derived by minors from trusts
 
-To the extent to which [section HC 35](#DLM1517360) (Beneficiary income of minors) applies to an amount of beneficiary income, the amount is excluded income of the minor.
+To the extent to which  [section HC 35](#DLM1517360) (Beneficiary income of minors) applies to an amount of beneficiary income, the amount is excluded income of the minor.
 
 amount , beneficiary income , excluded income , minor
 
@@ -10362,7 +10442,7 @@ amount , beneficiary income , excluded income , minor
 
 #### CX 59 Taxable distributions from non-complying trusts
 
-An amount that a person derives in an income year as a taxable distribution from a non-complying trust under [section HC 19](#DLM1517304) (Taxable distributions from non-complying trusts) is excluded income of the person.
+An amount that a person derives in an income year as a taxable distribution from a non-complying trust under  [section HC 19](#DLM1517304) (Taxable distributions from non-complying trusts) is excluded income of the person.
 
 amount , exempt income , income year , non-complying trust , taxable distribution
 
@@ -10376,7 +10456,7 @@ amount , exempt income , income year , non-complying trust , taxable distributio
 
 **When this section applies**
 
-(1) This section applies for the purposes of [section FM 8](#DLM1516642) (Transactions between group companies: income) when a company that is part of a consolidated group derives an amount from a transaction or arrangement with another company that is part of the same group and the amount would not be income if the group were 1 company.
+(1) This section applies for the purposes of  [section FM 8](#DLM1516642) (Transactions between group companies: income) when a company that is part of a consolidated group derives an amount from a transaction or arrangement with another company that is part of the same group and the amount would not be income if the group were 1 company.
 
 **Excluded income**
 
@@ -10648,6 +10728,66 @@ excess expenditure , excluded income , farm-out arrangement , transferor
 amount , bonus issue , company , dividend , trading stock
 
 2004 No 35 s [CZ 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM2892900"></a>
+
+#### CZ 9B Available capital distribution amount: 1988 to 2010
+
+**When this section applies**
+
+(1) This section applies for the purposes of [section CD 44](#DLM1512703) (Available capital distribution amount) in relation to capital gain amounts derived or capital loss amounts incurred in the period that starts on 1 April 1988 and ends on 31 March 2010.
+
+**Related person transactions**
+
+(2) No capital gain amount is derived or capital loss amount incurred by a company disposing of property under an arrangement with a related person. But this subsection does not apply if—
+
+- (a) the company is a close company; and
+- (b) the related person is not a company; and
+- (c) the disposal is not on the liquidation of the company.
+
+**Meaning of related person**
+
+(3) In this section, **related person** means a person related to a company (the **first company**) because 1 of the following applies to the person and the first company:
+
+- (a) the person owns, can control, directly or indirectly, or has the right to acquire 20% or more of the first company's ordinary shares; or
+- (b) the person owns, can control, directly or indirectly, or has the right to acquire 20% or more of the voting rights of shareholders in the first company; or
+- (c) the person is a company and the first company owns, can control, directly or indirectly, or has the right to acquire 20% or more of the ordinary shares in the person; or
+- (d) the person is a company and the first company owns, can control, directly or indirectly, or has the right to acquire 20% or more of the voting rights of shareholders in the company; or
+- (e) the person is a company and 20% or more of the shares or voting rights in the person are owned or controlled by persons that also own, control, or have the right to acquire 20% or more of the shares or voting rights in the first company; or
+- (f) the person is a partner or co-venturer of the first company; or
+- (g) the person is the trustee of a trust and the first company, or a person who is a related person of the first company under this subsection, benefits or can benefit under the trust, directly or indirectly; or
+- (h) the person is a partnership and 1 or more persons, that are related persons of the first company under this subsection, are entitled to 50% or more of the partnership's assets or profits or are able to control the partnership.
+
+**Look-through relatives and nominees**
+
+(4) For the purposes of subsection (3), a person is treated as holding anything held by—
+
+- (a) their spouse, civil union partner, or de facto partner; or
+- (b) their child; or
+- (c) a child of their spouse, civil union partner, or de facto partner; or
+- (d) a spouse, civil union partner, or de facto partner of their child, or of a child of their spouse, civil union partner, or de facto partner.
+
+**Look-through interposed companies**
+
+(5) For the purposes of subsection (3)(e), if shares or voting rights in a company are owned or controlled by another company, a look-through approach must be applied. The look-through approach requires that—
+
+- (a) the shares or voting rights are treated as if owned or controlled by the shareholders in the other company; and
+- (b) if a shareholder in the other company is a company, that shareholder's portion of the shares or voting rights are treated as if owned or controlled by the shareholders in the shareholder company; and
+- (c) the approach is applied in the same way to any chain of companies, whatever the length of the chain.
+
+**Relationship with section CD 44**
+
+(6) [Section CD 44(7)(c)](#DLM1512703) (Available capital distribution amount) overrides this section.
+
+amount , close company , company , liquidation , related person , share , shareholder , trustee
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 9B: inserted, on 1 April 2010, by [section 67](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178442) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CZ 9B(6) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 9(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516217) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section CZ 9B(6): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 9(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516217) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
 
 <a id="DLM1513523"></a>
 
@@ -11736,8 +11876,8 @@ amount , assessable income , deduction , general limitation , general permission
 
 (2) Despite subsection (1), a person is denied a deduction for expenditure incurred as the cost of revenue account property if—
 
-- (a) the person is a portfolio investment entity or a life insurer in relation to that part of the life insurer that is a portfolio investment-linked life fund; and
-- (b) [section CX 55](#DLM1513475) (Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund) applies to income derived by the person from the disposal of the revenue account property.
+- (a) *\[Repealed\]*
+- (b) [section CX 55](#DLM1513475) (Proceeds from disposal of investment shares) applies to income derived by the person from the disposal of the revenue account property.
 
 **Link with subpart [DA](#DLM1513554)**
 
@@ -11749,7 +11889,9 @@ capital limitation , deduction , general limitation , general permission , reven
 
 <details><summary>Amendment history</summary>
 
+- Section DB 23(2)(a): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 73(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400237) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 23(2)(a): substituted, on 1 April 2008, by [section 337(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172411) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 23(2)(b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 73(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400237) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 23 list of defined terms **portfolio investment entity**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 73(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400237) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -12396,13 +12538,7 @@ amount , charitable or other public benefit gift , deduction , donee organisatio
 
 **Exclusions**
 
-(2) This section does not apply when—
-
-- (a) the person who misappropriates the property is a relative of the person who carries on the business; or
-- (b) the business is carried on by a company, and—
-  - (i) the company and the person who misappropriates the property are associated persons; or
-  - (ii) the company and a relative of the person who misappropriates the property are associated persons; or
-- (c) the person who carries on the business is a trustee of a trust, and the person who misappropriates the property either created the trust, settled property on the trust, or is a beneficiary of the trust.
+(2) This section does not apply when a person who misappropriates property is associated with the person who carries on the business.
 
 **Deduction**
 
@@ -12419,6 +12555,12 @@ amount , charitable or other public benefit gift , deduction , donee organisatio
 associated person , business , capital limitation , Commissioner , company , deduction , employee , general limitation , general permission , income year , relative , supplement , trustee
 
 2004 No 35 s [DB 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DB 42(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 75(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400238) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1513691"></a>
 
@@ -12795,34 +12937,32 @@ amount , deduction , general limitation , general permission , supplement
 
 <a id="DLM1513736"></a>
 
-#### DB 53 Portfolio investment entities: zero-rated portfolio investors and allocated losses
+#### DB 53 Attributed PIE losses of certain investors
 
 **When this section applies**
 
-(1) This section applies in relation to an investor in a portfolio investor class of a portfolio tax rate entity when—
+(1) This section applies to an investor in a multi-rate PIE when—
 
-- (a) either—
-  - (i) the entity pays tax under [section HL 22](#DLM1517576) (Payments of tax by portfolio tax rate entity making no election) and the investor exits from the entity during a portfolio calculation period; or
-  - (ii) the investor is a zero-rated portfolio investor for the period; and
-- (b) the period includes a portfolio allocation period for which the investor is allocated an amount of portfolio investor allocated loss under [subpart HL](#DLM1517576) (Portfolio investment entities).
+- (a) an amount of attributed PIE loss is attributed under [section HM 36](#DLM2888787) (Calculating amounts attributed to investors) to an investor for an attribution period in a tax year; and
+- (b) either the investor is—
+  - (i) a zero-rated investor; or
+  - (ii) treated under [section HM 61](#DLM2888845) (Certain exiting investors zero-rated) as zero-rated.
 
 **Deduction**
 
-(2) The investor is allowed a deduction for the income year for the amount of portfolio investor allocated loss if—
+(2) The investor is allowed a deduction for the amount allocated to the investor's income year in which the PIE's tax year ends.
 
-- (a) the portfolio tax rate entity pays tax under [section HL 22](#DLM1517576) and the investor’s income year includes the end of the portfolio tax rate entity's income year:
-- (b) the portfolio tax rate entity pays tax under [section HL 24](#DLM1517580) (Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves) and the investor’s income year includes the end of the tax year in which the portfolio calculation period occurs.
-
-**Link with subpart [DA](#DLM1513554)**
+**Link with subpart DA**
 
 (3) This section supplements the general permission. The general limitations still apply.
 
-deduction , general limitation , general permission , income year , investor , pay , portfolio allocation period , portfolio calculation period , portfolio investor allocated loss , portfolio investor class , portfolio tax rate entity , tax , tax year , zero-rated portfolio investor
+amount , attributed PIE loss , attribution period , deduction , exit period , general limitation , general permission , income tax liability , income year , investor , multi-rate PIE , PIE , quarter , tax year , zero-rated portfolio investor
 
-2004 No 35 [s DB 43B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2007 No 97 [s DB 53](#DLM1513736)
 
 <details><summary>Amendment history</summary>
 
+- Section DB 53: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 77(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400239) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 53(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 76(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178451) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 53(2)(a): amended, on 1 April 2008, by [section 342(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172425) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 53(2)(a): amended, on 1 April 2008, by [section 342(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172425) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -12832,26 +12972,29 @@ deduction , general limitation , general permission , income year , investor , p
 
 <a id="DLM1513738"></a>
 
-#### DB 54 Portfolio investment entities: treatment of certain fees charged
+#### DB 54 Treatment of credits for investment fees
 
 **When this section applies**
 
-(1) This section applies when—
-
-- (a) an investor in a portfolio investment class of a portfolio tax rate entity incurs fees in relation to the investor’s portfolio investor interest; and
-- (b) the amount of the fees is included in the calculation of the entity’s portfolio entity tax liability under [section HL 21](#DLM1517562) (Portfolio entity tax liability and tax credits of portfolio tax rate entity for period) for the investor, the portfolio investment class, and a portfolio calculation period.
+(1) This section applies when an investor in an investor class of a multi-rate PIE incurs expenses in relation to their investor interest, and the entity includes the amount in the calculation of its tax liability under [section HM 47](#DLM2888811) (Calculation of tax liability or tax credit of multi-rate PIEs) in relation to the investor.
 
 **No deduction**
 
-(2) The investor is denied a deduction for the amount of the fees.
+(2) The investor is denied a deduction for the amount.
 
-**Link with subpart [DA](#DLM1513554)**
+**Link with subpart DA**
 
 (3) This section overrides the general permission.
 
-amount , deduction , general permission , investor , pay , portfolio calculation period , portfolio investor class , portfolio investor interest , portfolio tax rate entity
+amount , deduction , general permission , investor , investor class , investor interest , multi-rate PIE
 
-2004 No 35 s [DB 43C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2007 No 97 [s DB 54](#DLM1513738)
+
+<details><summary>Amendment history</summary>
+
+- Section DB 54: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 78(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400242) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 ### Exempt income
 
@@ -15963,17 +16106,21 @@ amount , assessment , Commissioner , deduction , film income , film reimbursemen
 
 **Associated persons**
 
-(5) For the purposes of subsection (3), a shareholder in a loss-attributing qualifying company and the company are associated persons, in addition to the associated persons described in the provisions of [subpart YB](#DLM1522997) (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or in the 1988 version provisions.
+(5) For the purposes of subsection (3), a shareholder in a loss-attributing qualifying company and the company are associated persons, in addition to the associated persons described in [subpart YB](#DLM1522997) (Associated persons and nominees).
 
-1973 version provisions, 1988 version provisions, 1990 version provisions, amount , arrangement , associated person , deduction , film income , film reimbursement scheme , film right , income , loss-attributing qualifying company , shareholder
+amount , arrangement , associated person , deduction , film income , film reimbursement scheme , film right , income , loss-attributing qualifying company , shareholder
 
 2004 No 35 s [DS 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section DS 4(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 96(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DS 4(5): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 96(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 4 list of defined terms **1973 version provisions**: repealed, on 1 April 2010, by [section 96(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DS 4 list of defined terms **1973 version provisions**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 96(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 4 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 96(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DS 4 list of defined terms **1988 version provisions**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 96(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 4 list of defined terms **1990 version provisions**: repealed, on 1 April 2010, by [section 96(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DS 4 list of defined terms **1990 version provisions**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 96(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -16048,7 +16195,7 @@ capital limitation , deduction , general limitation , general permission , petro
 (1) This section applies to a person and an arrangement if—
 
 - (a) the person may incur expenditure under the arrangement and would be allowed a deduction for the expenditure under [section DT 1](#DLM1514039); and
-- (b) the person or a person associated with them under the provisions of [subpart YB](#DLM1522997) (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions may dispose of property—
+- (b) the person or a person associated with them may dispose of property—
   - (i) under the arrangement; or
   - (ii) under a right given by the arrangement to the person or the associated person; or
   - (iii) in meeting an obligation of the person or the associated person arising from a right given by the arrangement; and
@@ -16100,17 +16247,21 @@ previous expenditure − consideration.
 
 (9) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-1973 version provisions, 1988 version provisions, 1990 version provisions, amount , arrangement , assessment , associated person , Commissioner , consideration , deduction , dispose , exploration permit , exploratory material , income year , petroleum , petroleum exploration expenditure , prospecting permit , supplement , time bar
+amount , arrangement , assessment , associated person , Commissioner , consideration , deduction , dispose , exploration permit , exploratory material , income year , petroleum , petroleum exploration expenditure , prospecting permit , supplement , time bar
 
 2004 No 35 s [DT 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section DT 2(1)(b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 98(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400269) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2(1)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 98(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400269) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2(1)(c)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 98(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400269) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2(1)(c)(iii): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 98(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400269) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 2 list of defined terms **1973 version provisions**: repealed, on 1 April 2010, by [section 98(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400269) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2 list of defined terms **1973 version provisions**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 98(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400269) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 2 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 98(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400269) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2 list of defined terms **1988 version provisions**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 98(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400269) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 2 list of defined terms **1990 version provisions**: repealed, on 1 April 2010, by [section 98(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400269) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2 list of defined terms **1990 version provisions**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 98(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400269) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -17044,7 +17195,7 @@ assessable income , capital limitation , deduction , exempt income limitation , 
 
 (6) The expenditure is treated as being incurred by the master superannuation fund as follows:
 
-- (a) for a master fund that is a portfolio tax rate entity, in the income year in which the expenditure is transferred by the member superannuation fund; or
+- (a) for a master fund that is a multi-rate PIE, in the income year in which the expenditure is transferred by the member superannuation fund; or
 - (b) for other master funds, in the same income year as that in which it was incurred by the member superannuation fund.
 
 **Deduction allowed to master superannuation fund**
@@ -17057,7 +17208,7 @@ assessable income , capital limitation , deduction , exempt income limitation , 
 
 **Amount of deduction when master fund is portfolio tax rate entity**
 
-(8B) Despite subsection (8), a master superannuation fund that is a portfolio tax rate entity is allowed a deduction for expenditure transferred to it by a member superannuation fund. However, the maximum amount transferred must be no more than the member fund's share of the entity's taxable income for the income year in which the amount is transferred, any excess being treated as not transferred.
+(8B) Despite subsection (8), a master superannuation fund that is a multi-rate PIE is allowed a deduction for expenditure transferred to it by a member superannuation fund. However, the maximum amount transferred must be no more than the member fund's share of the taxable income of the PIE for the income year in which the amount is transferred, any excess being treated as not transferred.
 
 **Deducted expenditure not incurred by member superannuation fund**
 
@@ -17073,16 +17224,22 @@ assessable income , capital limitation , deduction , exempt income limitation , 
   - (iii) the other general limitations still apply:
 - (b) subsection (9) overrides the general permission.
 
-amount , assessable income , capital limitation , Commissioner , deduction , exempt income limitation , general limitation , general permission , income year , notice , portfolio investor interest, portfolio tax rate entity, return of income , superannuation fund , supplement
+amount , assessable income , capital limitation , Commissioner , deduction , exempt income limitation , general limitation , general permission , income year , investor interest , multi-rate PIE , notice , return of income , superannuation fund , supplement
 
 2004 No 35 s [DV 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section DV 2(6): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 102(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2(6): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 102(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2(8B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 102(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 2(8B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 102(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2(8B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 102(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 2 list of defined terms **investor interest**: inserted, on 1 April 2010, by [section 102(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 2 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 102(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 2 list of defined terms **portfolio investor interest**: repealed, on 1 April 2010, by [section 102(6)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2 list of defined terms **portfolio investor interest**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 102(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 2 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 102(6)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2 list of defined terms **portfolio tax rate entity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 102(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -17127,7 +17284,7 @@ amount , corresponding income year , deduction , non-resident passive income , s
 
 **What this section does not apply to**
 
-(1B) This section does not apply to a transfer of expenditure to a master superannuation fund that is a portfolio tax rate entity.
+(1B) This section does not apply to a transfer of expenditure to a master superannuation fund that is a multi-rate PIE.
 
 **KiwiSaver schemes**
 
@@ -17173,14 +17330,18 @@ amount , corresponding income year , deduction , non-resident passive income , s
 - (a) subsection (5) supplements the general permission and overrides the capital limitation; the other general limitations still apply:
 - (b) subsection (7) overrides the general permission.
 
-amount , assessable income , capital limitation , deduction , general limitation , general permission , income , income year , KiwiSaver scheme, portfolio tax rate entity , superannuation fund , superannuation scheme , supplement
+amount , assessable income , capital limitation , deduction , general limitation , general permission , income , income year , KiwiSaver scheme , multi-rate PIE , superannuation fund , superannuation scheme , supplement
 
 2004 No 35 s [DV 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section DV 4(1B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 103(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 4(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 103(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 4 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 103(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 4 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 103(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4 list of defined terms **portfolio tax rate entity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 103(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -17193,7 +17354,7 @@ amount , assessable income , capital limitation , deduction , general limitation
 
 (1) This section applies when—
 
-- (a) a master fund that is a portfolio tax rate entity has a deduction under [section DV 2(8B)](#DLM1514135) for an income year for expenditure transferred to it by a member fund; and
+- (a) a master fund that is a multi-rate PIE has a deduction under [section DV 2(8B)](#DLM1514135) for an income year for expenditure transferred to it by a member fund; and
 - (b) the amount of the expenditure that meets the tests set out in [section DV 2(2)](#DLM1514135) is more than the amount transferred for the income year, so there is surplus expenditure for the member fund.
 
 **Member fund carrying expenditure forward**
@@ -17204,10 +17365,11 @@ amount , assessable income , capital limitation , deduction , general limitation
 
 (3) If the member fund carries forward surplus expenditure in an income year, the member fund may treat some or all of the expenditure as a loss balance for the corresponding tax year.
 
-amount , deduction , income year , loss balance , master fund ,  portfolio tax rate entity , tax year
+amount , deduction , income year , loss balance , master fund , multi-rate PIE , tax year
 
 <details><summary>Amendment history</summary>
 
+- Section DV 4B: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178460) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4B: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 104(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178460) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -17265,9 +17427,9 @@ amount , deduction , income year , loss balance , master fund ,  portfolio tax r
 
 (7) The formula in [section DV 6](#DLM1514150) is used to calculate the maximum deduction that the master fund is allowed for expenditure of the member fund treated as being incurred by the master fund.
 
-**Amount of deduction when master fund is portfolio tax rate entity**
+**Amount of deduction when master fund is multi-rate PIE**
 
-(7B) Despite subsection (7), a master fund that is a portfolio tax rate entity is allowed a deduction for expenditure transferred to it by a member fund. However, the maximum amount transferred must be no more than the member fund's share of the entity's taxable income for the income year in which the amount is transferred, any excess being treated as not transferred.
+(7B) Despite subsection (7), a master fund that is a multi-rate PIE is allowed a deduction for expenditure transferred to it by a member fund. However, the maximum amount transferred must be no more than the member fund's share of the taxable income of the PIE for the income year in which the amount is transferred, any excess being treated as not transferred.
 
 **Additional transfer**
 
@@ -17284,15 +17446,21 @@ amount , deduction , income year , loss balance , master fund ,  portfolio tax r
 - (a) subsection (6) supplements the general permission and overrides the capital limitation; the other general limitations still apply:
 - (b) subsection (9) overrides the general permission.
 
-amount , capital limitation , category A income , Commissioner , deduction , financial arrangement , general limitation , general permission , group investment fund , income year , loss balance , master fund, portfolio investor interest, portfolio tax rate entity , public unit trust , return of income , revenue account property , superannuation fund , supplement , tax loss , tax year
+amount , capital limitation , category A income , Commissioner , deduction , financial arrangement , general limitation , general permission , group investment fund , income year , investor interest , loss balance , master fund , multi-rate PIE , public unit trust , return of income , revenue account property , superannuation fund , supplement , tax loss , tax year
 
 2004 No 35 s [DV 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section DV 5(7B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 105(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400275) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 5(7B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 105(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400275) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 5(7B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 105(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400275) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 5(7B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 105(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400275) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 5 list of defined terms **investor interest**: inserted, on 1 April 2010, by [section 105(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400275) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 5 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 105(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400275) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 5 list of defined terms **portfolio investor interest**: repealed, on 1 April 2010, by [section 105(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400275) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 5 list of defined terms **portfolio investor interest**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 105(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400275) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 5 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 105(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400275) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 5 list of defined terms **portfolio tax rate entity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 105(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400275) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -17319,18 +17487,22 @@ taxable income − non-resident passive income.
 
 (4) **Non-resident passive income** is the total of any amounts of non-resident passive income of any of the kinds to which [section RF 2(5)](#DLM1520312) (Non-resident passive income) applies derived by the master fund in the corresponding income year in which the expenditure is incurred.
 
-**Portfolio tax rate entities**
+**Multi-rate PIEs**
 
-(5) This section does not apply to an amount of expenditure transferred to a master fund that is a portfolio tax rate entity.
+(5) This section does not apply to an amount of expenditure transferred to a master fund that is a multi-rate PIE.
 
-amount , corresponding income year , deduction , master fund , non-resident passive income , portfolio tax rate entity , taxable income
+amount , corresponding income year , deduction , master fund , multi-rate PIE , non-resident passive income , taxable income
 
 2004 No 35 s [DV 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section DV 6(5) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 106(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178465) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 6(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 106(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178465) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 6(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 106(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178465) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 6(5): added (with effect on 1 April 2008), on 6 October 2009, by [section 106(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178465) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 6 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 106(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178465) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 6 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 106(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178465) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 6 list of defined terms **portfolio tax rate entity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 106(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178465) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -18716,7 +18888,7 @@ business , trading stock
 - (b) depreciable property:
 - (c) a financial arrangement to which the financial arrangements rules or the old financial arrangements rules apply:
 - (d) an excepted financial arrangement that a life insurer has:
-- (e) an excepted financial arrangement held by a person if [section CX 55](#DLM1513475) (Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund) applies to the income of the person from a disposal of the excepted financial arrangement:
+- (e) an excepted financial arrangement held by a person if [section CX 55](#DLM1513475) (Proceeds from disposal of investment shares) applies to the income of the person from a disposal of the excepted financial arrangement:
 - (f) livestock not used in a dealing business:
 - (g) consumable aids to be used in the process of producing trading stock:
 - (h) a spare part not held for sale or exchange:
@@ -18729,6 +18901,7 @@ business , depreciable property , emissions unit , excepted financial arrangemen
 
 <details><summary>Amendment history</summary>
 
+- Section EB 2(3)(e): amended, on 1 April 2010, by [section 112(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400281) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EB 2(3)(h): amended, on 26 September 2008, by [section 72(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370236) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section EB 2(3)(i): substituted (with effect on 1 January 2009), on 6 October 2009, by [section 112(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400281) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EB 2(3)(i): added, on 26 September 2008, by [section 72(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370236) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -19060,7 +19233,7 @@ closing stock , cost , NZIAS 8
 
 **Meaning of low-turnover trader**
 
-(2) In this subpart, **low-turnover trader** means a person who carries on a business when, in an income year, the total of the turnover of the business and the turnover of associated persons, as defined in sections [YB 2](#DLM1523001) and YB 8 (which contain definitions of associated persons), is no more than the greater of—
+(2) In this subpart, **low-turnover trader** means a person who carries on a business when, in an income year, the total of the turnover of the business and the turnover of associated persons, as defined in sections [YB 2](#DLM1523001) and [YB 3](#DLM1523003) (which contain definitions of associated persons), is no more than the greater of—
 
 - (a) $3,000,000; and
 - (b) the sum specified by the Governor-General by Order in Council.
@@ -19072,6 +19245,12 @@ closing stock , cost , NZIAS 8
 associated person , business , closing stock , income year , low-turnover trader , turnover
 
 2004 No 35 s [EB 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EB 13(2): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 113(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400282) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1514316"></a>
 
@@ -23432,37 +23611,17 @@ accrual accounting method , amount , cash accounting method , deduction , genera
 
 #### EG 3 Allocation of income, deductions, and tax credits by portfolio tax rate entity
 
-**When this section applies**
-
-(1) This section applies for the calculation of a portfolio tax rate entity’s liability for income tax for a tax year.
-
-**Allocation shown in accounts**
-
-(2) Income and deductions of the portfolio tax rate entity are allocated—
-
-- (a) to portfolio allocation periods as—
-  - (i) reflected in the entity’s valuations of portfolio investor interests, if the entity makes such valuations; or
-  - (ii) shown in the entity’s financial statements, if subparagraph (i) does not apply:
-- (b) to portfolio investor classes and investors as—
-  - (i) reflected in the entity’s valuations of portfolio investor interests, if the entity makes such valuations; or
-  - (ii) shown in the entity’s financial statements, if subparagraph (i) does not apply.
-
-**Tax credits**
-
-(3) A tax credit received by a portfolio tax rate entity is allocated to the portfolio allocation period under subsection (2) of the income year to which the credit relates.
-
-deduction , financial statements , income , income tax , investor , portfolio allocation period , portfolio investor class , portfolio investor interest , portfolio tax rate entity , tax credit , tax year
-
-2004 No 35 s [EG 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
+- Section EG 3: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 122(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400291) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EG 3 heading: amended, on 1 April 2008, by [section 359(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172451) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EG 3(3) heading: inserted, on 1 April 2008, by [section 359(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172451) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EG 3(3): inserted, on 1 April 2008, by [section 359(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172451) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EG 3 list of defined terms **tax credit**: inserted, on 1 April 2008, by [section 359(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172451) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1514808"></a>
 
@@ -28927,7 +29086,7 @@ consideration , financial arrangement , pay
 
 **When this section applies**
 
-(1) This section applies when a creditor sells a debt on or after 20 May 1999 to a person associated under the 1988 version provisions with the debtor and at a discount.
+(1) This section applies when a creditor sells a debt on or after 20 May 1999 to a person associated with the debtor and at a discount.
 
 **At a discount**
 
@@ -28946,9 +29105,16 @@ consideration , financial arrangement , pay
 
 (4) The debtor is treated as having paid the creditor the amount that the person associated with the debtor pays the creditor.
 
-1988 version provisions , amount , associated person , consideration , pay
+amount , associated person , consideration , pay
 
 2004 No 35 s [EW 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EW 43(1): amended, on 1 April 2010, by [section 21](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226530) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EW 43 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1515339"></a>
 
@@ -29174,7 +29340,7 @@ amount , consideration , pay
 
 **When this section applies**
 
-(1) This section applies when a creditor sells a debt on or after 20 May 1999 to a person associated under the 1988 version provisions with the debtor and at a discount.
+(1) This section applies when a creditor sells a debt on or after 20 May 1999 to a person associated with the debtor and at a discount.
 
 **At a discount**
 
@@ -29200,9 +29366,16 @@ amount , consideration , pay
 - (a) income, under [section CC 3(1)](#DLM1512512) (Financial arrangements), of the person associated with the debtor; and
 - (b) a deduction that the debtor is allowed under [section DB 13(1)](#DLM1513602) (Repayment of debt sold at discount to associate of debtor).
 
-1988 version provisions , amount , associated person , deduction , income , pay
+amount , associated person , deduction , income , pay
 
 2004 No 35 s [EW 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EW 49(1): amended, on 1 April 2010, by [section 22](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226531) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EW 49 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1515359"></a>
 
@@ -29762,23 +29935,26 @@ amount , cash basis person , financial arrangement , income , income year , spre
 
 (2) Even if a test in subsection (1) is met, a foreign company is not a CFC if—
 
-- (a) the foreign company is a foreign investment vehicle; and
+- (a) the foreign company is a foreign PIE equivalent; and
 - (b) 1 of the New Zealand residents is—
   - (i) a portfolio investment entity:
-  - (ii) an entity eligible to be a portfolio investment entity:
+  - (ii) an entity that qualifies for PIE status:
   - (iii) a life insurance company.
 
 **Status applies for whole accounting period**
 
 (3) If any of the tests in subsection (1) is met at any time in a foreign company’s accounting period and the exception in subsection (2) does not apply at the time, the company is treated as a CFC for the whole of the accounting period.
 
-accounting period , associated person , CFC , company , control , control interest , control interest category , foreign company , foreign investment vehicle , life insurance , New Zealand resident , portfolio investment entity , shareholder decision-making right
+accounting period , associated person , CFC , company , control interest , control interest category , foreign company , foreign investment vehicle , life insurance , New Zealand resident , portfolio investment entity , shareholder decision-making right
 
 2004 No 35 s [EX 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section EX 1(2): amended, on 1 April 2008, by [section 381](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172499) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 1(2)(a): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 149(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400335) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 1(2)(b)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 149(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400335) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 1 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -29986,9 +30162,15 @@ arrangement , CFC , company , convertible note , direct control interest , forei
 
 (11) If a foreign company becomes a CFC under this section, this section is then applied to attribute its direct control interests.
 
-associated person , CFC , control , control interest , direct control interest , foreign company , income interest , New Zealand resident
+associated person , CFC , control interest , direct control interest , foreign company , income interest , New Zealand resident
 
 2004 No 35 s [EX 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EX 7 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 ### Calculation of person’s income interest
 
@@ -30455,7 +30637,7 @@ amount , attributed CFC loss , income interest
 (5) A royalty derived by a CFC is included in an attributable CFC amount under subsection (3)(d) if none of the following are satisfied:
 
 - (a) the CFC is regularly engaged in creating, developing, or adding value to property that produces royalties and the royalty is—
-  - (i) paid by a person who is not associated with the CFC under [section YB 2](#DLM1523001) (Two companies with common control); and
+  - (i) paid by a person who is not associated with the CFC under [section YB 2](#DLM1523001) (Two companies); and
   - (ii) from property that is not linked to New Zealand under subsection (13); and
   - (iii) from property that the CFC has created or developed or to which the CFC has added substantial value:
 - (b) the CFC is regularly engaged in creating, developing, or adding value to property that produces royalties and the royalty is—
@@ -30508,7 +30690,7 @@ amount , attributed CFC loss , income interest
 
 - (a) the working person is a New Zealand resident; and
 - (b) the personal services are not essential support for a product supplied by the CFC; and
-- (c) the working person is associated with the CFC under [section YB 5](#DLM1523008) (Company and non-corporate 25% interest holder) at the time the services are performed or is a relative, at the beginning of the accounting period, of a person associated with the CFC under section YB 5; and
+- (c) the working person is associated with the CFC under [section YB 3](#DLM1523003) (Company and person other than company) at the time the services are performed or is a relative, at the beginning of the accounting period, of a person associated with the CFC under section YB 3; and
 - (d) 80% or more of the CFC's total income in the accounting period from supplying personal services is derived through personal services meeting the requirements of paragraph (a) performed by working persons meeting the requirements of paragraph (b); and
 - (e) to derive the income, the CFC uses a business structure that requires depreciable property having, at the end of the accounting period, a total cost under [section GB 28(7)](#DLM1516976) (Interpretation of terms used in [section GB 27](#DLM1516971)) less than or equal to the greater of $75,000 and 25% of the CFC's total income from personal services performed in the accounting period.
 
@@ -30578,6 +30760,8 @@ accounting period , agreement for the sale or purchase of property or services ,
 - Section EX 20B: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 156(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1916800) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(4) heading: substituted (with effect on 30 June 2009), on 7 December 2009, by [section 23(1)](#DLM2516225) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B(4)(b)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by [section 23(2)](#DLM2516225) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(5)(a)(i): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 157(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400357) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20B(9)(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 157(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400357) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(11)(b): substituted (with effect on 30 June 2009), on 7 December 2009, by [section 23(3)](#DLM2516225) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms **group of persons**: inserted (with effect on 30 June 2009), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms **market value circumstance**: inserted (with effect on 30 June 2009), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -30636,7 +30820,7 @@ accounting period , agreement for the sale or purchase of property or services ,
   - (ii) that are distributions relating to fixed-rate foreign equity or deductible foreign equity distributions of the CFC and paid by the CFC to companies resident in New Zealand or to CFCs:
 - (b) **funding** is the total amount of outstanding balances for financial arrangements referred to in subsection (7)(a) and of shares referred to in subsection (7)(b):
 - (c) **group funding** is the lesser of the item **funding** and the total amount of outstanding balances for financial arrangements—
-  - (i) under which the CFC provides funds to another CFC associated with the CFC under [section YB 2](#DLM1523001) (Two companies with common control); and
+  - (i) under which the CFC provides funds to another CFC associated with the CFC under [section YB 2](#DLM1523001) (Two companies); and
   - (ii) which produce for the CFC an amount included in the item **arrangement** under [section EX 20B(4)](#DLM2547211).
 
 **Financial arrangements and shares contributing to funding costs**
@@ -30697,6 +30881,7 @@ accounting period , attributable CFC amount , CFC , deductible foreign equity di
 <details><summary>Amendment history</summary>
 
 - Section EX 20C: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 156(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1916800) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20C(6)(c)(i): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 158(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266303) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20C(6)(c)(ii): amended (with effect on 30 June 2009), on 7 December 2009, by [section 24(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -30752,7 +30937,7 @@ accounting period , attributable CFC amount , CFC , deductible foreign equity di
 
 - (a) if paragraph (b) does not apply, zero; or
 - (b) if the interest holder chooses to rely on this paragraph and the item **total CFC's assets** is greater than the item **total CFC's debts**, the lesser of the item **total CFC's debts** and the total amount of outstanding balances for financial arrangements—
-  - (i) under which the CFC provides funds to another CFC associated with the CFC under [section YB 2](#DLM1523001) (Two companies with common control); and
+  - (i) under which the CFC provides funds to another CFC associated with the CFC under [section YB 2](#DLM1523001) (Two companies); and
   - (ii) which produce for the CFC an amount included in the item **arrangement** under [section EX 20B(4)](#DLM2547211).
 
 **Total CFC's assets**
@@ -30795,6 +30980,7 @@ accounting period , CFC , deductible foreign equity distribution , deduction , e
 <details><summary>Amendment history</summary>
 
 - Section EX 20D: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 156(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1916800) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20D(7)(b)(i): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 159(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266304) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20D(7)(b)(ii): amended (with effect on 30 June 2009), on 7 December 2009, by [section 25(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516228) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -31002,8 +31188,6 @@ accounting period , CFC , deductible foreign equity distribution , deduction , e
 - (c) [section IQ 4](#DLM1517807) (Group companies using attributed CFC net losses):
 - (d) [sections LK 1 to LK 7](#DLM1518135) (which relate to foreign tax credits and CFCs).
 
-Also, when [sections GC 6 to GC 14](#DLM1517090) are applied, the associated persons include persons associated under the parts of [subpart YB](#DLM1522997) (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions.
-
 **Dividends**
 
 (16) Dividends that are not part of the CFC's attributable CFC amount are exempt income of the CFC.
@@ -31103,7 +31287,7 @@ Also, when [sections GC 6 to GC 14](#DLM1517090) are applied, the associated per
 
 (35) *\[Repealed\]*
 
-1973 version provisions , 1988 version provisions , 1990 version provisions , absolute value , accounting period , adjusted tax value , amount , annual gross income , arrangement , associated person , attributable CFC amount , attributed CFC income , attributed CFC loss , attributed repatriation , attributing interest , branch equivalent loss , business , CFC , close of trading spot exchange rate , Commissioner , consideration , consolidation rules , deduction , depreciation loss , dividend , exempt income , FIF , FIF income , finance lease , financial arrangement , financial arrangements rules , foreign company , GST , GST payable , income , income interest , income tax , income year , input tax , lease , life insurance , life insurance rules , loss , mineral , net attributable CFC income , net attributable CFC loss , net income , net loss , New Zealand , New Zealand resident , non-attributing active CFC , non-complying trust , non-resident , output tax , pay , petroleum , resident in New Zealand , share , shareholder , specified lease , tax , taxable distribution , trading stock , variable principal debt instrument
+absolute value , accounting period , adjusted tax value , amount , annual gross income , arrangement , associated person , attributable CFC amount , attributed CFC income , attributed CFC loss , attributed repatriation , attributing interest , branch equivalent loss , business , CFC , close of trading spot exchange rate , Commissioner , consideration , consolidation rules , deduction , depreciation loss , dividend , exempt income , FIF , FIF income , finance lease , financial arrangement , financial arrangements rules , foreign company , GST , GST payable , income , income interest , income tax , income year , input tax , lease , life insurance , life insurance rules , loss , mineral , net attributable CFC income , net attributable CFC loss , net income , net loss , New Zealand , New Zealand resident , non-attributing active CFC , non-complying trust , non-resident , output tax , pay , petroleum , resident in New Zealand , share , shareholder , specified lease , tax , taxable distribution , trading stock , variable principal debt instrument
 
 2004 No 35 s [EX 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -31119,6 +31303,7 @@ Also, when [sections GC 6 to GC 14](#DLM1517090) are applied, the associated per
 - Section EX 21(7): amended (with effect on 30 June 2009), on 6 October 2009, by [section 161(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(13)(db): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(13)(dc): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(15): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 161(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(15): amended (with effect on 1 April 2008), on 6 October 2009, by [section 161(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(16) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 161(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(16): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 161(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -31132,8 +31317,11 @@ Also, when [sections GC 6 to GC 14](#DLM1517090) are applied, the associated per
 - Section EX 21(33)(b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 161(13)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(35) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 161(14)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(35): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 161(14)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms **1973 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms **1973 version provisions**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 161(15)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms **1988 version provisions**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 161(15)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms **1990 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms **1990 version provisions**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 161(15)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms **annual gross income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(16)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms **attributable CFC amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(16)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -32482,8 +32670,8 @@ amount , FIF income , life insurance policy , New Zealand resident , year
 - (a) the person’s direct income interest in the FIF, increased for the purposes of this paragraph by each direct income interest of a person associated with them, is less than 10%—
   - (i) at any time in the year, if the FIF is a grey list company; or
   - (ii) at all times in the year, if the FIF is not a grey list company:
-- (b) the FIF is a foreign investment vehicle and the person is—
-  - (i) a portfolio investment entity or an entity eligible to be a portfolio investment entity:
+- (b) the FIF is a foreign PIE equivalent and the person is—
+  - (i) a portfolio investment entity or an entity that qualifies for PIE status:
   - (ii) a life insurance company.
 
 **Fair dividend rate method: exemption for shares in foreign companies**
@@ -32513,7 +32701,7 @@ amount , FIF income , life insurance policy , New Zealand resident , year
   - (ii) are denominated in New Zealand dollars or, under NZIAS 39, are hedged items having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
 - (cb) an interest in a non-resident if––
   - (i) the non-resident holds directly or indirectly assets of which 80% or more by value at a time in the income year consist of fixed-rate foreign equities or financial arrangements providing funds to a person ignoring financial arrangements between the non-resident and other members of a group of companies that it is a member of; and
-  - (ii) the non-resident is not listed on a recognised exchange or is listed on a recognised exchange but is a foreign investment vehicle, ignoring [section HL 10(4)](#DLM1517522) (Further eligibility requirements relating to investments) for the purposes of this subparagraph; and
+  - (ii) the non-resident is not listed on a recognised exchange or is listed on a recognised exchange but is a foreign PIE equivalent, ignoring [section HL 10(4)](#DLM1517522) (Further eligibility requirements relating to investments) for the purposes of this subparagraph; and
   - (iii) the interest is, under NZIAS 39, a hedged item having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
 - (d) a share that involves an obligation—
   - (i) of another person to provide to the investor, directly or indirectly through an arrangement, an amount that is more than the issue price of the share; and
@@ -32533,7 +32721,7 @@ amount , FIF income , life insurance policy , New Zealand resident , year
   - (ii) a trust with a trustee who settles property on the relevant trust, directly or through the trustees of other trusts; and
 - (b) is not the trustee of a trust.
 
-accounting period , accounting profits method , amount , attributing interest , branch equivalent method , calculation method , Commissioner , company , comparative value method , complying trust , cost method , deemed rate of return method , direct income interest , exempt income , fair dividend rate method , FIF , FIF income , financial arrangement , fixed-rate foreign equity , foreign company , foreign investment vehicle , generally accepted accounting practice , grey list company , income , income year , loss , market value , portfolio investment entity , recognised exchange , share , shareholder , superannuation scheme , tax , trustee
+accounting period , accounting profits method , amount , attributing interest , branch equivalent method , calculation method , Commissioner , company , comparative value method , complying trust , cost method , deemed rate of return method , direct income interest , exempt income , fair dividend rate method , FIF , FIF income , financial arrangement , fixed-rate foreign equity , foreign company , foreign PIE equivalent , generally accepted accounting practice , grey list company , income , income year , loss , market value , PIE , portfolio investment entity , recognised exchange , share , shareholder , superannuation scheme , tax , trustee
 
 2004 No 35 s [EX 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -32543,6 +32731,7 @@ accounting period , accounting profits method , amount , attributing interest , 
 - Section EX 46(6)(b)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 173(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(6)(b)(iv): added (with effect on 1 April 2008), on 6 October 2009, by [section 173(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(6)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 173(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(7)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 173(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(7)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 173(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(8)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 173(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 173(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -32552,13 +32741,17 @@ accounting period , accounting profits method , amount , attributing interest , 
 - Section EX 46(10)(c)(i): amended (with effect on 1 April 2009), on 7 December 2009, by [section 30](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516232) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 46(10)(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 173(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)(cb)(i): amended (with effect on 1 April 2009), on 7 December 2009, by [section 30](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516232) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 46(10)(cb)(ii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 173(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(11) heading: amended, on 1 April 2008, by [section 392(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(11): amended, on 1 April 2008, by [section 392(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(12) heading: added, on 1 April 2008, by [section 392(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(12): added, on 1 April 2008, by [section 392(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46 list of defined terms **fixed-rate foreign equity**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 173(13)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46 list of defined terms **foreign investment vehicle**: repealed, on 1 April 2010, by [section 173(12)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms **foreign investment vehicle**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 173(11)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms **foreign PIE**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 173(11)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 173(12)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46 list of defined terms **PIE**: inserted, on 1 April 2010, by [section 173(12)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -32867,7 +33060,7 @@ amount , attributing interest , calculation method , comparative value method , 
 (5B) Subsection (5)(b) does not apply if—
 
 - (a) the person is a portfolio investment entity, an entity eligible to be a portfolio investment entity, or a life insurance company; and
-- (b) the FIF is a foreign investment vehicle.
+- (b) the FIF is a foreign PIE equivalent.
 
 **When quick sale adjustment required**
 
@@ -32939,7 +33132,7 @@ gain - (interest × average cost).
 
 (15) In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-amount , attributing interest , fair dividend rate method , FIF , FIF income , foreign investment vehicle , income year , investor , life insurance , market value , original share , portfolio investment entity , returning share transfer , share , shareholding , share reorganisation , share supplier
+amount , attributing interest , fair dividend rate method , FIF , FIF income , foreign PIE equivalent , income year , investor , life insurance , market value , original share , portfolio investment entity , returning share transfer , share , shareholding , share reorganisation , share supplier
 
 2004 No 35 ss [EX 44B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), EX 44C
 
@@ -32954,6 +33147,7 @@ amount , attributing interest , fair dividend rate method , FIF , FIF income , f
 - Section EX 52(5)(b): added, on 1 April 2008, by [section 394(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172531) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(5B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(5B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52(5B)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 177(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(6): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 177(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(7)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 177(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(7)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 177(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -32967,7 +33161,9 @@ amount , attributing interest , fair dividend rate method , FIF , FIF income , f
 - Section EX 52(14B): inserted, on 1 April 2008, by [section 394(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172531) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(14C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(14C): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms **foreign investment vehicle**: repealed, on 1 April 2010, by [section 177(11)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms **foreign investment vehicle**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 177(11)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms **life insurance**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms **original share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms **portfolio investment entity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -33027,7 +33223,7 @@ amount , attributing interest , fair dividend rate method , FIF , FIF income , f
 (5B) Subsection (5)(b) does not apply if—
 
 - (a) the interest holder is a portfolio investment entity, an entity eligible to be a portfolio investment entity, or a life insurance company; and
-- (b) the FIF is a foreign investment vehicle.
+- (b) the FIF is a foreign PIE equivalent.
 
 **Period**
 
@@ -33107,7 +33303,7 @@ gain - (interest × average cost).
 
 (17) In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-amount , attributing interest , fair dividend rate method , FIF , FIF income , foreign investment vehicle , income year , investor , life insurance , market value , New Zealand , original share , portfolio investment entity , returning share transfer , share , share reorganisation , share supplier , unit valuation period
+amount , attributing interest , fair dividend rate method , FIF , FIF income , foreign PIE equivalent , income year , investor , life insurance , market value , New Zealand , original share , portfolio investment entity , returning share transfer , share , share reorganisation , share supplier , unit valuation period
 
 2004 No 35 ss [EX 44B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3), EX 44D
 
@@ -33127,6 +33323,7 @@ amount , attributing interest , fair dividend rate method , FIF , FIF income , f
 - Section EX 53(5)(b): added, on 1 April 2008, by [section 395(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172534) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(5B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(5B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 53(5B)(b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 178(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(8): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 178(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(8): amended, on 1 April 2008, by [section 395(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172534) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(9)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 178(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -33142,7 +33339,9 @@ amount , attributing interest , fair dividend rate method , FIF , FIF income , f
 - Section EX 53(16B): inserted, on 1 April 2008, by [section 395(10)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172534) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(16C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(16C): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 53 list of defined terms **foreign investment vehicle**: repealed, on 1 April 2010, by [section 178(12)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms **foreign investment vehicle**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 53 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 178(12)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms **life insurance**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms **original share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms **portfolio investment entity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -33579,7 +33778,7 @@ accounting period , amount , attributing interest , branch equivalent income , c
 (1C) Subsection (1B) does not apply if—
 
 - (a) the person is a portfolio investment entity, an entity eligible to be a portfolio investment entity, or a life insurance company; and
-- (b) the FIF is a foreign investment vehicle.
+- (b) the FIF is a foreign PIE equivalent.
 
 **No income other than FIF income**
 
@@ -33600,7 +33799,7 @@ accounting period , amount , attributing interest , branch equivalent income , c
 
 (4) The interest is not trading stock in the period and accordingly subpart [EB](#DLM1514280) (Valuation of trading stock (including dealer’s livestock)) does not apply.
 
-amount , attributing interest , calculation method , company , comparative value method , cost method , deduction , deemed rate of return method , direct income interest , dividend , fair dividend rate method , FIF , FIF income , FIF loss , foreign investment vehicle , grey list company , income , life insurance , loss , portfolio investment entity , trading stock
+amount , attributing interest , calculation method , company , comparative value method , cost method , deduction , deemed rate of return method , direct income interest , dividend , fair dividend rate method , FIF , FIF income , FIF loss , foreign PIE equivalent , grey list company , income , life insurance , loss , portfolio investment entity , trading stock
 
 2004 No 35 s [EX 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -33612,11 +33811,14 @@ amount , attributing interest , calculation method , company , comparative value
 - Section EX 59(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 181(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(1C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 181(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(1C): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 181(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 59(1C)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 181(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(2B) heading: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 181(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(2B): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 181(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms **company**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 181(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms **direct income interest**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 181(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 59 list of defined terms **foreign investment vehicle**: repealed, on 1 April 2010, by [section 181(6)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms **foreign investment vehicle**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 181(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 59 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 181(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms **grey list company**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 181(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms **life insurance**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 181(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms **portfolio investment entity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 181(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -35463,13 +35665,13 @@ actuarial reserves , claim , discontinuance profit , income year , life insurer 
 
 (1) This section applies for the purposes of [section EY 43(5B)](#DLM1515935) to property that supports only actuarial reserves to the extent to which—
 
-- (a) property is an attributing interest in a FIF held by a life insurer or by a portfolio tax rate entity that the life insurer has invested in, directly or indirectly; and
-- (b) the life insurer or the portfolio tax rate entity uses the fair dividend rate method for the property; and
+- (a) property is an attributing interest in a FIF held by a life insurer or by a multi-rate PIE that the life insurer has invested in, directly or indirectly; and
+- (b) the life insurer or the multi-rate PIE uses the fair dividend rate method for the property; and
 - (c) [section EY 43C](#DLM1702347) does not apply.
 
-**When has life insurer indirectly invested in portfolio tax rate entity?**
+**When has life insurer indirectly invested in multi-rate PIE?**
 
-(2) For the purposes of subsection (1), a life insurer is treated as investing indirectly in a portfolio tax rate entity (**PTRE A**) when a portfolio tax rate entity has invested in PTRE A and the investment may be traced through an unbroken chain of investments in portfolio tax rate entities to a direct investment by the life insurer in a portfolio tax rate entity.
+(2) For the purposes of subsection (1), a life insurer is treated as investing indirectly in a multi-rate PIE (**PIE A**) when a multi-rate PIE has invested in PIE A and the investment may be traced through an unbroken chain of investments in multi-rate PIEs to a direct investment by the life insurer in a multi-rate PIE.
 
 **FDR adjustment**
 
@@ -35500,13 +35702,20 @@ actuarial reserves , claim , discontinuance profit , income year , life insurer 
 
 (8) **FDR income** is the amount for the income year of the life insurer's income related to FIF income under the fair dividend rate method for the property, calculated using a reasonable method for the information available to the life insurer.
 
-amount , attributing interest , fair dividend rate method , FIF , FIF income , FIF loss , income portfolio investment-linked life fund
+amount , attributing interest , fair dividend rate method , FIF , FIF income , FIF loss , income , multi-rate PIE , PIE
 
 2004 No 35 s [EY 42B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section EY 43B: inserted, on 1 April 2008, by [section 403](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172555) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 43B(1)(a): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 191(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43B(1)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 191(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43B(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 191(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43B(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 191(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43B list of defined terms **multi-rate PIE**: added, on 1 April 2010, by [section 191(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43B list of defined terms **PIE**: added, on 1 April 2010, by [section 191(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43B list of defined terms **portfolio investment-linked life fund**: repealed, on 1 April 2010, by [section 191(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -35516,18 +35725,18 @@ amount , attributing interest , fair dividend rate method , FIF , FIF income , F
 
 **What this section applies to**
 
-(1) This section applies for the purposes of [section EY 42(5C)](#DLM1515935) to property that supports only actuarial reserves for a portfolio investment-linked life fund to the extent to which the property is—
+(1) This section applies for the purposes of [section EY 42(5C)](#DLM1515935) to property that supports only actuarial reserves for a life fund PIE to the extent to which the property is—
 
-- (a) an attributing interest in a FIF,—
-  - (i) held by the life insurer or a portfolio tax rate entity that the life insurer has invested in directly or indirectly; and
-  - (ii) for which the life insurer or portfolio tax rate entity uses the fair dividend rate method for the property:
+- (a) an attributing interest in a FIF—
+  - (i) held by a life insurer or a multi-rate PIE that the life insurer has invested in directly or indirectly; and
+  - (ii) for which the life insurer or multi-rate PIE uses the fair dividend rate method:
 - (b) shares described in [section CX 55](#DLM1513475) (Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund) held by the life insurer.
 
 section EY 42(5C) linked to s EY 43 (which is where the new (5C) has been inserted)
 
-**When has life insurer indirectly invested in portfolio tax rate entity?**
+**When has life insurer invested indirectly in multi-rate PIE?**
 
-(2) For the purposes of subsection (1), a life insurer is treated as investing indirectly in a portfolio tax rate entity (**PTRE A**) when a portfolio tax rate entity has invested in PTRE A and the investment may be traced through an unbroken chain of investments in portfolio tax rate entities to a direct investment by the life insurer in a portfolio tax rate entity.
+(2) For the purposes of subsection (1), a life insurer is treated as investing indirectly in a multi-rate PIE (**PIE A**) when a multi-rate PIE has invested in PIE A and the investment may be traced through an unbroken chain of investments in multi-rate PIEs to a direct investment by the life insurer in a multi-rate PIE.
 
 **PIE adjustment**
 
@@ -35536,7 +35745,7 @@ section EY 42(5C) linked to s EY 43 (which is where the new (5C) has been insert
 - (a) using the formula in subsection (5); or
 - (b) by calculating, using a reasonable method for the information available to the life insurer, the amount credited to actuarial reserves in relation to the property, but excluding amounts that are—
   - (i) related to FIF income under the fair dividend rate method:
-  - (ii) dividends or distributions for shares described in subsection (1)(b) other than a distribution from a portfolio tax rate entity to which [section CX 56(2)](#DLM1513477) (Portfolio investor allocated income and distributions of income by portfolio investment entities) applies.
+  - (ii) dividends or distributions for shares described in subsection (1)(b) other than a distribution from a multi-rate PIE to which [section CX 56B](#DLM2891825) (Distributions to investors in multi-rate PIEs) applies.
 
 **Consistency requirement**
 
@@ -35568,15 +35777,27 @@ section EY 42(5C) linked to s EY 43 (which is where the new (5C) has been insert
 - (b) the negative amount of a deduction not allowed by [section DB 23(3)(b)](#DLM1513625) (Cost of revenue account property):
 - (c) the gains and losses for the shares, calculated using accepted accounting practice, but excluding—
   - (i) amounts already accounted for under paragraphs (a) and (b) or under subsection (7); and
-  - (ii) dividends and distributions for the shares, other than distributions from a portfolio tax rate entity to which [section CX 56(2)](#DLM1513477) applies.
+  - (ii) dividends and distributions for the shares, other than distributions from a multi-rate PIE to which [section CX 56B](#DLM2891825) applies.
 
-amount , attributing interest , deduction , dividend , excluded income , fair dividend rate method , FIF , FIF income , FIF loss , income , portfolio investment-linked life fund , share
+amount , attributing interest , deduction , dividend , excluded income , fair dividend rate method , FIF , FIF income , FIF loss , income , life fund PIE , multi-rate PIE , PIE , share
 
 2004 No 35 s [EY 42C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section EY 43C: inserted, on 1 April 2008, by [section 403](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172555) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 43C(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 192(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43C(1)(a): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 192(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43C(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 192(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43C(2) heading: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 39(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516242) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 43C(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 192(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43C(2): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 39(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516242) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 43C(3)(b)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 192(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43C(9)(c)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 192(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43C list of defined terms **life fund PIE**: inserted, on 1 April 2010, by [section 192(5)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43C list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 192(5)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43C list of defined terms **PIE**: inserted, on 1 April 2010, by [section 192(5)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 43C list of defined terms **portfolio investment-linked life fund**: repealed, on 1 April 2010, by [section 192(5)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -37945,9 +38166,15 @@ amount , associated person , company , debt security , deduction , dividend , fi
 
 (3) Despite subsection (2), a dividend taken into account under this section remains a dividend derived by the person in the income year.
 
-amount , control , dividend , income year , pay , revenue account property , share
+amount , dividend , income year , pay , revenue account property , share
 
 2004 No 35 s [FC 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FA 3 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1516265"></a>
 
@@ -39214,7 +39441,7 @@ cash basis person , financial arrangement , trustee
 - (f) how to determine the membership of a New Zealand group, a worldwide group, and a New Zealand banking group:
 - (g) how to measure ownership interests in companies for the purposes of this subpart.
 
-CFC , control , income , income derived from New Zealand , income interest , interest , New Zealand , New Zealand banking group , non-resident , reporting bank , taxpayer
+CFC , income , income derived from New Zealand , income interest , interest , New Zealand , New Zealand banking group , non-resident , reporting bank , taxpayer
 
 2004 No 35 s [FG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -39222,6 +39449,7 @@ CFC , control , income , income derived from New Zealand , income interest , int
 
 - Section FE 1(1)(a)(i): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 206(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400533) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 1 list of defined terms **CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 206(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400533) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 1 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 1 list of defined terms **income interest**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 206(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400533) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -39263,7 +39491,7 @@ CFC , control , income , income derived from New Zealand , income interest , int
 
 (4) For the purposes of subsection (1)(b)(ii), a non-resident who does not have a direct or an indirect ownership interest in a company and a relative resident in New Zealand are not associated persons in relation to the company.
 
-associated person , CFC , company , control , income interest , income year , interest , New Zealand , non-complying trust , non-resident , non-resident company , relative , resident in New Zealand , settlement , trustee
+associated person , CFC , company , income interest , income year , interest , New Zealand , non-complying trust , non-resident , non-resident company , relative , resident in New Zealand , settlement , trustee
 
 2004 No 35 s [FG 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (6), (8)
 
@@ -39274,6 +39502,7 @@ associated person , CFC , company , control , income interest , income year , in
 - Section FE 2(1)(f): added (with effect on 30 June 2009), on 6 October 2009, by [section 207(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400534) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2(1)(g): added (with effect on 30 June 2009), on 6 October 2009, by [section 207(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400534) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2 list of defined terms **CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 207(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400534) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 2 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2 list of defined terms **income interest**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 207(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400534) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -39561,9 +39790,15 @@ amount , excess debt entity , income year , New Zealand , New Zealand banking gr
 
 (3) A choice of control threshold under [section FE 27](#DLM1516515), or an election to include certain other companies in a New Zealand group under [section FE 30](#DLM1516522) by a person other than an excess debt entity is made by providing notice to the Commissioner with the return of income for the relevant income year.
 
-assessment , Commissioner , company , control , excess debt entity , income year , New Zealand , notice , return of income
+assessment , Commissioner , company , excess debt entity , income year , New Zealand , notice , return of income
 
 2004 No 35 s [FG 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FE 9 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1516439"></a>
 
@@ -39644,7 +39879,7 @@ arrangement
 
 (7) For a trustee, the memberships of the New Zealand group and the worldwide group are determined as described in [section FE 3(1) and (2)](#DLM1516402), as applicable.
 
-accounting year , amount , company , control , excess debt entity , excess debt outbound company , income year , natural person , New Zealand , non-resident , total group assets , total group debt , trustee , ultimate parent
+accounting year , amount , company , excess debt entity , excess debt outbound company , income year , natural person , New Zealand , non-resident , total group assets , total group debt , trustee , ultimate parent
 
 2004 No 35 ss [FG 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), FG 4(1), FG 5(1)
 
@@ -39658,7 +39893,8 @@ accounting year , amount , company , control , excess debt entity , excess debt 
 - Section FE 12(6): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 212(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(7) heading: added (with effect on 30 June 2009), on 6 October 2009, by [section 212(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(7): added (with effect on 30 June 2009), on 6 October 2009, by [section 212(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 12(6) list of defined terms **excess debt outbound company**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 212(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 12 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 12 list of defined terms **excess debt outbound company**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 212(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -39991,7 +40227,7 @@ equity value − adjustments 1 to 11.
 - (c) any shares issued by a member of the group whose value is not included under paragraph (a) or (b); and
 - (d) any financial arrangement that is a loan or provision of funds—
   - (i) that is not taken into account in calculating the group’s funding debt for the tax year corresponding to the income year; and
-  - (ii) that is made by a non-resident who is not a member of the New Zealand banking group or associated with a member of the group under the parts of [subpart YB](#DLM1522997) (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions; and
+  - (ii) that is made by a non-resident who is not a member of the New Zealand banking group or associated with a member of the group; and
   - (iii) that is made to a member of the group; and
   - (iv) that does not give rise to interest expenditure other than as a result of a fluctuation in the value of a currency of a country relative to the value of a currency of another country; and
   - (v) whose value is not included under paragraph (a) or (b); and
@@ -40030,14 +40266,14 @@ equity value − adjustments 1 to 11.
 (7) **Adjustment 4** is the financial value of intangible assets, but does not include the value of—
 
 - (a) the goodwill of a business that is not a banking, financing, leasing, or life insurance business—
-  - (i) acquired from a person who, at the time of acquisition, is not associated with a member of the group under the parts of [subpart YB](#DLM1522997) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions; or
-  - (ii) relating to an entity that is acquired from a person who is not associated with a member of the group under the parts of [subpart YB](#DLM1522997) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions:
+  - (i) acquired from a person who, at the time of acquisition, is not associated with a member of the group; or
+  - (ii) relating to an entity that is acquired from a person who is not associated with a member of the group:
 - (b) a film or film right:
 - (c) property that is depreciable property or is expected to become depreciable property.
 
 **Capital gains**
 
-(8) **Adjustment 5** is the total amount of capital gain arising for the 2004–05 income year or a later income year from a transfer of an intangible asset between a member of the group and a person who is associated with a member of the group under the parts of [subpart YB](#DLM1522997) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions.
+(8) **Adjustment 5** is the total amount of capital gain arising for the 2004–05 income year or a later income year from a transfer of an intangible asset between a member of the group and a person who is associated with a member of the group.
 
 **Asset revaluation reserves**
 
@@ -40090,19 +40326,26 @@ equity value − adjustments 1 to 11.
 
 (15) For the purposes of this section, if a component of an item described in adjustments 1 to 10 is a component of 1 or more other adjustment items, the value of the component is counted once only at its highest value.
 
-1973 version provisions , 1988 version provisions , 1990 version provisions , amount , associated person , business , company , comparative value method , cost method , CTR credit , deduction , deemed rate of return method , depreciable property , direct voting interest , dividend , fair dividend rate method , FIF , FIF income , FIF loss , film , film right , financial arrangement , financial value , fixed establishment , fixed-rate share , grey list company , group funding debt , income year , interest , loan , loss balance , measurement period , New Zealand , New Zealand banking group , New Zealand net equity , non-resident , non-resident company , notional offshore investment amount , pay , proportional-stapling company , recognised exchange , reporting bank , resident in New Zealand , revenue account property , share , shareholder , stapled , stapled debt security , tax , tax loss
+amount , associated person , business , company , comparative value method , cost method , CTR credit , deduction , deemed rate of return method , depreciable property , direct voting interest , dividend , fair dividend rate method , FIF , FIF income , FIF loss , film , film right , financial arrangement , financial value , fixed establishment , fixed-rate share , grey list company , group funding debt , income year , interest , loan , loss balance , measurement period , New Zealand , New Zealand banking group , New Zealand net equity , non-resident , non-resident company , notional offshore investment amount , pay , proportional-stapling company , recognised exchange , reporting bank , resident in New Zealand , revenue account property , share , shareholder , stapled , stapled debt security , tax , tax loss
 
 2004 No 35 s FG 8G(1)–(3)
 
 <details><summary>Amendment history</summary>
 
+- Section FE 21(3)(d)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 218(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(3)(d)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 218(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(4): amended (with effect on 30 June 2009), on 6 October 2009, by [section 218(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(4B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 218(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(4B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 218(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21(7)(a)(i): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 218(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(7)(a)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 218(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21(7)(a)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 218(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(7)(a)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 218(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21(8): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 218(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(8): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 218(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21 list of defined terms **1973 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21 list of defined terms **1990 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21 list of defined terms **proportional-stapling company**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 218(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21 list of defined terms **stapled**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 218(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21 list of defined terms **stapled debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 218(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -40226,13 +40469,14 @@ amount , group of persons , income year , interest , measurement period , quarte
 
 (2) Sections [FE 26](#DLM1516511) to FE 30 apply only to an excess debt entity that is company. However, [section FE 30](#DLM1516522) does not apply to an excess debt outbound company.
 
-company , control , excess debt entity , excess debt outbound company , New Zealand , non-resident
+company , excess debt entity , excess debt outbound company , New Zealand , non-resident
 
 2004 No 35 s [FG 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (11)
 
 <details><summary>Amendment history</summary>
 
 - Section FE 25(2): amended (with effect on 30 June 2009), on 6 October 2009, by [section 219(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400550) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 25 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 25 list of defined terms **excess debt outbound company**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 219(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400550) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -40304,7 +40548,7 @@ company , control , excess debt entity , excess debt outbound company , New Zeal
 
 (7) In subsections (3) to (4B), ownership interests are determined under [sections FE 38 to FE 41](#DLM1516544), but for the purpose of identifying a New Zealand parent, the ownership interests of an associated person are ignored.
 
-associated person , business , company , control , double tax agreement , excess debt entity , excess debt outbound company , fixed establishment , interest , New Zealand , non-resident , non-resident company , resident in New Zealand , source in New Zealand
+associated person , business , company , double tax agreement , excess debt entity , excess debt outbound company , fixed establishment , interest , New Zealand , non-resident , non-resident company , resident in New Zealand , source in New Zealand
 
 2004 No 35 s [FG 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -40323,6 +40567,7 @@ associated person , business , company , control , double tax agreement , excess
 - Section FE 26(4B): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 220(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400551) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26(6): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 220(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400551) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26(7): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 220(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400551) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26 list of defined terms **double tax agreement**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 220(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400551) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26 list of defined terms **excess debt outbound company**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 220(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400551) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26 list of defined terms **source in New Zealand**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 220(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400551) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -40369,9 +40614,15 @@ associated person , business , company , control , double tax agreement , excess
 
 (6) The control threshold applying for an income year in relation to the entity and its New Zealand parent applies to any company of the New Zealand parent.
 
-company , control , excess debt entity , income year , New Zealand , non-resident
+company , excess debt entity , income year , New Zealand , non-resident
 
 2004 No 35 s FG 4(12)–(14B)
+
+<details><summary>Amendment history</summary>
+
+- Section FE 27 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1516517"></a>
 
@@ -40409,11 +40660,12 @@ company , control , excess debt entity , income year , New Zealand , non-residen
 - (a) the entity is a company that meets the requirements of subsection (1)(a) and (c); and
 - (b) a member of the New Zealand group has a 50% or more ownership interest in the entity.
 
-business , company , control , double tax agreement , excess debt entity , excess debt outbound company , fixed establishment , New Zealand , New Zealand banking group , registered bank , resident in New Zealand , source in New Zealand
+business , company , double tax agreement , excess debt entity , excess debt outbound company , fixed establishment , New Zealand , New Zealand banking group , registered bank , resident in New Zealand , source in New Zealand
 
 <details><summary>Amendment history</summary>
 
 - Section FE 28: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 221(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400552) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 28 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -40475,7 +40727,7 @@ excess debt outbound company , New Zealand
   - (i) a New Zealand parent in the group, after the application of subsection (2), has control of company B under [section FE 27(3)](#DLM1516515); or
   - (ii) the single non-resident has ownership interests of 50% or more in company B.
 
-business , company , control , double tax agreement , excess debt entity , excess debt outbound company , fixed establishment , New Zealand , non-resident , resident in New Zealand , source in New Zealand
+business , company , double tax agreement , excess debt entity , excess debt outbound company , fixed establishment , New Zealand , non-resident , resident in New Zealand , source in New Zealand
 
 2004 No 35 s [FG 4(14D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -40484,6 +40736,7 @@ business , company , control , double tax agreement , excess debt entity , exces
 - Section FE 30(1)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 223(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 30(1)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 223(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 30(3)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 223(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 30 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 30 list of defined terms **double tax agreement**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 223(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 30 list of defined terms **excess debt outbound company**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 223(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 30 list of defined terms **source in New Zealand**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 223(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -40711,9 +40964,15 @@ company , fixed establishment , New Zealand , registered bank , ultimate parent
 - (b) the fixed establishment has a main activity of financing the person excluded under subsection (2); and
 - (c) the main activity of the fixed establishment is not banking, financing, or leasing, or the ownership or control of an entity whose main activity is banking, financing, or leasing.
 
-company , control , fixed establishment , generally accepted accounting practice , life insurance , New Zealand banking group , non-resident , reporting bank , resident in New Zealand , voting interest
+company , fixed establishment , generally accepted accounting practice , life insurance , New Zealand banking group , non-resident , reporting bank , resident in New Zealand , voting interest
 
 2004 No 35 s [FG 8C(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FE 35 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1516539"></a>
 
@@ -40829,9 +41088,15 @@ associated person , company
 
 A person’s direct ownership interest in a company referred to in [section FE 38](#DLM1516544) is equal to the highest percentage of shares or rights the person holds in the categories listed in [section EX 5(1)](#DLM1515418) (Direct control interests), applying the subsection as if the company were a foreign company.
 
-company , control , foreign company , share
+company , foreign company , share
 
 2004 No 35 s [FG 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FE 39 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1516548"></a>
 
@@ -44155,7 +44420,7 @@ amount , associated person , attributable CFC amount , attributed CFC income , a
 
 **Associated persons**
 
-(2) A person is treated as being associated with another person if the person would be treated as associated under the parts of [subpart YB](#DLM1522997) (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 provisions, at the time the services are personally performed by the working person.
+(2) A person is treated as being associated with another person if they are associated at the time the services are personally performed by the working person.
 
 **Non-associated buyers**
 
@@ -44199,13 +44464,17 @@ amount , associated person , attributable CFC amount , attributed CFC income , a
 - (a) the proportion that the number of days for which fringe benefit tax is payable by the associated entity in relation to the property bears to the total number of days in the income year in which the property is owned by or is subject to a finance lease, hire purchase agreement, or specified lease, involving the associated entity, if the property is subject to the FBT rules:
 - (b) the proportion that the expenditure incurred in relation to the property, for which a deduction is denied to the associated entity, bears to all expenditure incurred by the associated entity in relation to the property in the income year, if the property is not subject to the FBT rules.
 
-1973 version provisions , 1988 version provisions , 1990 version provisions , annual gross income , associated person , consideration , cost price , deduction , depreciable property , FBT rules , finance lease , fringe benefit , fringe benefit tax , hire purchase agreement , income , income year , public authority , relative , specified lease , substantial business asset
+annual gross income , associated person , consideration , cost price , deduction , depreciable property , FBT rules , finance lease , fringe benefit , fringe benefit tax , hire purchase agreement , income , income year , public authority , relative , specified lease , substantial business asset
 
 2004 No 35 s [GC 14C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section GB 28(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 239(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400575) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 28(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 239(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400575) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 28 list of defined terms **1973 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 28 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 28 list of defined terms **1990 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -44870,7 +45139,7 @@ arrangement , assessable income , deduction , generally accepted accounting prac
 (1) For an arrangement, a person is an **affected associate** of another person if each person is a party to the arrangement or is affected by the arrangement, and—
 
 - (a) 1 person is an LAQC and the other person is a shareholder in the LAQC; or
-- (b) the persons are associated under the parts of [subpart YB](#DLM1522997) (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions.
+- (b) the persons are associated persons.
 
 **Limited-recourse amount**
 
@@ -44886,18 +45155,24 @@ arrangement , assessable income , deduction , generally accepted accounting prac
   - (i) relieving the borrower from the obligation to repay all or some of the money, whether the relief is contingent or not:
   - (ii) requiring the borrower to make no repayment for a period of 10 or more years from the date on which the loan is made, other than repayments for the purpose of defeating the intent and application of [section GB 46](#DLM1517046):
   - (iii) providing that the repayment of the money is in substance secured solely against assets that are employed in the arrangement:
-- (d) if the lender is not an associated person of the borrower under subpart [YB](#DLM1522997), the lender provides the money on terms that are not arm’s length and the lender is either—
+- (d) if the lender is not an associated person of the borrower, the lender provides the money on terms that are not arm’s length and the lender is either—
   - (i) not a person who regularly provides money to persons on arm’s length terms under arrangements that do not meet the requirements of paragraphs (a) to (c); or
   - (ii) a person who is neither a New Zealand resident nor carrying on business in New Zealand through a fixed establishment in New Zealand:
-- (e) if the lender is an associated person of the borrower under subpart [YB](#DLM1522997), the lender obtains the money under an arrangement that meets the requirements of paragraphs (a) to (c).
+- (e) if the lender is an associated person of the borrower, the lender obtains the money under an arrangement that meets the requirements of paragraphs (a) to (c).
 
-1973 version provisions , 1988 version provisions , 1990 version provisions , affected associate , arrangement , associated person , excepted financial arrangement , financial arrangement , fixed establishment , LAQC , limited-recourse amount , limited-recourse loan , listed company , money , resident in New Zealand
+affected associate , arrangement , associated person , excepted financial arrangement , financial arrangement , fixed establishment , LAQC , limited-recourse amount , limited-recourse loan , listed company , money , resident in New Zealand
 
 2004 No 35 s [GC 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section GB 48(1)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 242(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400580) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 48(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 242(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400580) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48(3)(d): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 242(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400580) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48(3)(e): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 242(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400580) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48 list of defined terms **1973 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48 list of defined terms **1990 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -45127,7 +45402,7 @@ attributing interest , comparative value method , cost method , deemed rate of r
 
 **lease** means a tenancy of any duration, including a sublease or bailment
 
-**related company** means a company that is under the control of,—
+**related company** means a company that is associated with—
 
 - (a) in the case of a single lessor, the lessor, 1 or more relatives of the lessor, or a combination of them:
 - (b) in the case of multiple lessors, including a partnership, any of the lessors, 1 or more relatives of any of the lessors, or a combination of them
@@ -45137,6 +45412,12 @@ attributing interest , comparative value method , cost method , deemed rate of r
 Commissioner , company , income , lease , related company , relative , rent
 
 2004 No 35 s [GD 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GC 5(5) **related company**: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 245(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400584) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 ### Transfer pricing arrangements
 
@@ -47006,7 +47287,7 @@ amount , beneficiary income , distribution , pay , resident in New Zealand , set
 
 - (a) the profit does not include—
   - (i) a gain that must be taken into account for the purposes of determining an income tax liability; or
-  - (ii) a capital gain derived by the trustee through a transaction or series of transactions between the trustee and a person associated with them under the parts of [subpart YB](#DLM1522997) (Associated persons and nominees) that apply for the purposes of the whole Act (excluding the 1973, 1988, and 1990 version provisions) or the 1988 version provisions:
+  - (ii) a capital gain derived by the trustee through a transaction or series of transactions between the trustee and a person associated with them:
 - (b) the amount of the profit is determined after subtracting any capital loss that the trustee incurs in the income year in which the amount was derived.
 
 **Amounts not subject to ordering rule**
@@ -47017,13 +47298,17 @@ amount , beneficiary income , distribution , pay , resident in New Zealand , set
 
 (7) If the records of a trust that is not a complying trust do not allow an accurate determination of the elements of a distribution under [section HC 16](#DLM1517294), the distribution is a taxable distribution.
 
-1973 version provisions , 1988 version provisions , 1990 version provisions , amount , associated person , beneficiary income , complying trust , corpus , distribution , foreign trust , income tax liability , income year , non-complying trust , pay , superannuation fund , taxable distribution , trustee
+amount , associated person , beneficiary income , complying trust , corpus , distribution , foreign trust , income tax liability , income year , non-complying trust , pay , superannuation fund , taxable distribution , trustee
 
 2004 No 35 ss HH 6(2)(c), (3), OB 1 **taxable distribution**
 
 <details><summary>Amendment history</summary>
 
+- Section HC 15(5)(a)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 262(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400608) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15(5)(a)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 262(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400608) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 15 list of defined terms **1973 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 15 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 15 list of defined terms **1990 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -47376,7 +47661,7 @@ Commissioner , exempt income , foreign-sourced amount , foreign trust , income y
 - (b) the consolidation rules; and
 - (c) [section CW 59](#DLM1513314) (New Zealand companies operating in Niue); and
 - (d) [section YA 1](#DLM1520575) (Definitions), the definition of **settlement**; and
-- (e) subpart [YB](#DLM1522997) (Associated persons and nominees).
+- (e) [subpart YB](#DLM1522997) (Associated persons and nominees) as modified by [section YB 10](#DLM1523018) (Who is a settlor?).
 
 **Meaning of settlor**
 
@@ -47417,6 +47702,7 @@ amount , assessable income , Commissioner , consolidation rules , employee , emp
 
 <details><summary>Amendment history</summary>
 
+- Section HC 27(1)(e): substituted, on 1 April 2010, by [section 264(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400609) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 264(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400609) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 44(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226537) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27(3B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 44(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226537) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -47775,7 +48061,7 @@ amount , beneficiary income , excluded income , group investment fund , income y
 
 (5) In this section,—
 
-**associated person** or **person associated** does not include a person associated only under sections [YB 9](#DLM1523016) to YB 11 (which relate to relatives who are treated as being associated persons)
+**associated person** or **person associated** does not include a person associated only under [sections YB 4](#DLM1523005) and [YB 5](#DLM1523008) (which relate to relatives who are treated as associated persons)
 
 **financial assistance** may include assistance through a loan, guarantee, security, or in another way, and financial assistance is treated as having been provided to, or for the benefit of, a trust for less than market value if—
 
@@ -47789,11 +48075,18 @@ amount , beneficiary income , excluded income , group investment fund , income y
 - (c) section 53 of the Public Trust Office Act 1957 by a court order; or
 - (d) [section 7(4)](../1955/93-adoption-act-1955.md#DLM293138) of the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660)
 
-**relative** means a person referred to in paragraph (c) of the definition of **relative** in [section YA 1](#DLM1520575) (Definitions) extended to include being in a marriage, civil union, or de facto relationship with a person connected to the other through adoption, as described in paragraph (c)(iv), or guardianship.
+**relative** means a person referred to in paragraph (a) of the definition of **relative** in [section YA 1](#DLM1520575) (Definitions) extended to include being in a marriage, civil union, or de facto relationship with a person connected to the other through adoption, as described in paragraph (a)(iv), or guardianship.
 
 agent , amount , associated person , beneficiary income , financial assistance , guardian , income year , loan , minor , pay , relative , settlement , settlor
 
 2004 No 35 ss HH 3C(1)(a)–(d), (2), (3), HH 3D, HH 3F(1), (2A)–(4)
+
+<details><summary>Amendment history</summary>
+
+- Section HC 36(5) **associated person** or **person associated**: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 267(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400610) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 36(5) **relative**: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 267(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400610) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1517375"></a>
 
@@ -47938,9 +48231,15 @@ agent , amount , assessment , Commissioner , income year , pay , tax
 
 If a person who is carrying on business in New Zealand is sufficiently under the control of another person in business, whether in New Zealand or elsewhere, so that the relationship between them is effectively that of principal and agent, the Commissioner may treat the first business as the principal’s business carried on by the agent on behalf of the principal.
 
-agent , business , Commissioner , control , New Zealand
+agent , business , Commissioner , New Zealand
 
 2004 No 35 s [HK 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HD 6 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1517392"></a>
 
@@ -48239,9 +48538,15 @@ absentee , agent , business , Commissioner , company , foreign company , income 
 
 A person is treated as an agent if they receive, control, or dispose of income derived by a principal who is an absentee.
 
-absentee , agent , control , income
+absentee , agent , income
 
 2004 No 35 s [HK 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HD 19 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1517434"></a>
 
@@ -49383,758 +49688,1018 @@ amount , deduction , income year , limited partner
 
 ### Subpart HL Portfolio investment entities
 
+<details><summary>Amendment history</summary>
+
+- Subpart HL: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
 ### Introductory provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1517501"></a>
 
 #### HL 1 Intended effect on portfolio tax rate entities and investors
 
-**What this section does**
+<details><summary>Amendment history</summary>
 
-(1) This section describes the intended effects of this subpart and related provisions of the Act on a portfolio investment entity that is a portfolio tax rate entity and on an investor in a portfolio tax rate entity.
+- Section HL 1: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Intended effect on portfolio tax rate entity**
+</details>
 
-(2) The intended effects for a person (the **entity**) who is using funds supplied by investors to make investments of specified types and who satisfies the other requirements for being a portfolio tax rate entity are that the entity—
-
-- (a) has a tax liability, on proceeds of the investments that are allocated to investors who are natural persons,—
-  - (i) calculated using a portfolio investor rate for each investor; and
-  - (ii) resembling the total tax liability that the group of investors would have if the investors were to make the investments separately; and
-- (b) has no tax liability on proceeds of the investments that are allocated to other investors; and
-- (c) distributes to each investor amounts resembling the amounts that the investor would receive, after allowing for the tax paid by the entity, if making the investments separately.
-
-**Intended effect on investor in portfolio tax rate entity**
-
-(3) The intended effects for an investor in the entity are that the investor—
-
-- (a) has no tax liability on income arising from proceeds for which the entity has a tax liability based on a portfolio investor rate of more than zero, unless the investor has given to the entity a portfolio investor rate that is lower than the correct rate; and
-- (b) is liable for tax on any assessable income arising from proceeds for which the entity has a tax liability based on a portfolio investor rate of zero; and
-- (c) receives on the investment in the entity an economic return resembling the return that the investor would receive after payment of tax liabilities if personally making investments similar to those made by the entity in which the investor has an interest.
-
-assessable income , investor , portfolio investment entity , portfolio investor rate , portfolio tax rate entity , tax
-
-2004 No 35 s [HL 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1517504"></a>
 
 #### HL 2 Scheme of subpart
 
-**Eligibility to be portfolio investment entity**
-
-(1) The eligibility of an entity to be a portfolio investment entity is determined by sections [HL 3](#DLM1517507) to HL 10.
-
-**Election to be type of portfolio investment entity**
-
-(2) An entity may choose under [section HL 11](#DLM1517525) to be a portfolio investment entity and—
-
-- (a) portfolio tax rate entity if the entity is—
-  - (i) a company, superannuation fund, or group investment fund; and
-  - (ii) eligible under [section HL 3(1)](#DLM1517507) to make an election; or
-- (b) portfolio listed company if the entity is—
-  - (i) a company listed on a recognised exchange in New Zealand or an unlisted company choosing to become a portfolio listed company under [section HL 12](#DLM1517527); and
-  - (ii) eligible under [section HL 3(3)](#DLM1517507) to make an election; or
-- (c) portfolio defined benefit fund if the entity is—
-  - (i) a defined benefit fund; and
-  - (ii) eligible under [section HL 3(5)](#DLM1517507) to make an election; or
-- (d) portfolio investment-linked life fund if the entity is—
-  - (i) a separate identifiable fund, forming part of a life insurer, holding investments subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund; and
-  - (ii) eligible under [section HL 3(7)](#DLM1517507) to make an election.
-
-**Portfolio listed company choosing to be portfolio tax rate entity**
-
-(2B) An entity that chooses to become a portfolio listed company as described in subsection (2)(b) may choose to become a portfolio tax rate entity as described in subsection (2)(a).
-
-**Becoming a portfolio investment entity**
-
-(3) The time at which an entity becomes a portfolio investment entity and the effects of the change are given by sections [HL 13](#DLM1517530) and HL 14.
-
-**Ceasing to be a portfolio investment entity**
-
-(4) The time at which an entity ceases to be a portfolio investment entity and the effects of the change are given by [section HL 15](#DLM1517535).
-
-**Portfolio allocation period and portfolio calculation period**
-
-(5) An entity who is a portfolio tax rate entity has under [section HL 16](#DLM1517538)—
-
-- (a) a portfolio allocation period, which gives the length of the periods in the tax year to which the entity’s income and outgoings are allocated; and
-- (b) a portfolio calculation period, which gives the length of the periods in the tax year between each calculation by the entity of the amounts of income and outgoings allocated to each portfolio allocation period.
-
-**Treatment of entity’s income from property with no investor or with interest not vested**
-
-(6) The treatment of income from an entity’s property in which no investor has an interest, or in which the interest has not vested in an investor, is given by [section HL 17](#DLM1517541).
-
-**Portfolio entity tax liability**
-
-(7) An entity who is a portfolio tax rate entity in a portfolio allocation period must pay income tax of an amount found from the following amounts
-
-- (a) the portfolio class net income or portfolio class net loss calculated under [section HL 19](#DLM1517547)—
-  - (i) for each portfolio investor class and each portfolio allocation period:
-  - (ii) from the entity’s assessable income and deductions allocated to the class and the period:
-- (b) the portfolio class taxable income or portfolio class taxable loss calculated under [section HL 20](#DLM1517554)—
-  - (i) for each portfolio investor class and each portfolio allocation period:
-  - (ii) from the portfolio class net income or portfolio class net loss for the class and the period and, if appropriate, any portfolio entity formation loss under [section HL 30](#DLM1517611), and any portfolio class taxable loss under [section HL 31](#DLM1517624) that is portfolio class land loss under [section HL 32](#DLM1517631):
-- (c) the portfolio entity tax liability calculated under [section HL 21](#DLM1517562)—
-  - (i) for each portfolio investor class of the entity and each portfolio allocation period in the tax year:
-  - (ii) from the portfolio class taxable income for the period, the portfolio investor interest fraction and portfolio investor rate for each investor in the class for the period:
-- (d) the amount of fees paid to the entity by the investor on the day:
-- (e) the amount of rebates of fees credited to the investor by the entity on the day:
-- (f) the amount of expenditure, for the income year ending with the day, transferred under [subpart DV](#DLM1514131) (Expenditure specific to certain entities) to the entity by the investor.
-
-**Payments of tax by portfolio tax rate entity**
-
-(8) A portfolio tax rate entity is liable to pay tax equal to the amount of the entity’s portfolio entity tax liability for a tax year by the payments required by sections [HL 22](#DLM1517576) to HL 24, depending on the entity’s portfolio allocation period and portfolio calculation period.
-
-**Portfolio investor allocated income and portfolio investor allocated loss**
-
-(9) An investor in a portfolio tax rate entity in a tax year is treated as—
-
-- (a) deriving income for the tax year equal to the amount by which the investor’s total portfolio investor allocated income under [section HL 26](#DLM1517585) for the tax year exceeds the investor’s total portfolio investor allocated loss under [section HL 26](#DLM1517585) for the tax year:
-- (b) having, if the investor is a zero-rated portfolio investor, for the tax year a deduction under [section HL 27](#DLM1517597) equal to the amount by which the investor’s total portfolio investor allocated loss under [section HL 26](#DLM1517585) for the tax year exceeds the investor’s total portfolio investor allocated income under [section HL 26](#DLM1517585) for the tax year.
-
-**Tax credit for some portfolio investor allocated loss**
-
-(10) If a portfolio tax rate entity does not make an election under [section HL 23](#DLM1517578), the entity has a tax credit under [section HL 28](#DLM1517600) if it has an investor in a portfolio investor class who is not a zero-rated portfolio investor and who has total portfolio investor allocated loss for a period exceeding the investor’s total portfolio investor allocated income for the period.
-
-**Treatment of tax credits**
-
-(11) If a portfolio tax rate entity does not make an election under [section HL 23](#DLM1517578), the tax liability of the entity relating to an investor in the entity for a portfolio allocation period is reduced in the way given by [HL 29](#DLM1517602) for credits that are received by the entity and allocated to the investor for the portfolio allocation period.
-
-**Portfolio investor proxies**
-
-(12) An entity who meets the requirements of [section HL 33](#DLM1517634)—
-
-- (a) may be a portfolio investor proxy; and
-- (b) must perform the obligations imposed by the section relating to a portfolio investor interest held by the entity for an investor.
-
-amount , deduction , income , income tax , income year , investor , portfolio allocation period , portfolio calculation period , portfolio class net income , portfolio class net loss , portfolio class taxable income , portfolio investment entity , portfolio investor allocated income , portfolio investor allocated loss , portfolio investor class , portfolio investor interest , portfolio investor interest fraction , portfolio investor proxy , portfolio investor rate , portfolio tax rate entity , tax , tax credit , tax year , zero-rated portfolio investor
-
-2004 No 35 s [HL 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section HL 2(2) heading: substituted, on 1 April 2008, by [section 410(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172596) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 2(2): substituted, on 1 April 2008, by [section 410(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172596) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 2(2)(b)(i): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 278(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178583) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 2(2B) heading: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 278(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178583) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 2(2B): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 278(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178583) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 2(7)(c)(ii): amended, on 1 April 2008, by [section 410(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172596) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 2(7)(d): added, on 1 April 2008, by [section 410(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172596) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 2(7)(e): added, on 1 April 2008, by [section 410(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172596) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 2(7)(f): added, on 1 April 2008, by [section 410(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172596) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 2: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
+*\[Repealed\]*
+
 ### Eligibility requirements: portfolio investment entities and foreign investment vehicles
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1517507"></a>
 
 #### HL 3 Eligibility requirements for entities
 
-**Eligibility requirements for entity electing to be portfolio tax rate entity**
-
-(1) An entity that is choosing under [section HL 11](#DLM1517525) to be a portfolio investment entity and portfolio tax rate entity must meet the eligibility requirements described in subsections (9), (10), and (11).
-
-**Eligibility requirements for portfolio tax rate entity**
-
-(2) A portfolio tax rate entity must meet—
-
-- (a) the eligibility requirements described in subsections (9), (10), and (11); and
-- (b) the further eligibility requirements described in [sections HL 5C](#DLM1692189), [HL 6](#DLM1517513), [HL 7](#DLM1517516), [HL 9](#DLM1517520), and [HL 10](#DLM1517522).
-
-**Eligibility requirements for entity electing to be portfolio listed company**
-
-(3) An entity that is choosing under [section HL 11](#DLM1517525) to be a portfolio investment entity and portfolio listed company must meet the eligibility requirements described in subsections (9), (10), and (11).
-
-**Eligibility requirements for portfolio listed company**
-
-(4) A portfolio listed company must meet—
-
-- (a) the eligibility requirements described in subsections (9), (10), and (11); and
-- (b) the further eligibility requirements described in [sections HL 5C](#DLM1692189), [HL 6](#DLM1517513), [HL 8](#DLM1517518), [HL 9](#DLM1517520), and [HL 10](#DLM1517522).
-
-**Eligibility requirements for entity electing to be portfolio defined benefit fund**
-
-(5) An entity that is choosing under [section HL 11](#DLM1517525) to be a portfolio investment entity and portfolio defined benefit fund must meet the eligibility requirements described in subsections (9), (10), and (11).
-
-**Eligibility requirements for portfolio defined benefit fund**
-
-(6) A portfolio defined benefit fund must meet—
-
-- (a) the eligibility requirements described in subsections (9), (10), and (11); and
-- (b) the further eligibility requirements described in [sections HL 5C](#DLM1692189), [HL 6](#DLM1517513), [HL 9](#DLM1517520), and [HL 10](#DLM1517522).
-
-**Eligibility requirements for separate identifiable fund electing to be portfolio investment-linked life fund**
-
-(7) An entity that is choosing under [section HL 11](#DLM1517525) to be a portfolio investment entity and portfolio investment-linked life fund must meet the eligibility requirements described in subsections (10) and (11).
-
-**Eligibility requirements for portfolio investment-linked life fund**
-
-(8) A portfolio investment-linked life fund must meet—
-
-- (a) the eligibility requirements described in subsections (10) and (11); and
-- (b) the further eligibility requirements described in [sections HL 6](#DLM1517513), [HL 9](#DLM1517520), and [HL 10](#DLM1517522).
-
-**Business requirement**
-
-(9) The business requirement is that the entity must not carry on a business of life insurance. This requirement does not apply to a portfolio investment-linked life fund.
-
-**Residence requirement**
-
-(10) The residence requirement is that the entity must be—
-
-- (a) resident in New Zealand; and
-- (b) not treated under a double tax agreement as not being resident in New Zealand.
-
-**Entity history requirement**
-
-(11) The entity history requirement is that the entity must not, before the day on which the election to be a portfolio investment entity is to be effective, have ceased to be a portfolio investment entity under [section HL 15(1)](#DLM1517535), unless the cessation occurred more than 5 years before the day on which the election is effective.
-
-company , double tax agreement , group investment fund , life insurance , portfolio defined benefit fund , portfolio investment entity portfolio investment-linked life fund portfolio listed company , portfolio tax rate entity , resident in New Zealand , superannuation fund
-
-2004 No 35 s [HL 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section HL 3: substituted, on 1 April 2008, by [section 411](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172597) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 3(9): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 279(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400617) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 3(11): amended (with effect on 1 April 2009), on 6 October 2009, by [section 279(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400617) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 3: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517509"></a>
 
 #### HL 4 Effect of failure to meet eligibility requirements for entities
 
-**Failure to meet certain requirements**
-
-(1) An entity ceases under this section to be eligible to be a portfolio investment entity if the entity fails at any time to meet a requirement that is—
-
-- (a) referred to in [sections HL 2(2)](#DLM1517504) and [HL 3](#DLM1517507); and
-- (b) not referred to in subsection (2)(a).
-
-**Failure to meet other requirements**
-
-(2) An entity ceases under this section to be eligible to be a portfolio investment entity if—
-
-- (a) the portfolio investor class of the entity fails to meet a requirement under [section HL 6](#DLM1517513) or [HL 9](#DLM1517520) on the last day of a quarter—
-  - (i) beginning 6 months or more after the date on which the portfolio investor class is formed; and
-  - (ii) ending more than 3 months before an announcement by the entity to its investors that the portfolio investor class is winding up within 12 months of the announcement; and
-- (ab) the entity fails to meet a requirement under [section HL 10](#DLM1517522) on the last day of a quarter—
-  - (i) beginning 6 months or more after the date on which the entity becomes a portfolio investment entity; and
-  - (ii) ending more than 3 months before an announcement by the entity to its investors that the entity is winding up within 12 months of the announcement; and
-- (b) the entity’s failure—
-  - (i) is significant and would not have occurred but for an event or circumstance within the control of the entity:
-  - (ii) is repeated on the last day of the quarter following the quarter referred to in paragraph (a) and ending more than 3 months before the announcement referred to in paragraphs (a)(ii) and (ab)(ii).
-
-investor , portfolio defined benefit fund , portfolio investment entity , quarter
-
-2004 No 35 s [HL 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section HL 4(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 280(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400618) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 4(2)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 280(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400618) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 4(2)(a): amended, on 1 April 2008, by [section 412](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172600) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 4(2)(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 280(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400618) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 4(2)(b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 280(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400618) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 4: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517511"></a>
 
 #### HL 5 Foreign investment vehicles
 
-**When entity becomes foreign investment vehicle**
+<details><summary>Amendment history</summary>
 
-(1) An entity becomes a foreign investment vehicle if the entity—
+- Section HL 5: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) is not resident in New Zealand; and
-- (b) is a company, a superannuation scheme, or the trustee of a trust that would be a unit trust if there were more than 1 subscriber, purchaser, or contributor participating as beneficiaries under the trust; and
-- (c) has investors that would, if the entity were a portfolio investment entity, be a portfolio investor class meeting the investor membership requirements under [section HL 6(1)(a) to (i)](#DLM1517513); and
-- (d) has investors who, if they are resident in New Zealand, would meet the investor interest size requirements under [section HL 9](#DLM1517520) if the entity were a portfolio investment entity; and
-- (e) meets the further eligibility requirements relating to investments under [section HL 10](#DLM1517522).
+</details>
 
-**When entity ceases to be foreign investment vehicle**
-
-(2) An entity that becomes a foreign investment vehicle ceases under this section to be a foreign investment vehicle if the entity—
-
-- (a) fails to meet a requirement under subsection (1)(a) and (b):
-- (b) fails to meet a requirement under subsection (1)(c), (d), and (e)—
-  - (i) on the last day of a quarter; and
-  - (ii) on the last day of the quarter following the quarter referred to in subparagraph (i).
-
-company , foreign investment vehicle , investor , portfolio investment entity , portfolio investor class , quarter , resident in New Zealand , superannuation scheme , trustee , unit trust
-
-2004 No 35 s [HL 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1692183"></a>
 
 #### HL 5B Meaning of investor and portfolio investor class
 
-**Meaning of investor**
-
-(1) An **investor**, in relation to a portfolio investment entity or foreign investment vehicle (the **entity**), means,—
-
-- (a) if the entity is a company, a shareholder in the company:
-- (b) if the entity is not a company and paragraph (c) does not apply, a person who is entitled to a proportion of the funds available for distribution by the entity—
-  - (i) by reason of the rules of the entity or the terms of the trust under which the entity is established; and
-  - (ii) as if the entity were a company and the person were a shareholder in the company:
-- (c) if the entity is a portfolio investment-linked life fund, a person whose benefits under the relevant life insurance policy are directly linked to the value of investments held in the portfolio investment-linked life fund:
-- (d) *\[Repealed\]*
-
-**Meaning of portfolio investor class**
-
-(2) A **portfolio investor class** for a portfolio investment entity means a group of 1 or more investors in the entity with each investor having an entitlement to a distribution by the entity of proceeds from portfolio entity investments such that—
-
-- (a) the portfolio entity investments are the same for all the investors in the group; and
-- (b) each investor's interest in a portfolio entity investment represents a proportion (**the investment proportion**) of the value of the investor's entitlement; and
-- (c) the investment proportion for each investor and each portfolio entity investment differs from the average value of the investment proportion, for the investors in the group and the portfolio entity investment, by less than 2.5% of that average value except if subsection (3) applies.
-
-**Exception to requirement of subsection (2)(c)**
-
-(3) The investment proportion for an investor in a group referred to in subsection (2) and a portfolio entity investment may differ by 2.5% or more from the average value for the group and the investment if—
-
-- (a) the portfolio entity investment is an arrangement under which the entity is assured of receiving, from investments, sufficient proceeds for the entity to repay each investor in the group an amount contributed to the entity; and
-- (b) the excess in difference between the investment proportion for the investor and the average value for the group arises from differences between the portfolio investor rates of members of the group.
-
-investor , portfolio entity investment , portfolio investment entity , portfolio investor class , portfolio investor interest
-
-2004 No 35 s [HL 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section HL 5B: inserted, on 1 April 2008, by [section 413](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172601) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 5B(1)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 281(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266500) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 5B(1)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 281(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266500) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 5B(1)(c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 281(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266500) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 5B(1)(d): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 281(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266500) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 5B: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1692189"></a>
 
 #### HL 5C Income interest requirement
 
-**What this section applies to**
-
-(1) This section applies to a portfolio investment entity that is not a portfolio investment-linked life fund.
-
-**Requirement**
-
-(2) The income interest requirement is that all portfolio investor interests in the entity that give rights in relation to proceeds from a portfolio entity investment give the rights in relation to all the proceeds from the investment that are not category B income.
-
-category B income , portfolio entity investment , portfolio investment entity portfolio investment-linked life fund portfolio investor interest
-
-2004 No 35 s [HL 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section HL 5C: inserted, on 1 April 2008, by [section 413](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172601) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 5C: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517513"></a>
 
 #### HL 6 Investor membership requirement
 
-**General investor membership requirement**
-
-(1A) The investor membership requirement for an entity that is not a company listed on a recognised exchange in New Zealand and does not meet the requirements of subsection (3) is that each portfolio investor class of the entity must meet the requirements of subsection (1).
-
-**Investor membership requirement for portfolio investor class**
-
-(1) The investor membership requirement for a portfolio investor class is that the class must include—
-
-- (a) 20 persons, treating all interests held by associated persons and included by subsection (4) as being held by 1 person:
-- (b) a portfolio investment entity:
-- (c) a foreign investment vehicle:
-- (d) an entity that—
-  - (i) meets the requirements in [section HL 3](#DLM1517507) that would be relevant if the entity were choosing to be a portfolio investment entity; and
-  - (ii) has not chosen to be a portfolio investment entity:
-- (e) a life insurer:
-- (f) the New Zealand Superannuation Fund:
-- (g) the Accident Compensation Corporation:
-- (h) a Crown entity subsidiary of the Accident Compensation Corporation:
-- (i) the Earthquake Commission:
-- (ib) Auckland Regional Holdings:
-- (ic) a community trust:
-- (j) less than 20 persons, as determined under paragraph (a), if—
-  - (i) the entity has 1 or more other portfolio investor classes that satisfy paragraph (a); and
-  - (ii) no investor in the class, other than the entity’s manager or trustee, can control the investment decisions relating to that class; and
-  - (iii) investors for which the entity would not meet the investor membership requirement in the absence of this paragraph have portfolio investor interests with a total value of less than 10% of the total value of portfolio investor interests in the entity.
-- (k) *\[Repealed\]*
-
-**Investor membership requirement for listed company**
-
-(2) The investor membership requirement for an entity that is a company listed on a recognised exchange in New Zealand is that—
-
-- (a) the company must not have more than 1 portfolio investor class of investors holding portfolio investor interests in the company; and
-- (b) each investor must be a member of the portfolio investor class; and
-- (c) each portfolio investor interest in the company must be a share traded on the recognised exchange.
-
-**No investor membership requirement for public unit trusts**
-
-(3) There is no investor membership requirement for a portfolio investor class that, if treated as a unit trust, would meet the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of **public unit trust**.
-
-**No investor membership requirement for certain superannuation funds and others**
-
-(3B) There is no investor membership requirement for a portfolio investor class that is, or includes an investor that is—
-
-- (a) a superannuation fund established under the proposal for the restructuring of the National Provident Fund required by the [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563):
-- (b) the fund established by the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000):
-- (c) a superannuation fund that—
-  - (i) existed before 17 May 2006; and
-  - (ii) on or after 17 May 2006, if treated as a unit trust, would have met the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of **public unit trust**; and
-  - (iii) has no investor, other than the fund's manager or trustee, that can control the investment decisions relating to that class:
-- (d) a public unit trust.
-
-**Interests of some associated investors included with interests of investor for some purposes**
-
-(4) For the purposes of subsection (1), the portfolio investor interests of persons associated with an investor in a portfolio investor class are included with the portfolio investor interests of the investor if—
-
-- (a) the investor is not listed in subsection (1)(b) to (ib); and
-- (b) the associated person is not listed in subsection (1)(b) to (ib); and
-- (c) the investor has a portfolio investor interest fraction of 5% or more; and
-- (d) the associated person has a portfolio investor interest fraction of 5% or more.
-
-1988 version provisions , associated person , company , foreign investment vehicle , group investment fund , investor , New Zealand , portfolio entity investment , portfolio investment entity , portfolio investor class , portfolio investor interest , portfolio investor proxy , public unit trust , recognised exchange , registered superannuation scheme , share , unit trust
-
-2004 No 35 s [HL 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section HL 6(1A) heading: inserted, on 1 April 2008, by [section 414(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172610) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(1A): inserted, on 1 April 2008, by [section 414(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172610) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(1) heading: substituted, on 1 April 2008, by [section 414(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172610) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(1): amended, on 1 April 2008, by [section 414(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172610) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 282(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(1)(ib): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 282(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(1)(ic): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 282(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(1)(j)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 282(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(1)(j)(iii): amended, on 1 April 2008, by [section 414(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172610) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(1)(k): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 282(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(1)(k): added, on 1 April 2008, by [section 414(2)(c)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172610) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(3) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 282(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 282(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(3): amended, on 1 April 2008, by [section 414(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172610) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(3)(d): added, on 1 April 2008, by [section 414(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172610) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(3B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 282(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(3B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 282(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(4)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 282(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(4)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 282(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(4)(c): substituted, on 1 April 2008, by [section 414(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172610) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(4)(d): added, on 1 April 2008, by [section 414(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172610) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517516"></a>
 
 #### HL 7 Investor return adjustment requirement: portfolio tax rate entity
 
-**When this section applies**
-
-(1) This section applies to a portfolio tax rate entity.
-
-**Investor return adjustment requirement**
-
-(2) The investor return adjustment requirement is that the entity must make an adjustment referred to in subsection (3) to reflect the effect of the portfolio investor rate of an investor, as a member of a portfolio investor class on—
-
-- (a) the amount of the entity’s portfolio entity tax liability for the portfolio investor class; and
-- (b) the amount of a tax credit under [section HL 28](#DLM1517600) or HL 29 allocated to the investor as a member of the portfolio investor class.
-
-**Nature of adjustment**
-
-(3) An adjustment reflecting the effect of the investor's portfolio investor rate must be made to—
-
-- (a) the investor's portfolio investor interest in the portfolio investor class or another portfolio investor class—
-  - (i) before the end of the second month after the portfolio calculation period, if the entity has made an election under [section HL 22](#DLM1517576); or
-  - (ii) before the end of the third month after the end of the income year, if the entity has made an election under [section HL 23](#DLM1517578); or
-  - (iii) before the end of the second month after the end of the tax year, if the entity has made an election under [section HL 24](#DLM1517580):
-- (b) the amount of each distribution to the investor as a member of the portfolio investor class or another portfolio investor class:
-- (c) the amount of each payment required from the investor as a member of the portfolio investor class towards satisfying the entity's portfolio entity tax liability.
-
-**Investor may be offered choice of method**
-
-(4) A portfolio tax rate entity may offer an investor a choice of the method of adjustment.
-
-**Extending time limits**
-
-(5) On application by a portfolio tax rate entity, the Commissioner may extend a time limit imposed under subsection (3)(a) if it is reasonable in the circumstances.
-
-company , investor , portfolio calculation period , portfolio entity tax liability , portfolio investor class , portfolio investor interest , portfolio investor rate , portfolio tax rate entity , recognised exchange , tax credit , tax year , unit trust
-
-2004 No 35 s [HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section HL 7(3): substituted, on 1 April 2008, by [section 415](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172611) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 7(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 283](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178587) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 7(5): added (with effect on 1 April 2008), on 6 October 2009, by [section 283](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178587) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 7: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517518"></a>
 
 #### HL 8 Imputation credit distribution requirement: portfolio listed company
 
-**What this section applies to**
-
-(1) This section applies to a portfolio investment entity that—
-
-- (a) is an imputation credit account company; and
-- (b) is not a portfolio investment-linked life fund.
-
-**Imputation credit requirement**
-
-(2) The imputation credit distribution requirement is that when the entity makes a distribution to the members of a portfolio investor class, the distribution must be fully credited for the purposes of [section CD 43](#DLM1512674) (Available subscribed capital (ASC) amount) to the extent permitted by the imputation credits that the directors of the entity determine are available.
-
-director , imputation credit , portfolio investment entity portfolio investment-linked life fund portfolio investor class , portfolio listed company
-
-2004 No 35 s [HL 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section HL 8(1) heading: substituted, on 1 April 2008, by [section 416(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172612) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 8(1): substituted, on 1 April 2008, by [section 416(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172612) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 8 list of defined terms **portfolio investment-linked life fund**: inserted, on 1 April 2008, by [section 416(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172612) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 8: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517520"></a>
 
 #### HL 9 Investor interest size requirement
 
-**Investor interest size requirement**
-
-(1) The investor interest size requirement for a portfolio investment entity is that an investor in a portfolio investor class may not hold more than 20% of the total portfolio investor interests of investors in the class.
-
-**No investor interest size requirement for public unit trusts**
-
-(2) There is no investor membership requirement for a portfolio investor class that, if treated as a unit trust, would meet the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of **public unit trust**.
-
-**Exception for certain investors**
-
-(3) An entity with an investor holding more than 20% of the total portfolio investor interests in a class does not breach the investor interest size requirement if—
-
-- (a) the entity is not a portfolio listed company and the investor is listed in subsection (4):
-- (b) the entity is a portfolio listed company and the investor is listed in subsection (4) and holds less than 40% of the total portfolio investor interests in the class.
-
-**Investors to which exception applies**
-
-(4) An investor may hold a portfolio investor interest in a portfolio investor class that would otherwise breach the investor interest size requirement for the entity if the investor or the class is—
-
-- (a) a portfolio investment entity:
-- (b) a foreign investment vehicle:
-- (c) an entity that—
-  - (i) meets the requirements of [section HL 3](#DLM1517507) that would be relevant if the entity were choosing to become a portfolio investment entity; and
-  - (ii) has not chosen to become a portfolio investment entity:
-- (d) a life insurer:
-- (e) the New Zealand Superannuation Fund:
-- (f) a superannuation fund established under the proposal for the restructuring of the National Provident Fund required by the [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563):
-- (g) the fund established by the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000):
-- (h) a superannuation fund that—
-  - (i) existed before 17 May 2006; and
-  - (ii) on or after 17 May 2006, if treated as a unit trust, would have met the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of **public unit trust**; and
-  - (iii) has no investor, other than the fund's manager or trustee, that can control the investment decisions relating to that class:
-- (i) a public unit trust:
-- (j) the Accident Compensation Corporation:
-- (k) a Crown entity subsidiary of the Accident Compensation Corporation:
-- (l) the Earthquake Commission:
-- (m) Auckland Regional Holdings:
-- (n) a portfolio investor class of less than 20 persons, treating all interests held by associated persons and included by subsection (6) as being held by 1 person, if—
-  - (i) the entity has 1 or more other portfolio investor classes that meet the requirements of [section HL 6(1)(a)](#DLM1517513); and
-  - (ii) no investor in the class, other than the entity's manager or trustee, can control the investment decisions relating to that class; and
-  - (iii) investors for which the entity would not meet the investor membership requirement in the absence of this paragraph have portfolio investor interests with a total value of less than 10% of the total value of portfolio investor interests in the entity:
-- (o) a community trust:
-- (p) a person who meets the requirements of subsection (5).
-
-**Exception for shares in portfolio listed company held from 17 May 2006**
-
-(5) An investor who is not listed in subsection (4)(a) to (o) may on a date after 30 September 2007 hold portfolio investor interests in a portfolio listed company that are more than 20% and not more than 40% of the total interests of investors in a portfolio investor class if the investor holds portfolio interests that are more than 20% and not more than 40% of the total interests of investors on each day in the period beginning on 17 May 2006 and ending before the date.
-
-**Interests of some associated investors included with interests of investor for some purposes**
-
-(6) For the purposes of subsections (1) and (5), the portfolio investor interests of persons associated with an investor in a portfolio investor class are included with the portfolio investor interests of the investor if—
-
-- (a) the investor is not listed in subsection (4)(a) to (o); and
-- (b) the associated person is not listed in subsection (4)(a) to (o); and
-- (c) the investor has a portfolio investor interest fraction of 5% or more; and
-- (d) the associated person has a portfolio investor interest fraction of 5% or more.
-
-associated person , company , defined benefit fund , foreign investment vehicle , group investment fund , investor , life insurer , New Zealand resident , portfolio investment entity , portfolio investor class , portfolio investor interest , portfolio investor interest fraction , public unit trust , recognised exchange , superannuation fund , unit trust
-
-2004 No 35 s [HL 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section HL 9(2) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 284(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400620) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 9(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 284(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400620) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 9(2): amended, on 1 April 2008, by [section 417(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172613) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 9(2)(c): amended, on 1 April 2008, by [section 417(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172613) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 9(2)(d): added, on 1 April 2008, by [section 417(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172613) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 9(4): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 284(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400620) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 9(4)(i): amended, on 1 April 2008, by [section 417(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172613) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 9(4)(j): added, on 1 April 2008, by [section 417(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172613) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 9(4)(o): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 284(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400620) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 9(4)(p): added (with effect on 1 April 2009), on 6 October 2009, by [section 284(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400620) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 9(5): amended (with effect on 1 April 2009), on 6 October 2009, by [section 284(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400620) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 9(5): amended (with effect on 1 April 2008), on 6 October 2009, by [section 284(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400620) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 9(6)(a): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 284(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400620) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 9(6)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 284(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400620) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 9(6)(b): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 284(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400620) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 9(6)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 284(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400620) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 9(6)(c): substituted, on 1 April 2008, by [section 417(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172613) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 9(6)(d): added, on 1 April 2008, by [section 417(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172613) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 9: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517522"></a>
 
 #### HL 10 Further eligibility requirements relating to investments
 
-**Investment type requirement**
-
-(1) The investment type requirement is that 90% or more by value of the entity's assets must be—
-
-- (a) an interest in land:
-- (b) a financial arrangement:
-- (c) an excepted financial arrangement:
-- (d) a right or option concerning property referred to in paragraphs (a) to (c).
-
-**Income type requirement**
-
-(2) The income type requirement is that the income derived by the entity must, to the extent of 90% or more,—
-
-- (a) be derived from property referred to in subsection (1); and
-- (b) consist of the following:
-  - (i) dividends:
-  - (ib) replacement payments:
-  - (ii) income treated under subpart [EW](#DLM1515229) (Financial arrangements rules) as being derived by the entity:
-  - (iii) an amount of income from a lease of land, but this subparagraph does not apply if the lessee under the lease is associated with the entity deriving the amount:
-  - (iv) proceeds from the disposal of property referred to in subsection (1)(a) to (d):
-  - (v) foreign investment fund (FIF) income:
-  - (vi) portfolio investor allocated income:
-  - (vii) distributions from superannuation funds.
-
-**Entity shareholding investment requirement**
-
-(3) The entity shareholding investment requirement is that, for an investment of the entity consisting of shares in a company that is not listed in subsection (4),—
-
-- (a) the investment must—
-  - (i) carry voting interests in the company equal to or less than 20%, if the company is not a unit trust; or
-  - (ii) have a market value equal to or less than 20% of the total market value of all shares in the company, if the company is a unit trust:
-- (b) the amount that is 10% of the total market value of all the entity’s investments must be greater than the total market value of all the entity’s investments in—
-  - (i) shares in a company that is not a unit trust that carry voting interests of more than 20% in the company:
-  - (ii) shares in a company that is a unit trust that have a market value of more than 20% of the total market value of all shares in the company.
-
-**Investments not affected by shareholding investment requirement**
-
-(4) The requirements of subsection (3)(a) and (b) do not apply to an investment consisting of shares in—
-
-- (a) a portfolio investment entity:
-- (b) a foreign investment vehicle:
-- (c) an entity that—
-  - (i) meets the requirements in [section HL 3](#DLM1517507) that would be relevant if the entity were choosing to be a portfolio investment entity; and
-  - (ii) has not chosen to be a portfolio investment entity:
-- (d) a portfolio land company.
-
-**Class shareholding investment requirement**
-
-(5) The class shareholding investment requirement is that, for each portfolio investor class and each investment referred to in subsection (3),—
-
-- (a) the portfolio class fraction of the investment must—
-  - (i) correspond to voting interests in the company equal to or less than 20%, if the company is not a unit trust; or
-  - (ii) have a market value equal to or less than 20% of the total market value of all shares in the company, if the company is a unit trust:
-- (b) the amount that is 10% of the total market value of all the class’s interests in the entity’s investments must be greater than the total market value of all the class’s interests in the entity’s investments in—
-  - (i) shares in a company that is not a unit trust that carry voting interests of more than 20% in the company:
-  - (ii) shares in a company that is a unit trust that have a market value of more than 20% of the total market value of all shares in the company.
-
-amount , company , dividend , excepted financial arrangement , FIF income , financial arrangement , foreign investment vehicle , futures contract , income , interest , investor , portfolio class fraction , portfolio class investment value , portfolio entity investment , portfolio investment entity , portfolio investor allocated income , portfolio investor class , portfolio land company , share , superannuation fund , voting interest
-
-2004 No 35 s [HL 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section HL 10(1): amended, on 1 April 2008, by [section 418(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172614) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 10(2)(b)(ib): inserted, on 1 April 2008, by [section 418(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172614) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 10(2)(b)(iii): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 285](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400621) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 10(2)(b)(iii): substituted, on 1 April 2008, by [section 418(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172614) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 10(2)(b)(iv): amended, on 1 April 2008, by [section 418(2)(c)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172614) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 10(4): amended, on 1 April 2008, by [section 418(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172614) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 10: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
+*\[Repealed\]*
+
 ### Becoming and ceasing to be portfolio investment entity
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1517525"></a>
 
 #### HL 11 Election to become portfolio investment entity and cancellation of election
 
-**Notice of election**
-
-(1) An entity that meets the eligibility requirements in [section HL 3](#DLM1517507) for an entity may choose to be a portfolio investment entity by giving a notice in the prescribed form to the Commissioner at any time after 1 April 2007.
-
-**When election effective**
-
-(2) An election received by the Commissioner is effective on the latest of the following:
-
-- (a) 1 October 2007:
-- (b) the date of formation of the entity:
-- (c) the date nominated in the notice:
-- (d) the date 30 days before the day of receipt.
-
-**Exception to when election effective: certain elections relating to portfolio investment-linked life funds**
-
-(2B) Despite subsection (2), an election received by the Commissioner is effective on 1 October 2007 if—
-
-- (a) the election is in relation to an electing entity choosing to be a portfolio investment-linked life fund; and
-- (b) the date of receipt is before 1 April 2008; and
-- (c) 1 October 2007 is nominated in the notice.
-
-**Notice of cancellation**
-
-(3) An entity may choose at any time to cease being a portfolio investment entity by giving a notice in the prescribed form to the Commissioner.
-
-**When cancellation effective**
-
-(4) An election to cease being a portfolio investment entity received by the Commissioner takes effect from the later of the following:
-
-- (a) the date on which the entity became a portfolio investment entity:
-- (b) the date nominated in the notice:
-- (c) the date of receipt.
-
-Commissioner , company , notice , portfolio investment entity portfolio investment-linked life fund quarter , recognised exchange , tax year
-
-2004 No 35 s [HL 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section HL 11(2B) heading: inserted, on 1 April 2008, by [section 419(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172615) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 11(2B): inserted, on 1 April 2008, by [section 419(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172615) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 11 list of defined terms **portfolio investment-linked life fund**: inserted, on 1 April 2008, by [section 419(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172615) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 11: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517527"></a>
 
 #### HL 12 Unlisted company choosing to become portfolio listed company
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) A company that is not listed on a recognised exchange in New Zealand may choose under [section HL 11](#DLM1517525) to become a portfolio investment entity that is a portfolio listed company if it—
+- Section HL 12: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) has at least 100 shareholders; and
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1517530"></a>
+
+#### HL 13 Becoming portfolio investment entity
+
+<details><summary>Amendment history</summary>
+
+- Section HL 13: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1517532"></a>
+
+#### HL 14 Tax consequences from transition
+
+<details><summary>Amendment history</summary>
+
+- Section HL 14: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1517535"></a>
+
+#### HL 15 Ceasing to be portfolio investment entity
+
+<details><summary>Amendment history</summary>
+
+- Section HL 15: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+### Periods relevant to calculation of portfolio entity tax liability
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1517538"></a>
+
+#### HL 16 Portfolio allocation period and portfolio calculation period
+
+<details><summary>Amendment history</summary>
+
+- Section HL 16: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+### Allocation of income in some cases
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1517541"></a>
+
+#### HL 17 Treatment of income from interest when entitlement conditional or lacking
+
+<details><summary>Amendment history</summary>
+
+- Section HL 17: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1517544"></a>
+
+#### HL 18 Certain new investors treated as part of existing portfolio investor class
+
+<details><summary>Amendment history</summary>
+
+- Section HL 18: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+### Calculating portfolio entity tax liability
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1517547"></a>
+
+#### HL 19 Portfolio class net income and portfolio class net loss for portfolio allocation period
+
+<details><summary>Amendment history</summary>
+
+- Section HL 19: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1517554"></a>
+
+#### HL 20 Portfolio class taxable income and portfolio class taxable loss for portfolio allocation period
+
+<details><summary>Amendment history</summary>
+
+- Section HL 20: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1517562"></a>
+
+#### HL 21 Portfolio entity tax liability and tax credits of portfolio tax rate entity for period
+
+<details><summary>Amendment history</summary>
+
+- Section HL 21: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+### Payment by portfolio tax rate entity of tax for tax year
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1517576"></a>
+
+#### HL 22 Payments of tax by portfolio tax rate entity making no election
+
+<details><summary>Amendment history</summary>
+
+- Section HL 22: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1517578"></a>
+
+#### HL 23 Payments of tax by portfolio tax rate entity choosing to pay provisional tax
+
+<details><summary>Amendment history</summary>
+
+- Section HL 23: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1517580"></a>
+
+#### HL 24 Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves
+
+<details><summary>Amendment history</summary>
+
+- Section HL 24: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1517582"></a>
+
+#### HL 25 Optional payments of tax by portfolio tax rate entities
+
+<details><summary>Amendment history</summary>
+
+- Section HL 25: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+### Results for investors
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1517585"></a>
+
+#### HL 26 Portfolio investor allocated income and portfolio investor allocated loss
+
+<details><summary>Amendment history</summary>
+
+- Section HL 26: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1517597"></a>
+
+#### HL 27 Treatment of portfolio investor allocated loss for zero-rated portfolio investors and investors with portfolio investor exit period
+
+<details><summary>Amendment history</summary>
+
+- Section HL 27: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+### Tax credits for entity
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1517600"></a>
+
+#### HL 28 Treatment of portfolio investor allocated loss for other investors
+
+<details><summary>Amendment history</summary>
+
+- Section HL 28: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1517602"></a>
+
+#### HL 29 Credits received by portfolio tax rate entity or portfolio investor proxy
+
+<details><summary>Amendment history</summary>
+
+- Section HL 29: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+### Treatment of losses for entity
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1517611"></a>
+
+#### HL 30 Portfolio entity formation loss
+
+<details><summary>Amendment history</summary>
+
+- Section HL 30: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1517624"></a>
+
+#### HL 31 Portfolio class taxable income and portfolio class taxable loss for tax year
+
+<details><summary>Amendment history</summary>
+
+- Section HL 31: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1517631"></a>
+
+#### HL 32 Treatment of portfolio class taxable loss and portfolio class land loss for tax year
+
+<details><summary>Amendment history</summary>
+
+- Section HL 32: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+### Portfolio investor proxies
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1517634"></a>
+
+#### HL 33 Portfolio investor proxies
+
+<details><summary>Amendment history</summary>
+
+- Section HL 33: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM2918505"></a>
+
+### Subpart HM Portfolio investment entities
+
+<details><summary>Amendment history</summary>
+
+- Subpart HM: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### **Introductory provisions**
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888701"></a>
+
+#### HM 1 Outline of subpart and relationship with other Parts
+
+**Subpart HM**
+
+(1) This subpart sets out—
+
+- (a) the entry and exit rules for portfolio investment entities, *see* [sections HM 7 to HM 30](#DLM2888718):
+- (b) who an investor is, and what an investor class is, *see* [sections HM 4](#DLM2888709) and [HM 5](#DLM2888712):
+- (c) what a multi-rate PIE must do in relation to its investors and its investments, *see* [sections HM 31 to HM 63](#DLM2888774):
+- (d) the treatment of losses by PIEs, *see* [sections HM 64 to HM 70](#DLM2888855):
+- (e) how an entity makes an election to become a PIE, and the consequences of making the election, *see* [sections HM 71 to HM 76](#DLM2888874).
+
+**Relationship with Parts C and D**
+
+(2) The following sections apply to portfolio investment entities:
+
+- (a) [section CB 26](#DLM1512473) (Disposal of certain shares by portfolio investment entities):
+- (b) [section CP 1](#DLM1512872) (Attributed income of investors in multi-rate PIEs):
+- (c) [section CX 55](#DLM1513475) (Proceeds from disposal of investment shares):
+- (d) [section CX 56](#DLM1513477) (Attributed income of certain investors in multi-rate PIEs):
+- (e) [section CX 56B](#DLM2891825) (Distributions to investors in multi-rate PIEs):
+- (f) [section CX 56C](#DLM2891827) (Distributions to investors by listed PIEs):
+- (g) [section CX 57](#DLM1513479) (Credits for investment fees):
+- (h) [section DB 53](#DLM1513736) (Attributed PIE losses of certain investors):
+- (i) [section DB 54](#DLM1513738) (Treatment of credits for investment fees):
+- (j) [sections DV 2](#DLM1514135), [DV 4](#DLM1514144), and [DV 5](#DLM1514147) (which relate to transfers of expenditure to a master superannuation fund that is a PIE).
+
+**Relationship with subpart LS**
+
+(3) [Subpart LS](#DLM1518351) (Tax credits for multi-rate PIEs and investors) contains the rules relating to the amount and use of a tax credit arising under this subpart.
+
+amount , investor , investor class , multi-rate PIE , PIE , portfolio investment entity , tax credit
+
+2007 No 97 [ss HL 1](#DLM1517501), [HL 2](#DLM1517504)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 1: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888703"></a>
+
+#### HM 2 What is a portfolio investment entity?
+
+**Meaning**
+
+(1) A portfolio investment entity (a **PIE**) is a company or fund that—
+
+- (a) makes investments on behalf of 1 or more investors in the entity or in an investor class of the entity; and
+- (b) meets and maintains the requirements for PIE status; and
+- (c) chooses to become a PIE by notifying the Commissioner.
+
+**PIE types**
+
+(2) An entity that chooses to become a PIE must be 1 of the following types of entity:
+
+- (a) a multi-rate PIE:
+- (b) a listed PIE:
+- (c) a benefit fund PIE:
+- (d) a life fund PIE.
+
+**Listed PIEs becoming multi-rate PIEs**
+
+(3) Despite subsection (2), an entity that chooses to become a listed PIE may choose to become a multi-rate PIE if it meets the requirements of the entry rules set out in [sections HM 7 to HM 30](#DLM2888718).
+
+benefit fund PIE , Commissioner , company , investor , investor class , life fund PIE , listed PIE , multi-rate PIE , notify , PIE , portfolio investment entity
+
+2007 No 97 s YA 1 “portfolio investment entity”
+
+<details><summary>Amendment history</summary>
+
+- Section HM 2: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888706"></a>
+
+#### HM 3 Foreign PIE equivalents
+
+A **foreign PIE equivalent** means an entity that—
+
+- (a) is not resident in New Zealand; and
+- (b) is—
+  - (i) a company:
+  - (ii) a superannuation scheme:
+  - (iii) the trustee of a trust that would be a unit trust if it had more than 1 subscriber, purchaser, or contributor participating as beneficiaries under the trust; and
+- (c) meets the requirements relating to investment types, income sources, and maximum shareholding in investments in [sections HM 11 to HM 13](#DLM2888727); and
+- (d) has investors that would qualify as an investor class under [section HM 14](#DLM2888733) taking into account the limitations under [sections HM 21(1)](#DLM2888748) and [HM 22](#DLM2888750); and
+- (e) meets the requirements relating to investors' interests in [section HM 15](#DLM2888735) applying the exceptions set out in [sections HM 21(2) to (4)](#DLM2888748) and [HM 22](#DLM2888750).
+
+company , investor , investor class , investor interest , resident in New Zealand , superannuation scheme , trustee , unit trust
+
+2007 No 97 [s HL 5(1)](#DLM1517511)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 3: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888709"></a>
+
+#### HM 4 Who is an investor?
+
+An **investor** in a PIE or foreign PIE equivalent means—
+
+- (a) for an entity that is a company, a shareholder in a company:
+- (b) for a life fund PIE, a person whose benefits under the relevant life insurance policy are directly linked to the value of investments held in the PIE:
+- (c) for an entity that is not a company or a life fund PIE, a person who is entitled to a proportion of the funds available for distribution by the entity—
+  - (i) under the rules of the entity or terms of the trust under which the entity is established; and
+  - (ii) as if the entity were a company and the person were a shareholder in the company.
+
+company , foreign PIE equivalent , investor , life fund PIE , life insurance policy , PIE , share , shareholder
+
+2007 No 97 [s HL 5B(1)](#DLM1692183)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 4: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888712"></a>
+
+#### HM 5 What is an investor class?
+
+**Meaning of investor class**
+
+(1) An **investor class** of an entity means a group of 1 or more investors in the entity that meet the requirements of subsections (2) to (4).
+
+**Entitlement to distributions**
+
+(2) Each investor in the group must have an entitlement to a distribution by the entity of proceeds from the entity's investments that means the requirements of subsections (3) and (4) are met.
+
+**Same investments**
+
+(3) The investments must be the same for all investors in the group.
+
+**Similar proportionate entitlement**
+
+(4) Each investor’s interest in the investment as a proportion of the value of their entitlement must not differ from the average value for the group and the investment by 2.5% or more unless—
+
+- (a) the investment is an arrangement under which the PIE is assured of receiving sufficient proceeds from the investments to repay each investor in the group an amount contributed to it:
+- (b) the excess in any difference between the proportion for the investor and the average value for the group arises from differences between the notified tax rates of those investors in the group.
+
+arrangement , investor , investor class , investor interest notified tax rate pay
+
+2007 No 97 [s HL 5B(2), (3)](#DLM1692183)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 5: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888715"></a>
+
+#### HM 6 Intended effects for multi-rate PIEs and investors
+
+**Intended effects for entity**
+
+(1) The intended effects for an entity that is using funds supplied by investors to make investments of certain types and that meets the requirements for multi-rate PIE status are that—
+
+- (a) in relation to proceeds of the investments that are attributed to investors who are natural persons or certain trustees or other persons, the PIE has a tax liability—
+  - (i) calculated using a tax rate for each investor; and
+  - (ii) resembling the total tax liability the group of investors would have if the investors were to make the investments separately:
+- (b) the PIE has no tax liability on proceeds of the investments that are attributed to other investors:
+- (c) the PIE allocates to each investor amounts resembling the amounts that the investor would receive, after allowing for the tax paid by the PIE if making the investment separately.
+
+**Intended effects for investors**
+
+(2) The intended effects for an investor in the multi-rate PIE are that—
+
+- (a) the investor has no tax liability on income arising from proceeds for which the PIE has a tax liability, unless the investor has given the PIE a rate that is lower than the correct rate:
+- (b) the investor is liable for tax on any assessable income arising from proceeds for which the PIE has a tax liability:
+- (c) the investor receives on the investment in the PIE an economic return that the investor would receive after payment of tax liabilities if personally making investments similar to those made by the PIE in which they have an investor interest.
+
+amount , assessable income , investor , investor interest , multi-rate PIE , pay , PIE , tax , trustee
+
+2007 No 97 [s HL 1(2)(a)](#DLM1517501)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 6: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### **Entry rules**
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888718"></a>
+
+#### HM 7 Requirements
+
+For an entity to be a PIE, it must—
+
+- (a) meet the requirements of the entry rules in [sections HM 8 to HM 10](#DLM2888721), [HM 17](#DLM2888739), [HM 18](#DLM2888741), and [HM 20](#DLM2888745), as applicable; and
+- (b) be 1 of the types of entity referred to in [section HM 2(2)](#DLM2888703); and
+- (c) choose under [section HM 71](#DLM2888874) to become a PIE; and
+- (d) maintain the requirements of the rules in [sections HM 8 to HM 20](#DLM2888721), as applicable; and
+- (e) not lose PIE status under the exit rules in [sections HM 24 to HM 30](#DLM2888756).
+
+PIE
+
+2007 No 97 [ss HL 2(2)](#DLM1517504), [HL 15(1), (2)](#DLM1517535)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 7: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Requirements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888721"></a>
+
+#### HM 8 Residence in New Zealand
+
+The entity must be—
+
+- (a) resident in New Zealand; and
+- (b) not treated under a double tax agreement as not resident in New Zealand.
+
+double tax agreement , resident in New Zealand
+
+2007 No 97 [s HL 3(10)](#DLM1517507)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 8: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888723"></a>
+
+#### HM 9 Collective schemes
+
+The entity must be—
+
+- (a) a company:
+- (b) a superannuation scheme:
+- (c) the trustee of a trust that would be a unit trust if there were more than 1 subscriber, purchaser, or contributor participating as beneficiaries under the trust:
+- (d) a separate identifiable fund forming part of a life insurer that holds investments subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund.
+
+company , life insurance policy , life insurer , superannuation scheme , trustee , unit trust
+
+<details><summary>Amendment history</summary>
+
+- Section HM 9: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888725"></a>
+
+#### HM 10 Exclusion: life insurance business
+
+The entity must not carry on a business of life insurance unless it is a life fund PIE.
+
+life fund PIE , life insurance
+
+2007 No 97 [s HL 3(9)](#DLM1517507)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 10: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888727"></a>
+
+#### HM 11 Investment types
+
+The entity’s investments, to the extent of 90% or more by value of its assets, must be—
+
+- (a) an interest in land:
+- (b) a financial arrangement:
+- (c) an excepted financial arrangement:
+- (d) a right or option in relation to property listed in paragraphs (a) to (c).
+
+excepted financial arrangement , financial arrangement , land
+
+2007 No 97 [s HL 10(1)](#DLM1517522)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 11: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888729"></a>
+
+#### HM 12 Income sources
+
+Income derived by the entity, to the extent of 90% or more, must—
+
+- (a) be derived from property referred to in [section HM 11](#DLM2888727); and
+- (b) consist of the following:
+  - (i) a dividend:
+  - (ii) a replacement payment:
+  - (iii) an amount of income treated under [subpart EW](#DLM1515229) (Financial arrangements rules) as derived by the entity:
+  - (iv) an amount of income derived from a lease of land, but this subparagraph does not apply if the lessee under the lease is associated with the entity receiving the amount:
+  - (v) an amount derived from the disposal of property referred to in [section HM 11](#DLM2888727):
+  - (vi) FIF income:
+  - (vii) attributed PIE income:
+  - (viii) a distribution from a superannuation fund.
+
+amount , associated person , attributed PIE income , dividend , FIF income , income , land , lessee , replacement payment , superannuation fund
+
+2007 No 97 [s HL 10(2)](#DLM1517522)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 12: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888731"></a>
+
+#### HM 13 Maximum shareholdings in investments
+
+**When this section applies**
+
+(1) This section applies when an entity has an investment consisting of shares in a company other than shares in—
+
+- (a) a PIE, or an entity that qualifies for PIE status:
+- (b) a foreign PIE equivalent:
+- (c) a land investment company.
+
+**Voting interests: companies other than unit trusts**
+
+(2) The investment must carry voting interests in the company of no more than 20%. This subsection does not apply to a unit trust. Subsection (5) overrides this subsection.
+
+**Investments in unit trusts**
+
+(3) For an investment in a unit trust, the investment must have a market value no more than 20% of the market value of all interests in the unit trust. Subsection (5) overrides this subsection.
+
+**Class requirements**
+
+(4) For each investment and each investor class of the entity, the percentage thresholds set out in subsections (2) and (3) apply to the investment by the class in the same way as they apply to the investment by the entity. Subsection (5) overrides this subsection.
+
+**Exception for limited non-complying investments**
+
+(5) Despite subsections (2) to (4), the 20% cap in those subsections can be exceeded if the total market value of all investments where the cap is exceeded is not more than 10% of the market value of the total investments of the entity or investor class.
+
+company , foreign PIE equivalent , investor class , land investment company , market value , PIE , share , unit trust , voting interest
+
+2007 No 97 [s HL 10(3)–(5)](#DLM1517522)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 13: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888733"></a>
+
+#### HM 14 Minimum number of investors
+
+**Requirement for entities other than listed companies**
+
+(1) If the entity is not a company listed on a recognised exchange in New Zealand, each investor class must include 20 or more persons.
+
+**Requirements for listed companies**
+
+(2) If the entity is a company listed on a recognised exchange in New Zealand, it must have only 1 investor class of which each investor is a member. Each investor interest must be a share traded on the exchange. This subsection applies equally to an unlisted PIE that meets the requirements of [section HM 18](#DLM2888741).
+
+**Exceptions**
+
+(3) [Sections HM 21(1)](#DLM2888748) and [HM 22](#DLM2888750) override subsection (1).
+
+company , investor , investor class , investor interest , listed company , listed PIE , New Zealand , recognised exchange , share
+
+2007 No 97 [s HL 6(1A), (1), (2), (4)](#DLM1517513)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 14: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 14(3): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 46(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516245) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+<a id="DLM2888735"></a>
+
+#### HM 15 Maximum investors’ interests
+
+**Requirement for investors' interests**
+
+(1) An investor in an investor class must not hold more than 20% of the total interests of investors in the class.
+
+**Exceptions**
+
+(2) [Sections HM 21(2) to (4)](#DLM2888748) and [HM 22](#DLM2888750) override this section.
+
+investor , investor class
+
+2007 No 97 [s HL 9(1), (6)](#DLM1517520)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 15: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 15(2): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 47(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516246) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+<a id="DLM2888737"></a>
+
+#### HM 16 Associates combined
+
+For the purposes of [sections HM 14](#DLM2888733) and [HM 15](#DLM2888735), if a person is associated with an investor, the person and the investor are treated as 1 person, but only if both the person and the investor hold an investor interest of 5% or more. [Section HM 21(5)](#DLM2888748) overrides this section.
+
+associated person , investor , investor interest
+
+2007 No 97 [s HL 9(6)](#DLM1517520)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 16: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888739"></a>
+
+#### HM 17 Same rights to all investment proceeds
+
+**What this section does**
+
+(1) This section is an additional entry rule for a PIE that is not a life fund PIE.
+
+**Same rights in relation to proceeds of investments**
+
+(2) All investor interests in the entity that give rights in relation to proceeds from a portfolio investment must give the same rights in relation to all types of proceeds from the investment.
+
+**Category B income excluded**
+
+(3) This section does not apply if the proceeds are category B income.
+
+category B income , investor interest , life fund PIE , PIE , portfolio investment
+
+2007 No 97 [s HL 5C](#DLM1692189)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 17: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888741"></a>
+
+#### HM 18 Requirements for listed PIEs: unlisted companies
+
+**Choosing to become listed PIE**
+
+(1) A company that is not listed on a recognised exchange in New Zealand may choose under [section HM 71](#DLM2888874) to become a listed PIE if it—
+
+- (a) has 100 shareholders or more; and
 - (b) has resolved to become a company listed on a recognised exchange in New Zealand if it were to obtain the required consents; and
 - (c) has applied to the Securities Commission for an exemption to disclose in a prospectus its intention to become a listed company; and
 - (d) satisfies the Commissioner that the company would apply to become a listed company if it were to obtain the required consents.
 
-**Election effective for 2 years**
+**Two-year period**
 
-(2) A company that makes an election under subsection (1) stops being a portfolio listed company from the last day of the period of 2 years from the date on which the election takes effect, if the company is not listed on a recognised exchange in New Zealand on that day.
+(2) If the company is not listed within 2 years of the election, it loses PIE status from the last day of that period.
 
-**Extension in certain cases**
+**Extension of period for listing**
 
-(3) Despite subsection (2), a company that makes an election under subsection (1) does not stop being a portfolio listed company from the last day of the period of 2 years from the date on which the election takes effect if—
+(3) Despite subsection (2), a company does not lose PIE status at the end of the 2-year period if—
 
 - (a) the company has met the requirements of subsection (1)(b) and (c) before 2 July 2009; and
 - (b) a period of 4 years from the date on which the election takes effect has not expired.
@@ -50143,995 +50708,1798 @@ Commissioner , company , notice , portfolio investment entity portfolio investme
 
 (4) Despite subsections (2) and (3), the Commissioner may grant a further extension of time if it is reasonable in the circumstances.
 
-Commissioner , company , portfolio investment entity , portfolio listed company , public unit trust , recognised exchange , shareholder , unit trust
+Commissioner , company , listed company , listed PIE , New Zealand , PIE , recognised exchange , shareholder
 
-2004 No 35 s [HL 11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section HL 12(1)(a): substituted, on 1 April 2008, by [section 420(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172616) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 12(1)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 286](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400622) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 12(3) heading: added (with effect on 1 April 2008), on 7 December 2009, by [section 45(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516244) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HL 12(3): added (with effect on 1 April 2008), on 7 December 2009, by [section 45(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516244) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HL 12(4) heading: added (with effect on 1 April 2008), on 7 December 2009, by [section 45(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516244) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HL 12(4): added (with effect on 1 April 2008), on 7 December 2009, by [section 45(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516244) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HL 12 list of defined terms **Commissioner**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HL 12 list of defined terms **shareholder**: inserted, on 1 April 2008, by [section 420(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172616) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-
-</details>
-
-<a id="DLM1517530"></a>
-
-#### HL 13 Becoming portfolio investment entity
-
-**Requirement for effective election**
-
-(1) An entity that makes an election under [section HL 11](#DLM1517525) becomes a portfolio investment entity unless, in the period ending 12 months after the date on which the election would be effective,—
-
-- (a) the entity cancels the election:
-- (b) the entity, if treated as becoming a portfolio investment entity when the election would be effective, would cease under [section HL 4](#DLM1517509) to be eligible through a failure to meet 1 or more of the requirements in [section HL 6](#DLM1517513), [HL 9](#DLM1517520), or [HL 10](#DLM1517522) in each quarter of the 12-month period.
-
-**Income year for entity**
-
-(2) If an entity with a non-standard income year chooses to become a portfolio tax rate entity making payments of tax under [section HL 22](#DLM1517576) or HL 24, [section 39](../1994/166-tax-administration-act-1994.md#DLM351177) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) applies as if—
-
-- (a) the day before the day on which the election is effective were the original balance date of the entity; and
-- (b) the next 31 March after the day on which the election is effective were a new balance date approved by the Commissioner for the entity.
-
-**Entity treated as disposing of, and reacquiring, property**
-
-(3) If an entity becomes a portfolio investment entity, the entity is treated for the purposes of this Act as, on the day before the day on which the election is effective,—
-
-- (a) transferring to another person all shares held by the entity, or for which the entity is a share lender in a returning share transfer, that—
-  - (i) satisfy [section CX 55(1)(a) and (b)](#DLM1513475) (Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund); and
-  - (ii) are shares in a company that is not a portfolio investment entity and does not become a portfolio investment entity within the period of 6 months beginning from the day on which the entity becomes a portfolio investment entity; and
-- (b) receiving for the shares referred to in paragraph (a) an amount of consideration equal to the market value of the shares at that time; and
-- (c) acquiring the shares referred to in paragraph (a) from the other person for an amount of consideration equal to the amount referred to in paragraph (b).
-
-**Refund of FDP made before election**
-
-(3B) If an FDPA company becomes a portfolio investment entity on a day in a tax year other than the end of the tax year, the balance of the company's FDP account at the end of the tax year for the purposes of [section RM 21(2)(c)](#DLM1520458) (Refunds when loss balances used to reduce net income) is equal to the balance of the FDP account immediately before the company becomes a portfolio investment entity.
-
-**New Zealand Superannuation Fund**
-
-(4) The New Zealand Superannuation Fund is treated for the purposes of subsection (3) as if it made an election that would be effective on 1 October 2007.
-
-amount , Commissioner , company , group investment fund , life insurer , non-standard income year , portfolio investment entity , portfolio tax rate entity , share , superannuation fund , tax year
-
-2004 No 35 s [HL 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2007 No 97 [s HL 12](#DLM1517527)
 
 <details><summary>Amendment history</summary>
 
-- Section HL 13(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 287](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400623) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 13(3)(a): amended, on 1 April 2008, by [section 421(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172617) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 13(3B) heading: inserted, on 1 April 2008, by [section 421(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172617) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 13(3B): inserted, on 1 April 2008, by [section 421(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172617) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HM 18: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 18(3) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 48(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516247) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 18(3): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 48(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516247) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 18(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 48(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516247) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 18(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 48(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516247) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
-<a id="DLM1517532"></a>
+<a id="DLM2888743"></a>
 
-#### HL 14 Tax consequences from transition
+#### HM 19 Requirements for listed PIEs: fully crediting distributions
 
-**When subsection (1B) applies**
+**What this section does**
 
-(1) Subsection (1B) applies when an entity chooses to become a portfolio investment entity in an income year and has an increased liability for provisional tax for the income year because of the election.
+(1) This section is an additional rule for an entity that is a listed PIE other than a life fund PIE.
 
-**No penalty or interest arising from transition**
+**Fully crediting distributions**
 
-(1B) The entity is not liable to pay any penalty or interest for which the entity would otherwise be liable for an inaccuracy, arising from the increased liability for provisional tax, in—
+(2) When a listed PIE distributes an amount to an investor in an investor class, the distribution must be fully credited as described in [section CD 43(26)](#DLM1512674) (Available subscribed capital (ASC) amount) to the extent permitted by the imputation credits or FDP credits that the directors of the company determine are available.
 
-- (a) an estimate of provisional tax made before the entity chooses to become a portfolio investment entity:
-- (b) a payment of provisional tax due before the end of the 2-month period beginning after the entity becomes a portfolio investment entity.
+**Relationship with section CX 56C**
 
-**Payment of tax liability arising from transition**
+(3) For the treatment of imputation credits when a shareholder chooses to include the distribution as income in their return of income, *see* [section CX 56C(2)](#DLM2891827) (Distributions to investors by listed PIEs).
 
-(2) An entity that becomes a portfolio investment entity in a tax year and is liable to pay an amount of income tax (the **tax amount**) because of the disposal and acquisition referred to in [section HL 13(3)](#DLM1517530) may satisfy the liability by making payments to the Commissioner of at least—
+amount , company , director , FDP credit , imputation credit , income , investor , investor class , life fund PIE , listed PIE , return of income , shareholder
 
-- (a) one third of the tax amount, in the tax year in which the entity becomes a portfolio investment entity; and
-- (b) one half of the balance of the tax amount remaining owing after the payments made under paragraph (a), in the tax year following the tax year in which the entity becomes a portfolio investment entity; and
-- (c) the balance of the tax amount remaining owing after the payments made under paragraphs (a) and (b), in the second tax year following the tax year in which the entity becomes a portfolio investment entity.
-
-income tax , income year , interest , pay , portfolio investment entity , provisional tax , tax year
-
-2004 No 35 s [HL 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2007 No 97 [s HL 8](#DLM1517518)
 
 <details><summary>Amendment history</summary>
 
-- Section HL 14(1) heading: substituted, on 1 April 2008, by [section 422(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172618) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 14(1): substituted, on 1 April 2008, by [section 422(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172618) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 14(1B) heading: inserted, on 1 April 2008, by [section 422(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172618) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 14(1B): inserted, on 1 April 2008, by [section 422(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172618) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 14 list of defined terms **pay**: inserted, on 1 April 2008, by [section 422(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172618) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HM 19: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
-<a id="DLM1517535"></a>
+<a id="DLM2888745"></a>
 
-#### HL 15 Ceasing to be portfolio investment entity
+#### HM 20 Re-entering as PIE: 5-year rule
 
-**Cancellation or loss of eligibility**
+If an entity loses PIE status through the application of [sections HM 24 to HM 29](#DLM2888756), it cannot choose to become a PIE again until 5 years have passed from the date of loss of status to the date on which a new election takes effect.
 
-(1) An entity that has chosen to be a portfolio investment entity ceases to be a portfolio investment entity if—
+PIE
 
-- (a) the entity cancels the election under [section HL 11](#DLM1517525):
-- (b) the entity is no longer eligible to be a portfolio investment entity under [section HL 4](#DLM1517509).
+2007 No 97 [s HL 3(11)](#DLM1517507)
 
-**When entity ceases to be portfolio investment entity**
+<details><summary>Amendment history</summary>
 
-(2) An entity ceases to be a portfolio investment entity under subsection (1) on—
+- Section HM 20: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) the day on which the entity’s election under [section HL 11](#DLM1517525) is effective; or
-- (b) the first day of the quarter following the quarter in which the entity ceases under [section HL 4](#DLM1517509) to be eligible to be a portfolio investment entity.
+</details>
 
-**Entity treated as disposing of, and reacquiring, property**
+### Exceptions
 
-(3) An entity that ceases to be a portfolio investment entity is treated for the purposes of this Act as—
+<details><summary>Amendment history</summary>
 
-- (a) disposing of all shares held by the entity that satisfy [section CX 55(1)(a) and (b)](#DLM1513475) (Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund) to another person for an amount of consideration equal to the market value of the shares at the time; and
-- (b) acquiring the shares referred to in paragraph (a) from the other person for an amount of consideration equal to the amount referred to in paragraph (a).
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-amount , portfolio investment entity , quarter , share
+</details>
 
-2004 No 35 s [HL 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<a id="DLM2888748"></a>
 
-### Periods relevant to calculation of portfolio entity tax liability
+#### HM 21 Exceptions for certain investors
 
-<a id="DLM1517538"></a>
+**Investor classes**
 
-#### HL 16 Portfolio allocation period and portfolio calculation period
+(1) [Section HM 14(1)](#DLM2888733) does not apply to an investor class of an entity if the class includes at least 1 investor listed in [schedule 29](#DLM2918740), part A (Portfolio investment entities: listed investors).
+
+**Certain investors in non-listed PIEs**
+
+(2) [Section HM 15](#DLM2888735) does not apply in relation to an entity other than a listed PIE in the case of an investor listed in [schedule 29](#DLM2918740), parts A and B.
+
+**Certain investors in listed PIEs**
+
+(3) [Section HM 15](#DLM2888735) does not apply in relation to a listed PIE in the case of an investor listed in [schedule 29](#DLM2918740), parts A and B that holds more than 20% but less than 40% of the total interests in the investor class.
+
+**Transitional provision for investors in listed PIEs**
+
+(4) [Section HM 15](#DLM2888735) does not apply in the case of an investor in a listed PIE, other than an investor listed in [schedule 29](#DLM2918740), parts A and B, that holds more than 20% but less than 40% of the total interests in the investor class and held more than 20% and less than 40% of the total interests at all times from 17 May 2006 to the relevant time.
+
+**Not combined associates**
+
+(5) [Section HM 16](#DLM2888737) does not apply if either the associated person or the investor is an investor listed in [schedule 29](#DLM2918740), parts A and B.
+
+associated person , investor , investor class , listed PIE , PIE
+
+2007 No 97 [ss HL 6(4)](#DLM1517513), [HL 9](#DLM1517520)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 21: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888750"></a>
+
+#### HM 22 Exceptions for certain funds
+
+**Public unit trust**
+
+(1) [Sections HM 14(1)](#DLM2888733) and [HM 15](#DLM2888735) do not apply to an investor class of a PIE if, treating the class as a unit trust, it would meet the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of **public unit trust**.
+
+**Certain superannuation funds**
+
+(2) [Sections HM 14(1)](#DLM2888733) and [HM 15](#DLM2888735) do not apply in the case of an investor class of an entity that is a fund, trust, or class listed in [schedule 29](#DLM2918740), part B (Portfolio investment entities: listed investors).
+
+investor class , PIE , public unit trust , unit trust
+
+2007 No 97 [ss HL 6(3)](#DLM1517513), [HL 9(2)](#DLM1517520)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 22: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888753"></a>
+
+#### HM 23 Exceptions for foreign PIE equivalents
+
+**Investor classes and investors' interests**
+
+(1) If an investor in a PIE is a foreign PIE equivalent,—
+
+- (a) the requirement for investor classes under [section HM 14(1)](#DLM2888733) is treated as met:
+- (b) no limitation on investors' interests under [section HM 15](#DLM2888735) applies in the case of that investor.
+
+**Shareholding in investments**
+
+(2) If a PIE holds an investment in a foreign PIE equivalent, no maximum limit on shareholding in investments under [section HM 13](#DLM2888731) applies to that investment.
+
+foreign PIE equivalent , investor , investor class , investor interest , PIE
+
+2004 No 35 [ss HL 9(4)](#DLM1517520), [HL 10(4)](#DLM1517522)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 23: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### **Exit rules**
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888756"></a>
+
+#### HM 24 Ending of New Zealand residence
+
+An entity loses PIE status immediately if it is no longer resident in New Zealand.
+
+PIE , resident in New Zealand
+
+2007 No 97 [s HL 4(1)](#DLM1517509)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 24: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888758"></a>
+
+#### HM 25 When entity no longer meets investment or investor requirements
+
+**Effect**
+
+(1) An entity loses PIE status if,—
+
+- (a) on the last day of a quarter (the **first quarter**),—
+  - (i) the entity no longer meets a requirement of [sections HM 11 to HM 13](#DLM2888727); or
+  - (ii) an investor class of the entity no longer meets a requirement of [sections HM 13 to HM 15](#DLM2888731); and
+- (b) the failure to meet the requirements—
+  - (i) is significant and is within the control of the entity:
+  - (ii) is not remedied by the last day of the next quarter (the **second quarter**).
+
+**Date of loss of status**
+
+(2) The date of loss of PIE status is—
+
+- (a) when subsection (1)(b)(i) applies, the last day of the first quarter:
+- (b) when subsection (1)(b)(i) does not apply, the last day of the second quarter.
+
+**Transitional quarters disregarded**
+
+(3) Subsection (1) does not apply if—
+
+- (a) the start of the first quarter would be within 6 months plus 1 day of the date on which the entity becomes a PIE, or the investor class is formed; or
+- (b) the first quarter ends more than 3 months before an announcement by the entity to its investors that it, or the relevant investor class, is winding up within 12 months of the announcement.
+
+investor class , PIE , quarter
+
+2007 No 97[s HL 4(2)](#DLM1517509)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 25: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888762"></a>
+
+#### HM 26 Starting life insurance business
+
+An entity that is not a life fund PIE loses PIE status immediately if it starts to carry on the business of life insurance.
+
+business , life fund PIE , life insurance , PIE
+
+2004 No 35 [s HL 4(1)](#DLM1517509)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 26: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888764"></a>
+
+#### HM 27 When multi-rate PIE no longer meets investor interest adjustment requirements
+
+A multi-rate PIE loses PIE status immediately if it fails to meet a requirement of [section HM 48](#DLM2888815).
+
+investor interest , multi-rate PIE , PIE
+
+2004 No 35 [s HL 4(1)](#DLM1517509)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 27: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888766"></a>
+
+#### HM 28 When listed PIE no longer meets crediting requirement
+
+A listed PIE loses PIE status immediately if it fails to meet the requirements of [section HM 19](#DLM2888743).
+
+listed PIE , PIE
+
+2004 No 35 [s HL 4(1)](#DLM1517509)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 28: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888768"></a>
+
+#### HM 29 Choosing to cancel status
+
+An entity loses PIE status if it chooses to cancel PIE status by notifying the Commissioner under [section 31B](../1994/166-tax-administration-act-1994.md#DLM350795) of the Tax Administration Act 1994. [Section HM 72(3)](#DLM2888876) applies to determine the date the election takes effect.
+
+Commissioner , notify , PIE
+
+<details><summary>Amendment history</summary>
+
+- Section HM 29: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888770"></a>
+
+#### HM 30 When foreign PIE equivalent no longer meets requirements
+
+**Commencing New Zealand residence**
+
+(1) A foreign PIE equivalent loses its status immediately if it becomes resident in New Zealand.
+
+**Continued failure**
+
+(2) A foreign PIE equivalent loses its status if it no longer meets the requirements set out in [section HM 3(b) to (e)](#DLM2888706) at the end of 2 consecutive quarters. The loss of status takes effect from the first day of the third quarter.
+
+foreign PIE equivalent , quarter , resident in New Zealand
+
+2007 No 97 [s HL 5(2)](#DLM1517511)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 30: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### **Rules for multi-rate PIEs**
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Introductory provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888774"></a>
+
+#### HM 31 Rules for multi-rate PIEs
+
+**Rules**
+
+(1) A multi-rate PIE must—
+
+- (a) attribute income arising from the proceeds of an investment to an investor, and pay tax on the income based on the investor’s tax rate, *see* [sections HM 34 to HM 40](#DLM2888781):
+- (b) calculate and pay its tax liability, choosing certain periods to do this, *see* [sections HM 41 to HM 47](#DLM2888799):
+- (c) adjust investors’ interests in the entity or distributions from the entity to reflect an amount of tax paid, *see* [section HM 48](#DLM2888815):
+- (d) use tax credits received to satisfy the entity’s tax liability, in some cases providing any surplus credits to certain investors by making an adjustment described in paragraph (c), *see* [sections HM 49 to HM 55](#DLM2888818).
+
+**Further provisions related to payment options, tax rates, and exit periods**
+
+(2) For the provisions relating to the options available to a multi-rate PIE for calculating and paying its tax liability, prescribed and notified investor rates for investors, and exit levels and periods, *see* [sections HM 56 to HM 63](#DLM2888834).
+
+**Further provisions relating to use of losses**
+
+(3) For the provisions relating to the use of losses by multi-rate PIEs, *see* [sections HM 64 to HM 70](#DLM2888855).
+
+exit level , exit period , investor , investor interest , multi-rate PIE , notified investor rate , pay , prescribed investor rate , tax , tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section HM 31: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888776"></a>
+
+#### HM 32 Rules for and treatment of investors in multi-rate PIEs
+
+**Tax rates**
+
+(1) An investor in a multi-rate PIE must notify the PIE of a tax rate applying to their investment income or have a default rate apply, *see* [sections HM 56 to HM 61](#DLM2888834).
+
+**Attributed income**
+
+(2) An amount of income attributed by a multi-rate PIE to an investor in the PIE is—
+
+- (a) income of the investor under [section CP 1](#DLM1512872) (Attributed income of investors in multi-rate PIEs):
+- (b) for certain investors, excluded income of the investor under [section CX 56](#DLM1513477) (Attributed income of certain investors in multi-rate PIEs).
+
+amount , excluded income , income , investor , multi-rate PIE , notify
+
+<details><summary>Amendment history</summary>
+
+- Section HM 32: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888778"></a>
+
+#### HM 33 Proxies for PIE investors
+
+**Proxies**
+
+(1) An entity may become a proxy for an investor in a multi-rate PIE for an attribution period if the entity—
+
+- (a) holds an investor interest for the investor; and
+- (b) notifies the PIE that it holds the interest as proxy.
+
+**Role**
+
+(2) The proxy must perform the duties set out in subsection (3) in relation to amounts attributed to them for the period as holder of the interest as if—
+
+- (a) the proxy were a multi-rate PIE; and
+- (b) the investor interest were an interest of the investor in the income of the proxy; and
+- (c) the amounts attributed and distributions received by the proxy were amounts of the proxy to which the investor is entitled as holder of the interest.
+
+**Duties**
+
+(3) The proxy’s duties are to—
+
+- (a) attribute amounts to the investor for the period; and
+- (b) distribute amounts and credits to the investor for the period; and
+- (c) pay income tax on the investment income for the period; and
+- (d) adjust the investor interest of the investor or distributions to the investor under [section HM 48](#DLM2888815); and
+- (e) provide returns as required under [section 57B](../1994/166-tax-administration-act-1994.md#DLM351593) of the Tax Administration Act 1994 to the Commissioner and any other information required by the Commissioner; and
+- (f) provide the investor with a notice under [section 31C](../1994/166-tax-administration-act-1994.md#DLM2878441) of that Act; and
+- (g) provide the PIE with information about the investor and investor interest that may be relevant to any eligibility requirements of the PIE.
+
+amount , attribution period , Commissioner , income , income tax , investor , investor interest , multi-rate PIE , notify , PIE
+
+<details><summary>Amendment history</summary>
+
+- Section HM 33: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Attributing income to investors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888781"></a>
+
+#### HM 34 Attribution periods
+
+A multi-rate PIE must use 1 of the following periods for attributing an amount for a tax year to an investor and an investor class:
+
+- (a) for an entity that uses the quarterly calculation option under [section HM 43](#DLM2888803), but chooses the attribution period by notifying the Commissioner before the start of the tax year or on choosing to become a PIE, a day, a month, or a quarter; or
+- (b) for an entity that chooses under [section HM 44](#DLM2888805) to pay provisional tax and chooses the attribution period by notifying the Commissioner before the start of the tax year or on choosing to become a PIE, a day, a month, a quarter, or an income year; or
+- (c) for an entity that does not make a choice under paragraphs (a) and (b), a day.
+
+amount , attribution period , Commissioner , investor , investor class , multi-rate PIE , PIE , provisional tax , tax year
+
+2007 No 97 [s HL 16(2)](#DLM1517538)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 34: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888783"></a>
+
+#### HM 35 Determining net amounts and taxable amounts
+
+**What this section applies to**
+
+(1) This section applies for the purposes of a calculation under [section HM 36(2)](#DLM2888787).
+
+**Net amounts**
+
+(2) The net amount for an investor class of a multi-rate PIE for an attribution period is calculated using the formula—
+
+|  |
+| --- |
+| assessable income – deductions. |
+
+**Definition of items in formula**
+
+(3) In the formula in subsection (2),—
+
+- (a) **assessable income** is the total amount of the PIE’s assessable income attributed to the class for the attribution period:
+- (b) **deductions** is the total amount of the PIE’s expenditure or loss for which the PIE is allowed a deduction that is—
+  - (i) incurred by the PIE in deriving the assessable income referred to in paragraph (a); and
+  - (ii) attributed to the class for the attribution period.
+
+**Net income or net loss**
+
+(4) If the result of the formula is positive, the amount is net income of the class for the period. If the result of the formula is negative, the amount is a net loss of the class for the period.
+
+**Taxable amounts**
+
+(5) The taxable amount for an investor class of a multi-rate PIE for an attribution period is calculated using the formula—
+
+|  |
+| --- |
+| net income – net loss – other loss used. |
+
+**Definition of items in formula**
+
+(6) In the formula in subsection (5),—
+
+- (a) **net income** is the amount of the PIE’s net income referred to in subsection (4):
+- (b) **net loss** is the amount of the PIE’s net loss referred to in subsection (4):
+- (c) **other loss used** is the lesser of the following amounts:
+  - (i) the total amount for the class of formation loss that is attributable for the attribution period under [sections HM 66 to HM 70](#DLM2888861) and any amount of land loss under [section HM 65](#DLM2888857) that has not been used for an earlier period:
+  - (ii) the total amount of net income referred to in paragraph (a).
+
+**Taxable income or tax loss**
+
+(7) If the result of the formula is positive, the amount is taxable income of the class for the period. If the result of the formula is negative, the amount is a tax loss of the class for the period.
+
+**Use of valuations or financial statements**
+
+(8) Income and deductions of the multi-rate PIE are allocated to investors and investor classes for attribution periods as—
+
+- (a) reflected in the PIE's valuation of investors' interests, if the PIE makes these valuations:
+- (b) shown in the PIE's financial statements, if the PIE does not makes the valuations referred to in paragraph (a).
+
+amount , assessable income , attribution period , deduction , formation loss , income , investor class , investor interest , land loss , multi-rate PIE , net income , net loss , PIE , tax loss , taxable income
+
+2007 No 97 [ss EG 3](#DLM1514806), [HL 19](#DLM1517547), [HL 20](#DLM1517554)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 35: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888787"></a>
+
+#### HM 36 Calculating amounts attributed to investors
+
+**Calculating amount**
+
+(1) The amount of attributed PIE income or attributed PIE loss for an income year for an investor and an investor class in a multi-rate PIE is the total of the amounts calculated using the formula in subsection (2) for—
+
+- (a) each attribution period in the income year; and
+- (b) each day in the attribution period; and
+- (c) each investor class to which the investor belongs on the day.
+
+**Formula**
+
+(2) The formula is—
+
+|  |  |
+| --- | --- |
+| percentage × (income – loss) | – (expenses – credits for fees). |
+| days in period |  |
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **percentage** is the percentage of the investor’s entitlement to a distribution by the PIE to the investor class:
+- (b) **income** is the amount of taxable income determined under [section HM 35(5) and (7)](#DLM2888783) for the period:
+- (c) **loss** is the amount of tax loss determined under [section HM 35(5) and (7)](#DLM2888783) for the period:
+- (d) **days in period** is the number of days in the period:
+- (e) **expenses** is the total amount for the day in the period of—
+  - (i) fees for ongoing management and administration services paid from or charged to the account of the investor as a member of the investor class:
+  - (ii) expenditure of the investor as a member of the investor class and transferred under [subpart DV](#DLM1514131) (Expenditure specific to certain entities) to the PIE:
+- (f) **credits for fees** is the amount of the credit for the fee paid or credited by the PIE to the account of the investor as a member of the investor class on the day in the period.
+
+**Treatment of attributed loss for PIEs paying provisional tax**
+
+(4) Despite subsection (3), an investor in a multi-rate PIE that chooses under [section HM 44](#DLM2888805) to pay provisional tax has no attributed PIE loss.
+
+**When derived or incurred**
+
+(5) The investor is treated as deriving the attributed PIE income or incurring the attributed PIE loss in the income year of the investor in which the end of the PIE's income year falls.
+
+amount , attributed PIE income , attributed PIE loss , attribution period , income , income year , investor , investor class , multi-rate PIE , PIE , provisional tax , tax loss , taxable income
+
+2007 No 97 [s HL 26](#DLM1517585)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 36: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888790"></a>
+
+#### HM 37 When income cannot be attributed
 
 **When this section applies**
 
-(1) This section applies to a portfolio tax rate entity.
+(1) This section applies when a multi-rate PIE has income or property in which no investor has an interest, or income or property in which no person has a conditional entitlement under [section HM 38](#DLM2888792).
 
-**Portfolio allocation period**
+**Sole investor**
 
-(2) The portfolio allocation period for the entity for a tax year is—
-
-- (a) a day, if the entity does not choose a portfolio allocation period under paragraph (b), (c) or (d); or
-- (b) a month, if the entity has a portfolio calculation period of a quarter and chooses the portfolio allocation period by giving notice to the Commissioner—
-  - (i) before the tax year:
-  - (ii) when the entity chooses to become a portfolio tax rate entity; or
-- (c) a quarter, if the entity chooses the portfolio allocation period by giving a notice to the Commissioner—
-  - (i) before the tax year:
-  - (ii) when the entity chooses to become a portfolio tax rate entity; or
-- (d) a day, month, quarter, or income year, if the entity chooses to have a portfolio calculation period of an income year under subsection (3)(c) and chooses the portfolio allocation period by giving a notice to the Commissioner at the same time as the choice under subsection (3)(c).
-
-**Portfolio calculation period**
-
-(3) The portfolio calculation period for the entity for a portfolio allocation period in a tax year is—
-
-- (a) a day, if the entity chooses the portfolio calculation period by giving a notice to the Commissioner—
-  - (i) before the tax year:
-  - (ii) when the entity chooses to become a portfolio tax rate entity; or
-- (b) a quarter, if the entity does not choose a portfolio calculation period under paragraph (a) or (c); or
-- (c) an income year, if the entity—
-  - (i) chooses under [section HL 23](#DLM1517578) to pay provisional tax; and
-  - (ii) chooses the portfolio calculation period by giving a notice to the Commissioner when the entity makes the election under [section HL 23](#DLM1517578).
-
-Commissioner , notice , portfolio allocation period , portfolio calculation period , portfolio tax rate entity , quarter , tax year
-
-2004 No 35 s [HL 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-### Allocation of income in some cases
-
-<a id="DLM1517541"></a>
-
-#### HL 17 Treatment of income from interest when entitlement conditional or lacking
-
-**Treatment of unallocated income**
-
-(1) If a portfolio tax rate entity has income or property in which no investor has a portfolio investor interest and in which no investor is treated as having an interest under subsection (2), the portfolio tax rate entity is treated as being the sole investor in a portfolio investor class having a portfolio investor interest in the property or income.
-
-**Treatment of income from interest when entitlement conditional**
-
-(2) A portfolio tax rate entity that is a superannuation fund may for the purpose of [section HL 21](#DLM1517562) allocate a portfolio investor interest to an investor for a portfolio allocation period if—
-
-- (a) the portfolio investor interest is purchased by or for the investor’s employer; and
-- (b) under an agreement between the investor and the investor’s employer, subject to any contingencies, the investor will have an unconditional entitlement to the interest in or before the end of a period (the **vesting period**) beginning with the creation of the interest; and
-- (c) the agreement exists before the portfolio allocation period; and
-- (d) the vesting period ends after the portfolio allocation period; and
-- (e) for an entity that exists on 17 May 2006, the vesting period does not exceed the longest vesting period allowed by the entity on 17 May 2006 for an interest created on that date; and
-- (f) for an entity that does not exist on 17 May 2006,—
-  - (i) the portfolio investor interest is transferred to the entity by a superannuation scheme that exists on 17 May 2006 and without significant change to the portfolio investor interest; or
-  - (ii) the vesting period does not exceed 5 years, if subparagraph (i) does not apply.
+(2) The PIE is treated as the sole investor in an investor class having an interest in the income or property.
 
 **Relationship with section CS 1**
 
-(3) For the purposes of subsection (1), if a superannuation fund that has chosen to become a portfolio tax rate entity derives income under [section CS 1](#DLM1512902) (Withdrawals), the income is treated as income in which no investor has a portfolio investor interest.
+(3) For the purposes of subsection (1), income derived under [section CS 1](#DLM1512902) (Withdrawals) by a multi-rate PIE that is a superannuation fund is treated as income to which no investor has an investor interest.
 
-income , investor , portfolio investor class , portfolio investor interest , portfolio tax rate entity , superannuation fund
+income , investor , investor class , investor interest , multi-rate PIE
 
-2004 No 35 s [HL 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2007 No 97 [s HL 17(1)](#DLM1517541)
 
 <details><summary>Amendment history</summary>
 
-- Section HL 17(2)(e): substituted, on 1 April 2008, by [section 423](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172619) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 17(2)(f): added, on 1 April 2008, by [section 423](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172619) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 17(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 288(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178590) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 17(3): added (with effect on 1 April 2008), on 6 October 2009, by [section 288(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178590) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 37: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
-<a id="DLM1517544"></a>
+<a id="DLM2888792"></a>
 
-#### HL 18 Certain new investors treated as part of existing portfolio investor class
+#### HM 38 When superannuation fund investor has conditional entitlement
 
-A person who becomes an investor in a portfolio tax rate entity may be treated by the entity as a member of an existing portfolio investor class, of which the investor would not be a member in the absence of this section, if—
+**When this section applies**
 
-- (a) the investor acquires portfolio investor interests that the entity intends to qualify the investor as a member of the class; and
-- (b) the interests do not qualify the investor as a member of the class because the entity does not have sufficient portfolio entity investments corresponding to the interests; and
-- (c) the entity acquires sufficient portfolio entity investments to qualify the investor as a member of the class as soon after the investor’s acquisition of the interests as is practicable.
+(1) This section applies for the purposes of [section HM 37](#DLM2888790) in relation to an attribution period when a person has a conditional entitlement to an investor interest in a multi-rate PIE that is a superannuation fund that meets the requirements of subsection (4) in income or property of the PIE.
 
-investor , portfolio investor class , portfolio investor interest , portfolio investor investment
+**Attribution**
 
-2004 No 35 s [HL 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(2) The investor interest is treated as held by the person for the attribution period.
 
-### Calculating portfolio entity tax liability
+**When conditional entitlement exists**
 
-<a id="DLM1517547"></a>
+(3) A person is treated as having a conditional entitlement to an investor interest if—
 
-#### HL 19 Portfolio class net income and portfolio class net loss for portfolio allocation period
+- (a) the investor interest is bought by or for the person’s employer; and
+- (b) the person and the employer have agreed that the person will have an unconditional entitlement to the interest before the end of a vesting period that is no longer than 5 years; and
+- (c) the agreement exists before the attribution period; and
+- (d) the vesting period ends after the attribution period.
 
-**Portfolio class net income for portfolio allocation period**
+**Modifications to certain vesting periods**
 
-(1) The **portfolio class net income** under this section for a portfolio investor class for a portfolio allocation period is—
+(4) For the purposes of subsection (3)(b),—
 
-- (a) the amount calculated for the period under subsection (3), if the calculated amount is more than zero; or
-- (b) zero, if paragraph (a) does not apply.
+- (a) for a PIE that exists on 17 May 2006, a vesting period longer than 5 years is allowed but the vesting period must not be longer than the longest vesting period allowed by the PIE at that date for an interest created on that date:
+- (b) for a PIE that does not exist on 17 May 2006, but the investor interest has been transferred to it by a superannuation scheme in existence on that date without significant change to the interest, a vesting period of any length is allowed.
 
-**Portfolio class net loss for portfolio allocation period**
+attribution period , employer , income , investor interest , multi-rate PIE , PIE , superannuation fund , superannuation scheme
 
-(2) The **portfolio class net loss** under this section for a portfolio investor class for a portfolio allocation period is—
+2007 No 97 [s HL 17(2)](#DLM1517541)
 
-- (a) the amount by which zero exceeds the amount calculated for the period under subsection (3), if the calculated amount is less than zero; or
-- (b) zero, if paragraph (a) does not apply.
+<details><summary>Amendment history</summary>
 
-**Calculation of amount for portfolio allocation period**
+- Section HM 38: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-(3) The amount calculated under this subsection for the portfolio allocation period is the amount calculated using the formula—
+</details>
 
-class assessable income − class deductions.
+<a id="DLM2888794"></a>
+
+#### HM 39 New investors in existing investor classes
+
+**When this section applies**
+
+(1) This section applies when a person is a new investor in an existing investor class of a multi-rate PIE but, at the time of investing, the PIE holds insufficient investments for the person to qualify as an investor in the class.
+
+**Person treated as investor**
+
+(2) The PIE may treat the person as an investor in the class if the PIE acquires sufficient investments as described in [section HM 11](#DLM2888727) as soon after the investor’s acquisition of the interests as is practicable.
+
+investor , investor class , multi-rate PIE , PIE
+
+2007 No 97 [s HL 18](#DLM1517544)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 39: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888796"></a>
+
+#### HM 40 Deductions for attributed PIE losses for zero-rated and exiting investors
+
+**When this section applies**
+
+(1) This section applies to an investor in a multi-rate PIE when—
+
+- (a) an amount of attributed PIE loss is attributed under [section HM 36](#DLM2888787) to the investor for an attribution period in a tax year; and
+- (b) either—
+  - (i) the investor is a zero-rated investor; or
+  - (ii) the PIE calculates its tax liability using the quarterly calculation option under [section HM 43](#DLM2888803) and the amount is attributed to an exiting investor to whom [section HM 61](#DLM2888845) applies.
+
+**Deduction**
+
+(2) In the investor's income year in which the end of the PIE's income year falls, the investor is allowed a deduction under [section DB 53](#DLM1513736) (Attributed PIE losses of certain investors). The amount of the deduction is equal to the amount attributed for the income year or exit period.
+
+amount , attributed PIE loss , attribution period , deduction , exit period , income year , investor , multi-rate PIE , PIE , tax year , zero-rated investor
+
+2007 No 97 [s HL 27](#DLM1517597)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 40: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Calculating and paying tax liability
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888799"></a>
+
+#### HM 41 Options for calculation and payment of tax
+
+**Available options**
+
+(1) The options available to a multi-rate PIE for calculating and paying its income tax liability are—
+
+- (a) the payment of tax calculated under the exit calculation option, *see* [section HM 42](#DLM2888801); or
+- (b) the payment of tax calculated under the quarterly calculation option, *see* [section HM 43](#DLM2888803); or
+- (c) the payment of provisional tax and terminal tax calculated on an income-year basis, *see* [section HM 44](#DLM2888805).
+
+**Default option**
+
+(2) The PIE must use the default option under subsection (1)(b) unless it chooses an option under subsection (1)(a) or (c) by notifying the Commissioner.
+
+**Income tax liability**
+
+(3) The income tax liability of the PIE for the tax year is equal to the total amount calculated under the relevant method for periods in the tax year or, in the case of the provisional tax calculation option under [section HM 44](#DLM2888805), for the PIE's income year corresponding to the tax year.
+
+amount , Commissioner , income tax liability , income year , multi-rate PIE , notify , pay , PIE , provisional tax , tax year , terminal tax
+
+2007 No 97 [ss HL 16(3)](#DLM1517538), [HL 22–HL 24](#DLM1517576)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 41: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888801"></a>
+
+#### HM 42 Exit calculation option
+
+**When this section applies**
+
+(1) This section applies when a multi-rate PIE chooses for a tax year to calculate its income tax liability for exiting investors and remaining investors. The PIE must notify the Commissioner under [section 31B](../1994/166-tax-administration-act-1994.md#DLM350795) of the Tax Administration Act 1994 of this election.
+
+**Calculation for exiting investors**
+
+(2) For an investor whose interest has reached the exit level during the tax year, the PIE must calculate its income tax liability under [section HM 47](#DLM2888811) for the investor and the relevant exit period. The exit level and exit periods are determined under [sections HM 62](#DLM2888848) and [HM 63](#DLM2888851).
+
+**Calculations for investors for non-exit periods**
+
+(3) For investors and periods in the income year other than exit periods, the PIE must calculate its income tax liability under [section HM 47](#DLM2888811) for the relevant period.
+
+**Payment to Commissioner**
+
+(4) The PIE must pay to the Commissioner—
+
+- (a) the amount of income tax liability for an exiting investor for the exit period—
+  - (i) within 1 month after the end of the month of withdrawal; or
+  - (ii) if the month of withdrawal is November, by the following 15 January; and
+- (b) the rest of the PIE's income tax liability for the tax year within 1 month after the end of the tax year for remaining investors in the PIE at the end of the tax year, after allowing for any payment under paragraph (a) or any voluntary payment under [section HM 45](#DLM2888807).
+
+**Provisional tax rules**
+
+(5) The PIE is not required to pay provisional tax under [subpart RC](#DLM1519798) (Provisional tax) for the tax year.
+
+amount , Commissioner , exit level , exit period , income tax liability , income year , investor , multi-rate PIE , pay , PIE , provisional tax , tax year
+
+2007 No 97 [s HL 24(1)–(4)](#DLM1517580)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 42: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888803"></a>
+
+#### HM 43 Quarterly calculation option
+
+**Quarterly calculation**
+
+(1) A multi-rate PIE that does not choose to calculate and pay its income tax liability under the exit calculation or provisional tax calculation options, must calculate its tax liability for each quarter of the tax year using the formula set out in [section HM 47](#DLM2888811). The notice requirements are set out in [section 31B](../1994/166-tax-administration-act-1994.md#DLM350795) of the Tax Administration Act 1994.
+
+**Quarterly payment**
+
+(2) The PIE must pay to the Commissioner the amount of its income tax liability for the quarter within 1 month of the end of the quarter.
+
+**Exiting investors: zero-rated**
+
+(3) If an investor’s interest in the PIE has reached the exit level, they are treated under [section HM 61](#DLM2888845) as a zero-rated investor for the exit period which includes a grace period of 5 working days after the end of the quarter. This subsection does not apply if the PIE voluntarily chooses to pay an amount under [section HM 45](#DLM2888807).
+
+**Exiting investors: remaining value to Commissioner**
+
+(4) If an investor's interest at the end of an exit period is more than zero, the PIE must pay an amount equal to the value of the interest to the Commissioner at the same time as the payment referred to in subsection (2).
+
+**Provisional tax rules**
+
+(5) The PIE is not required to pay provisional tax under [subpart RC](#DLM1519798) (Provisional tax) for the tax year.
+
+amount , Commissioner , exit level , exit period , income tax liability , investor interest , multi-rate PIE , notice , pay , PIE , provisional tax , quarter , tax year , working day , zero-rated investor
+
+2007 No 97 [s HL 22](#DLM1517576)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 43: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888805"></a>
+
+#### HM 44 Provisional tax calculation option
+
+**When this section applies**
+
+(1) This section applies when a multi-rate PIE chooses to calculate its income tax liability on an income year basis and pay provisional tax by notifying the Commissioner before the start of the income year or when choosing to become a PIE. Notification regarding the type of PIE and attribution period is made under [section 31B](../1994/166-tax-administration-act-1994.md#DLM350795) of the Tax Administration Act 1994.
+
+**Application of subparts RB and RC**
+
+(2) The PIE must calculate its tax liability for the income year corresponding to the tax year under [section HM 47](#DLM2888811) and pay provisional tax for the tax year as required by [subpart RC](#DLM1519798) (Provisional tax) and terminal tax for the tax year as required by [subpart RB](#DLM1519786) (Terminal tax).
+
+**Treatment of losses**
+
+(3) If the calculation of the liability results in a negative amount, the loss must be carried forward to a later tax year, and [section HM 64](#DLM2888855) does not apply.
+
+income tax liability , income year , multi-rate PIE , notify , pay , PIE , provisional tax , tax year
+
+2007 No 97 [s HL 23(1), (2)](#DLM1517578)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 44: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888807"></a>
+
+#### HM 45 Voluntary payments
+
+**When this section applies**
+
+(1) This section applies when a multi-rate PIE pays an amount of tax under [section HM 42](#DLM2888801) or [HM 43](#DLM2888803) and an investor reduces their investor interest in an investor class of the PIE.
+
+**Voluntary payment**
+
+(2) The PIE may pay an amount of income tax to the Commissioner that represents an amount of its tax liability for the investor as a member of an investor class for the tax year.
+
+**Time of payment**
+
+(3) The payment must be made—
+
+- (a) within 1 month after, as applicable,—
+  - (i) for calculation and payment of tax under the quarterly calculation option, the end of the quarter; or
+  - (ii) for the calculation and payment of tax under the exit calculation option, the month of the reduction; or
+- (b) if the month is November, by the following 15 January.
+
+amount , Commissioner , income tax , investor , investor class , investor interest , multi-rate PIE , pay , PIE , quarter
+
+2007 No 97 [s HL 25](#DLM1517582)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 45: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888809"></a>
+
+#### HM 46 Calculation process
+
+To calculate its tax liability, a multi-rate PIE must—
+
+- (a) determine the net amount for each investor class of the PIE:
+- (b) determine the taxable amount for each investor class of the PIE:
+- (c) calculate its tax liability for each investor in an investor class for each day of an attribution period.
+
+amount , attribution period , investor , investor class , multi-rate PIE , PIE
+
+2007 No 97 [ss HL 19](#DLM1517547), [HL 20](#DLM1517554)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 46: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888811"></a>
+
+#### HM 47 Calculation of tax liability or tax credit of multi-rate PIEs
+
+**What this section does**
+
+(1) This section quantifies the amount of the tax liability or tax credit of a multi-rate PIE for a calculation period.
+
+**Calculating amount**
+
+(2) The amount of the PIE’s tax liability or tax credit is the sum of the amounts calculated using the formula in subsection (3) for—
+
+- (a) each investor class in which the investor has an interest:
+- (b) each investor in an investor class:
+- (c) each attribution period in the calculation period:
+- (d) each day in an attribution period.
+
+**Formula**
+
+(3) The formula is—
+
+|  |
+| --- |
+| rate × amount. |
 
 **Definition of items in formula**
 
 (4) In the formula,—
 
-- (a) **class assessable income** is the total amount of the entity’s assessable income allocated by the entity to—
-  - (i) the portfolio investor class; and
-  - (ii) the portfolio allocation period:
-- (b) **class deductions** is the total amount of the entity’s expenditure or loss—
-  - (i) for which the entity is allowed a deduction; and
-  - (ii) incurred by the portfolio investment entity in deriving assessable income allocated to the portfolio investor class; and
-  - (iii) allocated by the entity to the portfolio allocation period.
+- (a) **rate** is—
+  - (i) the tax rate under [section HM 60](#DLM2888843) relating to the investor for the period; or
+  - (ii) 30%, if the PIE is treated as the sole investor under [section HM 37](#DLM2888790):
+- (b) **amount** is the amount calculated under [sections HM 36(1) and (2)](#DLM2888787) and [HM 37](#DLM2888790), as applicable, for the investor.
 
-amount , assessable income , deduction , portfolio allocation period , portfolio class fraction , portfolio class net loss , portfolio entity investment , portfolio investment entity , portfolio investor class
+**Result of formula: tax liability or tax credit**
 
-2004 No 35 s [HL 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(5) If the result of the formula in subsection (3) is positive, the amount is the PIE’s tax liability for the calculation period. If the result is negative, the amount is a tax credit of the PIE under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs), *see* [section HM 55](#DLM2888831). However, a tax credit does not arise under [section LS 1](#DLM1518352) for a multi-rate PIE that chooses to use the provisional tax calculation option.
 
-<a id="DLM1517554"></a>
+amount , attribution period , calculation period , investor , investor class , investor interest , multi-rate PIE , PIE , tax credit
 
-#### HL 20 Portfolio class taxable income and portfolio class taxable loss for portfolio allocation period
-
-**Portfolio class taxable income for portfolio allocation period**
-
-(1) The **portfolio class taxable income** under this section for a portfolio investor class for a portfolio allocation period is—
-
-- (a) the amount calculated for the period under subsection (3), if the calculated amount is more than zero; or
-- (b) zero, if paragraph (a) does not apply.
-
-**Portfolio class taxable loss for portfolio allocation period**
-
-(2) The **portfolio class taxable loss** under this section for a portfolio investor class for a portfolio allocation period is—
-
-- (a) the amount by which zero exceeds the amount calculated for the period under subsection (3), if the calculated amount is less than zero; or
-- (b) zero, if paragraph (a) does not apply.
-
-**Calculation of amount for portfolio allocation period**
-
-(3) The amount calculated under this subsection for the portfolio investor class and the portfolio allocation period is calculated using the formula—
-
-class net income – class net loss – other loss used.
-
-**Definition of items in formulas**
-
-(4) The items in the formula are defined in subsections (5) to (7).
-
-**Class net income**
-
-(5) **Class net income** is the amount of the portfolio class net income under [section HL 19](#DLM1517547) of the class for the period.
-
-**Class net loss**
-
-(6) **Class net loss** is the amount of the portfolio class net loss under [section HL 19](#DLM1517547) of the class for the period.
-
-**Other loss used**
-
-(7) **Other loss used** is the lesser of the following amounts:
-
-- (a) the total amount for the class of—
-  - (i) the portfolio entity formation loss that is allocated to the portfolio allocation period and the portfolio investor class as allowed by [section HL 30](#DLM1517611):
-  - (ii) the portfolio class land loss that has not been offset against portfolio class net income for an earlier allocation period and may be allocated to the allocation period under [section HL 32](#DLM1517631):
-- (b) the total amount of the class net income referred to in subsection (5).
-
-amount , portfolio allocation period , portfolio class land loss , portfolio class net income , portfolio class net loss , portfolio class taxable income , portfolio class taxable loss , portfolio entity formation loss , portfolio investor class , portfolio investor interest , tax year
-
-2004 No 35 s [HL 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2007 No 97 [ss EG 3](#DLM1514806), [HL 21](#DLM1517562)
 
 <details><summary>Amendment history</summary>
 
-- Section HL 20(3) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 289](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 47: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
-<a id="DLM1517562"></a>
+### Adjusting investors’ interests
 
-#### HL 21 Portfolio entity tax liability and tax credits of portfolio tax rate entity for period
+<details><summary>Amendment history</summary>
 
-**Portfolio entity tax liability**
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-(1) The **portfolio entity tax liability** of a portfolio tax rate entity, for a period (the **calculation period**) for which the entity is required to calculate the portfolio entity tax liability, is—
+</details>
 
-- (a) the total of the amounts calculated under subsection (3) for the calculation period and each portfolio investor class and each investor in the portfolio investor class to which the liability relates, if the total is more than zero; or
-- (b) zero, if paragraph (a) does not apply.
+<a id="DLM2888815"></a>
 
-**Amount of tax credit under [section LS 1](#DLM1518352)**
+#### HM 48 Adjustments to investors’ interests or to distributions
 
-(2) For the purposes of [section LS 1](#DLM1518352) (Tax credits for portfolio tax rate entities relating to certain investors), the amount of a tax credit for a portfolio tax rate entity for a calculation period is—
+**Adjustment**
 
-- (a) the amount by which zero exceeds the total of the amounts calculated under subsection (3) for the calculation period and each portfolio investor class and each investor in the portfolio investor class to which the tax credit relates, if the total is less than zero; or
-- (b) zero, if paragraph (a) does not apply.
+(1) When a multi-rate PIE pays a tax liability or receives a tax credit under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) in relation to an investor, it must make an adjustment to an investor's interest to reflect the rate applying under [section HM 60](#DLM2888843) or [HM 61](#DLM2888845). The PIE may choose to adjust—
 
-**Calculation of amount for calculation period**
+- (a) the investor’s interest in an investor class; or
+- (b) the amount of a distribution paid to the investor; or
+- (c) the amount of a payment required from the investor to satisfy the PIE's tax liability.
 
-(3) The amount calculated under this subsection for an investor in a portfolio investor class and for a calculation period is the total of the amounts calculated using the formula in subsection (4) for—
+**Investor's choice**
 
-- (a) each day of a portfolio allocation period in the calculation period; and
-- (b) each portfolio allocation period in the calculation period.
+(2) The PIE may offer the choice made under subsection (1) to the investor.
 
-**Formula**
+**Date of adjustment**
 
-(4) The formula is—
+(3) An adjustment under subsection (1)(a) must be made—
 
-|  |  |
-| --- | --- |
-| investor fraction × (income – loss) × rate | – (expenses – credits) × rate. |
-| days in allocation period |  |
+- (a) for the quarterly calculation option, within 2 months of the end of the quarter; or
+- (b) for the exit calculation option, within 2 months of the end of the tax year; or
+- (c) for the provisional tax calculation option, within 3 months of the end of the income year.
+
+**Extending time limits**
+
+(4) On application by a multi-rate PIE, the Commissioner may extend a time limit imposed under subsection (3) if it is reasonable in the circumstances.
+
+amount , income year , investor , investor interest , multi-rate PIE , pay , PIE , prescribed investor rate , provisional tax , quarter , tax year
+
+2007 No 97 [s HL 7](#DLM1517516)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 48: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Using tax credits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888818"></a>
+
+#### HM 49 Tax credits: when sections HM 50 to HM 55 apply
+
+**When sections apply**
+
+(1) [Sections HM 50 to HM 55](#DLM2888820) apply in relation to the tax credits of a multi-rate PIE or proxy for an investor in a multi-rate PIE that has not chosen to calculate its income tax liability under [section HM 44](#DLM2888805) using the provisional tax calculation option.
+
+**Limitation**
+
+(2) The entity must not, other than under [sections HM 51 to HM 55](#DLM2888823),—
+
+- (a) use the tax credit to reduce the liability of the entity for income tax or to obtain a refund of income tax:
+- (b) attach the tax credit to a distribution or transfer the tax credit to another person.
+
+**Relationship with Part L**
+
+(3) [Sections HM 51 to HM 55](#DLM2888823) override [Part L](#DLM1517891) (Tax credits and other credits) other than [subpart LS](#DLM1518351) (Tax credits for multi-rate PIEs and investors).
+
+income tax , income tax liability , investor , multi-rate PIE , provisional tax , tax credit
+
+2007 No 97 [s HL 29(1), (2)](#DLM1517602)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 49: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888820"></a>
+
+#### HM 50 Attributing credits to investors
+
+**When this section applies**
+
+(1) This section applies when a multi-rate PIE has—
+
+- (a) a credit for tax paid or withheld under [subpart LB](#DLM1517914) (Tax credits for payments, deductions, and family income):
+- (b) an imputation credit under [subpart LE](#DLM1518025) (Tax credits for imputation credits):
+- (c) a credit for tax paid in a foreign country or territory under [subpart LJ](#DLM1518099) (Tax credits for foreign income tax).
+
+**Attributing amount to investor**
+
+(2) The amount of the credit attributable to an investor in an investor class of the PIE for an attribution period is calculated using the formula in subsection (3). The amount attributed to the investor is the total of the amounts calculated for each investment of the PIE and each day in the attribution period.
+
+**Calculation of amount**
+
+(3) The formula is—
+
+|  |
+| --- |
+| credit × class's percentage × investor's percentage |
+| days in period. |
 
 **Definition of items in formula**
 
-(5) The items in the formula are defined in subsections (6) to (12).
+(4) In the formula,—
 
-**Investor fraction**
+- (a) **credit** is the amount of the credit the PIE has in relation to the investment that gives rise to the credit:
+- (b) **class's percentage** is the percentage of the proceeds from the investment to which the investor class is entitled, including related tax credits:
+- (c) **investor's percentage** is the percentage to which the investor is entitled of a distribution by the PIE to the investor class:
+- (d) **days in period** is the number of days in the attribution period.
 
-(6) **Investor fraction** is the investor’s portfolio investor interest fraction on the day.
+amount , attribution period , imputation credit , investor , investor class , multi-rate PIE , pay , PIE , tax credit
 
-**Income**
-
-(7) **Income** is the portfolio class taxable income under [section HL 20](#DLM1517554) for the investor’s portfolio investor class and the portfolio allocation period.
-
-**Loss**
-
-(8) **Loss** is the portfolio class taxable loss under [section HL 20](#DLM1517554) for the investor’s portfolio investor class and the portfolio allocation period.
-
-**Rate**
-
-(9) **Rate** is—
-
-- (a) the portfolio investor rate for the investor for the portfolio allocation period, if paragraph (b) does not apply; or
-- (b) 30%, if the entity is treated as the sole investor under [section HL 17](#DLM1517541).
-
-**Days in allocation period**
-
-(10) **Days in allocation period** is the number of days in the portfolio allocation period.
-
-**Expenses**
-
-(11) **Expenses** is the total amount for the day in the portfolio allocation period of—
-
-- (a) fees for ongoing management and administration services paid from or charged to the account of the investor as a member of the portfolio investor class:
-- (b) expenditure of the investor transferred under [subpart DV](#DLM1514131) (Expenditure specific to certain entities) to the entity.
-
-**Credits**
-
-(12) **Credits** is the amount of credits for fees paid or credited by the entity to the account of the investor as a member of the portfolio investor class on the day in the portfolio allocation period.
-
-amount , investor , portfolio allocation period , portfolio class taxable income , portfolio investor class , portfolio investor interest fraction , portfolio investor rate , portfolio tax rate entity , tax credit , tax year
-
-2004 No 35 s [HL 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2007 No 97 [ss HL 29(3)–(5)](#DLM1517602), [YA 1](#DLM1520575) “portfolio class fraction”, “portfolio investor interest fraction”
 
 <details><summary>Amendment history</summary>
 
-- Section HL 21(4) formula: amended, on 1 April 2008, by [section 424(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172620) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 21(11) heading: substituted, on 1 April 2008, by [section 424(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172620) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 21(11): substituted, on 1 April 2008, by [section 424(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172620) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HM 50: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
-### Payment by portfolio tax rate entity of tax for tax year
+<a id="DLM2888823"></a>
 
-<a id="DLM1517576"></a>
-
-#### HL 22 Payments of tax by portfolio tax rate entity making no election
+#### HM 51 Use of foreign tax credits by PIEs
 
 **When this section applies**
 
-(1) This section applies to a portfolio tax rate entity for a tax year if the entity does not make an election under [section HL 23](#DLM1517578) or HL 24 for the tax year.
+(1) This section applies when a multi-rate PIE has a tax credit under [subpart LJ](#DLM1518099) (Tax credits for foreign income tax) that is attributable in a tax year to an investor other than—
 
-**Portfolio calculation period**
+- (a) a zero-rated investor:
+- (b) an exiting investor who is treated under [section HM 61](#DLM2888845) as zero-rated.
 
-(2) The portfolio calculation period of the entity for the tax year must be a quarter.
+**Using tax credit to satisfy income tax liability**
 
-**Income tax liability**
-
-(2B) The income tax liability of the entity for a tax year is equal to the total portfolio entity tax liability of the entity for the portfolio calculation periods in the tax year.
-
-**Amount of payments**
-
-(3) After each portfolio calculation period for the tax year, the entity must make a payment to the Commissioner—
-
-- (a) of an amount of income tax for the tax year equal to the part of the portfolio entity tax liability of the entity for the portfolio calculation period that does not relate to a payment by the entity under [section HL 25](#DLM1517582); and
-- (b) within the period of 1 month beginning from the end of the portfolio calculation period.
-
-**Entity not required to pay provisional tax**
-
-(4) The entity is not required to pay provisional tax under subpart [RC](#DLM1519798) (Provisional tax) for the tax year.
-
-**Payment to Commissioner of residual value of investor’s interest**
-
-(5) If an investor in the entity has, at the end of the investor’s portfolio investor exit period, a portfolio investor interest with a value of more than zero, the entity must pay an amount equal to the value of the interest to the Commissioner at the same time as the payment referred to in subsection (3) for the portfolio calculation period in which the portfolio investor exit period ends.
-
-Commissioner , income tax , interest , portfolio calculation period , portfolio entity tax liability , portfolio investor exit period , portfolio tax rate entity , provisional tax , quarter , tax year
-
-2004 No 35 s [HL 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section HL 22(2B) heading: inserted, on 1 April 2008, by [section 425(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172622) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 22(2B): inserted, on 1 April 2008, by [section 425(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172622) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 22(3)(a): amended, on 1 April 2008, by [section 425(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172622) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-
-</details>
-
-<a id="DLM1517578"></a>
-
-#### HL 23 Payments of tax by portfolio tax rate entity choosing to pay provisional tax
-
-**When this section applies**
-
-(1) This section applies to a portfolio tax rate entity for a tax year if—
-
-- (a) the portfolio calculation period of the entity for the tax year is the income year corresponding to the tax year; and
-- (b) the entity chooses to be subject to this section for the tax year.
-
-**Provisional tax**
-
-(2) The entity must pay provisional tax under subpart [RC](#DLM1519798) (Provisional tax) for the income year corresponding to the tax year.
-
-**Notice of election**
-
-(3) The entity must give the Commissioner notice of an election to be subject to this section—
-
-- (a) in the prescribed form; and
-- (b) by the date by which the entity is required to choose a portfolio allocation period and portfolio calculation period for the tax year.
-
-Commissioner , notice , portfolio allocation period , portfolio calculation period , portfolio tax rate entity , provisional tax , tax year , year
-
-2004 No 35 s [HL 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1517580"></a>
-
-#### HL 24 Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves
-
-**When this section applies**
-
-(1) This section applies to a portfolio tax rate entity for a tax year if—
-
-- (a) the portfolio allocation period and the portfolio calculation period of the entity for the tax year are 1 day; and
-- (b) the entity chooses to be subject to this section for the tax year.
-
-**Income tax liability**
-
-(1B) The income tax liability of the entity for a tax year is equal to the total portfolio entity tax liability of the entity for the portfolio calculation periods in the tax year.
-
-**Amount of payment for withdrawing investor**
-
-(2) After each portfolio investor exit period for an investor in a portfolio investor class, the entity must make a payment to the Commissioner—
-
-- (a) of an amount of income tax for the tax year equal to the portfolio entity tax liability of the entity for—
-  - (i) the portfolio investor exit period; and
-  - (ii) the investor as a member of the portfolio investor class; and
-- (b) by the day that is—
-  - (i) the end of the month beginning from the end of the month in which the portfolio investor exit period ends, if subparagraph (ii) does not apply; or
-  - (ii) the 15 January following the end of the portfolio investor exit period, if the portfolio investor exit period ends in November.
-
-**Amount of payment for investors remaining at end of tax year**
-
-(3) After each tax year, the entity must make a payment to the Commissioner—
-
-- (a) of an amount of income tax equal to the entity’s portfolio entity tax liability for the tax year for the investors in the entity at the end of the tax year, allowing for any payment made under subsection (2) or [section HL 25](#DLM1517582) by the entity for any of the investors; and
-- (b) within the period of 1 month beginning from the end of the tax year.
-
-**Entity not required to pay provisional tax**
-
-(4) The entity is not required to pay provisional tax under subpart [RC](#DLM1519798) (Provisional tax) for the tax year.
-
-**Notice of election**
-
-(5) The entity must give the Commissioner notice of an election to be subject to this section—
-
-- (a) in the prescribed form; and
-- (b) by the date by which the entity is required to choose a portfolio allocation period and portfolio calculation period for the tax year.
-
-Commissioner , income tax , interest , investor , notice , portfolio allocation period , portfolio calculation period , portfolio entity tax liability , portfolio investor class , portfolio investor exit period , portfolio tax rate entity , provisional tax , tax year
-
-2004 No 35 s [HL 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section HL 24(1B) heading: inserted, on 1 April 2008, by [section 426(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172623) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 24(1B): inserted, on 1 April 2008, by [section 426(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172623) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 24(2)(a): amended, on 1 April 2008, by [section 426(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172623) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 24(2)(b): substituted, on 1 April 2008, by [section 426(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172623) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-
-</details>
-
-<a id="DLM1517582"></a>
-
-#### HL 25 Optional payments of tax by portfolio tax rate entities
-
-**When this section applies**
-
-(1) This section applies when a portfolio tax rate entity pays an amount of tax under [section HL 22](#DLM1517576) or HL 24 and an investor reduces the portfolio investor interest for which the investor is a member of a portfolio investor class of the entity.
-
-**Optional payment**
-
-(2) The entity may pay an amount of income tax to the Commissioner that represents an amount of its portfolio entity tax liability for the investor and the investor’s portfolio investor interest for the tax year.
-
-**Time of optional payment**
-
-(3) A payment under this section must be made by—
-
-- (a) the end of the month beginning from the end of the month in which the portfolio calculation period ends, if paragraph (b) does not apply; or
-- (b) the 15 January following the end of the portfolio calculation period, if the portfolio calculation period ends in November.
-
-amount , Commissioner , income tax , investor , pay , portfolio calculation period , portfolio entity tax liability , portfolio investor interest , portfolio tax rate entity , tax year
-
-2004 No 35 s [HL 23B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section HL 25(1): amended, on 1 April 2008, by [section 427(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172624) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 25(3) heading: substituted, on 1 April 2008, by [section 427(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172624) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 25(3): substituted, on 1 April 2008, by [section 427(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172624) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-
-</details>
-
-### Results for investors
-
-<a id="DLM1517585"></a>
-
-#### HL 26 Portfolio investor allocated income and portfolio investor allocated loss
-
-**When this section applies**
-
-(1) This section applies to a person who is treated by a portfolio tax rate entity or portfolio investor proxy as an investor in a portfolio tax rate entity on a day in a tax year.
-
-**Portfolio investor allocated income for period**
-
-(2) The person is treated as deriving an amount of **portfolio investor allocated income** in an income year from the portfolio tax rate entity. The amount is equal to the greater of zero and the amount described in subsection (4) for portfolio allocation periods in the entity’s income year that ends in the person’s income year.
-
-**Portfolio investor allocated loss for period**
-
-(3) The person is treated as having an amount of **portfolio investor allocated loss** in an income year in relation to the portfolio tax rate entity. The amount is equal to,—
-
-- (a) for a portfolio tax rate entity that pays tax under [section HL 22](#DLM1517576) or HL 24, the greater of—
-  - (i) the amount by which zero is more than the amount described in subsection (4) for portfolio allocation periods in the entity’s income year that ends in the person’s income year:
-  - (ii) zero; or
-- (b) for a portfolio tax rate entity that pays tax under [section HL 23](#DLM1517578), zero.
+(2) The multi-rate PIE may use the tax credit under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) to satisfy its income tax liability for the tax year in relation to the investor. The amount of the credit is determined under subsection (3).
 
 **Amount**
 
-(4) The amount that determines whether an investor has portfolio investor allocated income or portfolio investor allocated loss for a period containing portfolio allocation periods is the total of the amounts calculated using the formula in subsection (5) for—
+(3) The total amount of the credits able to be used is the lesser of—
 
-- (a) each portfolio allocation period in the period; and
-- (b) each day of the portfolio allocation period; and
-- (c) each portfolio investor class to which the investor belongs on the day.
+- (a) the total amount of credits attributed to the investor as a member of any investor class for the calculation period together with any amount attributed to the investor in an earlier calculation period that remains unused:
+- (b) the amount of the PIE’s tax liability in relation to the investor as a member of any investor class for the calculation period or an earlier calculation period, and not met by any credit allocated to the earlier period.
 
-**Formula**
+**Use under exit calculation option**
 
-(5) The formula is—
+(4) For a multi-rate PIE that calculates its tax liability for a tax year using the exit calculation option under [section HM 42](#DLM2888801), the amount may be used for calculation periods earlier or later in the tax year, and in relation to different classes for the same investor.
+
+**Use under quarterly option**
+
+(5) For a multi-rate PIE that calculates its tax liability for a tax year using the quarterly calculation option under [section HM 43](#DLM2888803), the amount may be used only for the relevant calculation period and later periods in the tax year, and in relation to different classes for the same investor.
+
+amount , calculation period , income tax liability , investor , investor class , multi-rate PIE , PIE , quarter , tax credit , tax year , zero-rated investor
+
+2007 No 97 [s HL 29(10)–(12)](#DLM1517602)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 51: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888825"></a>
+
+#### HM 52 Use of foreign tax credits by zero-rated and certain exiting investors
+
+**When this section applies**
+
+(1) This section applies when a multi-rate PIE has a tax credit under [subpart LJ](#DLM1518099) (Tax credits for foreign income tax) that is attributable in a tax year to an investor who is—
+
+- (a) a zero-rated investor:
+- (b) an exiting investor who is treated under [section HM 61](#DLM2888845) as zero-rated.
+
+**Using tax credit to satisfy income tax liability**
+
+(2) The investor may use the tax credit under [section LS 3](#DLM1518356) or [LS 4](#DLM1518358) (which relate to the use of tax credits) to satisfy their income tax liability for the tax year. The amount of the credit is determined under subsection (3) or (4).
+
+**Amount**
+
+(3) The total amount of the credits able to be used is the lesser of—
+
+- (a) the total amount of the attributed foreign tax credits for the tax year or exit period, as applicable:
+- (b) the amount calculated by multiplying the attributed PIE income of the investor from the PIE for the tax year by,—
+  - (i) for an exiting investor described in subsection (1)(b), the notified investor rate in relation to the investor for the attribution period before their exit period; or
+  - (ii) for a zero-rated investor, their basic tax rate set out in [schedule 1](#DLM1523192) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year.
+
+**Amount for PIEs or proxies**
+
+(4) Despite subsection (3), the amount of the credit is the attributed amount if the investor is—
+
+- (a) a multi-rate PIE; or
+- (b) a proxy for an investor in a multi-rate PIE.
+
+amount , attributed PIE income , attribution period , exit period , foreign tax , income tax liability , investor , multi-rate PIE , notified investor rate , notify , PIE , tax credit , tax year , zero-rated investor
+
+2007 No 97 [s HL 29(7), (8)](#DLM1517602)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 52: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888827"></a>
+
+#### HM 53 Use of tax credits other than foreign tax credits by PIEs
+
+**When this section applies**
+
+(1) This section applies when a multi-rate PIE has—
+
+- (a) a tax credit under [Part L](#DLM1517891) (Tax credits and other credits) other than a tax credit under [subpart LJ](#DLM1518099) (Tax credits for foreign income tax); and
+- (b) the credit is attributable in a tax year to an investor in an investor class other than—
+  - (i) a zero-rated investor:
+  - (ii) an exiting investor who is treated under [section HM 61](#DLM2888845) as zero-rated.
+
+**Using tax credit to satisfy income tax liability**
+
+(2) The PIE may use the tax credit under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) to satisfy its income tax liability for the tax year in relation to the investor as a member of the class or of another investor class. A tax credit under this section is used only after the use of any credit under [section HM 52](#DLM2888825).
+
+**Amount**
+
+(3) The amount of the tax credit is the amount attributed.
+
+amount , income tax liability , investor , investor class , multi-rate PIE , tax credit , tax year , zero-rated investor
+
+2007 No 97 [s HL 29(13)](#DLM1517602)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 53: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888829"></a>
+
+#### HM 54 Use of tax credits other than foreign tax credits by investors
+
+**When this section applies**
+
+(1) This section applies when a multi-rate PIE has a tax credit under [Part L](#DLM1517891) (Tax credits and other credits) other than a tax credit under [subpart LJ](#DLM1518099) (Tax credits for foreign income tax), that is attributable in a tax year to an investor who is—
+
+- (a) a zero-rated investor:
+- (b) an exiting investor who is treated under [section HM 61](#DLM2888845) as zero-rated.
+
+**Using tax credit to satisfy income tax liability**
+
+(2) The investor may use the tax credit under [section LS 3](#DLM1518356) or [LS 4](#DLM1518358) (which relate to the use of tax credits) to satisfy their income tax liability for the tax year.
+
+**Amount**
+
+(3) The amount of the tax credit is the amount attributed.
+
+amount , income tax liability , investor , multi-rate PIE , tax credit , tax year , zero-rated investor
+
+2007 No 97 [s HL 29(7)(b)](#DLM1517602)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 54: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888831"></a>
+
+#### HM 55 Tax credits for losses
+
+A multi-rate PIE that has a negative amount arising under [section HM 47(5)](#DLM2888811) and has not chosen to calculate its tax liability using the provisional tax calculation option under [section HM 44](#DLM2888805) has a tax credit for a tax year under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs).
+
+amount , multi-rate PIE , provisional tax , tax credit , tax year
+
+2007 No 97[s HL 28](#DLM1517600)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 55: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### **Prescribed and notified rates for investors in multi-rate PIEs**
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888834"></a>
+
+#### HM 56 Prescribed investor rates: schedular rates
+
+The prescribed investor rate of an investor in a multi-rate PIE is determined under [schedule 6](#DLM2918738), table 1 (Prescribed rates: PIE investments and retirement scheme contributions).
+
+investor , multi-rate PIE , prescribed investor rate
+
+<details><summary>Amendment history</summary>
+
+- Section HM 56: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 49(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516248) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 56: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888836"></a>
+
+#### HM 57 Prescribed investor rates for certain investors: 0%
+
+An investor (a **zero-rated investor**) in a multi-rate PIE has a prescribed investor rate of 0% if they are resident in New Zealand and are—
+
+- (a) a company:
+- (b) an organisation or trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271) (which relate to charities):
+- (c) a proxy acting under [section HM 33](#DLM2888778):
+- (d) an exiting investor referred to in [section HM 61](#DLM2888845):
+- (e) a PIE or superannuation fund, other than a trustee who chooses a rate under [schedule 6](#DLM2918738), table 1, row 3 or 5 (Prescribed rates: PIE investments and retirement scheme contributions):
+- (f) a person who derives income as a trustee and does not choose a rate under [schedule 6](#DLM2918738), table 1, row 3, 5, or 7.
+
+company , exempt income , investor , multi-rate PIE , PIE , prescribed investor rate , resident in New Zealand , superannuation fund , trustee
+
+<details><summary>Amendment history</summary>
+
+- Section HM 57: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 49(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516248) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 57: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888838"></a>
+
+#### HM 58 Transitional rate for certain investors
+
+**When this section applies**
+
+(1) This section applies to a multi-rate PIE in relation to an income year that starts on or after 1 April 2010 and a person who—
+
+- (a) is an investor in the PIE; and
+- (b) has a notified investor rate of 19.5% on the last day of the preceding income year.
+
+**Rate applying**
+
+(2) The person's notified investor rate for income years that start on or after 1 April 2010 is treated as 21%.
+
+**Exception: new notified rate**
+
+(3) Subsection (2) does not apply if the person advises the PIE of a different notified investor rate for an income year.
+
+income year , multi-rate PIE , notified investor rate , notify
+
+<details><summary>Amendment history</summary>
+
+- Section HM 58: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 49(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516248) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 58: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888840"></a>
+
+#### HM 59 Prescribed investor rates for certain investors: 0%
+
+<details><summary>Amendment history</summary>
+
+- Section HM 59: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 49(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516248) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 59: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM2888843"></a>
+
+#### HM 60 Notified investor rates
+
+**Notifying PIE**
+
+(1) Despite [sections HM 56 to HM 58](#DLM2888834), an investor who has provided their tax file number to a multi-rate PIE may notify the PIE of the investor rate to be applied for a period (the **notified investor rate**). [Section 28B](../1994/166-tax-administration-act-1994.md#DLM1261636) of the Tax Administration Act 1994 sets out the requirements for the notice.
+
+**Time of notification**
+
+(2) The investor must give notice before the end of the relevant period.
+
+**Application of rate**
+
+(3) A multi-rate PIE must apply the investor rate last notified by an investor in relation to every day of the period. However, this subsection does not apply if the PIE has made a voluntary payment of tax under [section HM 45](#DLM2888807) that is intended to satisfy its income tax liability for the period in relation to the investor unless the rate last notified applies to the voluntary payment.
+
+**When chosen rate lower than rate in sections HM 56 to HM 58**
+
+(4) If an investor advises a notified investor rate that is lower than their prescribed investor rate that would apply under [sections HM 56 to HM 58](#DLM2888834), income attributed to them by the PIE is not excluded income of the investor under [sections CX 56](#DLM1513477) and [CX 56B](#DLM2891825) (which relate to attributed income of and distributions to certain investors in multi-rate PIEs).
+
+**When rate disregarded**
+
+(5) The Commissioner may notify a PIE to disregard an investor's notified investor rate if the Commissioner considers the rate is incorrect. The notification must include a rate for the investor that the Commissioner considers appropriate.
+
+**When no rate notified**
+
+(6) If an investor does not advise a multi-rate PIE of their notified investor rate, the rate applying for a period is 30%.
+
+Commissioner , excluded income , income , investor , multi-rate PIE , notify , notified investor rate , pay , PIE , prescribed investor rate , tax file number
+
+2007 No 97 [s YA 1](#DLM1520575)“portfolio investor rate”, “prescribed investor rate”
+
+<details><summary>Amendment history</summary>
+
+- Section HM 60: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 60 heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(2)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(2)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(4) heading: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(3)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(4): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(3)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(4): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(3)(c)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(6): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+<a id="DLM2888845"></a>
+
+#### HM 61 Certain exiting investors zero-rated
+
+Despite [section HM 60](#DLM2888843), the tax rate applying to an investor for a quarter is 0% if—
+
+- (a) the interest of the investor in a multi-rate PIE reaches the exit level or the investor has an exit period in a quarter in which they are attributed income from the PIE; and
+- (b) the PIE calculates and pays tax using the quarterly calculation option under [section HM 43](#DLM2888803); and
+- (c) the PIE does not choose to make voluntary payments under [section HM 45](#DLM2888807).
+
+income , investor , multi-rate PIE , pay , PIE , quarter
+
+2007 No 97 [s YA 1](#DLM1520575) “portfolio investor rate”, “prescribed investor rate”
+
+<details><summary>Amendment history</summary>
+
+- Section HM 61: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 61: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 51(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516256) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+### **Exit levels and periods**
+
+<a id="DLM2888848"></a>
+
+#### HM 62 Exit levels for investors
+
+An investor in a multi-rate PIE is treated as reaching the exit level when the PIE’s tax liability for the investor is equal to, or more than, the value of the investor’s interest in the PIE at the end of the exit period (the **exit level**).
+
+exit level , investor , investor interest , multi-rate PIE , PIE
+
+<details><summary>Amendment history</summary>
+
+- Section HM 62: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888851"></a>
+
+#### HM 63 Exit periods
+
+**When this section applies**
+
+(1) This section applies when an investor in a multi-rate PIE reaches the exit level during a tax year.
+
+**Exit period: exit calculation**
+
+(2) For a PIE that calculates its tax liability using the exit calculation option under [section HM 42](#DLM2888801), the investor’s exit period—
+
+- (a) begins with the day that is the later of the start of the tax year and the day on which the investor last became an investor; and
+- (b) ends on the day in the tax year when the exit level is reached.
+
+**Exit period: quarterly calculation**
+
+(3) For a PIE that calculates its tax liability using the quarterly calculation option under [section HM 43](#DLM2888803), the investor’s exit period is the quarter in which the exit level is reached plus a grace period of 5 working days after the end of the quarter.
+
+**Voluntary payments of tax**
+
+(4) Subsection (3) does not apply if the PIE voluntarily pays tax under [section HM 45](#DLM2888807).
+
+exit level , investor , multi-rate PIE , pay , PIE , quarter , tax year , working day
+
+2007 No 97 [s YA 1](#DLM1520575) “portfolio investor exit period”
+
+<details><summary>Amendment history</summary>
+
+- Section HM 63: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Treatment of losses by PIEs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Losses of certain multi-rate PIEs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888855"></a>
+
+#### HM 64 Use of investor classes’ losses
+
+**When this section applies**
+
+(1) This section applies when an investor class of a PIE that calculates and pays tax using the exit calculation or quarterly calculation options under [section HM 42](#DLM2888801) and [HM 43](#DLM2888803) has a tax loss under [section HM 35(7)](#DLM2888783) for a calculation period. But this section does not apply to a land loss as defined in [section HM 65(3)](#DLM2888857).
+
+**Amount not carried forward**
+
+(2) The amount is not included in a loss balance carried forward under [Part I](#DLM1517683) (Losses) to a later calculation period.
+
+**Tax credits**
+
+(3) To the extent to which the amount relates to an investor other than a zero-rated investor, the PIE has a tax credit under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs). The amount of the credit is calculated under [section HM 47(5)](#DLM2888811).
+
+amount , calculation period , investor class , land loss , loss balance , pay , PIE , tax credit , zero-rated investor
+
+2007 No 97 [s HL 32(1)](#DLM1517631)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 64: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888857"></a>
+
+#### HM 65 Use of land losses of investor classes
+
+**When this section applies**
+
+(1) This section applies when an investor class of a multi-rate PIE that calculates and pays tax using the exit calculation option or the quarterly calculation option under [section HM 42](#DLM2888801) or [HM 43](#DLM2888803) has a land loss for a calculation period.
+
+**Amount carried forward**
+
+(2) The amount of land loss may be included in a loss balance carried forward under [Part I](#DLM1517683) (Losses) to a later calculation period and used under [section HM 35(5)](#DLM2888783) to reduce an amount of taxable income from the class.
+
+**Meaning of land loss**
+
+(3) For the purposes of this section, a **land loss** means a tax loss under [section HM 35(7)](#DLM2888783) of an investor class of a PIE for a calculation period if, at the end of the period, the class has, through the investor interests of the members of the class, an entitlement to the distribution of the proceeds of the PIE's investments that—
+
+- (a) are investments in land or shares in a land investment company; and
+- (b) have a value that is more than 50% of the market value of all the PIE's investments in which the class has the entitlement.
+
+amount , calculation period , investor class , investor interest , land , land investment company , land loss , loss balance , market value , multi-rate PIE , pay , PIE , quarter , share , tax loss , taxable income
+
+2007 No 97 [s HL 32(2), (3)](#DLM1517631)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 65: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Formation losses
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888861"></a>
+
+#### HM 66 Formation losses carried forward to tax year
+
+**What this section applies to**
+
+(1) This section applies to an entity that becomes a PIE, other than a multi-rate PIE that calculates and pays tax using the exit calculation or quarterly calculation option under [section HM 42](#DLM2888801) or [HM 43](#DLM2888803), when the entity has a formation loss.
+
+**Amount carried forward**
+
+(2) The amount of formation loss may be included in a loss balance carried forward under [Part I](#DLM1517683) (Losses) to a tax year in which the entity is a PIE.
+
+amount , formation loss , loss balance , multi-rate PIE , pay , PIE , quarter , tax , tax year
+
+2007 No 97 [s HL 30(1), (2)](#DLM1517611)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 66: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888863"></a>
+
+#### HM 67 Formation losses carried forward to first quarter
+
+**When this section applies**
+
+(1) This section applies when an entity becomes a multi-rate PIE that—
+
+- (a) calculates and pays tax using the exit calculation or quarterly calculation option under [section HM 42](#DLM2888801) or [HM 43](#DLM2888803); and
+- (b) has a formation loss.
+
+**Amount carried forward**
+
+(2) The amount of formation loss may be carried forward under [Part I](#DLM1517683) (Losses) to the quarter in which the entity becomes a PIE.
+
+amount , formation loss , multi-rate PIE , pay , PIE , quarter
+
+2007 No 97 [s HL 30(1)](#DLM1517611)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 67: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888865"></a>
+
+#### HM 68 When formation losses carried forward are less than 5% of formation investment value
+
+If the total amount of formation loss carried forward under [section HM 67](#DLM2888863) is less than 5% of the total market value of the PIE’s investments at the time it becomes a PIE, it may allocate to an attribution period the amount not already allocated, when calculating under [section HM 35(5)](#DLM2888783) the taxable amount of an investor class for the attribution period.
+
+amount , attribution period , formation loss , investor class , market value , PIE taxable amount
+
+2007 No 97 [s HL 30(3)](#DLM1517611)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 68: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888867"></a>
+
+#### HM 69 When formation losses carried forward are 5% or more of formation investment value: 3-year spread
+
+**What this section applies to**
+
+(1) This section applies to spread the formation loss over the period of 3 years from the date the entity becomes a PIE when the amount of formation loss carried forward under [section HM 67](#DLM2888863) is 5% or more of the total market value of the PIE’s investments at the time it becomes a PIE.
+
+**Amount**
+
+(2) The maximum amount of formation loss that the PIE may allocate to an attribution period, when calculating under [section HM 35(5)](#DLM2888783) the taxable amount of an investor class for the attribution period, is the amount calculated using the formula—
 
 |  |  |
 | --- | --- |
-| investor fraction × (income – loss) | – (expenses – credits). |
-| days in allocation period |  |
+| initial loss × | days |
+| 1095. |  |
 
 **Definition of items in formula**
 
-(6) In the formula,—
+(3) In the formula,—
 
-- (a) **investor fraction** is the portfolio investor interest fraction of the investor as part of the portfolio investor class on the day:
-- (b) **income** is the amount under [section HL 20](#DLM1517554) of the portfolio class taxable income for the portfolio allocation period:
-- (c) **loss** is the amount under [section HL 20](#DLM1517554) of the portfolio class taxable loss for the portfolio investor class for the portfolio allocation period:
-- (d) **days in period** is the number of days in the portfolio allocation period:
-- (e) **expenses** is the total amount for the day in the portfolio allocation period of—
-  - (i) fees for ongoing management and administration services paid from or charged to the account of the investor as a member of the portfolio investor class:
-  - (ii) expenditure of the investor incurred in the investor's income year ending with the day and transferred under [subpart DV](#DLM1514131) (Expenditure specific to certain entities) to the entity:
-- (f) **credits** is the amount of credits for fees paid or credited by the entity to the account of the investor as a member of the portfolio investor class on the day in the portfolio allocation period.
+- (a) **initial loss** is the amount of formation loss:
+- (b) **days** is the number of days in the attribution period.
 
-amount , investor , portfolio allocation period , portfolio class taxable income , portfolio class taxable loss , portfolio investment entity , portfolio investor allocated income , portfolio investor allocated loss , portfolio investor class , portfolio investor interest fraction , portfolio investor proxy , tax year
+**Unused formation losses**
 
-2004 No 35 s [HL 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(4) For the purposes of the calculation of the amount in subsection (2), the formation loss includes any unused formation loss that was allocated to an earlier attribution period.
+
+**Treatment after 3-year period**
+
+(5) After the end of the period of 3 years referred to in subsection (1), any residual formation loss may be carried forward to a tax year in which the entity is a PIE under [section HM 66](#DLM2888861).
+
+amount , attribution period , formation loss , investor class , market value , PIE , tax year taxable amount
+
+2007 No 97 [s HL 30(4), (5)](#DLM1517611)
 
 <details><summary>Amendment history</summary>
 
-- Section HL 26(5) formula: amended, on 1 April 2008, by [section 428(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172625) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 26(6)(e): substituted, on 1 April 2008, by [section 428(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172625) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HM 69: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
-<a id="DLM1517597"></a>
+<a id="DLM2888870"></a>
 
-#### HL 27 Treatment of portfolio investor allocated loss for zero-rated portfolio investors and investors with portfolio investor exit period
+#### HM 70 Maximum amount of formation losses allocated by multi-rate PIEs to investor classes
 
-**When this section applies**
+**Maximum amount for allocation**
 
-(1) This section applies for an investor in a portfolio tax rate entity for a period in a tax year, if—
+(1) Despite [sections HM 68](#DLM2888865) and [HM 69](#DLM2888867), the maximum amount of formation loss that may be allocated, when calculating under [section HM 35(5)](#DLM2888783) the taxable amount of an investor class for an attribution period, is calculated using the formula—
 
-- (a) the investor is a zero-rated portfolio investor and the period is a tax year:
-- (b) the entity makes payments of income tax under [section HL 22](#DLM1517576) and the period is a portfolio investor exit period for the investor.
-
-**Deduction for excess of portfolio investor allocated loss**
-
-(2) The investor is allowed a deduction under [section DB 53(1)](#DLM1513736) (Portfolio investment entities: zero-rated portfolio investors and allocated losses) in the income year including the end of the portfolio tax rate entity's income year of an amount equal to the total amount of portfolio investor allocated loss under [section HL 26](#DLM1517585) for the period.
-
-amount , deduction , income tax , income year , investor , portfolio investor allocated loss , portfolio investor exit period , portfolio tax rate entity , tax year , zero-rated portfolio investor
-
-2004 No 35 s [HL 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section HL 27(2): amended, on 1 April 2008, by [section 429(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172627) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 27 list of defined terms **income tax**: inserted, on 1 April 2008, by [section 429(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172627) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 27 list of defined terms **portfolio allocation period**: repealed, on 1 April 2008, by [section 429(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172627) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 27 list of defined terms **portfolio investor allocated income**: repealed, on 1 April 2008, by [section 429(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172627) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 27 list of defined terms **portfolio tax rate entity**: inserted, on 1 April 2008, by [section 429(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172627) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-
-</details>
-
-### Tax credits for entity
-
-<a id="DLM1517600"></a>
-
-#### HL 28 Treatment of portfolio investor allocated loss for other investors
-
-**Investor in entity making payments of tax under [section HL 22](#DLM1517576)**
-
-(1) A portfolio tax rate entity that makes payments of tax under [section HL 22](#DLM1517576) has a tax credit under [section LS 1](#DLM1518352) (Tax credits for portfolio tax rate entities relating to certain investors) for a portfolio calculation period and an investor in a portfolio investor class if—
-
-- (a) the portfolio calculation period does not include a part of a portfolio investor exit period for the investor; and
-- (b) the investor is not a zero-rated portfolio investor.
-
-**Investor in entity making payments of tax under [section HL 24](#DLM1517580)**
-
-(2) A portfolio tax rate entity that makes payments of tax under [section HL 24](#DLM1517580) has a tax credit under [section LS 1](#DLM1518352), for a tax year and an investor as a member of a portfolio investor class, at the time that the entity would be required to make a payment of tax in relation to the tax year and the investor if the entity were liable, or were to have chosen to make such a payment instead of having a tax credit.
-
-amount , deduction , income year , investor , portfolio allocation period , portfolio investment entity , portfolio investor allocated income , portfolio investor allocated loss , portfolio investor rate , tax credit , tax year , zero-rated portfolio investor
-
-2004 No 35 s [HL 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1517602"></a>
-
-#### HL 29 Credits received by portfolio tax rate entity or portfolio investor proxy
-
-**When this section applies**
-
-(1) This section applies to an entity that receives an imputation credit, a credit for tax paid in a foreign country or territory, or a credit for tax paid or withheld if the entity is—
-
-- (a) a portfolio tax rate entity that has not made an election under [section HL 23](#DLM1517578):
-- (b) a portfolio investor proxy for an investor in a portfolio tax rate entity that has not made an election under [section HL 23](#DLM1517578).
-
-**Use of credit by entity**
-
-(2) The entity may not, except as allowed by this section,—
-
-- (a) use the credit to reduce the liability of the entity for income tax or to obtain a refund of income tax:
-- (b) attach the credit to any distribution or transfer the credit to any other person.
-
-**Tax credit allocated to investor**
-
-(3) For a portfolio allocation period and a portfolio investor class to which the entity allocates a credit, the amount of the credit that is allocated to an investor is the total of the amounts calculated using the formula in subsection (4) for each day of the period.
-
-**Formula**
-
-(4) The formula is—
-
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.h_spt.hl_sg.685_s.hl_29_ssg.692_ss.4_eqn.693_gph.694_v1.jpg)
+|  |  |
+| --- | --- |
+| class net income – | credits |
+| rate. |  |
 
 **Definition of items in formula**
 
-(5) In the formula in subsection (4),—
+(2) In the formula,—
 
-- (a) **credit** is the amount of the credit received by the entity in relation to the portfolio entity investment that gives rise to the credit:
-- (b) **class fraction** is the portfolio class fraction, of the investor’s portfolio investor class, in relation to the portfolio entity investment:
-- (c) **investor fraction** is the portfolio investor interest fraction of the investor:
-- (d) **days in period** is the number of days in the portfolio allocation period.
-
-**Application of subsections (7) to (11)**
-
-(6) For an investor in a portfolio tax rate entity who is allocated under subsection (3) credits for a portfolio calculation period in an income year of the entity,—
-
-- (a) subsections (7) and (8) apply to the credits, and the credits are allocated to the income year in which the entity's income year ends, if—
-  - (i) the investor is a zero-rated portfolio investor:
-  - (ii) the investor is not a zero-rated portfolio investor and the entity makes payments of tax under [section HL 22](#DLM1517576) and the portfolio calculation period includes part of a portfolio investor exit period:
-- (b) subsections (10) and (11) apply to the credits if paragraph—
-- (a) does not apply.
-
-**Zero-rated portfolio investors and certain investors having portfolio investor exit period: credit**
-
-(7) The investor is treated as receiving for the allocated credits, for the tax year corresponding to the investor's income year or, in the case of an investor having a portfolio investor exit period, for the quarter to which the portfolio investor exit period relates,—
-
-- (a) a credit against income tax payable by the investor of the amount given by subsection (8) if—
-  - (i) the credits are under [subpart LJ](#DLM1518099) (Tax credits for foreign income tax); and
-  - (ii) the investor is not a portfolio tax rate entity or portfolio investor proxy; or
-- (b) the allocated amount of each type of credit if—
-  - (i) the credits are not under [subpart LJ](#DLM1518099):
-  - (ii) the investor is a portfolio tax rate entity or portfolio investor proxy.
-
-**Amount of credit for foreign tax: zero-rated portfolio investors, other than portfolio tax rate entities and portfolio investor proxies, and investors having portfolio investor exit period**
-
-(8) An investor to whom subsection (7)(a) applies is treated as receiving for the tax year, for credits under subpart [LJ](#DLM1518099), a credit that is the lesser of—
-
-- (a) the amount of the allocated credits:
-- (b) the amount calculated by multiplying the amount of portfolio investor allocated income for the investor for the tax year by,—
-  - (i) for an investor other than a zero-rated portfolio investor, the investor’s portfolio investor rate for the portfolio allocation period ending before the investor’s portfolio investor exit period; or
-  - (ii) for a zero-rate portfolio investor, the basic rate of tax for the investor for the tax year under [schedule 1](#DLM1523192) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
-
-**Investor with portfolio investor exit period for interest in entity that makes payments under section HL 24**
-
-(9) *\[Repealed\]*
-
-**Other investors: credit for entity for foreign tax credits**
-
-(10) The entity is treated as receiving for the tax year of the portfolio calculation period, for credits under subpart [LJ](#DLM1518099) allocated to a portfolio investor class and an investor other than a zero-rated portfolio investor as a member of the portfolio investor class, a credit of an amount set out in subsection (12) against income tax payable by the entity as described in subsection (11).
-
-**Use of credit**
-
-(11) The credit is against income tax payable by the entity for—
-
-- (a) the portfolio calculation period and portfolio calculation periods—
-  - (i) later in the tax year, if the entity pays tax under [section HL 22](#DLM1517576); or
-  - (ii) earlier or later in the tax year, if the entity pays tax under [section HL 24](#DLM1517580); and
-- (b) the investor as a member of—
-  - (i) the portfolio investor class:
-  - (ii) another portfolio investor class, if the entity chooses such a use for the credit.
-
-**Amount of credit**
-
-(12) The amount of the credit is the lesser of the following:
-
-- (a) the total of—
-  - (i) the credits allocated to the portfolio calculation period and the investor as a member of the portfolio investor class; and
-  - (ii) the credits allocated to earlier portfolio calculation periods in the tax year and the investor that are not used by the entity as a credit against income tax payable for those portfolio calculation periods and for the investor as a member of the portfolio investor class or another portfolio investor class:
-- (b) the amount of the entity’s portfolio entity tax liability—
-  - (i) for the investor as a member of the portfolio investor class or another portfolio investor class; and
-  - (ii) the portfolio calculation period and earlier portfolio calculation periods in the tax year; and
-  - (iii) not met by a credit allocated to an earlier portfolio calculation period.
-
-**Other investor: credit for entity for other credits**
-
-(13) The amount of the credits not under subpart [LJ](#DLM1518099) allocated to the investor under subsection (3) is treated as—
-
-- (a) a credit against tax payable by the entity of the amount that is the lesser of the following:
-  - (i) the amount of the credits:
-  - (ii) the amount referred to in subsection (12)(b):, reduced by the amount of the credit given by subsection (12):
-- (b) a tax credit under [section LS 1](#DLM1518352) (Tax credits for portfolio tax rate entities relating to certain investors), for the entity and the portfolio calculation period, of the amount of the credits that is not used under paragraph (a).
-
-amount , income tax , investor , net income , portfolio allocation period , portfolio class fraction , portfolio entity investment , portfolio investment entity , portfolio investor allocated income , portfolio investor class , portfolio investor exit period , portfolio investor interest fraction , portfolio investor proxy , tax credit , tax year , zero-rated portfolio investor
-
-2004 No 35 s [HL 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section HL 29(6) heading: substituted, on 1 April 2008, by [section 430(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172628) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 29(6): substituted, on 1 April 2008, by [section 430(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172628) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 29(6)(a)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 290(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400626) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 29(7) heading: substituted, on 1 April 2008, by [section 430(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172628) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 29(7): substituted, on 1 April 2008, by [section 430(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172628) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 29(7): amended (with effect on 1 April 2008), on 6 October 2009, by [section 290(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400626) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 29(8) heading: substituted, on 1 April 2008, by [section 430(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172628) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 29(8)(b)(ii): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 29(9) heading: repealed, on 1 April 2008, by [section 430(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172628) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 29(9): repealed, on 1 April 2008, by [section 430(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172628) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 29(11)(a)(i): amended (with effect on 1 April 2008), on 6 October 2009, by [section 290(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400626) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 29(11)(a)(ii): amended, on 1 April 2008, by [section 430(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172628) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 29(11)(b): substituted, on 1 April 2008, by [section 430(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172628) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 29(13)(a)(ii): amended, on 1 April 2008, by [section 430(7)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172628) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 29(13)(a)(ii): amended, on 1 April 2008, by [section 430(7)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172628) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-
-</details>
-
-### Treatment of losses for entity
-
-<a id="DLM1517611"></a>
-
-#### HL 30 Portfolio entity formation loss
-
-**Portfolio entity formation loss**
-
-(1) The portfolio entity formation loss of a portfolio investment entity is the total amount for the entity, at the time the entity becomes a portfolio investment entity, of a loss balance arising from a period ending before the entity becomes a portfolio investment entity that may be carried forward under subpart [IA](#DLM1517684) (General rules for tax losses) to the quarter in which the entity becomes a portfolio investment entity.
-
-**Carrying forward portfolio entity formation loss of entity other than portfolio tax rate entity**
-
-(2) The portfolio entity formation loss of a portfolio investment entity that is not a portfolio tax rate entity or that makes payments of income tax under [section HL 23](#DLM1517578) may be carried forward under subpart [IA](#DLM1517684) to an income year in which the entity is a portfolio investment entity.
-
-**Amount of formation loss available for allocation**
-
-(3) The maximum amount of portfolio entity formation loss that a portfolio tax rate entity may allocate to a portfolio allocation period (the **relevant period**) is—
-
-- (a) the amount of the loss that has not been allocated to an earlier portfolio allocation period if, at the time the entity becomes a portfolio investment entity, the amount of the loss is less than 5% of the total market value of the entity’s portfolio entity investments; or
-- (b) the amount calculated using the formula in subsection (4), if paragraph (a) does not apply.
-
-**Formula**
-
-(4) The formula referred to in subsection (3)(b) is—
-
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.h_spt.hl_sg.705_s.hl_30_ssg.709_ss.4_eqn.710_gph.711_v1.jpg)
-
-**Definition of items in formula**
-
-(5) In the formula in subsection (4),—
-
-- (a) **initial loss** is the amount of portfolio entity formation loss at the time the entity becomes a portfolio investment entity:
-- (b) **days** is—
-  - (i) the number of days in the period beginning with the day on which the entity becomes a portfolio investment entity and ending on the last day of the relevant period, if that number is less than or equal to 1095; or
-  - (ii) 1095, if paragraph (a) does not apply:
-- (c) **loss used** is the amount of portfolio entity formation loss allocated to portfolio allocation periods before the relevant period.
-
-**Amount of formation loss available for allocation to investor class**
-
-(6) The maximum amount of portfolio entity formation loss that a portfolio tax rate entity may allocate to a portfolio investor class for a relevant period is the lesser of the following amounts:
-
-- (a) the maximum amount of portfolio entity formation loss for the relevant period set out in subsection (3):
-- (b) the amount calculated using the formula—
-
-  ![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.h_spt.hl_sg.705_s.hl_30_ssg.713_ss.6_p.b_eqn.714_gph.715_v1.jpg)
-
-**Definition of items in formula**
-
-(7) In the formula in subsection (6)(b),—
-
-- (a) **class net income** is the amount of portfolio class net income for the portfolio investor class for the portfolio allocation period:
-- (b) **credits** is the total amount allocated to the portfolio investor class and the relevant period of—
+- (a) **class net income** is the amount of the net income of the investor class for the period under [section HM 35(4)](#DLM2888783):
+- (b) **credits** is the total amount attributed to the investor class for the period of—
   - (i) imputation credits:
   - (ii) Maori authority credits:
-  - (iii) credits for RWT:
+  - (iii) RWT credits:
   - (iv) FDP credits:
-- (c) **rate** is the rate of tax for companies set out in [schedule 1, part A, clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits).
+- (c) **rate** is the basic rate for companies set out in [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
-amount , FDP credit , imputation credit , loss balance , Maori authority credit , net income , portfolio allocation period , portfolio class net income , portfolio entity formation loss , portfolio entity investment , portfolio investment entity , portfolio investor class , portfolio tax rate entity , RWT , tax credit
+amount , attribution period , company , FDP credit , formation loss , imputation credit , investor class , Maori authority credit , net income , RWT
 
-2004 No 35 s [HL 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2007 No 97 [s HL 30(6), (7)](#DLM1517611)
 
 <details><summary>Amendment history</summary>
 
-- Section HL 30(7)(c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 291](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178592) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 70: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
-<a id="DLM1517624"></a>
-
-#### HL 31 Portfolio class taxable income and portfolio class taxable loss for tax year
-
-**Portfolio class taxable income for tax year**
-
-(1) The **portfolio class taxable income** under this section for a portfolio investor class for a tax year is—
-
-- (a) the amount calculated for the tax year under subsection (3), if the calculated amount is more than zero; or
-- (b) zero, if paragraph (a) does not apply.
-
-**Portfolio class taxable loss for tax year**
-
-(2) The **portfolio class taxable loss** under this section for a portfolio investor class for a tax year is—
-
-- (a) the amount by which zero exceeds the amount calculated for the tax year under subsection (3), if the calculated amount is less than zero; or
-- (b) zero, if paragraph (a) does not apply.
-
-**Calculation of amount for tax year**
-
-(3) The amount calculated under this subsection for the portfolio investor class and the tax year is the total of the amounts calculated for each portfolio allocation period in the tax year using the formula—
-
-class tax income − class tax loss.
-
-**Definition of items in formula**
-
-(4) The items in the formula are defined in subsections (5) and (6).
-
-**Class tax income**
-
-(5) **Class tax income** is the amount of the portfolio class taxable income under [section HL 20](#DLM1517554) of the portfolio investor class for the portfolio allocation period.
-
-**Class tax loss**
-
-(6) **Class tax loss** is the amount of the portfolio class taxable loss under [section HL 20](#DLM1517554) of the portfolio investor class for the portfolio allocation period.
-
-amount , portfolio allocation period , portfolio class taxable income , portfolio class taxable loss , portfolio investor class , portfolio investor interest fraction , tax year
-
-2004 No 35 s [HL 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1517631"></a>
-
-#### HL 32 Treatment of portfolio class taxable loss and portfolio class land loss for tax year
-
-**Portfolio class taxable loss for tax year other than portfolio class land loss**
-
-(1) If a portfolio investor class of an entity paying tax under [section HL 22](#DLM1517576) or HL 24 has, for a portfolio calculation period, a portfolio class taxable loss that is not a portfolio class land loss, the portfolio class taxable loss may not be carried forward to a later portfolio calculation period.
-
-**Portfolio class land loss for tax year**
-
-(2) If a portfolio investor class has a portfolio class land loss for a portfolio calculation period, the portfolio class land loss may be carried forward for the portfolio investor class to following portfolio calculation periods and used to reduce the amount of portfolio class taxable income under [section HL 20](#DLM1517554) for a later portfolio allocation period.
-
-**Meaning of portfolio class land loss**
-
-(3) A portfolio class land loss, for a portfolio investor class, means the portfolio class taxable loss of the portfolio investor class for a portfolio calculation period—
-
-- (a) at the end of which, the class has interests in portfolio entity investments that—
-  - (i) are investments in land or shares in a portfolio land company; and
-  - (ii) have a portfolio class investment value that is more than 50% of the portfolio class investment value for all portfolio entity investments in which the class has interests; and
-- (b) for which the class has a portfolio class taxable loss of more than zero.
-
-land , net income , net loss , portfolio class investment value , portfolio class land loss , portfolio class taxable income , portfolio class taxable loss , portfolio entity investment , portfolio investment entity , portfolio investor class , portfolio land company , tax year
-
-2004 No 35 s [HL 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-### Portfolio investor proxies
-
-<a id="DLM1517634"></a>
-
-#### HL 33 Portfolio investor proxies
-
-**Eligibility of person to be portfolio investor proxy**
-
-(1) An entity is eligible to be a portfolio investor proxy for an investor in a portfolio investment entity for a portfolio allocation period if—
-
-- (a) the portfolio investment entity is not a portfolio listed company; and
-- (b) the entity holds a portfolio investor interest for an investor in the portfolio investment entity; and
-- (c) the entity gives to the portfolio investment entity—
-  - (i) a notice that the entity is holding the portfolio investor interest as a portfolio investor proxy; and
-  - (ii) other information that the Commissioner requires the entity to provide with the notice.
-
-**Role of portfolio investor proxy**
-
-(2) An entity who is a portfolio investor proxy holding a portfolio investor interest for an investor for a portfolio allocation period must perform the responsibilities given by subsection (3) in relation to amounts allocated to the entity as holder of the interest for the period as if—
-
-- (a) the entity were a portfolio investment entity; and
-- (b) the portfolio investor interest were an interest of the investor in the income of the entity; and
-- (c) the portfolio investor allocated income, portfolio investor allocated loss, and distributions received by the entity for the investor were income or loss—
-  - (i) of the entity; and
-  - (ii) to which the investor is entitled by the portfolio investor interest.
-
-**Responsibilities of portfolio investor proxy**
-
-(3) The responsibilities of an entity referred to in subsection (2) in relation to amounts allocated to the entity are to—
-
-- (a) allocate, to the investor, portfolio investor allocated income and portfolio investor allocated loss for the portfolio allocation period; and
-- (b) distribute, to the investor, distributions and credits for the period; and
-- (c) pay income tax on portfolio investor allocated income for the period; and
-- (d) adjust the portfolio investor interest of the investor, or the distributions to the investor, to reflect the effect of the investor’s portfolio investor rate on the amount of distributions under paragraph (b) and payments under paragraph (c); and
-- (e) provide to the Commissioner—
-  - (i) returns relating to the allocations, distributions, credits, and payments referred to in paragraphs (a) to (c); and
-  - (ii) other information that the Commissioner requires the entity to provide; and
-- (f) provide to each portfolio investment entity in which the portfolio investor proxy holds portfolio investor interests for investors in a portfolio investor class, information concerning the investors and the portfolio investor interests that may be relevant to whether the portfolio investment entity meets the eligibility requirements for the entity.
-
-Commissioner , income , income tax , investor , loss , notice , portfolio allocation period , portfolio investment entity , portfolio investor allocated income , portfolio investor allocated loss , portfolio investor class , portfolio investor interest , portfolio investor proxy , portfolio investor rate , tax year
-
-2004 No 35 s [HL 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+### **Elections and consequences**
 
 <details><summary>Amendment history</summary>
 
-- Section HL 33(3)(d): amended, on 1 April 2008, by [section 431](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172629) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888874"></a>
+
+#### HM 71 Choosing to become PIE
+
+An entity that, at the time of election, meets the requirements of the entry rules in [sections HM 8 to HM 10](#DLM2888721), [HM 17](#DLM2888739), [HM 18](#DLM2888741), and [HM 20](#DLM2888745), except to the extent to which the relevant requirement is said not to be applicable to the entity, may choose to become a PIE by notifying the Commissioner under [section 31B](../1994/166-tax-administration-act-1994.md#DLM350795) of the Tax Administration Act 1994.
+
+Commissioner , notify , PIE
+
+2007 No 97 [s HL 11(1), (3)](#DLM2888727)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 71: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888876"></a>
+
+#### HM 72 When elections take effect
+
+**Notice of election**
+
+(1) An election under [section HM 71](#DLM2888874) to become a PIE takes effect on the latest of the following dates:
+
+- (a) the date the entity is formed:
+- (b) the date set out in the notice:
+- (c) 30 days before the Commissioner receives the notice.
+
+**When entity does not meet basic requirements**
+
+(2) Despite subsection (1), an entity's election to become a PIE does not take effect if, in the period ending 12 months after the date on which the election would be effective,—
+
+- (a) the entity cancels the election:
+- (b) an event or situation arises that means the entity would lose PIE status under any of [sections HM 24 to HM 28](#DLM2888756) because the requirements of [sections HM 11 to HM 16](#DLM2888727) were not met in each quarter of the 12-month period.
+
+**Notice of cancellation**
+
+(3) An election under [section HM 29](#DLM2888768) to cancel PIE status takes effect on the latest of the following dates:
+
+- (a) the date the entity became a PIE:
+- (b) the date set out in the notice:
+- (c) the date on which the Commissioner receives the notice.
+
+Commissioner , notice , PIE
+
+2007 No 97 [ss HL 11(2), (2B), (4)](#DLM1517525), [HL 13(1), (4)](#DLM1517530), [HL 15(2)](#DLM1517535)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 72: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 72(2)(b): substituted, on 1 April 2010 (applying for income years beginning on or after 1 April 2010), by [section 52(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516257) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+<a id="DLM2888878"></a>
+
+#### HM 73 Transition: provisional tax
+
+**When this section applies**
+
+(1) This section applies when an entity chooses to become a PIE in an income year and has an increased liability for provisional tax for the income year because of the election.
+
+**Penalties and interest**
+
+(2) The entity is not liable to pay any penalty or interest for which it would otherwise be liable for an inaccuracy arising from the increased liability in—
+
+- (a) an estimate of provisional tax made before the election:
+- (b) a payment of provisional tax due before the end of the 2-month period that starts when the election takes effect.
+
+**Tax liability**
+
+(3) An entity that becomes a PIE in a tax year and is liable to pay an amount of income tax because of the disposal and reacquisition referred to in [section HM 75](#DLM2888882) may satisfy the tax liability by paying the Commissioner at least—
+
+- (a) one third of the liability in the tax year; and
+- (b) one half of the balance remaining after a payment under paragraph (a) in the tax year after that in which the entity became a PIE; and
+- (c) the balance owing after the payments under paragraphs (a) and (b) in the second tax year after that in which the entity became a PIE.
+
+amount  , Commissioner , income tax , income year , pay , PIE , provisional tax , tax year
+
+2007 No 97 [s HL 14](#DLM1517532)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 73: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888880"></a>
+
+#### HM 74 Transition: entities with non-standard income years
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) an entity with a non-standard income year chooses to become a PIE; and
+- (b) the entity calculates and pays its tax liability using the exit calculation or quarterly calculation option under [section HM 42](#DLM2888801) or [HM 43](#DLM2888803).
+
+**Consequential changes in balance date**
+
+(2) [Section 39](../1994/166-tax-administration-act-1994.md#DLM351177) of the Tax Administration Act 1994 applies as if—
+
+- (a) the day before that on which the election takes effect were the original balance date of the entity; and
+- (b) the next 31 March after the election takes effect were a new balance date approved by the Commissioner for the entity.
+
+Commissioner , non-standard income year , pay , PIE , quarter
+
+2007 No 97 [s HL 13(2)](#DLM1517530)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 74: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888882"></a>
+
+#### HM 75 Transition: treatment of shares held in certain companies
+
+**When subsection (2) applies**
+
+(1) Subsection (2) applies when—
+
+- (a) an entity chooses to become a PIE; and
+- (b) before the election takes effect—
+  - (i) the entity holds a share in relation to which the proceeds of disposal would be excluded income under [section CX 55(3)(a) and (b)](#DLM1513475) (Proceeds from disposal of investment shares) once the entity becomes a PIE:
+  - (ii) the entity is a share supplier in a returning share transfer in relation to that type of share; and
+- (c) the share is in a company that is not a PIE and does not become a PIE within 6 months from the date on which the entity became a PIE.
+
+**Disposal and reacquisition**
+
+(2) The entity is treated as—
+
+- (a) disposing of the share to another person; and
+- (b) receiving consideration of an amount that equals the market value of the share at the time; and
+- (c) reacquiring the share from the other person for the same consideration.
+
+**Timing**
+
+(3) The disposal and reacquisition is treated as occurring on the day before that on which the election takes effect.
+
+**When subsection (5) applies**
+
+(4) Subsection (5) applies when an entity—
+
+- (a) loses PIE status under any of [sections HM 24 to HM 28](#DLM2888756) or chooses to cancel PIE status under [section HM 29](#DLM2888768); and
+- (b) holds a share in relation to which the proceeds of disposal would be excluded income under [section CX 55(3)(a) and (b)](#DLM1513475) while the entity is a PIE.
+
+**Disposal and reacquisition**
+
+(5) The entity is treated as—
+
+- (a) disposing of the share to another person; and
+- (b) receiving consideration of an amount that equals the market value of the share at the time; and
+- (c) reacquiring the share from the other person for the same consideration.
+
+**Timing**
+
+(6) The disposal and reacquisition is treated as occurring on the day before PIE status is lost.
+
+amount , company , exempt income , market value , PIE , returning share transfer , share , shareholder
+
+2007 No 97 [ss HL 13(3)](#DLM1517530), [HL 15(3)](#DLM1517535)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 75: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2888884"></a>
+
+#### HM 76 Transition: FDPA companies
+
+When an FDPA company becomes a PIE during a tax year, the balance of the company’s FDP account at the end of the tax year for the purposes of [section RM 21(2)(c)](#DLM1520458) (Refunds when loss balances used to reduce net income) is equal to the balance of the FDP account immediately before the company becomes a PIE.
+
+FDP account , FDPA company , PIE , tax year
+
+2007 No 97 [s HL 13(3B)](#DLM1517530)
+
+<details><summary>Amendment history</summary>
+
+- Section HM 76: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -51636,6 +53004,74 @@ limited partnership , partner , partnership
 
 </details>
 
+<a id="DLM2900100"></a>
+
+#### HZ 5 Transitional provisions for PIE rules
+
+**Intention of new law**
+
+(1) The PIE rules are the provisions of the [Income Tax Act 2007](#DLM1512300) relating to portfolio investment entities in rewritten form, and are intended to have the same effect as the relevant corresponding provisions of the Income Tax Act 2007. Subsection (3) overrides this subsection.
+
+**Using old law as interpretation guide**
+
+(2) Unless subsection (3) applies, in circumstances where the meaning of a PIE rule (the **new law**) is unclear or gives rise to absurdity—
+
+- (a) the wording of the provisions of the [Income Tax Act 2007](#DLM1512300) relating to portfolio investment entities that correspond to and are replaced by the PIE rules (the **old law**) must be used to determine the correct meaning of the new law; and
+- (b) it can be assumed that a corresponding old law provision exists for each new law provision.
+
+**Limits to subsections (1) and (2)**
+
+(3) Subsections (1) and (2) do not apply in the case of—
+
+- (a) a PIE rule that repeals an old law and replaces it with a new law:
+- (b) a PIE rule that is amended after the commencement of [section 292(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of this Act, with effect from the date on which the amendment comes into force.
+
+PIE rules , portfolio investment entity
+
+<details><summary>Amendment history</summary>
+
+- Section HZ 5: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 295(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2900102"></a>
+
+#### HZ 6 Saving of binding rules relating to portfolio investment entities
+
+**When, and extent to which, this section applies**
+
+(1) This section applies when, and to the extent to which,—
+
+- (a) before the commencement of this Act,—
+  - (i) an applicant has applied for a private ruling, a product ruling, or a status ruling, on an arrangement that is entered into, or that the applicant seriously contemplates will be entered into, before the commencement of this Act:
+  - (ii) a public ruling is issued; and
+- (b) the binding ruling is about a provision of the [Income Tax Act 2007](#DLM1512300) relating to portfolio investment entities (the **old law**) that corresponds to and is replaced by the PIE rules; and
+- (c) the PIE rules corresponding to the old law (the **new law**) come into force on 1 April 2010; and
+- (d) the binding ruling—
+  - (i) continues to exist at the commencement of this Act:
+  - (ii) is made after the commencement of this Act in relation to an old law before 1 April 2010:
+  - (iii) is made in relation to an old law provision of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to which [section ZA 4](#DLM1523182) (Saving of binding rulings) of the Income Tax Act 2007 applies, that continues to exist at the commencement of this Act; and
+- (e) in the absence of this section, the commencement of this Act would mean that the binding ruling would cease to apply because of [section 91G](../1994/166-tax-administration-act-1994.md#DLM354156) of the Tax Administration Act 1994.
+
+**Ruling about new law**
+
+(2) The binding ruling is treated as if it were made about the new law, so that the effect of the ruling at the commencement of this Act is the same as its effect before the commencement.
+
+**No confirmation rulings**
+
+(3) To the extent to which a binding ruling continued by subsection (2) exists and applies to an arrangement, or to a person and an arrangement, the Commissioner must not make a binding ruling on how—
+
+- (a) the new law applies to the arrangement or to the person and the arrangement; or
+- (b) this subsection applies to the arrangement or to the person and the arrangement.
+
+arrangement , binding ruling , Commissioner , PIE rules , portfolio investment entity
+
+<details><summary>Amendment history</summary>
+
+- Section HZ 6: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 295(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
 <a id="DLM2719500"></a>
 
 #### HZ 7 Saving of binding rulings relating to settlements on trusts
@@ -51951,11 +53387,11 @@ company , consolidated group , group of companies , tax loss
 
 (9) The general rules do not apply to an amount that an associated person has remitted as a condition of a new start grant under [section CX 48](#DLM1513450) (Amounts remitted as condition of new start grant) or EW 46 (Consideration when debtor released as condition of new start grant).
 
-**Net losses of portfolio tax rate entities**
+**Net losses of multi-rate PIEs**
 
-(10) The general rules do not apply to a portfolio tax rate entity’s net loss that does not pay tax under [section HL 23](#DLM1517578) (Payments of tax by portfolio tax rate entity choosing to pay provisional tax).
+(10) The general rules do not apply to a multi-rate PIE's net loss when the PIE does not calculate and pay tax using the provisional tax calculation option under [section HM 44](#DLM2888805) (Provisional tax calculation option).
 
-amount , associated person , attributed CFC net loss , FIF net loss , LAQC , life insurer , loss-attributing qualifying company , loss balance , mining company , mining permit area , net loss , new start grant , non-resident mining operator , pay , permit area , petroleum mining company , policyholder net loss , portfolio tax rate entity , ring-fenced tax loss , resident mining operator , tax , tax loss component
+amount , associated person , attributed CFC net loss , FIF net loss , LAQC , life insurer , loss-attributing qualifying company , loss balance , mining company , mining permit area , multi-rate PIE , net loss , new start grant , non-resident mining operator , pay , permit area , petroleum mining company , PIE , policyholder net loss , provisional tax , ring-fenced tax loss , resident mining operator , tax , tax loss component
 
 2004 No 35 ss DV 5(4)(b), DV 7(2), EY 42(10), HG 16, IE 1(2BB), (2C), IE 3(5), IE 4(6), IG 4(4), IG 5(4), IG 7(2), (3), IH 1, IH 2(1), IH 3–IH 5, II 1(1), (2)
 
@@ -51967,7 +53403,13 @@ amount , associated person , attributed CFC net loss , FIF net loss , LAQC , lif
 - Section IA 7(5): amended (with effect on 1 April 2008), on 6 October 2009, by [section 296(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 7 December 2009, by [section 59(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 296(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7(10) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 296(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7(10): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 296(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **loss balance**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 7 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 296(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms **PIE**: inserted, on 1 April 2010, by [section 296(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 296(6)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms **provisional tax**: inserted, on 1 April 2010, by [section 296(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **ring-fenced tax loss**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -52117,12 +53559,12 @@ commonality period , company , tax loss , tax year
 
 (2) A company is treated as part of a group of companies at a particular time or for a particular period if the minimum common interests referred to in subsection (1) exist at the relevant time or are kept for the whole of the relevant period. But it is not necessary that the group of persons holding the interests stays the same for the whole of the relevant period.
 
-**When portfolio tax rate entities included in group**
+**When multi-rate PIEs included in group**
 
-(2B) In relation to 2 or more companies of which 1 is a portfolio tax rate entity, the companies are treated as a group of companies at a particular time or for a particular period if—
+(2B) In relation to 2 or more companies of which 1 is a multi-rate PIE, the companies are treated as a group of companies at a particular time or for a particular period if—
 
-- (a) the portfolio tax rate entity owns 100% of the voting interests in the other companies; and
-- (b) the other companies in the group are either portfolio tax rate entities or portfolio land companies.
+- (a) the PIE owns 100% of the voting interests in the other companies; and
+- (b) the other companies in the group are either multi-rate PIEs or land investment companies.
 
 **Measuring common voting interests**
 
@@ -52132,16 +53574,22 @@ commonality period , company , tax loss , tax year
 
 (4) In subsection (1)(b), if the percentage interests are the same for each company, a person’s common market value interest in the relevant companies at a particular time is the percentage of their market value interests under [section YC 3](#DLM1523063) (Market value interests) in each of the companies at that time. If the percentage interests in the companies differ, the percentage that counts is the lowest percentage market value interest in each of the companies for the period.
 
-common market value interest , common voting interest , company , group of companies , group of persons , market value circumstance , market value interest , portfolio land company , portfolio tax rate entity , voting interest
+common market value interest , common voting interest , company , group of companies , group of persons , land investment company , market value circumstance , market value interest , multi-rate PIE , voting interest
 
 2004 No 35 s [IG 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (5)
 
 <details><summary>Amendment history</summary>
 
+- Section IC 3(2B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 298(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3(2B) heading: inserted, on 1 April 2008, by [section 432(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172630) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section IC 3(2B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 298(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3(2B): inserted, on 1 April 2008, by [section 432(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172630) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section IC 3(2B)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 298(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IC 3 list of defined terms **land investment company**: inserted, on 1 April 2010, by [section 298(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IC 3 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 298(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IC 3 list of defined terms **portfolio land company**: repealed, on 1 April 2010, by [section 298(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms **portfolio land company**: inserted, on 1 April 2008, by [section 432(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172630) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section IC 3 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 298(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -54070,7 +55518,7 @@ Commissioner , foreign attributed income , foreign income tax , imputation credi
 - (d) subpart [LF](#DLM1518065) (Tax credits for foreign dividend payment (FDP) credits):
 - (db) [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development), although modified by [section LH 2(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) (Tax credits relating to expenditure on research and development):
 - (e) subpart [LO](#DLM1518260) (Tax credits for Maori authority credits):
-- (f) [section LS 1](#DLM1518352) (Tax credits for portfolio tax rate entities and investors).
+- (f) [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs).
 
 **Use of credits**
 
@@ -54098,6 +55546,7 @@ Compare note: There is no subpart LH in the ITA 04 (SH)
 - Section LA 6(1)(db): inserted, on 1 April 2008, by [section 433(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172631) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LA 6(1)(e): amended (with effect on 1 April 2008), on 6 October 2009, by [section 308(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LA 6(1)(f): added (with effect on 1 April 2008), on 6 October 2009, by [section 308(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LA 6(1)(f): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 308(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LA 6 compare note: amended, on 1 April 2008, by [section 433(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172631) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -54244,13 +55693,22 @@ agent , amount , pay , provisional tax , tax credit , tax year
 
 (2) No credit exists under subsection (1) for an amount of tax for resident passive income that is a replacement payment.
 
-**Portfolio tax rate entities and investors in entities**
+**Multi-rate PIEs and their investors**
 
-(3) For a portfolio tax rate entity and an investor in a portfolio tax rate entity, the amount of a tax credit is limited to the extent allowed under subpart [HL](#DLM1517499) (Portfolio investment entities).
+(3) For a multi-rate PIE and an investor in a multi-rate PIE, the amount of a tax credit is limited to the extent allowed under [subpart HM](#DLM2918505) (Portfolio investment entities).
 
-amount of tax , investor , portfolio tax rate entity , replacement payment , resident passive income , resident withholding tax , tax credit , tax withheld , tax year
+amount of tax , investor , multi-rate PIE , replacement payment , resident passive income , resident withholding tax , tax credit , tax withheld , tax year
 
 2004 No 35 ss [LD 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), NF 1(2)(b)(ix), (x), NF 8B(b)
+
+<details><summary>Amendment history</summary>
+
+- Section LB 3(3) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 313(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400840) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LB 3(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 313(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400840) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LB 3 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 313(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400840) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LB 3 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 313(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400840) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1517921"></a>
 
@@ -55229,9 +56687,9 @@ amount , donee organisation , pay , pay period , PAYE income payment , payroll d
 
 (1) A person whose assessable income for an income year includes an imputation credit has a tax credit for the tax year corresponding to the income year of an amount equal to the sum of the amount of the imputation credit and any credit carried forward from an earlier tax year. [Section OZ 11](#DLM1632277) (Tax credits for imputation credits and FDP credits) may apply to modify this section.
 
-**Portfolio tax rate entities and their investors**
+**Multi-rate PIEs and their investors**
 
-(1B) An investor in a portfolio tax rate entity who is allocated an imputation credit under [section HL 29(7)(b)](#DLM1517602) (Credits received by portfolio tax rate entity or portfolio investor proxy) has a tax credit for the tax year of an amount equal to the amount of the imputation credit.
+(1B) An investor in a multi-rate PIE who has an imputation credit attributed for use under [section HM 54](#DLM2888829) (Use of tax credits other than foreign tax credits by investors) has a tax credit for the tax year of an amount equal to the amount of the imputation credit.
 
 **Exclusion**
 
@@ -55257,14 +56715,16 @@ amount , donee organisation , pay , pay period , PAYE income payment , payroll d
 - (b) [section GB 37](#DLM1517006) (Arrangements for payment of dividend by other companies):
 - (c) [section GB 38](#DLM1517010) (When sections [GB 35](#DLM1516997) to GB 37 apply to consolidated groups).
 
-amount , assessable income , attributing interest , credit transfer notice , dividend , FIF , imputation credit , income , income year , investor , portfolio tax rate entity , returning share transfer , share , share user , tax credit , tax year
+amount , assessable income , attributing interest , credit transfer notice , dividend , FIF , imputation credit , income , income year , investor , multi-rate PIE , returning share transfer , share , share user , tax credit , tax year
 
 2004 No 35 ss [LB 1(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (k), LB 2(1), (1B), (1C), (2C)
 
 <details><summary>Amendment history</summary>
 
 - Section LE 1(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 324(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1(1B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 324(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 324(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 324(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 324(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(4) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to [section 324(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(4): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 324(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -55273,6 +56733,8 @@ amount , assessable income , attributing interest , credit transfer notice , div
 - Section LE 1 list of defined terms **attributing interest**: inserted, on 1 April 2008, by [section 441(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172656) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LE 1 list of defined terms **FIF**: inserted, on 1 April 2008, by [section 441(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172656) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LE 1 list of defined terms **income**: inserted, on 1 April 2008, by [section 441(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172656) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 1 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 324(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 324(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -55562,9 +57024,9 @@ tax credit
 
 (3) The amount of the person’s credit in subsection (1) may be reduced or increased if any of sections [LF 2](#DLM1518068) to LF 9 apply.
 
-**Portfolio tax rate entities and investors in entities**
+**Multi-rate PIEs and their investors**
 
-(4) For a portfolio tax rate entity and an investor in a portfolio tax rate entity, the amount of a tax credit is limited to the extent allowed under subpart [HL](#DLM1517499) (Portfolio investment entities).
+(4) For a multi-rate PIE and an investor in a multi-rate PIE, the amount of a tax credit is limited to the extent allowed under [subpart HM](#DLM2918505) (Portfolio investment entities).
 
 **Arrangements for tax advantage**
 
@@ -55577,13 +57039,17 @@ tax credit
 
 (6) Sections [LF 1](#DLM1518066) to LF 7, LF 9, and LF 10 do not apply in relation to a non-resident or a person who receives exempt income as set out in [section LF 8](#DLM1518093).
 
-amount , assessable income , corresponding income year , credit transfer notice , dividend , exempt income , FDP credit , imputation credit , income year , investor , non-resident , portfolio tax rate entity , returning share transfer , share , share user , tax year
+amount , assessable income , corresponding income year , credit transfer notice , dividend , exempt income , FDP credit , imputation credit , income year , investor , multi-rate PIE , non-resident , returning share transfer , share , share user , tax year
 
 2004 No 35 ss [LB 1(1)(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), LD 8(1), (1B), (1C)
 
 <details><summary>Amendment history</summary>
 
 - Section LF 1(1): amended, on 1 April 2008, by [section 445](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172662) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LF 1(4) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 328(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400870) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LF 1(4): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 328(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400870) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LF 1 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 328(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400870) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LF 1 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 328(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400870) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -56196,9 +57662,9 @@ amount , assessable income , attributing interest , company , derived from New Z
 
 (4) A person described in [section LJ 1(2)(a)](#DLM1518100) who has, because they are a citizen or resident of, or are domiciled in, a foreign country, paid foreign income tax on their assessable income, has a credit under subsection (1). However, the amount of the credit is limited to the amount of foreign income tax that would have been paid in the foreign country if the person were treated as not a citizen or resident of, or domiciled in, that foreign country.
 
-**Portfolio tax rate entities and investors in entities**
+**Multi-rate PIEs and their investors**
 
-(5) For a portfolio tax rate entity and an investor in a portfolio tax rate entity, the amount of a tax credit is limited to the extent allowed under subpart [HL](#DLM1517499) (Portfolio investment entities).
+(5) For a multi-rate PIE and an investor in a multi-rate PIE, the amount of a tax credit is limited to the extent allowed under [subpart HM](#DLM2918505) (Portfolio investment entities).
 
 **When subsection (7) applies**
 
@@ -56208,13 +57674,15 @@ amount , assessable income , attributing interest , company , derived from New Z
 
 (7) The person has a tax credit under this subpart for foreign income tax paid on or withheld in relation to the amount. The calculation of the maximum amount of the tax credit is made under [section LJ 5(2)](#DLM1518110), modified so that the item **segment** in the formula is the amount of FIF income from the attributing interest that the person derives in the period referred to in [section EX 59(2)](#DLM1515690).
 
-amount , assessable income , attributing interest , FIF , FIF income , foreign income tax , income , income tax liability , investor , net income , New Zealand , New Zealand tax , pay , portfolio tax rate entity , segment of foreign-sourced income , tax credit , tax year
+amount , assessable income , attributing interest , FIF , FIF income , foreign income tax , income , income tax liability , investor , multi-rate PIE , net income , New Zealand , New Zealand tax , pay , segment of foreign-sourced income , tax credit , tax year
 
 2004 No 35 ss [LC 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (1B), (1C), LC 2
 
 <details><summary>Amendment history</summary>
 
 - Section LJ 2(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 336(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2(5) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 336(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 336(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 336(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2(6): added (with effect on 1 April 2008), on 6 October 2009, by [section 336(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 336(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -56223,6 +57691,8 @@ amount , assessable income , attributing interest , FIF , FIF income , foreign i
 - Section LJ 2 list of defined terms **FIF**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 336(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2 list of defined terms **FIF income**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 336(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2 list of defined terms **income**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 336(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 336(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 336(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2 list of defined terms **tax credit**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 336(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -57628,87 +59098,154 @@ accounting period , amount , assessable income , income tax liability , pay , po
 
 <a id="DLM1518351"></a>
 
-### Subpart LS Tax credits for portfolio tax rate entities and investors
-
-<a id="DLM1518352"></a>
-
-#### LS 1 Tax credits for portfolio tax rate entities relating to certain investors
-
-**Credit for income tax**
-
-(1) A portfolio tax rate entity has a tax credit for a tax year of an amount determined under subsection (2) for a portfolio calculation period in the tax year and an investor as a member of a portfolio investor class if—
-
-- (a) the investor is not a zero-rated investor; and
-- (b) the entity does not make payments of tax under [section HL 23](#DLM1517578) (Payments of tax by portfolio tax rate entity choosing to pay provisional tax); and
-- (c) for an entity that makes payments of tax under [section HL 22](#DLM1517576) (Payments of tax by portfolio tax rate entity making no election), the portfolio calculation period does not include part of a portfolio investor exit period for the investor.
-
-**Amount of credit**
-
-(2) The amount of the credit is—
-
-- (a) the amount of a tax credit allocated to the investor and the portfolio calculation period under [section HL 29](#DLM1517602) (Credits received by portfolio tax rate entity or portfolio investor proxy) from an imputation credit or a credit for tax paid or withheld:
-- (b) the amount of a tax credit under [section HL 21(2)](#DLM1517562) (Portfolio entity tax liability and tax credits of portfolio tax rate entity for period) arising from portfolio investor allocated loss of the investor for the portfolio calculation period.
-
-amount , imputation credit , investor , pay , portfolio calculation period , portfolio investor allocated loss , portfolio investor exit period , portfolio tax rate entity , tax credit , tax withheld , tax year , zero-rated investor
-
-2004 No 35 s [KI 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1518354"></a>
-
-#### LS 2 Tax credits for certain investors in portfolio tax rate entities
-
-**When this section applies**
-
-(1) This section applies when a person has portfolio investor allocated income in a tax year from a portfolio tax rate entity if—
-
-- (a) the income would be excluded income of the person in the absence of [section CX 56(1)(b)](#DLM1513477) (Portfolio investor allocated income and distributions of income by portfolio investment entities):
-- (b) the income is not excluded income because [section CX 56(4)](#DLM1513477) applies.
-
-**Amount of credit**
-
-(2) The person has a tax credit that may be used to satisfy their income tax liability for the tax year equal to the amount of income tax paid by the portfolio tax rate entity in relation to the portfolio investor allocated income.
-
-amount , excluded income , income tax , income tax liability , pay , portfolio investor allocated income , portfolio tax rate entity , tax credit , tax year
-
-2004 No 35 s [LD 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+### Subpart LS Tax credits for multi-rate PIEs and investors
 
 <details><summary>Amendment history</summary>
 
+- Subpart LS: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 348(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400894) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1518352"></a>
+
+#### LS 1 Tax credits for multi-rate PIEs
+
+**Tax credit**
+
+(1) A multi-rate PIE has a tax credit for a tax year for the amount determined—
+
+- (a) under [sections HM 51](#DLM2888823) and [HM 53](#DLM2888827) (which relate to certain tax credits) for an imputation credit or a credit for tax paid or withheld:
+- (b) under [section HM 55](#DLM2888831) (Tax credits for losses) arising from a tax loss attributed to an investor.
+
+**When this section does not apply**
+
+(2) This section does not apply—
+
+- (a) in relation to—
+  - (i) a zero-rated investor:
+  - (ii) an exiting investor who is treated under [section HM 61](#DLM2888845) (Certain exiting investors zero-rated) as zero-rated:
+- (b) if the PIE pays tax using the provisional tax calculation option under [section HM 44](#DLM2888805) (Provisional tax calculation option).
+
+**Amount of credit**
+
+(3) The amount of the tax credit equals the amount determined under the relevant section.
+
+**Timing**
+
+(4) The PIE has the tax credit for the tax year in which the relevant calculation period falls.
+
+**Exception: timing under exit calculation option**
+
+(5) If the PIE calculates its income tax liability using the exit calculation option under [section HM 42](#DLM2888801) (Exit calculation option), the amount of a credit attributable to an investor is able to be used to satisfy a tax obligation relating to the investor.
+
+amount , calculation period , imputation credit , income tax liability , investor , multi-rate PIE , pay , PIE , provisional tax , tax credit , tax loss , tax year , zero-rated investor
+
+2007 No 97 [s LS 1](#DLM1518352)
+
+<details><summary>Amendment history</summary>
+
+- Section LS 1: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 348(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400894) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1518354"></a>
+
+#### LS 2 Tax credits for investors in multi-rate PIEs
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) an investor has attributed PIE income from a multi-rate PIE for a tax year; and
+- (b) the investor's prescribed investor rate is—
+  - (i) more than zero:
+  - (ii) for an investor who is a trustee, the rate set out in [schedule 6](#DLM2918738), table 1, row 5 or 7 (Prescribed rates: PIE investments and retirement scheme contributions), as applicable; and
+- (c) the income is not excluded income of the investor because the test in [section CX 56(1)(b)](#DLM1513477) (Attributed income of certain investors in multi-rate PIEs) is not met.
+
+**Amount of credit**
+
+(2) The investor has a tax credit for the income year in which the PIE's tax year ends. The amount of the credit is equal to the amount of income tax paid by the PIE in relation to the attributed PIE income, and may be used to satisfy the investor's income tax liability for the tax year.
+
+amount , attributed PIE income , excluded income , income , income year , investor , multi-rate PIE , pay , PIE , prescribed investor rate , tax credit , tax year
+
+2007 No 97 [s LS 2](#DLM1518354)
+
+<details><summary>Amendment history</summary>
+
+- Section LS 2: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 348(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400894) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LS 2(1): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 347(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178651) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LS 2(1)(a): amended, on 1 April 2010, by [section 347(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178651) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LS 2(1)(b)(ii): amended, on 1 April 2010 (applying for income years beginning on or after 1 April 2010), by [section 83(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516263) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
 <a id="DLM1518356"></a>
 
-#### LS 3 Tax credits for certain zero-rated portfolio investors
+#### LS 3 Tax credits for zero-rated investors
 
 **When this section applies**
 
-(1) This section applies when a person who is a zero-rated portfolio investor has portfolio investor allocated income for a tax year from a portfolio tax rate entity that pays income tax on the allocated income.
+(1) This section applies when a zero-rated investor has attributed PIE income from a multi-rate PIE for a tax year.
 
 **Amount of credit**
 
-(2) The person has a tax credit that may be used to satisfy their income tax liability for the tax year of an amount equal to the income tax paid by the portfolio tax rate entity in relation to the portfolio investor allocated income.
+(2) The investor has a tax credit that may be used to satisfy their income tax liability for the tax year equal to the amount of income tax paid by the PIE for the attributed income for the tax year.
 
-amount , income tax , income tax liability , pay , portfolio investor allocated income , portfolio tax rate entity , tax credit , tax year , zero-rated portfolio investor
+**Credit for PIE's foreign tax**
 
-2004 No 35 s [LD 10B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(3) A zero-rated investor also has a tax credit for the tax year for the amount determined under [section HM 52](#DLM2888825) (Use of foreign tax credits by zero-rated and certain exiting investors) for foreign income tax paid by the PIE.
+
+**Credit for PIE's other tax credits**
+
+(4) A zero-rated investor also has a tax credit for the tax year for the amount determined under [section HM 54](#DLM2888829) (Use of tax credits other than foreign tax credits by investors) for tax paid or withheld.
+
+**Timing**
+
+(5) The investor has the tax credit for the tax year corresponding to the income year in which the PIE's tax year ends.
+
+amount , attributed PIE income , income tax , income tax liability , income year , multi-rate PIE , pay , PIE , tax credit , tax year , zero-rated investor
+
+2007 No 97 [s LS 3](#DLM1518356)
+
+<details><summary>Amendment history</summary>
+
+- Section LS 3: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 348(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400894) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1518358"></a>
 
-#### LS 4 Tax credits for certain investors in portfolio investor exit period
+#### LS 4 Tax credits for certain exiting investors
 
 **When this section applies**
 
-(1) This section applies when a person has portfolio investor allocated income in a tax year from a portfolio tax rate entity for a portfolio investor exit period, and the entity makes a payment under [section HL 22(5)](#DLM1517576) (Payments of tax by portfolio tax rate entity making no election) to the Commissioner after the portfolio investor exit period.
+(1) This section applies when an exiting investor in a multi-rate PIE who is treated under [section HM 61](#DLM2888845) (Certain exiting investors zero-rated) as zero-rated has attributed PIE income from the PIE for a tax year in which the exit period falls.
 
 **Amount of credit**
 
-(2) The person has a tax credit that may be used to satisfy their income tax liability for the tax year of an amount equal to the amount paid by the portfolio tax rate entity under [section HL 22(5)](#DLM1517576).
+(2) The investor has a tax credit that may be used to satisfy their income tax liability for the tax year equal to any amount paid by the PIE under [section HM 43(4)](#DLM2888803) (Quarterly calculation option) to the Commissioner after the investor exits from the PIE for the residual value of the investor's interest.
 
-amount , income tax liability , pay , portfolio investor allocated income , portfolio investor exit period , portfolio tax rate entity , tax credit , tax year
+**Credit for PIE's foreign tax**
 
-2004 No 35 s [LD 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(3) An exiting investor also has a tax credit for the tax year for the amount determined under [section HM 52](#DLM2888825) (Use of foreign tax credits by zero-rated and certain exiting investors) for foreign income tax paid by the PIE.
+
+**Credit for PIE's other tax credits**
+
+(4) An exiting investor also has a tax credit for the tax year for the amount determined under [section HM 54](#DLM2888829) (Use of tax credits other than foreign tax credits by investors) for tax paid or withheld.
+
+**Timing**
+
+(5) The investor has the tax credit for the tax year corresponding to the income year in which the PIE's tax year ends.
+
+attributed PIE income , exit period , foreign income tax , income tax liability , income year , investor , investor interest , multi-rate PIE , pay , PIE , tax credit , tax year
+
+2007 No 97 [s LS 4](#DLM1518358)
+
+<details><summary>Amendment history</summary>
+
+- Section LS 4: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 348(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400894) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1518360"></a>
 
@@ -58187,9 +59724,9 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 
 (4) For the purposes of subsection (1), an amount of a tax loss of a qualifying company that is attributed to the person as a shareholder of the qualifying company under sections [HA 20](#DLM1517180) and HA 24 (which relate to the treatment of tax losses of LAQCs) is not included in family scheme income.
 
-**Portfolio investor allocated income**
+**Investment income**
 
-(5) For the purposes of subsection (1), an amount of portfolio investor allocated income that is not excluded income of the person and would be their excluded income in the absence of [section CX 56(1)(b)](#DLM1513477) and (c) (Portfolio investor allocated income and distributions of income by portfolio investment entities) is not included in family scheme income.
+(5) For the purposes of subsection (1), an amount of income attributed by a portfolio investment entity that is not excluded income of the person is not included in family scheme income.
 
 **Retirement scheme contributions**
 
@@ -58210,19 +59747,22 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 
 (7) The amounts described in [section MZ 2](#DLM1518624) (Calculation of child tax credit) are not included in the person’s family scheme income.
 
-amount , assessable income , business , Commissioner , deduction , depreciation loss , excluded income , exempt income , family scheme , family scheme income , income , income from employment , income statement , income-tested benefit , income year , LAQC , net income , pay , portfolio investor allocated income , qualifying company , relationship period , retirement scheme contribution , shareholder , tax credit , tax loss , tax year
+amount , assessable income , business , Commissioner , deduction , depreciation loss , excluded income , exempt income , family scheme , family scheme income , income , income from employment , income statement , income-tested benefit , income year , LAQC , net income , pay , portfolio investment entity , qualifying company , relationship period , retirement scheme contribution , shareholder , tax credit , tax loss , tax year
 
 2004 No 35 s [KD 1(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (b), (e)(vii), (i), (3)
 
 <details><summary>Amendment history</summary>
 
-- Section MB 1(5): amended, on 1 April 2008, by [section 456(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172764) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 1(5) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 351(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400904) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MB 1(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 351(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400904) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MB 1(5B) heading: inserted, on 1 April 2008, by [section 456(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172764) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 1(5B): inserted, on 1 April 2008, by [section 456(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172764) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 1(5C) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 84(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226570) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1(5C): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 84(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226570) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1 list of defined terms **business**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1 list of defined terms **depreciation loss**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section MB 1 list of defined terms **portfolio investment entity**: inserted, on 1 April 2010, by [section 351(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400904) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MB 1 list of defined terms **portfolio investor allocated income**: repealed, on 1 April 2010, by [section 351(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400904) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MB 1 list of defined terms **retirement scheme contribution**: inserted, on 1 April 2008, by [section 456(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172764) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -59379,7 +60919,7 @@ s KD 2B does not exist in ITA 04 (SH)
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $20,540:
+- (a) **prescribed amount** is $20,800:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -59402,6 +60942,7 @@ amount , civil union partner , de facto partner , entitlement period , full-time
 
 - Section ME 1 heading: substituted, on 1 April 2008, by [section 480(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by [section 480(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ME 1(3)(a): amended, on 1 April 2010 (applying in respect of the 2010–11 tax year and later), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/367-income-tax-minimum-family-tax-credit-order-2009.md) of the Income Tax (Minimum Family Tax Credit) Order 2009 (SR 2009/367).
 - Section ME 1(3)(a): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/384-income-tax-minimum-family-tax-credit-order-2008.md) of the Income Tax (Minimum Family Tax Credit) Order 2008 (SR 2008/384).
 - Section ME 1(3)(b): amended, on 1 April 2008, by [section 480(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 480(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -61148,13 +62689,13 @@ amount , basic rate , combined imputation and CTR ratio , combined imputation an
 - (c) a local authority; or
 - (d) a Crown Research Institute; or
 - (e) a subsidiary of the Accident Compensation Corporation affected by [section 266](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103149) of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), or section 334(1) of the Accident Insurance Act 1998; or
-- (f) a portfolio tax rate entity.
+- (f) a multi-rate PIE.
 
 **Exception to subsection (2): Australian resident**
 
 (3) *\[Repealed\]*
 
-company , Crown Research Institute , double tax agreement , exempt income , group investment fund , ICA company , imputation credit account , income , local authority , Maori authority , New Zealand , portfolio tax rate entity , resident in New Zealand , shareholder , tax , tax year , trustee
+company , Crown Research Institute , double tax agreement , exempt income , group investment fund , ICA company , imputation credit account , income , local authority , Maori authority , multi-rate PIE , New Zealand , resident in New Zealand , shareholder , tax , tax year , trustee
 
 2004 No 35 s [ME 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -61162,9 +62703,12 @@ company , Crown Research Institute , double tax agreement , exempt income , grou
 
 - Section OB 1(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 378(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400928) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1(2)(a)(i): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 378(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400928) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1(2)(f): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 378(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400928) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1(3) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to [section 378(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400928) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1(3): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 378(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400928) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 list of defined terms **Australian ICA company**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 378(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400928) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 378(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400928) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 378(6)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400928) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 list of defined terms **resident in Australia**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 378(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400928) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -61466,24 +63010,25 @@ amount , dividend , ICA company , imputation credit , pay
 
 <a id="DLM2569615"></a>
 
-#### OB 9B ICA company allocated imputation credit with income from PTRE
+#### OB 9B ICA attributed PIE income with imputation credit
 
 **Credit**
 
-(1) An ICA company that is an investor in a portfolio tax rate entity has an imputation credit for the amount of an imputation credit allocated to it under [section HL 29(7)(b)](#DLM1517602).
+(1) An ICA company that is an investor in a multi-rate PIE has an imputation credit for the amount of an imputation credit attributed to it under [section HM 54](#DLM2888829) (Use of tax credits other than foreign tax credits by investors).
 
 **Table reference**
 
-(2) The imputation credit in subsection (1) is referred to in table O1: imputation credits, row 7B (imputation credit allocated with income from PTRE).
+(2) The imputation credit in subsection (1) is referred to in table O1: imputation credits, row 7B (attributed PIE income with imputation credit).
 
 **Credit date**
 
-(3) The credit date is the day the amount is allocated.
+(3) The credit date is the day the amount is attributed.
 
-amount , ICA company , imputation credit , portfolio tax rate entity
+amount , attributed PIE income , ICA company , imputation credit , multi-rate PIE
 
 <details><summary>Amendment history</summary>
 
+- Section OB 9B: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 384(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400937) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 9B: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 383](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400934) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -63936,7 +65481,7 @@ Table O2
 
 **FDPA company**
 
-(1) A company resident in New Zealand may choose to become a foreign dividend payment account (FDPA) company. This subsection does not apply to a portfolio tax rate entity.
+(1) A company resident in New Zealand may choose to become a foreign dividend payment account (FDPA) company. This subsection does not apply to a multi-rate PIE.
 
 **FDP accounts**
 
@@ -63966,14 +65511,17 @@ Table O2
 
 (8) If a company does not choose to become an FDPA company, a payment of FDP on a dividend derived from a non-resident company is accounted for under the imputation rules under [section OB 11](#DLM1518720) (ICA payment of FDP).
 
-amount , assessable income , company , dividend , exempt income , FDP account , FDP credit , FDP debit , FDPA company , imputation rules , income , non-resident company , pay , portfolio tax rate entity , resident in New Zealand , shareholder , tax year
+amount , assessable income , company , dividend , exempt income , FDP account , FDP credit , FDP debit , FDPA company , imputation rules , income , multi-rate PIE , non-resident company , pay , resident in New Zealand , shareholder , tax year
 
 2004 No 35 ss [CD 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), LD 9, ME 4(1)(e), (f), MG 2(1), (3), MG 4(1)(a), (b), MG 5(3)
 
 <details><summary>Amendment history</summary>
 
+- Section OC 1(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 401(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OC 1(3) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 401(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OC 1(3): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 401(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 1 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 401(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 1 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 401(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -66575,7 +68123,7 @@ BETA person , branch equivalent tax account , branch equivalent tax debit , resi
 
 **ASC account company**
 
-(1) A public unit trust or a group investment fund that derives category A income may choose to become an available subscribed capital (ASC) account company. This subsection does not apply to a portfolio tax rate entity.
+(1) A public unit trust or a group investment fund that derives category A income may choose to become an available subscribed capital (ASC) account company. This section does not apply to a multi-rate PIE.
 
 **ASC account**
 
@@ -66589,9 +68137,17 @@ BETA person , branch equivalent tax account , branch equivalent tax debit , resi
 
 (4) Debits to the account include a transfer of a credit balance to the company’s imputation credit account.
 
-ASC account , ASC account company , ASC credit , ASC debit , available subscribed capital , category A income , group investment fund , imputation credit account , portfolio tax rate entity , public unit trust , slice rule , tax year
+ASC account , ASC account company , ASC credit , ASC debit , available subscribed capital , category A income , group investment fund , imputation credit account , multi-rate PIE , public unit trust , slice rule , tax year
 
 2004 No 35 ss [MJ 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), MJ 5(1), MJ 6(1)
+
+<details><summary>Amendment history</summary>
+
+- Section OF 1(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 438(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401008) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OF 1 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 438(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401008) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OF 1 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 438(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401008) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519264"></a>
 
@@ -72671,15 +74227,23 @@ provisional tax , provisional tax rules
 - (a) a company that does not have a fixed establishment in New Zealand and is not treated as resident in New Zealand:
 - (b) a person referred to in [section 33A(1)](../1994/166-tax-administration-act-1994.md#DLM351039) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
 - (c) a non-resident contractor who has not been given an exemption certificate by the Commissioner for the tax year:
-- (d) a portfolio tax rate entity that does not make an election under [section HL 23](#DLM1517578) (Payments of tax by portfolio tax rate entity choosing to pay provisional tax).
+- (d) a multi-rate PIE that does not choose to calculate and pay tax using the provisional tax calculation option under [section HM 44](#DLM2888805) (Provisional tax calculation option).
 
 **No obligation**
 
 (3) A person has no obligation to pay provisional tax for a tax year if their residual income tax for the preceding tax year is $2,500 or less.
 
-Commissioner , company , exemption certificate , fixed establishment , New Zealand , non-resident , non-resident contractor , pay , portfolio tax rate entity , provisional tax , resident in New Zealand , residual income tax , tax year
+Commissioner , company , exemption certificate , fixed establishment , multi-rate PIE , New Zealand , non-resident , non-resident contractor , pay , provisional tax , resident in New Zealand , residual income tax , tax year
 
 2004 No 35 ss MB 2, OB 1 **provisional taxpayer**
+
+<details><summary>Amendment history</summary>
+
+- Section RC 3(2)(d): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 498(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401081) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RC 3 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 498(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401081) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RC 3 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 498(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401081) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1519807"></a>
 
@@ -74424,8 +75988,13 @@ amount of tax , pay , PAYE income payment
 
 (2) An employee who notifies their employer of their tax code may choose to have the amount of tax for an extra pay fixed as follows
 
-- (a) for an employee whose taxable income for the income year is expected to be no more than $70,000, the rate set out in [schedule 2](#DLM1523232), part [B](#DLM1523246), table 1, row 2; or
-- (b) for other employees, the rate set out in [schedule 2](#DLM1523232), part [B](#DLM1523246), table 1, row 3.
+- (a) for an employee whose taxable income for the income year is expected to be not more than $48,000, the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 2; or
+- (b) for an employee whose taxable income for the income year is expected to be not more than $70,000, the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 3; or
+- (c) for other employees, the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 4.
+
+**Relationship with section RD 17**
+
+(2B) Despite subsection (2), a person must not choose a rate set out in [schedule 2](#DLM1523232), part B, table 1 that is lower than the rate that would apply to the amount of extra pay under [section RD 17](#DLM1519976).
 
 **Schedular payments**
 
@@ -74446,7 +76015,12 @@ amount , amount of tax , Commissioner , employee , employer , extra pay , gross 
 
 <details><summary>Amendment history</summary>
 
+- Section RD 10(2)(a): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2)(a): amended, on 1 October 2008, by [section 14(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328038) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 10(2)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2)(c): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -74672,13 +76246,34 @@ amount of tax , business , employer , employment , PAYE income payment , private
 
 (1B) For the purposes of calculating the amount that is the annualised value referred to in subsection (1)(b), the amount of the extra pay referred to in subsection (1)(a) is excluded.
 
-**Between $48,000 and $70,000**
+**Rates applying**
 
-(2) If the sum of the amounts referred to in subsection (1) is more than $48,000 but no more than $70,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in [schedule 2](#DLM1523232), part B, table 1, row 2 (Basic tax rates for PAYE income payments).
+(2) For the sum of the amounts referred to in subsection (1) listed in the following paragraphs, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in the relevant row of [schedule 2](#DLM1523232), part B, table 1 (Basic tax rates for PAYE income payments):
 
-**Over $70,000**
+- (a) if the sum of the amounts is $14,000 or less, the amount determined by applying row 1:
+- (b) if the sum of the amounts is more than $14,000 but not more than $48,000, the amount determined by applying row 2:
+- (c) if the sum of the amounts is more than $48,000 but not more than $70,000, the amount determined by applying row 3:
+- (d) if the sum of the amounts is more than $70,000, the amount determined by applying row 4.
 
-(3) If the sum of the amounts referred to in subsection (1) is more than $70,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in [schedule 2](#DLM1523232), part B, table 1, row 3.
+**When secondary tax codes apply**
+
+(3) Despite subsection (2), if the person pays an amount of extra pay to an employee in relation to which the employee has notified the person that a secondary code under [section 24B(3)(bb)](../1994/166-tax-administration-act-1994.md#DLM1252632), (c), (d), or (e) of the Tax Administration Act 1994 applies, the rate under [schedule 2](#DLM1523232), part B, table 1 applying to the extra pay is determined using the formula—
+
+|  |
+| --- |
+| extra pay + annualised amount + low threshold amount. |
+
+**Definition of items in formula**
+
+(4) In the formula,—
+
+- (a) **extra pay** is the amount of the employee's extra pay:
+- (b) **annualised amount** is the amount given by subsections (1)(b) and (1B):
+- (c) **low threshold amount** is, as applicable,—
+  - (i) for secondary code SB, $0:
+  - (ii) for secondary code S, $14,001:
+  - (iii) for secondary code SH, $48,001:
+  - (iv) for secondary code ST, $70,001.
 
 amount , amount of tax , employee , extra pay , pay , PAYE income payment
 
@@ -74691,12 +76286,18 @@ amount , amount of tax , employee , extra pay , pay , PAYE income payment
 - Section RD 17(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 511(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178699) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 17(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 104(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 104(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(2) heading: substituted, on 1 April 2009, by [section 5(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764923) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RD 17(2) heading: substituted, on 1 October 2008, by [section 15(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328039) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 17(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(2): substituted, on 1 April 2009, by [section 5(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764923) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RD 17(2): substituted, on 1 October 2008, by [section 15(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328039) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 17(3) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(3) heading: substituted, on 1 October 2008, by [section 15(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328039) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 17(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(3): substituted, on 1 October 2008, by [section 15(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328039) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 17(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -77051,6 +78652,13 @@ company , Maori authority , notify , pay , replacement payment , resident passiv
 - (a) the payment of resident passive income is made in the 2009–10 tax year; and
 - (b) the tax rate under subsection (3)(a) would be 0.39 in the absence of this subsection.
 
+**Modification for companies and portfolio investment entities for 2010–11 income year**
+
+(5) Despite subsection (3)(a), the amount of tax that the person must withhold and pay may, if the person chooses, be calculated under subsection (3) using a **tax rate** of 0.30 if—
+
+- (a) the payment of resident passive income that consists of interest is made to a company or a portfolio investment entity in the 2010–11 income year; and
+- (b) the tax rate under subsection (3)(a) would be 0.33 in the absence of this subsection.
+
 amount of tax , Commissioner , company , foreign withholding tax , income year , interest , pay , portfolio investment entity , resident passive income
 
 2004 No 35 s [NF 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -77061,6 +78669,8 @@ amount of tax , Commissioner , company , foreign withholding tax , income year ,
 - Section RE 12(3)(a) **tax rate**: amended (with effect from 1 April 2008), on 15 December 2008, by [section 33(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764979) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RE 12(3)(a) **tax rate**: amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 12(4): added, on 1 April 2009, by [section 33(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764979) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RE 12(5) heading: added, on 1 April 2010 (applying for the 2010–11 income year), by [section 108(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226587) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RE 12(5): added, on 1 April 2010 (applying for the 2010–11 income year), by [section 108(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226587) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RE 12 list of defined terms **company**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RE 12 list of defined terms **income year**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RE 12 list of defined terms **portfolio investment entity**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -77278,7 +78888,7 @@ amount , amount of tax , dividend , pay , resident passive income , RWT proxy
 
 <a id="DLM1520273"></a>
 
-#### RE 19 Choosing higher rates
+#### RE 19 Choosing other rates
 
 **When this section applies**
 
@@ -77302,6 +78912,7 @@ amount of tax , company , notify , pay , replacement payment , resident passive 
 
 <details><summary>Amendment history</summary>
 
+- Section RE 19 heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 109(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516281) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RE 19(2): amended (with effect from 1 April 2008), on 29 May 2008, by [section 46(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328087) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 19(2): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 19(3): amended (with effect from 1 April 2008), on 29 May 2008, by [section 46(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328087) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
@@ -77671,7 +79282,7 @@ amount , non-resident passive income , NRWT rules , pay
 
 - (a) an amount of exempt income:
 - (b) an amount of income to which [section CV 17](#DLM1513123) (Non-resident film renters) applies:
-- (c) an amount of excluded income under [section CX 56](#DLM1513477) (Portfolio investor allocated income and distributions of income by portfolio investment entities).
+- (c) an amount of excluded income under [section CX 56C](#DLM2891827) (Distributions to investors by listed PIEs).
 
 **When subsection (4) applies**
 
@@ -77714,6 +79325,7 @@ amount , amount of tax , associated person , business , Commissioner , company ,
 - Section RF 2(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 531(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(2)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 531(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(2)(c): added (with effect on 1 April 2008), on 6 October 2009, by [section 531(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 2(2)(c): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 531(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(5): amended (with effect on 1 April 2008), on 6 October 2009, by [section 531(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2 list of defined terms **excluded income**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 531(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -78000,24 +79612,33 @@ amount , amount of tax , Commissioner , CTR additional dividend , dividend , FDP
 
 <a id="DLM1520360"></a>
 
-#### RF 11 Dividends paid to companies under control of non-residents
+#### RF 11 Dividends paid to companies associated with non-residents
 
 **When this section applies**
 
 (1) This section applies when—
 
 - (a) a non-resident formerly held a share in a company (**company A**) resident in New Zealand; and
-- (b) while the non-resident held the share, company A was under the control of the non-resident, or was treated for the purposes of this Act as under the control of persons who include the non-resident; and
-- (c) the non-resident has disposed of the share to another company (**company B**) that is resident in New Zealand and under the control of the non-resident, or is treated for the purposes of this Act as under the control of persons who include the non-resident; and
+- (b) while the non-resident held the share, company A was associated with the non-resident; and
+- (c) the non-resident has disposed of the share to another company (**company B**) that is resident in New Zealand and associated with the non-resident; and
 - (d) some or all of the price for which company B acquired the share remains after the acquisition unpaid or owing in any way to the non-resident, whether or not the amount is secured.
 
 **Dividend derived**
 
 (2) While an amount of the price remains unpaid or owing, a dividend paid to company B in relation to the share is treated as having been paid to the non-resident and as derived as a dividend by the non-resident at the time the dividend is paid.
 
-amount , company , control , dividend , non-resident , pay , resident in New Zealand , share
+amount , company , dividend , non-resident , pay , resident in New Zealand , share
 
 2004 No 35 s [NG 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RF 11 heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 535(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401101) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 11(1)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 535(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401101) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 11(1)(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 535(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401101) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 11 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM2802201"></a>
 
@@ -80323,12 +81944,6 @@ amount of tax , Commissioner , imputation credit , income year , life insurer , 
 
 In this Act, unless the context requires otherwise,—
 
-**1973 version provisions** is defined in [section YB 20](#DLM1523044) (Some definitions) for the purposes of sections [YB 1](#DLM1522999) to YB 19 (which relate to associated persons)
-
-**1988 version provisions** is defined in [section YB 20](#DLM1523044) (Some definitions) for the purposes of sections [YB 1](#DLM1522999) to YB 19 (which relate to associated persons)
-
-**1990 version provisions** is defined in [section YB 20](#DLM1523044) (Some definitions) for the purposes of sections [YB 1](#DLM1522999) to YB 19 (which relate to associated persons)
-
 **abating WFF tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **absentee**—
@@ -80564,13 +82179,7 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [section CU 11](#DLM1513000) (Meaning of asset for sections [CU 3](#DLM1512982) to CU 10) for the purposes of sections [CU 3](#DLM1512982) to CU 10 (which relate to income from mining):
 - (b) is defined in [section DU 8](#DLM1514118) (Meaning of asset for sections [DU 1](#DLM1514092) to DU 7) for the purposes of sections [DU 1](#DLM1514092) to DU 7 (which relate to deductions for mining)
 
-**associated, associated person, person associated**, and other expressions about the association of persons with each other, are defined in sections [YB 1](#DLM1522999) to YB 20, including the specific definition of the term **associated** in—
-
-- (a) [section YB 4(4)](#DLM1523005) (Company and associate’s associate: 1988 version provisions) for the purposes of that section:
-- (b) [section YB 13(4)](#DLM1523024) (Trusts: person and trustee for person) for the purposes of that section:
-- (c) [section YB 14(5)](#DLM1523028) (Trusts: trusts with common settlor) for the purposes of that section:
-- (d) [section YB 15(5)](#DLM1523031) (Trusts: trustee and settlor: 1988 version provisions) for the purposes of that section:
-- (e) [section YB 17(3)](#DLM1523036) (Partnerships: partnership and associate of partner) for the purposes of that section
+**associated, associated person, person associated**, and other expressions indicating the association of persons with each other are defined in [sections YB 1 to YB 16](#DLM1522999) (which relate to associated persons)
 
 **associated internal software developer** is defined in [section LH 17](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172726) (Some definitions) for the purposes of [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development)
 
@@ -80578,7 +82187,7 @@ In this Act, unless the context requires otherwise,—
 
 **associated non-attributing active CFC**, for a CFC, means a person who is—
 
-- (a) associated with the CFC under [section YB 2](#DLM1523001) (Two companies with common control); and
+- (a) associated with the CFC under [section YB 2](#DLM1523001) (Two companies); and
 - (b) subject with the CFC to the laws of the same country or territory under which each company is liable to income tax on its income because of its domicile, residence, place of incorporation, or centre of management; and
 - (c) a non-attributing active CFC
 
@@ -80594,9 +82203,15 @@ In this Act, unless the context requires otherwise,—
 
 **attributed CFC net loss**, for a person and for an income year in which they have an attributed CFC loss, means the part of the loss that the person is denied as a deduction because of [section DN 4](#DLM1513901) (Ring-fencing cap on deduction), but must instead deal with under [Part I](#DLM1517683) (Treatment of tax losses)
 
+**attributed PIE income** means an amount of income attributed by a multi-rate PIE to an investor in the PIE under [section HM 36](#DLM2888787) (Calculating amounts attributed to investors)
+
+**attributed PIE loss** means an amount of loss attributed by a multi-rate PIE to an investor in the PIE under [section HM 36](#DLM2888787) (Calculating amounts attributed to investors)
+
 **attributed repatriation** is defined in [section CD 45](#DLM1512725) (When does a person have attributed repatriation from a controlled foreign company?)
 
 **attributing interest** means an attributing interest in a foreign investment fund as defined in sections [EX 29](#DLM1515509) to EX 43 (which relate to attributing interests in FIFs)
+
+**attribution period**, for a multi-rate PIE, means a period described in [section HM 34](#DLM2888781) (Attribution periods)
 
 **Australian approved deposit fund** means an approved deposit fund as defined in section 10 of the Superannuation Industry (Supervision) Act 1993 (Aust)
 
@@ -80653,6 +82268,13 @@ In this Act, unless the context requires otherwise,—
 
 **benefit** is defined in [section DB 45(4)](#DLM1513696) (Bribes paid to public officials) for the purposes of that section
 
+**benefit fund PIE**  means a defined benefit fund that—
+
+- (a) meets the requirements of [section HM 7](#DLM2888718) (Requirements); and
+- (b) chooses to become a PIE under [section HM 71](#DLM2888874) (Choosing to become PIE); and
+- (c) has not chosen to cancel PIE status under [section HM 29](#DLM2888768) (Choosing to cancel status); and
+- (d) does not attribute amounts to investors
+
 **BETA** has the same meaning as **branch equivalent tax account**
 
 **BETA company** means a company that chooses under [section OE 1(1)](#DLM1519179) and OE 3 (which relate to companies with branch equivalent tax accounts) to become a BETA company
@@ -80673,6 +82295,13 @@ In this Act, unless the context requires otherwise,—
 - (a) a bonus issue; or
 - (b) money; or
 - (c) money’s worth, other than money’s worth that is a bonus issue
+
+**boutique investor class**, for a portfolio investment entity, means an investor class of the entity if—
+
+- (a) the class does not have 20 or more members; and
+- (b) the entity has 1 or more other investor classes that include 20 or more persons; and
+- (c) no investor in the class described in paragraph (a), other than the manager or trustee of the entity, can control investment decisions relating to the class; and
+- (d) the interests of investors in all investor classes described in paragraph (a) of the entity add up to less than 10% of the total value of interests in the entity
 
 **branch equivalent company** means, at any time for any person, a company that is at the time as that provision read immediately before being amended by [section 161](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009—
 
@@ -80714,6 +82343,13 @@ In this Act, unless the context requires otherwise,—
 **business use**, for a motor vehicle and for a person, means travel undertaken by the vehicle wholly in deriving the person’s income
 
 **calculation method**, for the calculation of FIF income or FIF loss, means any of the accounting profits method, the branch equivalent method, the comparative value method, the deemed rate of return method, the fair dividend rate method, and the cost method
+
+**calculation period**, for a multi-rate PIE, means a period in which the entity calculates an amount under [section HM 47](#DLM2888811) (Calculation of tax liability or tax credit of multi-rate PIEs) that—
+
+- (a) consists of 1 or more attribution periods:
+- (b) for a calculation under the quarterly calculation option, is a quarter:
+- (c) for a calculation under the exit calculation or provisional tax calculation options, is an income year:
+- (d) for a calculation under the exit calculation option when an exit period arises, is the exit period
 
 **cancellation**, for a company and for a share, means the acquisition, redemption, or other cancellation of the whole share by the company, including on the liquidation of a company, and when a stapled debt security ceases to be a share
 
@@ -80989,8 +82625,6 @@ In this Act, unless the context requires otherwise,—
 
 - (a) directly; or
 - (b) indirectly by reimbursement through another person
-
-**control**, for a company, is defined in [section YC 1](#DLM1523056) (Meaning of control)
 
 **control interest**, for a foreign company, is defined in sections EX 2 (Four categories for calculating control interests) and EX 7 (Indirect control interests)
 
@@ -81324,10 +82958,10 @@ In this Act, unless the context requires otherwise,—
 - (b) in the RWT rules, does not include any dividend of the kind listed in [section RE 2(1)(b), (5) and (6)](#DLM1520194) (Resident passive income):
 - (c) in the NRWT rules,—
   - (i) includes an FDP credit attached to the dividend; and
-  - (ii) includes an amount paid to a shareholder that is a company and a related person under [section CD 44(15) to (17)](#DLM1512703) (Available capital distribution amount) of the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of [sections CD 26(2)(b)](#DLM1512630) (Capital distributions on liquidation or emigration) and CD 44; and
+  - (ii) includes an amount paid to a shareholder that is a company and a person associated with the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of [sections CD 26(2)(b)](#DLM1512630) (Capital distributions on liquidation or emigration) and [CD 44](#DLM1512703); and
   - (iii) does not include the amount of any imputation credit attached to the dividend:
 - (d) in subpart [LP](#DLM1518277) (Tax credits for supplementary dividends),—
-  - (i) includes an amount paid to a shareholder that is a company and a related person under [section CD 44(15) to (17)](#DLM1512703) (Available capital distribution amount) of the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of [sections CD 26(2)(b)](#DLM1512630) (Capital distributions on liquidation or emigration) and CD 44; and
+  - (i) includes an amount paid to a shareholder that is a company and a person associated with the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of [sections CD 26(2)(b)](#DLM1512630) and [CD 44](#DLM1512703); and
   - (ii) does not include any non-cash dividend; and
   - (iii) does not include any dividend derived by a life insurer from a company treated as resident in New Zealand because of the Commissioner granting an application under [section EY 49](#DLM1515970) (Non-resident life insurer becoming resident):
 - (e) in sections [FM 30](#DLM1516711), GB 38, OP 58, and OP 64 to OP 68 (which relate to consolidated groups), subpart [OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), subpart [OJ](#DLM1519284) (Policyholder credit accounts (PCA)), in the FDP rules and the imputation rules, and in the definitions of **benchmark dividend**, **combined imputation and FDP ratio**, **company dividend statement**, **excess credit amount**, **FDP credit**, **FDP ratio**, **foreign dividend**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include any amount treated as a dividend under [section CB 34(5)](#DLM1512503) (Amounts derived by members from mutual associations), GB 23 (Excessive remuneration to relatives), or GB 25 (Close company remuneration to shareholders, directors, or relatives):
@@ -81425,7 +83059,7 @@ In this Act, unless the context requires otherwise,—
 - (h) for each employee in the month to which the schedule relates, if applicable, the amount of employer's superannuation cash contributions, less any ESCT payable under the ESCT rules; and
 - (i) in the month in which an employee starts, the date on which they started to be an employee of the employer; and
 - (j) in the month in which an employee ceases, the date on which they ceased to be an employee of the employer; and
-- (k) the identity of each employee who received an extra pay at a rate less than the rate set out in [schedule 2](#DLM1523232), part [B](#DLM1523246), table 1, row 2 (Basic tax rates for PAYE income payments); and
+- (k) the identity of each employee who received an extra pay at a rate less than the rate set out in [schedule 2](#DLM1523232), part [B](#DLM1523246), table 1, row 3 (Basic tax rates for PAYE income payments); and
 - (l) other particulars required by the Commissioner for a class of employer
 
 **employer-sourced superannuation savings** means—
@@ -81589,6 +83223,10 @@ In this Act, unless the context requires otherwise,—
 **existing farmer** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
 
 **existing privilege** is defined in [section 106](../1991/70-crown-minerals-act-1991.md#DLM247306) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), and includes mining privilege and mining licence under the Mining Act 1971 and prospecting licence or mining licence under the Petroleum Act 1937
+
+**exit level**, for a multi-rate PIE, means the relationship of the entity’s tax liability to the value of the investor’s interest described in [section HM 62](#DLM2888848) (Exit levels for investors)
+
+**exit period**, for an investor in a multi-rate PIE, means a period set out in [section HM 63](#DLM2888851) (Exit periods)
 
 **expenditure**—
 
@@ -81764,7 +83402,7 @@ In this Act, unless the context requires otherwise,—
 
 **financial assistance** is defined in [section HC 36(5)](#DLM1517363) (Trusts and minor beneficiary rule) for the purposes of that section
 
-**financial statements**, in [subparts EB](#DLM1514280) (Valuation of trading stock (including dealer's livestock)) and [EW](#DLM1515229) (Financial arrangements rules) and sections EG 3 (Allocation of income and deductions by portfolio tax rate entity) and OB 40 (ICA attribution for personal services), is defined in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), but the references in the definition to an **entity** and to a **reporting entity** are to be read as references to a person
+**financial statements** is defined in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, but the references in the definition to an entity and to a reporting entity are to be read as references to a person
 
 **financial value** is defined in [section FE 20(1)](#DLM1516469) (Financial value and regulatory value) for the purposes of sections [FE 7](#DLM1516424), FE 19, and FE 21 to FE 23 (which relate to a New Zealand banking group’s equity threshold)
 
@@ -81901,6 +83539,8 @@ In this Act, unless the context requires otherwise,—
 - (a) not derived from New Zealand; and
 - (b) not dividends
 
+**foreign PIE equivalent** is defined in [section HM 3](#DLM2888706) (Foreign PIE equivalents)
+
 **foreign public official** is defined in [section DB 45(4)](#DLM1513696) (Bribes paid to public officials) for the purposes of that section
 
 **foreign source income** is defined in [section EG 1(10)](#DLM1514791) (Election to use balance date used in foreign country) for the purposes of that section
@@ -81930,6 +83570,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) buying land partly from the Crown, partly from the Maori owners, and partly from a holding company of the company; and
 - (b) carrying on a forestry business on the land
+
+**formation loss**, for a PIE, means an amount of tax loss or a loss balance arising from a period before the entity became a PIE as described in [sections HM 66 to HM 70](#DLM2888861) (which relate to the treatment of formation losses)
 
 **forward contract**,—
 
@@ -82143,7 +83785,7 @@ In this Act, unless the context requires otherwise,—
 
 **holding company**,—
 
-- (a) for a forestry company, means a company that has the forestry company under its control:
+- (a) for a forestry company, means a company associated with the forestry company:
 - (b) for a mining company, is defined in [section CU 29](#DLM1513056) (Other definitions)
 
 **home** is defined in [section LC 8](#DLM1517980) (Some definitions) for the purposes of [section LC 7](#DLM1517976) (Meaning of housekeeper)
@@ -82241,7 +83883,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) means, for a person,—
   - (i) an income tax liability for the person and a tax year calculated under subpart [BC](#DLM1512327) (Calculating and satisfying income tax liabilities), if subparagraph (ii) does not apply; or
-  - (ii) income tax for the person and a tax year calculated under subpart [HL](#DLM1517499) (Portfolio investment entities), if the person is a portfolio tax rate entity; and
+  - (ii) income tax for the person and a tax year calculated under [subpart HM](#DLM2918505) (Portfolio investment entities), if the person is a multi-rate PIE; and
 - (b) in [sections EF 5](#DLM1514786) (Use of money interest payable by person) and EF 6 (Different tax years), includes circumstances in which a person has no tax to pay or is entitled to a refund of tax
 
 **income year** means,—
@@ -82360,10 +84002,10 @@ In this Act, unless the context requires otherwise,—
   - (xi) sections [LK 1](#DLM1518135) to LK 7 (which relate to foreign tax credits and CFCs):
   - (xii) [section OE 5](#DLM1519189) (Treatment of attributed CFC income and FIF income in this subpart):
   - (xiii) [section YA 2](#DLM1522977) (Meaning of income tax varied):
-  - (xiv) the provisions of [subpart YB](#DLM1522997) (Associated persons and nominees) that apply for the purposes of the 1988 version provisions (which relate to the definition of associated persons):
+  - (xiv) *\[Repealed\]*
   - (xv) *\[Repealed\]*
   - (xvi) [section YD 3](#DLM1523139) (Country of residence of foreign companies); and
-- (b) sections [61](../1994/166-tax-administration-act-1994.md#DLM351807) and 183 of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+- (b) [section 61](../1994/166-tax-administration-act-1994.md#DLM351807) of the Tax Administration Act 1994
 
 **investment society dividend** means—
 
@@ -82376,8 +84018,12 @@ In this Act, unless the context requires otherwise,—
 **investor** means,—
 
 - (a) for a group investment fund, a person who is entitled, by reason of the terms of the trust under which the group investment fund is established, to the income from the money, investments, and other property of the group investment fund:
-- (b) for a portfolio investment entity is defined in [section HL 5B](#DLM1692183) (Meaning of investor and portfolio investor class)
+- (b) for a portfolio investment entity, is defined in [section HM 4](#DLM2888709) (Who is an investor?)
 - (c) *\[Repealed\]*
+
+**investor class**, for a portfolio investment entity, is defined in [section HM 5](#DLM2888712) (What is an investor class?)
+
+**investor interest**, for an investor in a portfolio investment entity, means an interest in the entity that gives the holder an entitlement to a distribution of proceeds from the entity’s investments
 
 **in-work tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
@@ -82415,6 +84061,19 @@ In this Act, unless the context requires otherwise,—
   - (ii) includes land below the territorial sea of New Zealand or any other waters within the territorial limits of New Zealand; and
   - (iii) includes the continental shelf; and
   - (iv) includes the seabed and subsoil below any sea that is beyond the territorial sea of New Zealand but that, by New Zealand legislation and under international law, has been or may be designated as an area in which the rights of New Zealand relating to natural resources may be exercised
+
+**land investment company** means a company that, in a tax year,—
+
+- (a) is not a portfolio investment entity:
+- (b) on 80% or more of the days in the tax year on which the company has property with a market value of more than $100,000, 90% of that property consists of land or shares in a company that meets the description of this definition, and meets the requirements of [section HM 12](#DLM2888729) (Income sources)
+
+**land loss** is defined in [section HM 65(3)](#DLM2888857) (Use of land losses of investor classes) for the purposes of that section
+
+**land provisions** means the following provisions:
+
+- (a) [sections CB 7 to CB 11](#DLM1512416) (which relate to certain land transactions), except [CB 8](#DLM1512419) (Disposal: land used for landfill, if notice of election):
+- (b) [section CB 15](#DLM1512439) (Transactions between associated persons):
+- (c) [sections FB 3 to FB 5](#DLM1516333) (which relate to the transfer of land on a settlement of relationship property)
 
 **LAQC** means a loss-attributing qualifying company as defined in [section HA 3](#DLM1517133) (Meaning of loss-attributing qualifying company)
 
@@ -82478,6 +84137,13 @@ In this Act, unless the context requires otherwise,—
 
 **life financial reinsurance** is defined in [section EY 12](#DLM1515800) (Meaning of life reinsurance)
 
+**life fund PIE** means a separate identifiable fund forming part of a life insurer that—
+
+- (a) meets the requirements of [section HM 7](#DLM2888718) (Requirements); and
+- (b) chooses to become a PIE under [section HM 71](#DLM2888874) (Choosing to become PIE); and
+- (c) has not chosen to cancel PIE status under [section HM 29](#DLM2888768) (Choosing to cancel status); and
+- (d) holds investment subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund
+
 **life insurance** is defined in [sections EY 8](#DLM1515783) (Meaning of life insurance) and EY 14 (Life insurance and life reinsurance: how sections relate)
 
 **Life Insurance Fund** means a Life Insurance Fund as defined in [section 15](../1908/105-life-insurance-act-1908.md#DLM169746) of the [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542) and, for a life insurer, means the life insurer’s Life Insurance Fund
@@ -82533,6 +84199,14 @@ In this Act, unless the context requires otherwise,—
 
 **limited-recourse loan** is defined in [section GB 48(3)](#DLM1517056) (Defined terms for sections [GB 45](#DLM1517034) and GB 46) for the purposes of sections [GB 45](#DLM1517034) and GB 46 (which relate to arrangements involving money not at risk)
 
+**lines trust** means a trustee of a trust that—
+
+- (a) has had shares allocated or transferred to or vested in it, being shares in—
+  - (i) an energy company as defined in [section 2(1)](../1992/56-energy-companies-act-1992.md#DLM267128) of the Energy Companies Act 1992 under an approved establishment plan under that Act:
+  - (ii) a company under [section 76](../1992/56-energy-companies-act-1992.md#DLM268359) of the Energy Companies Act 1992:
+  - (iii) a company to which have been transferred assets and liabilities of the Crown under [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) of the Southland Electricity Act 1993; and
+- (b) continues to hold shares described in paragraph (a)
+
 **liquidation**, for a company,—
 
 - (a) includes—
@@ -82558,6 +84232,15 @@ In this Act, unless the context requires otherwise,—
 - (b) meets the definition of **overseas limited partnership** in [section 4](../2008/1-limited-partnerships-act-2008.md#DLM1139110) of that Act
 
 **listed PAYE intermediary** means a person which the Commissioner may list as an intermediary under section 15G of the Tax Administration Act 1994
+
+**listed PIE** means a company that—
+
+- (a) is listed on a recognised exchange in New Zealand or meets the requirements of [section HM 18](#DLM2888741) (Requirements for listed PIEs: unlisted companies); and
+- (b) meets the requirements of [section HM 7](#DLM2888718) (Requirements); and
+- (c) chooses to become a PIE under [section HM 71](#DLM2888874) (Choosing to become PIE); and
+- (d) has not chosen to cancel PIE status under [section HM 29](#DLM2888768) (Choosing to cancel status); and
+- (e) is not a life fund PIE; and
+- (f) has not chosen under [section HM 2(3)](#DLM2888703) (What is a portfolio investment entity?) to become a multi-rate PIE
 
 **livestock on the Chatham Islands** means livestock that are on hand on the Chatham Islands at the end of an income year
 
@@ -82856,6 +84539,14 @@ In this Act, unless the context requires otherwise,—
   - (i) is defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); and
   - (ii) does not include a vehicle the gross laden weight of which is more than 3500 kilograms
 
+**multi-rate PIE** means a company, superannuation fund, or group investment fund that—
+
+- (a) meets the requirements of [section HM 7](#DLM2888718) (Requirements); and
+- (b) chooses to become a PIE under [section HM 71](#DLM2888874) (Choosing to become PIE); and
+- (c) has not chosen to cancel PIE status under [section HM 29](#DLM2888768) (Choosing to cancel status); and
+- (d) is not a benefit fund PIE; and
+- (e) is not a life fund PIE
+
 **mutual transaction** means a transaction of the kind described in [section HE 2](#DLM1517461) (Classes of mutual transaction) entered into between an association and its members, or with members and other persons who are not members
 
 **national average market value**, for a class of livestock and for an income year, means the national average market value determined under [section EC 15](#DLM1514376) (Determining national average market values) for livestock of the class for the income year
@@ -82906,7 +84597,7 @@ In this Act, unless the context requires otherwise,—
 **new tax rate person**,—
 
 - (a) means a person who uses a 30% basic tax rate for 2008–09 and later income years:
-- (b) includes a portfolio tax rate entity
+- (b) includes a multi-rate PIE
 
 **New Zealand** includes—
 
@@ -83026,7 +84717,7 @@ In this Act, unless the context requires otherwise,—
 - (d) a tax credit under subpart [LQ](#DLM1518325) (Tax credits of conduit tax relief companies):
 - (e) a tax credit under subpart [LR](#DLM1518348) (Tax credits for policyholder income):
 - (f) an amount in a person’s branch equivalent tax account or policyholder credit account that the person chooses, under [Part O](#DLM1518630) (Memorandum accounts), to credit in payment of income tax:
-- (g) a credit under [section HL 29(7)(a)](#DLM1517602) (Credits received by portfolio tax rate entity or portfolio investor proxy) to an investor who is allocated a credit under subpart [LJ](#DLM1518099) received by a portfolio tax rate entity or a portfolio investor proxy
+- (g) a tax credit under [sections LS 3(3) and (4)](#DLM1518356) and [LS 4(3) and (4)](#DLM1518358) (which relate to multi-rate PIEs and certain of their investors) and under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) to the extent to which it arises under [section HM 51](#DLM2888823) (Use of foreign tax credits by PIEs)
 
 **non-resident** means a person who is not a New Zealand resident
 
@@ -83087,6 +84778,8 @@ In this Act, unless the context requires otherwise,—
 **notice of entitlement** means a notice issued under section 80KD(2) of the Tax Administration Act 1994
 
 **notice period** is defined in [section FM 38(6)](#DLM1516733) (Notice requirements on forming or joining consolidated group) for the purposes of that section
+
+**notified investor rate**, for a multi-rate PIE and an investor, means an investor rate notified under [section HM 60](#DLM2888843) (Notified rates)
 
 **notify** means to give notice
 
@@ -83374,6 +85067,23 @@ In this Act, unless the context requires otherwise,—
 
 **physical cost of production** is defined in [section DZ 11(3)](#DLM1514234) (Film reimbursement scheme on or before 30 June 2001) for the purposes of that section
 
+**PIE** means a portfolio investment entity
+
+**PIE rules** means—
+
+- (a) the following provisions:
+  - (i) [section BC 7(4)](#DLM1512351) (Income tax liability of person with schedular income):
+  - (ii) [section CB 26](#DLM1512473) (Disposal of certain shares by portfolio investment entities):
+  - (iii) [section CP 1](#DLM1512872) (Attributed income of investors in multi-rate PIEs):
+  - (iv) [sections CX 55 to CX 57](#DLM1513475) (which relate to excluded income of investors in PIEs):
+  - (v) [sections DB 53](#DLM1513736) and [DB 54](#DLM1513738) (which relate to losses of certain investors in PIEs):
+  - (vi) [subpart HM](#DLM2918505) (Portfolio investment entities):
+  - (vii) [section IA 7(10)](#DLM1517705) (Restrictions relating to ring-fenced tax losses):
+  - (viii) [section IC 3(2B)](#DLM1517723) (Common ownership: group of companies):
+  - (ix) [subpart LS](#DLM1518351) (Tax credits for multi-rate PIEs and investors):
+  - (x) [section OB 9B](#DLM2569615) (ICA attributed PIE income with imputation credit):
+- (b) [sections 28B](../1994/166-tax-administration-act-1994.md#DLM1261636), [31B](../1994/166-tax-administration-act-1994.md#DLM350795), [31C](../1994/166-tax-administration-act-1994.md#DLM2878441), [33(1C)](../1994/166-tax-administration-act-1994.md#DLM351027), [38(1B)](../1994/166-tax-administration-act-1994.md#DLM351171), [57B](../1994/166-tax-administration-act-1994.md#DLM351593), and [61(1C)](../1994/166-tax-administration-act-1994.md#DLM351807) of the Tax Administration Act 1994
+
 **plant variety rights** means proprietary rights granted for a plant variety under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) or similar rights given similar protection under the laws of a country or territory other than New Zealand
 
 **planting** is defined in [section DO 8](#DLM1513950) (Meaning of planting and plot) for the purposes of sections [DO 5](#DLM1513926) to DO 8 (which relate to horticultural plants)
@@ -83418,111 +85128,20 @@ In this Act, unless the context requires otherwise,—
 - (b) [section 74O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
 - (c) [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990
 
-**portfolio allocation period**, for a portfolio tax rate entity, means a period that meets the requirements of [section HL 16](#DLM1517538) (Portfolio allocation period and portfolio calculation period) to which the entity allocates income
-
-**portfolio calculation period**, for a portfolio tax rate entity, means a period consisting of 1 or more portfolio allocation periods that meets the requirements of [section HL 16](#DLM1517538) (Portfolio allocation period and portfolio calculation period) for the calculation of portfolio investor allocated income and portfolio investor allocated loss
-
-**portfolio class fraction**, for a portfolio tax rate entity and a portfolio investor class, means the fraction of the proceeds from a portfolio entity investment to which the investors in the portfolio investor class are entitled as a group
-
-**portfolio class investment value**, for a portfolio tax rate entity, a portfolio investor class, and a portfolio entity investment, means the portfolio class fraction of the market value of the portfolio entity investment
-
-**portfolio class net income** is defined in [section HL 19](#DLM1517547) (Portfolio class net income and portfolio class net loss for portfolio allocation period)
-
-**portfolio class net loss** is defined in [section HL 19](#DLM1517547) (Portfolio class net income and portfolio class net loss for portfolio allocation period)
-
-**portfolio class taxable income** is defined,—
-
-- (a) for a tax year, in [section HL 31](#DLM1517624) (Portfolio class taxable income and portfolio class taxable loss for tax year):
-- (b) for a portfolio allocation period, in [section HL 20](#DLM1517554) (Portfolio class taxable income and portfolio class taxable loss for portfolio allocation period)
-
-**portfolio class taxable loss** is defined,—
-
-- (a) for a tax year, in [section HL 31](#DLM1517624) (Portfolio class taxable income and portfolio class taxable loss for tax year):
-- (b) for a portfolio allocation period, in [section HL 20](#DLM1517554) (Portfolio class taxable income and portfolio class taxable loss for portfolio allocation period)
-
-**portfolio defined benefit fund** means a defined benefit fund that—
-
-- (a) does not allocate income to investors; and
-- (b) has become a portfolio investment entity under [section HL 13](#DLM1517530) (Becoming portfolio investment entity); and
-- (c) has not ceased to be a portfolio investment entity under [section HL 15](#DLM1517535) (Ceasing to be portfolio investment entity)
-
-**portfolio entity formation loss** is defined in [section HL 30](#DLM1517611) (Portfolio entity formation loss)
-
-**portfolio entity investment** means an investment of an entity in an item of property of a type to which [section HL 10(1)](#DLM1517522) (Further eligibility requirements relating to investments) refers
-
-**portfolio entity tax liability**, for a portfolio tax rate entity for a period, is defined in [section HL 21](#DLM1517562) (Portfolio entity tax liability and tax credits of portfolio tax rate entity for period)
+**portfolio investment** means an investment of an entity in an item of property of a type to which [section HM 11](#DLM2888727) (Investment types) refers
 
 **portfolio investment entity** means—
 
-- (a) a portfolio tax rate entity:
-- (b) a portfolio listed company:
-- (c) a portfolio defined benefit fund:
-- (d) portfolio investment-linked life fund
+- (a) a multi-rate PIE:
+- (b) a listed PIE:
+- (c) a benefit fund PIE:
+- (d) a life fund PIE
 
 **portfolio investment-linked life fund** means a separate identifiable fund forming part of a life insurer, that—
 
 - (a) holds investments subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund; and
 - (b) has become a portfolio investment entity under [section HL 13](#DLM1517530) (Becoming portfolio investment entity); and
 - (c) has not ceased to be a portfolio investment entity under [section HL 15](#DLM1517535) (Ceasing to be portfolio investment entity)
-
-**portfolio investor allocated income** is defined in [section HL 26](#DLM1517585) (Portfolio investor allocated income and portfolio investor allocated loss)
-
-**portfolio investor allocated loss** is defined in [section HL 26](#DLM1517585) (Portfolio investor allocated income and portfolio investor allocated loss)
-
-**portfolio investor class** is defined in [section HL 5B](#DLM1692183) (Meaning of investor and portfolio investor class)
-
-**portfolio investor exit period**, for an investor in a portfolio investor class of a portfolio tax rate entity and a tax year, means,—
-
-- (a) for an entity that makes payments of tax under [section HL 22](#DLM1517576) (Payments of tax by portfolio tax rate entity making no election), a period—
-  - (i) beginning with the beginning of a portfolio calculation period and ending with the fifth working day after the portfolio calculation period; and
-  - (ii) for which the amount of the entity’s portfolio tax liability under [section HL 21](#DLM1517562) (Portfolio entity tax liability and tax credits of portfolio tax rate entity for period) for the investor and the portfolio investor class and any other portfolio investor classes would, if the period were not a portfolio investor exit period for the investor, equal or exceed the value of the investor’s portfolio investor interest for the portfolio investor class and any other portfolio investor classes at the end of the period; and
-  - (iii) the amount of the portfolio entity tax liability referred to in subparagraph (ii) is not paid under [section HL 25](#DLM1517582) (Optional payments of tax by portfolio tax rate entities); or
-- (b) for an entity that makes payments of tax under [section HL 24](#DLM1517580) (Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves), a period—
-  - (i) beginning with the later of the beginning of the tax year and the day on which the investor last became an investor in the portfolio investor class; and
-  - (ii) ending on a day in the tax year on which the amount of the entity's portfolio tax liability under [section HL 21](#DLM1517562) reduced by any tax credits allocated to the investor, for the investor for the period equals or is more than the value of the investor's portfolio investor interest; and
-
-**portfolio investor interest** means an interest in a portfolio investment entity that gives the holder an entitlement to a distribution of proceeds from a portfolio entity investment of the entity
-
-**portfolio investor interest fraction**, for an investor in a portfolio investor class of a portfolio investment entity, means the fraction to which the investor is entitled of the amount of a distribution by the entity to the investors in the portfolio investor class
-
-**portfolio investor proxy** is defined in [section HL 33](#DLM1517634) (Portfolio investor proxies)
-
-**portfolio investor rate**, for an investor in a portfolio tax rate entity and for a portfolio calculation period, means—
-
-- (a) 30%, if paragraphs (b) and (c) do not apply; or
-- (b) if paragraph (c) does not apply, the rate that an investor who has provided their tax file number to the entity under [section 28B](../1994/166-tax-administration-act-1994.md#DLM1261636) of the Tax Administration Act 1994 notifies—
-  - (i) to the entity as the prescribed investor rate for the investor and the period; and
-  - (ii) in the latest notice before the time; and
-  - (iii) the Commissioner has not notified the entity to disregard the rate that the investor has notified to the entity; or
-- (c) 0%, if—
-  - (i) the entity makes payments of tax under [section HL 22](#DLM1517576) (Payments of tax by portfolio tax rate entity making no election); and
-  - (ii) the portfolio investor rate for the investor for the portfolio calculation period would, in the absence of this paragraph, be more than 0%; and
-  - (iii) the portfolio calculation period includes part of a portfolio investor exit period for the investor
-
-**portfolio land company** means, for a tax year, a company that—
-
-- (a) is not a portfolio investment entity in the tax year; and
-- (b) on 80% or more of the days in the corresponding income year on which the company has property with a market value equal to or more than $100,000, owns property that—
-  - (i) consists of interests in land or shares in a portfolio land company that does not own, directly or indirectly, shares in the company; and
-  - (ii) has a market value equal to or more than 90% of the market value of all the property of the company; and
-- (c) meets the requirements of [section HL 10(2)](#DLM1517522) (Further eligibility requirements relating to investments) for the tax year
-
-**portfolio listed company** means a company that—
-
-- (a) is listed on a recognised exchange in New Zealand or meets the requirements of [section HL 12](#DLM1517527) (Unlisted company may choose to become portfolio listed company); and
-- (b) has become a portfolio investment entity under [section HL 13](#DLM1517530) (Becoming portfolio investment entity); and
-- (c) has not ceased to be a portfolio listed company under [section HL 12](#DLM1517527); and
-- (d) has not ceased to be a portfolio investment entity under [section HL 15](#DLM1517535) (Ceasing to be portfolio investment entity); and
-- (e) is not a portfolio investment-linked life fund; and
-- (f) has not chosen under [section HL 11](#DLM1517525) (Election to become portfolio investment entity and cancellation of election) to be a portfolio tax rate entity
-
-**portfolio tax rate entity** means a company, superannuation fund, or group investment fund that—
-
-- (a) has become a portfolio tax rate entity under [section HL 13](#DLM1517530) (Becoming portfolio investment entity); and
-- (b) has not ceased to be a portfolio tax rate entity under [section HL 15](#DLM1517535) (Ceasing to be portfolio investment entity); and
-- (c) is not a company listed on a recognised exchange in New Zealand that has chosen to become a portfolio listed company under [section HL 12](#DLM1517525) (Unlisted company choosing to become portfolio listed company); and
-- (d) is not a portfolio defined benefit fund; and
-- (e) is not a portfolio investment-linked life fund
 
 **possession** includes a use that is in fact or effect substantially exclusive
 
@@ -83576,22 +85195,7 @@ In this Act, unless the context requires otherwise,—
 
 **prescribed interest** is defined in [section RD 34(3)](#DLM1520028) (Employment-related loans: value using prescribed interest rates) for the purposes of that section
 
-**prescribed investor rate**, for a person who is an investor in a portfolio tax rate entity and a portfolio allocation period in a tax year, means—
-
-- (a) 30%, if—
-  - (i) none of paragraphs (b), (bb), and (c) applies to the person:
-  - (ii) the person is a resident who derives income as a trustee of a trust other than a trust referred to in paragraph (c)(i) and who chooses to be subject to this paragraph for the tax year; or
-- (b) 19.5%, unless paragraph (c) applies to the person, if the person is a resident who had, in either of the 2 income years immediately before the tax year,—
-  - (i) $38,000 or less in taxable income; and
-  - (ii) a total amount of $60,000 or less in taxable income and portfolio investor allocated income after subtraction of portfolio investor allocated loss; or
-- (bb) 19.5%, unless paragraph (c) applies to the person, if the person is a resident who derives income as a trustee and chooses to be subject to this paragraph for the tax year; or
-- (c) 0%, if the person is a resident who—
-  - (i) is an organisation or trust with income that is exempt income under section CW 41 (Charities: non-business income) or CW 42 (Charities: business income):
-  - (ii) is a portfolio investment entity other than a person to whom paragraph (a)(ii) applies:
-  - (iii) is a company:
-  - (iv) is a superannuation fund other than a person to whom paragraph (a)(ii) applies:
-  - (v) derives income as a trustee and does not choose to be subject to paragraph (a) for the tax year:
-  - (vi) is a portfolio investor proxy for the portfolio allocation period
+**prescribed investor rate**, for a multi-rate PIE and an investor, means an applicable tax rate set out in [schedule 6](#DLM2918738), table 1 (Prescribed rates: PIE investments and retirement scheme contributions)
 
 **prescribed period** is defined in [section CU 29](#DLM1513056) (Other definitions)
 
@@ -83782,8 +85386,8 @@ In this Act, unless the context requires otherwise,—
 - (b) a tax credit under subpart [LF](#DLM1518065) (Tax credits for foreign dividend payment (FDP) credits), excluding [section LF 8](#DLM1518093) (Credits for persons who are non-resident or who receive exempt income):
 - (bb) a tax credit under [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development)
 - (c) a tax credit under subpart [LO](#DLM1518260) (Tax credits for Maori authority credits):
-- (d) a tax credit under [section HL 22(5)](#DLM1517576) (Payments of tax by portfolio tax rate entity making no election):
-- (e) a tax credit under [section LS 1](#DLM1518352) (Tax credits for portfolio tax rate entities and their investors)
+- (d) a tax credit under [sections LS 2](#DLM1518354), [LS 3(2)](#DLM1518356), and [LS 4(2)](#DLM1518358) (which relate to multi-rate PIEs and certain of their investors):
+- (e) a tax credit under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) to the extent to which it arises under [section HM 53](#DLM2888827) or [HM 55](#DLM2888831) (which relate to the use of tax credits other than foreign tax credits)
 
 **registered bank** means a registered bank as defined in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
 
@@ -83808,7 +85412,7 @@ In this Act, unless the context requires otherwise,—
 
 **related employer** is defined in [section RD 51(6)](#DLM1520091) (Calculation of all-inclusive pay) for the purposes of that section
 
-**related person** is defined in [section CD 44(15) to (17)](#DLM1512703) (Available capital distribution amount) for the purposes of that section
+**related person** is defined in [section CZ 9B](#DLM2892900) (Available capital distribution amount: 1988 to 2010) for the purposes of that section
 
 **relationship agreement**, for a person, means—
 
@@ -83819,13 +85423,14 @@ In this Act, unless the context requires otherwise,—
 
 **relative**,—
 
-- (a) in [sections CX 19](#DLM1513372) (Benefits provided instead of allowances), EX 4 (Limits to requirement to include associated person interests), GB 27 (Attribution rule for income from personal services), [HG 11(12)](#DLM1185092) (Limitation on deductions by partners in limited partnerships), and the 1988 version provisions, means a person connected with another person by—
+- (a) for the purposes of only this Act, other than in [section HC 36](#DLM1517363) (Trusts and minor beneficiary rule), means a person connected with another person by—
   - (i) being within the second degree of blood relationship to the other:
   - (ii) being in a marriage, civil union, or de facto relationship with the other:
   - (iii) being in a marriage, civil union, or de facto relationship with a person who is within the second degree of blood relationship to the other:
   - (iv) being adopted as a child of the other or as a child of a person who is within the first degree of relationship to the other:
-- (b) is defined in [section HC 36(5)](#DLM1517363) (Trusts and minor beneficiary rule) for the purposes of that section:
-- (c) except in the provisions referred to in paragraphs (a) and (b), means a person connected with another person by—
+  - (v) being the trustee of a trust under which a relative has benefited or is eligible to benefit:
+- (b) is defined in [section HC 36(5)](#DLM1517363) for the purposes of only that section
+- (c) for the purposes of the definition of **relative** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, means a person connected with another person by––
   - (i) being within the fourth degree of blood relationship to the other:
   - (ii) being in a marriage, civil union, or de facto relationship with the other:
   - (iii) being in a marriage, civil union, or de facto relationship with a person who is within the fourth degree of blood relationship to the other:
@@ -83942,15 +85547,7 @@ In this Act, unless the context requires otherwise,—
 
 **retirement scheme contributor** means an entity eligible under [section RH 4](#DLM1690719) (Retirement scheme contributors)
 
-**retirement scheme prescribed rate**, for a person and a retirement scheme contribution made for the person at a time in an income year, means a rate of—
-
-- (a) 0% if the person is a non-resident at the time and the contribution is non-resident passive income; or
-- (b) 19.5% if the person—
-  - (i) has, in either of the 2 income years immediately before the year in which the contribution is made, taxable income of $38,000 or less:
-  - (ii) is a non-resident and the retirement scheme contributor is a Maori authority, and the distribution is $200 or less:
-  - (iii) is a non-resident and the retirement scheme contributor is a Maori authority and the person supplies the Maori authority with a notice under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994; or
-- (c) 33% if the person has, in either of the 2 income years immediately before the year in which the contribution is made, taxable income of $60,000 or less; or
-- (d) 39%
+**retirement scheme prescribed rate**, for a person and a retirement scheme contribution made for the person at a time in an income year, means a rate set out in [schedule 6](#DLM2918738), table 2 (Prescribed rates: PIE investments and retirement scheme contributions)
 
 **return**, for a person’s income, has the same meaning as **return of income**
 
@@ -84030,6 +85627,7 @@ In this Act, unless the context requires otherwise,—
 - (b) income derived from a mining venture by a non-resident mining operator:
 - (c) *\[Repealed\]*
 - (d) category A income derived by a trustee of a group investment fund:
+- (db) income derived by a multi-rate PIE:
 - (e) income derived by a portfolio tax rate entity:
 - (f) non-resident passive income of the kind referred to in [section RF 2(3)](#DLM1520312) (Non-resident passive income):
 - (g) income to which [section YD 6](#DLM1523147) (Apportionment of income from sea transport) applies:
@@ -84103,7 +85701,8 @@ In this Act, unless the context requires otherwise,—
 - (b) in sections [HC 36](#DLM1517363) and HC 37 (which relate to minor beneficiaries), has the meaning given in paragraph (a), with the following qualifications:
   - (i) in [section HC 27(2)](#DLM1517327) if the transfer of value is the provision of financial assistance by way of a loan for less than market value, it means loans existing on or after 1 April 2002 for which the interest rate on the amount borrowed is at any time during a tax year less than the interest rate set out in the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations on 31 March of the previous tax year; and
   - (ii) in [section HC 27(2)](#DLM1517327) the transfer of value does not include the provision of financial assistance by way of a guarantee that was not called on or the provision of security that was not called on; and
-  - (iii) in [section HC 27(2)](#DLM1517327) the transfer of value does not include services that are incidental to the operation of the trust, such as bookkeeping or accounting services or those provided in being a trustee
+  - (iii) in [section HC 27(2)](#DLM1517327) the transfer of value does not include services that are incidental to the operation of the trust, such as bookkeeping or accounting services or those provided in being a trustee:
+  - (c) has the meaning given in paragraph (a) modified by [section YB 10](#DLM1523018) (Who is a settlor?) for the purposes of [sections YB 7 to YB 9](#DLM1523012) (which relate to associated persons)
 
 **share**—
 
@@ -84782,12 +86381,12 @@ In this Act, unless the context requires otherwise,—
 
 **widely-held GIF** means a group investment fund that meets the requirements of—
 
-- (a) the investor membership requirements in [section HL 6(1)](#DLM1517513) (Investor membership requirement), treating the group investment fund as having 1 portfolio investor class comprised of all investors in the fund:
+- (a) [section HM 14(1)](#DLM2888733) (Minimum number of investors), treating the group investment fund as having 1 investor class consisting of all investors in the fund:
 - (b) 1 or more of paragraphs (a) and (c) to (e) of the definition of **public unit trust**, treating the group investment fund as a unit trust
 
 **widely-held superannuation fund** means a superannuation fund that meets the requirements of—
 
-- (a) the investor membership requirements in [section HL 6(1)](#DLM1517513) (Investor membership requirement), treating the superannuation fund as having 1 portfolio investor class comprised of all investors in the fund:
+- (a) [section HM 14(1)](#DLM2888733) (Minimum number of investors), treating the superannuation fund as having 1 investor class consisting of all investors in the fund:
 - (b) 1 or more of paragraphs (a) and (c) to (e) of the definition of **public unit trust**, treating the superannuation fund as a unit trust
 
 **widely-held trust** means a unit trust or group investment fund to which 1 of the following applies
@@ -84836,12 +86435,15 @@ In this Act, unless the context requires otherwise,—
 
 **year of transfer**, for a relationship agreement, means the income year in which the date of transfer falls
 
-**zero-rated portfolio investor**, for a portfolio tax rate entity that makes payments of tax under [section HL 22](#DLM1517576) (Payments of tax by portfolio tax rate entity making no election) or HL 24 (Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves) and a portfolio allocation period, means an investor in the entity who has a prescribed investor rate of 0% for the period.
+**zero-rated investor**, for an investor in an investor class of a PIE, means an investor referred to in [section HM 57](#DLM2888836) (Prescribed investor rates for certain investors: 0%).
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section YA 1 **1973 version provisions**: repealed, on 1 April 2010, by [section 557(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **1988 version provisions**: repealed, on 1 April 2010, by [section 557(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **1990 version provisions**: repealed, on 1 April 2010, by [section 557(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **abating WFF tax credit**: inserted, on 1 April 2008, by [section 550(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **accommodation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **actuarially determined**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -84851,13 +86453,21 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **amount of tax**: amended, on 1 April 2008, by [section 550(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ancillary tax** paragraph (kb): inserted, on 1 April 2008, by [section 550(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **arm's length amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **associated, associated person, person associated**: substituted, on 1 April 2010, by [section 557(13)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **associated internal software developer**: inserted, on 1 April 2008, by [section 550(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **associated non-attributing active CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(14)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **associated non-attributing active CFC** paragraph (a): substituted, on 1 April 2010, by [section 557(15)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **attributable CFC amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(16)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **attributed PIE income**: inserted, on 1 April 2010, by [section 557(17)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **attributed PIE loss**: inserted, on 1 April 2010, by [section 557(17)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **attribution period**: inserted, on 1 April 2010, by [section 557(18)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **basic tax rate** paragraph (a): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **basic tax rate** paragraph (a): amended, on 1 April 2008, by [section 550(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **benefit fund PIE** : inserted, on 1 April 2010, by [section 557(19)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **boutique investor class**: inserted, on 1 April 2010, by [section 557(21)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **branch equivalent income**: amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(22)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **branch equivalent loss**: amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(23)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **calculation period**: inserted, on 1 April 2010, by [section 557(24)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **cancellation**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(25)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **capital contribution**: inserted, on 1 April 2008, by [section 23(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **charitable or other public benefit gift**: amended, on 6 January 2010, by [section 557(26)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -84872,6 +86482,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **consideration** paragraph (aa): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(28)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **consolidated FDP group**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(29)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **continuity provisions** paragraph (i): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(30)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **control**: repealed, on 1 April 2010, by [section 557(31)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **convert**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(32)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **convert**: inserted, on 26 September 2008, by [section 76(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **cost of timber**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -84892,6 +86503,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **dispose** paragraph (h): added, on 1 April 2008, by [section 23(4)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **district health board**: repealed, on 1 October 2009, by [section 20(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **dividend** paragraph (a): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(43)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **dividend** paragraph (c)(ii): substituted, on 1 April 2010, by [section 557(44)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **dividend** paragraph (d)(i): substituted, on 1 April 2010, by [section 557(44)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **dividend** paragraph (f): added (with effect on 1 April 2008), on 7 December 2009, by [section 118(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **donee organisation**: inserted, on 6 January 2010, by [section 557(45)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **emergency event**: inserted, on 6 October 2009, by [section 557(47)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -84904,8 +86517,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employer** paragraph (c)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(52)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer** paragraph (c)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(52)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer contribution**: inserted, on 1 April 2008, by [section 135(5)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section YA 1 **employer monthly schedule** paragraph (e): substituted, on 6 January 2010, by [section 557(53)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer monthly schedule** paragraph (h): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(54)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **employer monthly schedule** paragraph (e): substituted, on 6 January 2010, by [section 557(53)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **employer monthly schedule** paragraph (k): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 118(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **employer-sourced superannuation savings** paragraph (a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer-sourced superannuation savings** paragraph (c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(b)(i)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer-sourced superannuation savings** paragraph (c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(b)(ii)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -84922,6 +86536,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **excluded ancillary tax** paragraph (d): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(62)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excluded fixed rate security**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(63)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excluded preference share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(64)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **exit level**: inserted, on 1 April 2010, by [section 557(66)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **exit period**: inserted, on 1 April 2010, by [section 557(66)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fair dividend rate method**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(68)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fair value method**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(69)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fair value method**: inserted, on 1 April 2008, by [section 550(15)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -84932,7 +86548,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **finance lease** paragraph (b): amended, on 1 April 2008, by [section 550(19)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **finance lease** paragraph (c): added, on 1 April 2008, by [section 550(19)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **financial asset**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(71)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **financial statements**: amended, on 1 April 2008, by [section 550(20)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **financial statements**: substituted, on 1 April 2010, by [section 557(73)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **first tracking date**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(74)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fixed-rate foreign equity**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(75)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fixed-rate share** paragraph (e): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(76)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -84946,10 +86562,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **foreign dividend company**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(78)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **foreign dividend company net earnings**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(79)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **foreign group**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(80)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **foreign PIE equivalent** : inserted, on 1 April 2010, by [section 557(81)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(82)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **forest land unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(82)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **forest land unit**: inserted, on 26 September 2008, by [section 76(4)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **forestry business**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 118(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **formation loss**: inserted, on 1 April 2010, by [section 557(83)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(84)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **general insurance contract**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(85)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **general partner**: inserted, on 1 April 2008, by [section 23(7)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -84958,6 +86576,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **grey list company**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(88)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **grey list dividend**: repealed (with effect on 30 June 2008), on 6 October 2009, by [section 557(89)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **group of companies**: amended, on 1 April 2008, by [section 550(22)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **holding company** paragraph (a): substituted, on 1 April 2010, by [section 557(91)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **honorarium**: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 557(92)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **IFRS**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **IFRS 4**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(93)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -84965,16 +86584,20 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **impaired credit adjustment**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **income from employment** paragraph (d): added (with effect on 1 April 2008), on 6 October 2009, by [section 557(95)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **income interest** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(96)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **income tax liability** paragraph (a)(ii): substituted, on 1 April 2010, by [section 557(97)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **industry research co-operative**: repealed, on 1 October 2009, by [section 20(3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **initial provisional tax liability** paragraph (b)(ii): amended, on 1 April 2009, by [section 22(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826023) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section YA 1 **internal software development**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **internal software development controller**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **internal software development group**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **international tax rules** paragraph (a)(xiii): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(98)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **international tax rules** paragraph (a)(xiv): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(99)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **international tax rules** paragraph (a)(xiv): repealed, on 1 April 2010, by [section 557(100)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **international tax rules** paragraph (a)(xv): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(99)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **investor** paragraph (b): substituted, on 1 April 2008, by [section 550(26)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **international tax rules** paragraph (b): amended, on 1 April 2010, by [section 557(101)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **investor** paragraph (b): substituted, on 1 April 2010, by [section 557(102)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **investor** paragraph (c): repealed, on 1 April 2008, by [section 550(26)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **investor class**: inserted, on 1 April 2010, by [section 557(103)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **investor interest**: inserted, on 1 April 2010, by [section 557(103)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **in-work payment**: repealed, on 1 April 2008, by [section 550(27)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **in-work tax credit**: inserted, on 1 April 2008, by [section 550(27)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **jurisdictional attributed income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(104)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -84983,6 +86606,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **KiwiSaver calculation period**: repealed, on 1 April 2009, by [section 56(3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765011) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **Kyoto unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(105)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **Kyoto unit**: inserted, on 26 September 2008, by [section 76(5)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 **land investment company**: inserted, on 1 April 2010, by [section 557(106)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **land loss**: inserted, on 1 April 2010, by [section 557(106)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **land provisions**: inserted, on 1 April 2010, by [section 557(107)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **large budget screen production grant**: repealed, on 1 January 2010, by [section 557(108)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **lease** paragraph (d)(vi): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lease** paragraph (d)(vii): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -84994,12 +86620,15 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **lessor** paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(12)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lessor** paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(12)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **life financial reinsurance**: inserted, on 1 January 2010, by [section 557(110)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **life fund PIE** : inserted, on 1 April 2010, by [section 557(111)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **limited partner**: inserted, on 1 April 2008, by [section 23(8)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **limited partnership**: inserted, on 1 April 2008, by [section 23(8)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **limited partnership deduction**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(114)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **limited partnership net deduction**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(114)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **limited partnership net deduction**: inserted, on 1 April 2008, by [section 23(8)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **lines trust**: inserted, on 1 April 2010, by [section 557(115)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **listed limited partnership**: inserted, on 1 April 2008, by [section 23(9)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **listed PIE** : inserted, on 1 April 2010, by [section 557(116)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **listed research provider**: repealed, on 1 October 2009, by [section 20(4)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **loan** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(117)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **loss balance**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(13)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -85009,6 +86638,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **member credit contribution** paragraph (a)(iib): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **member credit contribution** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(c)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **minimum family tax credit**: inserted, on 1 April 2008, by [section 550(29)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **multi-rate PIE** : inserted, on 1 April 2010, by [section 557(121)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net attributable CFC income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(123)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net attributable CFC loss**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(123)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net family scheme income**: amended, on 1 April 2008, by [section 550(30)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -85017,6 +86647,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **new reporting standard**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 118(15)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **new start grant**: substituted, on 6 October 2009, by [section 557(125)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **new tax rate person**: inserted, on 1 April 2008, by [section 550(31)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **new tax rate person** paragraph (b): amended, on 1 April 2010, by [section 557(126)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **New Zealand emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(127)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **New Zealand partnership**: inserted, on 1 April 2008, by [section 23(10)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **New Zealand unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(127)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -85029,9 +86660,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **non-integral fee**: inserted, on 1 April 2008, by [section 550(33)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **non-Kyoto greenhouse gas unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(131)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-refundable tax credit** paragraph (ab): inserted, on 6 January 2010, by [section 557(132)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **non-refundable tax credit** paragraph (g): substituted, on 1 April 2010, by [section 557(133)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident entertainer** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident entertainer** paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident seasonal worker**: inserted, on 6 October 2009, by [section 557(135)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **notified investor rate**: inserted, on 1 April 2010, by [section 557(136)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **novelty**: inserted, on 1 April 2008, by [section 550(34)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **NZIAS 2**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **NZIAS 8**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -85066,29 +86699,40 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **petroleum mining operations**: substituted, on 1 April 2008, by [section 550(39)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **PFSI forestry business**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 118(17)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **PFSI forestry income**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 118(17)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **PIE**: inserted, on 1 April 2010, by [section 557(150)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **PIE rules**: inserted, on 1 April 2010, by [section 557(150)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **PIE rules** paragraph (a)(vii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 118(18)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **portable New Zealand superannuation**: substituted, on 5 January 2010, by [section 118(20)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **portable veteran's pension**: substituted, on 5 January 2010, by [section 118(20)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section YA 1 **portfolio entity investment**: amended, on 1 April 2008, by [section 550(40)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **portfolio investment entity** paragraph (c): amended, on 1 April 2008, by [section 550(41)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **portfolio investment entity** paragraph (d): inserted, on 1 April 2008, by [section 550(41)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **portfolio allocation period**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio calculation period**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio class fraction**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio class investment value**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio class net income**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio class net loss**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio class taxable income**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio class taxable loss**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio defined benefit fund**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio entity formation loss**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio entity investment**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio entity tax liability**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio investment**: inserted, on 1 April 2010, by [section 557(155)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio investment entity**: substituted, on 1 April 2010, by [section 557(155)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **portfolio investment-linked life fund**: inserted, on 1 July 2008, by [section 550(42)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **portfolio investor class**: substituted, on 1 April 2008, by [section 550(43)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **portfolio investor exit period** paragraph (b)(ii): substituted, on 1 April 2008, by [section 550(44)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **portfolio investor rate**: substituted, on 1 April 2008, by [section 550(45)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **portfolio investor rate** paragraph (a): amended (with effect from 1 April 2008), on 29 May 2008, by [section 48(3)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section YA 1 **portfolio investor allocated income**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio investor allocated loss**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio investor class**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio investor exit period**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio investor interest**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio investor interest fraction**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio investor proxy**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio investor rate**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **portfolio investor rate** paragraph (b): substituted, on 29 May 2008, by [section 48(3)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **portfolio investor rate** paragraph (b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(156)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **portfolio investor rate** paragraph (b)(iii): added (with effect on 1 April 2008), on 6 October 2009, by [section 557(156)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **portfolio land company** paragraph (b): amended, on 1 April 2008, by [section 550(46)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **portfolio land company** paragraph (b)(ii): amended, on 1 April 2008, by [section 550(46)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **portfolio land company** paragraph (c): added, on 1 April 2008, by [section 550(46)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **portfolio listed company** paragraph (d): amended, on 1 April 2008, by [section 550(47)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **portfolio listed company** paragraph (e): added, on 1 April 2008, by [section 550(47)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **portfolio listed company** paragraph (e): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(157)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **portfolio listed company** paragraph (f): added (with effect on 1 April 2008), on 6 October 2009, by [section 557(157)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **portfolio tax rate entity** paragraph (c): amended (with effect on 1 April 2009), on 6 October 2009, by [section 557(158)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **portfolio tax rate entity** paragraph (d): amended, on 1 April 2008, by [section 550(48)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **portfolio tax rate entity** paragraph (e): added, on 1 April 2008, by [section 550(48)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **portfolio land company**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio listed company**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **post-1989 forest land**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(159)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **post-1989 forest land**: inserted, on 26 September 2008, by [section 76(7)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **post-1989 forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(159)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -85100,9 +86744,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **pre-1990 forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(160)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **pre-1990 forest land unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(160)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **pre-1990 forest land unit**: inserted, on 26 September 2008, by [section 76(8)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section YA 1 **prescribed investor rate** paragraph (a)(i): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(164)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **prescribed investor rate** paragraph (a)(ii): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 557(165)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **prescribed investor rate** paragraph (bb): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 557(166)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **prescribed investor rate**: inserted, on 1 April 2010, by [section 557(167)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **prescribed investor rate**: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 118(22)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **principal caregiver**: amended, on 1 April 2008, by [section 550(49)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **profit-related debenture**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(170)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **proportional-stapling company**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(171)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -85114,10 +86757,14 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **redundancy payment**: inserted, on 1 April 2008, by [section 550(51)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **refundable tax credit** paragraph (a): amended, on 1 April 2008, by [section 550(52)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **refundable tax credit** paragraph (bb): inserted, on 1 April 2008, by [section 550(52)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **refundable tax credit** paragraph (d): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(176)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **refundable tax credit** paragraph (e): added (with effect on 1 April 2008), on 6 October 2009, by [section 557(176)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **refundable tax credit** paragraph (d): substituted, on 1 April 2010, by [section 557(177)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **refundable tax credit** paragraph (e): substituted, on 1 April 2010, by [section 557(177)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **registered as a charitable entity**: repealed, on 1 July 2008, by [section 48(4)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section YA 1 **relative** paragraph (a): amended, on 1 April 2008, by [section 23(12)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **related person**: substituted, on 1 April 2010, by [section 557(179)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **relative**: substituted, on 1 April 2010, by [section 557(180)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **relative** paragraph (a): amended, on 1 April 2010, by [section 118(23)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **relative** paragraph (b): amended, on 1 April 2010, by [section 118(23)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **relative** paragraph (c): added, on 1 April 2010, by [section 118(23)(c)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **replacement ETS unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(181)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **replacement ETS unit**: inserted, on 26 September 2008, by [section 76(9)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **replacement forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(181)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -85135,6 +86782,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **retirement savings scheme**: inserted, on 1 April 2008, by [section 550(57)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **retirement scheme contribution**: inserted, on 1 April 2008, by [section 550(57)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **retirement scheme contributor**: inserted, on 1 April 2008, by [section 550(57)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **retirement scheme prescribed rate**: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 118(25)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **retirement scheme prescribed rate**: inserted, on 1 April 2008, by [section 550(57)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **revenue account property**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(186)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **revenue account property** paragraph (b): amended, on 26 September 2008, by [section 76(10)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131379) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -85147,9 +86795,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **RWT proxy**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(27)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **salary or wages** paragraph (b): amended (with effect on 1 April 2009), on 6 October 2009, by [section 557(188)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(191)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **schedular income** paragraph (db): inserted, on 1 April 2010, by [section 557(192)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (f): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(193)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **scientific or technological uncertainty**: inserted, on 1 April 2008, by [section 550(59)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **secured amounts**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(195)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **settlor** paragraph (c): added, on 1 April 2010, by [section 557(196)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **share** paragraph (bb): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(197)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **share purchase agreement**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(198)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **share purchase agreement**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(29)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -85188,7 +86838,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **venture investment agreement**: amended, on 1 April 2008, by [section 550(67)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **volunteer**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(219)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **WFF tax credit**: inserted, on 1 April 2008, by [section 550(68)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **widely-held GIF**: substituted, on 1 April 2010, by [section 557(220)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **widely-held superannuation fund**: substituted, on 1 April 2010, by [section 557(221)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **work-related relocation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(222)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **zero-rated investor**: added, on 1 April 2010, by [section 557(223)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **zero-rated investor**: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 118(36)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **zero-rated portfolio investor**: repealed, on 1 April 2010, by [section 557(223)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -85270,15 +86925,23 @@ after-income tax earnings , ancillary tax , BETA , double tax agreement , exclud
 
 ### Table Y1 Associated person rules
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.y_spt.ya_sg.1450_gph.1451_v1.jpg)
+<details><summary>Amendment history</summary>
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.y_spt.ya_sg.1450_gph.1452_v1.jpg)
+- Table Y1: repealed, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1522997"></a>
 
 ### Subpart YB Associated persons and nominees
 
 ### Associated persons
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1522999"></a>
 
@@ -85295,149 +86958,105 @@ after-income tax earnings , ancillary tax , BETA , double tax agreement , exclud
 
 (2) If a rule in this subpart states that 2 persons are associated persons for 1 or more provisions in this Act, a reference in the relevant provision to persons who are associated with each other includes those persons.
 
-**Application stated in sections**
+**Tests**
 
-(3) Each section in this subpart relating to associated persons states the extent to which the section applies.
+(3) The tests of association are categorised as follows:
 
-associated person
+- (a) two companies, *see* [section YB 2](#DLM1523001):
+- (b) a company and a person other than a company, *see* [section YB 3](#DLM1523003):
+- (c) two relatives, *see* [section YB 4](#DLM1523005):
+- (d) a person and a trustee for a relative, *see* [section YB 5](#DLM1523008):
+- (e) a trustee and a beneficiary, *see* [section YB 6](#DLM1523010):
+- (f) trustees with a common settlor, *see* [section YB 7](#DLM1523012):
+- (g) a trustee and a settlor, *see* [section YB 8](#DLM1523014):
+- (h) a settlor and a beneficiary, *see* [section YB 9](#DLM1523016):
+- (i) a trustee and a person with a power of appointment or removal, *see* [section YB 11](#DLM1523020):
+- (j) a partnership and a partner, *see* [section YB 12](#DLM1523022):
+- (k) two persons who are each associated with the same third person, *see* [section YB 14](#DLM1523028).
+
+**Application**
+
+(4) The sections in this subpart relating to associated persons apply for the purposes of the whole Act unless a section expressly states otherwise.
+
+**Loss-attributing qualifying companies and shareholders**
+
+(5) A special rule provides that a shareholder in a loss-attributing qualifying company and that LAQC are treated as associated persons for the purposes of [section DS 4](#DLM1514033) (Meaning of film reimbursement scheme), *see* section DS 4(5).
+
+**Low-turnover traders**
+
+(6) A special rule applies for the purposes of [subpart EB](#DLM1514280) (Valuation of trading stock (including dealer's livestock)) to determine when a low-turnover trader is associated with a company, *see* [section EB 13(2)](#DLM1514313) (Low-turnover valuation).
+
+**Control interests in foreign companies**
+
+(7) A special rule applies for the purposes of [section EX 3](#DLM1515414) (Control interests: total of direct, indirect, and associated person interests) to determine when a New Zealand resident is associated with a non-resident relative, *see* [section EX 4(1)](#DLM1515416) (Limits to requirement to include associated person interests).
+
+**Supplementary dividend holding companies**
+
+(8) A special rule applies for the purposes of [section LP 2](#DLM1518282) (Tax credits for supplementary dividends) to determine when a company is associated with a supplementary dividend holding company, *see* section LP 2(6).
+
+associated person , company , loss-attributing qualifying company , low-turnover trader , New Zealand resident , nominee , non-resident , relative , settlor , shareholder , supplementary dividend holding company , trustee
+
+<details><summary>Amendment history</summary>
+
+- Section YB 1: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1523001"></a>
 
-#### YB 2 Two companies with common control
+#### YB 2 Two companies
 
-**50% or greater common voting interests**
+**Common voting interests**
 
-(1) Two companies are associated persons if a group of persons exists whose total voting interests in each company are 50% or greater.
+(1) Two companies are associated persons if a group of persons exists whose total voting interests in each company are 50% or more.
 
-**50% or greater common market value interests**
+**Common market value interests**
 
 (2) Two companies are associated persons if—
 
 - (a) a market value circumstance exists for either company; and
-- (b) a group of persons exists whose total market value interests in each company are 50% or greater.
+- (b) a group of persons exists whose total market value interests in each company are 50% or more.
 
 **Common control by other means**
 
 (3) Two companies are associated persons if a group of persons exists who control both companies by any other means.
 
-**Person treated as holding relative’s rights**
+**General aggregation rule**
 
-(4) In the application of this section, a natural person is treated as holding rights held by a relative of the person. Subsections (5) and (9) override this subsection.
+(4) For the purposes of subsections (1) to (3), if a person (**person A**) and another person (**person B**) are associated under any of [sections YB 4 to YB 14](#DLM1523005), person A is treated as holding anything held by person B.
 
-**No double counting**
+**Aggregation rule for land provisions**
 
-(5) Despite subsection (4), rights may be counted only once for the purposes of determining whether 2 companies are associated persons.
+(5) For the purposes of subsections (1) to (3), if a person (**person A**) and another person (**person B**) are associated under any of [sections YB 4(1)(b) and (2) to (4)](#DLM1523005), [YB 7](#DLM1523012), [YB 8](#DLM1523014), and [YB 10 to YB 14](#DLM1523018), person A is treated as holding anything held by person B.
 
 **Exception for certain government entities**
 
-(6) Subsection (3) does not apply to make a company an associated person of another company if the first company is—
+(6) Subsection (3) does not apply to 2 companies if either or both are—
 
 - (a) a state enterprise:
 - (b) a Crown Research Institute:
 - (c) a Crown health enterprise:
-- (d) a company that is part of the same group of companies as an entity referred to in paragraphs (a) to (c).
+- (d) a company that is part of the same group of companies as an entity referred to in any of paragraphs (a) to (c).
 
 **Exception for international tax rules**
 
-(7) In the international tax rules, except sections [CD 45](#DLM1512725) to CD 52 and CZ 10 (which relate to calculation of attributed repatriation dividends), 2 companies are not associated persons if 1, but not both, is a non-resident.
+(7) In the international tax rules, 2 companies are not associated persons if 1, but not both, is a non-resident.
 
-**Application: whole Act**
+**Exception for managed funds**
 
-(8) This section applies for the purposes of the whole Act.
+(8) For the purposes of the land provisions, 2 companies are not associated persons if 1 is a portfolio investment entity or an entity that qualifies for PIE status.
 
-**Limit on application: relative’s interests**
-
-(9) Despite subsection (8), subsection (4) does not apply for the purposes of—
-
-- (a) the 1973 version provisions (which relate to taxation of transactions involving land):
-- (b) the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
-
-1973 version provisions , 1988 version provisions , associated person , attributed repatriation , company , control , Crown Research Institute , dividend , group of companies , group of persons , international tax rules , market value circumstance , market value interest , non-resident , relative , state enterprise , voting interest
-
-2004 No 35 ss [OD 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2), (3), OD 8(1)(a), (2), (3)(a)(i), (3A), (4)(a)(i), (6)
+associated person , company , Crown Research Institute , group of companies , group of persons , international tax rules , land provisions , market value circumstance , market value interest , non-resident , PIE , portfolio investment entity , state enterprise , voting interest
 
 <details><summary>Amendment history</summary>
 
-- Section YB 2(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 560](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401496) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 2: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
 <a id="DLM1523003"></a>
 
-#### YB 3 Two companies with common control: 1988 version provisions
-
-**50% or greater common income interests**
-
-(1) Two companies are associated persons if a group of persons exists whose total income interests in each company are 50% or greater.
-
-**Modified application of income interest rules**
-
-(2) For the purposes of this section in defining an income interest, sections [EX 8](#DLM1515428) to EX 10, EX 13, EX 17, EX 26, and GB 9 to GB 14 (which relate to the calculation of income interests) apply as if—
-
-- (a) each reference to a “CFC” or “foreign company” were a reference to a “company”; and
-- (b) [section YD 2(2)](#DLM1523137) (Residence of companies) were omitted.
-
-**Exception for international tax rules**
-
-(3) In the international tax rules, except sections [CD 45](#DLM1512725) to CD 52 and CZ 10 (which relate to calculation of attributed repatriation dividends), 2 companies are not associated persons if 1, but not both, is a non-resident.
-
-**Exception for government-related entities**
-
-(3B) This section does not apply to make a company an associated person of another company if the first company is an entity referred to in [section YB 2(6)](#DLM1523001).
-
-**Application: 1988 version provisions**
-
-(4) This section applies for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
-
-1988 version provisions , associated person , attributed repatriation , CFC , company , foreign company , group of persons , income interest , international tax rules , non-resident
-
-2004 No 35 s [OD 8(3)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3A)
-
-<details><summary>Amendment history</summary>
-
-- Section YB 3(3B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 561](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401497) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YB 3(3B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 561](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401497) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM1523005"></a>
-
-#### YB 4 Company and associate’s associate: 1988 version provisions
-
-**Company and associate’s associate**
-
-(1) A company and a person are associated persons if the person is associated with another person who is associated, other than under this section, with the company.
-
-**Exception for international tax rules**
-
-(2) In the international tax rules, except sections [CD 45](#DLM1512725) to CD 52 and CZ 10 (which relate to calculation of attributed repatriation dividends), 2 companies are not associated persons if 1, but not both, is a non-resident.
-
-**Application: 1988 version provisions**
-
-(3) This section applies for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
-
-**Exclusion: subpart LH**
-
-(3B) Despite subsection (3), this section does not apply for the purposes of [section LH 1(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172667) (Who this subpart applies to).
-
-**Meaning of associated**
-
-(4) In this section, the term **associated** has the meaning that it has for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
-
-1988 version provisions , associated person , attributed repatriation , company , dividend , international tax rules , non-resident
-
-2004 No 35 s [OD 8(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3A)
-
-<details><summary>Amendment history</summary>
-
-- Section YB 4(3B) heading: inserted, on 1 April 2008, by [section 551](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173053) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YB 4(3B): inserted, on 1 April 2008, by [section 551](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173053) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-
-</details>
-
-<a id="DLM1523008"></a>
-
-#### YB 5 Company and non-corporate 25% interest holder
+#### YB 3 Company and person other than company
 
 **Company and 25% voting interest holder**
 
@@ -85450,364 +87069,327 @@ associated person
 - (a) a market value circumstance exists for the company; and
 - (b) the person has a market value interest in the company of 25% or more.
 
-**Person treated as holding relative’s rights**
+**General aggregation rule**
 
-(3) In the application of this section, a natural person is treated as holding rights held by a relative of the person. Subsections (4) and (6) override this subsection.
+(3) For the purposes of subsections (1) and (2), if a person (**person A**) and another person (**person B**) are associated under any of [sections YB 4 to YB 14](#DLM1523005), person A is treated as holding anything held by person B.
 
-**No double counting**
+**Aggregation rule for land provisions**
 
-(4) Despite subsection (3), rights may be counted only once for the purposes of determining whether a company and a person are associated persons.
+(4) For the purposes of subsections (1) and (2), if a person (**person A**) and another person (**person B**) are associated under any of [sections YB 4(1)(b) and (2) to (4)](#DLM1523005), [YB 7](#DLM1523012), [YB 8](#DLM1523014), and [YB 10 to YB 14](#DLM1523018), person A is treated as holding anything held by person B.
 
-**Application: whole Act unless other versions apply**
+**Person other than company**
 
-(5) This section applies for the purposes of the whole Act except for—
+(5) In this section, a person other than a company includes a company acting in its capacity as a trustee of a trust.
 
-- (a) the 1988 version provisions (which are the international tax rules and other miscellaneous rules); and
-- (b) the 1990 version provisions (which are certain provisions relating to petroleum mining and some other miscellaneous rules).
+associated person , company , land provisions , market value circumstance , market value interest , voting interest
 
-**Limit on application: relative’s interests**
+<details><summary>Amendment history</summary>
 
-(6) Despite subsection (5), subsection (3) does not apply for the purposes of the 1973 version provisions (which relate to taxation of transactions involving land).
+- Section YB 3: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-1973 version provisions , 1988 version provisions , 1990 version provisions , associated person , company , market value circumstance , market value interest , relative , voting interest
+</details>
 
-2004 No 35 ss [OD 7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2), OD 8(4)(b)(i)
+<a id="DLM1523005"></a>
 
-<a id="DLM1523010"></a>
+#### YB 4 Two relatives
 
-#### YB 6 Company and relative of 25% interest holder: 1973 version provisions
+**Degree of relationship**
 
-**Company and relative of 25% voting interest holder**
+(1) Two persons are associated persons if —
 
-(1) A company and a person other than a company are associated persons if a voting interest in the company of 25% or more is held by—
+- (a) they are within 2 degrees of blood relationship:
+- (b) they are married, in a civil union, or in a de facto relationship:
+- (c) 1 person is within 2 degrees of blood relationship to the other person's spouse, civil union partner, or de facto partner.
 
-- (a) the person’s spouse, civil union partner, or de facto partner:
-- (b) the person’s infant child:
-- (c) the trustee of a trust under which the person, their spouse, their civil union partner, their de facto partner, or their infant child has benefited or is eligible to benefit:
-- (d) any combination of the person and a person referred to in paragraphs (a) to (c).
+**Exception: blood relationships**
 
-**Company and 25% market value interest holder**
-
-(2) A company and a person other than a company are associated persons if—
-
-- (a) a market value circumstance exists for the company; and
-- (b) the market value interest in the company of 25% or more is held by—
-  - (i) the person’s spouse, civil union partner, or de facto partner:
-  - (ii) the person’s infant child:
-  - (iii) the trustee of a trust under which the person, their spouse, their civil union partner, their de facto partner, or their infant child has benefited or is eligible to benefit:
-  - (iv) any combination of the person and a person referred to in subsection (1)(a) to (c).
-
-**Application: 1973 version provisions**
-
-(3) This section applies for the purposes of the 1973 version provisions (which relate to taxation of transactions involving land).
-
-1973 version provisions , associated person , company , market value circumstances , market value interest , trustee
-
-2004 No 35 s [OD 8(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1523012"></a>
-
-#### YB 7 Company and non-corporate 50% interest holder: 1988 version provisions
-
-**Company and 50% income interest holder**
-
-(1) A company and a person other than a company are associated persons if the person has an income interest in the company of 50% or more.
-
-**Modified application of income interest rules**
-
-(2) For the purposes of this section in defining an income interest, sections [EX 8](#DLM1515428) to EX 10, EX 13, EX 17, EX 26 and GB 9 to GB 14 (which all relate to the calculation of income interests) apply as if—
-
-- (a) each reference to a “CFC” or “foreign company” were a reference to a “company”; and
-- (b) [section YD 2(2)](#DLM1523137) (Residence of companies) were omitted.
-
-**Application: 1988 version provisions**
-
-(3) This section applies for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
-
-1988 version provisions , associated person , CFC , company , foreign company , income interest
-
-2004 No 35 s [OD 8(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1523014"></a>
-
-#### YB 8 Company and non-corporate 50% interest holder: 1990 version provisions
-
-**Company and 50% voting interest holder**
-
-(1) A company and a person other than a company are associated persons if the person has a voting interest in the company of 50% or more.
-
-**Company and 50% market value interest holder**
-
-(2) A company and a person other than a company are associated persons if—
-
-- (a) a market value circumstance exists for the company; and
-- (b) the person has a market value interest in the company of 50% or more.
-
-**Person treated as holding relative’s rights**
-
-(3) In the application of this section, a natural person is treated as holding rights held by a relative of the person. Subsection (4) overrides this subsection.
-
-**No double counting**
-
-(4) Despite subsection (3), rights may be counted only once for the purposes of determining whether a company and a person are associated persons.
-
-**Application: 1990 version provisions**
-
-(5) This section applies for the purposes of the 1990 version provisions (which are certain provisions relating to petroleum mining and some other miscellaneous rules).
-
-1990 version provisions , associated person , company , market value circumstance , market value interest , relative , voting interest
-
-2004 No 35 s [OD 8(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (2)(b), (c)
-
-<a id="DLM1523016"></a>
-
-#### YB 9 Relatives: persons with blood or adoption relationships
-
-**Fourth degree of relationship**
-
-(1) Two persons are associated persons if they are within the fourth degree of blood relationship to each other.
-
-**Application: whole Act**
-
-(2) Subsection (1) applies for the purposes of the whole Act, except—
-
-- (a) the 1973 version provisions (which relate to taxation of transactions involving land); and
-- (b) the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
-
-**1973 version provisions: infant children only**
-
-(3) For the purposes of the 1973 version provisions (which relate to taxation of transactions involving land), persons are associated persons because of a blood relationship only if 1 is the infant child of the other.
-
-**1988 version provisions: second degree of relationship only**
-
-(4) For the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules), persons are associated persons because of a blood relationship only if they are within the second degree of blood relationship.
+(2) For the purposes of the land provisions and [sections EB 13](#DLM1514313) (Low turnover valuation) and [EC 5](#DLM1514352) (Transfer of livestock because of self-assessed adverse event), subsection (1)(a) and (c) does not apply, and persons are associated persons because of a blood relationship only if 1 is the infant child of the other.
 
 **Treatment of adoption**
 
-(5) For the purposes of this section, a child by adoption is treated as a natural child.
+(3) For the purposes of this section, a child by adoption is treated as a natural child of the adoptive parents and not as a natural child of the birth parents.
 
-1973 version provisions , 1988 version provisions , associated person
+**Exception**
 
-2004 No 35 ss OB 1 **relative**, OD 7(1)(c), OD 8(1)(c), (3)(d), (4)(c)
+(4) A person is not associated with another person under this section if the person cannot reasonably be expected to know that—
+
+- (a) the other person exists:
+- (b) the person is within 2 degrees of blood relationship to the other person.
+
+associated person , land provisions
+
+<details><summary>Amendment history</summary>
+
+- Section YB 4: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1523008"></a>
+
+#### YB 5 Person and trustee for relative
+
+**Association**
+
+(1) Two persons (**person A** and **person B**) are associated persons if person A is the trustee of a trust under which a person associated under [section YB 4](#DLM1523005) with person B has benefited or is eligible to benefit.
+
+**Land provisions**
+
+(2) This section does not apply for the purposes of the land provisions.
+
+associated person , land provisions , trustee
+
+<details><summary>Amendment history</summary>
+
+- Section YB 5: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1523010"></a>
+
+#### YB 6 Trustee and beneficiary
+
+**Association**
+
+(1) A trustee of a trust and a person who has benefited or is eligible to benefit under the trust are associated persons.
+
+**Land provisions**
+
+(2) This section does not apply for the purposes of the land provisions.
+
+associated person , land provisions
+
+<details><summary>Amendment history</summary>
+
+- Section YB 6: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1523012"></a>
+
+#### YB 7 Two trustees with common settlor
+
+**Association**
+
+(1) A trustee of a trust and a trustee of another trust are associated persons if the same person is a settlor of both trusts.
+
+**Treatment of spouses and partners**
+
+(2) For the purposes of this section, 2 persons who are married, in a civil union, or in a de facto relationship are treated as the same single person.
+
+associated person , settlor , trustee
+
+<details><summary>Amendment history</summary>
+
+- Section YB 7: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1523014"></a>
+
+#### YB 8 Trustee and settlor
+
+**Association**
+
+(1) A trustee of a trust and a settlor of the trust are associated persons.
+
+**Exclusion**
+
+(2) This section does not apply if the trust is a charitable trust.
+
+associated person , charitable trust , settlor , trustee
+
+<details><summary>Amendment history</summary>
+
+- Section YB 8: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1523016"></a>
+
+#### YB 9 Settlor and beneficiary
+
+**Association**
+
+(1) A settlor of a trust and a person who has benefited or is eligible to benefit under the trust are associated persons.
+
+**Land provisions**
+
+(2) This section does not apply for the purposes of the land provisions.
+
+associated person , land provisions , settlor , trustee
+
+<details><summary>Amendment history</summary>
+
+- Section YB 9: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1523018"></a>
 
-#### YB 10 Relatives: person and their spouse or partner
+#### YB 10 Who is a settlor?
 
-**Marriage**
+For the purposes of [sections YB 7 to YB 9](#DLM1523012), **settlor** has the meaning set out in [section HC 27](#DLM1517327) (Who is a settlor?) but does not include a person who provides services to a trust for less than market value.
 
-(1) Two persons are associated persons if they are married.
+settlor
 
-**Civil union**
+<details><summary>Amendment history</summary>
 
-(2) Two persons are associated persons if they are in a civil union.
+- Section YB 10: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**De facto relationship**
-
-(3) Two persons are associated persons if they are in a de facto relationship.
-
-**Application: whole Act**
-
-(4) This section applies for the purposes of the whole Act.
-
-associated person , de facto relationship
-
-2004 No 35 ss OB 1 **relative**, OD 7(1)(c), OD 8(1)(c), (3)(d), (4)(c)
+</details>
 
 <a id="DLM1523020"></a>
 
-#### YB 11 Relatives: person with blood relationship to spouse or partner of other person
+#### YB 11 Trustee and person with power of appointment or removal
 
-**Fourth degree of blood relationship with spouse**
+A trustee of a trust and a person who has a power of appointment or of removal of the trustee are associated persons.
 
-(1) Two persons are associated persons if 1 person is within the fourth degree of blood relationship to the spouse of the other person.
+associated person , trustee
 
-**Fourth degree of blood relationship with civil union partner**
+<details><summary>Amendment history</summary>
 
-(2) Two persons are associated persons if 1 person is within the fourth degree of blood relationship to the civil union partner of the other person.
+- Section YB 11: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Fourth degree of blood relationship with de facto partner**
-
-(3) Two persons are associated persons if 1 person is within the fourth degree of blood relationship to the de facto partner of the other person.
-
-**Application: whole Act**
-
-(4) Subsections (1) to (3) apply for the purposes of the whole Act, except—
-
-- (a) the 1973 version provisions (which relate to taxation of transactions involving land); and
-- (b) the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
-
-**1988 version provisions: second degree of relationship only**
-
-(5) For the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules), a person is an associated person because of a blood relationship with the other person’s spouse or partner only if they are within the second degree of blood relationship with the spouse or partner.
-
-1973 version provisions , 1988 version provisions , associated person , civil union partner , de facto partner , spouse
-
-2004 No 35 ss OB 1 **relative**, OD 7(1)(c), OD 8(1)(c), (3)(d), (4)(c)
+</details>
 
 <a id="DLM1523022"></a>
 
-#### YB 12 Trusts: person and trustee for their relative
+#### YB 12 Partnership and partner
 
-**Person and trustee for relative**
+**Association**
 
-(1) Two persons are associated persons if 1 person is the trustee of a trust under which any of the following persons associated with the other person has benefited or is eligible to benefit:
+(1) A partnership and a partner in the partnership are associated persons.
 
-- (a) a person associated with the other person under [section YB 9](#DLM1523016):
-- (b) a person associated with the other person under [section YB 10](#DLM1523018):
-- (c) a person associated with the other person under [section YB 11](#DLM1523020).
+**Limited partnerships**
 
-**Application: whole Act**
+(2) Subsection (1) does not apply if the partner is a limited partner. Instead a limited partnership and a limited partner are associated persons if the limited partner has a partnership share of 25% or more in a right, obligation, or other property, status, or thing of the limited partnership.
 
-(2) This section applies for the purposes of the whole Act, except the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
+**Limited partnerships: general aggregation rule**
 
-1988 version provisions , associated person , trustee
+(3) For the purposes of subsection (2), if a person (**person A**) and another person (**person B**) are associated under any of [sections YB 2 to YB 11](#DLM1523001) and [YB 14](#DLM1523028), person A is treated as holding anything held by person B.
 
-2004 No 35 ss OB 1 **relative**, OD 7(1)(c), OD 8(1)(c), (3)(d), (4)(c)
+**Limited partnerships: aggregation rule for land provisions**
+
+(4) For the purposes of subsection (2), if a person (**person A**) and another person (**person B**) are associated under any of [sections YB 2](#DLM1523001), [YB 3](#DLM1523003), [YB 4(1)(b) and (2) to (4)](#DLM1523005), [YB 7](#DLM1523012), [YB 8](#DLM1523014), [YB 10](#DLM1523018), [YB 11](#DLM1523020), and [YB 14](#DLM1523028), person A is treated as holding anything held by person B.
+
+associated person , limited partner , limited partnership , partnership , share
+
+<details><summary>Amendment history</summary>
+
+- Section YB 12: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1523024"></a>
 
 #### YB 13 Trusts: person and trustee for person
 
-**Person and trustee for person**
+<details><summary>Amendment history</summary>
 
-(1) Two persons are associated persons if 1 person is the trustee of a trust under which the other (the **beneficiary**) has benefited or is eligible to benefit.
+- Section YB 13: repealed, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Exception: employee trusts**
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1523028"></a>
+
+#### YB 14 Tripartite relationship
+
+**Test**
+
+(1) Two persons (**person A** and **person B**) are associated persons if—
+
+- (a) person B is associated with a third person (**person C**) under any of [sections YB 2 to YB 12](#DLM1523001); and
+- (b) person C is associated with person A under any of [sections YB 2 to YB 12](#DLM1523001), excluding the section under which person B is associated with person C.
+
+**Exception: companies tests**
 
 (2) Subsection (1) does not apply if—
+
+- (a) person B is associated with person C under [section YB 2](#DLM1523001); and
+- (b) person C is associated with person A under [section YB 3](#DLM1523003).
+
+**Association for purposes of research and development tax credits**
+
+(3) Subsection (1) does not apply in relation to the association of a company and a person, for the purposes of [section LH 1(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172667) (Who this subpart applies to).
+
+associated person , company , tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section YB 14: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 14(1)(a): amended, on 1 April 2010, by [section 120](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517733) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YB 14(1)(b): amended, on 1 April 2010, by [section 120](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517733) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+<a id="DLM1523031"></a>
+
+#### YB 15 Exceptions for employee trusts
+
+**Beneficiaries**
+
+(1) [Section YB 6(1)](#DLM1523010) does not apply if—
 
 - (a) the trust is only for the benefit of employees of an employer; and
 - (b) neither the beneficiary nor any person associated with the beneficiary directly or indirectly controls the trust.
 
-**Application: 1988 and 1990 version provisions**
+**Non-corporate settlors**
 
-(3) This section applies for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules) and the 1990 version provisions (which are certain provisions relating to petroleum mining and some other miscellaneous rules).
+(2) For a settlor that is not a company, [sections YB 7](#DLM1523012), [YB 8](#DLM1523014), and [YB 9(1)](#DLM1523016) do not apply if—
 
-**Meaning of associated**
+- (a) the settlor settles property on the terms of the trust only for the benefit of employees of the settlor; and
+- (b) neither the settlor nor any person associated with the settlor directly or indirectly controls the trust.
 
-(4) In subsection (2)(b), the term **associated** has the meaning that it has for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
+**Corporate settlors**
 
-1988 version provisions , 1990 version provisions , associated person , trust
+(3) For a settlor that is a company, [sections YB 7](#DLM1523012), [YB 8](#DLM1523014), and [YB 9(1)](#DLM1523016) do not apply if—
 
-2004 No 35 s [OD 8(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3)(g)
-
-<a id="DLM1523028"></a>
-
-#### YB 14 Trusts: trusts with common settlor
-
-**Trusts with common settlor**
-
-(1) The trustees of 2 separate trusts are associated persons if the 2 trusts have 1 or more settlors in common.
-
-**Application: 1988 and 1990 version provisions**
-
-(2) Subsection (1) applies for the purposes of—
-
-- (a) the 1988 version provisions (which are the international tax rules and other miscellaneous rules); and
-- (b) the 1990 version provisions (which are certain provisions relating to petroleum mining and some other miscellaneous rules).
-
-**Exception: 1988 version provisions: non-corporate settlor of employee trust**
-
-(3) Despite subsection (2), subsection (1) does not apply for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules) if—
-
-- (a) the settlor is not a company; and
-- (b) the settlor settles property on the terms of the trust only for the benefit of employees of the settlor; and
-- (c) neither the settlor nor any associated person of the settlor directly or indirectly controls the trust.
-
-**Exception: 1988 version provisions: corporate settlor of employee trust**
-
-(4) Despite subsection (2), subsection (1) does not apply for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules) if—
-
-- (a) the settlor is a company; and
-- (b) the settlor settles property on the terms of the trust only for the benefit of its employees; and
-- (c) none of the following directly or indirectly controls the trust—
+- (a) the settlor settles property on the terms of the trust only for the benefit of its employees; and
+- (b) none of the following directly or indirectly controls the trust:
   - (i) the settlor:
   - (ii) a person associated with the settlor:
   - (iii) an executive of the settlor:
   - (iv) a director of the settlor:
   - (v) a person holding a direct voting interest of 25% or more in the settlor:
-  - (vi) if a market value circumstance exists for the settlor, a person holding a 25% or greater direct market value interest in the settlor.
+  - (vi) if a market value circumstance exists for the settlor, a person holding a direct market value interest of 25% or more in the settlor.
 
-**Meaning of associated**
+**Persons with power of appointment or removal**
 
-(5) In subsection (3)(c), the term **associated person** has the meaning that it has for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
+(4) [Section YB 11](#DLM1523020) does not apply if—
 
-1973 version provisions , 1988 version provisions , associated person , company , direct market value interest , direct voting interest , employee , market value circumstance , settlor , trustee
+- (a) the trust is only for the benefit of employees of an employer; and
+- (b) neither the person (**person A**) who has a power of appointment or of removal of a trustee nor a person associated with person A directly or indirectly controls the trust.
 
-2004 No 35 s [OD 8(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3)(h)
-
-<a id="DLM1523031"></a>
-
-#### YB 15 Trusts: trustee and settlor: 1988 version provisions
-
-**Trustee and settlor**
-
-(1) Two persons are associated persons if 1 is the trustee of a trust of which the other is a settlor.
-
-**Exception: non-corporate settlor of employee trust**
-
-(2) Subsection (1) does not apply if—
-
-- (a) the settlor is not a company; and
-- (b) the settlor settles property on the terms of the trust only for the benefit of employees of the settlor; and
-- (c) neither the settlor nor any associated person of the settlor directly or indirectly controls the trust.
-
-**Exception: corporate settlor of employee trust**
-
-(3) Subsection (1) does not apply if—
-
-- (a) the settlor is a company; and
-- (b) the settlor settles property on the terms of the trust only for the benefit of its employees; and
-- (c) none of the following directly or indirectly controls the trust—
-  - (i) the settlor:
-  - (ii) a person associated with the settlor:
-  - (iii) an executive of the settlor:
-  - (iv) a director of the settlor:
-  - (v) a person holding a direct voting interest of 25% or more in the settlor:
-  - (vi) if a market value circumstance exists for the settlor, a person holding a 25% or greater direct market value interest in the settlor.
-
-**Application:1988 version provisions**
-
-(4) This section applies for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
-
-**Meaning of associated person**
-
-(5) In this section, the term **associated person** has the meaning that it has for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
-
-1988 version provisions , associated person , company , direct market value interest , direct voting interest , employee , market value circumstance , settlor , trustee
-
-2004 No 35 s [OD 8(3)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<a id="DLM1523034"></a>
-
-#### YB 16 Partnerships: partnership and partner
-
-**Partnership and partner**
-
-(1) A partnership and a partner in the partnership are associated persons.
-
-**Exception: limited partners**
-
-(1B) Subsection (1) does not apply if the partner is a limited partner. Instead, a limited partnership and a limited partner are associated persons if the limited partner has a partnership share of 25% or more in a right, obligation, or other property, status, or thing of the limited partnership.
-
-**Application: whole Act**
-
-(2) This section applies for the purposes of the whole Act.
-
-associated person , limited partner , limited partnership , partner , partnership , partnership share
-
-2004 No 35 ss [OD 7(1)(d)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), OD 8(1)(d), (3)(e), (4)(d)
+associated person , company , direct voting interest , employee , employer , market value circumstance , market value interest , settlor
 
 <details><summary>Amendment history</summary>
 
-- Section YB 16(1B) heading: inserted, on 1 April 2008, by [section 24(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185175) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YB 16(1B): inserted, on 1 April 2008, by [section 24(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185175) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YB 16 list of defined terms **limited partner**: inserted, on 1 April 2008, by [section 24(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185175) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YB 16 list of defined terms **limited partnership**: inserted, on 1 April 2008, by [section 24(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185175) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YB 16 list of defined terms **partner**: inserted, on 1 April 2008, by [section 24(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185175) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YB 16 list of defined terms **partnership**: inserted, on 1 April 2008, by [section 24(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185175) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YB 16 list of defined terms **partnership share**: inserted, on 1 April 2008, by [section 24(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185175) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YB 15: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1523034"></a>
+
+#### YB 16 Exceptions for certain trusts and charitable organisations
+
+**Trustee and beneficiary and trustee for relative tests: certain trusts**
+
+(1) [Sections YB 5](#DLM1523008) and [YB 6(1)](#DLM1523010) do not apply to a trustee and another person if the trust is—
+
+- (a) a lines trust established under the [Energy Companies Act 1992](../1992/56-energy-companies-act-1992.md#DLM267121):
+- (b) an approved unit trust referred to in [clause 2](../../../secondary-legislation/pco-drafted/1990/254-income-tax-act-exempt-unit-trusts-order-1990.md#DLM141657) of the Income Tax Act (Exempt Unit Trusts) Order 1990.
+
+**Trustee and beneficiary and settlor and beneficiary tests: charitable organisation**
+
+(2) [Sections YB 6(1)](#DLM1523010) and [YB 9(1)](#DLM1523016) do not apply to a trustee and a beneficiary or a settlor and a beneficiary if the beneficiary is a charitable organisation.
+
+charitable organisation , lines trust , unit trust
+
+<details><summary>Amendment history</summary>
+
+- Section YB 16: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -85815,155 +87397,49 @@ associated person , limited partner , limited partnership , partner , partnershi
 
 #### YB 17 Partnerships: partnership and associate of partner
 
-**Partnership and associate of partner**
-
-(1) A partnership and a person associated with a partner are associated persons.
-
-**Exception: limited partners**
-
-(1B) Subsection (1) does not apply if the partner is a limited partner. Instead, a limited partnership and a person associated with a limited partner are associated persons if the limited partner has a partnership share of 25% or more in a right, obligation, or other property, status, or thing of the limited partnership.
-
-**Application: whole Act**
-
-(2) This section applies for the purposes of the whole Act.
-
-**When associated**
-
-(3) In this section, a person is treated as associated with a partner if—
-
-- (a) the person is associated with the partner other than under this section; and
-- (b) for the purposes of the 1973 version provisions (which relate to taxation of transactions involving land), the term **associated** has the meaning that it has for the purposes of those provisions; and
-- (c) for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules), the term **associated** has the meaning that it has for the purposes of those provisions; and
-- (d) for the purposes of the 1990 version provisions (which are certain provisions relating to petroleum mining and some other miscellaneous rules), the term **associated** has the meaning that it has for the purposes of those provisions.
-
-1973 version provisions , 1988 version provisions , 1990 version provisions , associated person , limited partner , limited partnership , partner , partnership , partnership share
-
-2004 No 35 ss [OD 7(1)(d)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), OD 8(1)(e), (3)(f), (4)(e)
-
 <details><summary>Amendment history</summary>
 
-- Section YB 17(1B) heading: inserted, on 1 April 2008, by [section 25(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185176) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YB 17(1B): inserted, on 1 April 2008, by [section 25(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185176) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YB 17(3)(c): amended, on 1 April 2008, by [section 552](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173054) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YB 17(3)(d): added, on 1 April 2008, by [section 552](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173054) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YB 17 list of defined terms **limited partner**: inserted, on 1 April 2008, by [section 25(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185176) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YB 17 list of defined terms **limited partnership**: inserted, on 1 April 2008, by [section 25(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185176) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YB 17 list of defined terms **partner**: inserted, on 1 April 2008, by [section 25(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185176) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YB 17 list of defined terms **partnership**: inserted, on 1 April 2008, by [section 25(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185176) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YB 17 list of defined terms **partnership share**: inserted, on 1 April 2008, by [section 25(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185176) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YB 17: repealed, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1523040"></a>
 
 #### YB 18 Persons habitually acting together: 1988 version provisions
 
-**Persons habitually acting together**
+<details><summary>Amendment history</summary>
 
-(1) Two persons are associated persons if they habitually act together in holding or exercising any of the rights in relation to a foreign company described in [section EX 5(1)](#DLM1515418) (Direct control interests).
+- Section YB 18: repealed, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-**Only associated concerning specific rights**
+</details>
 
-(2) Despite subsection (1), the 2 persons are treated as associated persons only concerning the right in relation to which they act together.
-
-**Application: 1988 version provisions**
-
-(3) This section applies for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
-
-1988 version provisions , associated person , foreign company
-
-2004 No 35 s [OD 8(3)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1523042"></a>
 
 #### YB 19 Person and controlled non-profit organisation: 1990 version provisions
 
-**Person and controlled non-profit organisation**
+<details><summary>Amendment history</summary>
 
-(1) A person and an organisation are associated persons if—
+- Section YB 19: repealed, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) the organisation is 1 of those listed in subsection (2); and
-- (b) the organisation is controlled, directly or indirectly, by—
-  - (i) the person:
-  - (ii) a person associated with the person under [section YB 9](#DLM1523016):
-  - (iii) a person associated with the person under [section YB 10](#DLM1523018):
-  - (iv) a person associated with the person under [section YB 11](#DLM1523020).
+</details>
 
-**Relevant organisations**
-
-(2) The organisations referred to in subsection (1) are—
-
-- (a) an organisation described in [section CW 41](#DLM1513269) (Charities: non-business income):
-- (b) an organisation described in [section CW 44](#DLM1513275) (Friendly societies):
-- (c) an organisation described in [section DV 8](#DLM1514157) (Non-profit organisations).
-
-**Application: 1990 version provisions**
-
-(3) This section applies for the purposes of the 1990 version provisions (which are certain provisions relating to petroleum mining and some other miscellaneous rules).
-
-1990 version provisions , associated person
-
-2004 No 35 s [OD 8(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1523044"></a>
 
 #### YB 20 Some definitions
 
-**1973 version provisions**
-
-(1) In sections [YB 1](#DLM1522999) to YB 19, **1973 version provisions** (which relate to taxation of transactions involving land) refers to the following provisions, which relate to taxation of land transactions:
-
-- (a) sections [CB 7](#DLM1512416) to CB 11 (which relate to certain land transactions), except [section CB 8](#DLM1512419) (Disposal: land used for landfill, if notice of election):
-- (b) [section CB 15](#DLM1512439) (Transactions between associated persons):
-- (c) sections [FB 3](#DLM1516333) to FB 5 (which relate to the transfer of land on a settlement of relationship property).
-
-**1988 version provisions**
-
-(2) In sections [YB 1](#DLM1522999) to YB 19, **1988 version provisions** (which are the international tax rules and other miscellaneous rules) refers to the international tax rules and the following provisions:
-
-- (a) sections [CX 6(1)(b)](#DLM1513342) and CX 7 (which relate to the FBT rules):
-- (b) [section DB 13](#DLM1513602) (Repayment of debt sold at discount to associate of debtor):
-- (c) [section DS 4](#DLM1514033) (Meaning of film reimbursement scheme):
-- (d) [section DT 2](#DLM1514041) (Arrangement for petroleum exploration expenditure and sale of property):
-- (e) [section EC 10(4)(b)](#DLM1514363) (Restrictions on use of cost price method):
-- (f) sections [EE 40](#DLM1514638) to EE 43, EE 59, EE 60 and EZ 12 (which relate to depreciation losses):
-- (g) sections [EW 43](#DLM1515337), EW 49, and EZ 41 (which relate to financial arrangements):
-- (h) subpart [FE](#DLM1516396) (Interest apportionment on thin capitalisation):
-- (i) [section FF 4](#DLM1516565) (Threshold for application of interest apportionment rule):
-- (j) [section GB 27](#DLM1516971) (Attribution rule for income from personal services):
-- (k) sections [GB 45](#DLM1517034) and GB 46 (which relate to arrangements involving money not at risk):
-- (l) sections [GC 6](#DLM1517090) to GC 14 (which relate to transfer pricing arrangements between associated persons):
-- (m) [section HC 15](#DLM1517290) (Taxable distributions from non-complying and foreign trusts):
-- (n) [section HD 15](#DLM1517413) (Asset stripping of companies):
-- (o) sections HL 6 (Investor membership requirement) and HL 9 (Investor interest size requirement):
-- (ob) *\[Repealed\]*
-- (p) sections [LJ 1](#DLM1518100) to LJ 3, LJ 6, and LJ 7 (which relate to tax credits for tax paid outside New Zealand):
-- (q) subpart [LL](#DLM1518189) (Underlying foreign tax credits (UFTC)):
-- (r) [section LP 2](#DLM1518282) (Tax credits for supplementary dividends):
-- (s) sections [LQ 3](#DLM1518342), LQ 4, RG 7, YD 7, and YD 8 (which relate to conduit tax relief):
-- (sb) sections ML 1 to ML 3 (which relates to tax credits for redundancy payments):
-- (t) the definitions in [section YA 1](#DLM1520575) (Definitions) of **returning share transfer** and **share-lending arrangement**:
-- (u) [section YD 8](#DLM1523152) (Apportionment of premiums derived by non-resident general insurers).
-
-**1990 version provisions**
-
-(3) In sections [YB 1](#DLM1522999) to YB 19, **1990 version provisions** (which are certain provisions relating to petroleum mining and some other miscellaneous rules) refers to the following provisions:
-
-- (a) [section CW 12](#DLM1513154) (Proceeds of share disposal by qualifying foreign equity investor):
-- (b) section DP 10(3) to (5) (Cost of acquiring timber or right to take timber: other cases):
-- (c) sections [DT 9](#DLM1514062) to DT 11, DT 15, EJ 16, and GB 20 (which relate to petroleum mining).
-
-1973 version provisions , 1988 version provisions , 1990 version provisions , returning share transfer , share-lending arrangement
-
-2004 No 35 s [OD 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (3), (4)
-
 <details><summary>Amendment history</summary>
 
-- Section YB 20(2)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 562](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401498) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YB 20(2)(ob): repealed, on 1 April 2009, by [section 21(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764957) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section YB 20(2)(sb): inserted, on 1 April 2008, by [section 553(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173055) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YB 20: repealed, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 ### Nominees
 
@@ -85997,33 +87473,33 @@ trustee
 
 <a id="DLM1523054"></a>
 
-### Subpart YC Measurement of company control and ownership
+### Subpart YC Measurement of company ownership
+
+<details><summary>Amendment history</summary>
+
+- Subpart YC heading: substituted, on 1 April 2010, by [section 565](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178910) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 ### Control
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 566(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1957902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1523056"></a>
 
 #### YC 1 Meaning of control
 
-**Meaning**
+<details><summary>Amendment history</summary>
 
-(1) In this Act, a company is treated as under the **control** of a group of persons—
+- Section YC 1: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 566(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1957902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-- (a) whose total direct voting interests in the company are more than 50%:
-- (b) whose total direct market value interests in the company are more than 50%, if a market value circumstance exists for the company:
-- (c) who control the company by any other means.
+</details>
 
-**Person treated as holding relative’s rights**
-
-(2) In the application of this section, a natural person is treated as holding rights held by a relative of the person.
-
-**No double counting**
-
-(3) Despite subsection (2), rights may be counted only once for the purposes of determining whether a company is under the control of a group of persons.
-
-company , control , direct market value interest , direct voting interest , group , market value circumstance , relative
-
-2004 No 35 s [OD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### Voting and market value interests
 
@@ -87767,33 +89243,44 @@ If [section RD 67(b)](#DLM1520168) applies, the amount of tax is determined by a
 
 If [clause 4](#DLM1523224) does not apply does not apply, the payment rate for a payment of resident passive income that consists of interest is set out in table 2.
 
-**Table 2**
-
-| **Row** | **Conditions** |  | **Payment rate** |
-| --- | --- | --- | --- |
-| 1 | The payer of the interest: |  |  |
-|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
-|  | (b) | has not received a payment rate election from the recipient of the interest. | 0.195 |
-| 2 | The payer of the interest: |  |  |
-|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
-|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.195 payment rate. | 0.195 |
-| 3 | The payer of the interest: |  |  |
-|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
-|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.33 payment rate. | 0.330 |
-| 4 | The payer of the interest: |  |  |
-|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
-|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.39 payment rate. | 0.390 |
-| 5 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. |  | 0.390 |
-
-|  |
-| --- |
-| **How to use this table** |
-| Find the applicable condition, in the middle column, in order to find the relevant rate to apply, in the right column. |
+| **Table 2**<br>**Row** | **Conditions** |  |  | **Payment rate** |
+| --- | --- | --- | --- | --- |
+| 1 | The payer of the interest has not been supplied with the tax file number of the person who is paid the interest. |  |  | 0.380 |
+|  |  |  |  |  |
+| 2 | For a person who opens a new account after 31 March 2010 the payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of the person; and |  |
+|  | (b) |  | has not received a payment rate election from the person. | 0.380 |
+| 3 | For a person who chooses the payment rate of 0.380, the payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of the person; and |  |
+|  | (b) |  | has received a payment rate election from the person. | 0.380 |
+| 4 | For a person who chooses the payment rate of 0.330, the payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of the person; and |  |
+|  | (b) |  | has received a payment rate election from the person. | 0.330 |
+| 5 | For a person in relation to whom RWT is withheld at the payment rate of 0.195 before 1 April 2010, the payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of the person; and |  |
+|  | (b) |  | has not received a payment rate election from the person. | 0.210 |
+| 6 | For a person who chooses the payment rate of 0.210, the payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of the person; and |  |
+|  | (b) |  | has received a payment rate election from the person. | 0.210 |
+| 7 | For a person other than a trustee who chooses the payment rate of 0.125 and has a reasonable expectation at the time of the election that their income for the income year will be $14,000 or less, the payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of the person; and |  |
+|  | (b) |  | has received a payment rate election from the person. | 0.125 |
+| 8 | For a person— |  |  |  |
+|  | (a) | who— |  |  |
+|  |  | (i) | receives interest as a trustee of a testamentary trust to which [section HC 37](#DLM1517375) applies; and |  |
+|  |  | (ii) | chooses the payment rate of 0.125; and |  |
+|  | (b) | in relation to whom, the payer of the interest— |  |  |
+|  |  | (i) | has been supplied with the tax file number of the person; and |  |
+|  |  | (ii) | has received a payment rate election from the person. | 0.125 |
+| **How to use this table** |  |  |  |  |
+| Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |  |
+|  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part D clause 3: amended (with effect on 1 April 2008), on 7 December 2009, by [section 122(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Schedule 1 Part D clause 3: amended (with effect from 1 April 2008), on 29 May 2008, by [section 50(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328102) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Schedule 1 Part D table 2: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 122(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -87818,8 +89305,8 @@ The payment rate for a payment of resident passive income that consists of inter
 |  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.33 payment rate. | 0.33 |
 | 3 | The payer of the interest: |  |  |
 |  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
-|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.39 payment rate. | 0.39 |
-| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. |  | 0.39 |
+|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.38 payment rate. | 0.38 |
+| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. |  | 0.38 |
 
 |  |
 | --- |
@@ -87829,6 +89316,8 @@ The payment rate for a payment of resident passive income that consists of inter
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part D clause 4: amended (with effect on 1 April 2008), on 7 December 2009, by [section 122(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Schedule 1 Part D table 3 row 3(b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 122(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Schedule 1 Part D table 3 row 4: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 122(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -87854,10 +89343,10 @@ The payment rate for a payment of resident passive income that consists of a tax
 
 | **Row** | **Conditions** |  | **Payment rate** |
 | --- | --- | --- | --- |
-| 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.39 payment rate in row 2. |  | 0.195 |
+| 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.38 payment rate in row 2. |  | 0.195 |
 | 2 | The Maori authority: |  |  |
 |  | (a) | makes a taxable Maori authority distribution that is more than $200; and |  |
-|  | (b) | does not have a record of the tax file number of the member to whom the distribution is made. | 0.390 |
+|  | (b) | does not have a record of the tax file number of the member to whom the distribution is made. | 0.380 |
 
 |  |
 | --- |
@@ -87867,6 +89356,8 @@ The payment rate for a payment of resident passive income that consists of a tax
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part D clause 6: amended (with effect on 1 April 2008), on 7 December 2009, by [section 122(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Schedule 1 Part D table 4 row 1: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 122(5)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Schedule 1 Part D table 4 row 2: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 122(5)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -87886,28 +89377,26 @@ The payment rate for a payment of resident passive income that consists of a tax
 
 The payment rate for an amount of a retirement scheme contribution made by a retirement scheme contributor for a person is set out in table 5.
 
-**Table 5**
-
-|  |  |  |  |
+| **Table 5**<br>**Row** | **Conditions** |  | **Payment rate** |
 | --- | --- | --- | --- |
-| **Row** | **Conditions** |  | **Payment rate** |
 | 1 | The person responsible for withholding RSCT— |  |  |
-|  | (a) | has been notified under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994 that 19.5 cents in the dollar is the person's retirement scheme prescribed rate; and |  |
-|  | (b) | has been supplied with the tax file number of the person | 0.195 |
-| 2 | The person— |  |  |
-|  | (a) | is a non-resident; and |  |
-|  | (b) | the retirement scheme contributor is a Maori authority; and |  |
-|  | (c) | the distribution is $200 or less | 0.195 |
+|  | (a) | has been notified under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994 that 12.5 cents in the dollar is the person's retirement scheme prescribed rate; and |  |
+|  | (b) | has been supplied with the tax file number of the person. | 0.125 |
+| 2 | The person is a non-resident and a distribution of no more than $200 is made to them by a retirement scheme contributor that is a Maori authority. |  | 0.125 |
 | 3 | The person responsible for withholding RSCT— |  |  |
-|  | (a) | has been notified under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994 that 33 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate |  |
-|  | (b) | has been supplied with the tax file number of the person | 0.330 |
-| 4 | When rows 1, 2, and 3 do not apply. |  | 0.390 |
+|  | (a) | has been notified under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994 that 21 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
+|  | (b) | has been supplied with the tax file number of the person. | 0.210 |
+| 4 | The person responsible for withholding RSCT— |  |  |
+|  | (a) | has been notified under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994 that 33 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
+|  | (b) | has been supplied with the tax file number of the person. | 0.330 |
+| 5 | When none of rows 1 to 4 apply. |  | 0.380 |
 | **How to use this table** |  |  |  |
-| Find the applicable condition, in the middle column, in order to find the relevant rate to apply, in the right column. |  |  |  |
+| Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part D clause 7: added, on 1 April 2008, by [section 554(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173056) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 1 Part D table 5: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 122(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Schedule 1 Part D clause 7 table 5 row 4: amended (with effect from 1 April 2008), on 29 May 2008, by [section 50(4)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328102) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
@@ -88023,27 +89512,34 @@ If an employee has notified their employer that the employee's tax code is “NS
 
 </details>
 
+<a id="DLM2918735"></a>
+
+#### 9 “SB” tax code
+
+If an employee has notified their employer that the employee's tax code is “SB” under [section 24B(3)(bb)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.125 for each dollar of the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part A clause 9: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 123(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
 <a id="DLM1523246"></a>
 
 ### Part B Extra pays
 
-**Table 1**
-
-| **Row** | **Condition** | **Payment rate** |
+| **Table 1**<br>**Row** | **Condition** | **Payment rate** |
 | --- | --- | --- |
-| 1 | Rows 2 and 3 do not apply | 0.21 |
-| 2 | Section RD 10(2)(a) or RD 17(2) applies | 0.33 |
-| 3 | Section [RD 10(2)(b)](#DLM1519961) or [RD 17(3)](#DLM1519976) applies | 0.38 |
-
-|  |
-| --- |
-| **How to use this table** |
-| Find the applicable condition, in the middle column, in order to find the relevant rate to apply to each dollar of an extra pay, in the right column. |
+| 1 | [Section RD 17(2)(a)](#DLM1519976) applies and the sum is $14,000 or less. | 0.125 |
+| 2 | [Section RD 10(2)(a)](#DLM1519961) or [RD 17(2)(b)](#DLM1519976) applies. | 0.210 |
+| 3 | [Section RD 10(2)(b)](#DLM1519961) or [RD 17(2)(c)](#DLM1519976) applies. | 0.330 |
+| 4 | [Section RD 10(2)(c)](#DLM1519961) or [RD 17(2)(d)](#DLM1519976) applies. | 0.380 |
+| **How to use this table** |  |  |
+| Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part B table 1 row 3: amended, on 1 April 2009, by [section 14(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764941) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Schedule 2 Part B table 1 row 3: amended, on 1 April 2008, by [section 555](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173060) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 2 Part B table 1: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 123(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
 
@@ -88173,19 +89669,36 @@ In this part, **examiner’s fee** means fees or remuneration for work or servic
 A payment for work or services referred to in the following paragraphs has a 0.15 rate of tax for each dollar of the payment:
 
 - (a) farming contract work:
-- (b) horticultural contract work:
+- (b) cultivation contract work:
 - (c) shearing:
 - (d) droving:
-- (e) planting, sowing, or gathering vegetables:
+- (e) *\[Repealed\]*
 - (f) forestry or bush work (including bush felling, road and tramway work, removal of timber, undergrowth cutting, burning, or clearing):
 - (g) planting or cutting flax:
-- (h) work described in [section DO 1](#DLM1513915) or DO 2 that is related to land that is used or intended to be used for farming or agriculture.
+- (h) work described in [section DO 1](#DLM1513915) or [DO 2](#DLM1513917) that is related to land that is used or intended to be used for farming or agriculture.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part C clause 1(b): substituted, on 1 April 2010, by [section 579(1)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 4 Part C clause 1(e): repealed, on 1 April 2010, by [section 579(1)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1523266"></a>
 
 #### 2
 
 In this part,—
+
+**cultivation contract work—**
+
+- (a) means work or services provided under a contract or arrangement on or in connection with land that is used for the cultivation of fruit crops, vegetables, orchards, or vineyards:
+- (b) includes work or services provided—
+  - (i) under a contract or arrangement for the supply of labour, or substantially for the supply of labour:
+  - (ii) in relation to land that is intended to be used for the cultivation of fruit crops, vegetables, orchards, or vineyards:
+- (c) does not include work or services provided by—
+  - (i) a post-harvest facility:
+  - (ii) a management entity under a formal management agreement under which the entity is responsible for payment for the work or services provided
 
 **farming contract work** means work that is related to land that is used or intended to be used for farming or agriculture, if the work has the following nature
 
@@ -88197,12 +89710,12 @@ In this part,—
 - (f) planting or cutting flax:
 - (g) threshing, chaffcutting, hay making, hay baling, or harvesting or gathering crops
 
-**horticultural contract work** means work or services (including the supply of labour) that are related to land that is used or intended to be used for agriculture, horticulture, or viticulture, if the work or services have the following nature
+<details><summary>Amendment history</summary>
 
-- (a) pruning fruit trees or vines:
-- (b) thinning fruit trees or vines:
-- (c) picking fruit or grapes:
-- (d) packing fruit or grapes.
+- Schedule 4 Part C clause 2 **cultivation contract work**: added, on 1 April 2010, by [section 579(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 4 Part C clause 2 **horticultural contract work**: repealed, on 1 April 2010, by [section 579(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
 
 <a id="DLM1523271"></a>
 
@@ -88611,6 +90124,69 @@ If the vehicle is leased or rented by the person from another person and the les
 #### 13
 
 The minimum tax value of a motor vehicle to which this schedule applies is $8,333.
+
+<a id="DLM2918738"></a>
+
+## Schedule 6 Prescribed rates: PIE investments and retirement scheme contributions
+
+[ss CX 50B](#DLM1618725), [HM 56](#DLM2888834)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: inserted, on 1 April 2010 (applying to income years beginning on or after 1 April 2010), by [section 124(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517737) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+<a id="DLM2885947"></a>
+
+#### 1 PIE investments
+
+The prescribed investor rate for a person who is an investor in a multi-rate PIE is set out in table 1.
+
+| **Table 1**<br>**Row** | **Conditions** |  | **Prescribed rate** |
+| --- | --- | --- | --- |
+| 1 | For a natural person who is resident in New Zealand and who, in each of the 2 income years before the relevant tax year, derives— |  |  |
+|  | (a) | $48,000 or more in taxable income: |  |
+|  | (b) | $70,000 or more in the sum of their taxable income and attributed PIE income after subtracting any attributed PIE loss. | 0.300 |
+| 2 | For a non-resident person who notifies this rate for the relevant tax year. |  | 0.300 |
+| 3 | For a person who— |  |  |
+|  | (a) | is resident in New Zealand and who derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271); and |  |
+|  | (b) | notifies this rate for the relevant tax year. | 0.300 |
+| 4 | For a natural person who is resident in New Zealand and is not a person described in row 1 and who, in either of the 2 income years before the relevant tax year, derives— |  |  |
+|  | (a) | between $14,000 and $48,000 in taxable income; and |  |
+|  | (b) | $70,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss. | 0.210 |
+| 5 | For a person who— |  |  |
+|  | (a) | is resident in New Zealand and derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271); and |  |
+|  | (b) | notifies this rate for the relevant tax year. | 0.210 |
+| 6 | For a natural person who is resident in New Zealand and is not a person described in row 1 or 4 and who, in either of the 2 income years before the relevant tax year, derives— |  |  |
+|  | (a) | $14,000 or less in taxable income; and |  |
+|  | (b) | $48,000 or less in the sum of the taxable income and attributed PIE income after subtracting any attributable PIE loss. | 0.125 |
+| 7 | For a person who— |  |  |
+|  | (a) | is resident in New Zealand and derives income for the relevant tax year as a trustee of a testamentary trust to which [section HC 37](#DLM1517375) applies other than a trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271); and |  |
+|  | (b) | notifies this rate for the relevant tax year. | 0.125 |
+| 8 | For a person who is a zero-rated investor. |  | 0.000 |
+|  |  |  |  |
+| **How to use this table** |  |  |  |
+| Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |
+
+<a id="DLM2885949"></a>
+
+#### 2 Retirement scheme contributions
+
+The retirement scheme prescribed rate for a person in relation to a retirement scheme contribution made for them is set out in table 2.
+
+| **Table 2**<br>**Row** | **Conditions** | **Prescribed rate** |
+| --- | --- | --- |
+| 1 | For a person other than a person described in any of rows 2 to 7. | 0.380 |
+| 2 | For a person who, in either of the 2 income years before the income year in which the contribution is made, derives more than $48,000 but not more than $70,000 in taxable income. | 0.330 |
+| 3 | For a person who is not a person described in row 2 and who, in either of the 2 income years before the income year in which the contribution is made, derives more than $14,000 but not more than $48,000 in taxable income. | 0.210 |
+| 4 | For a person who is not a person described in row 2 or 3 and who, in either of the 2 income years before the income year in which the contribution is made, derives taxable income of $14,000 or less. | 0.125 |
+| 5 | For a non-resident person to whom a distribution of no more than $200 is made by a retirement scheme contributor that is a Maori authority. | 0.125 |
+| 6 | For a non-resident person who supplies a retirement scheme contributor that is a Maori authority with a notice under [section 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) of the Tax Administration Act 1994. | 0.125 |
+| 7 | For a non-resident person in relation to a contribution that consists of non-resident passive income. | 0.000 |
+| **How to use this table** |  |  |
+| Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |
+|  |  |  |
 
 <a id="DLM1523340"></a>
 
@@ -89387,6 +90963,44 @@ s LZ 1
 - Schedule 28: amended, on 1 April 2009, by [section 57](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765014) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+<a id="DLM2918740"></a>
+
+## Schedule 29 Portfolio investment entities: listed investors
+
+[ss HM 21](#DLM2888748), [HM 22](#DLM2888750)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 29: inserted, on 1 April 2010, by [section 588](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178930) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2904600"></a>
+
+## Part A
+
+- (1) A PIE or an entity that qualifies for PIE status.
+- (2) A foreign PIE equivalent.
+- (3) A life insurer.
+- (4) The New Zealand Superannuation Fund.
+- (5) The Accident Compensation Corporation, or a Crown entity subsidiary of the Corporation.
+- (6) The Earthquake Commission.
+- (7) Auckland Regional Holdings.
+- (8) A boutique investor class, treating interests combined under [section HM 16](#DLM2888737) as held by 1 person.
+
+<a id="DLM2904601"></a>
+
+## Part B
+
+- (1) A superannuation fund established under the proposal for the restructuring of the National Provident Fund required by the [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563).
+- (2) The fund established by the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+- (3) A public unit trust.
+- (4) A community trust.
+- (5) A superannuation fund that—
+  - (i) was in existence before 17 May 2006; and
+  - (ii) would, if treated as a unit trust, meet the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of **public unit trust**; and
+  - (iii) has no investor, other than its manager or trustee, who can control its investment decisions.
 
 <a id="DLM1523391"></a>
 
@@ -102045,9 +103659,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 #### 17 Property made available intra-group
 
-(1) [Section CD 27(1)(b)](#DLM1512632) is replaced by the following:
-
-> - (b) in the absence of this section, the transfer would be a dividend under section CD 6(1)(a)(ii) because the associated company is associated with a shareholder in the first company.
+(1) *Amendments incorporated in the principal Act.*
 
 (2) *Amendments incorporated in the principal Act.*
 
@@ -102212,9 +103824,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) Section CW 9(3), except for the heading, is replaced by the following:
+(4) *Amendments incorporated in the principal Act.*
 
-(5) In section CW 9, in the list of defined terms, “multi-rate PIE” is inserted.
+(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsection (3) applies for all income years beginning on or after 1 July 2009.
 
@@ -102295,6 +103907,25 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
+
+<a id="DLM2906907"></a>
+
+#### 63 Section CX 55 replaced
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies—
+
+- (a) for a portfolio investment entity, including a life fund PIE, and the New Zealand Superannuation Fund, for the 2010–11 and later income years:
+- (b) for a life insurer, other than in relation to a life fund PIE,—
+  - (i) on and after 1 July 2010, unless subparagraph (ii) applies:
+  - (ii) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(2)(b)(i): amended (with effect on 7 October 2009), on 7 December 2009, by [section 166](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517769) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
 
 <a id="DLM2692245"></a>
 
@@ -102463,25 +104094,15 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Section DV 2(6), other than the heading, is replaced by the following:
-
-> (6) The expenditure is treated as being incurred by the master superannuation fund as follows:
->
-> - (a) for a master fund that is a multi-rate PIE, in the income year in which the expenditure is transferred by the member superannuation fund; or
-> - (b) for other master funds, in the same income year as that in which it was incurred by the member superannuation fund.
+(2) *Amendments incorporated in the principal Act.*
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) Section DV 2(8B), other than the heading, is replaced by the following:
-
-> (8B) Despite subsection (8), a master superannuation fund that is a multi-rate PIE is allowed a deduction for expenditure transferred to it by a member superannuation fund. However, the maximum amount transferred must be no more than the member fund's share of the taxable income of the PIE for the income year in which the amount is transferred, any excess being treated as not transferred.
+(4) *Amendments incorporated in the principal Act.*
 
 (5) *Amendments incorporated in the principal Act.*
 
-(6) In section DV 2, in the list of defined terms,—
-
-- (a) “portfolio investor interest” and “portfolio tax rate entity” are omitted:
-- (b) “investor interest” and “multi-rate PIE” are inserted.
+(6) *Amendments incorporated in the principal Act.*
 
 (7) Subsections (1) and (3) apply for the 2008–09 and 2009–10 income years.
 
@@ -102493,18 +104114,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Section DV 4(1B) is replaced by the following:
-
-> **What this section does not apply to**
->
-> (1B) This section does not apply to a transfer of expenditure to a master superannuation fund that is a multi-rate PIE.
+(2) *Amendments incorporated in the principal Act.*
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) In section DV 4, in the list of defined terms,—
-
-- (a) “portfolio tax rate entity” is omitted:
-- (b) “multi-rate PIE” is inserted.
+(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsection (1) applies for the 2008–09 and 2009–10 income years.
 
@@ -102516,28 +104130,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Section DV 4B is replaced by the following:
-
-> #### DV 4B Carry forward of expenditure by member funds investing in portfolio investment entities
->
-> **When this section applies**
->
-> (1) This section applies when—
->
-> - (a) a master fund that is a multi-rate PIE has a deduction under section DV 2(8B) for an income year for expenditure transferred to it by a member fund; and
-> - (b) the amount of the expenditure that meets the tests set out in section DV 2(2) is more than the amount transferred for the income year, so there is surplus expenditure for the member fund.
->
-> **Member fund carrying expenditure forward**
->
-> (2) The member fund may carry forward the surplus expenditure for transfer under section DV 2(8B) in a later income year.
->
-> **Expenditure as loss balance**
->
-> (3) If the member fund carries forward surplus expenditure in an income year, the member fund may treat some or all of the expenditure as a loss balance for the corresponding tax year.
->
-> Defined in this Act: amount, deduction, income year, loss balance, master fund, multi-rate PIE, tax year
-
-.
+(2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and 2009–10 income years.
 
@@ -102549,18 +104142,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Section DV 5(7B) is replaced by the following:
-
-> **Amount of deduction when master fund is multi-rate PIE**
->
-> (7B) Despite subsection (7), a master fund that is a multi-rate PIE is allowed a deduction for expenditure transferred to it by a member fund. However, the maximum amount transferred must be no more than the member fund's share of the taxable income of the PIE for the income year in which the amount is transferred, any excess being treated as not transferred.
+(2) *Amendments incorporated in the principal Act.*
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) In section DV 5, in the list of defined terms,—
-
-- (a) “portfolio investor interest” and “portfolio tax rate entity” are omitted:
-- (b) “investor interest” and “multi-rate PIE” are inserted.
+(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsection (1) applies for the 2008–09 and 2009–10 income years.
 
@@ -102572,18 +104158,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Section DV 6(5) is replaced by the following:
-
-> **Multi-rate PIEs**
->
-> (5) This section does not apply to an amount of expenditure transferred to a master fund that is a multi-rate PIE.
+(2) *Amendments incorporated in the principal Act.*
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) In section DV 6, in the defined terms list,—
-
-- (a) “portfolio tax rate entity” is omitted:
-- (b) “multi-rate PIE” is inserted.
+(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsection (1) applies for the 2008–09 and 2009–10 income years.
 
@@ -102819,7 +104398,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (7) *Amendments incorporated in the principal Act.*
 
-(8) In section EX 21(15), the sentence following paragraph (d) is omitted.
+(8) *Amendments incorporated in the principal Act.*
 
 (9) *Amendments incorporated in the principal Act.*
 
@@ -102893,11 +104472,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) Section EX 46(7)(b) is replaced by the following:
-
-> - (b) the FIF is a foreign PIE equivalent and the person is—
->   - (i) a portfolio investment entity or an entity that qualifies for PIE status:
->   - (ii) a life insurance company.
+(4) *Amendments incorporated in the principal Act.*
 
 (5) *Amendments incorporated in the principal Act.*
 
@@ -102909,7 +104484,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (9) *Amendments incorporated in the principal Act.*
 
-(10) In section EX 46(10)(cb)(ii), “foreign investment vehicle” is replaced by “foreign PIE equivalent”.
+(10) *Amendments incorporated in the principal Act.*
 
 (11) *Amendments incorporated in the principal Act.*
 
@@ -103212,11 +104787,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Section FE 21(3)(d)(ii) is replaced by the following:
-
-> - (ii) that is made by a non-resident who is not a member of the New Zealand banking group or associated with a member of the group; and
-
-.
+(2) *Amendments incorporated in the principal Act.*
 
 (3) *Amendments incorporated in the principal Act.*
 
@@ -103224,18 +104795,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (5) *Amendments incorporated in the principal Act.*
 
-(6) Section FE 21(7)(a)(i) and (ii) are replaced by the following:
-
-> - (i) acquired from a person who, at the time of acquisition, is not associated with a member of the group; or
-> - (ii) relating to an entity that is acquired from a person who is not associated with a member of the group:
-
-.
+(6) *Amendments incorporated in the principal Act.*
 
 (7) *Amendments incorporated in the principal Act.*
 
-(8) Section FE 21(8), other than the heading, is replaced by the following:
-
-> (8) **Adjustment 5** is the total amount of capital gain arising for the 2004–05 income year or a later income year from a transfer of an intangible asset between a member of the group and a person who is associated with a member of the group.
+(8) *Amendments incorporated in the principal Act.*
 
 (9) *Amendments incorporated in the principal Act.*
 
@@ -103589,9 +105153,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 #### 264 Who is a settlor?
 
-(1) Section HC 27(1)(e) is replaced by the following:
-
-> - (e) subpart YB (Associated persons and nominees) as modified by section YB 10 (Who is a settlor?).
+(1) *Amendments incorporated in the principal Act.*
 
 (2) *Amendments incorporated in the principal Act.*
 
@@ -103783,18 +105345,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) Section IA 7(10) is replaced by the following:
-
-> **Net losses of multi-rate PIEs**
->
-> (10) The general rules do not apply to a multi-rate PIE's net loss when the PIE does not calculate and pay tax using the provisional tax calculation option under section HM 44 (Provisional tax calculation option).
+(4) *Amendments incorporated in the principal Act.*
 
 (5) In section IA 7, in the list of defined terms, “life insurer” and “policyholder net loss” are omitted.
 
-(6) In section IA 7, in the list of defined terms,—
-
-- (a) “portfolio tax rate entity” is omitted:
-- (b) “multi-rate PIE”, “PIE”, and “provisional tax” are inserted.
+(6) *Amendments incorporated in the principal Act.*
 
 (7) Subsection (1) applies––
 
@@ -103832,19 +105387,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Section IC 3(2B) is replaced by the following:
+(2) *Amendments incorporated in the principal Act.*
 
-> **When multi-rate PIEs included in group**
->
-> (2B) In relation to 2 or more companies of which 1 is a multi-rate PIE, the companies are treated as a group of companies at a particular time or for a particular period if—
->
-> - (a) the PIE owns 100% of the voting interests in the other companies; and
-> - (b) the other companies in the group are either multi-rate PIEs or land investment companies.
-
-(3) In section IC 3, in the list of defined terms,—
-
-- (a) “portfolio land company” and “portfolio tax rate entity” are omitted:
-- (b) “land investment company”, “multi-rate PIE”, and “voting interest” are inserted.
+(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies for the 2008–09 and 2009–10 income years.
 
@@ -103972,15 +105517,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) Section LE 1(1B), is replaced by the following:
-
-> **Multi-rate PIEs and their investors**
->
-> (1B) An investor in a multi-rate PIE who has an imputation credit attributed for use under section HM 54 (Use of tax credits other than foreign tax credits by investors) has a tax credit for the tax year of an amount equal to the amount of the imputation credit.
+(3) *Amendments incorporated in the principal Act.*
 
 (4) *Amendments incorporated in the principal Act.*
 
-(5) In section LE 1, in the list of defined terms, “portfolio tax rate entity” is omitted, and “multi-rate PIE” is inserted.
+(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsection (1) applies for the 2008–09 and later income years.
 
@@ -104056,18 +105597,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) Section LJ 2(5) is replaced by the following:
-
-> **Multi-rate PIEs and their investors**
->
-> (5) For a multi-rate PIE and an investor in a multi-rate PIE, the amount of a tax credit is limited to the extent allowed under subpart HM (Portfolio investment entities).
+(2) *Amendments incorporated in the principal Act.*
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) In section LJ 2, in the list of defined terms,—
-
-- (a) “portfolio tax rate entity” is omitted:
-- (b) “multi-rate PIE” is inserted.
+(4) *Amendments incorporated in the principal Act.*
 
 (5) *Amendments incorporated in the principal Act.*
 
@@ -104319,18 +105853,13 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) Section OB 1(2)(f) is replaced by the following:
-
-> - (f) a multi-rate PIE.
+(3) *Amendments incorporated in the principal Act.*
 
 (4) *Amendments incorporated in the principal Act.*
 
 (5) *Amendments incorporated in the principal Act.*
 
-(6) In section OB 1, in the list of defined terms,—
-
-- (a) “portfolio tax rate entity” is omitted:
-- (b) “multi-rate PIE” is inserted.
+(6) *Amendments incorporated in the principal Act.*
 
 (7) Subsections (1), (2), and (4) apply for the 2008–09 and later income years.
 
@@ -104537,14 +106066,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 #### 401 General rules for companies with FDP accounts
 
-(1) In section OC 1(1), “portfolio tax rate entity” is replaced by “multi-rate PIE”.
+(1) *Amendments incorporated in the principal Act.*
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) In section OC 1, in the list of defined terms,—
-
-- (a) “portfolio tax rate entity” is omitted:
-- (b) “multi-rate PIE” is inserted.
+(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies for the 2010–11 and later income years.
 
@@ -105692,7 +107218,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) *Amendments incorporated in the principal Act.*
 
-(3) In section RF 2(2)(c), “section CX 56 (Portfolio investor allocated income and distributions of income by portfolio investment entities)” is replaced by “section CX 56C (Distributions to investors by listed PIEs)”.
+(3) *Amendments incorporated in the principal Act.*
 
 (4) *Amendments incorporated in the principal Act.*
 
@@ -105852,13 +107378,13 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 #### 557 Definitions
 
-(1) *Amendments incorporated in the principal Act.*
+(1) This section amends section YA 1.
 
-(2) The definition of **1973 version provisions** is repealed.
+(2) *Amendments incorporated in the principal Act.*
 
-(3) The definition of **1988 version provisions** is repealed.
+(3) *Amendments incorporated in the principal Act.*
 
-(4) The definition of **1990 version provisions** is repealed.
+(4) *Amendments incorporated in the principal Act.*
 
 (5) *Amendments incorporated in the principal Act.*
 
@@ -105880,46 +107406,19 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 .
 
-(13) The definition of **associated, associated person, person associated** is replaced by the following:
-
-> **associated, associated person, person associated**, and other expressions indicating the association of persons with each other are defined in sections YB 1 to YB 16 (which relate to associated persons)
-
-.
+(13) *Amendments incorporated in the principal Act.*
 
 (14) *Amendments incorporated in the principal Act.*
 
-(15) In the definition of **associated non-attributing active CFC**, paragraph (a) is replaced by the following:
-
-> - (a) associated with the CFC under section YB 2 (Two companies); and
-
-.
+(15) *Amendments incorporated in the principal Act.*
 
 (16) *Amendments incorporated in the principal Act.*
 
-(17) After the definition of **attributed CFC net loss**, the following are inserted:
+(17) *Amendments incorporated in the principal Act.*
 
-> **attributed PIE income** means an amount of income attributed by a multi-rate PIE to an investor in the PIE under section HM 36 (Calculating amounts attributed to investors)
->
-> **attributed PIE loss** means an amount of loss attributed by a multi-rate PIE to an investor in the PIE under section HM 36 (Calculating amounts attributed to investors)
+(18) *Amendments incorporated in the principal Act.*
 
-.
-
-(18) After the definition of **attributing interest**, the following is inserted:
-
-> **attribution period**, for a multi-rate PIE, means a period described in section HM 34 (Attribution periods)
-
-.
-
-(19) After the definition of **benefit**, the following is inserted:
-
-> **benefit fund PIE**  means a defined benefit fund that—
->
-> - (a) meets the requirements of section HM 7 (Requirements); and
-> - (b) chooses to become a PIE under section HM 71 (Choosing to become PIE); and
-> - (c) has not chosen to cancel PIE status under section HM 29 (Choosing to cancel status); and
-> - (d) does not attribute amounts to investors
-
-.
+(19) *Amendments incorporated in the principal Act.*
 
 (20) After the definition of **benefit fund PIE**, the following is inserted:
 
@@ -105931,31 +107430,13 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 .
 
-(21) After the definition of **bonus issue in lieu**, the following is inserted:
-
-> **boutique investor class**, for a portfolio investment entity, means an investor class of the entity if—
->
-> - (a) the class does not have 20 or more members; and
-> - (b) the entity has 1 or more other investor classes that include 20 or more persons; and
-> - (c) no investor in the class described in paragraph (a), other than the manager or trustee of the entity, can control investment decisions relating to the class; and
-> - (d) the interests of investors in all investor classes described in paragraph (a) of the entity add up to less than 10% of the total value of interests in the entity
-
-.
+(21) *Amendments incorporated in the principal Act.*
 
 (22) *Amendments incorporated in the principal Act.*
 
 (23) *Amendments incorporated in the principal Act.*
 
-(24) After the definition of **calculation method**, the following is inserted:
-
-> **calculation period**, for a multi-rate PIE, means a period in which the entity calculates an amount under section HM 47 (Calculation of tax liability or tax credit of multi-rate PIEs) that—
->
-> - (a) consists of 1 or more attribution periods:
-> - (b) for a calculation under the quarterly calculation option, is a quarter:
-> - (c) for a calculation under the exit calculation or provisional tax calculation options, is an income year:
-> - (d) for a calculation under the exit calculation option when an exit period arises, is the exit period
-
-.
+(24) *Amendments incorporated in the principal Act.*
 
 (25) *Amendments incorporated in the principal Act.*
 
@@ -105973,7 +107454,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (30) *Amendments incorporated in the principal Act.*
 
-(31) The definition of **control** is repealed.
+(31) *Amendments incorporated in the principal Act.*
 
 (32) *Amendments incorporated in the principal Act.*
 
@@ -106007,17 +107488,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (43) *Amendments incorporated in the principal Act.*
 
-(44) In the definition of **dividend**,—
-
-- (a) paragraph (c)(ii) is replaced by the following:
-  > - (ii) includes an amount paid to a shareholder that is a company and a person associated with the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of sections CD 26(2)(b) (Capital distributions on liquidation or emigration) and CD 44; and
-
-  :
-
-- (b) paragraph (d)(i) is replaced by the following:
-  > - (i) includes an amount paid to a shareholder that is a company and a person associated with the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of sections CD 26(2)(b) and CD 44; and
-
-  .
+(44) *Amendments incorporated in the principal Act.*
 
 (45) *Amendments incorporated in the principal Act.*
 
@@ -106073,13 +107544,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 .
 
-(66) After the definition of **existing privilege**, the following are inserted:
-
-> **exit level**, for a multi-rate PIE, means the relationship of the entity’s tax liability to the value of the investor’s interest described in section HM 62 (Exit levels for investors)
->
-> **exit period**, for an investor in a multi-rate PIE, means a period set out in section HM 63 (Exit periods)
-
-.
+(66) *Amendments incorporated in the principal Act.*
 
 (67) Before the definition of **expenditure**, the following is inserted:
 
@@ -106101,11 +107566,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 .
 
-(73) The definition of **financial statements** is replaced by the following:
-
-> **financial statements** is defined in section 8 of the Financial Reporting Act 1993, but the references in the definition to an entity and to a reporting entity are to be read as references to a person
-
-.
+(73) *Amendments incorporated in the principal Act.*
 
 (74) *Amendments incorporated in the principal Act.*
 
@@ -106121,19 +107582,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (80) *Amendments incorporated in the principal Act.*
 
-(81) After the definition of **foreign non-dividend income**, the following is inserted:
-
-> **foreign PIE equivalent** is defined in section HM 3 (Foreign PIE equivalents)
-
-.
+(81) *Amendments incorporated in the principal Act.*
 
 (82) *Amendments incorporated in the principal Act.*
 
-(83) After the definition of **forestry company**, the following is inserted:
-
-> **formation loss**, for a PIE, means an amount of tax loss or a loss balance arising from a period before the entity became a PIE as described in sections HM 66 to HM 70 (which relate to the treatment of formation losses)
-
-.
+(83) *Amendments incorporated in the principal Act.*
 
 (84) *Amendments incorporated in the principal Act.*
 
@@ -106157,11 +107610,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 .
 
-(91) In the definition of **holding company**, paragraph (a) is replaced by the following:
-
-> - (a) for a forestry company, means a company associated with the forestry company:
-
-.
+(91) *Amendments incorporated in the principal Act.*
 
 (92) *Amendments incorporated in the principal Act.*
 
@@ -106173,58 +107622,27 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (96) *Amendments incorporated in the principal Act.*
 
-(97) In the definition of **income tax liability**, paragraph (a)(ii) is replaced by the following:
-
-> - (ii) income tax for the person and a tax year calculated under subpart HM (Portfolio investment entities), if the person is a multi-rate PIE; and
-
-.
+(97) *Amendments incorporated in the principal Act.*
 
 (98) *Amendments incorporated in the principal Act.*
 
 (99) *Amendments incorporated in the principal Act.*
 
-(100) In the definition of **international tax rules**, paragraph (a)(xiv) is repealed.
+(100) *Amendments incorporated in the principal Act.*
 
-(101) In the definition of **international tax rules**, paragraph (b), “sections 61 and 183” is replaced by “section 61”.
+(101) *Amendments incorporated in the principal Act.*
 
-(102) In the definition of **investor**, paragraph (b) is replaced by the following:
+(102) *Amendments incorporated in the principal Act.*
 
-> - (b) for a portfolio investment entity, is defined in section HM 4 (Who is an investor?)
-
-.
-
-(103) After the definition of **investor**, the following are inserted:
-
-> **investor class**, for a portfolio investment entity, is defined in section HM 5 (What is an investor class?)
->
-> **investor interest**, for an investor in a portfolio investment entity, means an interest in the entity that gives the holder an entitlement to a distribution of proceeds from the entity’s investments
-
-.
+(103) *Amendments incorporated in the principal Act.*
 
 (104) *Amendments incorporated in the principal Act.*
 
 (105) *Amendments incorporated in the principal Act.*
 
-(106) After the definition of **land**, the following is inserted:
+(106) *Amendments incorporated in the principal Act.*
 
-> **land investment company** means a company that, in a tax year,—
->
-> - (a) is not a portfolio investment entity:
-> - (b) on 80% or more of the days in the tax year on which the company has property with a market value of more than $100,000, 90% of that property consists of land or shares in a company that meets the description of this definition, and meets the requirements of section HM 12 (Income sources)
->
-> **land loss** is defined in section HM 65(3) (Use of land losses of investor classes) for the purposes of that section
-
-.
-
-(107) After the definition of **land loss**, the following is inserted:
-
-> **land provisions** means the following provisions:
->
-> - (a) sections CB 7 to CB 11 (which relate to certain land transactions), except CB 8 (Disposal: land used for landfill, if notice of election):
-> - (b) section CB 15 (Transactions between associated persons):
-> - (c) sections FB 3 to FB 5 (which relate to the transfer of land on a settlement of relationship property)
-
-.
+(107) *Amendments incorporated in the principal Act.*
 
 (108) *Amendments incorporated in the principal Act.*
 
@@ -106232,16 +107650,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (110) *Amendments incorporated in the principal Act.*
 
-(111) After the definition of **life financial reinsurance**, the following is inserted:
-
-> **life fund PIE** means a separate identifiable fund forming part of a life insurer that—
->
-> - (a) meets the requirements of section HM 7 (Requirements); and
-> - (b) chooses to become a PIE under section HM 71 (Choosing to become PIE); and
-> - (c) has not chosen to cancel PIE status under section HM 29 (Choosing to cancel status); and
-> - (d) holds investment subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund
-
-.
+(111) *Amendments incorporated in the principal Act.*
 
 (112) After the definition of **life reinsurer**, the following is inserted:
 
@@ -106262,30 +107671,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (114) *Amendments incorporated in the principal Act.*
 
-(115) After the definition of **limited-recourse loan**, the following is inserted:
+(115) *Amendments incorporated in the principal Act.*
 
-> **lines trust** means a trustee of a trust that—
->
-> - (a) has had shares allocated or transferred to or vested in it, being shares in—
->   - (i) an energy company as defined in section 2(1) of the Energy Companies Act 1992 under an approved establishment plan under that Act:
->   - (ii) a company under section 76 of the Energy Companies Act 1992:
->   - (iii) a company to which have been transferred assets and liabilities of the Crown under section 16 of the Southland Electricity Act 1993; and
-> - (b) continues to hold shares described in paragraph (a)
-
-.
-
-(116) After the definition of **listed PAYE intermediary**, the following is inserted:
-
-> **listed PIE** means a company that—
->
-> - (a) is listed on a recognised exchange in New Zealand or meets the requirements of section HM 18 (Requirements for listed PIEs: unlisted companies); and
-> - (b) meets the requirements of section HM 7 (Requirements); and
-> - (c) chooses to become a PIE under section HM 71 (Choosing to become PIE); and
-> - (d) has not chosen to cancel PIE status under section HM 29 (Choosing to cancel status); and
-> - (e) is not a life fund PIE; and
-> - (f) has not chosen under section HM 2(3) (What is a portfolio investment entity?) to become a multi-rate PIE
-
-.
+(116) *Amendments incorporated in the principal Act.*
 
 (117) *Amendments incorporated in the principal Act.*
 
@@ -106295,17 +107683,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (120) The definitions of **mortality profit** and **mortality profit formula** are repealed.
 
-(121) After the definition of **motor vehicle**, the following is inserted:
-
-> **multi-rate PIE** means a company, superannuation fund, or group investment fund that—
->
-> - (a) meets the requirements of section HM 7 (Requirements); and
-> - (b) chooses to become a PIE under section HM 71 (Choosing to become PIE); and
-> - (c) has not chosen to cancel PIE status under section HM 29 (Choosing to cancel status); and
-> - (d) is not a benefit fund PIE; and
-> - (e) is not a life fund PIE
-
-.
+(121) *Amendments incorporated in the principal Act.*
 
 (122) In the definition of **multi-rate PIE**, paragraph (e) is repealed.
 
@@ -106319,7 +107697,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (125) *Amendments incorporated in the principal Act.*
 
-(126) In the definition of **new tax rate person**, in paragraph (b), “portfolio tax rate entity” is replaced by “multi-rate PIE”.
+(126) *Amendments incorporated in the principal Act.*
 
 (127) *Amendments incorporated in the principal Act.*
 
@@ -106333,21 +107711,13 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (132) *Amendments incorporated in the principal Act.*
 
-(133) In the definition of **non-refundable tax credit**, paragraph (g) is replaced by the following:
-
-> - (g) a tax credit under sections LS 3(3) and (4) and LS 4(3) and (4) (which relate to multi-rate PIEs and certain of their investors) and under section LS 1 (Tax credits for multi-rate PIEs) to the extent to which it arises under section HM 51 (Use of foreign tax credits by PIEs)
-
-.
+(133) *Amendments incorporated in the principal Act.*
 
 (134) *Amendments incorporated in the principal Act.*
 
 (135) *Amendments incorporated in the principal Act.*
 
-(136) After the definition of **notice period**, the following is inserted:
-
-> **notified investor rate**, for a multi-rate PIE and an investor, means an investor rate notified under section HM 60 (Notified rates)
-
-.
+(136) *Amendments incorporated in the principal Act.*
 
 (137) *Amendments incorporated in the principal Act.*
 
@@ -106375,26 +107745,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (149) *Amendments incorporated in the principal Act.*
 
-(150) After the definition of **physical cost of production**, the following is inserted:
-
-> **PIE** means a portfolio investment entity
->
-> **PIE rules** means—
->
-> - (a) the following provisions:
->   - (i) section BC 7(4) (Income tax liability of person with schedular income):
->   - (ii) section CB 26 (Disposal of certain shares by portfolio investment entities):
->   - (iii) section CP 1 (Attributed income of investors in multi-rate PIEs):
->   - (iv) sections CX 55 to CX 57 (which relate to excluded income of investors in PIEs):
->   - (v) sections DB 53 and DB 54 (which relate to losses of certain investors in PIEs):
->   - (vi) subpart HM (Portfolio investment entities):
->   - (vii) section IA 7(10) (Restrictions relating to ring-fenced losses):
->   - (viii) section IC 3(2B) (Common ownership: group of companies):
->   - (ix) subpart LS (Tax credits for multi-rate PIEs and investors):
->   - (x) section OB 9B (ICA attributed PIE income with imputation credit):
-> - (b) sections 28B, 31B, 31C, 33(1C), 38(1B), 57B, and 61(1C) of the Tax Administration Act 1994
-
-.
+(150) *Amendments incorporated in the principal Act.*
 
 (151) After the definition of **plot**, the following is inserted:
 
@@ -106414,20 +107765,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (153) The definitions of **policyholder base income tax liability**, **policyholder credit**, **policyholder credit account**, **policyholder debit**, **policyholder FDP ratio**, **policyholder income**, **policyholder income formula**, and **policyholder net loss** are repealed.
 
-(154) The definitions of **portfolio allocation period**, **portfolio calculation period**, **portfolio class fraction**, **portfolio class investment value**, **portfolio class net income**, **portfolio class net loss**, **portfolio class taxable income**, **portfolio class taxable loss**, **portfolio defined benefit fund**, **portfolio entity formation loss**, **portfolio entity investment**, **portfolio entity tax liability**, **portfolio investor allocated income**, **portfolio investor allocated loss**, **portfolio investor class, portfolio investor exit period**, **portfolio investor interest**, **portfolio investor interest fraction**, **portfolio investor proxy**, **portfolio investor rate**, **portfolio land company**, **portfolio listed company**, and **portfolio tax rate entity** are repealed.
+(154) *Amendments incorporated in the principal Act.*
 
-(155) The definition of **portfolio investment entity** is replaced by the following:
-
-> **portfolio investment** means an investment of an entity in an item of property of a type to which section HM 11 (Investment types) refers
->
-> **portfolio investment entity** means—
->
-> - (a) a multi-rate PIE:
-> - (b) a listed PIE:
-> - (c) a benefit fund PIE:
-> - (d) a life fund PIE
-
-.
+(155) *Amendments incorporated in the principal Act.*
 
 (156) *Amendments incorporated in the principal Act.*
 
@@ -106459,11 +107799,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (166) *Amendments incorporated in the principal Act.*
 
-(167) The definition of **prescribed investor rate** is replaced by the following:
-
-> **prescribed investor rate**, for a multi-rate PIE and an investor, means an applicable tax rate under sections HM 56 to HM 59 (which relate to the default and other tax rates for investors)
-
-.
+(167) *Amendments incorporated in the principal Act.*
 
 (168) After the definition of **prescribed rate of interest**, the following is inserted:
 
@@ -106511,12 +107847,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (176) *Amendments incorporated in the principal Act.*
 
-(177) In the definition of **refundable tax credit**, paragraphs (d) and (e) are replaced by the following:
-
-> - (d) a tax credit under sections LS 2, LS 3(2), and LS 4(2) (which relate to multi-rate PIEs and certain of their investors):
-> - (e) a tax credit under section LS 1 (Tax credits for multi-rate PIEs) to the extent to which it arises under section HM 53 or HM 55 (which relate to the use of tax credits other than foreign tax credits)
-
-.
+(177) *Amendments incorporated in the principal Act.*
 
 (178) After the definition of **reinsurance contract**, the following is inserted:
 
@@ -106524,25 +107855,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 .
 
-(179) The definition of **related person** is replaced by the following:
+(179) *Amendments incorporated in the principal Act.*
 
-> **related person** is defined in section CZ 9B (Available capital distribution amount: 1988 to 2010) for the purposes of that section
-
-.
-
-(180) The definition of **relative** is replaced by the following:
-
-> **relative**,—
->
-> - (a) except in section HC 36 (Trusts and minor beneficiary rule), means a person connected with another person by—
->   - (i) being within the second degree of blood relationship to the other:
->   - (ii) being in a marriage, civil union, or de facto relationship with the other:
->   - (iii) being in a marriage, civil union, or de facto relationship with a person who is within the second degree of blood relationship to the other:
->   - (iv) being adopted as a child of the other or as a child of a person who is within the first degree of relationship to the other:
->   - (v) being the trustee of a trust under which a relative has benefited or is eligible to benefit:
-> - (b) is defined in section HC 36(5) for the purposes of that section
-
-.
+(180) *Amendments incorporated in the principal Act.*
 
 (181) *Amendments incorporated in the principal Act.*
 
@@ -106579,11 +107894,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (191) *Amendments incorporated in the principal Act.*
 
-(192) In the definition of **schedular income**, the following is inserted after paragraph (d):
-
-> - (db) income derived by a multi-rate PIE:
-
-.
+(192) *Amendments incorporated in the principal Act.*
 
 (193) *Amendments incorporated in the principal Act.*
 
@@ -106595,11 +107906,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (195) *Amendments incorporated in the principal Act.*
 
-(196) In the definition of **settlor**, after paragraph (b), the following is added:
-
-> - (c) has the meaning given in paragraph (a) modified by section YB 10 (Who is a settlor?) for the purposes of sections YB 7 to YB 9 (which relate to associated persons)
-
-.
+(196) *Amendments incorporated in the principal Act.*
 
 (197) *Amendments incorporated in the principal Act.*
 
@@ -106667,29 +107974,13 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (219) *Amendments incorporated in the principal Act.*
 
-(220) The definition of **widely-held GIF** is replaced by the following:
+(220) *Amendments incorporated in the principal Act.*
 
-> **widely-held GIF** means a group investment fund that meets the requirements of—
->
-> - (a) section HM 14(1) (Minimum number of investors), treating the group investment fund as having 1 investor class consisting of all investors in the fund:
-> - (b) 1 or more of paragraphs (a) and (c) to (e) of the definition of **public unit trust**, treating the group investment fund as a unit trust
-
-.
-
-(221) The definition of **widely-held superannuation fund** is replaced by the following:
-
-> **widely-held superannuation fund** means a superannuation fund that meets the requirements of—
->
-> - (a) section HM 14(1) (Minimum number of investors), treating the superannuation fund as having 1 investor class consisting of all investors in the fund:
-> - (b) 1 or more of paragraphs (a) and (c) to (e) of the definition of **public unit trust**, treating the superannuation fund as a unit trust
-
-.
+(221) *Amendments incorporated in the principal Act.*
 
 (222) *Amendments incorporated in the principal Act.*
 
-(223) The definition of **zero-rated portfolio investor** is replaced by the following:
-
-> **zero-rated investor**, for an investor in an investor class of a PIE, means an investor referred to in section HM 59 (Prescribed investor rates for certain investors: 0%).
+(223) *Amendments incorporated in the principal Act.*
 
 (224) Subsections (7) and (141) apply—
 
@@ -106728,6 +108019,18 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
+
+<a id="DLM2906913"></a>
+
+#### 563 Table, heading, and sections YB 1 to YB 20 replaced
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies, for the purposes of—
+
+- (a) provisions other than the land provisions, for the 2010–11 and later income years:
+- (b) the land provisions other than section CB 11, for land acquired on or after the date on which this Act receives the Royal assent:
+- (c) section CB 11, for land on which improvements are begun on or after the date on which this Act receives the Royal assent.
 
 <a id="DLM2693979"></a>
 
@@ -106771,28 +108074,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 #### 579 Schedule 4—Rates of tax for schedular payments
 
-(1) In schedule 4, part C, clause 1,—
+(1) *Amendments incorporated in the principal Act.*
 
-- (a) paragraph (b) is replaced by the following:
-  > - (b) cultivation contract work:
-
-  :
-
-- (b) paragraph (e) is repealed.
-
-(2) In schedule 4, part C, clause 2, the definition of **horticultural contract work** is repealed and the following is inserted before the definition of **farming contract work**:
-
-> **cultivation contract work—**
->
-> - (a) means work or services provided under a contract or arrangement on or in connection with land that is used for the cultivation of fruit crops, vegetables, orchards, or vineyards:
-> - (b) includes work or services provided—
->   - (i) under a contract or arrangement for the supply of labour, or substantially for the supply of labour:
->   - (ii) in relation to land that is intended to be used for the cultivation of fruit crops, vegetables, orchards, or vineyards:
-> - (c) does not include work or services provided by—
->   - (i) a post-harvest facility:
->   - (ii) a management entity under a formal management agreement under which the entity is responsible for payment for the work or services provided
-
-.
+(2) *Amendments incorporated in the principal Act.*
 
 (3) *Amendments incorporated in the principal Act.*
 
@@ -107402,36 +108686,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Section RD 17(2) and (3) are replaced by the following:
-
-> **Rates applying**
->
-> (2) For the sum of the amounts referred to in subsection (1) listed in the following paragraphs, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in the relevant row of schedule 2, part B, table 1 (Basic tax rates for PAYE income payments):
->
-> - (a) if the sum of the amounts is $14,000 or less, the amount determined by applying row 1:
-> - (b) if the sum of the amounts is more than $14,000 but not more than $48,000, the amount determined by applying row 2:
-> - (c) if the sum of the amounts is more than $48,000 but not more than $70,000, the amount determined by applying row 3:
-> - (d) if the sum of the amounts is more than $70,000, the amount determined by applying row 4.
->
-> **When secondary tax codes apply**
->
-> (3) Despite subsection (2), if the person pays an amount of extra pay to an employee in relation to which the employee has notified the person that a secondary code under section 24B(3)(bb), (c), (d), or (e) of the Tax Administration Act 1994 applies, the rate under schedule 2, part B, table 1 applying to the extra pay is determined using the formula—
->
-> |  |
-> | --- |
-> | extra pay + annualised amount + low threshold amount. |
->
-> **Definition of items in formula**
->
-> (4) In the formula,—
->
-> - (a) **extra pay** is the amount of the employee's extra pay:
-> - (b) **annualised amount** is the amount given by subsections (1)(b) and (1B):
-> - (c) **low threshold amount** is, as applicable,—
->   - (i) for secondary code SB, $0:
->   - (ii) for secondary code S, $14,001:
->   - (iii) for secondary code SH, $48,001:
->   - (iv) for secondary code ST, $70,001.
+(2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
 
@@ -107515,7 +108770,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (4) *Amendment(s) incorporated in the Act(s).*
 
-(5) In the definition of **employer monthly schedule**, in paragraph (k), “row 2” is replaced by “row 3”.
+(5) *Amendment(s) incorporated in the Act(s).*
 
 (6) The definition of **employer sponsored group policy** is omitted.
 
@@ -107541,7 +108796,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (17) *Amendment(s) incorporated in the Act(s).*
 
-(18) In the definition of **PIE rules**, paragraph (a)(vii), “ring-fenced losses” is replaced by “ring-fenced tax losses”.
+(18) *Amendment(s) incorporated in the Act(s).*
 
 (19) After the definition of **policyholder base income**, the following is inserted:
 
@@ -107553,29 +108808,13 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (21) *Amendment(s) incorporated in the Act(s).*
 
-(22) In the definition of **prescribed investor rate**, “under sections HM 56 to HM 59 (which relate to the default and other tax rates for investors)” is replaced by “set out in schedule 6, table 1 (Prescribed rates: PIE investments and retirement scheme contributions)”.
+(22) *Amendment(s) incorporated in the Act(s).*
 
-(23) In the definition of **relative**,––
-
-- (a) in paragraph (a), in the words before the subparagraphs, “except in section HC 36 (Trusts and minor beneficiary rule)” is replaced by “for the purposes of only this Act, other than in section HC 36 (Trusts and minor beneficiary rule)”:
-- (b) in paragraph (b), “that section” is replaced by “only that section”:
-- (c) after paragraph (b), the following is added:
-  > - (c) for the purposes of the definition of **relative** in section 2 of the Securities Act 1978, means a person connected with another person by––
-  >   - (i) being within the fourth degree of blood relationship to the other:
-  >   - (ii) being in a marriage, civil union, or de facto relationship with the other:
-  >   - (iii) being in a marriage, civil union, or de facto relationship with a person who is within the fourth degree of blood relationship to the other:
-  >   - (iv) being adopted as a child of the other or as a child of a person who is within the third degree of relationship to the other:
-  >   - (v) being the trustee of a trust under which a relative of the other person has benefited or is eligible to benefit
-
-  .
+(23) *Amendment(s) incorporated in the Act(s).*
 
 (24) *Amendment(s) incorporated in the Act(s).*
 
-(25) The definition of **retirement scheme prescribed rate** is replaced by the following:
-
-> **retirement scheme prescribed rate**, for a person and a retirement scheme contribution made for the person at a time in an income year, means a rate set out in schedule 6, table 2 (Prescribed rates: PIE investments and retirement scheme contributions)
-
-.
+(25) *Amendment(s) incorporated in the Act(s).*
 
 (26) *Amendment(s) incorporated in the Act(s).*
 
@@ -107608,7 +108847,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (35) The definition of **year of payment** is omitted.
 
-(36) In the definition of **zero-rated investor**, “HM 59” is replaced by HM 57.
+(36) *Amendment(s) incorporated in the Act(s).*
 
 (37) Subsections (2), (3), (4), (7), (8), (9), (10), (11), (12), (13), (14), (17), (27), (29), (31), (32), and (33) apply for the 2008–09 and later income years.
 
@@ -107635,67 +108874,15 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Schedule 1, part D, table 2 is replaced by the following:
-
-> | **Table 2**<br>**Row** | **Conditions** |  |  | **Payment rate** |
-> | --- | --- | --- | --- | --- |
-> | 1 | The payer of the interest has not been supplied with the tax file number of the person who is paid the interest. |  |  | 0.380 |
-> |  |  |  |  |  |
-> | 2 | For a person who opens a new account after 31 March 2010 the payer of the interest— |  |  |  |
-> |  | (a) |  | has been supplied with the tax file number of the person; and |  |
-> |  | (b) |  | has not received a payment rate election from the person. | 0.380 |
-> | 3 | For a person who chooses the payment rate of 0.380, the payer of the interest— |  |  |  |
-> |  | (a) |  | has been supplied with the tax file number of the person; and |  |
-> |  | (b) |  | has received a payment rate election from the person. | 0.380 |
-> | 4 | For a person who chooses the payment rate of 0.330, the payer of the interest— |  |  |  |
-> |  | (a) |  | has been supplied with the tax file number of the person; and |  |
-> |  | (b) |  | has received a payment rate election from the person. | 0.330 |
-> | 5 | For a person in relation to whom RWT is withheld at the payment rate of 0.195 before 1 April 2010, the payer of the interest— |  |  |  |
-> |  | (a) |  | has been supplied with the tax file number of the person; and |  |
-> |  | (b) |  | has not received a payment rate election from the person. | 0.210 |
-> | 6 | For a person who chooses the payment rate of 0.210, the payer of the interest— |  |  |  |
-> |  | (a) |  | has been supplied with the tax file number of the person; and |  |
-> |  | (b) |  | has received a payment rate election from the person. | 0.210 |
-> | 7 | For a person other than a trustee who chooses the payment rate of 0.125 and has a reasonable expectation at the time of the election that their income for the income year will be $14,000 or less, the payer of the interest— |  |  |  |
-> |  | (a) |  | has been supplied with the tax file number of the person; and |  |
-> |  | (b) |  | has received a payment rate election from the person. | 0.125 |
-> | 8 | For a person— |  |  |  |
-> |  | (a) | who— |  |  |
-> |  |  | (i) | receives interest as a trustee of a testamentary trust to which section HC 37 applies; and |  |
-> |  |  | (ii) | chooses the payment rate of 0.125; and |  |
-> |  | (b) | in relation to whom, the payer of the interest— |  |  |
-> |  |  | (i) | has been supplied with the tax file number of the person; and |  |
-> |  |  | (ii) | has received a payment rate election from the person. | 0.125 |
-> | **How to use this table** |  |  |  |  |
-> | Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |  |
-> |  |  |  |  |  |
+(2) *Amendment(s) incorporated in the Act(s).*
 
 (3) In schedule 1, part D, table 3, “0.33” is replaced by “0.30” in each place where it appears.
 
-(4) In schedule 1, part D, table 3, “0.39” is replaced by “0.38” in each place where it appears.
+(4) *Amendment(s) incorporated in the Act(s).*
 
-(5) In schedule 1, part D, table 4,—
+(5) *Amendment(s) incorporated in the Act(s).*
 
-- (a) in row 1, “0.39” is replaced by “0.38”:
-- (b) in row 2, “0.390” is replaced by “0.380”.
-
-(6) Schedule 1, part D, table 5 is replaced by the following:
-
-> | **Table 5**<br>**Row** | **Conditions** |  | **Payment rate** |
-> | --- | --- | --- | --- |
-> | 1 | The person responsible for withholding RSCT— |  |  |
-> |  | (a) | has been notified under section 28C of the Tax Administration Act 1994 that 12.5 cents in the dollar is the person's retirement scheme prescribed rate; and |  |
-> |  | (b) | has been supplied with the tax file number of the person. | 0.125 |
-> | 2 | The person is a non-resident and a distribution of no more than $200 is made to them by a retirement scheme contributor that is a Maori authority. |  | 0.125 |
-> | 3 | The person responsible for withholding RSCT— |  |  |
-> |  | (a) | has been notified under section 28C of the Tax Administration Act 1994 that 21 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
-> |  | (b) | has been supplied with the tax file number of the person. | 0.210 |
-> | 4 | The person responsible for withholding RSCT— |  |  |
-> |  | (a) | has been notified under section 28C of the Tax Administration Act 1994 that 33 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
-> |  | (b) | has been supplied with the tax file number of the person. | 0.330 |
-> | 5 | When none of rows 1 to 4 apply. |  | 0.380 |
-> | **How to use this table** |  |  |  |
-> | Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |
+(6) *Amendment(s) incorporated in the Act(s).*
 
 (7) Subsection (1) applies for the 2008–09 and later income years.
 
@@ -107709,23 +108896,9 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
-(2) After schedule 2, part A, clause 8, the following is added:
+(2) *Amendment(s) incorporated in the Act(s).*
 
-> |  |
-> | --- |
-> | **“9** **“SB” tax code** |
-> | If an employee has notified their employer that the employee's tax code is “SB” under section 24B(3)(bb) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.125 for each dollar of the payment.” |
-
-(3) Schedule 2, part B, table 1 is replaced by the following:
-
-> | **Table 1**<br>**Row** | **Condition** | **Payment rate** |
-> | --- | --- | --- |
-> | 1 | Section RD 17(2)(a) applies and the sum is $14,000 or less. | 0.125 |
-> | 2 | Section RD 10(2)(a) or RD 17(2)(b) applies. | 0.210 |
-> | 3 | Section RD 10(2)(b) or RD 17(2)(c) applies. | 0.330 |
-> | 4 | Section RD 10(2)(c) or RD 17(2)(d) applies. | 0.380 |
-> | **How to use this table** |  |  |
-> | Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |
+(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsection (1) applies for the 2008–09 and later income years.
 
@@ -107745,21 +108918,23 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 3 March 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
 
-Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 4–7](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226514), [10–20](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226517), [23–31](#DLM2516225), [40–45](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516243), [53–72](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226543), [74–76](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516260), [78(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203), [80(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586205), [84–101](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226570), [102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209), [104(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578), [105–107](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516279), [110–117](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226589), [118(2)–(4), (7)–(17), (20), (24), (26), (27), (29), (31)–(33)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), [121](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226629), [122(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630), [123(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633), [125](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226636), [126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641)
+Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 4–31](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226514), [39–72](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516242), [74–76](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516260), [78(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203), [80(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586205), [83–117](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516263), [118(2)–(5), (7)–(18), (20), (22)-(27), (29), (31)–(33), (36)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), [120](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517733), [121](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226629), [122(1),(2), (4)-(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630), [123–126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 5](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400115), [6](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400116), [9–12](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178405), [14](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266100), [15(1)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178412), [16](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178415), [17(2), (3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400130), [18](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400131), [19(1)-(3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132), [20](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400136), [22–27](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178417), [29–32](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400150), [34–40](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2120700), [41(1), (2), (3), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178430), [42–48](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400170), [50](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400193), [52–54](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178437), [56–62](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400207), [64](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178441), [68–72](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178446), [73(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400237), [74](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178450), [76](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178451), [79–93](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400245), [95](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400264), [96(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265), [97](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400266), [98(1), (3), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400269), [99–101](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400270), [102(1), (3), (5), (7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273), [103(1), (3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274), [104(1), 104(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178460), [105(1), (3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400275), [106(1), (3), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178465), [107–111](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178466), [112(2), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400281), [114–121](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178469), [123–131](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400292), , [132(2), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313), [133–148](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178483), [150–156](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178493), [160](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400358), [161(1)–(7), (9)-(17)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359), [162–172](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400360), [173(1)–(3), (5)–(9), (11), (13), (15)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386), [174–176](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400387), [177(1)–(4), (6)–(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392), [178(1)–(5), (7)–(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393), [179](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400394), [180](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400396), [181(1), (2), (4), (5), (8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397), [182–184](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178505), [188](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512), [195–198](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400492), [201–217](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400528), [218(1), (3)–(5), (7), (9), (10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549), [219–238](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400550), [239(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400575), [240](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400577), [241](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400578), [242(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400580), [243](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178558), [244](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178559), [246–261](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400588), [262(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400608), [263](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178566), [264(2), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400609), [265](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178567), [266](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178568), [268–291](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1826804), [293](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600), [294](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266501), [296(2), (3), (8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816), [297(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817), [298(1), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818), [299–306](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400819), [308](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830), [309](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400831), [311](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400836), [312](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400837), [314](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178621), [318–323](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400843), [324(1), (2), (4), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861), [329–335](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400871), [336(1), (3), (5), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400884), [337–346](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178634), [347(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178651), [349](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652), [350](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178653), [352–371](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178654), [376](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400925), [377](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400926), [378(1), (2), (4), (5), (7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400928), [379](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178677), [381(2), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932), [383](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400934), [385](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400940), [387](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178678), [388(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942), [389–391](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400943), [393–395](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400949), [397](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178680), [398](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681), [399(1)–(4), (6)–(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953), [400(2), (3), (6), (7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956), [401(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960), [403–409](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400964), [417](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400982), [419](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400986), [420(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400987), [421–437](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400990), [440–444](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401010), [445(1), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018), [446](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685), [447(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019), [448](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401020), [452(3), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024), [453](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401025), [455–457](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401029), [459(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034), [460(2)–(4), (7), (8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035), [461(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401039), [462–466](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401040), [468](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401049), [469(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401050), [470–482](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178687), [485](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401071), [486](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401071), [488–497](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401076), [499–530](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266313), [531(1), (2), (4)–(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098), [532–534](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178717), [536–556](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178719), [557(5), (7)–(11), (14), (16), (22), (23), (25), (26), (28)–(30), (32), (34), (36)–(43), (45), (47)–(55), (57)–(64), (68)–(71), (74)–(80), (82), (84)–(86), (88), (89), (92)–(96), (98), (99), (104), (105), (108–110), (114), (117)–(119), (123), (125), (127)–(131), (132), (134), (135), (137)–(149), (156)–(160), (164)–(166), (170), (171), (173)–(176), (181)–(188), (191), (193), (195), (197)–(200), (202)–(204), (206), (208)–(217), (219), (222), (224), (225), (228), (229)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117), [558–562](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401494), [564](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178909), [567–570](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178911), [571–576](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545), [577(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401549), [578](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401550), [579(3)–(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917), [580–587](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178926), [589–593](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557)
+Income Tax (Minimum Family Tax Credit) Order 2009 (SR 2009/367): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/367-income-tax-minimum-family-tax-credit-order-2009.md)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 4–32](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114), [34–48](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2120700), [50–54](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400193), [56–93](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400207), [95–131](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400264), [132(2), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313), [133–184](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178483), [188](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512), [191](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400489), [192](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400490), [195–198](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400492), [201–295](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400528), [296(2)-(4), (6), (8), (9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816), [297(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817), [298–306](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400818), [308](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830), [309](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400831), [311–314](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400836), [318–324](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400843), [328](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400870), [329–371](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400871), [376–385](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400925), [387](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178678), [388(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400942), [389–391](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400943), [393–395](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400949), [397](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178680), [398](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681), [399(1)–(4), (6)–(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953), [400(2), (3), (6), (7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956), [401](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960), [403–409](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400964), [417](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400982), [419](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400986), [420(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400987), [421–444](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400990), [445(1), (4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018), [446](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685), [447(2), (5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019), [448](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401020), [452(3), (6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024), [453](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401025), [455–457](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401029), [459(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034), [460(2)–(4), (7), (8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035), [461(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401039), [462–466](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401040), [468](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401049), [469(1), (3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401050), [470–482](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178687), [485](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401071), [486](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401071), [488–556](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401076), [557(2)-(5), (7)–(11), (13)-(19), (21)- (26), (28)–(32), (34), (36)– (45), (47)–(55), (57)–(64), (66), (68)–(86), (88), (89), (91)–(111), (114)-(119), (121), (123), (125)-(150), (154)–(160), (164)–(167), (170), (171), (173)–(177), (179)–(188), (191), (193), (195)-(200), (202)–(204), (206), (208)–(217), (219)-(225), (227)-(229)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117), [558–576](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401494), [577(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401549), [578–594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401550)
 
 Taxation (Business Tax Measures) Act 2009 (2009 No 5): [sections 4–22](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826010), [29– 31](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826034)
 
