@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Electronic Transactions Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 April 2010
 
 **Assent:** 17 October 2002
 
@@ -695,7 +695,7 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 - (26) *\[Repealed\]*
 - (27) *\[Repealed\]*
 - (28) *\[Repealed\]*
-- (29) the Plumbers, Gasfitters, and Drainlayers Board constituted under the [Plumbers, Gasfitters, and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md):
+- (29) the Plumbers, Gasfitters, and Drainlayers Board continued under the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777):
 - (30) the Psychologists Board continued by, and Complaints Assessment Committees established under, the Psychologists Act 1981.
 
 <details><summary>Amendment history</summary>
@@ -716,6 +716,7 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 - Schedule Part 4 item (26): repealed, on 6 June 2008, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 - Schedule Part 4 item (27): repealed, on 6 June 2008, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 - Schedule Part 4 item (28): repealed, on 6 June 2008, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 4 item (29): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 
 </details>
 
@@ -723,7 +724,7 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 
 ### 1 General
 
-This is a reprint of the Electronic Transactions Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electronic Transactions Act 2002. The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -771,6 +772,8 @@ Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act
 Court Martial Appeals Amendment Act 2007 (2007 No 99): [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866)
 
 Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362)
+
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
 
 Public Records Act 2005 (2005 No 40): [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105)
 
