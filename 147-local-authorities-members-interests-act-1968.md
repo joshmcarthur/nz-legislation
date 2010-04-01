@@ -9,9 +9,9 @@ assent: "1968-12-18"
 
 # Local Authorities (Members' Interests) Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2007-10-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 October 2007
+**Version as at:** 1 April 2010
 
 **Assent:** 18 December 1968
 
@@ -301,7 +301,7 @@ Section [2(1)](#DLM390008)
 
 <a id="DLM390062"></a>
 
-### 1 Classes of local authorities or public bodies
+### Part 1 Classes of local authorities or public bodies
 
 | Class of Local Authority or Public Body | Enactment Under Which Constituted |
 | --- | --- |
@@ -420,7 +420,7 @@ Section [2(1)](#DLM390008)
 
 <a id="DLM390522"></a>
 
-### 2 Particular local authorities and public bodies
+### Part 2 Particular local authorities and public bodies
 
 | Name of Local Authority or Public Body | Enactment Under Which Constituted |
 | --- | --- |
@@ -485,7 +485,7 @@ Section [2(1)](#DLM390008)
 | The Otago Museum Trust Board | 1955, No 6 (Local)—The Otago Museum Trust Board Act 1955. |
 | The Overseas Investment Commission | 1973, No 14—The Overseas Investment Act 1973. |
 |  |  |
-| The Plumbers, Gasfitters, and Drainlayers Board | 1976, No 69—The [Plumbers, Gasfitters, and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md). |
+| The Plumbers, Gasfitters, and Drainlayers Board | [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) (2006 No 74) |
 |  |  |
 |  |  |
 | The Rangitaiki Drainage Board | 1956, No 34—The [Rangitaiki Land Drainage Act 1956](../1956/34-rangitaiki-land-drainage-act-1956.md#DLM294701). |
@@ -511,6 +511,7 @@ Section [2(1)](#DLM390008)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - The reference to the Aotea Centre Board of Management was inserted by section [19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1985/9-auckland-aotea-centre-empowering-act-1985.md) Auckland Aotea Centre Empowering Act 1985.
 - The reference to the Akaroa High School Board was repealed by section 2(3) Local Authorities (Members' Interests) Amendment Act 1969.
 - The reference to the Arts Council of New Zealand Toi Aotearoa was inserted, as from 1 July 1994, by section [34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
@@ -683,12 +684,16 @@ Section [9(2)](#DLM390059)
 
 ### 1 General
 
-This is an eprint of the Local Authorities (Members’ Interests) Act 1968. It incorporates all the amendments to the Local Authorities (Members’ Interests) Act 19684 as at 13 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Authorities (Members’ Interests) Act 1968. It incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 4](../2005/3-relationships-statutory-references-act-2005.md#DLM333777)
