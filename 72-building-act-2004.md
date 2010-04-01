@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2010-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2010
+**Version as at:** 1 April 2010
 
 **Assent:** 24 August 2004
 
@@ -312,7 +312,7 @@ In this Act, unless the context otherwise requires,—
 
 **functional requirements**, in relation to a building, means those functions that the building is required to perform for the purposes of this Act
 
-**gasfitting** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) of the Plumbers, Gasfitters, and Drainlayers Act 1976
+**gasfitting** has the meaning given to it by [section 4](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396786) of the Plumbers, Gasfitters, and Drainlayers Act 2006
 
 **household unit**—
 
@@ -509,6 +509,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **dam** paragraph (a)(iii): repealed, on 15 March 2008, by [section 6(1)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **employee** paragraph (a): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 7 **estimated value**: amended, on 15 March 2008, by [section 6(2)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
+- Section 7 **gasfitting**: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 7 **large dam**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **minor customisation**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
 - Section 7 **minor variation**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
@@ -8996,19 +8997,19 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
 
 A building consent is not required for the following building work:
 
-- (a) any lawful repair and maintenance using comparable materials, or replacement with a comparable component or assembly in the same position, of any component or assembly incorporated or associated with a building, including all lawful repair and maintenance of that nature that is carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md), except—
+- (a) any lawful repair and maintenance using comparable materials, or replacement with a comparable component or assembly in the same position, of any component or assembly incorporated or associated with a building, including all lawful repair and maintenance of that nature that is carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777), except—
   - (i) complete or substantial replacement of a specified system; or
   - (ii) complete or substantial replacement of any component or assembly contributing to the building’s structural behaviour or fire-safety properties; or
   - (iii) repair or replacement (other than maintenance) of any component or assembly that has failed to satisfy the provisions of the building code for durability, for example, through a failure to comply with the external moisture requirements of the building code; or
   - (iv) repair or replacement of any water storage heater connected to a solid-fuel heater or other supplementary heat exchanger, except for the repair, or replacement with a comparable heater, of any open-vented water storage heater using the same pipework:
 - (ab) the opening and reinstatement of any purpose-made access point within a drainage system that—
   - (i) is not a NUO system or part of a NUO system; and
-  - (ii) is carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md):
+  - (ii) is carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777):
 - (ac) the alteration to drains for a dwelling, if the alteration—
   - (i) is of a minor nature (for example, shifting a gully trap); and
   - (ii) does not include making any new connection to a service provided by a network utility operator; and
-  - (iii) is carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md):
-- (ad) the alteration to existing sanitary plumbing (as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) of the Plumbers, Gasfitters, and Drainlayers Act 1976) in a dwelling (for example, replacing a bath with a shower or moving a toilet) carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md):
+  - (iii) is carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777):
+- (ad) the alteration to existing sanitary plumbing (as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) of the Plumbers, Gasfitters, and Drainlayers Act 1976) in a dwelling (for example, replacing a bath with a shower or moving a toilet) carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777):
 - (ae) the installation, replacement, or removal in any existing building of a window (including a roof window) or an exterior doorway if—
   - (i) compliance with the provisions of the building code relating to structural stability is not reduced; and
   - (ii) in the case of replacement, the window or doorway being replaced satisfied the provisions of the building code for durability:
@@ -9057,9 +9058,13 @@ A building consent is not required for the following building work:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 paragraph (a): substituted, on 15 March 2008, by [section 91(1)](../2008/4-building-amendment-act-2008.md#DLM1149874) of the Building Amendment Act 2008 (2008 No 4).
+- Schedule 1 paragraph (a): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Schedule 1 paragraph (ab): inserted, on 15 March 2008, by [section 91(1)](../2008/4-building-amendment-act-2008.md#DLM1149874) of the Building Amendment Act 2008 (2008 No 4).
+- Schedule 1 paragraph (ab)(ii): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Schedule 1 paragraph (ac): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
+- Schedule 1 paragraph (ac)(iii): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Schedule 1 paragraph (ad): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
+- Schedule 1 paragraph (ad): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Schedule 1 paragraph (ae): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
 - Schedule 1 paragraph (af): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
 - Schedule 1 paragraph (ag): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
@@ -9855,7 +9860,7 @@ A territorial authority that issues a project information memorandum need not co
 
 ### 1 General
 
-This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 1 February 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -9911,6 +9916,8 @@ Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section
 [Building (Consent Authorities) Amendment Act 2007](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967895) (2007 No 34)
 
 Weathertight Homes Resolution Services Act 2006 (2006 No 84): [section 127(1)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184)
+
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
 
 Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
 
