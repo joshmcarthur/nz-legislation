@@ -9,9 +9,15 @@ assent: "1959-10-23"
 
 # Public Bodies Contracts Act 1959
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2010
 
 **Assent:** 23 October 1959
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to make provision for the making of contracts by local authorities and other public bodies
 
@@ -112,7 +118,7 @@ Section [2](#DLM324224)
 
 <a id="DLM324236"></a>
 
-### 1 Classes of Public Bodies
+### Part 1 Classes of Public Bodies
 
 | Class of Public Bodies | Enactment Under Which Constituted |
 | --- | --- |
@@ -199,7 +205,7 @@ Section [2](#DLM324224)
 
 <a id="DLM324284"></a>
 
-### 2 Particular Public Bodies
+### Part 2 Particular Public Bodies
 
 | Name of Public Body | Enactment by Which Constituted |
 | --- | --- |
@@ -251,7 +257,7 @@ Section [2](#DLM324224)
 | The North Shore Drainage Board |  |
 |  |  |
 | The Nursing Council of New Zealand |  |
-| The Plumbers, Gasfitters, and Drainlayers Board | 1976, No 69—The [Plumbers, Gasfitters, and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md). |
+| The Plumbers, Gasfitters, and Drainlayers Board | [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) (2006 No 74). |
 |  |  |
 | The Queen Elizabeth the Second National Trust | 1977, No 102—The [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800). |
 | The Rural Electrical Reticulation Council | 1992, No 122—The [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) |
@@ -270,6 +276,7 @@ Section [2](#DLM324224)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Accident Compensation Corporation: inserted, as from 30 October 1972, by section 11 Accident Compensation Act 1972 (1972 No 43). Notwithstanding the repeal of that Act, as from 1 April 1983, by section 122(1) Accident Compensation Act 1982 (1982 No 181), this insertion remains in force. *See* section 122(3)(a) of the 1982 Act.
 - The reference to the Accident Compensation Corporation was substituted, as from 1 April 1983, for a reference to the Accident Compensation Commission by section 122(8) Accident Compensation Act 1982 (1982 No 181) and the reference to that Act has been substituted for the repealed Accident Compensation Act 1972 (1972 No 43).
 - Accident Compensation Corporation: substituted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
@@ -492,3 +499,19 @@ Section [5(2)](#DLM324234)
 - Hospitals Act 1957: omitted, as from 17 July 1970, by section 14(3) Hospitals Amendment Act 1970 (1970 No 12).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Public Bodies Contracts Act 1959. It incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
