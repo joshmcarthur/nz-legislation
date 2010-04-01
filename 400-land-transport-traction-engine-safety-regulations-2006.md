@@ -10,9 +10,9 @@ gazetted: "2006-12-21"
 
 # Land Transport (Traction Engine Safety) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/400-land-transport-traction-engine-safety-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/400-land-transport-traction-engine-safety-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/400-land-transport-traction-engine-safety-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/400/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/400-land-transport-traction-engine-safety-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/400-land-transport-traction-engine-safety-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/400-land-transport-traction-engine-safety-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/400/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 April 2010
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Land Transport (Traction Engine Safety) Regulations 2006 is administered by the Ministry of Transport.
+The regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Land Transport (Traction Engine Safety) Regulations 2006: revoked, on 1 April 2010, by [clause 3](../2010/41-land-transport-traction-engine-safety-regulations-revocation-order-2010.md#DLM2758011) of the Land Transport (Traction Engine Safety) Regulations Revocation Order 2010 (SR 2010/41).
+
+</details>
 
 Pursuant to [section 216](../../../act/public/1998/110-land-transport-act-1998.md#DLM435657) of the Land Transport Act 1998, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -98,32 +104,6 @@ In these regulations, unless the context otherwise requires,—
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM425126"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations are the Land Transport (Traction Engine Safety) Regulations 2006. They come into force on the 28th day after the date of their notification in the *Gazette*.
-
-The regulations set out requirements relating to the safe operation of traction engines.
-
-The requirements for a person using a traction engine in a public place are as follows:
-
-- the person must hold a class 2 driver licence or overseas equivalent:
-- the person must hold one of the qualifications described in the regulations, if he or she is steering the traction engine:
-- the person must hold one of the qualifications described in the regulations, if he or she is firing or operating the pressure equipment:
-- a copy of the current certificate of inspection of the traction engine's pressure equipment must be carried on the traction engine.
-
-Inspections of a traction engine's pressure equipment are to be undertaken by inspection bodies in accordance with the [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999](../1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284451). Certificates issued under those regulations will expire after 2 years and cannot be extended.
-
-It is an offence under [section 36B](../../../act/public/1998/110-land-transport-act-1998.md#DLM434655) of the Land Transport Act 1998 to (amongst other things) use a traction engine in a public place without—
-
-- holding the driver licence and other qualifications required in these regulations; and
-- having a current certificate of inspection of the traction engine's pressure equipment as required by these regulations.
-
-The maximum penalty is a fine of $5,000.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 21 December 2006.
@@ -132,9 +112,9 @@ Date of notification in *Gazette*: 21 December 2006.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Traction Engine Safety) Regulations 2006. The reprint incorporates all the amendments to the Land Transport (Traction Engine Safety) Regulations 2006 as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Traction Engine Safety) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -144,7 +124,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -172,5 +152,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Traction Engine Safety) Regulations Revocation Order 2010 (SR 2010/41): [clause 3](../2010/41-land-transport-traction-engine-safety-regulations-revocation-order-2010.md#DLM2758011)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
