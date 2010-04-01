@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 1 April 2010
 
 **Assent:** 13 August 1996
 
@@ -100,7 +100,7 @@ An Act—
 **aquatic life**—
 
 - (a) means any species of plant or animal life that, at any stage in its life history, must inhabit water, whether living or dead; and
-- (b) includes seabirds (whether or not in the aquatic environment):
+- (b) includes seabirds (whether or not in the aquatic environment)
 
 **asset-holding company** has the meaning given to it in [section 5](../2004/78-maori-fisheries-act-2004.md#DLM311475) of the Maori Fisheries Act 2004
 
@@ -137,7 +137,7 @@ An Act—
 
 - (a) research relating to those effects on protected species:
 - (b) research on measures to mitigate the adverse effects of commercial fishing on protected species:
-- (c) the development of population management plans under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) and the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110):
+- (c) the development of population management plans under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) and the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)
 
 **Court** means a District Court or, where proceedings are commenced in the High Court, the High Court
 
@@ -155,7 +155,7 @@ An Act—
 - (b) any information recorded or stored by means of any tape-recorder, computer, or other device, and any material subsequently derived from information so recorded or stored:
 - (c) any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
 - (d) any book, map, plan, graph, or drawing:
-- (e) any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced:
+- (e) any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
 **dredge oyster** means the mollusc known as *Tiostrea chilensis*
 
@@ -169,14 +169,14 @@ An Act—
 regardless of the scale, intensity, duration, or frequency of the effect; and also includes—
 
 - (e) any potential effect of high probability; and
-- (f) any potential effect of low probability which has a high potential impact:
+- (f) any potential effect of low probability which has a high potential impact
 
 **encumbered**, in relation to any quota, means the situation where the quota is—
 
 - (a) held by the Crown as a consequence of being forfeit to the Crown under this Act—
   - (i) while any proceedings in respect of that forfeiture are before a court and have not been finally resolved; or
   - (ii) during the period of 35 working days referred to in [section 62(3)](#DLM396352) or [section 256(3)](#DLM398890) of this Act; or
-- (b) withheld from allocation by the Crown under [section 46](#DLM395982) of this Act:
+- (b) withheld from allocation by the Crown under [section 46](#DLM395982) of this Act
 
 **environmental principles** means the environmental principles set out in [section 9](#DLM395394) of this Act
 
@@ -236,9 +236,9 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 **fishery officer** means—
 
 - (a) a person deemed by [section 196(2)](#DLM398601) of this Act to be a fishery officer:
-- (b) a person appointed in accordance with [section 196(1)](#DLM398601) of this Act to be a fishery officer and holding a warrant under [section 198](#DLM398603) of this Act:
-- (c) a person appointed under [section 197](#DLM398602) of this Act to be an honorary fishery officer and holding a warrant under [section 198](#DLM398603) of this Act:
-- (d) a person appointed under [section 222](#DLM398665) of this Act to be an examiner and holding a warrant under [section 198](#DLM398603) of this Act
+- (b) a person appointed in accordance with section 196(1) of this Act to be a fishery officer and holding a warrant under [section 198](#DLM398603) of this Act:
+- (c) a person appointed under [section 197](#DLM398602) of this Act to be an honorary fishery officer and holding a warrant under section 198 of this Act:
+- (d) a person appointed under [section 222](#DLM398665) of this Act to be an examiner and holding a warrant under section 198 of this Act
 
 **fishing**—
 
@@ -260,7 +260,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - (a) In relation to rock lobster, southern scallops, Northland scallops, southern blue whiting, or any other stock declared under a notice made under [section 18](#DLM395538) of this Act to have a fishing year commencing on the 1st day of April in any year, a period of 12 months commencing on each 1st day of April:
 - (aa) in relation to freshwater eel subject to an Order in Council under [section 369L(1)](#DLM400774), a period of 12 months commencing on each 1 February:
 - (b) in relation to any other quota management stock, a period of 12 months commencing on each 1st day of October:
-- (c) in relation to any stock not subject to the quota management system, a period of 12 months commencing on each 1st day of October, unless otherwise prescribed:
+- (c) in relation to any stock not subject to the quota management system, a period of 12 months commencing on each 1st day of October, unless otherwise prescribed
 
 **foreign allowable catch** means a foreign allowable catch set under [section 81](#DLM396590) of this Act
 
@@ -303,7 +303,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 **individual transferable quota** means—
 
 - (a) individual transferable quota allocated under [section 44](#DLM395969) or [section 47](#DLM395984) or [section 49](#DLM395993) of this Act:
-- (b) quota that becomes individual transferable quota under [section 49(3)](#DLM395993):
+- (b) quota that becomes individual transferable quota under section 49(3):
 - (ba) individual transferable quota allocated under [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 that has been converted into quota shares under [section 343](#DLM400439):
 - (c) any quota that otherwise becomes individual transferable quota in accordance with this Act
 
@@ -374,7 +374,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 
 - (a) a New Zealand citizen; or
 - (b) a person who is ordinarily resident in New Zealand; or
-- (c) a body corporate established by or under New Zealand law:
+- (c) a body corporate established by or under New Zealand law
 
 **New Zealand ship** has the same meaning as in section 2(1) of the Ship Registration Act 1992
 
@@ -401,7 +401,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 **owner**,—
 
 - (a) in relation to any vessel, means any person by whom the vessel is owned:
-- (b) in relation to any quota or annual catch entitlement, means the person shown as the owner in the appropriate register kept under [Part 8](#DLM397619) of this Act:
+- (b) in relation to any quota or annual catch entitlement, means the person shown as the owner in the appropriate register kept under [Part 8](#DLM397619) of this Act
 
 **Permit Register** means the Permit Register kept under [section 98](#DLM396955) of this Act
 
@@ -413,7 +413,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 **possession** means possession of, or control over, either jointly or on one's own account,—
 
 - (a) any fish, aquatic life, or seaweed; or
-- (b) any vessel, container, package, thing, premises, or place in or on which the fish, aquatic life, or seaweed are found:
+- (b) any vessel, container, package, thing, premises, or place in or on which the fish, aquatic life, or seaweed are found
 
 **premises** means any land or building; and includes any vessel, or any vehicle or conveyance of any kind whatever
 
@@ -429,11 +429,11 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 **provisional individual transferable quota** means—
 
 - (a) provisional individual transferable quota allocated under [section 47](#DLM395984) or [section 49](#DLM395993) of this Act:
-- (b) any quota that otherwise becomes provisional individual transferable quota in accordance with this Act:
+- (b) any quota that otherwise becomes provisional individual transferable quota in accordance with this Act
 
 **publicly notify** means publish a notice in one or more daily newspapers circulating in the main metropolitan areas or, if the Minister, or the chief executive (as the case may be) considers it appropriate, publish a notice in one or more newspapers circulating in the area to which the notice relates; and **public notification** and **publicly notified** have corresponding meanings
 
-**qualifying years**, in relation to any stock, has the meaning given to it by section [33](#DLM395921) of this Act
+**qualifying years**, in relation to any stock, has the meaning given to it by [section 33](#DLM395921) of this Act
 
 **quota** means any individual transferable quota or provisional individual transferable quota
 
@@ -569,11 +569,11 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 **unwanted aquatic life** means—
 
 - (a) any species (including subspecies, hybrids, and variations of that species) listed in [Schedule 3](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93750) to the Freshwater Fisheries Regulations 1983:
-- (b) any species of fish, aquatic life, or seaweed that is determined by a chief technical officer under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) to be an unwanted organism:
+- (b) any species of fish, aquatic life, or seaweed that is determined by a chief technical officer under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) to be an unwanted organism
 
 **vessel** means any description of vessel, aircraft, hovercraft, submersible vessel, or other vessel of whatever size
 
-**whitebait** includes the species *Retropina retropina* and juveniles of all species of the genus *Galaxias:*
+**whitebait** includes the species *Retropina retropina* and juveniles of all species of the genus *Galaxias*
 
 **working day** means any day other than—
 
@@ -643,23 +643,23 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **individual transferable quota** paragraph (ba): inserted, on 9 September 1999, by [section 2(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **infringement fee**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **infringement offence**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) **interest in fishing quota**: inserted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act (2005 No 82).
+- Section 2(1) **interest in fishing quota**: inserted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) **international fisheries organisation**: inserted, on 1 October 2004, by [section 3(6)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) **international fisheries organisation management measure**: inserted, on 1 October 2004, by [section 3(6)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) **long-term viability**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **mandated iwi organisation**: inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) **multi-species stock**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **New Zealand national**: inserted, on 1 October 2000, by [section 2](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41070) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 2(1) **ordinarily resident in New Zealand**: substituted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act (2005 No 82).
+- Section 2(1) **ordinarily resident in New Zealand**: substituted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) **outputs**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) **overseas investment fishing provisions**: inserted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act (2005 No 82).
-- Section 2(1) **overseas investment in fishing quota**: inserted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act (2005 No 82).
-- Section 2(1) **overseas person**: substituted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act (2005 No 82).
+- Section 2(1) **overseas investment fishing provisions**: inserted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) **overseas investment in fishing quota**: inserted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) **overseas person**: substituted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) **port**: inserted, on 1 October 2004, by [section 3(7)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) **publicly notify**: amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **quota weight equivalent**: amended, on 1 April 1988, by [section 3(2)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) **Registrar**: repealed, on 9 September 1999, by [section 2(6)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) **relevant Ministers**: inserted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act (2005 No 82).
+- Section 2(1) **relevant Ministers**: inserted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) **reservation**: inserted, on 1 January 2005, by [section 4(4)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) **sale** paragraph (a)(iv): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 2(1) **scampi**: inserted, on 13 August 2004, by [section 3](../2004/71-fisheries-amendment-act-no-2-2004.md#DLM305698) of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
@@ -752,13 +752,7 @@ This Act shall be interpreted, and all persons exercising or performing function
 - (d) fish farmers:
 - (e) other fishers authorised under this Act to take fish, aquatic life, or seaweed:
 
-**occupy** has the same meaning as in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
-
-<details><summary>Amendment history</summary>
-
--
-
-</details>
+**occupy** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
 
 (4) *\[Repealed\]*
 
@@ -793,7 +787,7 @@ This Act shall bind the Crown.
 **ensuring sustainability** means—
 
 - (a) maintaining the potential of fisheries resources to meet the reasonably foreseeable needs of future generations; and
-- (b) avoiding, remedying, or mitigating any adverse effects of fishing on the aquatic environment:
+- (b) avoiding, remedying, or mitigating any adverse effects of fishing on the aquatic environment
 
 **utilisation** means conserving, using, enhancing, and developing fisheries resources to enable people to provide for their social, economic, and cultural wellbeing.
 
@@ -1039,9 +1033,9 @@ that apply to the coastal marine area and are considered by the Minister to be r
 
 - (a) the stock is taken primarily as an incidental catch during the taking of 1 or more other stocks and is only a small proportion of the combined catch of the stock and other stock or stocks; and
 - (b) the total benefits of managing the stock at a level other than that permitted under [section 13](#DLM395507) out weigh the total costs; and
-- (c) managing the stock at a level other than that permitted under [section 13](#DLM395507) will have no detrimental effects on non-commercial fishing interests in that stock; and
+- (c) managing the stock at a level other than that permitted under section 13 will have no detrimental effects on non-commercial fishing interests in that stock; and
 - (d) the stock is able to be maintained above a level that ensures its long-term viability; and
-- (e) the purpose of the Act would be better achieved by setting a total allowable catch otherwise than in accordance with [section 13](#DLM395507).
+- (e) the purpose of the Act would be better achieved by setting a total allowable catch otherwise than in accordance with section 13.
 
 <details><summary>Amendment history</summary>
 
@@ -1288,7 +1282,7 @@ except by Act of Parliament.
 
 - (a) the Minister varying, by notice in the *Gazette*, any date set under [section 18](#DLM395538) of this Act, if the variation is published before that date; or
 - (b) any alteration under [section 25](#DLM395567) of this Act; or
-- (c) any amendment to a notice under [section 18](#DLM395538) of this Act that involves a minor or technical correction only.
+- (c) any amendment to a notice under section 18 of this Act that involves a minor or technical correction only.
 
 (5A) Without limiting subsection (5)(c), the Minister may amend a declaration under [section 18](#DLM395538) at any time before the allocation of provisional catch history under [section 36](#DLM395945), if the declaration was made on the basis of incorrect or misleading information, or as a result of a mistake.
 
@@ -1587,7 +1581,7 @@ where—
 
 #### 25B Alteration of quota management areas without agreement of quota owners
 
-The Minister may recommend the alteration of any quota management area under section [25(1)](#DLM395567) without receiving a request from quota owners in accordance with section [25(2)(a)](#DLM395567) if the Minister—
+The Minister may recommend the alteration of any quota management area under [section 25(1)](#DLM395567) without receiving a request from quota owners in accordance with section 25(2)(a) if the Minister—
 
 - (a) Has approved a plan that provides for all of the following matters:
   - (i) The boundaries of the proposed quota management area or areas:
@@ -1766,7 +1760,7 @@ The Minister may recommend the alteration of any quota management area under sec
   - (iii) in the case of any highly migratory species outside New Zealand fisheries waters or tuna inside New Zealand fisheries waters, at any time during any applicable qualifying year,—
     - (A) held a fishing permit or high seas fishing permit issued under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 or under [section 91](#DLM396924) or [section 113H](#DLM397340) of this Act that authorised the holder to take the stock; or
     - (B) in the judgment of the chief executive, held a valid authority to take the stock using a New Zealand ship in the national fisheries jurisdiction of a foreign country; or.
-  - (iv) in any other case, held, at any time during any applicable qualifying year, a fishing permit issued under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 for any species of fish, aquatic life, or seaweed; and
+  - (iv) in any other case, held, at any time during any applicable qualifying year, a fishing permit issued under section 63 of the Fisheries Act 1983 for any species of fish, aquatic life, or seaweed; and
 - (b) in any case, is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire provisional catch history or quota or is exempt from the requirement for that consent,—
 
 has provided the chief executive with eligible returns for the stock for the applicable qualifying year or qualifying years.
@@ -1778,7 +1772,7 @@ has provided the chief executive with eligible returns for the stock for the app
   - (ii) in any other case, was given to the chief executive on or before 15 October 1994:
 - (b) includes, in relation to any highly migratory species, any lawfully completed return that—
   - (i) is of a kind required by or under [section 113K](#DLM397348), or recognised for the purposes of this section by regulations made under [section 297(1)(ha)](#DLM399599); and
-  - (ii) was given to the chief executive on or before the 15th day after the close of each applicable qualifying year, or on or before such later date as may be specified for the purpose by regulations made under [section 297(1)(ha)](#DLM399599).
+  - (ii) was given to the chief executive on or before the 15th day after the close of each applicable qualifying year, or on or before such later date as may be specified for the purpose by regulations made under section 297(1)(ha).
 
 <details><summary>Amendment history</summary>
 
@@ -1830,7 +1824,7 @@ For the purposes of this Part of this Act, the qualifying year or qualifying yea
 - (a) in the case of a person eligible under [section 32(1)(a)(ii)](#DLM395907) to receive provisional catch history by virtue of a fishing permit issued under [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994, either—
   - (i) the first consecutive 12 months following the date of issue of the fishing permit; or
   - (ii) the fishing years commencing respectively on 1 October 1990 and 1 October 1991:
-- (b) in the case of a person eligible to receive provisional catch history under [section 32(1)(a)(iii)](#DLM395907) of this Act, such fishing year or fishing years as the Minister may from time to time set for the purpose by notice in the *Gazette*:
+- (b) in the case of a person eligible to receive provisional catch history under section 32(1)(a)(iii) of this Act, such fishing year or fishing years as the Minister may from time to time set for the purpose by notice in the *Gazette*:
 - (c) in any other case, the fishing years commencing respectively on the 1st day of October 1990 and the 1st day of October 1991.
 
 <details><summary>Amendment history</summary>
@@ -1846,12 +1840,12 @@ For the purposes of this Part of this Act, the qualifying year or qualifying yea
 (1) The provisional catch history of a person is,—
 
 - (a) if the qualifying year is the one referred to in [section 33(a)(i)](#DLM395921) of this Act and the person is eligible to receive provisional catch history under [section 32(1)(a)(ii)](#DLM395907) of this Act for any stock, the total weight of eligible catch reported in the person's eligible returns:
-- (b) subject to subsection (1A), if the qualifying year or years are set under [section 33(b)](#DLM395921) of this Act and the person is eligible to receive provisional catch history under [section 32(1)(a)(iii)](#DLM395907) of this Act for any stock, the total weight of eligible catch reported in the person's eligible returns in respect of the period of 12 consecutive months within the qualifying years relating to the person, which period shall be—
+- (b) subject to subsection (1A), if the qualifying year or years are set under section 33(b) of this Act and the person is eligible to receive provisional catch history under section 32(1)(a)(iii) of this Act for any stock, the total weight of eligible catch reported in the person's eligible returns in respect of the period of 12 consecutive months within the qualifying years relating to the person, which period shall be—
   - (i) chosen by the person in accordance with [section 35(3)(c)(iv)](#DLM395930) or section 35(4)(b) of this Act; or
-  - (ii) if the person has not made such a choice, chosen by the chief executive in accordance with [section 35(1)(d)](#DLM395930) of this Act:
-- (c) in the case of any other person who is eligible to receive provisional catch history under paragraph (a)(i) or paragraph (a)(iv) of [section 32(1)](#DLM395907)of this Act, the total weight of eligible catch reported in the person's eligible returns in respect of a period of 12 consecutive months within the qualifying years relating to the person, which period shall be—
-  - (i) chosen by the person in accordance with [section 35(3)(c)(iv)](#DLM395930) or section 35(4)(b) of this Act; or
-  - (ii) if the person has not made such a choice, chosen by the chief executive in accordance with [section 35(1)(d)](#DLM395930) of this Act.
+  - (ii) if the person has not made such a choice, chosen by the chief executive in accordance with section 35(1)(d) of this Act:
+- (c) in the case of any other person who is eligible to receive provisional catch history under paragraph (a)(i) or paragraph (a)(iv) of section 32(1)of this Act, the total weight of eligible catch reported in the person's eligible returns in respect of a period of 12 consecutive months within the qualifying years relating to the person, which period shall be—
+  - (i) chosen by the person in accordance with section 35(3)(c)(iv) or section 35(4)(b) of this Act; or
+  - (ii) if the person has not made such a choice, chosen by the chief executive in accordance with section 35(1)(d) of this Act.
 
 (1A) Despite subsection (1)(b), the provisional catch history of a person in respect of highly migratory species (other than southern bluefin tuna) taken outside New Zealand fisheries waters—
 
@@ -1886,11 +1880,11 @@ For the purposes of this Part of this Act, the qualifying year or qualifying yea
     - (A) the person was a holder of a fishing permit as at the date of the publication of the notice declaring the stock to be subject to the quota management system; and
     - (B) the person is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire provisional catch history or quota or is exempt from the requirement for that consent; and
 - (c) if [section 33(a)(i)](#DLM395921) of this Act applies, determine both the relevant period of 12 consecutive months that is to be the person's qualifying year and the quantum of the person's eligible catch during that period; and
-- (d) if paragraph (a)(ii) or paragraph (b) or paragraph (c) of [section 33](#DLM395921)of this Act applies, decide the period of 12 consecutive months within the qualifying years which the chief executive will nominate for the purpose of calculating the person's provisional catch history (which period is to maximise the person's eligible catch) and the quantum of the person's eligible catch during that period.
+- (d) if paragraph (a)(ii) or paragraph (b) or paragraph (c) of section 33 of this Act applies, decide the period of 12 consecutive months within the qualifying years which the chief executive will nominate for the purpose of calculating the person's provisional catch history (which period is to maximise the person's eligible catch) and the quantum of the person's eligible catch during that period.
 
 (2) The chief executive shall, as soon as practicable after deciding or determining the matters referred to in subsection (1) of this section, notify in writing every person whom the chief executive considers to be eligible for provisional catch history of the following matters:
 
-- (a) the chief executive's decisions and determinations in respect of that person under subsection (!) of this section:
+- (a) the chief executive's decisions and determinations in respect of that person under subsection (1) of this section:
 - (b) the applicable qualifying years for the stock for which that person is eligible to receive provisional catch history:
 - (c) the eligible catch of that person for each month of the applicable qualifying years:
 - (d) the rights conferred by subsection (4) of this section:
@@ -1948,10 +1942,10 @@ under this Act, may, on or before the date specified in the public notification 
 (1) If the Minister amends a declaration under [section 19(5A)](#DLM395540), the chief executive may, if the chief executive considers it necessary to do so, do any 1 or more of the following:
 
 - (a) decide or determine the matters in [section 35(1)](#DLM395930).
-- (b) revoke a notice issued under [section 35(2)](#DLM395930):
-- (c) revoke a notice published under [section 35(3)](#DLM395930):
-- (d) issue a new notice under [section 35(2)](#DLM395930):
-- (e) publish a new notice under [section 35(3)](#DLM395930).
+- (b) revoke a notice issued under section 35(2):
+- (c) revoke a notice published under section 35(3):
+- (d) issue a new notice under section 35(2):
+- (e) publish a new notice under section 35(3).
 
 (2) If the chief executive revokes a notice under subsection (1)(b),—
 
@@ -1979,7 +1973,7 @@ under this Act, may, on or before the date specified in the public notification 
 
 (1) As soon as practicable after the specified date referred to in [section 35(2)(ea)](#DLM395930) of this Act, the chief executive shall—
 
-- (a) complete his or her determination of any objection or notification received under [section 35](#DLM395930) of this Act:
+- (a) complete his or her determination of any objection or notification received under section 35 of this Act:
 - (b) in the case of any person whom the chief executive considers to be eligible to receive provisional catch history for a stock, allocate the amount of such provisional catch history as the chief executive considers the person is eligible to receive:
 - (c) notify the person concerned,—
   - (i) in the case of any person whom the chief executive considers to be eligible to receive provisional catch history for a stock, of the allocation and the amount of provisional catch history; and
@@ -1991,8 +1985,8 @@ under this Act, may, on or before the date specified in the public notification 
   - (i) the person's right to appeal under [section 51(1)(b)](#DLM396027) of this Act; and
   - (ii) that the appeal must be lodged not later than the date specified for the purpose in the notice; and
 - (b) if the chief executive considers under [section 35(1)(b)](#DLM395930) of this Act that the person is not eligible to receive quota, that unless the person lodges an appeal not later than the date specified under paragraph (a)(ii) of this subsection the person may transfer the person's provisional catch history within the period of 20 working days commencing on the day after that specified date, and that, if the provisional catch history is not transferred within that period, it shall be deemed to be cancelled on the expiration of that period; and
-- (c) if the chief executive considers, under [section 35(1)(b)(ii)(B)](#DLM395930) of this Act, that the person is not eligible to receive quota,—
-  - (i) the person's right to appeal under [section 51(1)(b)](#DLM396027) and apply for a declaration under section 51(2) of this Act; and
+- (c) if the chief executive considers, under section 35(1)(b)(ii)(B) of this Act, that the person is not eligible to receive quota,—
+  - (i) the person's right to appeal under section 51(1)(b) and apply for a declaration under section 51(2) of this Act; and
   - (ii) that any appeal to the Catch History Review Committee or application for a declaration to the High Court must be lodged not later than the date specified under paragraph (a)(ii) of this subsection.
 
 (3) The date referred to in paragraphs (a)(ii) and (c)(ii) of subsection (2) of this section and specified in a notification under subsection (1) of this section shall be not less than 60 working days after the date of the notification.
@@ -2402,7 +2396,7 @@ Any owner of quota who does not also hold any fishing permit, high seas fishing 
   - (iii) a decision of the chief executive as to the quantum of eligible catch reported in any eligible returns made by any person eligible to receive provisional catch history, on the ground that—
     - (A) the information on the relevant returns held by the chief executive has been incorrectly recorded by the chief executive; or
     - (B) the chief executive has excluded fish, aquatic life, or seaweed that was lawfully taken and lawfully reported in eligible returns from the person's eligible catch; or
-  - (iv) a decision of the chief executive to the effect that the person is or is not eligible to be allocated quota under paragraph (b)(i) or paragraph (b)(ii)(A) of [section 35(1)](#DLM395930) of this Act either because that person held or did not hold a fishing permit or high seas fishing permit (or authorisation referred to in [section 45(a)(i)](#DLM395977)) or controlled fishery licence as at the date of the publication of the notice under [section 18](#DLM395538) of this Act declaring the stock to be a quota management stock; or
+  - (iv) a decision of the chief executive to the effect that the person is or is not eligible to be allocated quota under paragraph (b)(i) or paragraph (b)(ii)(A) of [section 35(1)](#DLM395930) of this Act either because that person held or did not hold a fishing permit or high seas fishing permit (or authorisation referred to in section 45(a)(i)) or controlled fishery licence as at the date of the publication of the notice under [section 18](#DLM395538) of this Act declaring the stock to be a quota management stock; or
   - (v) an allocation of provisional catch history that is different from the amount to which the person is entitled under [section 34](#DLM395924) of this Act.
 
 (2) Any person notified by the chief executive under [section 36(1)(c)(ii)](#DLM395945) of this Act that he or she is not eligible to receive provisional catch history because of the operation of [section 32(1)(b)](#DLM395907) of this Act may, on or before the date specified in the notification to that person,—
@@ -2449,9 +2443,9 @@ adjust the entry in the appropriate register for the provisional catch history o
   - (i) if the Crown has sufficient unencumbered provisional individual transferable quota to satisfy the person's entitlement to individual transferable quota for the stock, transfer to the person in the form of individual transferable quota such amount of its own provisional individual transferable quota as is sufficient to satisfy that entitlement; or
   - (ii) if the Crown does not have sufficient unencumbered provisional individual transferable quota to satisfy the person's entitlement to individual transferable quota for the stock, deduct from all quota owners (including the Crown in respect of its encumbered quota and unencumbered individual transferable quota) on a pro rata basis sufficient quota so that, after adding the quota so obtained to the Crown's unencumbered provisional individual transferable quota holdings, the Crown has sufficient unencumbered provisional individual transferable quota to satisfy the person's entitlement to quota for the stock, and then transfer to the person in the form of individual transferable quota such amount of quota as is sufficient to satisfy that entitlement; and
 - (d) if any appeals result in persons being entitled to less individual transferable quota than the amount of provisional individual transferable quota that was transferred to the Crown under paragraph (a) and quota for that stock was allocated under [section 47(1)(b)](#DLM395984), from the amount of quota remaining after making all allocations required under paragraph (c),—
-  - (i) calculate, on a pro rata basis, for all persons (other than persons subject to the appeals and Te Ohu Kai Moana Trustee Limited) who received an allocation under [section 47(1)(b)](#DLM395984), the amount of additional quota to which each person is entitled up to the amount each person would receive under [section 53(1)](#DLM396055); and
-  - (ii) after making the calculation in subparagraph (i), allocate to all persons (other than the persons subject to the appeals and Te Ohu Kai Moana Trustee Limited) who received an allocation in accordance with [section 47(1)(b)](#DLM395984) and who have continuously owned and continue to be registered on the Quota Register as the owner of quota for that stock, their additional allocation of quota as calculated under subparagraph (i); and
-  - (iii) if any quota remains after allocation under subparagraph (ii) as a result of ineligibility of persons who have not continuously owned and continue to be registered on the Quota Register as the owner of quota, allocate on a pro rata basis to all persons (other than Te Ohu Kai Moana Trustee Limited) who received an allocation in accordance with [section 47(1)(b)](#DLM395984) and who have continuously held and continue to hold quota for that stock up to the amount each person would receive under [section 53(1)](#DLM396055).
+  - (i) calculate, on a pro rata basis, for all persons (other than persons subject to the appeals and Te Ohu Kai Moana Trustee Limited) who received an allocation under section 47(1)(b), the amount of additional quota to which each person is entitled up to the amount each person would receive under section 53(1); and
+  - (ii) after making the calculation in subparagraph (i), allocate to all persons (other than the persons subject to the appeals and Te Ohu Kai Moana Trustee Limited) who received an allocation in accordance with section 47(1)(b) and who have continuously owned and continue to be registered on the Quota Register as the owner of quota for that stock, their additional allocation of quota as calculated under subparagraph (i); and
+  - (iii) if any quota remains after allocation under subparagraph (ii) as a result of ineligibility of persons who have not continuously owned and continue to be registered on the Quota Register as the owner of quota, allocate on a pro rata basis to all persons (other than Te Ohu Kai Moana Trustee Limited) who received an allocation in accordance with section 47(1)(b) and who have continuously held and continue to hold quota for that stock up to the amount each person would receive under section 53(1).
 
 (4) Subject to [section 54](#DLM396060) of this Act, at the close of the last day of a fishing year in which provisional catch history has been transferred to a person (which fishing year shall be a fishing year after the year in which quota was allocated for that stock under [section 47](#DLM395984) of this Act), the chief executive shall—
 
@@ -2499,14 +2493,14 @@ adjust the entry in the appropriate register for the provisional catch history o
 (1) Every person entitled to receive a transfer of individual transferable quota under [section 52](#DLM396034) must receive—
 
 - (a) an amount of individual transferable quota for the stock concerned equivalent to the number of shares the person would have received under [section 47](#DLM395984) if the person (and all other persons whose provisional catch history has since been altered) had owned the revised amount of provisional catch history on the date on which quota was allocated for that stock under section 47; and
-- (b) an amount of shares equal to any shares that would have been transferred by the chief executive under [section 22(1)](#DLM395553), where there has been a reduction in the total allowable commercial catch between the date of the original allocation of those shares under [section 47](#DLM395984) and the date of this calculation, as if that person had owned the revised amount of shares determined under [section 53(1)(a)](#DLM396055).
+- (b) an amount of shares equal to any shares that would have been transferred by the chief executive under [section 22(1)](#DLM395553), where there has been a reduction in the total allowable commercial catch between the date of the original allocation of those shares under section 47 and the date of this calculation, as if that person had owned the revised amount of shares determined under [section 53(1)(a)](#DLM396055).
 
 (2) If—
 
 - (a) any person is entitled to receive a transfer of individual transferable quota under [section 52](#DLM396034) of this Act for any stock; and
 - (b) the quota management area for that stock has been altered under [section 25](#DLM395567) of this Act,—
 
-the person is entitled to a transfer of the amount of quota for the new quota management area, calculated in accordance with subsection (1) or subsection (3), as the case may be, that the person would have been allocated on the date of the alteration of the quota management area if the person had on that date owned quota for the original stock, and the chief executive has all the powers under subsections (3)(c) and (4)(b)of [section 52](#DLM396034) of this Act necessary to give effect to that entitlement.
+the person is entitled to a transfer of the amount of quota for the new quota management area, calculated in accordance with subsection (1) or subsection (3), as the case may be, that the person would have been allocated on the date of the alteration of the quota management area if the person had on that date owned quota for the original stock, and the chief executive has all the powers under subsections (3)(c) and (4)(b) of section 52 of this Act necessary to give effect to that entitlement.
 
 (3) *\[Repealed\]*
 
@@ -2525,7 +2519,7 @@ the person is entitled to a transfer of the amount of quota for the new quota ma
 (1) If any proceedings to which this Part of this Act applies that are before the Catch History Review Committee or any court are determined less than 90 days before the last day of a fishing year,—
 
 - (a) any person who is eligible to receive quota may request the chief executive to transfer individual transferable quota to the person in accordance with [section 52](#DLM396034) of this Act on the last day of the fishing year in which the proceedings are determined:
-- (b) any person who is not eligible to receive quota may transfer that person's provisional catch history in accordance with [section 37](#DLM395948) of this Act and the transferee may request the chief executive to allocate individual transferable quota to the transferee, as if it were the result of an appeal in accordance with [section 52](#DLM396034) of this Act, on the last day of the fishing year in which the proceedings are finally determined.
+- (b) any person who is not eligible to receive quota may transfer that person's provisional catch history in accordance with [section 37](#DLM395948) of this Act and the transferee may request the chief executive to allocate individual transferable quota to the transferee, as if it were the result of an appeal in accordance with section 52 of this Act, on the last day of the fishing year in which the proceedings are finally determined.
 
 (2) In any case to which subsection (1) of this section applies, neither the person nor the transferee shall have any right of appeal or review in respect of the proceedings so determined or in respect of the person's eligibility or the quantum of provisional catch history for any stock, and the person's provisional catch history so determined or the transferred provisional catch history shall thereupon be conclusive and shall be permanently fixed for all purposes at the level then recorded in the Quota Register.
 
@@ -2584,10 +2578,10 @@ The purpose of the overseas investment fishing provisions is to acknowledge that
 - (a) their interpretation is covered by [section 57A](#DLM396082) of this Act and [Part 1](../2005/82-overseas-investment-act-2005.md#DLM356886) of the Overseas Investment Act 2005:
 - (b) when consent is required and the criteria for consent are stated in [sections 57B to 57I](#DLM396300) of this Act:
 - (c) the procedure for obtaining consent and imposing conditions of consent is set out in subpart 2 of [Part 2](../2005/82-overseas-investment-act-2005.md#DLM358011) of the Overseas Investment Act 2005:
-- (d) who administers those provisions is set out in [section 57J](#DLM396321) of this Act and the role of the main regulator is set out in subpart 3 of [Part 2](../2005/82-overseas-investment-act-2005.md#DLM358011) of the Overseas Investment Act 2005:
-- (e) the regulator's monitoring powers are set out in subpart 4 of [Part 2](../2005/82-overseas-investment-act-2005.md#DLM358011) of the Overseas Investment Act 2005:
-- (f) enforcement matters, including offences, penalties, and the Court's powers to make orders for effective enforcement, are set out in subpart 5 of [Part 2](../2005/82-overseas-investment-act-2005.md#DLM358011) of the Overseas Investment Act 2005 and additional forfeiture and other remedies are set out in [sections 57K to 58B](#DLM396323) of this Act:
-- (g) regulations may be made under subpart 6 of [Part 2](../2005/82-overseas-investment-act-2005.md#DLM358011) of the Overseas Investment Act 2005.
+- (d) who administers those provisions is set out in [section 57J](#DLM396321) of this Act and the role of the main regulator is set out in subpart 3 of Part 2 of the Overseas Investment Act 2005:
+- (e) the regulator's monitoring powers are set out in subpart 4 of Part 2 of the Overseas Investment Act 2005:
+- (f) enforcement matters, including offences, penalties, and the Court's powers to make orders for effective enforcement, are set out in subpart 5 of Part 2 of the Overseas Investment Act 2005 and additional forfeiture and other remedies are set out in [sections 57K to 58B](#DLM396323) of this Act:
+- (g) regulations may be made under subpart 6 of Part 2 of the Overseas Investment Act 2005.
 
 (2) This section is a guide only to the general scheme and effect of those provisions.
 
@@ -2617,8 +2611,8 @@ The purpose of the overseas investment fishing provisions is to acknowledge that
 (2) In relation to the overseas investment fishing provisions,—
 
 - (a) the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) incorporates those provisions as if they were part of that Act, so that a reference in that Act to **this Act** includes a reference to those provisions; and
-- (b) the terms **associate**, **give effect to an overseas investment**, **overseas person**, **securities**, **transaction**, and **25% or more ownership or control interest**, and any other term or expression that is defined in the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) and used in those provisions, has the same meaning as in that Act; and
-- (c) a term or expression that is defined in this Act and that is used in those provisions (and is not defined in the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880)) has the same meaning in those provisions.
+- (b) the terms **associate**, **give effect to an overseas investment**, **overseas person**, **securities**, **transaction**, and **25% or more ownership or control interest**, and any other term or expression that is defined in the Overseas Investment Act 2005 and used in those provisions, has the same meaning as in that Act; and
+- (c) a term or expression that is defined in this Act and that is used in those provisions (and is not defined in the Overseas Investment Act 2005) has the same meaning in those provisions.
 
 <details><summary>Amendment history</summary>
 
@@ -2679,7 +2673,7 @@ An **overseas investment in fishing quota** is the acquisition by an overseas pe
 - (a) must have regard to only the criteria and factors that apply under the overseas investment fishing provisions (subject to this section); and
 - (b) may consult with any other person or persons, as the Ministers consider appropriate; and
 - (c) must grant consent if satisfied that all of the criteria in [section 57G](#DLM396314) are met; and
-- (d) must decline to grant consent if not satisfied that all of the criteria in [section 57G](#DLM396314) are met.
+- (d) must decline to grant consent if not satisfied that all of the criteria in section 57G are met.
 
 (2) For a transaction that is in more than 1 category of overseas investment under this Act and the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880), the relevant Ministers must have regard to the criteria that apply to all of the relevant categories.
 
@@ -2782,7 +2776,7 @@ An **overseas investment in fishing quota** is the acquisition by an overseas pe
 
 #### 57J Who administers overseas investment fishing provisions
 
-The regulator as defined in [section 30](../2005/82-overseas-investment-act-2005.md#DLM358043) of the Overseas Investment Act 2005 administers the overseas investment fishing provisions (except [5sections 7K to 58B](#DLM396323)).
+The regulator as defined in [section 30](../2005/82-overseas-investment-act-2005.md#DLM358043) of the Overseas Investment Act 2005 administers the overseas investment fishing provisions (except [sections 57K to 58B](#DLM396323)).
 
 <details><summary>Amendment history</summary>
 
@@ -2892,12 +2886,12 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 
 (8A) Subsection (1) does not prevent a person from owning the following quota, in addition to quota owned by that person immediately before the commencement of the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463):
 
-- (a) settlement quota, whether it was acquired by allocation under the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463) or by purchase, exchange, or otherwise; or
+- (a) settlement quota, whether it was acquired by allocation under the Maori Fisheries Act 2004 or by purchase, exchange, or otherwise; or
 - (b) quota purchased under a right of first refusal under any enactment; or
 - (c) in the case of Aotearoa Fisheries Limited or its subcompanies—
   - (i) quota transferred to it under [section 75](../2004/78-maori-fisheries-act-2004.md#DLM312347) of the Maori Fisheries Act 2004 by the Commission or by Te Ohu Kai Moana Trustee Limited:
-  - (ii) quota purchased after the commencement of the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463); or
-- (d) in the case of an asset-holding company of a mandated iwi organisation or a subsidiary of an asset-holding company, quota purchased after the commencement of the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463) under an exemption consented to under—
+  - (ii) quota purchased after the commencement of the Maori Fisheries Act 2004; or
+- (d) in the case of an asset-holding company of a mandated iwi organisation or a subsidiary of an asset-holding company, quota purchased after the commencement of the Maori Fisheries Act 2004 under an exemption consented to under—
   - (i) [section 28W(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983; or
   - (ii) [section 60](#DLM396347) of the Fisheries Act 1996.
 
@@ -2907,8 +2901,8 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 
 - (a) any person who is in partnership with the person:
 - (b) any person who is a director or employee of any company of which the person is a director or employee:
-- (c) any person who is a relative of the person as defined in paragraphs (c) and (d) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
-- (d) any person who would be an associated person under the test provided in [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), except that paragraph (e) of the definition of **market value circumstance** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of that Act does not apply:
+- (c) any person who is a relative of the person as defined in paragraph (c) of the definition of that term, as it was before the enactment of the [Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400100) in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
+- (d) any person who would be an associated person under [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007 as it was before the enactment of the [Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400100), to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions, with the exception that paragraph (e) of the definition of **market value circumstance** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of that Act does not apply.
 - (e) any beneficiary or trustee of any trust of which the person is a trustee or beneficiary.
 
 (10A) For the purposes of subsection (10)(b) and (e), a person is not a person referred to in that subsection solely because the person is—
@@ -2934,8 +2928,10 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 - Section 59(8A): inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(9): repealed (without coming into force), on 1 October 2001, by [section 9(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112184) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 59(10): added, on 1 October 2001, by [section 9(2)](../2001/65-fisheries-amendment-act-2001.md#DLM112184) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(10)(c): amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 59(10)(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 59(10)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 59(10)(d): substituted, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 59(10)(d): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 59(10A): inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(11): added, on 1 October 2001, by [section 9(2)](../2001/65-fisheries-amendment-act-2001.md#DLM112184) of the Fisheries Amendment Act 2001 (2001 No 65).
@@ -2952,7 +2948,7 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 
 - (a) in the case of spiny rock lobster, up to a specified number of quota shares exceeding 10,000,000 for any one quota management area:
 - (b) in the case of paua, up to a specified number of quota shares exceeding 20,000,000 for any one quota management area:
-- (c) in any other case, quota shares for any one species having a combined quota weight equivalent less than or equal to a specified percentage of the combined total allowable commercial catches for all stocks of that species (which percentage is greater than the percentage specified in [section 59(1)](#DLM396334) of this Act for the stock concerned).
+- (c) in any other case, quota shares for any one species having a combined quota weight equivalent less than or equal to a specified percentage of the combined total allowable commercial catches for all stocks of that species (which percentage is greater than the percentage specified in section 59(1) of this Act for the stock concerned).
 
 (2) Any consent under subsection (1) of this section may be given subject to such conditions as the Minister may impose, including any limit on the number of quota shares for any particular stock, and may be given for any specified year or years or generally.
 
@@ -2971,7 +2967,7 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 
 <details><summary>Amendment history</summary>
 
-- Section 60(4): amended, on 1 October 2001, by [1section 0](../2001/65-fisheries-amendment-act-2001.md#DLM112186) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 60(4): amended, on 1 October 2001, by [section 10](../2001/65-fisheries-amendment-act-2001.md#DLM112186) of the Fisheries Amendment Act 2001 (2001 No 65).
 
 </details>
 
@@ -2982,7 +2978,7 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 (1) If the chief executive believes on reasonable grounds that any person has acquired any quota in breach of [section 59](#DLM396334) of this Act or any consent given by the Minister under [section 60](#DLM396347) of this Act, the chief executive—
 
 - (a) may direct that a caveat be registered in the appropriate register under [Part 8](#DLM397619) of this Act in respect of all quota owned by that person; and
-- (b) shall notify in writing the owner that quota acquired in breach of [section 59](#DLM396334) of this Act or any consent given by the Minister under [section 60](#DLM396347) of this Act shall be forfeit to the Crown without compensation unless, within 60 working days after the date specified in the notice, the owner applies to the High Court for a declaration as to whether that quota was acquired in breach of section 59 of this Act or any consent given by the Minister under section 60 of this Act.
+- (b) shall notify in writing the owner that quota acquired in breach of section 59 of this Act or any consent given by the Minister under section 60 of this Act shall be forfeit to the Crown without compensation unless, within 60 working days after the date specified in the notice, the owner applies to the High Court for a declaration as to whether that quota was acquired in breach of section 59 of this Act or any consent given by the Minister under section 60 of this Act.
 
 (2) Any caveat directed to be registered under subsection (1)(a) of this section shall remain on the register until removed by direction of the chief executive or order of a court pursuant to any proceedings referred to in subsection (1)(b) of this section.
 
@@ -2990,7 +2986,7 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 
 (4) Any quota forfeit to the Crown under subsection (3) of this section shall be dealt with in accordance with [section 62](#DLM396352) of this Act.
 
-(5) In this section, **person** has the same meaning as in section [59(10)](#DLM396334) and (11).
+(5) In this section, **person** has the same meaning as in [section 59(10)](#DLM396334) and (11).
 
 1983 No 14 [s 28W](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 10; 1989 No 159 s 67; 1990 No 29 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md); 1991 No 149 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md); 1992 No 121 [s 28](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281498)
 
@@ -3568,7 +3564,7 @@ Before setting any interim deemed value rate or annual deemed value rate under [
 
 - (a) compare—
   - (i) the annual catch entitlement for each stock (if any) for the relevant fishing year owned by that commercial fisher as at the close of the 15th day after the end of the fishing year; and
-  - (ii) the reported catch for that stock (in kilogrammes), calculated in accordance with regulations made for that purpose under [section 297](#DLM399599), taken by that commercial fisher during the fishing year up to the end of the fishing year; and
+  - (ii) the reported catch for that stock (in kilogrammes), calculated in accordance with regulations made for that purpose under section 297, taken by that commercial fisher during the fishing year up to the end of the fishing year; and
 - (b) calculate, in respect of each stock, whether that commercial fisher's annual catch entitlement referred to in paragraph (a)(i) exceeds that commercial fisher's reported catch referred to in paragraph (a)(ii).
 
 (2) Following the calculation referred to in subsection (1A) of this section, the chief executive shall calculate the amount of interim deemed value that is to be demanded from, or remitted to, that commercial fisher in accordance with regulations made for the purpose under [section 297](#DLM399599) of this Act and thereafter shall demand or remit the amount, as the case may be.
@@ -3713,7 +3709,7 @@ whichever happens first.
 (11) For the purposes of subsection (2), a person or entity is to be treated as a person included with the commercial fisher if the person or entity is—
 
 - (a) a subsidiary of the commercial fisher within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; or
-- (b) a company of which the commercial fisher is a subsidiary within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; or
+- (b) a company of which the commercial fisher is a subsidiary within the meaning of section 5 of the Companies Act 1993; or
 - (c) a partnership or unincorporated joint venture that would be a subsidiary of the commercial fisher, or of which the commercial fisher would be a subsidiary, if the partnership or joint venture were incorporated as a company with shareholdings corresponding to the interests, including returns, of the partners in the partnership or participants in the joint venture.
 
 (12) Despite subsection (11)—
@@ -3745,7 +3741,7 @@ whichever happens first.
 (1) Where a fishing permit of a person (**person A**) is treated as being subject to a condition under [section 78(2)](#DLM396562), the chief executive may impose the same condition on any fishing permit held by or subsequently issued to another person (**person B**) if the chief executive believes, on reasonable grounds specified on oath in writing, that—
 
 - (a) person B is, in respect of commercial fishing, in substance person A; or
-- (b) person B has, in substance, control of the commercial fishing of person A that led to the condition being imposed under [section 78(2)](#DLM396562); or
+- (b) person B has, in substance, control of the commercial fishing of person A that led to the condition being imposed under section 78(2); or
 - (c) person B is allowing person A to conduct commercial fishing under person B's permit for the purpose of assisting person A to fish despite the condition treated as being contained in person A's permit.
 
 (2) Without limiting subsection (1), in forming the belief referred to in that subsection, the chief executive may have regard to the following matters:
@@ -3771,7 +3767,7 @@ whichever happens first.
 
 (7) Any conditions imposed on person B under this section or [section 78(6)](#DLM396562) cease to apply—
 
-- (a) when the commercial fisher referred to in [section 78(1)](#DLM396562) complies with section 78(9)(a); or
+- (a) when the commercial fisher referred to in section 78(1) complies with section 78(9)(a); or
 - (b) at the close of the relevant fishing year,—
 
 whichever happens first.
@@ -3825,7 +3821,7 @@ but any delay or failure to give that notification or make that record does not 
 (5) For the purposes of subsections (1) and (2), a person or entity is to be treated as a person included with the commercial fisher if the person or entity is—
 
 - (a) a subsidiary of the commercial fisher within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; or
-- (b) a company of which the commercial fisher is a subsidiary within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; or
+- (b) a company of which the commercial fisher is a subsidiary within the meaning of section 5 of the Companies Act 1993; or
 - (c) a partnership or unincorporated joint venture that would be a subsidiary of the commercial fisher, or of which the commercial fisher would be a subsidiary, if the partnership or joint venture were incorporated as a company with shareholdings corresponding to the interests, including returns, of the partners in the partnership or participants in the joint venture.
 
 (6) Despite subsection (5)—
@@ -3939,9 +3935,9 @@ on the grounds that the situation relied upon under [section 79(1)](#DLM396575) 
 
 - (a) the total reported catch of the commercial fisher for that month; and
 - (b) the total annual catch entitlement registered in the commercial fisher's name as at the close of the 15th day after the end of that month; and
-- (c) the result of the comparison referred to in [7section 6(1)](#DLM396546) of this Act; and
+- (c) the result of the comparison referred to in [section 76(1)](#DLM396546) of this Act; and
 - (d) the result of any bycatch trade-off accepted by the chief executive on or before the 15th day after the close of that month; and
-- (e) such other matters as are specified for the purpose in any regulations made under [section 297](#DLM399599) of this Act.
+- (e) such other matters as are specified for the purpose in any regulations made under section 297 of this Act.
 
 (1A) A notification under subsection (1) must be made as soon as practicable after the date specified for the purpose in regulations made under [section 297](#DLM399599).
 
@@ -4378,7 +4374,7 @@ under the authority of a fishing permit unless that person is the holder of that
 
 - (a) any stocks that are subject to the quota management system; and
 - (b) any stocks or species that are neither subject to the quota management system nor listed in [Schedule 4C](#DLM401704); and
-- (c) any stocks or species listed in [Schedule 4C](#DLM401704) that are listed on a fishing permit held by the commercial fisher.
+- (c) any stocks or species listed in Schedule 4C that are listed on a fishing permit held by the commercial fisher.
 
 (4) Despite [section 93](#DLM396933) but subject to [section 306](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430220) of the Ngai Tahu Claims Settlement Act 1998, the chief executive may issue a fishing permit under this section for any beach cast seaweed, except seaweed to which [section 89(2)(f)](#DLM396909) of this Act applies.
 
@@ -4388,7 +4384,7 @@ under the authority of a fishing permit unless that person is the holder of that
 
 - (a) is a person who has unpaid deemed value amounts in excess of $1,000 that are overdue, or is a person who is treated by [section 79(5)](#DLM396575) as included with that person; or
 - (b) is a person whose fishing permit is suspended under [section 79A](#DLM396579); or
-- (c) the chief executive believes, on reasonable grounds, is a person whose fishing permit, if they had one, would be suspended under [section 79A(1)](#DLM396579).
+- (c) the chief executive believes, on reasonable grounds, is a person whose fishing permit, if they had one, would be suspended under section 79A(1).
 
 <details><summary>Amendment history</summary>
 
@@ -4409,7 +4405,7 @@ under the authority of a fishing permit unless that person is the holder of that
 - (a) state that it authorises the taking of—
   - (i) stocks that are subject to the quota management system; and
   - (ii) stocks or species that are neither subject to the quota management system nor listed in [Schedule 4C](#DLM401704); and
-- (b) list those stocks or species listed in [Schedule 4C](#DLM401704) that the fishing permit holder, following application by that permit holder, is authorised to take.
+- (b) list those stocks or species listed in Schedule 4C that the fishing permit holder, following application by that permit holder, is authorised to take.
 
 (1A) A fishing permit may be subject to any conditions that the chief executive considers appropriate, including—
 
@@ -4715,10 +4711,10 @@ The High Seas Permit Register must contain all the particulars required by regul
 (5) If the chief executive consents under subsection (4) of this section to the registration of any vessel, or if a vessel is owned or operated by an overseas person who has obtained consent under the overseas investment fishing provisions or is exempt from the requirement for that consent the following provisions apply while the vessel is in New Zealand fisheries waters:
 
 - (a) for the purposes of the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807), and such provisions of any other enactments as are necessary to give full effect to those Acts, a person engaged or employed to do work on the vessel who holds a work permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) shall be deemed to be an employee:
-- (b) for the purposes of the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807), and such provisions of any other enactments as are necessary to give full effect to those Acts, the employer of a person referred to in paragraph (a) of this subsection shall be deemed to be,—
+- (b) for the purposes of the Minimum Wage Act 1983, the Wages Protection Act 1983, and such provisions of any other enactments as are necessary to give full effect to those Acts, the employer of a person referred to in paragraph (a) of this subsection shall be deemed to be,—
   - (i) if the operator of the vessel is the employer or contractor of those persons, the operator:
   - (ii) in any other case, the person from whom the operator has, by virtue of a lease, a sublease, a charter, a subcharter, or otherwise, for the time being obtained possession and control of the vessel:
-- (c) for the purpose of determining whether the payment to any person engaged or employed to do work on any such vessel meets the requirements of the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the hours of work of, the payments received by, and the entitlements to payment of that person shall be assessed in relation to the whole of each period of such engagement or employment in New Zealand fisheries waters:
+- (c) for the purpose of determining whether the payment to any person engaged or employed to do work on any such vessel meets the requirements of the Minimum Wage Act 1983, the hours of work of, the payments received by, and the entitlements to payment of that person shall be assessed in relation to the whole of each period of such engagement or employment in New Zealand fisheries waters:
 - (d) Labour Inspectors within the meaning of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) may exercise their powers under that Act and under the enactments referred to in paragraph (a) of this subsection within New Zealand fisheries waters in respect of any person deemed to be an employee or employer by virtue of paragraph (a) or paragraph (b) of this subsection:
 - (e) if the operator of any vessel is not the employer by virtue of paragraph (b) of this subsection, then, notwithstanding any responsibility that may rest with the employer, the authorised agent referred to in subsection (2)(c) of this section shall be responsible under the enactments referred to in paragraph (a) of this subsection for providing any information and records to any Labour Inspector exercising powers under those Acts:
 - (f) the authorised agent referred to in subsection (2)(c) of this section may be served with any documents requiring service under any of the enactments referred to in paragraph (a) of this subsection, and such service shall be deemed to be service on the employer:
@@ -5043,19 +5039,19 @@ In this Part, unless the context otherwise requires,—
 **flag state**, in relation to a vessel that is not a New Zealand ship, means—
 
 - (a) the state in which the vessel is registered, or
-- (b) if the vessel is unregistered, the state whose flag the vessel flies:
+- (b) if the vessel is unregistered, the state whose flag the vessel flies
 
 **foreign high seas inspector** means a person who is duly authorised, by a state that is a member of or is a participant in a global, regional, or sub-regional fisheries organisation or arrangement, to exercise the enforcement powers of an inspector in relation to the area covered by the organisation or arrangement under—
 
 - (a) the Fish Stocks Agreement; or
-- (b) the boarding and inspection procedures of the organisation or arrangement:
+- (b) the boarding and inspection procedures of the organisation or arrangement
 
 **global, regional, or sub-regional fisheries organisation or arrangement** means an agreement or arrangement notified in the *Gazette* in accordance with [section 113C](#DLM397324)
 
 **international conservation and management measures** means measures to conserve or manage 1 or more species of living marine resources, which measures are—
 
 - (a) adopted by a global, regional, or sub-regional fisheries organisation or arrangement; and
-- (b) notified in the *Gazette* in accordance with [section 113C](#DLM397324):
+- (b) notified in the *Gazette* in accordance with [section 113C](#DLM397324)
 
 **participating state** means a foreign state or an organisation of foreign states that is certified by the Secretary of Foreign Affairs and Trade under [section 113C](#DLM397324) as being a party to the Fish Stocks Agreement
 
@@ -5732,7 +5728,7 @@ For the purposes of the administration and enforcement of this Part, a high seas
 
 #### 113ZB Admission of offence
 
-A person on whom a notice under [section 113Z](#DLM397386) is served who does not require that any proceedings in respect of the alleged offence be dealt with before a court may, by notice in writing served on the chief executive within 28 days after the notice under [section 113Z](#DLM397386) is served on him or her,—
+A person on whom a notice under [section 113Z](#DLM397386) is served who does not require that any proceedings in respect of the alleged offence be dealt with before a court may, by notice in writing served on the chief executive within 28 days after the notice under section 113Z is served on him or her,—
 
 - (a) admit the offence; and
 - (b) make submissions to the chief executive as to the matters the person wishes the chief executive to take into account in imposing a penalty under [section 113ZC](#DLM397392).
@@ -6623,7 +6619,7 @@ The chief executive must register a settlement quota interest against the quota 
 - (a) the transfer is—
   - (i) authorised by Te Ohu Kai Moana Trustee Limited and the owner under [section 160](../2004/78-maori-fisheries-act-2004.md#DLM313033) of the Maori Fisheries Act 2004; or
   - (ii) ordered by the Court; or
-- (b) the settlement quota is forfeit to the Crown under [section 61](#DLM396349) or sections [255 to 255E](#DLM398847).
+- (b) the settlement quota is forfeit to the Crown under [section 61](#DLM396349) or [sections 255 to 255E](#DLM398847).
 
 (3) To avoid doubt, a settlement quota interest remains in force if settlement quota is transferred, unless the settlement quota interest is removed in accordance with [section 160](../2004/78-maori-fisheries-act-2004.md#DLM313033) of the Maori Fisheries Act 2004.
 
@@ -6655,7 +6651,7 @@ The chief executive must register a settlement quota interest against the quota 
 (3) If any quota owner, or the chief executive, has appealed under [section 51](#DLM396027) of this Act in relation to any stock, then, when the appeal is finally determined,—
 
 - (a) all provisional individual transferable quota for the relevant stock owned by that quota owner must, at the chief executive's direction, be transferred to the Crown in accordance with [section 52](#DLM396034); and
-- (b) if any provisional individual transferable quota shares so transferred were subject to a mortgage or caveat, the mortgage or caveat ceases to apply to the transferred provisional individual transferable quota shares, and instead applies to the same number of individual transferable quota shares transferred to that quota owner under [section 52](#DLM396034) (if possible); and
+- (b) if any provisional individual transferable quota shares so transferred were subject to a mortgage or caveat, the mortgage or caveat ceases to apply to the transferred provisional individual transferable quota shares, and instead applies to the same number of individual transferable quota shares transferred to that quota owner under section 52 (if possible); and
 - (c) if, as a result of such transfers, the number of individual transferable quota shares in the relevant stock owned by the quota owner is less than the number of provisional individual transferable quota shares that were subject to the mortgage or caveat and there are one or more mortgages or caveats registered over the provisional individual transferable quota shares owned by the quota owner, then the number of shares secured by any one or more of those mortgages or caveats must be reduced in the manner prescribed by regulations made under this Act in accordance with the quota share reduction principles set out in subsection (4).
 
 (4) The quota share reduction principles referred to in subsections (2) and (3)(c) are as follows:
@@ -6881,7 +6877,7 @@ may be exercised notwithstanding the existence of any mortgage or caveat or sett
 
 - (a) be made within 14 days after the registration notice issued under [section 159(b)](#DLM397908) of this Act is forwarded to that person; and
 - (b) be in the approved form (if any); and
-- (c) include a copy of the registration notice issued under [section 159(b)](#DLM397908) of this Act that relates to the record on the register to which the application relates.
+- (c) include a copy of the registration notice issued under section 159(b) of this Act that relates to the record on the register to which the application relates.
 
 1989 No 148 [s 23](../1989/148-radiocommunications-act-1989.md#DLM196542)
 
@@ -6898,7 +6894,7 @@ may be exercised notwithstanding the existence of any mortgage or caveat or sett
 (1) If, upon receipt of an application under [section 164](#DLM397931) of this Act, the chief executive is satisfied that the register does not record accurately the particulars set out in the instrument to which the application relates or is incorrect for any other reason specified for the purpose in any regulations made under [section 297](#DLM399599) of this Act, the chief executive shall correct the register accordingly and—
 
 - (a) record on the register the nature of the correction and the time at which the correction was made; and
-- (b) notify the person who made the application under [section 164](#DLM397931) of this Act, and any other person whom the chief executive considers will be affected, of the correction.
+- (b) notify the person who made the application under section 164 of this Act, and any other person whom the chief executive considers will be affected, of the correction.
 
 (2) If the chief executive is satisfied that the register does not record accurately the particulars set out in the instrument to which the record on the register relates or, subject to any regulations made under [section 297](#DLM399599) of this Act, is for any other reason incorrect, the chief executive may, of the chief executive's own motion, after notifying those persons whom the chief executive considers will be affected, correct the register accordingly and record on the register the nature of the correction and the time at which the correction was made.
 
@@ -7261,7 +7257,7 @@ If any party to any proceedings under [section 181](#DLM397965) of this Act befo
 
 #### 183 Power of Minister to recommend declaration of taiapure-local fishery
 
-If a proposal for the establishment of a taiapure-local fishery has been made under [section 177](#DLM397961) of this Act and either any proceedings in relation to that proposal (including any proceedings taken under [sections 180 to 182](#DLM397964) of this Act in relation to that proposal) have been disposed of or the time for taking any such proceedings has expired, the Minister shall, if satisfied that a recommendation should be made under [1section 76(1)](#DLM397960) of this Act, make that recommendation accordingly.
+If a proposal for the establishment of a taiapure-local fishery has been made under [section 177](#DLM397961) of this Act and either any proceedings in relation to that proposal (including any proceedings taken under [sections 180 to 182](#DLM397964) of this Act in relation to that proposal) have been disposed of or the time for taking any such proceedings has expired, the Minister shall, if satisfied that a recommendation should be made under [section 176(1)](#DLM397960) of this Act, make that recommendation accordingly.
 
 1983 No 14 [s 54I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1989 No 159 s 74
 
@@ -7337,7 +7333,7 @@ because of the colour, race, or ethnic or national origins of that person or of 
 (1) The Minister may from time to time, by notice in the *Gazette*,—
 
 - (a) temporarily close any area of New Zealand fisheries waters (other than South Island fisheries waters as defined in [section 186B(9)](#DLM397977)) in respect of any species of fish, aquatic life, or seaweed; or
-- (b) temporarily restrict or prohibit the use of any fishing method in respect of any area of New Zealand fisheries waters (other than South Island fisheries waters as defined in [section 186B(9)](#DLM397977)) and any species of fish, aquatic life, or seaweed.
+- (b) temporarily restrict or prohibit the use of any fishing method in respect of any area of New Zealand fisheries waters (other than South Island fisheries waters as defined in section 186B(9)) and any species of fish, aquatic life, or seaweed.
 
 (2) The Minister may impose such a closure, restriction, or prohibition only if he or she is satisfied that it will recognise and make provision for the use and management practices of tangata whenua in the exercise of non-commercial fishing rights by—
 
@@ -7370,7 +7366,7 @@ because of the colour, race, or ethnic or national origins of that person or of 
 - (a) is liable to the penalty specified in [section 252(6)](#DLM398820) if—
   - (i) the person is an individual other than a commercial fisher; and
   - (ii) the person satisfies the court that the fish, aquatic life, or seaweed was taken otherwise than for the purpose of sale:
-- (b) is liable to the penalty specified in [section 252(5)](#DLM398820) in every other case.
+- (b) is liable to the penalty specified in section 252(5) in every other case.
 
 <details><summary>Amendment history</summary>
 
@@ -7416,7 +7412,7 @@ because of the colour, race, or ethnic or national origins of that person or of 
 (8) A person who commits an offence against subsection (7) is liable,—
 
 - (a) in the case of a commercial fisher, to the penalty specified in [section 252(5)](#DLM398820):
-- (b) In any other case, to the penalty specified in [section 252(6)](#DLM398820).
+- (b) In any other case, to the penalty specified in section 252(6).
 
 (9) In this section, the term **South Island fisheries waters** has the same meaning as in the [Ngai Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089).
 
@@ -7791,8 +7787,8 @@ A fish farmer may not transfer, lease, or assign his or her registration as a fi
 
 - (a) the chief executive is not satisfied that—
   - (i) the applicant has a resource consent or certificate of compliance under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to use the space concerned for aquaculture activities; or
-  - (ii) the applicant has the consent of a person who has a resource consent or certificate of compliance under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to use the space concerned for aquaculture activities; or
-- (b) the applicant does have a resource consent or certificate of compliance under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but the species of fish authorised to be farmed under the consent or certificate is different from the species of fish that the application relates to; or
+  - (ii) the applicant has the consent of a person who has a resource consent or certificate of compliance under the Resource Management Act 1991 to use the space concerned for aquaculture activities; or
+- (b) the applicant does have a resource consent or certificate of compliance under the Resource Management Act 1991, but the species of fish authorised to be farmed under the consent or certificate is different from the species of fish that the application relates to; or
 - (c) the applicant proposes to farm a species and the farming of the species would contravene another enactment.
 
 (3) The chief executive may decline an application if the applicant has been convicted within the 5 years immediately preceding the application of an offence involving fish, aquatic life, or seaweed.
@@ -8138,7 +8134,7 @@ In this subpart, unless the context otherwise requires,—
 - (a) on the approved form; and
 - (b) within 6 months after,—
   - (i) where an offer of authorisations is to be made under [section 165E](../1991/69-resource-management-act-1991.md#DLM236030) of the Resource Management Act 1991, the date referred to in [section 186ZF(5)](#DLM398355); or
-  - (ii) where space in the coastal marine area is subject to applications to which [section 165BC](../1991/69-resource-management-act-1991.md#DLM1649230) of the Resource Management Act 1991 applies, the date referred to in [section 186ZF(6)](#DLM398355); or
+  - (ii) where space in the coastal marine area is subject to applications to which [section 165BC](../1991/69-resource-management-act-1991.md#DLM1649230) of the Resource Management Act 1991 applies, the date referred to in section 186ZF(6); or
   - (iii) the date on which a notice of receipt is given under [section 15(3)](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324509) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
 
 (2) However, the chief executive may give a person a further 3 months to lodge an aquaculture agreement if the chief executive is satisfied that—
@@ -8190,7 +8186,7 @@ In this subpart, unless the context otherwise requires,—
 - (a) the name of the holder of an aquaculture agreement registered by the chief executive and the area that the agreement relates to:
 - (b) an application made under [section 186ZG](#DLM398358):
 - (c) an extension of time given under [section 186ZI](#DLM398362):
-- (d) when the period for lodging aquaculture agreements has expired, including any period extended under [section 186ZI](#DLM398362):
+- (d) when the period for lodging aquaculture agreements has expired, including any period extended under section 186ZI:
 - (e) that no aquaculture agreements have been lodged at the expiry of the period for lodging them, if that is the case:
 - (f) any application for judicial review of a decision of the chief executive in relation to aquaculture agreements.
 
@@ -8208,7 +8204,7 @@ In this subpart, unless the context otherwise requires,—
 
 - (a) a regional council gives notice under—
   - (i) [section 165G(2)(a)](../1991/69-resource-management-act-1991.md#DLM236034) of the Resource Management Act 1991 in relation to available space in an aquaculture management area; or
-  - (ii) [section 165G(2)(c)](../1991/69-resource-management-act-1991.md#DLM236034) of the Resource Management Act 1991 in relation to space in the coastal marine area that is subject to an application to which [section 165BC](../1991/69-resource-management-act-1991.md#DLM1649230) of that Act applies; and
+  - (ii) section 165G(2)(c) of the Resource Management Act 1991 in relation to space in the coastal marine area that is subject to an application to which [section 165BC](../1991/69-resource-management-act-1991.md#DLM1649230) of that Act applies; and
 - (b) the space is subject to a reservation in relation to commercial fishing.
 
 (2) The chief executive must ensure that a memorial is recorded in the appropriate register against all quota for the stocks specified in a notice given by the chief executive under [section 186H](#DLM398301) of this Act or [section 41](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325307) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 in relation to the reservation.
@@ -8222,7 +8218,7 @@ In this subpart, unless the context otherwise requires,—
 (4) A memorial recorded in a register under subsection (2) that relates to a notice referred to in—
 
 - (a) subsection (1)(a)(i) must be cancelled on the expiry of the period specified in [section 186ZI(1)(b)(i)](#DLM398362):
-- (b) subsection (1)(a)(ii) must be cancelled on the expiry of the period specified in [section 186ZI(1)(b)(ii)](#DLM398362).
+- (b) subsection (1)(a)(ii) must be cancelled on the expiry of the period specified in section 186ZI(1)(b)(ii).
 
 (5) If a memorial recorded in a register under subsection (2) applies to space that is the subject of an authorisation allocated to the trustee under [section 9](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324399) of the Maori Commercial Aquaculture Claims Settlement Act 2004, the memorial does not expire until the end of the period specified in [section 186ZI(1)(b)(iii)](#DLM398362).
 
@@ -9207,8 +9203,8 @@ the master of the vessel or, in the case of transhipment, the master of each ves
   - (iii) any person acting under the directions of a fishery officer in accordance with [section 196(3)](#DLM398601) of this Act; or
 - (b) uses threatening language or behaves in a threatening manner towards—
   - (i) any fishery officer executing his or her powers or duties; or
-  - (ii) any person assisting a fishery officer in accordance with [section 219](#DLM398653) of this Act; or
-  - (iii) any person acting under the directions of a fishery officer in accordance with [section 196(3)](#DLM398601) of this Act; or
+  - (ii) any person assisting a fishery officer in accordance with section 219 of this Act; or
+  - (iii) any person acting under the directions of a fishery officer in accordance with section 196(3) of this Act; or
 - (c) fails to comply with any lawful requirement of any fishery officer; or
 - (d) provides to any fishery officer any particulars that are false or misleading in any material respect; or
 - (e) personates or falsely claims to be a fishery officer or a person lawfully assisting a fishery officer.
@@ -9623,11 +9619,11 @@ If it is provided in this Act that any presumption is to apply in respect of any
 (1) Every person convicted on indictment of an offence against any of the following provisions of this Act is liable to imprisonment for a term not exceeding 5 years or to a fine not exceeding $250,000, or to both:
 
 - (a) [section 231(1)](#DLM398678) (knowingly making a false or misleading statement, etc):
-- (b) [section 231(2)](#DLM398678) (using a false communication, etc to obtain a benefit):
+- (b) section 231(2) (using a false communication, etc to obtain a benefit):
 - (c) [section 233(1)](#DLM398681) and (2) (knowingly acting in contravention of Act to obtain a benefit).
 - (d) [section 296B(5)](#DLM399509) (approved service delivery organisation knowingly falsifying information):
 - (e) [section 296ZC(3)(b)](#DLM399583) (approved service delivery organisation knowingly supplying false or misleading information to the Minister):
-- (f) [section 296ZC(3)(c)](#DLM399583) (approved service delivery organisation knowingly omitting material particular in information supplied to the Minister).
+- (f) section 296ZC(3)(c) (approved service delivery organisation knowingly omitting material particular in information supplied to the Minister).
 
 (2) Every person convicted of an offence against [section 84(3)](#DLM396901) (licensing offences by foreign vessels) of this Act is liable to a fine not exceeding $500,000.
 
@@ -9637,9 +9633,9 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - (b) [section 72(4)](#DLM396514) (unlawfully dumping fish):
 - (c) [section 78(10)](#DLM396562) (fishing in breach of condition of permit or condition imposed by chief executive):
 - (ca) [section 78A(8)](#DLM396569) (fishing in breach of condition imposed on person who is in substance the same person):
-- (cb) [section 78A(9)](#DLM396569) (fishing under permit of different person in order to avoid conditions imposed on own permit):
+- (cb) section 78A(9) (fishing under permit of different person in order to avoid conditions imposed on own permit):
 - (cc) [section 79A(8)](#DLM396579) (fishing under permit of person who is in substance the same person):
-- (cd) [section 79A(9)](#DLM396579) (fishing under permit of different person where own permit suspended):
+- (cd) section 79A(9) (fishing under permit of different person where own permit suspended):
 - (d) [section 84(4)](#DLM396901) (breach of condition of foreign fishing licence):
 - (e) [section 89(12)](#DLM396909) (taking other than under the authority of a fishing permit):
 - (f) [section 110(6)](#DLM396997) (landing fish outside New Zealand):
@@ -9659,7 +9655,7 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - (n) [section 232(1)](#DLM398680) and (2) (buying, selling, or possessing fish contrary to this Act).
 - (o) [section 271(2)](#DLM399360) (failure to keep or provide records or returns):
 - (p) [section 296ZC(3)(a)](#DLM399583) (failure by an approved service delivery organisation to supply information to the Minister):
-- (q) [2section 96ZD(2)](#DLM399585) (failure by an approved service delivery organisation to have information audited).
+- (q) [section 296ZD(2)](#DLM399585) (failure by an approved service delivery organisation to have information audited).
 
 (4) Every person convicted of an offence against [section 257(2)](#DLM399312) of this Act (prohibition of fishing activity in case of reoffending) is liable to imprisonment for a term not exceeding 1 year or to a fine not exceeding $100,000.
 
@@ -9694,7 +9690,7 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - (ca) [section 186N(3)](#DLM398314) (failing to notify change of information in fish farmer register):
 - (d) [section 288(5)](#DLM399386) (contravening provisions relating to public meetings).
 
-(7) Notwithstanding anything in the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), if any person is convicted of an offence against this Act, the Court may, in addition to any other sentence it may impose, sentence the defendant to serve such specified community-based sentence (as defined in section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of that Act) as the Court in the circumstances of the case considers appropriate.
+(7) Notwithstanding anything in the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), if any person is convicted of an offence against this Act, the Court may, in addition to any other sentence it may impose, sentence the defendant to serve such specified community-based sentence (as defined in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of that Act) as the Court in the circumstances of the case considers appropriate.
 
 1983 No 14 [s 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1990 No 29 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
 
@@ -9821,7 +9817,7 @@ If any person is convicted of an offence against this Act, the Court shall, in i
 
 - (a) the infringement fee for the offence is paid; or
 - (b) a copy of a reminder notice in respect of the infringement offence is filed or a reminder notice is deemed to have been filed in a Court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, as the case requires, within 6 months from the time when the offence is alleged to have been committed; or
-- (c) the informant and the defendant, in respect of the infringement notice, enter into an arrangement under [section 21(3A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 allowing the defendant to pay the relevant infringement fee by instalments; or
+- (c) the informant and the defendant, in respect of the infringement notice, enter into an arrangement under section 21(3A) of the Summary Proceedings Act 1957 allowing the defendant to pay the relevant infringement fee by instalments; or
 - (d) the person is found guilty, or admits the commission, of the infringement offence.
 
 (2) The following are forfeit to the Crown unless (if subsection (1)(d) applies) the Court for special reasons relating to the offence orders otherwise:
@@ -9845,7 +9841,7 @@ If any person is convicted of an offence against this Act, the Court shall, in i
 - (a) *\[Repealed\]*
 - (b) where a person is proceeded against summarily (other than by way of an infringement notice) in respect of an infringement offence against this Act and is found guilty of, or pleads guilty to, the offence:
 - (c) on conviction for an offence against this Act for which the person is liable to a fine not exceeding $10,000 (other than an offence referred to in [section 255C](#DLM398874)):
-- (d) on conviction for an offence against this Act (other than an offence referred to in [section 255C](#DLM398874)) for which the person is liable to a maximum fine exceeding $10,000 but less than $100,000.
+- (d) on conviction for an offence against this Act (other than an offence referred to in section 255C) for which the person is liable to a maximum fine exceeding $10,000 but less than $100,000.
 
 (2) The following are forfeit to the Crown unless the Court for special reasons relating to the offence orders otherwise:
 
@@ -10097,7 +10093,7 @@ and, subject to subsection (8), make an order or orders providing relief (either
 (1) If any person is convicted of—
 
 - (a) two or more offences against this Act that are offences referred to in subsection (1) or subsection (2) or subsection (3) of [section 252](#DLM398820) of this Act, and are offences committed on different occasions; or
-- (b) three or more offences that are offences referred to in subsection (1) or subsection (2) or subsection (3) or subsection (5) of [section 252](#DLM398820)of this Act, and are offences committed on different occasions,—
+- (b) three or more offences that are offences referred to in subsection (1) or subsection (2) or subsection (3) or subsection (5) of section 252 of this Act, and are offences committed on different occasions,—
 
 within a period of 7 years, the Court shall, in addition to any other penalty imposed, order—
 
@@ -10338,11 +10334,11 @@ The cost recovery principles under this Part are as follows:
 
 #### 265 Under-recovery and over-recovery of costs
 
-Without limiting anything in [section 264](#DLM399335), but subject to [section 265A](#DLM399341), the Minister must, in recommending the making of an order under [section 264](#DLM399335), have regard to the costs of any conservation services or fisheries services incurred by the Crown in a previous financial year that—
+Without limiting anything in [section 264](#DLM399335), but subject to [section 265A](#DLM399341), the Minister must, in recommending the making of an order under section 264, have regard to the costs of any conservation services or fisheries services incurred by the Crown in a previous financial year that—
 
 - (a) were either—
   - (i) not recovered or not recoverable, in whole or in part, by a fee, charge, or levy relating to such services that was previously imposed under this Act or the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); or
-  - (ii) over-recovered or over-recoverable, in whole or in part, by a fee, charge, or levy relating to such services that was previously imposed under this Act or the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); and
+  - (ii) over-recovered or over-recoverable, in whole or in part, by a fee, charge, or levy relating to such services that was previously imposed under this Act or the Fisheries Act 1983; and
 - (b) the Minister has not previously had regard to under this section.
 
 <details><summary>Amendment history</summary>
@@ -10429,7 +10425,7 @@ Without limiting anything in [section 264](#DLM399335), but subject to [section 
   - (i) a levy imposed under [section 264](#DLM399335); or
   - (ii) an additional amount payable under [section 18](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366860) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995; and
 - (b) the person does not pay the levy or additional amount in full within 2 months after the date on which payment of the levy is due, or within the time allowed under an arrangement with the chief executive, as the case may be; and
-- (c) payment of the outstanding levy or additional amount has not been waived under [section 267(2)](#DLM399350) or [section 18](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366860) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995, as the case may be.
+- (c) payment of the outstanding levy or additional amount has not been waived under [section 267(2)](#DLM399350) or section 18 of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995, as the case may be.
 
 (2) The chief executive may direct that a caveat be registered under subsection (1) regardless of whether on not the levy has been imposed on the person as a quota owner.
 
@@ -10454,7 +10450,7 @@ Without limiting anything in [section 264](#DLM399335), but subject to [section 
   - (i) a levy imposed under [section 264](#DLM399335); or
   - (ii) an additional amount payable under [section 18](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366860) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995; and
 - (b) the person does not pay the levy or additional amount in full within 2 months after the date on which payment of the levy is due, or within the time allowed under an arrangement with the chief executive, as the case may be; and
-- (c) payment of the outstanding levy or additional amount has not been waived under [section 267(2)](#DLM399350) or [section 18](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366860) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995, as the case may be.
+- (c) payment of the outstanding levy or additional amount has not been waived under [section 267(2)](#DLM399350) or section 18 of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995, as the case may be.
 
 (2) The chief executive may suspend a permit, licence, or registration under subsection (1) regardless of whether or not the levy has been imposed on the person as a holder of a permit, licence, or registration.
 
@@ -10945,7 +10941,7 @@ In this Part, unless the context otherwise requires, **specified functions, duti
   - (ii) ensure that those functions, duties, or powers are carried out; and
 - (d) the proposed approved service delivery organisation—
   - (i) has provided the chief executive with a monetary deposit or bond in accordance with [section 296D](#DLM399514); or
-  - (ii) has established and is maintaining an alternative arrangement in accordance with [section 296D](#DLM399514); and
+  - (ii) has established and is maintaining an alternative arrangement in accordance with section 296D; and
 - (e) standards and specifications have been issued in relation to the functions, duties, or powers.
 
 (4) An order under subsection (1) may—
@@ -10953,7 +10949,7 @@ In this Part, unless the context otherwise requires, **specified functions, duti
 - (a) specify the rights of the Crown in relation to information and data received, held, or generated in relation to the performance or exercise of the functions, duties, or powers; and
 - (b) provide that the information and data specified in the order is the property of the Crown.
 
-(5) An approved service delivery organisation or other person who knowingly falsifies information or data to which an order under subsection (4) relates commits an offence and is liable on conviction to the penalty set out in [2section 52(1)](#DLM398820).
+(5) An approved service delivery organisation or other person who knowingly falsifies information or data to which an order under subsection (4) relates commits an offence and is liable on conviction to the penalty set out in [section 252(1)](#DLM398820).
 
 <details><summary>Amendment history</summary>
 
@@ -10969,7 +10965,7 @@ In this Part, unless the context otherwise requires, **specified functions, duti
 (1) On and from the date specified for the purpose in the relevant order under [section 296B](#DLM399509),—
 
 - (a) an approved service delivery organisation has the specified functions, duties, and powers under the relevant provisions of this Act or the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) specified in the order, and may perform or exercise those functions, duties, or powers as if they had been conferred or imposed on the organisation directly by the relevant enactment; and
-- (b) references to the chief executive (however expressed) in the provisions of this Act or the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) specified in the order must be read as references to the approved service delivery organisation.
+- (b) references to the chief executive (however expressed) in the provisions of this Act or the Fisheries Act 1983 specified in the order must be read as references to the approved service delivery organisation.
 
 (2) An approved service delivery organisation is responsible to the Minister for ensuring that the specified functions, duties, or powers transferred to the organisation are performed or exercised in accordance with—
 
@@ -11050,7 +11046,7 @@ In this Part, unless the context otherwise requires, **specified functions, duti
   - (i) failed to comply with any applicable standards and specifications; or
   - (ii) failed to comply with an applicable direction under [section 296Q](#DLM399548); or
   - (iii) failed to maintain an alternative arrangement under [section 296D(1)(b)](#DLM399514); or
-  - (iv) failed to comply with a requirement under [section 296D(3)](#DLM399514) to increase the amount of a monetary deposit or bond; or
+  - (iv) failed to comply with a requirement under section 296D(3) to increase the amount of a monetary deposit or bond; or
 - (b) there is a serious problem with the organisation within the meaning of [section 296ZE(2)](#DLM399587).
 
 (4) The Minister must—
@@ -11106,7 +11102,7 @@ The purpose of [sections 296H to 296N](#DLM399525) is to ensure that the chief e
 
 (1) If an order made under [section 296B](#DLM399509) expires or is revoked by an order under [section 296E](#DLM399518) (whether or not that order has come into force), the Minister may transfer to the chief executive,—
 
-- (a) by notice in writing to an approved service delivery organisation or any other person, any property of that organisation or person (including intellectual property) that is necessary for the performance or exercise of the functions, duties, and powers for which the organisation is or was responsible under the order made under [section 296B](#DLM399509); and
+- (a) by notice in writing to an approved service delivery organisation or any other person, any property of that organisation or person (including intellectual property) that is necessary for the performance or exercise of the functions, duties, and powers for which the organisation is or was responsible under the order made under section 296B; and
 - (b) by notice in writing to any person other than an approved service delivery organisation, any rights and obligations of an approved service delivery organisation under any agreement or arrangement (including an employment contract) with that person that relate to the performance or exercise of those functions, duties, or powers.
 
 (2) The Minister must send a copy of a notice given under subsection (1)(b) to the approved service delivery organisation.
@@ -11490,7 +11486,7 @@ Every civil penalty under [section 296W](#DLM399562) must be paid into the Crown
 
 #### 296Z Fees
 
-(1) An approved service delivery organisation may set fees and charges in respect of functions, duties, and powers performed or exercised by the organisation under an order made under section [296B](#DLM399509).
+(1) An approved service delivery organisation may set fees and charges in respect of functions, duties, and powers performed or exercised by the organisation under an order made under [section 296B](#DLM399509).
 
 (2) Fees may be set at any level as specified by the organisation.
 
@@ -11852,7 +11848,7 @@ Without limiting the generality of [section 297](#DLM399599) of this Act, the Go
 
 - (a) implementing any sustainability measure or the variation of any sustainability measure set or varied under [section 11](#DLM395397) of this Act, and such regulations may be made for all or any of the purposes referred to in that section:
 - (b) if there is no applicable approved population management plan for the time being in force under [section 14F](../1953/31-wildlife-act-1953.md#DLM277280) of the Wildlife Act 1953 or [section 3E](../1978/80-marine-mammals-protection-act-1978.md#DLM25310) of the Marine Mammals Protection Act 1978, imposing such measures as may be necessary or expedient to avoid, remedy, or mitigate the effect of fishing-related mortality on any protected species, which measures may include setting a limit on fishing-related mortality:
-- (c) if there is an applicable approved population management plan for the time being in force under [section 14F](../1953/31-wildlife-act-1953.md#DLM277280) of the Wildlife Act 1953 or [section 3E](../1978/80-marine-mammals-protection-act-1978.md#DLM25310) of the Marine Mammals Protection Act 1978, imposing such measures as may be necessary or expedient—
+- (c) if there is an applicable approved population management plan for the time being in force under section 14F of the Wildlife Act 1953 or section 3E of the Marine Mammals Protection Act 1978, imposing such measures as may be necessary or expedient—
   - (i) to ensure that the maximum allowable fishing-related mortality level set by the relevant population management plan is not exceeded:
   - (ii) to further avoid, remedy, or mitigate any adverse effects of fishing on the relevant protected species:
 - (d) requiring, or authorising the Minister or the chief executive to require, any person or class of persons specified in [section 189](#DLM398377) of this Act to provide the Minister or the chief executive with such information relating to fishing-related mortality as the Minister or the chief executive may require for the purpose of this Act, including regulations requiring the information to be provided in a specified manner.
@@ -11871,11 +11867,11 @@ Without limiting the generality of [section 297](#DLM399599) of this Act, the Go
 - (c) requiring applicants for licences, and licensees, to designate authorised agents in New Zealand in respect of foreign fishing vessels:
 - (d) making such other provision as may be necessary or expedient to ensure that foreign fishing vessels are used for fishing within the exclusive economic zone only in accordance with the terms and conditions of their licences:
 - (e) prescribing the amount of the fees, charges, and royalties payable to the Crown under [Part 5](#DLM396589) of this Act or the method by which they are to be assessed, including different fees, royalties, or charges for different classes of foreign fishing vessels (whether by reference to size, catch, method of fishing, function, or otherwise), and their method of payment; and prescribing the circumstances in which any such fee, charge, or royalty, or any part of any fee, charge, or royalty may be refunded:
-- (f) prescribing particular types of highly migratory stock, and regulating, in a manner not inconsistent with [Part 5](#DLM396589) of this Act, fishing for that stock within the zone:
+- (f) prescribing particular types of highly migratory stock, and regulating, in a manner not inconsistent with Part 5 of this Act, fishing for that stock within the zone:
 - (g) creating offences for breaches of any such regulations; and imposing in respect of such offences—
   - (i) in the case of an owner or operator of a foreign fishing vessel, fines not exceeding $500,000:
   - (ii) in the case of a licensee or master of a foreign fishing vessel, fines not exceeding $250,000:
-- (h) prescribing the forms of notices and the procedures (including procedures and approval methods for the service of notices) to be followed for the purposes of [Part 5](#DLM396589) of this Act.
+- (h) prescribing the forms of notices and the procedures (including procedures and approval methods for the service of notices) to be followed for the purposes of Part 5 of this Act.
 
 (2) Regulations made under this section may make different provision for different parts of the exclusive economic zone and for different stocks.
 
@@ -11890,7 +11886,7 @@ Without limiting the generality of [section 297](#DLM399599) of this Act, the Go
 (1) The Governor-General may from time to time, by Order in Council,—
 
 - (a) amend [Schedule 1A](#DLM401101) by making amendments to the text of the Fish Stocks Agreement set out in that schedule that are required to bring the text up to date:
-- (b) revoke [Schedule 1A](#DLM401101), and substitute a new schedule setting out, in an up-to-date form, the text of the Fish Stocks Agreement.
+- (b) revoke Schedule 1A, and substitute a new schedule setting out, in an up-to-date form, the text of the Fish Stocks Agreement.
 
 (2) An order made under subsection (1) is a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
@@ -12234,49 +12230,7 @@ after consulting with such persons or organisations as the Minister considers ar
 
 #### 314 Repeals of provisions of Fisheries Act 1983
 
-(1) The following provisions of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) are hereby repealed:
-
-- (a) [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (the interpretation section):
-- (b) [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section 3 of the Fisheries Amendment Act 1986) (which provides that the Act binds the Crown):
-- (c) [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (which relates to the application of the Act to the exclusive economic zone):
-- (d) [section 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section 4 of the Fisheries Amendment Act 1986) (which relates to references to the weight of fish):
-- (e) [sections 13 to 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and section [102A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) (which relate to the Fisheries Authority and to controlled fisheries):
-- (f) [section 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section 9 of the Fisheries Amendment Act 1986) (which relates to the Quota Appeal Authority):
-- (g) [section 28CA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) (which relates to the total allowable commercial catch for rock lobster):
-- (h) [sections 28E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and [28N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section 10 of the Fisheries Amendment Act 1986), [section 28O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) except for subsections (4), (5), (6) and (7) (as inserted by section 10 of the Fisheries Amendment Act 1986 and [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990), and [section 28X](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section 68 of the Maori Fisheries Act 1989) (which sections relate to provisional maximum individual transferable quota):
-- (i) [sections 28EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28FA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28GA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28JA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28KA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28NA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and [28OA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by sections 51 to 59 of the Maori Fisheries Act 1989) and [section 28OC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) (which sections relate to provisional maximum transferable term quotas for rock lobster):
-- (j) [sections 28OF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28OG](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and [28OI to 28OO](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) and [section 28OH](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the Fisheries Amendment Act 1991) (which sections relate to compensation for reductions in quota over a specified transitional period):
-- (k) [section 28ZCA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992) (which is a special provision in relation to quota balances):
-- (l) [section 28ZGA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/137-fisheries-amendment-act-no-3-1992.md) of the Fisheries Amendment Act (No 3) 1992) (which limits the powers of the Quota Appeal Authority and of courts in certain cases):
-- (m) [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section 10 of the Fisheries Amendment Act 1986) and [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (which provisions relate to commercial fishing on the quota management system):
-- (n) [sections 28ZM](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28ZZE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and [28ZZF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992) (which sections relate to the scallop fishery):
-- (o) [Part 2B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as so inserted) (which relates to the quota management system for the southern scallop fishery):
-- (p) [Part 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section 74 of the Maori Fisheries Act 1989) (which relates to taiapure-local fisheries):
-- (q) [sections 55 to 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 13 of the Fisheries Amendment Act 1986), and [sections 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and [107A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 27(1) of the Fisheries Amendment Act 1986) (which sections relate to vessels used in fishing, and their registration):
-- (r) [sections 62 to 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 13 of the Fisheries Amendment Act 1986) (which relate to permits and special permits):
-- (s) [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 13 of the Fisheries Amendment Act 1986) and [sections 84 to 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (which sections relate to closed seasons, other restrictions, pollution, and research and development):
-- (t) [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) and [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 27(1) of the Fisheries Amendment Act 1986) (which sections relate to records and returns and the supplying of particulars):
-- (u) [sections 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [67A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 13 of the Fisheries Amendment Act 1986) and [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 27(1) of the Fisheries Amendment Act 1986) (which sections relate to the disposal and acquisition of fish by commercial fishermen, and the buying, selling, or possession of fish):
-- (v) [section 67B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 13 of the Fisheries Amendment Act 1986), [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 27(1) of the Fisheries Amendment Act 1986), and [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (comprising [sections 76 to 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)) (which provisions relate generally to fishery officers and examiners):
-- (w) [sections 67C to 67G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 13 of the Fisheries Amendment Act 1986) and [section 67H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) (which sections relate generally to scientific observers):
-- (x) *\[Repealed\]*
-- (y) [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [section 105A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) (which relate to the limitation of the Act in certain cases and to defences available under the Act):
-- (z) [section 88A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) (which relates to the giving of notices):
-- (za) [sections 89 to 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [section 92A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section 26 of the Fisheries Amendment Act 1986) (which sections relate to regulations and notices having the status of regulations):
-- (zb) [section 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 27(1) of the Fisheries Amendment Act 1986) and [section 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) (which sections are the general offence and general penalty provisions):
-- (zc) [section 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 27(1) of the Fisheries Amendment Act 1986) (which specifies an offence relating to explosives, etc):
-- (zd) [section 98A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) (which specifies an offence relating to the use of premises):
-- (ze) [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 27(1) of the Fisheries Amendment Act 1986) (which deals with the ownership and possession of fish taken from a vessel):
-- (zf) [sections 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [103A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) (which specify circumstances in which fish are deemed to have been acquired or possessed for purposes of sale):
-- (zg) [sections 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [107E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 27(1) of the Fisheries Amendment Act 1986), [section 104A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992), [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as so substituted), and [sections 105B to 106C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) (which sections deal with various technical matters relating to proceedings under the Act):
-- (zh) [section 107B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by [section 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) (which relates to forfeiture of property and quota):
-- (zi) [section 107C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as so substituted) and [section 107D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 27(1) of the Fisheries Amendment Act 1986) (which relate to the treatment of forfeited property or quota, and further forfeiture on subsequent offences):
-- (zj) [sections 107EA to 107EG](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994) and [sections 107I to 107L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of that Act) (which sections relate to levies and their recovery):
-- (zk) [section 107EH](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995) (which provides for the application of the [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673)) (but excluding any levy orders made in accordance with that section):
-- (zl) [sections 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as added by section 29 of the Fisheries Amendment Act 1986), and [Schedules 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (which deal with repeals, revocations, amendments, and savings):
-- (zm) [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) to the Fisheries Act 1983 (which relates to fisheries management plans):
-- (zn) [Schedule 1D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992) and [Schedule 1DA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995) (which Schedules relate to the southern scallop fishery and to quota management areas and the total allowable commercial catch for paua):
-- (zo) [Schedule 1E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994 and substituted by the Fisheries (Crown Contribution) Order 1995) (which specifies fisheries costs to be borne by the Crown).
+(1) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md).*
 
 (2) The following enactments are hereby consequentially repealed:
 
@@ -12285,14 +12239,14 @@ after consulting with such persons or organisations as the Minister considers ar
 - (c) the Territorial Sea and Exclusive Economic Zone Amendment Act 1985:
 - (d) so much of [Schedule 2](../1987/65-conservation-act-1987.md#DLM107215) to the Conservation Act 1987 as relates to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md):
 - (e) the Fisheries Amendment Act 1986:
-- (f) so much of Part A of Schedule 1 to the State-Owned Enterprises Amendment Act 1987 as relates to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md):
-- (g) so much of [Schedule 1](../1989/44-public-finance-act-1989.md#DLM163182) to the Public Finance Act 1989 as relates to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md):
+- (f) so much of Part A of Schedule 1 to the State-Owned Enterprises Amendment Act 1987 as relates to the Fisheries Act 1983:
+- (g) so much of [Schedule 1](../1989/44-public-finance-act-1989.md#DLM163182) to the Public Finance Act 1989 as relates to the Fisheries Act 1983:
 - (h) Part 2 of the Maori Fisheries Act 1989:
 - (i) Schedule 2 to the Maori Fisheries Act 1989:
 - (j) the [Fisheries Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md):
 - (k) [Part 7](../1990/31-conservation-law-reform-act-1990.md#DLM209422) of the Conservation Law Reform Act 1990:
 - (l) the [Fisheries Amendment Act (No 2) 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/85-fisheries-amendment-act-no-2-1990.md):
-- (m) so much of [Schedule 8](../1991/69-resource-management-act-1991.md#DLM242024) to the Resource Management Act 1991 as relates to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md):
+- (m) so much of [Schedule 8](../1991/69-resource-management-act-1991.md#DLM242024) to the Resource Management Act 1991 as relates to the Fisheries Act 1983:
 - (n) the [Fisheries Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md):
 - (o) the [Fisheries Amendment Act (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md):
 - (p) [sections 21 to 38](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281484) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992:
@@ -12361,30 +12315,7 @@ after consulting with such persons or organisations as the Minister considers ar
 
 #### 318 Amendments to Fisheries (Cost Recovery Levies) Order 1995
 
-(1) The Fisheries (Cost Recovery Levies) Order 1995 (SR 1995/280) is hereby amended—
-
-- (a) by omitting from clauses 3(1), 4, 5(1), 7, and 11 the words “an annual” wherever they occur, and substituting in each case the word “monthly”:
-- (b) by omitting from clauses 3(2) and 5(2) the word “annual” wherever it occurs, and substituting in each case the word “monthly”.
-
-(2) The Fisheries (Cost Recovery Levies) Order 1995 is hereby amended by revoking clause 9, and substituting the following clause:
-
-> #### 9 Compliance audit levy
->
-> There shall be payable to the Crown in respect of—
->
-> - (a) every guaranteed minimum individual transferable quota; and
-> - (b) every individual transferable quota; and
-> - (c) every guaranteed minimum transferable term quota; and
-> - (d) every transferable term quota—
->
-> an annual levy for each tonne or part of a tonne of quota at the appropriate rate according to the species or class of fish, aquatic life, or seaweed as specified in Part G of the Schedule to this order.
-
-(3) Clause 10 of the Fisheries (Cost Recovery Levies) Order 1995 is hereby amended by omitting the words “the annual levy”, and substituting the words “, on the last day of every month during which that person owns the fishing vessel, the monthly”.
-
-(4) The Fisheries (Cost Recovery Levies) Order 1995 is hereby amended—
-
-- (a) by revoking clause 11:
-- (b) by revoking the Schedule, and substituting the Schedule set out in [Schedule 10](#DLM402067) to this Act.
+(1)–(4) *Amendment(s) incorporated in the regulation(s).*
 
 (5) Nothing in this section shall affect the liability of any person to pay the levies imposed by the Fisheries (Cost Recovery Levies) Order 1995 before its revocation.
 
@@ -12396,31 +12327,7 @@ after consulting with such persons or organisations as the Minister considers ar
 
 #### 319 Amendments to Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986
 
-(1) [Clause 3](../../../secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM116145) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986 (SR 1986/267) is hereby amended by revoking subclause (2), and substituting the following subclauses:
-
-> (2) The quota management areas (other than paua quota management areas) referred to by name and reference number in the First Schedule to this notice are the fishery management areas having the same reference number and described in the First Schedule to the Fisheries Act 1996.
->
-> (2A) The quota management areas for paua referred to by name and reference number in the First Schedule to this notice are the quota management areas for paua having the same reference number and described in Part III of the First Schedule to the Fisheries Act 1996.
-
-(2) [Schedule 2](../../../secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM117058) to the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986 is hereby revoked.
-
-(3) The [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986](../../../secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM116139) is hereby amended by omitting each expression set out in the first column of the following table wherever it occurs, and substituting in each case the expression set out opposite that expression in the second column of that table:
-
-| **Expressions to be Omitted** | **Expressions to be Substituted** |
-| --- | --- |
-| Barracouta (*Thyrisites atun*) | Barracouta (*Thyrsites atun*) |
-| Elephant Fish (*Callorhynchus milii*) | Elephant Fish (*Callorhinchus milii*) |
-| Flatfish (*Rhombosolea plebeia*; *Pelotretis flavilatus*; *Peltorhamphus novaezeelandiae*; *Rhombosolea leporina*; *Colistium guntheri*; *Colistium nudipinnis*; *Rhombosolea retiara*; *Rhombosolea tapirina*) | Flatfishes (*Rhombosolea plebeia*; *Pelotretis flavilatus*; *Peltorhamphus novaezeelandiae*; *Rhombosolea leporina*; *Colistium guntheri*; *Colistium nudipinnis*; *Rhombosolea retiaria*; *Rhombosolea tapirina*) |
-| Gemfish (*Rexea solandri*) | Gemfish (*Rexea* spp) |
-| Gurnard (*Chelidonichthys kumu*) | Red Gurnard (*Chelidonichthys kumu*) |
-| Hapuku and Bass combined (*Polyprion oxygeneios*; *Polyprion moene*) | Hapuku (*Polyprion oxygeneios*) and Bass (*Polyprion americanus* \[= *Polyprion moeone*\]) |
-| Oreo Dories (*Allocyttussp*; *Pseudocyttus maculatus*; *Neocyttus rhomboidalus*) | Oreos (*Allocyttus* spp; *Pseudocyttus maculatus*; *Neocyttus rhomboidalis*) |
-| Red Cod (*Pseudophycis bacchus*) | Red Cod (*Pseudophycis bachus*) |
-| School Shark (*Galeorhinus australis*) | School Shark (*Galeorhinus galeus*) |
-| Snapper (*Chrysophrys auratus*) | Snapper (*Pagrus auratus* \[= *Chrysophrys auratus*\]) |
-| Stargazer (*Kathetostoma giganteum*) | Stargazer (*Kathetostoma* spp) |
-| Tarakihi (*Nemadactylus macropterus*) | Tarakihi (*Nemadactylus* sp commonly referred to as **King Taraki**; *Nemadactylus macropterus*) |
-| Trevally (*Caranx georgianus*) | Trevally (*Pseudocaranx dentex* \[= *Caranx georgianus*\]) |
+(1)–(3) *Amendment(s) incorporated in the [regulation(s)](../../../secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM116145).*
 
 (4) Nothing in this section shall be regarded as conferring any new rights in respect of any species or classes of fish, aquatic life, or seaweed.
 
@@ -12430,7 +12337,7 @@ after consulting with such persons or organisations as the Minister considers ar
 
 #### 320 Amendment to Fisheries (Jack Mackerel Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice (No 2) 1987
 
-(1) [Clause 2(2)](../../../secondary-legislation/pco-drafted/1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122066) of the Fisheries (Jack Mackerel Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice (No 2) 1987 (SR 1987/327) is hereby amended by omitting the words “notice published in the *Gazette* of 1986 at page 412”, and substituting the words “First Schedule to the Fisheries Act 1996.”
+(1) *Amendment(s) incorporated in the [regulation(s)](../../../secondary-legislation/pco-drafted/1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122066).*
 
 (2) The Fisheries (Jack Mackerel Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice (No 2) 1987 may hereafter be amended as if the amendments effected by this section had been effected by notice and not by this section.
 
@@ -12438,7 +12345,7 @@ after consulting with such persons or organisations as the Minister considers ar
 
 #### 321 Amendment to Fisheries (Squid Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987
 
-(1) [Clause 2(2)](../../../secondary-legislation/pco-drafted/1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md#DLM122033) of the Fisheries (Squid Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987 (SR 1987/305) is hereby amended by omitting the words “notice published in the *Gazette* of 1986 at page 412”, and substituting the words “First Schedule to the Fisheries Act 1996.”
+(1) *Amendment(s) incorporated in the [regulation(s)](../../../secondary-legislation/pco-drafted/1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md#DLM122033).*
 
 (2) The [Fisheries (Squid Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987](../../../secondary-legislation/pco-drafted/1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md#DLM122028) may hereafter be amended as if the amendments effected by this section had been effected by notice and not by this section.
 
@@ -12788,7 +12695,7 @@ then the details which formed the subject of the relevant notification under sub
 (1) For the purposes of this Part of this Act, notwithstanding the repeal of [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 by [section 314](#DLM399971) of this Act, the register established under [section 28P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of that Act shall continue to have effect in respect of—
 
 - (a) transfers of individual transferable quota that take effect on or after the 1st day of October in the year in which [Part 8](#DLM397619) of this Act comes into force and are notified to the chief executive before the date notified in the *Gazette* under [section 341(5)](#DLM400434) of this Act; and
-- (b) every lease of individual transferable quota that begins or ends on or after that 1st day of October in the year in which [Part 8](#DLM397619) of this Act comes into force and is notified to the chief executive before the date notified in the *Gazette* under [section 341(5)](#DLM400434) of this Act.
+- (b) every lease of individual transferable quota that begins or ends on or after that 1st day of October in the year in which Part 8 of this Act comes into force and is notified to the chief executive before the date notified in the *Gazette* under section 341(5) of this Act.
 
 (2) The register established under [section 28P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 shall hereafter be known as the Transitional Register of Leases and Forward Transfers of Quota (or the Transitional Register).
 
@@ -12803,7 +12710,7 @@ then the details which formed the subject of the relevant notification under sub
 (7) In the case of any transfer or lease registered on the Transitional Register,—
 
 - (a) if the total allowable commercial catch for the stock concerned is reduced under [section 20](#DLM395549) of this Act, the amount of quota to which the transfer or lease relates shall be reduced in the same proportion as the reduction in the total allowable commercial catch for the stock bears to the total allowable catch for the stock immediately before the reduction; but
-- (b) no transferee or lessee of the individual transferable quota for the stock that is subject to the transfer or lease is entitled to any additional individual transferable quota or annual catch entitlements under this Act merely because the total allowable commercial catch for that stock has been increased under [section 20](#DLM395549) of this Act.
+- (b) no transferee or lessee of the individual transferable quota for the stock that is subject to the transfer or lease is entitled to any additional individual transferable quota or annual catch entitlements under this Act merely because the total allowable commercial catch for that stock has been increased under section 20 of this Act.
 
 (7A) A transfer or lease registered on the Transitional Register is cancelled if—
 
@@ -13034,7 +12941,7 @@ Notwithstanding the repeal of any provision of the [Fisheries Act 1983](https://
 - (a) immediately before the repeal of [section 28S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 by [section 314](#DLM399971) of this Act owned or held quota in excess of any minimum holding specified in section 28S(1)(a) or section 28S(1)(b) of the Fisheries Act 1983; and
 - (b) at the beginning of the fishing year in which this section comes into force is allocated, or has transferred to them under [section 347](#DLM400456) or [section 347A](#DLM400462), less annual catch entitlement for a stock listed in [Schedule 8](#DLM401795) of this Act than is specified in [section 74(1)](#DLM396517) of this Act,—
 
-is subject to [section 74](#DLM396517) of this Act as if the amount of quota owned or held by that person immediately prior to the repeal of [section 28S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 had been allocated to that person under this Act.
+is subject to section 74 of this Act as if the amount of quota owned or held by that person immediately prior to the repeal of section 28S of the Fisheries Act 1983 had been allocated to that person under this Act.
 
 (3) Where a lease was the basis for a person's allocation of annual catch entitlement for any stock referred to in subsection (2)(b), whether in whole or in part, subsection (2) ceases to apply in respect of that person and that stock when the lease expires or otherwise ends.
 
@@ -13114,7 +13021,7 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 
 #### 363 Allocation of quota
 
-(1) Subject to this Act, [sections 30](#DLM395598), [31](#DLM395901), [32](#DLM395907), [33](#DLM395921), [34](#DLM395924), [35](#DLM395930), [36](#DLM395945), [37](#DLM395948), [39](#DLM395957), [40](#DLM395962), [41](#DLM395964), [44](#DLM395969), [45](#DLM395977), [46](#DLM395982), [47](#DLM395984), [48](#DLM395989), [49](#DLM395993), [50A to 50G](#DLM396005), [51](#DLM396027), [52](#DLM396034), [53](#DLM396055), [54](#DLM396060), and [55](#DLM396061) and sections [283 to 296](#DLM399380) of this Act shall apply to the allocation of quota declared by notice in the *Gazette* under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 to be subject to the quota management system under [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of that Act on and from a date specified in the notice, being a date on or after the 1st day of October 1996.
+(1) Subject to this Act, [sections 30](#DLM395598), [31](#DLM395901), [32](#DLM395907), [33](#DLM395921), [34](#DLM395924), [35](#DLM395930), [36](#DLM395945), [37](#DLM395948), [39](#DLM395957), [40](#DLM395962), [41](#DLM395964), [44](#DLM395969), [45](#DLM395977), [46](#DLM395982), [47](#DLM395984), [48](#DLM395989), [49](#DLM395993), [50A to 50G](#DLM396005), [51](#DLM396027), [52](#DLM396034), [53](#DLM396055), [54](#DLM396060), and [55](#DLM396061) and [sections 283 to 296](#DLM399380) of this Act shall apply to the allocation of quota declared by notice in the *Gazette* under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 to be subject to the quota management system under [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of that Act on and from a date specified in the notice, being a date on or after the 1st day of October 1996.
 
 (2) For the purposes of this section,—
 
@@ -13125,18 +13032,18 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 - (e) the references in [sections 35(6)](#DLM395930) and [39(2)](#DLM395957) of this Act to the quota weight equivalent of 80,000,000 shares shall be read as references to 80 percent of the total allowable commercial catch:
 - (f) the reference in [section 44(1)](#DLM395969) of this Act to 20,000,000 shares of individual transferable quota shall be read as a reference to an amount of individual transferable quota equivalent to 20 percent of the total allowable commercial catch:
 - (fa) the reference in [section 44(3)(a)](#DLM395969) to 80 000 000 quota shares must be read as a reference to an amount of quota equivalent to 80% of the total allowable commercial catch:
-- (g) the reference in [section 46](#DLM395982) of this Act to levies payable under [Part 14](#DLM399327) or to deemed value amounts shall be read as references to levies payable under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and to deemed values demanded under [section 28ZD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, respectively, until the commencement of [Part 14](#DLM399327) or [Part 4](#DLM395527) of this Act, as the case may be:
+- (g) the reference in [section 46](#DLM395982) of this Act to levies payable under [Part 14](#DLM399327) or to deemed value amounts shall be read as references to levies payable under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and to deemed values demanded under [section 28ZD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, respectively, until the commencement of Part 14 or [Part 4](#DLM395527) of this Act, as the case may be:
 - (h) [section 47(1)(a)](#DLM395984) of this Act shall be read as if the words “The number of shares the quota weight equivalent of” were omitted, and there were substituted the words “An amount of individual transferable quota”:
-- (i) [section 47(1)(b)](#DLM395984) of this Act shall be read as if the words “The number of shares that bears the same proportion to the 80,000,000 shares of quota” were omitted, and there were substituted the words “An amount of individual transferable quota that bears the same proportion to the 80 percent of the total allowable commercial catch”.
+- (i) section 47(1)(b) of this Act shall be read as if the words “The number of shares that bears the same proportion to the 80,000,000 shares of quota” were omitted, and there were substituted the words “An amount of individual transferable quota that bears the same proportion to the 80 percent of the total allowable commercial catch”.
 - (j) [section 50B(2)(b)(i)](#DLM396008) must be read as if the words “the number of shares the quota weight equivalent of” were omitted, and there were substituted the words “an amount of quota”:
-- (k) the reference in [section 50B(2)(b)(ii)](#DLM396008) to 100 000 000 quota shares must be read as a reference to an amount of quota equivalent to 100% of the total allowable commercial catch:
+- (k) the reference in section 50B(2)(b)(ii) to 100 000 000 quota shares must be read as a reference to an amount of quota equivalent to 100% of the total allowable commercial catch:
 - (l) the reference in [section 50D(2)(a)](#DLM396014) to a rate per quota share must be read as a reference to a rate per tonne:
-- (m) the reference in [section 50D(2)(b)](#DLM396014) to 20 000 000 quota shares must be read as a reference to an amount of quota equivalent to 20% of the total allowable commercial catch:
+- (m) the reference in section 50D(2)(b) to 20 000 000 quota shares must be read as a reference to an amount of quota equivalent to 20% of the total allowable commercial catch:
 - (n) the references in [sections 50E](#DLM396017) and [50F(1)](#DLM396020) to 80 000 000 quota shares must be read as references to an amount of quota equivalent to 80% of the total allowable commercial catch:
-- (o) the reference in [section 50F(2)](#DLM396020) to 80 000 000 must be read as a reference to the number of tonnes that is 80% of the total allowable commercial catch:
+- (o) the reference in section 50F(2) to 80 000 000 must be read as a reference to the number of tonnes that is 80% of the total allowable commercial catch:
 - (p) the reference in [section 50G](#DLM396023) to the rate per quota share must be read as a reference to the rate per tonne:
 - (q) [section 53(3)(a)](#DLM396055) must be read as if the words “the number of shares the quota weight equivalent of” were omitted, and there were substituted the words “an amount of quota”:
-- (r) the reference in [section 53(3)(b)](#DLM396055) to 80 000 000 must be read as a reference to the number of tonnes that is 80% of the current total allowable commercial catch:
+- (r) the reference in section 53(3)(b) to 80 000 000 must be read as a reference to the number of tonnes that is 80% of the current total allowable commercial catch:
 - (s) the reference in paragraph (a) of the definition of encumbered in [section 2(1)](#DLM394199)—
   - (i) to forfeiture under this Act must be read as if it were a reference to forfeiture under [section 107B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983:
   - (ii) to the period of 35 working days referred to in [section 62(3)](#DLM396352) or [section 256(3)](#DLM398890) of this Act must be read as a reference to the 30-day period referred to in [section 107C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983.
@@ -13146,7 +13053,7 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 (4) Despite [section 53(1)](#DLM396055), in relation to every person to whom this section applies and is entitled to receive a transfer of individual transferable quota under [section 52](#DLM396034), the chief executive must—
 
 - (a) calculate the percentage of the total allowable commercial catch the person would have received under [section 47](#DLM395984) if he or she (and all other persons whose provisional catch history has since been altered) had owned the revised amount of provisional catch history on the date on which quota was allocated for that stock under section 47; and
-- (b) allocate the quota weight equivalent of the percentage calculated under paragraph (a) based on the total allowable commercial catch notified for that stock at the close of the last day of the fishing year in which [section 52](#DLM396034) applies.
+- (b) allocate the quota weight equivalent of the percentage calculated under paragraph (a) based on the total allowable commercial catch notified for that stock at the close of the last day of the fishing year in which section 52 applies.
 
 <details><summary>Amendment history</summary>
 
@@ -13364,11 +13271,7 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 
 (1) On 1 November 1999, southern blue whiting in Fishery Management Area 6 becomes subject to the quota management system under [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983.
 
-(2) The [Fisheries (Declaration of New Stock Subject to Quota Management System) Notice 1997](../../../secondary-legislation/pco-drafted/1997/279-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM239998) (SR 1997/279) is consequentially amended—
-
-- (a) by revoking [clause 2(c)](../../../secondary-legislation/pco-drafted/1997/279-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM240903):
-- (b) by inserting in [clause 3(2)](../../../secondary-legislation/pco-drafted/1997/279-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM240908), after the words “Southern blue whiting”, the words “in any of quota management areas 1, 2, 3, 4, 5, 7, 8, 9, and 10”:
-- (c) by revoking so much of the [Schedule](../../../secondary-legislation/pco-drafted/1997/279-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM240916) as relates to southern blue whiting in quota management areas 6B, 6I, and 6P.
+(2) *Amendment(s) incorporated in the [regulation(s)](../../../secondary-legislation/pco-drafted/1997/279-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM239998).*
 
 <details><summary>Amendment history</summary>
 
@@ -13660,7 +13563,7 @@ If a commercial fisher has quota allocated to the fisher under [section 369C](#D
 (5) For the purposes of this section,—
 
 - (a) **eligible catch** has the meaning given it by [section 34(2)](#DLM395924), as if—
-  - (i) the provisional catch history for scampi allocated under [section 369O](#DLM400782) were calculated in a manner consistent with [section 34(1)(c)](#DLM395924); and
+  - (i) the provisional catch history for scampi allocated under [section 369O](#DLM400782) were calculated in a manner consistent with section 34(1)(c); and
   - (ii) the applicable qualifying years were the period commencing with 1 October 1990 and ending with 30 September 1992; and
 - (b) **eligible return** has the meaning given it by [section 32(2)](#DLM395907).
 
@@ -13756,10 +13659,6 @@ made or done before the commencement of the section is deemed to be of no effect
 
 </details>
 
-<a id="DLM401104"></a>
-
-## Preamble
-
 The States Parties to this Agreement,
 
 Recalling the relevant provisions of the United Nations Convention on the Law of the Sea of 10 December 1982,
@@ -13788,7 +13687,7 @@ Have agreed as follows:
 
 ### Part I GENERAL PROVISIONS
 
-<a id="DLM401119"></a>
+<a id="DLM2730402"></a>
 
 #### Article 1 Use of terms and scope
 
@@ -13807,13 +13706,13 @@ Have agreed as follows:
 
 - (3.) This Agreement applies mutatis mutandis to other fishing entities whose vessels fish on the high seas.
 
-<a id="DLM401120"></a>
+<a id="DLM2730403"></a>
 
 #### Article 2 Objective
 
 The objective of this Agreement is to ensure the long-term conservation and sustainable use of straddling fish stocks and highly migratory fish stocks through effective implementation of the relevant provisions of the Convention.
 
-<a id="DLM401121"></a>
+<a id="DLM2730404"></a>
 
 #### Article 3 Application
 
@@ -13821,7 +13720,7 @@ The objective of this Agreement is to ensure the long-term conservation and sust
 - (2.) In the exercise of its sovereign rights for the purpose of exploring and exploiting, conserving and managing straddling fish stocks and highly migratory fish stocks within areas under national jurisdiction, the coastal State shall apply mutatis mutandis the general principles enumerated in article 5.
 - (3.) States shall give due consideration to the respective capacities of developing States to apply articles 5, 6 and 7 within areas under national jurisdiction and their need for assistance as provided for in this Agreement. To this end, Part VII applies mutatis mutandis in respect of areas under national jurisdiction.
 
-<a id="DLM401122"></a>
+<a id="DLM2730405"></a>
 
 #### Article 4 Relationship between this Agreement and the Convention
 
@@ -13831,7 +13730,7 @@ Nothing in this Agreement shall prejudice the rights, jurisdiction and duties of
 
 ### Part II CONSERVATION AND MANAGEMENT OF STRADDLING FISH STOCKS AND HIGHLY MIGRATORY FISH STOCKS
 
-<a id="DLM401124"></a>
+<a id="DLM2730406"></a>
 
 #### Article 5 General principles
 
@@ -13850,7 +13749,7 @@ In order to conserve and manage straddling fish stocks and highly migratory fish
 - (k) promote and conduct scientific research and develop appropriate technologies in support of fishery conservation and management; and
 - (l) implement and enforce conservation and management measures through effective monitoring, control and surveillance.
 
-<a id="DLM401125"></a>
+<a id="DLM2730407"></a>
 
 #### Article 6 Application of the precautionary approach
 
@@ -13866,7 +13765,7 @@ In order to conserve and manage straddling fish stocks and highly migratory fish
 - (6.) For new or exploratory fisheries, States shall adopt as soon as possible cautious conservation and management measures, including, inter alia, catch limits and effort limits. Such measures shall remain in force until there are sufficient data to allow assessment of the impact of the fisheries on the long-term sustainability of the stocks, whereupon conservation and management measures based on that assessment shall be implemented. The latter measures shall, if appropriate, allow for the gradual development of the fisheries.
 - (7.) If a natural phenomenon has a significant adverse impact on the status of straddling fish stocks or highly migratory fish stocks, States shall adopt conservation and management measures on an emergency basis to ensure that fishing activity does not exacerbate such adverse impact. States shall also adopt such measures on an emergency basis where fishing activity presents a serious threat to the sustainability of such stocks. Measures taken on an emergency basis shall be temporary and shall be based on the best scientific evidence available.
 
-<a id="DLM401126"></a>
+<a id="DLM2730408"></a>
 
 #### Article 7 Compatibility of conservation and management measures
 
@@ -13891,7 +13790,7 @@ In order to conserve and manage straddling fish stocks and highly migratory fish
 
 ### Part III MECHANISMS FOR INTERNATIONAL COOPERATION CONCERNING STRADDLING FISH STOCKS AND HIGHLY MIGRATORY FISH STOCKS
 
-<a id="DLM401128"></a>
+<a id="DLM2730409"></a>
 
 #### Article 8 Cooperation for conservation and management
 
@@ -13902,7 +13801,7 @@ In order to conserve and manage straddling fish stocks and highly migratory fish
 - (5.) Where there is no subregional or regional fisheries management organization or arrangement to establish conservation and management measures for a particular straddling fish stock or highly migratory fish stock, relevant coastal States and States fishing on the high seas for such stock in the subregion or region shall cooperate to establish such an organization or enter into other appropriate arrangements to ensure conservation and management for such stock and shall participate in the work of the organization or arrangement.
 - (6.) Any State intending to propose that action be taken by an intergovernmental organization having competence with respect to living resources should, where such action would have a significant effect on conservation and management measures already established by a competent subregional or regional fisheries management organization or arrangement, consult through that organization or arrangement with its members or participants. To the extent practicable, such consultation should take place prior to the submission of the proposal to the intergovernmental organization.
 
-<a id="DLM401129"></a>
+<a id="DLM2730410"></a>
 
 #### Article 9 Subregional and regional fisheries management organizations and arrangements
 
@@ -13913,7 +13812,7 @@ In order to conserve and manage straddling fish stocks and highly migratory fish
   - (d) the mechanisms by which the organization or arrangement will obtain scientific advice and review the status of the stocks, including, where appropriate, the establishment of a scientific advisory body.
 - (2.) States cooperating in the formation of a subregional or regional fisheries management organization or arrangement shall inform other States which they are aware have a real interest in the work of the proposed organization or arrangement of such cooperation.
 
-<a id="DLM401130"></a>
+<a id="DLM2730411"></a>
 
 #### Article 10 Functions of subregional and regional fisheries management organizations and arrangements
 
@@ -13933,7 +13832,7 @@ In fulfilling their obligation to cooperate through subregional or regional fish
 - (l) ensure the full cooperation of their relevant national agencies and industries in implementing the recommendations and decisions of the organization or arrangement; and
 - (m) give due publicity to the conservation and management measures established by the organization or arrangement.
 
-<a id="DLM401131"></a>
+<a id="DLM2730412"></a>
 
 #### Article 11 New members or participants
 
@@ -13946,20 +13845,20 @@ In determining the nature and extent of participatory rights for new members of 
 - (e) the needs of coastal States whose economies are overwhelmingly dependent on the exploitation of living marine resources; and
 - (f) the interests of developing States from the subregion or region in whose areas of national jurisdiction the stocks also occur.
 
-<a id="DLM401132"></a>
+<a id="DLM2730413"></a>
 
 #### Article 12 Transparency in activities of subregional and regional fisheries management organizations and arrangements
 
 - (1.) States shall provide for transparency in the decision-making process and other activities of subregional and regional fisheries management organizations and arrangements.
 - (2.) Representatives from other intergovernmental organizations and representatives from non-governmental organizations concerned with straddling fish stocks and highly migratory fish stocks shall be afforded the opportunity to take part in meetings of subregional and regional fisheries management organizations and arrangements as observers or otherwise, as appropriate, in accordance with the procedures of the organization or arrangement concerned. Such procedures shall not be unduly restrictive in this respect. Such intergovernmental organizations and non-governmental organizations shall have timely access to the records and reports of such organizations and arrangements, subject to the procedural rules on access to them.
 
-<a id="DLM401133"></a>
+<a id="DLM2730414"></a>
 
 #### Article 13 Strengthening of existing organizations and arrangements
 
 States shall cooperate to strengthen existing subregional and regional fisheries management organizations and arrangements in order to improve their effectiveness in establishing and implementing conservation and management measures for straddling fish stocks and highly migratory fish stocks.
 
-<a id="DLM401134"></a>
+<a id="DLM2730415"></a>
 
 #### Article 14 Collection and provision of information and cooperation in scientific research
 
@@ -13972,13 +13871,13 @@ States shall cooperate to strengthen existing subregional and regional fisheries
   - (b) to develop and share analytical techniques and stock assessment methodologies to improve measures for the conservation and management of straddling fish stocks and highly migratory fish stocks.
 - (3.) Consistent with Part XIII of the Convention, States shall cooperate, either directly or through competent international organizations, to strengthen scientific research capacity in the field of fisheries and promote scientific research related to the conservation and management of straddling fish stocks and highly migratory fish stocks for the benefit of all. To this end, a State or the competent international organization conducting such research beyond areas under national jurisdiction shall actively promote the publication and dissemination to any interested States of the results of that research and information relating to its objectives and methods and, to the extent practicable, shall facilitate the participation of scientists from those States in such research.
 
-<a id="DLM401135"></a>
+<a id="DLM2730416"></a>
 
 #### Article 15 Enclosed and semi-enclosed seas
 
 In implementing this Agreement in an enclosed or semi-enclosed sea, States shall take into account the natural characteristics of that sea and shall also act in a manner consistent with Part IX of the Convention and other relevant provisions thereof.
 
-<a id="DLM401136"></a>
+<a id="DLM2730417"></a>
 
 #### Article 16 Areas of high seas surrounded entirely by an area under the national jurisdiction of a single State
 
@@ -13989,7 +13888,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
 ### Part IV NON-MEMBERS AND NON-PARTICIPANTS
 
-<a id="DLM401138"></a>
+<a id="DLM2730418"></a>
 
 #### Article 17 Non-members of organizations and non-participants in arrangements
 
@@ -14002,7 +13901,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
 ### Part V DUTIES OF THE FLAG STATE
 
-<a id="DLM401140"></a>
+<a id="DLM2730419"></a>
 
 #### Article 18 Duties of the flag State
 
@@ -14031,7 +13930,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
 ### Part VI COMPLIANCE AND ENFORCEMENT
 
-<a id="DLM401142"></a>
+<a id="DLM2730420"></a>
 
 #### Article 19 Compliance and enforcement by the flag State
 
@@ -14043,7 +13942,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
   - (e) ensure that, where it has been established, in accordance with its laws, a vessel has been involved in the commission of a serious violation of such measures, the vessel does not engage in fishing operations on the high seas until such time as all outstanding sanctions imposed by the flag State in respect of the violation have been complied with.
 - (2.) All investigations and judicial proceedings shall be carried out expeditiously. Sanctions applicable in respect of violations shall be adequate in severity to be effective in securing compliance and to discourage violations wherever they occur and shalt deprive offenders of the benefits accruing from their illegal activities. Measures applicable in respect of masters and other officers of fishing vessels shall include provisions which may permit, inter alia, refusal, withdrawal or suspension of authorizations to serve as masters or officers on such vessels.
 
-<a id="DLM401143"></a>
+<a id="DLM2730421"></a>
 
 #### Article 20 International cooperation in enforcement
 
@@ -14055,7 +13954,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 - (6.) Where there are reasonable grounds for believing that a vessel on the high seas has been engaged in unauthorized fishing within an area under the jurisdiction of a coastal State, the flag State of that vessel, at the request of the coastal State concerned, shall immediately and fully investigate the matter. The flag State shall cooperate with the coastal State in taking appropriate enforcement action in such cases and may authorize the relevant authorities of the coastal State to board and inspect the vessel on the high seas. This paragraph is without prejudice to article 111 of the Convention.
 - (7.) States Parties which are members of a subregional or regional fisheries management organization or participants in a subregional or regional fisheries management arrangement may take action in accordance with international law, including through recourse to subregional or regional procedures established for this purpose, to deter vessels which have engaged in activities which undermine the effectiveness of or otherwise violate the conservation and management measures established by that organization or arrangement from fishing on the high seas in the subregion or region until such time as appropriate action is taken by the flag State.
 
-<a id="DLM401144"></a>
+<a id="DLM2730422"></a>
 
 #### Article 21 Subregional and regional cooperation in enforcement
 
@@ -14089,7 +13988,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 - (17.) Where there are reasonable grounds for suspecting that a fishing vessel on the high seas is without nationality, a State may board and inspect the vessel. Where evidence so warrants, the State may take such action as may be appropriate in accordance with international law.
 - (18.) States shall be liable for damage or loss attributable to them arising from action taken pursuant to this article when such action is unlawful or exceeds that reasonably required in the light of available information to implement the provisions of this article.
 
-<a id="DLM401145"></a>
+<a id="DLM2730423"></a>
 
 #### Article 22 Basic procedures for boarding and inspection pursuant to article 21
 
@@ -14110,7 +14009,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
   - (f) facilitate safe disembarkation by the inspectors.
 - (4.) In the event that the master of a vessel refuses to accept boarding and inspection in accordance with this article and article 21, the flag State shall, except in circumstances where, in accordance with generally accepted international regulations, procedures and practices relating to safety at sea, it is necessary to delay the boarding and inspection, direct the master of the vessel to submit immediately to boarding and inspection and, if the master does not comply with such direction, shall suspend the vessel's authorization to fish and order the vessel to return immediately to port. The flag State shall advise the inspecting State of the action it has taken when the circumstances referred to in this paragraph arise.
 
-<a id="DLM401146"></a>
+<a id="DLM2730424"></a>
 
 #### Article 23 Measures taken by a port State
 
@@ -14123,7 +14022,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
 ### Part VII REQUIREMENTS OF DEVELOPING STATES
 
-<a id="DLM401148"></a>
+<a id="DLM2730425"></a>
 
 #### Article 24 Recognition of the special requirements of developing States
 
@@ -14133,7 +14032,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
   - (b) the need to avoid adverse impacts on, and ensure access to fisheries by, subsistence, small-scale and artisanal fishers and women fishworkers, as well as indigenous people in developing States, particularly small island developing States; and
   - (c) the need to ensure that such measures do not result in transferring, directly or indirectly, a disproportionate burden of conservation action onto developing States.
 
-<a id="DLM401149"></a>
+<a id="DLM2730426"></a>
 
 #### Article 25 Forms of cooperation with developing States
 
@@ -14147,7 +14046,7 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
   - (b) stock assessment and scientific research; and
   - (c) monitoring, control, surveillance, compliance and enforcement, including training and capacity-building at the local level, development and funding of national and regional observer programmes and access to technology and equipment.
 
-<a id="DLM401150"></a>
+<a id="DLM2730427"></a>
 
 #### Article 26 Special assistance in the implementation of this Agreement
 
@@ -14158,25 +14057,25 @@ In implementing this Agreement in an enclosed or semi-enclosed sea, States shall
 
 ### Part VIII PEACEFUL SETTLEMENT OF DISPUTES
 
-<a id="DLM401152"></a>
+<a id="DLM2730428"></a>
 
 #### Article 27 Obligation to settle disputes by peaceful means
 
 States have the obligation to settle their disputes by negotiation, inquiry, mediation, conciliation, arbitration, judicial settlement, resort to regional agencies or arrangements, or other peaceful means of their own choice.
 
-<a id="DLM401153"></a>
+<a id="DLM2730429"></a>
 
 #### Article 28 Prevention of disputes
 
 States shall cooperate in order to prevent disputes. To this end, States shall agree on efficient and expeditious decision-making procedures within subregional and regional fisheries management organizations and arrangements and shall strengthen existing decision-making procedures as necessary.
 
-<a id="DLM401154"></a>
+<a id="DLM2730430"></a>
 
 #### Article 29 Disputes of a technical nature
 
 Where a dispute concerns a matter of a technical nature, the States concerned may refer the dispute to an ad hoc expert panel established by them. The panel shall confer with the States concerned and shall endeavour to resolve the dispute expeditiously without recourse to binding procedures for the settlement of disputes.
 
-<a id="DLM401155"></a>
+<a id="DLM2730431"></a>
 
 #### Article 30 Procedures for the settlement of disputes
 
@@ -14186,7 +14085,7 @@ Where a dispute concerns a matter of a technical nature, the States concerned ma
 - (4.) A State Party to this Agreement which is not a Party to the Convention, when signing, ratifying or acceding to this Agreement, or at any time thereafter, shall be free to choose, by means of a written declaration, one or more of the means set out in article 287, paragraph 1, of the Convention for the settlement of disputes under this Part. Article 287 shall apply to such a declaration, as well as to any dispute to which such State is a party which is not covered by a declaration in force. For the purposes of conciliation and arbitration in accordance with Annexes V, VII and VIII to the Convention, such State shall be entitled to nominate conciliators, arbitrators and experts to be included in the lists referred to in Annex V, article 2, Annex VII, article 2, and Annex VIII, article 2, for the settlement of disputes under this Part.
 - (5.) Any court or tribunal to which a dispute has been submitted under this Part shall apply the relevant provisions of the Convention, of this Agreement and of any relevant subregional, regional or global fisheries agreement, as well as generally accepted standards for the conservation and management of living marine resources and other rules of international law not incompatible with the Convention, with a view to ensuring the conservation of the straddling fish stocks and highly migratory fish stocks concerned.
 
-<a id="DLM401156"></a>
+<a id="DLM2730432"></a>
 
 #### Article 31 Provisional measures
 
@@ -14194,7 +14093,7 @@ Where a dispute concerns a matter of a technical nature, the States concerned ma
 - (2.) Without prejudice to article 290 of the Convention, the court or tribunal to which the dispute has been submitted under this Part may prescribe any provisional measures which it considers appropriate under the circumstances to preserve the respective rights of the parties to the dispute or to prevent damage to the stocks in question, as well as in the circumstances referred to in article 7, paragraph 5, and article 16, paragraph 2.
 - (3.) A State Party to this Agreement which is not a Party to the Convention may declare that, notwithstanding article 290, paragraph 5, of the Convention, the International Tribunal for the Law of the Sea shall not be entitled to prescribe, modify or revoke provisional measures without the agreement of such State.
 
-<a id="DLM401157"></a>
+<a id="DLM2730433"></a>
 
 #### Article 32 Limitations on applicability of procedures for the settlement of disputes
 
@@ -14204,7 +14103,7 @@ Article 297, paragraph 3, of the Convention applies also to this Agreement.
 
 ### Part IX NON-PARTIES TO THIS AGREEMENT
 
-<a id="DLM401159"></a>
+<a id="DLM2730434"></a>
 
 #### Article 33 Non-parties to this Agreement
 
@@ -14215,7 +14114,7 @@ Article 297, paragraph 3, of the Convention applies also to this Agreement.
 
 ### Part X GOOD FAITH AND ABUSE OF RIGHTS
 
-<a id="DLM401161"></a>
+<a id="DLM2730435"></a>
 
 #### Article 34 Good faith and abuse of rights
 
@@ -14225,7 +14124,7 @@ States Parties shall fulfil in good faith the obligations assumed under this Agr
 
 ### Part XI RESPONSIBILITY AND LIABILITY
 
-<a id="DLM401163"></a>
+<a id="DLM2730436"></a>
 
 #### Article 35 Responsibility and liability
 
@@ -14235,7 +14134,7 @@ States Parties are liable in accordance with international law for damage or los
 
 ### Part XII REVIEW CONFERENCE
 
-<a id="DLM401165"></a>
+<a id="DLM2730437"></a>
 
 #### Article 36 Review conference
 
@@ -14246,51 +14145,51 @@ States Parties are liable in accordance with international law for damage or los
 
 ### Part XIII FINAL PROVISIONS
 
-<a id="DLM401167"></a>
+<a id="DLM2730438"></a>
 
 #### Article 37 Signature
 
 This Agreement shall be open for signature by all States and the other entities referred to in article 1, paragraph 2(b), and shall remain open for signature at United Nations Headquarters for twelve months from the fourth of December 1995.
 
-<a id="DLM401168"></a>
+<a id="DLM2730439"></a>
 
 #### Article 38 Ratification
 
 This Agreement is subject to ratification by States and the other entities referred to in article 1, paragraph 2(b). The instruments of ratification shall be deposited with the Secretary-General of the United Nations.
 
-<a id="DLM401169"></a>
+<a id="DLM2730440"></a>
 
 #### Article 39 Accession
 
 This Agreement shall remain open for accession by States and the other entities referred to in article 1, paragraph 2(b). The instruments of accession shall be deposited with the Secretary-General of the United Nations.
 
-<a id="DLM401170"></a>
+<a id="DLM2730441"></a>
 
 #### Article 40 Entry into force
 
 - (1.) This Agreement shall enter into force 30 days after the date of deposit of the thirtieth instrument of ratification or accession.
 - (2.) For each State or entity which ratifies the Agreement or accedes thereto after the deposit of the thirtieth instrument of ratification or accession, this Agreement shall enter into force on the thirtieth day following the deposit of its instrument of ratification or accession.
 
-<a id="DLM401171"></a>
+<a id="DLM2730442"></a>
 
 #### Article 41 Provisional application
 
 - (1.) This Agreement shall be applied provisionally by a State or entity which consents to its provisional application by so notifying the depositary in writing. Such provisional application shall become effective from the date of receipt of the notification.
 - (2.) Provisional application by a State or entity shall terminate upon the entry into force of this Agreement for that State or entity or upon notification by that State or entity to the depositary in writing of its intention to terminate provisional application.
 
-<a id="DLM401172"></a>
+<a id="DLM2730443"></a>
 
 #### Article 42 Reservations and exceptions
 
 No reservations or exceptions may be made to this Agreement.
 
-<a id="DLM401173"></a>
+<a id="DLM2730444"></a>
 
 #### Article 43 Declarations and statements
 
 Article 42 does not preclude a State or entity, when signing, ratifying or acceding to this Agreement, from making declarations or statements, however phrased or named, with a view, inter alia, to the harmonization of its laws and regulations with the provisions of this Agreement, provided that such declarations or statements do not purport to exclude or to modify the legal effect of the provisions of this Agreement in their application to that State or entity.
 
-<a id="DLM401174"></a>
+<a id="DLM2730445"></a>
 
 #### Article 44 Relation to other agreements
 
@@ -14298,7 +14197,7 @@ Article 42 does not preclude a State or entity, when signing, ratifying or acced
 - (2.) Two or more States Parties may conclude agreements modifying or suspending the operation of provisions of this Agreement, applicable solely to the relations between them, provided that such agreements do not relate to a provision derogation from which is incompatible with the effective execution of the object and purpose of this Agreement, and provided further that such agreements shall not affect the application of the basic principles embodied herein, and that the provisions of such agreements do not affect the enjoyment by other States Parties of their rights or the performance of their obligations under this Agreement.
 - (3.) States Parties intending to conclude an agreement referred to in paragraph 2 shall notify the other States Parties through the depositary of this Agreement of their intention to conclude the agreement and of the modification or suspension for which it provides.
 
-<a id="DLM401175"></a>
+<a id="DLM2730446"></a>
 
 #### Article 45 Amendment
 
@@ -14312,14 +14211,14 @@ Article 42 does not preclude a State or entity, when signing, ratifying or acced
   - (a) be considered as a Party to this Agreement as so amended; and
   - (b) be considered as a Party to the unamended Agreement in relation to any State Party not bound by the amendment.
 
-<a id="DLM401176"></a>
+<a id="DLM2730447"></a>
 
 #### Article 46 Denunciation
 
 - (1.) A State Party may, by written notification addressed to the Secretary-General of the United Nations, denounce this Agreement and may indicate its reasons. Failure to indicate reasons shall not affect the validity of the denunciation. The denunciation shall take effect one year after the date of receipt of the notification, unless the notification specifies a later date.
 - (2.) The denunciation shall not in any way affect the duty of any State Party to fulfil any obligation embodied in this Agreement to which it would be subject under international law independently of this Agreement.
 
-<a id="DLM401177"></a>
+<a id="DLM2730448"></a>
 
 #### Article 47 Participation by international organizations
 
@@ -14334,20 +14233,20 @@ Article 42 does not preclude a State or entity, when signing, ratifying or acced
   - (b) participation of such an international organization shall in no case confer any rights under this Agreement on member States of the international organization;
   - (c) in the event of a conflict between the obligations of an international organization under this Agreement and its obligations under the agreement establishing the international organization or any acts relating to it, the obligations under this Agreement shall prevail.
 
-<a id="DLM401178"></a>
+<a id="DLM2730449"></a>
 
 #### Article 48 Annexes
 
 - (1.) The Annexes form an integral part of this Agreement and, unless expressly provided otherwise, a reference to this Agreement or to one of its Parts includes a reference to the Annexes relating thereto.
 - (2.) The Annexes may be revised from time to time by States Parties. Such revisions shall be based on scientific and technical considerations. Notwithstanding the provisions of article 45, if a revision to an Annex is adopted by consensus at a meeting of States Parties, it shall be incorporated in this Agreement and shall take effect from the date of its adoption or from such other date as may be specified in the revision. If a revision to an Annex is not adopted by consensus at such a meeting, the amendment procedures set out in article 45 shall apply.
 
-<a id="DLM401179"></a>
+<a id="DLM2730450"></a>
 
 #### Article 49 Depositary
 
 The Secretary-General of the United Nations shall be the depositary of this Agreement and any amendments or revisions thereto.
 
-<a id="DLM401180"></a>
+<a id="DLM2730451"></a>
 
 #### Article 50 Authentic texts
 
@@ -14434,6 +14333,28 @@ States or, as appropriate, subregional or regional fisheries management organiza
 - (1.) Data collected by flag States must be shared with other flag States and relevant coastal States through appropriate subregional or regional fisheries management organizations or arrangements. Such organizations or arrangements shall compile data and make them available in a timely manner and in an agreed format to all interested States under the terms and conditions established by the organization or arrangement, while maintaining confidentiality of non-aggregated data, and should, to the extent feasible, develop database systems which provide efficient access to data.
 - (2.) At the global level, collection and dissemination of data should be effected through the Food and Agriculture Organization of the United Nations. Where a subregional or regional fisheries management organization or arrangement does not exist, that organization may also do the same at the subregional or regional level by arrangement with the States concerned.
 
+<a id="DLM2730452"></a>
+
+### STANDARD REQUIREMENTS FOR THE COLLECTION AND SHARING OF DATA
+
+<a id="DLM2730453"></a>
+
+#### Article 6 Data verification
+
+States or, as appropriate, subregional or regional fisheries management organizations or arrangements should establish mechanisms for verifying fishery data, such as:
+
+- (a) position verification through vessel monitoring systems;
+- (b) scientific observer programmes to monitor catch, effort, catch composition (target and non-target) and other details of fishing operations;
+- (c) vessel trip, landing and transshipment reports; and
+- (d) port sampling.
+
+<a id="DLM2730454"></a>
+
+#### Article 7 Data exchange
+
+- (1.) Data collected by flag States must be shared with other flag States and relevant coastal States through appropriate subregional or regional fisheries management organizations or arrangements. Such organizations or arrangements shall compile data and make them available in a timely manner and in an agreed format to all interested States under the terms and conditions established by the organization or arrangement, while maintaining confidentiality of non-aggregated data, and should, to the extent feasible, develop database systems which provide efficient access to data.
+- (2.) At the global level, collection and dissemination of data should be effected through the Food and Agriculture Organization of the United Nations. Where a subregional or regional fisheries management organization or arrangement does not exist, that organization may also do the same at the subregional or regional level by arrangement with the States concerned.
+
 <a id="DLM401189"></a>
 
 ## Schedule II GUIDELINES FOR THE APPLICATION OF PRECAUTIONARY REFERENCE POINTS IN CONSERVATION AND MANAGEMENT OF STRADDLING FISH STOCKS AND HIGHLY MIGRATORY FISH STOCKS
@@ -14482,7 +14403,7 @@ All positions and directions described in this Schedule are based on a geographi
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 **Notes** inserted, on 23 June 1998, by [section 33(1)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427269) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by inserting the “Notes” section.
+- Schedule 1 **Notes** inserted, on 23 June 1998, by [section 33(1)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427269) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 
 </details>
 
@@ -15958,7 +15879,37 @@ White warehou (*Seriolella caerulea*)
 
 [s 200](#DLM398610)
 
-![Image](88-fisheries-act-1996/act_nzl_pub.1996_088_end_sch.seventh_frm.919_gph.920_v1.jpg) I AM SATISFIED having considered: (a) An application made in writing on oath/affirmation, (b) An oral application made on oath/affirmation, THAT THERE ARE REASONABLE GROUNDS FOR REQUIRING ENTRY TO: \[insert address or description of dwelling place, curtilage, or enclosed garden of such a dwelling place, or Maori reservation\] BECAUSE: (a) The administration and enforcement of the Fisheries Act 1996 requires such entry; or (b) There are reasonable grounds to believe that an offence is being or has been committed against the Fisheries Act 1996, namely: insert details of alleged offence And that the following things are at the place specified above: \[insert details of things in respect of which entry is sought.\] THIS IS TO AUTHORISE \[insert name(s) of Fishery Officer(s)\] or any other Fishery Officer, at any time, within 30 days \[or insert other time period\], from the date of this Authority, to enter the said dwelling place, curtilage, or enclosed garden of such dwelling place, or Maori reservation, with the aid of such assistants as are necessary, for the purpose of exercising his/her lawful powers under the Fisheries Act 1996. This Authorisation authorises entry on one / ......... (delete whichever does not apply) occasion within the time period specified. The requirements of section 200(4)(e) of the Fisheries Act 1996, shall/shall not (delete whichever does not apply) apply in respect of the execution of this Authority. I ........................................................................ give this Authority under section 200 of the Fisheries Act 1996, at ............. this ............. day of .................... . District Court Judge/Justice of the Peace/Community Magistrate/Registrar of a District Court.
+<a id="DLM401793"></a>
+
+### Authority to enter private dwelling house, enclosed garden, or curtilage, or Maori reservation
+
+I am satisfied having considered:
+
+- (a) an application made in writing on oath/affirmation,
+- (b) an oral application made on oath/affirmation,
+
+that there are reasonable grounds for requiring entry to: \[*insert address or description of dwelling place, curtilage, or enclosed garden of such a dwelling place, or Maori reservation*\]
+
+because:
+
+- (a) the administration and enforcement of the Fisheries Act 1996 requires such entry; or
+- (b) there are reasonable grounds to believe that an offence is being or has been committed against the Fisheries Act 1996, namely: \[*insert details of alleged offence*\]
+
+And that the following things are at the place specified above: \[*insert details of things in respect of which entry is sought*\].
+
+This is to authorise \[*insert name(s) of Fishery Officer(s)*\] or any other Fishery officer, at any time, within 30 days \[*or insert other time period*\], from the date of this Authority, to enter the said dwelling place, curtilage, or enclosed garden of such dwelling place, or Maori reservation, with the aid of such assistants as are necessary, for the purpose of exercising his/her lawful powers under the Fisheries Act 1996.
+
+This Authorisation authorises entry on one/......... \[*delete whichever does not apply*\] occasion within the time period specified. The requirements of section 200(4)(e) of the Fisheries Act 1996, shall/shall not \[*delete whichever does not apply*\]apply in respect of the execution of this Authority.
+
+I ...................................................... give this Authority under section 200 of the Fisheries Act 1996, at .............. this ................... day of................... .
+
+District Court Judge/Justice of the Peace/Community Magistrate/Registrar of a District Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Community Magistrate: inserted, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+
+</details>
 
 <a id="DLM401795"></a>
 
@@ -17608,84 +17559,107 @@ Sea moss (*Gracilaria* spp.)
 
 [s 304](#DLM399935)
 
-<a id="DLM402093"></a>
+<a id="DLM2730456"></a>
 
 ### Part 1 Amendments deemed to have come into force on 1 July 1995
 
-| Enactment | Amendment |
-| --- | --- |
-| 1995, No 31—The [Ministry of Agriculture and Fisheries (Restructuring) Act 1995](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366813) | By omitting from section [13(4)(a)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366848) the words “or Honorary Fishery Officers” and the words “or on examiners under section 67B of that Act”.<br>By repealing section [15(1)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366853).<br>By inserting in section [16(1)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366855), after the word “All”, the words “inspectors, registrars, officers, and”.<br>By inserting in section [17](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366857), before the word “powers” in both places where it occurs, the words “functions or”.<br>By omitting from section [17](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366857) the word “any” where it secondly occurs, and substituting the word “the”.<br>By repealing section [20(b)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366863).<br>By inserting, after section [20](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366863), the following section:<br>#### 20A Expiry of section 20(c)<br>Section 20(c) of this Act shall expire 12 months after the date of commencement of this Act and, as from the close of that date, shall be deemed to have been repealed. |
+<a id="DLM2730457"></a>
 
-<a id="DLM402096"></a>
+#### Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31)
 
-### Part 2 Amendments to [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) deemed to have come into force on 1 October 1995
+*Amendment(s) incorporated in the [Act(s)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366848).*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1983, No 14—The [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (RS Vol 27, p 137) | By adding to section [28BD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the [Fisheries Amendment Act (No 3) 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md)), the following subsections:<br>(4) Nothing in section 28S of this Act prevents any person holding, selling, purchasing, leasing, or taking on lease less than 3 tonnes of individual transferable quota for paua in PAU5A or PAU5B or PAU5D during the period commencing on the 1st day of October 1995 and ending on the close of the 31st day of January 1996.<br>(5) Notwithstanding section 28S of this Act, on the expiry of the period referred to in subsection (4) of this section, any person who holds less than 3 tonnes of individual transferable quota for paua in PAU5A or PAU5B or PAU5D may continue to take paua under that quota.<br>(6) For the avoidance of doubt, nothing in this section shall prevent any person from taking shellfish in any area other than in PAU5A or PAU5B or PAU5D, pursuant to any individual transferable quota if—<br>- (a) That person was lawfully entitled to take shellfish under section 28S of this Act immediately prior to the 1st day of October 1995; and<br>- (b) That person continues to hold individual transferable quota for that shellfish.<br>By inserting in section [107EH(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the [Fisheries Amendment Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md)), before the expression “(ah) to (ak) of section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)”, the expression “(af) and”. |
+<a id="DLM2730458"></a>
 
-<a id="DLM402098"></a>
+### Part 2 Amendments to Fisheries Act 1983 deemed to have come into force on 1 October 1995
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md).*
+
+<a id="DLM2730460"></a>
 
 ### Part 3 Amendments coming into force on appointed date
 
-| Enactment | Amendment |
-| --- | --- |
-| 1953, No 31—The [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) (RS Vol 7, p 819) | By inserting in the definition of the term **animal** in section [2](../1953/31-wildlife-act-1953.md#DLM276819), after the words “section [7B](../1953/31-wildlife-act-1953.md#DLM277200) of this Act”, the words “and any marine species declared to be an animal under section 7BA of this Act”.<br>By inserting in section [2](../1953/31-wildlife-act-1953.md#DLM276819), in their appropriate alphabetical order, the following definitions:<br>**Aquatic life** means any species of plant or animal life which, at any time in the life history of the species, must inhabit water; and includes seabirds (whether or not in an aquatic environment)<br>**Fishing**—<br>- (a) Means the catching, taking, or harvesting of fish, aquatic life, or seaweed; and<br>- (b) Includes—<br>- (i) Any activity that may reasonably be expected to result in the catching, taking, or harvesting of fish, aquatic life, or seaweed; and<br>- (ii) Any operation in support of or in preparation for any activities described in this definition:<br>**Fishing-related mortality** means the accidental death or incidental death of any protected species that occurs in the course of fishing<br>**Human-induced mortality** means the death of any marine wildlife that can be attributed directly or indirectly to any human activity<br>**Marine species** means any species inhabiting or found in or on the sea of foreshore<br>**Marine wildlife** means any marine species, or individual of a species, defined as wildlife under this Act<br>**New Zealand fisheries waters** has the same meaning as in section 2(1) of the Fisheries Act 1996<br>**Population management plan** means a plan approved under section 14F of this Act<br>**Threatened species** means any marine wildlife that is for the time being declared by a notice under subsection (1)(a) of this section to be a threatened species<br>.<br>By adding to section [2](../1953/31-wildlife-act-1953.md#DLM276819), as subsection [(1A)](../1953/31-wildlife-act-1953.md#DLM276819) the following subsection:<br>(1A) The Minister, after having regard to any relevant international standards and any relevant standards applying within New Zealand, may from time to time, by notice in the *Gazette*, declare any species of marine wildlife to be a threatened species for the purposes of this Act.<br>By inserting, after section [2A](../1953/31-wildlife-act-1953.md#DLM277085) (as inserted by section [2(1)](../1953/31-wildlife-act-1953.md#DLM276819) of the [Wildlife Amendment Act 1964](../1953/31-wildlife-act-1953.md#DLM276813)), the following section:<br>#### 2B Application of certain provisions restricted<br>Notwithstanding anything in section 3 of this Act, sections 9 to 14, 14A, 14B, 14C, 14E, and 37 of this Act shall not apply in respect of any wildlife outside the outer limits of the territorial sea of New Zealand.<br>By adding to section [3](../1953/31-wildlife-act-1953.md#DLM277090) the words “and New Zealand fisheries waters”.<br>By inserting, after section [7B](../1953/31-wildlife-act-1953.md#DLM277200) (as so inserted), the following section:<br>#### 7BA Marine Species<br>(1) The marine species listed in Schedule 7A to this Act are hereby declared to be animals.<br>(2) The Governor-General may from time to time, by Order in Council,—<br>- (a) Include, in Schedule 7A to this Act, the name of any marine species not for the time being listed in that Schedule:<br>- (b) Omit, from Schedule 7A to this Act, the name of any marine species for the time being listed in that Schedule.<br>(3) Any such Order in Council may be expressed to operate throughout New Zealand or New Zealand fisheries waters or such parts thereof, and for such period or periods, as may be specified.<br>By inserting, after section [14E](../1953/31-wildlife-act-1953.md#DLM277277) (as substituted by section [68](../1990/31-conservation-law-reform-act-1990.md#DLM209109) of the [Conservation Law Reform Act 1990](../1990/31-conservation-law-reform-act-1990.md#DLM207911)), the following sections:<br>#### 14F Population management plans<br>(1) The Minister may from time to time approve a population management plan in respect of one or more species, being threatened species or other species of marine wildlife, containing all or any of the following matters in respect of each species:<br>- (a) An assessment of the biology and status of the species:<br>- (b) An assessment of any known fisheries interaction with the species:<br>- (c) An assessment of the degree of risk caused by fishing-related mortality and other human induced sources of mortality to the species, whether within New Zealand fisheries waters or elsewhere within the range of the species:<br>- (d) An estimate of the range of human-induced mortality for the species which would allow the criteria specified in section 14G of this Act to be met:<br>- (e) An estimate of the range of fishing-related mortality for the species which would allow the criteria specified in section 14G of this Act to be met:<br>- (f) The maximum allowable level of fishing-related mortality for the species, in New Zealand fisheries waters, which would allow the criteria specified in section 14G of this Act to be met:<br>- (g) Subject to section 14H of this Act, if a level has been set under paragraph (f) of this subsection, the maximum allowable level of fishing-related mortality for the species, in specified areas within New Zealand fisheries waters:<br>- (h) Recommendations to the Minister of Fisheries on measures to mitigate the fishing-related mortality of the species:<br>- (i) Recommendations to the Minister of Fisheries on the standard of information to be collected on fishing-related mortality.<br>(2) In the case of any marine wildlife ranging outside New Zealand fisheries waters, the maximum allowable level of fishing-related mortality set under paragraph (f) or paragraph (g) of subsection (l) of this section shall be based on a fair and equitable consideration of the proportion that the estimated fishing-related mortality of that species within those waters is to the total estimated fishing-related mortality of that species in all waters (including waters outside New Zealand fisheries waters).<br>#### 14G Determining maximum allowable level of fishing-related mortality<br>In determining the maximum allowable level of fishing-related mortality for threatened species or any other marine wildlife under section 14(1)(f) of this Act, the Minister,—<br>- (a) In the case of any threatened species, shall determine a level of fishing-related mortality which should allow the species to achieve non-threatened status as soon as reasonably practicable, and in any event within a period not exceeding 20 years:<br>- (b) In the case of any other marine wildlife, shall determine a level of fishing-related mortality which should neither cause a net reduction in the size of the population nor seriously threaten the reproductive capacity of the species.<br>#### 14H Determining area-based maximum levels of fishing-related mortality<br>(1) Area-based limits set under section 14F(1)(g) of this Act shall be set only—<br>- (a) For populations of threatened species that are geographically or genetically discrete; and<br>- (b) For areas corresponding to areas having effect under the Fisheries Act 1996 as fisheries management areas or quota management areas.<br>(2) In setting any area-based limit for a threatened species under section 14F(1)(g) of this Act, the Minister shall determine a level of fishing-related mortality for a discrete population referred to in subsection (1) of this section which should neither cause a net reduction in the size of the population nor seriously threaten the reproductive capacity of that population.<br>#### 14I Procedure for preparation and approval of population management plans<br>(1) Population management plans shall be prepared and approved as follows:<br>- (a) The Director-General shall prepare every population management plan in consultation with every Conservation Board affected by the proposal and with such persons as the Director-General considers are representative of those classes of persons interested in the plan, including such persons or organisations as the Director-General considers are representative of Maori, environmental interests, commercial interests, and recreational interests:<br>- (b) The Director-General shall then publish notice of the draft plan at least once in each of the daily newspapers published in Auckland, Wellington, Christchurch, and Dunedin, respectively:<br>- (c) Every notice under paragraph (b) of this subsection shall—<br>- (i) State that the draft plan is available for inspection at the places and times specified in the notice; and<br>- (ii) Call upon persons or organisations interested to lodge with the Director-General submissions on the draft before the date specified for the purpose in the notice, being a date not less than 40 working days after the date of the publication of the notice; and<br>- (iii) Require any person who wishes to be heard in support of the person's submission to so advise the Director-General<br>- (d) Any person or organisation may make written submissions to the Director-General on any draft plan, at the place and before the date specified for the purpose in the notice:<br>- (e) From the time of publication of a draft plan until public opinion on it has been made known to the Director-General, he or she shall make the draft available for public inspection during normal office hours, in such places and quantities as are likely to encourage public participation in the development of the proposal:<br>- (f) The Director-General shall give every person or organisation who or which, in making submissions on the draft, asked to be heard in support of his or her or its comments a reasonable opportunity of appearing before the Director-General or the Director-General's representative or representatives:<br>- (g) The Director-General, or his or her representative or representatives, may hear submissions from any other person or organisation consulted on the draft:<br>- (h) The Director-General shall prepare a summary of the submissions received on the draft and public opinion made known on the draft:<br>- (i) After considering such submissions and public opinion, the Director-General may revise the draft:<br>- (j) The Director-General shall send to the Minister of Fisheries and to the New Zealand Conservation Authority a copy of the summary prepared under paragraph (h) of this subsection together with a copy of the draft plan:<br>- (k) The New Zealand Conservation Authority shall consider the summary of submissions and the draft plan and send to the Minister and the Director-General any comments on the draft:<br>- (l) The Director-General, after having regard to any comments received under paragraph (k) of this subsection,—<br>- (i) May amend the draft:<br>- (ii) Shall send to the Minister the summary prepared under paragraph (h) of this subsection together with a copy of the draft plan:<br>- (m) After having regard to—<br>- (i) The provisions of sections 14F, 14G, and 14H of this Act; and<br>- (ii) All submissions made on the draft plan; and<br>- (iii) Such other matters as the Minister considers relevant,—<br>the Minister may approve the plan subject to the concurrence of the Minister of Fisheries and refer it to that Minister for concurrence:<br>- (n) The Minister of Fisheries may concur to the draft plan after having regard to the impacts of implementing the maximum allowable level of fishing-related mortality on commercial fishing and such other matters as that Minister considers relevant:<br>- (o) The Minister, with the concurrence of the Minister of Fisheries, may approve the plan:<br>- (p) The approved plan shall be available for public inspection at the head office of the Department of Conservation at such times as may be specified in the notice given in respect of the plan under subsection (2) of this section.<br>(2) The Director-General shall, by notice in the *Gazette*, specify—<br>- (a) The species to which the approved plan relates;<br>- (b) The maximum allowable level of fishing-related mortality specified in the approved plan; and<br>- (c) The times at which the approved plan is available for public inspection at the head office of the Department of Conservation.<br>(3) Any approved plan may be amended, and paragraph (a) and paragraphs (l) to (p) of subsection (1) and subsection (2) of this section shall apply to every such amendment with any necessary modifications.<br>By adding to section [63](../1953/31-wildlife-act-1953.md#DLM278140), as subsection [(2)](../1953/31-wildlife-act-1953.md#DLM278140), the following subsection:<br>(2) Nothing in subsection (1) of this section applies in respect of any marine wildlife.<br>By inserting, after section [63](../1953/31-wildlife-act-1953.md#DLM278140), the following sections:<br>#### 63A Taking of absolutely or partially protected marine wildlife<br>Every person commits an offence against this Act who without lawful authority (the proof of which shall be on the person charged)—<br>- (a) Hunts or kills any absolutely or partially protected marine wildlife; or<br>- (b) Buys or processes for sale or sells or otherwise disposes of or has in his or her possession any absolutely or partially protected marine wildlife or any part thereof; or<br>- (c) Robs, disturbs, or destroys, or has in his or her possession the nest of any absolutely or partially protected marine wildlife.<br>#### 63B Reporting of accidental or incidental death or injury<br>(1) If any person, in the course of fishing pursuant to a permit, licence, authority, or approval issued, granted, or given under the Fisheries Act 1996, accidentally or incidentally kills or injures any marine wildlife, he or she shall,—<br>- (a) If fishing from a vessel, record the event in the vessel's log and report the event in writing to a ranger, or to such other person as the Director-General may from time to time specify by notice in the *Gazette*, and in such manner as may be so specified, not later than 48 hours after the arrival of the vessel in port; and<br>- (b) In any other case, report the event in writing to a ranger, or to such other person as the Director-General may from time to time specify by notice in the *Gazette*, and in such manner as may be so specified, as soon as practicable<br>(2) Any person (other than a person to whom subsection (1) of this section applies) who, by any means whatever, accidentally or incidentally kills or injures any marine wildlife, shall, as soon as practicable, report the event to a ranger or a fishery officer (as defined in section 2(1) of the Fisheries Act 1996).<br>(3) Every report under subsection (1) or subsection (2) of this section shall include—<br>- (a) The location of the area where the event took place; and<br>- (b) The species (if known) of the marine wildlife killed or injured, or a general description of the wildlife; and<br>- (c) A description of the conditions and the circumstances of the event.<br>(4) In addition to providing the particulars required by subsection (1) or subsection (2) of this section, a person required to report an event to which that subsection applies shall provide to the Director-General such other particulars relating to the event as the Director-General may require for the purposes of this Act.<br>(5) Every person commits an offence against this Act who contravenes subsection (1) or subsection (2) of this section.<br>By inserting in section [67(1)](../1953/31-wildlife-act-1953.md#DLM278163), after paragraph [(f)](../1953/31-wildlife-act-1953.md#DLM278163), the following paragraphs:<br>- (fa) Commits an offence against section 63A of this Act (which relates to the taking of absolutely or partially protected marine wildlife) shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $250,000 and to a further fine not exceeding $10,000 for every item of marine wildlife (other than coral) in respect of which the offence was committed:<br>- (fb) Commits an offence against section 63B of this Act (which relates to the reporting of accidental or incidental death of absolutely or partially protected wildlife) shall be liable to a fine not exceeding $10,000:<br>.<br>By inserting, after section [68](../1953/31-wildlife-act-1953.md#DLM278196), the following sections:<br>#### 68A Proceedings in respect of offences<br>Notwithstanding anything to the contrary in section 14 of the Summary Proceedings Act 1957, proceedings may be taken under this Act against any person for an offence committed at sea or beyond the outer limits of New Zealand fisheries waters at any time within 12 months from the date on which that person first lands in New Zealand after the commission of the offence or, for an offence committed in New Zealand, within 12 months after the date of the commission of the offence.<br>#### 68B Defences<br>(1) Where any person (not being a New Zealand citizen) is charged with any offence under this Act, it shall be a defence to the charge if the defendant proves that the act or omission constituting the offence took place beyond the outer limits of New Zealand fisheries waters.<br>(2) Where any New Zealand citizen is charged with any offence under this Act, it shall be a defence to the charge if the defendant proves that the act or omission constituting the offence took place beyond the outer limits of New Zealand fisheries waters and did not contravene any international agreement to which effect had been given by regulations made under section 72 of this Act or by any other enactment.<br>(3) Where any person is charged with an offence against section 63A of this Act, it is a defence to the charge if the defendant proves that the act or omission constituting the offence took place in circumstances of stress or emergency and was necessary for the preservation, protection, or maintenance of human life.<br>(4) Where any person is charged with the killing or injuring or being in possession of any marine wildlife contrary to the provisions of this Act, or any regulations made under it, and the provisions of subsections (1), (2), and (3) of this section do not apply in the circumstances of the case,—<br>- (a) It is a defence to the charge if the defendant proves that the death or injury to such wildlife was accidental or incidental, and that the requirements of section 63B of this Act were complied with:<br>- (b) It is a defence to the charge if the defendant proves that the death or injury to, or possession of, such wildlife took place as part of a fishing operation and the requirements of section 63B of this Act were complied with.<br>By inserting, after Schedule [7](../1953/31-wildlife-act-1953.md#DLM278595), the following Schedule:<br>## Schedule 7A Marine species declared to be animals<br>Black coral: all species in the Order Antipatharia.<br>Red coral: all species<br>Spotted black grouper (Epinephelus daemelii) |
-| 1971, No 15–The [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837) (RS Vol 22, p751) | By repealing the definition of the term **firearm** in section [2](../1971/15-marine-reserves-act-1971.md#DLM397843), and substituting the following definition:<br>**Firearm** means anything from which any shot, bullet, missile, or other projectile can be discharged (whether or not by force of explosive); and includes any firearm as defined in section 2 of the Arms Act 1983, and **to shoot** has a corresponding meaning<br>.<br>By repealing the definition of the term **hunt or kill** in section [2](../1971/15-marine-reserves-act-1971.md#DLM397843).<br>By inserting in section [2](../1971/15-marine-reserves-act-1971.md#DLM397843), after the definition of the term **ranger**, the following definition:<br>**Sell** includes—<br>- (a) Barter and any form of exchange for consideration:<br>- (b) Offering or attempting to sell:<br>- (c) Receiving for sale or having in possession for sale:<br>- (d) Exposing for sale:<br>- (e) Sending or delivering for sale:<br>- (f) Causing or allowing to be sold, offered for sale, or exposed for sale;-<br>and **sale** and **sold** have corresponding meanings<br>.<br>By repealing paragraph [(a)](../1971/15-marine-reserves-act-1971.md#DLM398113) of section 5(1), and substituting the following paragraph:<br>- (a) Application for the Order in Council is made to the Director- General by one or more of the following:<br>- (i) Any university within the meaning of the Universities Act 1961:<br>- (ii) Any body appointed to administer land subject to the Reserves Act 1977 if such land has frontage to the seacoast:<br>- (iii) Any body corporate or other organisation engaged in or having as one of its objects the scientific study of marine life or natural history:<br>- (iv) Maori iwi or hapu who have tangata whenua status over the area:<br>- (v) The Director-General:<br>.<br>By repealing sections [18](../1971/15-marine-reserves-act-1971.md#DLM398166) and [19](../1971/15-marine-reserves-act-1971.md#DLM398198), and substituting the following sections:<br>#### 18 General powers of rangers<br>(1) Every ranger may, in the exercise of his or her duty and upon production of his or her warrant of appointment (if so required),-<br>- (a) Require any person whom he or she reasonably believes to have committed or to be committing or about to commit an offence against this Act or any regulations made under this Act to refrain or desist from that act:<br>- (b) Require any person whom he or she reasonably believes to have committed or to be committing or about to commit an offence against this Act or any regulations made under this Act to give his or her full name and residential address and to produce evidence of those particulars:<br>- (c) Pursue and apprehend, without warrant, any person whom he or she reasonably believes to have committed or to be committing an offence against this Act or any regulations made under this Act:<br>- (d) Stop any vessel, vehicle, or other conveyance, or any aircraft while on the ground or on the water, or any other device for carriage or transportation, or stop in transit any parcel, package, case, bag, luggage, or other container that is or that he or she reasonably believes to be in the possession of the owner or of any other person (including any carrier or forwarding agent, whether by land, sea, or air), if he or she reasonably believes that any breach of this Act or of any regulation made under this Act has been committed by the owner or by the person in possession thereof or by any other person, and, in the presence of the owner or other person or of any servant of any of them, enter and search any such vessel, vehicle, other conveyance, aircraft, or other device, and in such presence open and search any such parcel, package, case, bag, luggage, or other container.<br>(2) The powers of a ranger under this Act shall be exercisable within any marine reserve; and if a ranger is in fresh pursuit of an offender the ranger may, without warrant, apprehend the offender outside a marine reserve and may exercise any power conferred on a ranger by this Act.<br>#### 18A Powers of seizure<br>(1) A ranger may seize—<br>- (a) Any vessel or vehicle or other conveyance which he or she believes on reasonable grounds is being or has been used or is intended to be used in the commission of an offence against subsection (1) or subsection (3)(d) of section 18I of this Act that involves the taking of marine life:<br>- (b) Any fishing gear, implement, appliance, material, container, goods, equipment, or thing which he or she believes on reasonable grounds is being or has been used or is intended to be used in the commission of an offence against this Act or any regulations made under this Act:<br>- (c) Any marine life which he or she believes on reasonable grounds are being or have been taken, transported, bought, sold, or found in the possession of any person, in contravention of this Act or any regulations made under this Act; or any other marine life with which such marine life has been intermixed:<br>- (d) Any article, record, document, or thing which he or she believes on reasonable grounds is evidence of the commission of an offence against this Act or any regulations made under this Act:<br>- (e) All nets, traps, firearms, ammunition, explosives, engines, instruments, appliances, equipment, or devices that he or she believes on reasonable grounds are being used or are intended to be used or have been used in breach of this Act or any regulations made under this Act:<br>- (f) Any bag, container, or other article that he or she believes on reasonable grounds is being used for the purpose of carrying any marine life or any part of any marine life, or any sand, stones, gravel, or other material illegally taken or had in possession or that he or she believes on reasonable grounds is being so used.<br>(2) Any marine life seized by a ranger shall, if alive and likely to survive, be returned to the reserve, or, if survival is unlikely, shall be disposed of—<br>- (a) In such manner and for such price as the Director-General may determine in any specific instance; or<br>- (b) According to any regulations made under this Act, if disposal is provided for by such regulations.<br>(3) The decision whether or not to lay any information or charge in respect of an alleged offence for which any property is seized under this Act shall be made as soon as reasonably practicable after the property is seized, taken possession of, or detained.<br>(4) A ranger who, acting under subsection (2) of this section, at the time of seizure returns to the reserve any marine life that he or she believes to be alive, shall not be under any civil or criminal liability to the person from whom the marine life was seized in the event of a decision being made not to lay an information or charge in respect of the marine life, or of the person being acquitted of the charge.<br>#### 18B Director-General may release seized property under bond<br>(1) The Director-General may, at any time until an information or charge is laid in respect of the alleged offence for which the property was seized, at his or her discretion or on application by—<br>- (a) The person from whom the property was seized; or<br>- (b) The owner or person entitled to the possession of the property seized or any person having a legal or equitable interest in the property,—<br>release the property to any such person under bond in such sum and under such sureties and conditions (if any) as the Director-General may specify.<br>(2) If any person to whom property is released under subsection (1) of this section fails to comply with the conditions of any bond or with any condition specified by the Director- General,-<br>- (a) The property may be reseized at any time at the direction of the Director-General; and<br>- (b) The provisions of this section shall thereupon apply to the property as if it had been seized under section 18A of this Act; and<br>- (c) The Director-General may, in the case of failure to comply with the conditions of any bond, apply to a court presided over by a District Court Judge for an order for estreat of the bond; and<br>- (d) If the Director-General so applies, the Registrar shall fix a time and place for the hearing of the application, and shall, not less than 7 days before the time fixed, cause to be served on every person bound by the bond a notice of the time and place so fixed; and<br>- (e) If on the hearing of any such application it is proved to the satisfaction of the Court that any condition of the bond has not been kept, the Court may make an order to estreat the bond to such an amount as it thinks fit to any person bound thereby on whom notice is proved to have been served in accordance with this subsection: and<br>- (f) Any penalty payable in accordance with this subsection shall be recoverable as if it were a fine.<br>#### 18C Seized property to be held by Crown if not released<br>All property seized under section 18A of this Act and the proceeds from the sale of any such property under subsection (2) of that section, except if such property or proceeds have been forfeited to the Crown under section 18E of this Act, shall, subject to section 18B of this Act, be held in the custody of the Crown—<br>- (a) Until a decision is made not to lay any information or charge in respect of the alleged offence in respect of which the property was seized; or<br>- (b) If such a charge or information is laid for an offence in respect of which the property was seized, until the completion of such proceedings and, if the property is forfeit, until the disposal of the property under this Act or until such sooner time as the Court may determine.<br>#### 18D Crown to release seized property in certain circumstances<br>(1) If any property has been seized under section 18A(1) of this Act, and that property or the proceeds of sale of the property under that section remains in the custody of the Crown, then such property shall forthwith be released from the custody of the Crown—<br>- (a) If a decision is made not to lay an information or charge, or on the withdrawal or dismissal of an information or charge; or<br>- (b) On the acquittal of all persons charged with any offence for which forfeiture of the property or proceeds is a consequence of conviction.<br>(2) If any information or charge has been laid for any alleged offence in respect of which the property was seized under section 18A of this Act and that property, or the proceeds from the sale of the property under that section, remains in the custody of the Crown, the Court may at any time release the property or proceeds, on application by—<br>- (a) The person from whom the property was seized; or<br>- (b) The owner or person entitled to the possession of the property seized or any person having a legal or equitable interest in the property,—<br>and any such release may be subject to such sureties and conditions as the Court may specify.<br>#### 18E Seized property forfeited to Crown if ownership not established<br>(1) If the ownership of any property cannot be established at the time of seizure or within 90 days after the date of seizure, the property seized shall be forfeit to the Crown and shall be disposed of as directed by the Director-General.<br>(2) If there is a dispute as to the ownership of any property that has been seized under this Act, the Director- General may apply to a District Court for directions as to the holding and disposal of the property and the Court may give such directions accordingly.<br>#### 18F Protection of Crown<br>(1) Any person who,—<br>- (a) Pursuant to this Act, examines or renders ineffective any net, line, pot, gear, tackle, or device which the person has reasonable cause to believe has been set for the purpose of taking marine life in contravention of this Act or any regulations made under this Act, or of any conditions of any permit, authority, or licence issued in respect of the taking; or<br>- (b) Does any act under this Act, or any regulations made under this Act, or omits to do any act required by this Act or by any regulations made under this Act,—<br>shall not be under any civil or criminal liability as a result of that act or omission on the ground of want of jurisdiction or mistake of law or fact, or any other ground, unless he or she has acted in bad faith or without reasonable cause.<br>(2) The Crown shall not be held directly or indirectly liable for any such act or omission of any such person, unless the person himself or herself would incur liability for the act or omission.<br>#### 18G Forfeiture of property on conviction<br>(1) On conviction of any person for any offence against section 18I(1) of this Act or on the discharge of any person under section 19 of the Criminal Justice Act 1985 in respect of any such offence,—<br>- (a) Any property used in respect of the commission of the offence, including any vessel or vehicle or other conveyance (whether or not the property was seized under section 18A of this Act); and<br>- (b) Any marine life in respect of which the offence was committed (whether or not seized under section 18A of this Act); and<br>- (c) Any proceeds from the sale of such marine life under section 18A(2) of this Act—<br>may, on the order of the Court, be forfeit to the Crown if the Court thinks fit to so order.<br>(2) On conviction of any person for any offence against section 18I of this Act other than an offence against subsection (1) of that section, or on the discharge of any person under section 19 of the Criminal Justice Act 1985 in respect of any such offence,—<br>- (a) Any property used in respect of the commission of the offence other than any vessel or vehicle or other conveyance (whether or not the property was seized under section 18A of this Act); and<br>- (b) Any marine life in respect of which the offence was committed (whether or not seized under section 18A of this Act); and<br>- (c) Any proceeds from the sale of such marine life under section 18A(2) of this Act—<br>may, on the order of the Court, be forfeit to the Crown if the Court thinks fit to so order.<br>(3) For the purposes of section 19 of the Criminal Justice Act 1985, any forfeiture referred to in subsection (2) of this section shall be deemed to be a minimum penalty in respect of the commission of an offence referred to in that subsection, except to the extent that the Court for special reasons relating to the offence thinks fit to order that the property, marine life, or proceeds not be forfeit.<br>(4) If any property is forfeit to the Crown under this section, the property shall thereupon vest in the Crown absolutely and free of all encumbrances.<br>(5) Before disposing of any seized property under this Act, the Director- General shall give the owner notice of the Crown's intention to dispose of the property and if, as at the expiration of 90 days commencing on the date of that notice, the owner has not lodged an appeal against the intended disposal, the Director-General may then dispose of the property; but, if the seized property is perishable, the Director-General may dispose of the property at any time during that 90-day period and hold the proceeds until the expiration of that period.<br>#### 18H Provisions relating to forfeit property<br>(1) In this section, unless the context otherwise requires,—<br>**Forfeit property** means any—<br>- (a) Marine life and any proceeds from the sale of marine life; or<br>- (b) Property—<br>forfeit to the Crown under section 18G of this Act:<br>**Interest** means a legal or equitable interest in that forfeit property that existed at the time of the forfeiture; but does not include any interest (including ownership) in any foreign vessel or foreign-owned New Zealand fishing vessel or a foreign operated fish carrier.<br>(2) The Director-General shall, within 10 working days after the date of any forfeiture under section 255 of this Act, publicly notify the details of the forfeit property and the rights of persons to apply under this section.<br>(3) Any person claiming an interest in any forfeit property may, within 35 working days after the date of the forfeiture, apply to a District Court for relief from the effect of forfeiture on that interest.<br>(4) Every application under subsection (2) of this section shall contain sufficient information to identify the interest and the property in which it is claimed, and shall include—<br>- (a) A full description of the forfeit property in which the interest is claimed, including reference to any registration or serial number; and<br>- (b) Full details of the interest or interests claimed, including,—<br>- (i) Whether the interest is legal or equitable; and<br>- (ii) Whether the interest is by way of security or otherwise; and<br>- (iii) If the interest is by way of security, details of the security arrangement and any other property included in that arrangement; and<br>- (iv) Whether the interest is noted on any register maintained pursuant to statute; and<br>- (v) Any other interests in the property known to the applicant; and<br>- (c) The applicant's estimate of the value of the forfeit property and of the value of the claimed interest.<br>(5) The Court shall hear all applications in respect of the same property together, unless it considers that it would not be in the interests of justice to do so.<br>(6) The Court shall, in respect of every application made under subsection (3) of this section,—<br>- (a) Determine the value of the forfeit property, being the amount the property would realise if sold at public auction in New Zealand:<br>- (b) Determine the nature, extent, and, if possible, the value of any applicant's interest in the property:<br>- (c) Determine the cost to the Department of the prosecution of the offence which resulted in the forfeiture, and the seizure, holding, and anticipated cost of disposal of the forfeit property, including the Court proceedings in respect of that seizure, holding, and disposal.<br>(7) Having determined the matters specified in subsection (6) of this section, the Court may, after having regard to—<br>- (a) The purpose of this Act; and<br>- (b) The effect of the offence from which the forfeiture arose on the marine reserve; and<br>- (c) The effect of the offence from which the forfeiture arose on persons who use the marine reserve; and<br>- (d) The effect of offending of the type from which the forfeiture arose on the marine reserve; and<br>- (e) The effect of offending of the type from which the forfeiture arose on persons who use the marine reserve; and<br>- (f) The social and economic effects on the person who owned the property, and on persons employed by that person, of non-release of the property or quota; and<br>- (g) The previous offending history (if any) of the persons from whose convictions the forfeiture arose; and<br>- (h) The economic benefits that accrued or might have accrued to the owners of the property through the commission of the offence; and<br>- (i) The prevalence of offending of the type from which the forfeiture arose; and<br>- (j) The cost to the Department of the prosecution of the offence which resulted in the forfeiture, and the seizure, holding, and anticipated cost of disposal of the property, including the Court proceedings in respect of that seizure, holding, and disposal; and<br>- (k) Such other matters as the Court thinks relevant,—<br>and, subject to subsections (8) and (9) of this section, make an order or orders providing relief (either in whole or part) from the effect of forfeiture on any of the interests determined under subsection (6) of this section.<br>(8) No order shall be made under subsection (7) of this section, unless it is necessary to avoid manifest injustice.<br>(9) If the owner of the forfeit property was the person convicted of the offence in respect of which the property was forfeit, no order made under subsection (7) of this section in respect of that forfeit property shall have effect to the extent that it, together with any other order made under that subsection in respect of the same forfeit property, has the effect of allowing less than 40 percent of the value of the forfeit property to remain forfeit to the Crown.<br>(10) Subsection (9) of this section does not prevent the return of up to 100 percent of the value of any forfeit property to any owner of property other than the person convicted of the offence in respect of which the property was forfeit.<br>(11) Without limiting subsection (7) of this section, any order under that subsection may order one or more of the following:<br>- (a) The retention of the forfeit property by the Crown:<br>- (b) The return of some or all of the forfeit property to the owner at the time of forfeiture, with or without the prior payment to the Crown of a sum of money:<br>- (c) The sale of some or all of the forfeit property, with directions as to the manner of sale and dispersal of proceeds:<br>- (d) The delivery of some or all of the forfeit property to a person with an interest in the property, with or without directions as to payment of a sum of money to specified persons (including the Crown) prior to such delivery:<br>- (e) The reinstatement (notwithstanding the forfeiture) of any interest that was forfeit or cancelled as a result of a forfeiture.<br>(12) This section does not require the Crown to pay, or secure the payment of, any sum of money to any person claiming an interest in forfeit property, other than the net proceeds of sale of forfeit property under a court order made under subsection (7) of this section.<br>(13) For the purpose of assisting the Court in determining any application for relief, the Director-General and any employee or agent of the Ministry is entitled to appear before the Court and be heard.<br>(14) Any forfeiture under section 18G of this Act, or any payment of a sum of money or delivery of property under subsection (7) of this section, to persons claiming an interest, shall be in addition to, and not in substitution for, any other penalty that may be imposed by the Court or by this Act.<br>#### 18I Offences<br>(1) Every person commits an offence against this Act and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding \$250,000, or to both, who, without lawful authority or reasonable excuse, takes or removes from a marine reserve for commercial purposes any marine life.<br>(2) Every person commits an offence against this Act and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding \$50,000, or to both, who, without lawful authority or reasonable excuse, discharges or causes to be discharged or deposits, whether directly or indirectly, in or into a marine reserve any toxic substance or pollutant or other substance or article of any kind injurious to marine life.<br>(3) Every person commits an offence against this Act and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding \$10,000, or to both, who, without lawful authority or reasonable excuse,—<br>- (a) Introduces in or into a marine reserve any living organism; or<br>- (b) Wilfully damages or wilfully injures any marine life, or wilfully damages the foreshore or seabed, or any of the natural features in a marine reserve; or<br>- (c) Uses in a marine reserve any explosive; or<br>- (d) Takes or removes from a marine reserve any marine life, mineral, sand, shingle, or other natural material or thing of any kind.<br>(4) Every person commits an offence against this Act and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding \$5,000, or to both, who, without lawful authority or reasonable excuse,—<br>- (a) Discharges any firearm in or into a marine reserve; or<br>- (b) Erects any structure in or over a marine reserve; or<br>- (c) Wilfully interferes with or wilfully disturbs in a marine reserve any marine life, foreshore or seabed, or any of the natural features.<br>(5) Every person commits an offence against this Act and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding \$2,500, or to both, who, without lawful authority or reasonable excuse,—<br>- (a) Deposits or throws in or into a marine reserve any rubbish, except in a place or receptacle approved and provided by the Director-General; or<br>- (b) Uses, sells, or otherwise disposes of, or is in possession of, any marine life, mineral, gravel, sand, or other substance or doing whatever knowing the same to have been removed unlawfully from a reserve; or<br>- (c) Fails to comply with any requirement of a ranger under section 18(1) of this Act; or<br>- (d) After being required under section 18(1)(b) of this Act to give his or her name and residential address or to produce evidence of any of those particulars,—<br>- (i) Gives an untrue or fictitious name or address, or gives such a general description of his or her place of abode as is illusory for the purposes of discovery; or<br>- (ii) Gives false evidence of his or her full name and address or<br>- (e) Impersonates or falsely pretends to be a ranger; or<br>- (f) Obstructs, threatens, or attempts to intimidate a ranger, or uses language that is abusive or threatening to a ranger, or behaves in a manner threatening to a ranger, while the ranger is acting in the exercise of his or her powers or the discharge of his or her duties under this Act, or<br>- (g) Gives, or agrees to give, or offers to any such ranger any gift or consideration as an inducement or reward for any act done or to be done, or any forbearance observed or to be observed, or any favour shown or to be shown, by that ranger, or being a ranger accepts or agrees to accept or solicits any such gift or consideration.<br>(6) A person shall be deemed to have taken or removed marine life for commercial purposes if he or she is found in possession of an amount exceeding 3 times the amateur individual limit (if any) prescribed in respect of that marine life in regulations made under the Fisheries Act 1996.<br>#### 18J Additional penalty for removing substance from or damaging reserve<br>(1) Any person convicted of an offence against section 18I of this Act shall, in addition to any penalty for which the person may be liable under this Act, pay to the Department the full market value of any substance removed from, or for the damage done to, the reserve or to any marine life growing or being in the reserve.<br>(2) The value or damage or cost shall be assessed by a District Court Judge, and shall be recoverable in the same manner as a fine.<br>By repealing section [21](../1971/15-marine-reserves-act-1971.md#DLM398408).<br>By omitting from section [24(2)(f)](../1971/15-marine-reserves-act-1971.md#DLM398417) (as added by section [60](../1990/31-conservation-law-reform-act-1990.md#DLM208794) of the [Conservation Law Reform Act 1990](../1990/31-conservation-law-reform-act-1990.md#DLM207911)) the expression “\\$200”, and substituting the expression “\\$2,500”. |
-| 1978, No 80–The [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110) (RS Vol 34, p 709) | By inserting in section [2(1)](../1978/80-marine-mammals-protection-act-1978.md#DLM25116), in their appropriate alphabetical order, the following definitions:<br>**Aquatic life** means any species of plant or animal life which, at any time in the life history of the species, must inhabit water; and includes seabirds (whether or not in an aquatic environment)<br>**Fishing**—<br>- (a) Means the catching, taking, or harvesting of fish, aquatic life, or seaweed; and<br>- (b) Includes—<br>- (i) Any activity that may reasonably be expected to result in the catching, taking, or harvesting of fish, aquatic life, or seaweed; and<br>- (ii) Any operation in support of or in preparation for any activities described in this definition:<br>**Fishing-related mortality** means the accidental death or incidental death of any marine mammal in the course of fishing<br>**Human-induced mortality** means the death of any marine mammal that can be attributed directly or indirectly to any human activity<br>**Population management plan** means a plan approved under section 3E of this Act<br>**Threatened species** means any marine mammal that is for the time being declared by notice under subsection (3) of this section to be a threatened species<br>.<br>By omitting from the definition of the term **New Zealand fisheries waters** in section [2(1)](../1978/80-marine-mammals-protection-act-1978.md#DLM25116) the words “Fisheries Act 1908”, and substituting the words “Fisheries Act 1996”.<br>By adding to section [2](../1978/80-marine-mammals-protection-act-1978.md#DLM25116) the following subsection:<br>(3) The Minister, after having regard to any relevant international standards and any relevant standards within New Zealand, may from time to time, by notice in the *Gazette*, declare any species of marine mammal to be a threatened species for the purposes of this Act.<br>By inserting, after section [3D](../1978/80-marine-mammals-protection-act-1978.md#DLM25304) (as inserted by section [107](../1990/31-conservation-law-reform-act-1990.md#DLM209182) of the [Conservation Law Reform Act 1990](../1990/31-conservation-law-reform-act-1990.md#DLM207911)), the following sections:<br>#### 3E Population management plans<br>(1) The Minister may from time to time approve a population management plan in respect of one or more species, being threatened species or other species of marine mammal, containing all or any of the following matters in respect of each species:<br>- (a) An assessment of the biology and status of the species:<br>- (b) An assessment of any known fisheries interaction with the species:<br>- (c) An assessment of the degree of risk caused by fishing-related mortality and other human-induced sources of mortality to the species, whether within New Zealand fisheries waters or elsewhere within the range of the species:<br>- (d) An estimate of the range of human-induced mortality for the species which would allow the criteria specified in section 3F of this Act to be met:<br>- (e) An estimate of the range of fishing-related mortality for the species which would allow the criteria specified in section 3F of this Act to be met:<br>- (f) The maximum allowable level of fishing-related mortality for the species, in New Zealand fisheries waters, which would allow the criteria specified in section 3F of this Act to be met:<br>- (g) Subject to section 3G of this Act, if a level has been set under paragraph (f) of this subsection, the maximum allowable level of fishing-related mortality for the species, in specified areas within New Zealand fisheries waters:<br>- (h) Recommendations to the Minister of Fisheries on measures to mitigate the fishing-related mortality of the species:<br>- (i) Recommendations to the Minister of Fisheries on the standard of information to be collected on fishing-related mortality.<br>(2) In the case of any marine mammals ranging outside New Zealand fisheries waters, the maximum allowable level of fishing-related mortality set under paragraph (f) or paragraph (g) of subsection (1) of this section shall be based on a fair and equitable consideration of the proportion that the estimated fishing-related mortality of marine mammals within those waters bears to the total estimated mortality of marine mammals in all waters (including waters outside New Zealand fisheries waters).<br>#### 3F Determining maximum allowable level of fishing-related mortality<br>In determining the maximum allowable level of fishing-related mortality for threatened species or any other marine mammals under section 3E(1)(f) of this Act, the Minister,—<br>- (a) In the case of any threatened species, shall determine a level of fishing-related mortality which should allow the species to achieve non-threatened status as soon as reasonably practicable, and in any event within a period not exceeding 20 years:<br>- (b) In the case of any other marine mammal, shall determine a level of fishing-related mortality which should neither cause a net reduction in the size of the population nor seriously threaten the reproductive capacity of the spears.<br>#### 3G Determining area-based maximum levels of fishing-related mortality<br>(1) Area-based limits set under section 3E(1)(g) of this Act shall be set only—<br>- (a) For populations of threatened species that are geographically or genetically discrete; and<br>- (b) For areas corresponding to areas having effect under the Fisheries Act 1996 as fisheries management areas or quota management areas.<br>(2) In setting any area-based limit for a threatened species under section 3E(1)(g) of this Act, the Minister shall determine a level of fishing-related mortality for a discrete population referred to in subsection (1) of this section which should neither cause a net reduction in the size of the population nor seriously threaten the reproductive capacity of that population.<br>#### 3H Procedure for preparation and approval of population management plans<br>(1) Population management plans shall be prepared and approved as follows:<br>- (a) The Director-General shall prepare every population management plan in consultation with every Conservation Board and with such persons as the Director-General considers are representative of those classes of persons interested in the plan, including such persons or organisations as the Director- General considers are representative of Maori, environmental interests, commercial interests, and recreational interests:<br>- (b) The Director-General shall then publish notice of the draft plan at least once in each of the daily newspapers published in Auckland, Wellington, Christchurch, and Dunedin, respectively:<br>- (c) Every notice under paragraph (b) of this subsection shall—<br>- (i) State that the draft plan is available for inspection at the places and times specified in the notice; and<br>- (ii) Call upon persons or organisations interested to lodge with the Director-General submissions on the draft before the date specified for the purpose in the notice, being a date not less than 40 working days after the date of the publication of the notice; and<br>- (iii) Require any person who wishes to be heard in support of the person's submission to so advise the Director-General:<br>- (d) Any person or organisation may make written submissions to the Director-General on any draft plan, at the place and before the date specified for the purpose in the notice:<br>- (e) From the time of publication of a draft plan until public opinion on it has been made known to the Director-General, he or she shall make the draft available for public inspection during normal office hours, in such places and quantities as are likely to encourage public participation in the development of the proposal:<br>- (f) The Director-General shall give every person or organisation who or which, in making submissions on the draft, asked to be heard in support of his or her or its comments a reasonable opportunity of appearing before the Director- General or the Director-General's representative or representatives:<br>- (g) The Director-General, or his or her representative or representatives, may hear submissions from any other person or organisation consulted on the draft:<br>- (h) The Director-General shall prepare a summary of the submissions received on the draft and public opinion made known on the draft:<br>- (i) After considering such submissions and public opinion, the Director-General may revise the draft:<br>- (j) The Director-General shall send to the Minister of Fisheries and to the New Zealand Conservation Authority a copy of the summary prepared under paragraph (h) of this subsection together with a copy of the draft plan:<br>- (k) The New Zealand Conservation Authority shall consider the summary of submissions and the draft plan and send to the Minister and the Director-General any comments on the draft:<br>- (l) The Director-General, after having regard to any comments received under paragraph (k) of this subsection,—<br>- (i) May amend the draft:<br>- (ii) Shall send to the Minister the summary prepared under paragraph (h) of this subsection together with a copy of the draft plan:<br>- (m) After having regard to—<br>- (i) The provisions of sections 3E, 3F, and 3G of this Act; and<br>- (ii) All submissions made on the draft plan; and<br>- (iii) Such other matters as the Minister considers relevant,—<br>the Minister may approve the plan subject to the concurrence of the Minister of Fisheries and refer it to that Minister for concurrence:<br>- (n) The Minister of Fisheries may concur with the draft plan after having regard to the impacts of implementing the maximum allowable level of fishing- related mortality on commercial fishing and such other matters as that Minister considers relevant:<br>- (p) The approved plan shall be available for public inspection at the head office of the Department of Conservation at such times as may be specified in the notice given in respect of the plan under subsection (2) of this section.<br>(2) The Director-General shall, by notice in the *Gazette*, specify—<br>- (a) The species to which the approved plan relates; and<br>- (b) The maximum allowable level of fishing-related mortality specified in the approved plan; and<br>- (c) The times at which the approved plan is available for public inspection at the head office of the Department of Conservation.<br>(3) Any approved plan may be amended, and paragraph (a) and paragraphs (l) to (p) of subsection (1) and subsection (2) of this section shall apply to every such amendment with any necessary modifications.<br>By repealing subsection [(1)](../1978/80-marine-mammals-protection-act-1978.md#DLM25332) of section 9, and substituting the following subsection:<br>(1) Every person commits an offence and is liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding \$250,000, and to a further fine not exceeding \$10,000 for every marine mammal in respect of which the offence was committed, who takes, has in possession, exports, imports, has on board any vessel, vehicle, aircraft, or hovercraft, or has control of any marine mammal, otherwise than under this Act or a permit.<br>By inserting in section [16](../1978/80-marine-mammals-protection-act-1978.md#DLM25350), after the word “accidentally” wherever it occurs, the words “or incidentally”.<br>By omitting from section [16](../1978/80-marine-mammals-protection-act-1978.md#DLM25350) the word “accident” wherever it occurs, and substituting in each case the word “event”.<br>By omitting from section [16](../1978/80-marine-mammals-protection-act-1978.md#DLM25350) the words “the Director-General or an officer” (as substituted by section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)) wherever they occur, and substituting in each case the words “an officer or a fishery officer (as defined in section 2(1) of the Fisheries Act 1996)”.<br>By inserting in section [16](../1978/80-marine-mammals-protection-act-1978.md#DLM25350), after subsection [(3)](../1978/80-marine-mammals-protection-act-1978.md#DLM25350), the following subsection:<br>(3A) In addition to providing the particulars required by subsection (1) or subsection (2) of this section, a person required to report an event to which that subsection applies shall provide to the Director-General such other particulars relating to the event as the Director-General may require for the purposes of this Act.<br>By omitting from section [23(3)(a)](../1978/80-marine-mammals-protection-act-1978.md#DLM25373) the expression “\\$5,000”, and substituting the expression “\\$30,000”.<br>By omitting from section [23(3)(b)](../1978/80-marine-mammals-protection-act-1978.md#DLM25373) the expression “\\$1,000”, and substituting the expression “\\$10,000”.<br>By inserting in section [26(4)](../1978/80-marine-mammals-protection-act-1978.md#DLM25379), after the words “was accidental”, the words “, or incidental,”. |
-| 1991, No 69–The [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (RS Vol 32, p 131) | By omitting from section [30(2)](../1991/69-resource-management-act-1991.md#DLM232560) the words “enhance, protect, allocate, or manage any fishery controlled by the Fisheries Act 1983”, and substituting the words “use, conserve, enhance, or develop any fisheries resources controlled under the Fisheries Act 1996”.<br>By repealing subparagraph [(iii)](../1991/69-resource-management-act-1991.md#DLM233389) of section 61(2)(a), and substituting the following subparagraph:<br>- (iii) Regulations relating to ensuring sustainability, or the conservation, management, or sustainability of fisheries resources (including regulations or bylaws relating to taiapure, mahinga mataitai, or other non- commercial Maori customary fishing); and<br>.<br>By repealing subparagraph [(iii)](../1991/69-resource-management-act-1991.md#DLM233620) of section 66(2)(c), and substituting the following subparagraph:<br>- (iii) Regulations relating to ensuring sustainability, or the conservation, management, or sustainability of fisheries resources (including regulations or bylaws relating to taiapure, mahinga mataitai, or other non- commercial Maori customary fishing); and<br>.<br>By repealing subparagraph [(iii)](../1991/69-resource-management-act-1991.md#DLM233671) of section 74(2)(b), and substituting the following subparagraph:<br>- (iii) Regulations relating to ensuring sustainability, or the conservation, management, or sustainability of fisheries resources (including regulations or bylaws relating to taiapure, mahinga mataitai, or other non- commercial Maori customary fishing),—<br>. |
-| 144, No 104–The [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) | By inserting in section [27(1)](../1994/104-maritime-transport-act-1994.md#DLM335673), after the words “other than”, the words “persons to be employed or engaged in fishing within the meaning of the Fisheries Act 1996 and” |
+<a id="DLM2730461"></a>
 
-<a id="DLM402867"></a>
+#### Marine Mammals Protection Act 1978 (RS Vol 34, p 709) (1978 No 80)
 
-### Part 4 Amendments to [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+*Amendment(s) incorporated in the [Act(s)](../1978/80-marine-mammals-protection-act-1978.md#DLM25110).*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1993, No 28—The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) | By adding to the appropriate columns in Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2, the following item:<br>Fisheries Act 1996<br>Sections 98, 124 |
+<a id="DLM2730462"></a>
 
-<a id="DLM402869"></a>
+#### Marine Reserves Act 1971 (RS Vol 22, p751) (1971 No 15)
 
-### Part 5 Amendments to [Territorial Sea and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578)
+*Amendment(s) incorporated in the [Act(s)](../1971/15-marine-reserves-act-1971.md#DLM397837).*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1977, No 28—The [Territorial Sea and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578) (RS Vol 27, p 877) | By repealing the definitions of the terms **fish**, **fishery**, **fishing**, **fishing craft**, **foreign fishing craft**, **licence**, **licensee**, **master**, **owner**, **shellfish**, **take**, and **total allowable catch** in section [2(1)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442587).<br>By repealing section [32](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442746), and substituting the following section:<br>#### 32 Onus of proof in respect of certain offences<br>If, in any proceedings under this Act, a defendant is charged with having contravened any provision in any regulations made under this Act under which a licence or permit, or the consent of any person, is required for the doing of any act, the defendant has the onus of proving that at the time to which the charge relates, the requisite licence, permit, or consent was duly held. |
+<a id="DLM2730463"></a>
 
-<a id="DLM402872"></a>
+#### Maritime Transport Act 1994 (144 No 104)
 
-### Part 6 Amendments to [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
+*Amendment(s) incorporated in the [Act(s)](../1994/104-maritime-transport-act-1994.md#DLM334659).*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1957, No 9—The [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (RS Vol 9, p 583) | By adding to the appropriate columns in Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1, the following item:<br>The Fisheries Act 1996<br>231(1) and (2)<br>Knowingly making a false or misleading statement or using a false document to obtain a benefit<br>233(1)<br>Knowingly receiving or possessing fish for sale or engaging in a commercial activity, otherwise than in accordance with the Act |
+<a id="DLM2730464"></a>
 
-<a id="DLM402874"></a>
+#### Resource Management Act 1991 (RS Vol 32, p 131) (1991 No 69)
 
-### Part 7 Amendment to [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and other Acts
+*Amendment(s) incorporated in the [Act(s)](../1991/69-resource-management-act-1991.md#DLM230264).*
 
-|  |  |
-| --- | --- |
-| Enactment | Amendment |
-| 1983, No 14—The [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (RS Vol 27, p 137) | By inserting in paragraph (a) of the definition of the term **fishing year** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Maori Fisheries Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)), after the words “Southern Scallop Fishery” (as inserted by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the [Fisheries Amendment Act (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md)), the words “and in the Northland scallop fishery (as defined in the Fisheries Act 1996)”.<br>By repealing the definition of the term **Southern Scallop Fishery** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the [Fisheries Amendment Act (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md)), and substituting the following definition:<br>**Southern scallop fishery** has the same meaning as it has in the Fisheries Act 1996<br>.<br>By omitting from section [28BA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) the words “in the Third Schedule to that Act”, and substituting the words “by the same reference number in Part III of the First Schedule to the Fisheries Act 1996”.<br>By omitting from section [28OE(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) the words “other than rock lobster”.<br>By omitting from section [28BC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) the expression “section 28C”, and substituting the expression “section 28OB”.<br>By omitting from section [28C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) the words “, other than rock lobster,”.<br>By repealing subsections [(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of section 28D.<br>By inserting in section [28OB(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), after the words “section [28C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of this Act”, the words “or any total allowable commercial catch for rock lobster”.<br>By omitting from section [28ZM(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) the word “Determine”, and substitute the word “Specify”.<br>By inserting in section [28ZM(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), after the word “Extend”, the words “or shorten”.<br>By adding to section [28V(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as added by section [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the [Fisheries Amendment Act (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md)) the words “or in respect of southern scallops taken on or after the 1st day of October 1994, northern scallops, or Nelson-Marlborough dredge oysters.”<br>By adding to section [28ZA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the [Fisheries Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md)) the expression “; but-” and the following lines:<br>an authority referred to in paragraph (c) of this subsection authorises the taking of fish under the authority of the holder's or lessee's quota only in the year in which the authority is furnished to the Registrar in accordance with subparagraph (iii) of that paragraph.<br>By adding to section [28ZCA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the [Fisheries Amendment Act (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md)) the following subsection:<br>(11) Nothing in this section applies to the assessment of any balance that is a monthly balance or opening balance, and is a balance in respect of any period commencing on or after the 1st day of April 1993, and this subsection shall be deemed to have come into force on the 1st day of October 1992.<br>By repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of section 28ZM (as enacted by section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the [Fisheries Amendment Act (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md)).<br>By omitting from section [28ZM(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as so enacted) the words “, after consultation with the Southern Scallop Fishery Advisory Committee,”.<br>By repealing section [28ZZD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as so enacted).<br>By omitting from section [28ZZE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as so enacted) the words “the Southern Scallop Fishery Advisory Committee and such other”, and substituting the word “such”.<br>By omitting from section [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 13 of the Fisheries Amendment Act 1986) the words “designate officers of the Ministry”, and substituting the words “appoint any suitable persons”.<br>By adding to section [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as so substituted), as subsections [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the following subsections:<br>(2) Any appointment under subsection (1) of this section may, but is not required to, be made under the State Sector Act 1988.<br>(3) The chief executive may at any time, by notice in writing, revoke any appointment made under this section if there is any disability, bankruptcy, neglect of duty, or misconduct of the appointee proved to the satisfaction of the chief executive, and the revocation shall take effect on the date specified for the purpose in the notice.<br>By inserting in section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section 13 of the Fisheries Amendment Act 1986), after subsection [(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the [Fisheries Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)), the following subsections:<br>(1AA) Notwithstanding subsection (1A) of this section, no person shall take any freshwater eels by any method unless that person is—<br>- (a) The holder of a fishing permit that authorises the taking of freshwater eels; or<br>- (b) A person who is an employee or agent of the holder of that fishing permit and is named in an agreement approved by the responsible chief executive under subsection (1AB) of this section—<br>and the taking is in accordance with that permit.<br>(1AB) The responsible chief executive may approve an agreement for the purpose of subsection (1AA) of this section if—<br>- (a) The agreement is submitted to the responsible chief executive in the approved form and is accompanied by the prescribed fee (if any); and<br>- (b) The agreement is signed by all persons for whom authority to take freshwater eels under the fishing permit is being sought and by the holder of the fishing permit; and<br>- (c) The number of persons for whom authority to take freshwater eels under the fishing permit is being sought does not exceed the total number of persons permitted by the responsible chief executive in accordance with subsection (1AE) of this subsection.<br>(1AC) The responsible chief executive may approve a variation of an agreement approved under subsection (1AB) of this section that adds or deletes the name of any person to or from the agreement, if—<br>- (a) The variation is submitted to the responsible chief executive in the approved form and is accompanied by the prescribed fee (if any); and<br>- (b) The variation is signed by the persons for whom new authority to take freshwater eels under the fishing permit is being sought and by the holder of the fishing permit; and<br>- (c) The number of persons who will have authority to take freshwater eels under the fishing permit will not exceed the total number of persons permitted by the responsible chief executive in accordance with subsection (1AE) of this subsection.<br>(1AD) An agreement under subsection (1AB) of this section, or a variation under subsection (1AC) of this section, shall not take effect until approved by the responsible chief executive.<br>(1AE) The responsible chief executive may set a condition on a fishing permit limiting the total number of persons who may be named in any agreement under subsection (1AB) of this section.<br>(1AF) No person shall at any time hold more than one fishing permit referred to in subsection (1AA)(a) of this section.<br>(1AG) No fishing permit referred to in subsection (1AA)(a) of this section is transferable.<br>(1AH) For the purposes of subsections (1AA) to (1AC) of this section, freshwater eels are the species Anguilla australis, Anguilla dieffenbachii, and Anguilla reinhardii, in all areas in New Zealand fisheries waters.<br>By adding to subsection [62(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the [Fisheries Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)) the expression “; or” and the following paragraph:<br>- (c) Takes any freshwater eels in contravention of subsection (1AA) of this section.<br>By adding to section [64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the following subsection:<br>(4) Notwithstanding anything in section 67A of this Act, it shall be lawful to possess, buy, or otherwise dispose of, any fish, aquatic life, or seaweed where that fish, aquatic life, or seaweed has been obtained from the holder of a permit issued under this section and in accordance with the method of disposal provided for under that permit. |
-| 1989, No 159—The Maori Fisheries Act 1989 (RS Vol 27, p 677) | By repealing Schedule 3. |
-| 1995, No 51—The [Fisheries Amendment Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) | By omitting from section [7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) the word “scallops”, and substituting the words “southern scallops, northland scallops, and Nelson-Marlborough dredge oysters”.<br>By omitting from section [7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) the words “to which any”, and substituting the words “to which any relevant”. |
+<a id="DLM2730465"></a>
 
-<a id="DLM402878"></a>
+#### Wildlife Act 1953 (RS Vol 7, p 819) (1953 No 31)
 
-### Part 8 Amendments to [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
+*Amendment(s) incorporated in the [Act(s)](../1953/31-wildlife-act-1953.md#DLM276813).*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1983, No 14—The [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (RS Vol 27, p 137) | By omitting from section [28ZD(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) the words “at a time when the fisherman has a current right to take any species or class of fish subject to the quota management system,”.<br>By adding to section [28ZD(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) the expression “; and” and the following paragraph:<br>- (c) Is liable for the deemed value amount incurred in respect of fish taken in excess of a written authority under section 28ZA(2)(c) of this Act. |
+<a id="DLM2730466"></a>
 
-<a id="DLM402880"></a>
+### Part 4 Amendments to Privacy Act 1993
 
-### Part 9 Amendments to [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1983, No 14–The [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (RS Vol 27, p 137) | By repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of section 28B, and substituting the following subsection:<br>(2) If the Minister makes any declaration under subsection (1) of this section in respect of any species or class of fish for any quota management area within which there is a controlled fishery for that species or class of fish, that controlled fishery shall cease to have effect in respect of that species or class of fish on and from the date specified in the notice as the date on which the species or class of fish is to become subject to the quota management system.<br>By omitting from section [28B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) the words “Except as provided in section 28M of this Act, no”, and substituting the word “No”.<br>By adding to section [28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) the following subsection:<br>(7) If the Minister is satisfied that separate populations of any species that occur in the waters around the Chatham Islands can, for fisheries management purposes, be managed effectively as a unit, a notice under subsection (1) of this section may create around the Chatham Islands a separate quota management area for that species.<br>By repealing subsections [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of section 28C. |
+<a id="DLM2730468"></a>
+
+### Part 5 Amendments to Territorial Sea and Exclusive Economic Zone Act 1977
+
+*Amendment(s) incorporated in the [Act(s)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578).*
+
+<a id="DLM2730470"></a>
+
+### Part 6 Amendments to Summary Proceedings Act 1957
+
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM310742).*
+
+<a id="DLM2730472"></a>
+
+### Part 7 Amendment to Fisheries Act 1983 and other Acts
+
+<a id="DLM2730473"></a>
+
+#### Fisheries Act 1983 (RS Vol 27, p 137) (1983 No 14)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md).*
+
+<a id="DLM2730474"></a>
+
+#### Fisheries Amendment Act 1995 (1995 No 51)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md).*
+
+<a id="DLM2730475"></a>
+
+#### Maori Fisheries Act 1989 (RS Vol 27, p 677) (1989 No 159)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2730476"></a>
+
+### Part 8 Amendments to Fisheries Act 1983
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md).*
+
+<a id="DLM2730478"></a>
+
+### Part 9 Amendments to Fisheries Act 1983
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md).*
 
 <a id="DLM402882"></a>
 
@@ -17901,13 +17875,17 @@ All that area of New Zealand fisheries waters within fishery management area 6�
 
 ### 1 General
 
-This is an eprint of the Fisheries Act 1996. It incorporates all the amendments to the Act as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries Act 1996. It incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
 
 [Fisheries (Schedule 5) Order 2009](../../../secondary-legislation/pco-drafted/2009/248-fisheries-schedule-5-order-2009.md#DLM2282504) (SR 2009/248)
 
