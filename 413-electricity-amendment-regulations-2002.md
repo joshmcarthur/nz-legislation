@@ -2,6 +2,7 @@
 title: "Electricity Amendment Regulations 2002"
 work: "secondary-legislation/pco-drafted/2002/413"
 number: "SR 2002/413"
+made: "2002-10-30"
 gazetted: "2002-12-18"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2002-12-18"
 
 # Electricity Amendment Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/413/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/413/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Electricity Amendment Regulations 2002: revoked, on 1April 2010, pursuant to [regulation 120](../2010/36-electricity-safety-regulations-2010.md#DLM2763776) of the Electricity (Safety) Regulations 2010 (SR 2010/36).
+
+</details>
 
 Pursuant to section [169](../../../act/public/1992/122-electricity-act-1992.md#DLM283361) of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -39,7 +52,7 @@ Pursuant to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 
 > #### 2 Interpretation
 >
-> (1) In these regulations, unless the context otherwise requires,—
+> (1) In these regulations, unless the context otherwise requires,
 >
 > **a.c.** means alternating current
 >
@@ -53,7 +66,7 @@ Pursuant to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 >
 > **AS/NZS** means a joint Australian and New Zealand Standard
 >
-> **caravan park** means an area of land—
+> **caravan park** means an area of land
 >
 > - (a) that is used, or intended to be used, to site 2 or more vehicles or relocatable buildings containing connectable installations; and
 > - (b) on which are installed fittings to supply electricity to those installations
@@ -70,7 +83,7 @@ Pursuant to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 >
 > **earthed** means effectively connected to the general mass of earth
 >
-> **electric line** means all conductors (including fittings supporting, or connected to, those conductors), whether above or below ground, that are used, or intended to be used, in, or in connection with, the supply of electricity from the outgoing terminals of a generating station, a building, enclosure, or other structure to—
+> **electric line** means all conductors (including fittings supporting, or connected to, those conductors), whether above or below ground, that are used, or intended to be used, in, or in connection with, the supply of electricity from the outgoing terminals of a generating station, a building, enclosure, or other structure to
 >
 > - (a) the incoming terminals of another building, enclosure, or other structure; or
 > - (b) an electrical appliance, in any case where the electrical appliance is supplied with electricity other than from a terminal in a building, enclosure, or other structure
@@ -97,7 +110,7 @@ Pursuant to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 >
 > **isolated**, in relation to fittings or electrical appliances, means that the fittings or appliances are deliberately disconnected from any source of electricity
 >
-> **isolating transformer** means a transformer that has its input and output windings electrically separated to limit hazards that may occur due to accidental simultaneous contact between earth and—
+> **isolating transformer** means a transformer that has its input and output windings electrically separated to limit hazards that may occur due to accidental simultaneous contact between earth and
 >
 > - (a) live parts; or
 > - (b) metal parts that may become live in the event of an insulation fault
@@ -106,7 +119,7 @@ Pursuant to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 >
 > **low voltage** means any voltage exceeding 50 volts a.c. or 120 volts ripple-free d.c. but not exceeding 1,000 volts a.c. or 1,500 volts d.c.
 >
-> **main earthing system** means an earthing system of an electrical installation—
+> **main earthing system** means an earthing system of an electrical installation
 >
 > - (a) that operates at standard low voltage; and
 > - (b) that incorporates both an earth electrode and an earthing lead that is connected at that earth electrode and at the switchboard
@@ -115,14 +128,14 @@ Pursuant to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 >
 > **mains** means those fittings forming part of an electrical installation that are used for the supply of electricity to the main switchboard of that installation
 >
-> **mains parallel generation system** means fittings that—
+> **mains parallel generation system** means fittings that
 >
 > - (a) are used or intended for use by any person in the generation of, or in connection with the generation of, electricity for that person's use; and
 > - (b) are capable of supplying electricity to fittings that, at the same time, are supplied with electricity from other systems of electrical supply
 >
 > **MEN switchboard** means a switchboard that has a connection to an earth electrode via an earthing lead, and a connection between earth and neutral made by a removable link, for the purposes of a MEN system
 >
-> **Multiple Earthed Neutral System** or **MEN system** means a system of supply of electricity in which the neutral is connected to the earth—
+> **Multiple Earthed Neutral System** or **MEN system** means a system of supply of electricity in which the neutral is connected to the earth
 >
 > - (a) at the source of supply; and
 > - (b) at points on the supply system; and
@@ -146,10 +159,10 @@ Pursuant to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 >
 > **source of supply** means either the generating station or the substation from which electricity, at the voltage at which it is delivered to the consumer, is derived
 >
-> **standard low voltage** means,—
+> **standard low voltage** means,
 >
 > - (a) in respect of electricity supplied by either a single-phase MEN system or a multiple-phase MEN system, a nominal voltage of 230 volts a.c. between phase and neutral; or
-> - (b) in respect of electricity supplied by any other system, a nominal voltage,—
+> - (b) in respect of electricity supplied by any other system, a nominal voltage,
 >   - (i) in relation to single-phase supplies, of 230 volts a.c. between conductors; or
 >   - (ii) in relation to two-phase supplies, of 400 volts a.c. or 460 volts a.c. between conductors; or
 >   - (iii) in relation to multiple-phase supplies, of 400 volts a.c. between conductors
@@ -158,7 +171,7 @@ Pursuant to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 >
 > **substation** means those parts of works or electrical installations, being a building, structure, or enclosure, incorporating fittings that are used principally for the purposes of the control of the distribution of electricity
 >
-> **suitably qualified auditor** suitably qualified auditor means—
+> **suitably qualified auditor** suitably qualified auditor means
 >
 > - (a) a person who holds a relevant audit qualification recognised under the Joint Accreditation System- Australia New Zealand; or
 > - (b) a person who satisfies the Secretary that the person is competent to assess a system or operation referred to in section 101 of the Act and regulation 16
@@ -167,12 +180,12 @@ Pursuant to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 >
 > **telecommunications network voltage**, in relation to telecommunications lines or equipment, means a voltage that is not greater than the limits specified in AS/NZS 60950.
 >
-> (2) Unless the context otherwise requires, terms used in these regulations that are not defined in subclause (1) or in the Act have the meaning given to them (if any),—
+> (2) Unless the context otherwise requires, terms used in these regulations that are not defined in subclause (1) or in the Act have the meaning given to them (if any),
 >
 > - (a) in the case of electrical installations, in AS/NZS 3000; and
 > - (b) in all other cases, in IEC 60050.
 >
-> (3) In these regulations,—
+> (3) In these regulations,
 >
 > **ECP 34** means the New Zealand Electrical Code of Practice for Electrical Safe Distances (NZECP34:2001) issued on 9 August 2001
 >
@@ -192,7 +205,7 @@ Pursuant to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 >
 > **ECP 60** means the New Zealand Electrical Code of Practice for Inspection, Testing and Certification of Low Voltage AC Railway Signalling Control Circuits (NZECP 60: 1997) issued on 6 July 1997.
 >
-> (4) In these regulations,—
+> (4) In these regulations,
 >
 > **AS/NZS 2381.1** means the Joint Australian/New Zealand Standard known as AS/NZS 2381.1:1999 (Electrical equipment for explosive atmospheres - Selection, installation, and maintenance - General requirements)
 >
@@ -296,7 +309,7 @@ The principal regulations are amended by revoking regulation [28](https://github
 
 > #### 28 Work on live high voltage overhead electric lines
 >
-> Work on live high voltage overhead electric lines must be—
+> Work on live high voltage overhead electric lines must be
 >
 > - (a) managed and carried out only in accordance with any standard set by the Secretary for that purpose; and
 > - (b) carried out only by a person who complies with any standard set by the Secretary for the competency and qualifications of persons who carry out that work.
@@ -309,7 +322,7 @@ The principal regulations are amended by revoking regulation [29](https://github
 
 > #### 29 Work on live conductors of low voltage overhead electric lines in electrical installations
 >
-> (1) This regulation applies to work on live conductors of low voltage overhead electric lines in electrical installations—
+> (1) This regulation applies to work on live conductors of low voltage overhead electric lines in electrical installations
 >
 > - (a) that have exposed live metal; or
 > - (b) if there is a likelihood of accidental contact with any other conductor or bare earthed metal.
@@ -324,12 +337,12 @@ The principal regulations are amended by revoking regulation [30](https://github
 
 > #### 30 Safe approach distances
 >
-> (1) Every person working near an exposed live fitting or conductor must—
+> (1) Every person working near an exposed live fitting or conductor must
 >
 > - (a) maintain a safe approach distance; and
 > - (b) comply with ECP 34.
 >
-> (2) This regulation does not apply to a person working—
+> (2) This regulation does not apply to a person working
 >
 > - (a) near conductors or fittings of extra-low voltage; or
 > - (b) on a live electric line; or
@@ -343,7 +356,7 @@ The principal regulations are amended by revoking regulations [32](https://githu
 
 > #### 32 Temporary earthing requirements
 >
-> (1) A person who works on a high voltage conductor or fitting that is disconnected from a supply of electricity must, before beginning work, ensure that the conductor or fitting—
+> (1) A person who works on a high voltage conductor or fitting that is disconnected from a supply of electricity must, before beginning work, ensure that the conductor or fitting
 >
 > - (a) is earthed; and
 > - (b) remains earthed until the work is completed.
@@ -354,7 +367,7 @@ The principal regulations are amended by revoking regulations [32](https://githu
 >
 > (4) A person may remove an earthing connection to test a conductor or fitting, but must take all practicable steps to ensure his or her own safety, and the safety of others in the vicinity.
 >
-> (5) A person who works on a high voltage conductor or fitting that is disconnected from a supply of electricity need not comply with subclause (1) if—
+> (5) A person who works on a high voltage conductor or fitting that is disconnected from a supply of electricity need not comply with subclause (1) if
 >
 > - (a) the high voltage conductor or fitting is isolated but not earthed; and
 > - (b) the person carries out the work using the procedures approved by the employer (if any); and
@@ -370,12 +383,12 @@ The principal regulations are amended by revoking regulations [35](https://githu
 >
 > (1) An employer who employs a person to carry out work referred to in regulation 17(1) or (2)(d) to (f) must take all practicable steps to ensure the safety of the employee while carrying out the work, and must take the steps described in subclauses (2) and (3) in particular.
 >
-> (2) The employer must take all practicable steps to—
+> (2) The employer must take all practicable steps to
 >
 > - (a) provide safe working procedures for employees to follow when carrying out the work; and
 > - (b) ensure that any associated equipment and personal protective equipment used by an employee is arranged, designed, made, tested, inspected, and maintained so that it is safe for the employee to use.
 >
-> (3) The employer must take all practicable steps to ensure that the employee who carries out the work—
+> (3) The employer must take all practicable steps to ensure that the employee who carries out the work
 >
 > - (a) has adequate knowledge and experience of the type of work being carried out; and
 > - (b) has been adequately trained in the safe use of the associated equipment, the personal protective equipment, and the procedures for carrying out the work; and
@@ -390,7 +403,7 @@ The principal regulations are amended by revoking regulations [35](https://githu
 >
 > (1) A person who carries out work referred to in regulation 17(1) or (2)(d) to (f) must take all practicable steps to ensure his or her safety while carrying out the work, and must take the steps described in subclause (2) in particular.
 >
-> (2) That person must take all practicable steps,—
+> (2) That person must take all practicable steps,
 >
 > - (a) before beginning the work, to check that any associated equipment and personal protective equipment to be used by that person is in good order and condition, and is safe for its intended use; and
 > - (b) to follow the procedures approved by the employer (if any) for the work to be carried out; and
@@ -406,7 +419,7 @@ The principal regulations are amended by revoking regulations [37 to 39](https:/
 
 > #### 37 Testing of prescribed electrical work
 >
-> (1) A person who carries out prescribed electrical work on works or electrical installations must ensure that—
+> (1) A person who carries out prescribed electrical work on works or electrical installations must ensure that
 >
 > - (a) the conductors or fittings on which the work was done are tested to ensure the operational safety of the completed work; and
 > - (b) in the case of maintenance, alterations, or additions, the work does not reduce the safety of existing works or electrical installations; and
@@ -422,7 +435,7 @@ The principal regulations are amended by revoking regulations [37 to 39](https:/
 >
 > (1) A person who carries out prescribed electrical work on, or work that may affect the electrical safety of, an electrical appliance must verify that the appliance is electrically safe before releasing it from his or her control or returning it to service.
 >
-> (2) However, subclause (1) does not apply if the repairs are—
+> (2) However, subclause (1) does not apply if the repairs are
 >
 > - (a) made in accordance with section 111 of the Act or regulation 48; or
 > - (b) repairs to a medical electrical appliance.
@@ -431,7 +444,7 @@ The principal regulations are amended by revoking regulations [37 to 39](https:/
 >
 > #### 39 Certification of prescribed electrical work
 >
-> (1) This regulation applies to prescribed electrical work—
+> (1) This regulation applies to prescribed electrical work
 >
 > - (a) that is carried out on an electrical installation; and
 > - (b) that involves the placing or positioning, or the replacing or repositioning, of conductors, including fittings attached to those conductors.
@@ -455,20 +468,20 @@ The principal regulations are amended by revoking regulations [37 to 39](https:/
 >
 > (5) The certificate must be completed within 1 day of completion of the work or termination of the contract for the work, whichever is sooner.
 >
-> (6) A person who certifies prescribed electrical work that has been completed must, before completing the certificate of compliance,—
+> (6) A person who certifies prescribed electrical work that has been completed must, before completing the certificate of compliance,
 >
 > - (a) test any fittings in respect of the work in accordance with regulation 37; and
 > - (b) be satisfied that those fittings are safe to operate.
 >
-> (7) The certificate of compliance for prescribed electrical work that has been completed must certify that—
+> (7) The certificate of compliance for prescribed electrical work that has been completed must certify that
 >
 > - (a) the fittings on which the work has been done have been tested and are electrically safe; and
 > - (b) the work has been done in accordance with the Act and these regulations; and
 > - (c) in the case of work done under an employer licence, the work has been done in accordance with the licence.
 >
-> (8) A person who certifies prescribed electrical work that has not been completed must—
+> (8) A person who certifies prescribed electrical work that has not been completed must
 >
-> - (a) identify—
+> - (a) identify
 >   - (i) the status of the work; and
 >   - (ii) what tests have been completed; and
 >   - (iii) the outcomes of those tests; and
@@ -521,9 +534,9 @@ The principal regulations are amended by inserting, after regulation [43](#DLM18
 
 > #### 43A Connection of electrical installations to electricity
 >
-> Except as provided in regulation 45, a person who connects or reconnnects an electrical installation to a supply of electricity either on which prescribed electrical work has been carried out or that has been disconnected from the supply of electricity for 6 months or longer must, at the time of making the connection,—
+> Except as provided in regulation 45, a person who connects or reconnnects an electrical installation to a supply of electricity either on which prescribed electrical work has been carried out or that has been disconnected from the supply of electricity for 6 months or longer must, at the time of making the connection,
 >
-> - (a) in the case of a low voltage electrical installation that has been disconnected for 6 months or longer, and whether or not work has been carried out on it, sight a certificate of verification for that installation issued by—
+> - (a) in the case of a low voltage electrical installation that has been disconnected for 6 months or longer, and whether or not work has been carried out on it, sight a certificate of verification for that installation issued by
 >   - (i) a registered electrical inspector; or
 >   - (ii) a person authorised under an employer licence to issue it; and
 > - (b) in the case of a new electrical installation or an installation on which prescribed electrical work has been carried out, sight the requisite certificate of compliance; and
@@ -551,7 +564,7 @@ The principal regulations are amended by inserting, after regulation [43](#DLM18
 
 > (3) The results of each periodic inspection carried out under subclause (2) must be recorded on a form approved by the Secretary for the purpose, or, if the relevant standard contains a form, on that form.
 >
-> (4) A person who completes a form under subclause (3) must—
+> (4) A person who completes a form under subclause (3) must
 >
 > - (a) give a copy to the person requesting the inspection; and
 > - (b) keep a copy for at least 3 years or send a copy to the Secretary.
@@ -590,7 +603,7 @@ Regulation [47(1)(e)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 (1) Regulation [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the principal regulations is amended by adding the following subclause:
 
-> (3) Electrical installations must be designed, constructed, and operated so that the voltage drop is not more than 5% under maximum load conditions between the point of supply and—
+> (3) Electrical installations must be designed, constructed, and operated so that the voltage drop is not more than 5% under maximum load conditions between the point of supply and
 >
 > - (a) any socket-outlet within an electrical installation operating at standard low voltage; or
 > - (b) the supply terminals of any fixed wired appliance connected to an electrical installation operating at standard low voltage.
@@ -688,7 +701,7 @@ The principal regulations are amended by inserting, after regulation [69](https:
 >
 > #### 69B Compliance with regulation 69(1)
 >
-> Works, electrical installations, fittings, electrical appliances, and associated equipment comply with regulation 69(1) if they comply with—
+> Works, electrical installations, fittings, electrical appliances, and associated equipment comply with regulation 69(1) if they comply with
 >
 > - (a) AS/NZS 2500, AS/NZS 3003, and AS/NZS 3551, in the case of electrical installations, fittings, and electrical appliances located in patient treatment areas of hospitals or medical or dental practices:
 > - (b) AS/NZS 2381.1, in the case of works, electrical installations, fittings, electrical appliances, and associated equipment located in hazardous areas:
@@ -698,7 +711,7 @@ The principal regulations are amended by inserting, after regulation [69](https:
 >
 > #### 69C Compliance with design, construction, and installation requirements of regulation 69(1)
 >
-> Works, electrical installations, fittings, electrical appliances, and associated equipment comply with the design, construction, and installation requirements of regulation 69(1) if they comply with—
+> Works, electrical installations, fittings, electrical appliances, and associated equipment comply with the design, construction, and installation requirements of regulation 69(1) if they comply with
 >
 > - (a) AS/NZS 3001, in the case of electrical installations of caravan parks at low voltage:
 > - (b) AS/NZS 3004, in the case of electrical installations of marinas at low voltage:
@@ -733,7 +746,7 @@ The principal regulations are amended by revoking regulation [72](https://github
 >
 > (2) Switches, fuse links, or circuit breakers must not be inserted into an earthed conductor or into any earthing connection.
 >
-> (3) However, subclause (2) does not apply to the extent that,—
+> (3) However, subclause (2) does not apply to the extent that,
 >
 > - (a) in the case of a traction system or the middle conductor of a 3-wire direct current system, a circuit breaker may be inserted into the earthed conductor; and
 > - (b) in the case of an impedance earthed system, the neutral/earth connection may be switched, but only if the associated transformer starpoint is connected to earth at all times, either directly or though the neutral earthing impedance.
@@ -752,22 +765,22 @@ The principal regulations are amended by revoking regulation [74](https://github
 
 > #### 74 Socket-outlets
 >
-> (1) 3-pin flat pin socket-outlets that comply with AS/NZS 3112 must be—
+> (1) 3-pin flat pin socket-outlets that comply with AS/NZS 3112 must be
 >
 > - (a) used only in, or with, any works, electrical installations, or electrical appliances that operate at standard low voltage; and
 > - (b) connected so that the earth-continuity conductor is connected to the slot on the radial line; and
-> - (c) connected so that the order of connection, in a clockwise direction when the socket-outlet is viewed from the front, is—
+> - (c) connected so that the order of connection, in a clockwise direction when the socket-outlet is viewed from the front, is
 >   - (i) earth-continuity conductor:
 >   - (ii) active conductor:
 >   - (iii) neutral (or other) conductor.
 >
-> (2) No person may manufacture, import, sell, or offer for sale any plugs, connectors, or socket-outlets that—
+> (2) No person may manufacture, import, sell, or offer for sale any plugs, connectors, or socket-outlets that
 >
 > - (a) have scraping earth contacts for use in single-phase a.c. circuits of voltages up to and including 250 volts; and
 > - (b) have rated currents of 5, 10, or 15 amperes; and
 > - (c) are referred to in BS 196:1961 or NZS 1989:1965.
 >
-> (3) On or after 1 January 2004, no person may manufacture, import, sell, or offer for sale plugs, connectors, or socket- outlets that—
+> (3) On or after 1 January 2004, no person may manufacture, import, sell, or offer for sale plugs, connectors, or socket- outlets that
 >
 > - (a) have scraping earth contacts; and
 > - (b) are referred to in BS 196:1961 or NZS 1989:1965.
@@ -794,29 +807,29 @@ The principal regulations are amended by revoking regulation [76](https://github
 >
 > (4) An electrical appliance (other than a medical/electrical appliance) being hired out or leased out complies with regulation 69(1) if it has been tested in accordance with AS/NZS 3760 before the hire or lease and has passed the tests required by that standard.
 >
-> (5) A used electrical appliance (other than a medical/electrical appliance) that is sold complies with regulation 69(1) if, before sale,—
+> (5) A used electrical appliance (other than a medical/electrical appliance) that is sold complies with regulation 69(1) if, before sale,
 >
 > - (a) it has been tested in accordance with, and meets the requirements of, AS/NZS 3760, and has been tagged accordingly; or
 > - (b) it has been disabled and marked in accordance with AS/NZS 4701.
 >
 > (6) However, subclause (5) does not apply to a spa-pool heater that does not comply with ECP 52.
 >
-> (7) A humidifier electrical appliance for heating liquids that operates on the electrode boiler principle—
+> (7) A humidifier electrical appliance for heating liquids that operates on the electrode boiler principle
 >
 > - (a) must comply with AS/NZS 3350.2.98; or
-> - (b) must be—
+> - (b) must be
 >   - (i) connected to a supply of electricity by a flexible cord and plug; and
 >   - (ii) protected by a residual current device that forms part of the plug or is mounted in the supply lead.
 >
 > #### 76A Non-complying fittings and electrical appliances
 >
-> (1) A fitting or electrical appliance does not comply with regulation 69(1) if,—
+> (1) A fitting or electrical appliance does not comply with regulation 69(1) if,
 >
 > - (a) in normal use, or in the event of abnormal operation, it functions unsafely so as to cause danger to persons, property, or animals; or
 > - (b) it has inadequate protection against direct contact or indirect contact; or
 > - (c) its unearthed conductive parts are separated from live parts only by basic insulation.
 >
-> (2) An electrical appliance does not comply with regulation 69(1) if—
+> (2) An electrical appliance does not comply with regulation 69(1) if
 >
 > - (a) the voltage at which the appliance operates is not adequately marked on the appliance; or
 > - (b) it is used for a use other than its normal use, and is not provided, or used in conjunction, with suitable safeguards; or
@@ -830,7 +843,7 @@ The principal regulations are amended by revoking regulation [77](https://github
 
 > #### 77 Handheld appliances
 >
-> (1) Handheld appliances must be connected to a supply of electricity by—
+> (1) Handheld appliances must be connected to a supply of electricity by
 >
 > - (a) a plug or pins for insertion into a socket-outlet of suitable capacity; or
 > - (b) a connector of suitable capacity.
@@ -868,7 +881,7 @@ The principal regulations are amended by revoking regulation [84](https://github
 >
 > (1) In this regulation, metal means metal forming part of works, electrical installations, fittings, and electrical appliances that is not in substantial contact with the general mass of earth.
 >
-> (2) Metal must be earthed or connected to earth by a bonding system if—
+> (2) Metal must be earthed or connected to earth by a bonding system if
 >
 > - (a) the metal is not fully isolated from both live parts and earth; or
 > - (b) the metal is located within arm's reach.
@@ -893,19 +906,19 @@ The principal regulations are amended by revoking regulation [85](https://github
 
 (2) Regulation [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the principal regulations is amended by revoking subclauses [(2) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), and substituting the following subclauses:
 
-> (2) Works must be constructed so as to minimise the risk of—
+> (2) Works must be constructed so as to minimise the risk of
 >
 > - (a) electric shock; and
 > - (b) fire and burns.
 >
-> (3) Subclause (2)(a) is satisfied,—
+> (3) Subclause (2)(a) is satisfied,
 >
 > - (a) for power system earthing, if ECP 35 is complied with:
 > - (b) for works, if the supply of electricity within the works is limited so that shock currents and their duration cannot exceed the IEC shock currents standard.
 >
 > (4) Works and electrical installations must be constructed and installed to take into account any special dangers that they create to persons and property.
 >
-> (5) Subclause (4) is satisfied—
+> (5) Subclause (4) is satisfied
 >
 > - (a) for single-wire earth return systems, if ECP 41 is complied with:
 > - (b) for retrofitting heaters into spa-pool installations, if ECP 52 is complied with:
@@ -937,9 +950,9 @@ The principal regulations are amended by revoking regulation [93](https://github
 
 > #### 93 Safety distances from electric lines
 >
-> (1) A person who carries out any construction, building, excavation, or other work on or near an electric line must—
+> (1) A person who carries out any construction, building, excavation, or other work on or near an electric line must
 >
-> - (a) maintain safe distances—
+> - (a) maintain safe distances
 >   - (i) between the conductors and fittings of the electric line and other electric lines, telecommunications lines, stay wires, buildings, structures, ground surfaces, and water surfaces; and
 >   - (ii) when building up, removing, excavating, or disturbing ground near the electric line; and
 >   - (iii) when operating mobile plant near the electric line; and
@@ -949,7 +962,7 @@ The principal regulations are amended by revoking regulation [93](https://github
 >
 > #### 93A Interference with, or movement of, works
 >
-> A person must not interfere with, or move or attempt to move, any works, whether or not the works have been damaged, unless—
+> A person must not interfere with, or move or attempt to move, any works, whether or not the works have been damaged, unless
 >
 > - (a) the person obtains permission from the owner or operator of the works; or
 > - (b) the person is authorised by an enactment; or
@@ -987,7 +1000,7 @@ Regulation [94](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 
 (6) Regulation [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the principal regulations is amended by inserting, after subclause [(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), the following subclause:
 
-> (6A) A person who issues a warrant of electrical fitness must—
+> (6A) A person who issues a warrant of electrical fitness must
 >
 > - (a) give a copy of the completed warrant form to the person requesting the warrant; and
 > - (b) keep a copy of the completed warrant form for at least 5 years or send a copy to the Secretary; and
@@ -1003,14 +1016,14 @@ Regulation [94](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 
 (3) Regulation [98](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the principal regulations is amended by revoking subclause [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), and substituting the following subclause:
 
-> (3) Socket-outlets for the supply of electricity at standard low voltage to a connectable installation must,—
+> (3) Socket-outlets for the supply of electricity at standard low voltage to a connectable installation must,
 >
 > - (a) in the case of a connectable installation in a caravan park or boat marina, comply with IEC 60309 or its equivalent or AS/NZS 3112 and be rated at or above 15 amperes; and
 > - (b) have supplementary protection against electric shock, unless the socket-outlets are installed in a caravan park and comply with IEC 60309.
 
 (4) Regulation [98](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the principal regulations is amended by revoking subclause [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), and substituting the following subclause:
 
-> (5) A person who supplies electricity at standard low voltage to a connectable installation must first verify that the installation has—
+> (5) A person who supplies electricity at standard low voltage to a connectable installation must first verify that the installation has
 >
 > - (a) a current warrant of electrical fitness issued in accordance with section 6 of NZS 3019; or
 > - (b) a certificate of compliance, for the whole of the installation, that is not more than 4 years old.
@@ -1021,14 +1034,14 @@ Regulation [94](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 
 (1) Regulation [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the principal regulations is amended by revoking paragraphs [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) and [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), and substituting the following paragraphs:
 
-> - (c) installs or uses any—
+> - (c) installs or uses any
 >   - (i) cable contrary to the requirements of regulation 70(1); or
 >   - (ii) conductor contrary to the requirements of regulation 70(2); or
 >   - (iii) switch or protective fitting contrary to the requirements of regulation 72; or
 >   - (iv) socket-outlet contrary to the requirements of regulation 74; or
 >   - (v) handheld appliance contrary to the requirements of regulation 77; or
 >   - (vi) low voltage overhead conductor that operates at standard low voltage contrary to the requirements of regulation 92; or
-> - (d) fails to—
+> - (d) fails to
 >   - (i) comply with regulation 69A(1) or (3): or
 >   - (ii) comply with the earthing requirements of regulation 84; or
 >   - (iii) comply with the requirements of regulation 87(2) or (4); or
@@ -1088,29 +1101,22 @@ Marie Shroff,
 
 Clerk of the Executive Council.
 
-<a id="DLM180021"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations amend the [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md). They come into force on 1 January 2003, except for regulations [5 to 10](#DLM179142), which come into force on 1 April 2003.
-
-The overall purpose of the amendments is to—
-
-- • update and simplify the principal regulations:
-- • improve domestic and residential safety:
-- • minimise compliance costs for industry and individuals:
-- • align Australian and New Zealand wiring practices.
-
-More specifically, the amendments—
-
-- • revise the definitions of terms by adopting definitions used in joint Australian/New Zealand standards or definitions that are internationally recognised:
-- • replace most Electrical Installation Codes of Practice with Standards (in particular, AS/NZS 3000 or its companion Standards), and in other cases adopt new or revised Electrical Codes of Practice and Standards:
-- • introduce greater flexibility by replacing prescriptive technical requirements with safety principles and obligations, leaving industry to be guided by Codes, Standards or industry Safety Rules (regulations [8](#DLM179146), [11 to 14](#DLM179151), [28](#DLM179178), [30](#DLM179182), [34 to 37](#DLM179189), [39 to 50](#DLM179198)):
-- • improve safety by updating the responsibilities of persons connecting or reconnecting some installations (regulation [19](#DLM179166)), requiring the installation of residual current devices in certain situations (regulation [31](#DLM179183)), and prohibiting all “scraping earth” plugs and sockets from 1 January 2004 (regulation [36](#DLM179192)):
-- • reduce compliance costs by recasting regulations relating to testing electrical appliances (regulation [14](#DLM179158)), certification (regulation [14](#DLM179158)), and inspection (regulation [16](#DLM179163)) to remove requirements that do not contribute to safety outcomes.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 18 December 2002.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Electricity Amendment Regulations 2002. The eprint incorporates all the amendments to the regulations as at 1April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Electricity (Safety) Regulations 2010 (SR 2010/36): [regulation 120](../2010/36-electricity-safety-regulations-2010.md#DLM2763776)
