@@ -10,9 +10,9 @@ gazetted: "1976-08-12"
 
 # Traffic Regulations 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 April 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -1955,27 +1955,13 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 #### 70 Steering
 
-(1) No person shall operate any motor vehicle having the steering column to the left of the longitudinal centre-line of the body of the vehicle.
-
-(2) Notwithstanding subclause [(1)](#DLM51589) of this regulation, any person may operate any motor vehicle having the steering column to the left of the longitudinal centre-line of the body of the vehicle if the vehicle—
-
-- (a) Was purchased from the Crown by the owner or any former owner; or
-- (b) Is for the time being exempt from subclause [(1)](#DLM51589) of this regulation by virtue of an exemption granted under regulation [90](#DLM51715) of these regulations.
-
-(3) *\[Revoked\]*
-
-(4) *\[Revoked\]*
-
-(5) *\[Revoked\]*
-
-SR 1956/217, reg 44; SR 1964/85, reg 12
-
 <details><summary>Amendment history</summary>
 
-- Subclauses (1) and (2) were substituted, and subclause (3) was revoked, as from 1 February 1989, by regulation 5 Traffic Regulations 1976, Amendment No 18 (SR 1988/326).
-- Subclauses (4) and (5) were revoked, as from 8 January 1998, by regulation [2](../1997/341-traffic-amendment-regulations-no-2-1997.md#DLM243354) Traffic Amendment Regulations (No 2) 1997 (SR 1997/341).
+- Regulation 70: revoked, on 1 April 2010, by [regulation 4](../2010/42-traffic-amendment-regulations-2010.md#DLM2758218) of the Traffic Amendment Regulations 2010 (SR 2010/42).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM51592"></a>
 
@@ -2353,74 +2339,37 @@ SR 1956/217, reg 54
 
 #### 88 Approval of appliances, etc, by Agency
 
-(1) The Agency may, by notice in the *Gazette*, approve of any appliance, apparatus, or device, or any type of appliance, apparatus, or device, for use under these regulations.
-
-(2) The use of an appliance, apparatus, or device so approved or of a type so approved shall, while it is properly maintained in efficient working order and the conditions (if any) of the approval are complied with, be deemed to be a sufficient compliance with these regulations.
-
-(3) Any approval given by the Agency under this regulation may be at any time amended or withdrawn by the Agency by notice in the *Gazette*.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 88 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Regulation 88 was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Regulation 88(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Regulation 88(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 88: revoked, on 1 April 2010, by [regulation 4](../2010/42-traffic-amendment-regulations-2010.md#DLM2758218) of the Traffic Amendment Regulations 2010 (SR 2010/42).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM51711"></a>
 
 #### 89 Exemptions of certain motor vehicles
 
-(1) Regulations [68 to 76](#DLM51575), [78](#DLM51627), [81](#DLM51649), [82](#DLM51651), and [87](#DLM51707) (relating to motor-vehicle equipment and to motor-vehicle inspection) shall not apply to the following kinds of vehicle:
-
-- (a) Traction engines:
-- (b) Mechanically propelled rollers:
-- (c) Cranes fitted with self-laying tracks and excavators so fitted:
-- (d) Tractors and machines used solely in farm or roading operations, whether for traction or otherwise, and not capable of a speed in excess of 30 kilometres an hour, together with any trailers used on the road only while drawn by such tractors or machines:
-- (e) Vehicles normally propelled by mechanical power while they are being temporarily towed without the use of their own power:
-- (f) Trailers designed exclusively for agricultural purposes and not used on a road except—
-  - (i) When being delivered from a manufacturer to his agent; or
-  - (ii) When being taken to or from an agricultural show for display or demonstration purposes; or
-  - (iii) When being taken to or from a farm, or from one part of a farm to another part of that farm.
-- (g) Invalid carriages:
-- (h) Such other types of motor vehicles as may be exempted from time to time by Order in Council published in the *Gazette*.
-
-(2) In the case of a vehicle of any of the kinds referred to in subclause [(1)](#DLM51711) of this regulation it shall be sufficient compliance with regulations [58 to 64](#DLM51528) hereof if, during any period in the hours of darkness that the vehicle is in use on any road, it displays at least 3 lamps the light from which is visible for 100 m under normal atmospheric conditions. Two of those lamps shall be placed so as to display a white light to the front and sides of the vehicle, one at each side of the vehicle, and the third shall be placed so as to display a red light to the rear of the vehicle.
-
-(3) Regulations [57 to 78D](#DLM51526), [82](#DLM51651), and [82A](#DLM51654) of these regulations shall not apply to any vehicle to which subsection [(4C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of section 7 of the Act applies so long as that subsection continues to apply in respect of the vehicle, and the vehicle complies with the equipment requirements of the Convention on Road Traffic signed at Geneva on the 19th day of September 1949 or the Convention on Road Traffic signed at Vienna on the 8th day of November 1968.
-
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(f) was substituted, as from 13 March 1984, by regulation 9 Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
-- Subclause (3) was inserted by regulation 7 Traffic Regulations 1976, Amendment No 12 (SR 1985/70).
-- Subclause (1) was amended, as from 1 March 1999, by regulation [5](../1999/29-traffic-amendment-regulations-1999.md#DLM275469) Traffic Amendment Regulations 1999 (SR 1999/29), by omitting the words “regulations 78, 81, and 82, and regulations 84 to 87 hereof”, and substituting the words “78, 81, 82, and 87”.
+- Regulation 89: revoked, on 1 April 2010, by [regulation 4](../2010/42-traffic-amendment-regulations-2010.md#DLM2758218) of the Traffic Amendment Regulations 2010 (SR 2010/42).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM51715"></a>
 
 #### 90 Exemptions from equipment requirements
 
-(1) The Agency may from time to time, by notice in the *Gazette*, grant exemption in respect of any specified motor vehicle or any specified class of motor vehicle from any of the requirements relating to equipment prescribed by this Part of these regulations, subject to such conditions as it thinks fit to impose.
-
-(2) The Agency, or any person appointed by itfor the purpose, or any controlling authority in respect of a vehicle operating only on roads under its control, may in special circumstances grant exemption in respect of any specified motor vehicle from any of the requirements relating to equipment prescribed by this Part of these regulations.
-
-(3) Every exemption under subclause [(2)](#DLM51715) of this regulation shall be subject to such conditions as to the route to be followed, time during which the vehicle may be operated, or other conditions as the Agency or any person appointed by it or the controlling authority, as the case may be, thinks fit to impose.
-
-(4) Until the 1st day of August 1977, this Part of these regulations shall apply with respect to every motor cycle fitted with a motor the total piston displacement of which does not exceed 60cm<sup>3</sup> and first registered before the commencement of these regulations as if it were a power cycle.
-
-SR 1956/217, reg 25A; SR 1960/27, reg 2(1)
-
 <details><summary>Amendment history</summary>
 
-- Regulation 90 was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Regulation 90(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subclause (1) was amended by regulation 7 Traffic Regulations 1976, Amendment No 18 (SR 1988/326) by inserting the words “specified motor vehicle or any”.
-- Regulation 90(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Regulation 90(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 90: revoked, on 1 April 2010, by [regulation 4](../2010/42-traffic-amendment-regulations-2010.md#DLM2758218) of the Traffic Amendment Regulations 2010 (SR 2010/42).
 
 </details>
+
+*\[Revoked\]*
 
 ### Alternative Fuel Systems
 
@@ -4067,51 +4016,7 @@ cls [96A](#DLM52065), [96B](#DLM52068)
 
 </details>
 
-<a id="DLM52620"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which are to come into force on 1 February 1977, consolidate with amendments the Traffic Regulations 1956 and the amendments of those regulations.
-
-The 1956 regulations have been rearranged, particularly those relating to driving rules, and in some cases have been redrafted so as to express in simpler language the obligations of motor drivers and others.
-
-The principal changes are as follows:
-
-- (1) Regulations [4 to 8](#DLM50830) replace the former provisions relating to keeping to the left, driving in lanes, changing direction, and overtaking, and take into account more fully the marking of lanes on roads, and define more particularly the circumstances under which different lanes may be used. Regulation [7](#DLM50837) includes a provision requiring vehicles turning to the right to move to the centre of the road in all cases, but permits a driver, in the interests of safety, to move to he side of the road and stop before making a turn.
-- (2) Regulation [9](#DLM50848) replaces the former provisions relating to a driver's obligations to give way at intersections. Subclauses [(1)](#DLM50848) and [(2)](#DLM50848) prescribe without material change the former provisions relating to stop signs and give way signs, and subclauses [(3)](#DLM50848) and [(4)](#DLM50848) re-enact the right-hand rule in simpler form but without altering its effect, except that subclause (4)(b) provides that a driver turning left must give way to a vehicle crossing the intersection from the opposite direction and turning to its right. The give way to the right provisions also apply where both vehicles are at stop signs or are both at give-way signs or are both turning right.
-- (3) Regulation [12](#DLM50859) amends the former provisions relating to pedestrian crossings, and permits a driver to pass over a pedestrian crossing that is being used by a pedestrian provided he passes over the crossing at least 4 m in front of the pedestrian.
-- (4) Regulation [14](#DLM50868) permits narrow and slow-moving invalid carriages to be driven on the footpath.
-- (5) Regulation [15](#DLM50870) extends the former requirements as to drivers' signals, and requires signals to be given when changing lanes or turning left.
-- (6) Regulation [18](#DLM50879) rewrites the former provisions as to traffic signals in the form of lights, in order to apply to the design of traffic signals now commonly in use.
-- (7) Regulation [21](#DLM50898) brings together the former provisions as to speed limits. A general open road speed limit of 80 kilometres an hour is fixed.
-- (8) Regulation [22](#DLM51012) relates to stopping and following distances. Subclause [(4)](#DLM51012) is a new provision prescribing the minimum distances to be observed by motor vehicles following other vehicles.
-- (9) Regulation [28](#DLM51037) replaces the former provisions relating to the emission of smoke or vapour, and includes a new provision in subclause [(2)](#DLM51037) specifying the method of measuring smoke or vapour.
-- (10) Regulation [29](#DLM51042) relates to noise, and includes a new provision that from a date to be fixed by the Minister of Transport new vehicles are to comply with the standards set out in Schedule [1](#DLM52466).
-- (11) Regulation [49](#DLM51191) includes a new provision empowering the Secretary for Transport to issue permits for excess loads, even though the vehicle does not travel beyond the boundary of the district of one local authority.
-- (12) Part [7](#DLM51525) relates to vehicle equipment, and some of the former provisions have been re-written in order to conform to equipment normally fitted to recent models of motor vehicles. In particular, lighting standards which are now in practice fitted to recent models are made compulsory for all new vehicles, but existing vehicles are not affected.
-- (13) Regulation [63(3)](#DLM51548) requires new heavy motor vehicles (except trailers) exceeding 9.2m in length to be equipped with additional direction-indicator lamps.
-- (14) Regulation [64](#DLM51555) requires new 2-axled trailers and articulated vehicles exceeding, in each case, 9.2m in length to carry additional side lamps, and also requires certain classes of motor vehicles to be equipped with lamps on the cab roof.
-- (15) Regulation [73](#DLM51600) includes a new requirement that all windows of new vehicles and all replacement glazing of existing vehicles must be of safety glass.
-- (16) Regulations [84](#DLM51667) and [85](#DLM51697) replace the former provisions relating to the issue of warrants of fitness, and extend them to certificates of fitness also. Regulation [84(8)](#DLM51667) is new, and requires testing authorities to keep a record of all warrants of fitness issued within the preceding 6 months.
-- (17) Part [10](#DLM52110), relating to traffic islands and road markings, is mainly new. It replaces the former provisions relating to safety zones, and prescribes the requirements to be followed by controlling authorities in the creation of traffic islands, lane-usage markings, warnings of stop signs and give-way signs, no stopping lines, special parking areas, and no-passing lines.
-- (18) Part [11](#DLM52138), relating to traffic signals, is new, and prescribes the requirements to be followed by controlling authorities in the erection of traffic signals.
-- (19) Part [12](#DLM52177) replaces, with considerable amendment, the provisions of Part 10 of the 1956 regulations relating to traffic signs. Signs are divided into the following classes:
-  - (a) Regulatory signs.
-  - (b) Parking signs.
-  - (c) Warning signs.
-  - (d) Pedestrian signs.
-  - (e) Information signs.
-  - (f) Vehicle-mounted signs.
-
-The various signs are no longer described by diagrams in the regulations themselves, but descriptions of the signs appear in Schedule [4](#DLM52487), which prescribes the colours to be used and the minimum dimensions of the signs and of letters and numerals used. These descriptions follow those of the National Roads Board Traffic Signs Manual, and will enable controlling authorities to use that manual in providing traffic signs.
-
-- (20) Regulation [136](#DLM52443) (offences) includes the following new offences:
-  - (a) With intent to deceive, displaying on a motor vehicle any altered warrant of certificate or certificate of fitness or other document issued under the regulations (para [(c)](#DLM52443)). The former provision related only to the person making the alteration.
-  - (b) Failing to comply with the directions given by any traffic sign or road marking duly erected or made, or doing any act prohibited by such a sign or marking (para. [(f)](#DLM52443)).
-
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in Gazette: 12 August 1976.
 
@@ -4119,13 +4024,17 @@ Date of notification in Gazette: 12 August 1976.
 
 ### 1 General
 
-This is an eprint of the Traffic Regulations 1976. It incorporates all the amendments to the regulations as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Traffic Regulations 1976. It incorporates all the amendments to the regulations as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Traffic Amendment Regulations 2010](../2010/42-traffic-amendment-regulations-2010.md#DLM2758211) (SR 2010/42)
 
 Policing Act 2008 (2008 No 72): [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
 
