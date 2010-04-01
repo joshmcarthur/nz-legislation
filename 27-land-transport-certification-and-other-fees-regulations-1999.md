@@ -10,9 +10,9 @@ gazetted: "1999-02-04"
 
 # Land Transport (Certification and Other Fees) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/27/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/27/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 April 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -285,6 +285,18 @@ A certifier or certifying organisation must pay to the Agency, in respect of eac
 
 </details>
 
+<a id="DLM2873400"></a>
+
+#### 8C Fee payable for Category A Left-hand Drive Vehicle Permit application
+
+The fee payable for a Category A Left-hand Drive Vehicle Permit application under clause 1 of Part 2 of the Schedule of Land Transport Rule: Steering Systems 2001 is $150.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8C: inserted, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/39-land-transport-certification-and-other-fees-amendment-regulations-2010.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2010 (SR 2010/39).
+
+</details>
+
 <a id="DLM275435"></a>
 
 #### 9 Fees to be inclusive of GST
@@ -377,7 +389,7 @@ Date of notification in *Gazette*: 31 January 2002.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Certification and Other Fees) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Certification and Other Fees) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -417,6 +429,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Certification and Other Fees) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/39-land-transport-certification-and-other-fees-amendment-regulations-2010.md) (SR 2010/39)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
