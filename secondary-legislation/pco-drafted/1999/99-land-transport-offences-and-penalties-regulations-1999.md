@@ -10,23 +10,23 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2009-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2009
+**Version as at:** 1 April 2010
 
 Michael Hardie Boys, Governor-General
 
-**Order In Council**
+**Order in Council**
 
 At Wellington this 31st day of March 1999
 
 Present:<br>The Right Hon W F Birch presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered in the Ministry of Transport.
+These regulations are administered by the Ministry of Transport.
 
 Pursuant to [section 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) of the Land Transport Act 1998, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -46,7 +46,7 @@ Pursuant to [section 167](../../../act/public/1998/110-land-transport-act-1998.m
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
+**the Act** means the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
 
 **Land Transport Rules** or **rules** means the ordinary rules made under [Part 11](../../../act/public/1998/110-land-transport-act-1998.md#DLM435178) of the Act or required to be treated as having been made under that Act
 
@@ -54,13 +54,13 @@ Pursuant to [section 167](../../../act/public/1998/110-land-transport-act-1998.m
 
 - (a) a provision of the Land Transport Rules; or
 - (b) a section of the Act; or
-- (c) a section of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229)
+- (c) a section of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229).
 
 (2) Every reference in these regulations to any provision includes every provision for the time being in force amending or made in substitution for that provision.
 
 (3) The brief descriptions given in the second column of [Schedule 1](#DLM280158), and the first column of [Schedule 1A](#DLM280187) and [Schedule 1B](#DLM280197), are intended only to be an indication of the content of the provisions they describe, and are not intended to be used in the interpretation of the provisions.
 
-(4) Abbreviations or terms used in the second column of Schedule [1](#DLM280158), and the first column of [Schedule 1A](#DLM280187) and [Schedule 1B](#DLM280197), have the meanings given to those abbreviations or terms in the Land Transport Rules.
+(4) Abbreviations or terms used in the second column of [Schedule 1](#DLM280158), and the first column of [Schedule 1A](#DLM280187) and [Schedule 1B](#DLM280197), have the meanings given to those abbreviations or terms in the Land Transport Rules.
 
 <details><summary>Amendment history</summary>
 
@@ -76,15 +76,15 @@ Pursuant to [section 167](../../../act/public/1998/110-land-transport-act-1998.m
 
 #### 2A Overloading offences
 
-For the purposes of the definition of the term **overloading offence** in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Act, an overloading offence is an offence—
+For the purposes of the definition of the term overloading offence in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Act, an **overloading offence** is an offence—
 
 - (a) referred to in [section 43](../../../act/public/1998/110-land-transport-act-1998.md#DLM434669) of the Act; or
 - (b) specified in [Schedule 1A](#DLM280187) or [Part 3](#DLM280504) of Schedule 1B.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2A: inserted on 25 January 2001, by [regulation 3](../2000/285-land-transport-offences-and-penalties-amendment-regulations-2000.md#DLM18265) of the Land Transport (Offences and Penalties) Amendment Regulations 2000 (SR 2000/285).
-- Regulation 2(b): substituted, on 27 February 2005, by [regulation 4](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306117) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
+- Regulation 2A: inserted, on 25 January 2001, by [regulation 3](../2000/285-land-transport-offences-and-penalties-amendment-regulations-2000.md#DLM18265) of the Land Transport (Offences and Penalties) Amendment Regulations 2000 (SR 2000/285).
+- Regulation 2A(b): substituted, on 27 February 2005, by [regulation 4](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306117) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 
 </details>
 
@@ -105,15 +105,14 @@ For the purposes of the definition of the term **overloading offence** in [secti
 
 (3) *\[Revoked\]*
 
-(4) To avoid doubt, the penalty applicable to a person who is liable on summary conviction for an overloading offence is specified by the scale in the applicable table in Part 3 of Schedule 1B.
+(4) To avoid doubt, the penalty applicable to a person who is liable on summary conviction for an overloading offence is specified by the scale in the applicable table in [Part 3](#DLM2093802) of Schedule 1B.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3(2)(a): substituted, on 27 February 2005, by [regulation 5(1)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306118) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 3(2)(b): substituted, on 27 February 2005, by [regulation 5(2)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306118) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Regulation 3(3): inserted, on 1 July 2002, by [regulation 3](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127885) of the Land Transport (Offences And Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
 - Regulation 3(3): revoked, on 27 February 2005, by [regulation 5(3)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306118) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Regulation 3(4): inserted, on 1 July 2002, by [regulation 3](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127885) of the Land Transport (Offences And Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
+- Regulation 3(4): added, on 1 July 2002, by [regulation 3](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127885) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
 - Regulation 3(4): amended, on 27 February 2005, by [regulation 5(4)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306118) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 
 </details>
@@ -122,12 +121,12 @@ For the purposes of the definition of the term **overloading offence** in [secti
 
 #### 4 Infringement offences
 
-(1) A breach of a provision specified in the first column of [Schedule 1](#DLM280158) for which an infringement fee is specified in [Schedule 1](#DLM280158) is an infringement offence against the Act.
+(1) A breach of a provision specified in the first column of [Schedule 1](#DLM280158) for which an infringement fee is specified in Schedule 1 is an infringement offence against the Act.
 
 (2) The infringement fee for an offence referred to in subclause (1) is,—
 
-- (a) In the case of an individual, the infringement fee specified in relation to that offence in the fifth column of [Schedule 1](#DLM280158) or the amount determined by the relevant scale set out in [Schedule 1B](#DLM280197) (as referenced in the third column of [Schedule 1](#DLM280158)):
-- (b) In the case of a body corporate, the infringement fee specified in relation to that offence in the sixth column of [Schedule 1](#DLM280158) or the amount determined by the relevant scale set out in [Schedule 1B](#DLM280197) (as referenced in the fourth column of [Schedule 1](#DLM280158)).
+- (a) in the case of an individual, the infringement fee specified in relation to that offence in the fifth column of [Schedule 1](#DLM280158) or the amount determined by the relevant scale set out in [Schedule 1B](#DLM280197) (as referenced in the third column of Schedule 1):
+- (b) in the case of a body corporate, the infringement fee specified in relation to that offence in the sixth column of [Schedule 1](#DLM280158) or the amount determined by the relevant scale set out in [Schedule 1B](#DLM280197) (as referenced in the fourth column of Schedule 1).
 
 (3) An offence against [section 51](../../../act/public/1998/110-land-transport-act-1998.md#DLM434681) of the Act is an infringement offence against the Act for which the infringement fee is $400.
 
@@ -146,14 +145,13 @@ For the purposes of the definition of the term **overloading offence** in [secti
 
 - Regulation 4(2)(a): amended, on 27 February 2005, by [regulation 6(1)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 4(2)(b): amended, on 27 February 2005, by [regulation 6(2)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Regulation 4(4): inserted, on 1 July 2002, by [regulation 4](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127886) of the Land Transport (Offences And Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
 - Regulation 4(4): revoked, on 27 February 2005, by [regulation 6(3)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Regulation 4(5): inserted, on 1 July 2002, by [regulation 4](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127886) of the Land Transport (Offences And Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
+- Regulation 4(5): added, on 1 July 2002, by [regulation 4](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127886) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
 - Regulation 4(5): amended, on 27 February 2005, by [regulation 6(4)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Regulation 4(6): inserted, on 1 July 2002, by [regulation 4](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127886) of the Land Transport (Offences And Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
+- Regulation 4(6): added, on 1 July 2002, by [regulation 4](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127886) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
 - Regulation 4(6): amended, on 27 February 2005, by [regulation 6(5)(a)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 4(6): amended, on 27 February 2005, by [regulation 6(5)(b)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Regulation 4(7): inserted, on 27 February 2005, by [regulation 6(6)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
+- Regulation 4(7): added, on 27 February 2005, by [regulation 6(6)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 
 </details>
 
@@ -164,11 +162,14 @@ For the purposes of the definition of the term **overloading offence** in [secti
 Despite anything in these regulations, a person may not be subject to proceedings with respect to a breach of—
 
 - (a) [clause 16(1)(a), (c)(ii), or (d)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) of the Land Transport (Driver Licensing) Rule 1999 if that person is, with respect to the same facts, being proceeded against for a breach of [section 31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) of the Act:
-- (b) [clause 8.9(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303653) of the Land Transport (Road User) Rule 2004 if that person is, with respect to the same facts, being proceeded against for a breach of another provision of a rule.
+- (b) [clause 8.9(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303653) of the Land Transport (Road User) Rule 2004 if that person is, with respect to the same facts, being proceeded against for a breach of another provision of a rule:
+- (c) clause 3.1 or 4.1 of Land Transport Rule: Traction Engines 2010 if that person is, with respect to the same facts, being proceeded against for a breach of [section 31(1)(a) or (c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4A: substituted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Regulation 4A(b): amended, on 1 April 2010, by [regulation 4(1)](../2010/40-land-transport-offences-and-penalties-amendment-regulations-2010.md#DLM2756917) of the Land Transport (Offences and Penalties) Amendment Regulations 2010 (SR 2010/40).
+- Regulation 4A(c): added, on 1 April 2010, by [regulation 4(2)](../2010/40-land-transport-offences-and-penalties-amendment-regulations-2010.md#DLM2756917) of the Land Transport (Offences and Penalties) Amendment Regulations 2010 (SR 2010/40).
 
 </details>
 
@@ -193,7 +194,7 @@ Despite anything in these regulations, a person may not be subject to proceeding
 - Regulation 5(1): amended, on 27 June 2005, by [regulation 3](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330057) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
 - Regulation 5(1)(a)(i): amended, on 20 July 2005, by [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Regulation 5(1)(a)(ii): amended, on 20 July 2005, by [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
-- Regulation 5(2): inserted, on 1 April 2002, by [regulation 4](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113148) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
+- Regulation 5(2): added, on 1 April 2002, by [regulation 4](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113148) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
 
 </details>
 
@@ -214,7 +215,7 @@ Despite anything in these regulations, a person may not be subject to proceeding
 
 - Regulation 6(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 6(1): amended, on 27 February 2005, by [regulation 8(1)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306122) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Regulation 6(3): inserted, on 27 February 2005, by [regulation 8(2)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306122) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
+- Regulation 6(3): added, on 27 February 2005, by [regulation 8(2)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306122) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 
 </details>
 
@@ -267,11 +268,11 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 
 (1) The following regulations are revoked:
 
-- (a) the Transport (Demerit Points) Regulations 1993 (SR 1993/6):
-- (b) the Land Transport (Offences) Regulations 1996 (SR 1996/339):
-- (c) the Land Transport (Offences) Amendment Regulations 1997 (SR 1997/343):
-- (d) the Transport (Demerit Points) Amendment Regulations 1999 (SR 1999/14):
-- (e) the Land Transport (Offences) Amendment Regulations 1999 (SR 1999/30).
+- (a) Transport (Demerit Points) Regulations 1993 (SR 1993/6):
+- (b) Land Transport (Offences) Regulations 1996 (SR 1996/339):
+- (c) Land Transport (Offences) Amendment Regulations 1997 (SR 1997/343):
+- (d) Transport (Demerit Points) Amendment Regulations 1999 (SR 1999/14):
+- (e) Land Transport (Offences) Amendment Regulations 1999 (SR 1999/30).
 
 (2) Nothing in [regulations 3](#DLM280128), [4](#DLM280135), or [6](#DLM280152) apply in respect of an offence committed before the commencement of these regulations, and every such offence must be dealt with as if these regulations had not been made.
 
@@ -281,18 +282,26 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 
 [rr 3](#DLM280128), [4](#DLM280135)
 
-| **Provision** | **Brief description** | **Maximum penalty on summary conviction for individual**<br>**($)** | **Maximum penalty on summary conviction for body corporate**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for body**<br>**corporate**<br>**($)** |
+<details><summary>Amendment history</summary>
+
+- Schedule 1: substituted, on 27 February 2005, by [regulation 9](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306123) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
+
+</details>
+
+| **Provision** | **Brief description** | **Maximum penalty on summary conviction for individual**<br>**($)** | **Maximum penalty on summary conviction for body corporate**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for body corporate**<br>**($)** |
 | --- | --- | --- | --- | --- | --- |
 | *Land Transport Act 1998:* |  |  |  |  |  |
-| [22A(3A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) | Contravention, without reasonable excuse, of a bylaw made under [section 22AB](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609705) or [22AC](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609707) | 1,000 | – | 150 | – |
-| [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Driving contrary to conditions of driver licence | – | – | 400 | 400 |
-| 79R | Person produces logbook with 1–5 omissions | – | – | 150 | – |
-| 79R | Person produces logbook with 6–10 omissions | – | – | 300 | – |
-| 79R | Person produces logbook with 11 or more omissions | – | – | 500 | – |
-| 79R | Person fails to produce log-book | – | – | 500 | – |
-| *Land Transport Management Act 2003* |  |  |  |  |  |
-| 54(1) | Person fails or refuses to pay toll | – | – | 40 | 40 |
-| Dangerous Goods 2005 (45001/1) |  |  |  |  |  |
+| [22A(3A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) | Contravention, without reasonable excuse, of a bylaw made under [section 22AB](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609705) or [22AC](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609707) | 1,000 | — | 150 | — |
+| [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Driving contrary to conditions of driver licence | — | — | 400 | 400 |
+| [36B(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434655) | Person uses traction engine in a public place without appropriate qualification | — | — | 400 | — |
+| [36B(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434655) | Person uses traction engine in public place without displaying current certificate of inspection | — | — | 200 | 200 |
+| [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 1–5 omissions | — | — | 150 | — |
+| [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 6–10 omissions | — | — | 300 | — |
+| [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 11 or more omissions | — | — | 500 | — |
+| [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person fails to produce logbook | — | — | 500 | — |
+| *Land Transport Management Act 2003:* |  |  |  |  |  |
+| [54(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227560) | Person fails or refuses to pay toll | — | — | 40 | 40 |
+| *Dangerous Goods 2005 (45001/1):* |  |  |  |  |  |
 | 10.1(1) | Person or organisation involved in activity related to transport of dangerous goods must undertake activity safely and in compliance with Dangerous Goods rule | 2,500 | 10,000 | 500 | 1,000 |
 | 10.1(2) | Person or organisation not specified in sections 10.2 to 10.6 of the rules but involved in activity relating to transport of dangerous goods must comply with relevant requirements of Dangerous Goods rule | 2,500 | 10,000 | 500 | 1,000 |
 | 10.1(3)(a) | Person or organisation transporting dangerous goods must comply with requirements in section 2 of the rules relating to dangerous goods in limited quantities, consumer commodities, small packages, routine diagnostic specimens, and low-risk biological products | 2,500 | 10,000 | 500 | 1,000 |
@@ -324,19 +333,22 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 10.4(b)(iv) | Driver or operator of road vehicle transporting dangerous goods must ensure vehicle stops at railway level crossings | 2,500 | 10,000 | 500 | 1,000 |
 | 10.4(c) | Driver or operator of road vehicle transporting dangerous goods must have undergone specific training on the transport of dangerous goods | 2,500 | 10,000 | 500 | 1,000 |
 | Section 10.4(d)(ii) | Driver or operator of road vehicle transporting dangerous goods must ensure that driver has current approved handler test certificate if required in section 9.2(1), unless section 10.4(d)(i) is complied with | 1,000 | 1,000 | 400 | 400 |
-| Section 10.4(e) | Driver or operator of road vehicle transporting dangerous goods must ensure that current approved handler test certificate is carried when driving and is made available to dangerous goods enforcement officer, police officer, or HSNO enforcement officer immediately on request, unless section 10.4(d)(i) is complied with | 1,000 | 1,000 | 55 | 55 |
+| 10.4(da) | Driver or operator of road vehicle transporting dangerous goods must ensure driver is supervised by a person who holds a current dangerous goods endorsement on his or her driver licence | 1,000 | 1,000 | 400 | 400 |
+| Section 10.4(e) | Driver or operator of road vehicle transporting dangerous goods must ensure that current approved handler test certificate is carried when driving and is made available to dangerous goods enforcement officer, constable, or HSNO enforcement officer immediately on request, unless section 10.4(d)(i) is complied with | 1,000 | 1,000 | 55 | 55 |
 | 10.4(f)(i) | Driver or operator of road vehicle transporting dangerous goods must ensure dangerous goods documentation is carried | 2,500 | 10,000 | 750 | 1,500 |
 | 10.4(f)(ii) | Driver or operator of road vehicle transporting dangerous goods must ensure dangerous goods documentation is secured in dangerous goods holder | 2,500 | 10,000 | 750 | 1,500 |
-| 10.4(f)(iii) | Driver or operator of road vehicle transporting dangerous goods must ensure that dangerous goods documentation is made available to dangerous goods enforcement officer, police officer, HSNO enforcement officer, or emergency services personnel immediately on request | 2,500 | 10,000 | 750 | 1,500 |
+| Section 10.4(f)(iii) | Driver or operator of road vehicle transporting dangerous goods must ensure that dangerous goods documentation is made available to dangerous goods enforcement officer, constable, HSNO enforcement officer, or emergency services personnel immediately on request | 2,500 | 10,000 | 750 | 1,500 |
 | 10.4(f)(iv) | Driver or operator of road vehicle transporting dangerous goods must ensure dangerous goods documentation is passed to the next person responsible for the transport or the handling of the dangerous goods | 7,500 | 37,500 | 1,500 | 7,500 |
 | 10.4(g) | Driver or operator of road vehicle transporting dangerous goods must ensure Schedule of Quantities is amended to record collection or delivery of dangerous goods | 2,500 | 10,000 | 250 | 750 |
 | 10.4(h) | Driver or operator of road vehicle transporting dangerous goods must ensure load plan is amended to record delivery or collection of dangerous goods and other goods from which dangerous goods must be segregated | 2,500 | 10,000 | 250 | 750 |
 | 10.5(a) | Driver or operator of rail vehicle transporting dangerous goods must have undergone specific training on the transport of dangerous goods | 2,500 | 10,000 | 500 | 1,000 |
-| 10.5(b)(i) | Driver or operator of railvehicle transporting dangerous goods must ensure dangerous goods documentation is carried | 2,500 | 10,000 | 750 | 1,500 |
-| 10.5(b)(ii) | Driver or operator of railvehicle transporting dangerous goods must ensure dangerous goods documentation is secured in dangerous goods holder | 2,500 | 10,000 | 750 | 1,500 |
-| 10.5(b)(iii) | Driver or operator of rail vehicle transporting dangerous goods must ensure dangerous goods documentation is made available to dangerous goods enforcement officer, police officer, HSNO enforcement officer, or emergency services personnel immediately on request | 2,500 | 10,000 | 750 | 1,500 |
-| 10.5(b)(iv) | Driver or operator of railvehicle transporting dangerous goods must ensure dangerous goods documentation is passed to the next person responsible for the transport or handling of the dangerous goods | 7,500 | 37,500 | 1,500 | 7,500 |
+| 10.5(b)(i) | Driver or operator of rail vehicle transporting dangerous goods must ensure dangerous goods documentation is carried | 2,500 | 10,000 | 750 | 1,500 |
+| 10.5(b)(ii) | Driver or operator of rail vehicle transporting dangerous goods must ensure dangerous goods documentation is secured in dangerous goods holder | 2,500 | 10,000 | 750 | 1,500 |
+| Section 10.5(b)(iii) | Driver or operator of rail vehicle transporting dangerous goods must ensure dangerous goods documentation is made available to dangerous goods enforcement officer, constable, HSNO enforcement officer, or emergency services personnel immediately on request | 2,500 | 10,000 | 750 | 1,500 |
+| 10.5(b)(iv) | Driver or operator of rail vehicle transporting dangerous goods must ensure dangerous goods documentation is passed to the next person responsible for the transport or handling of the dangerous goods | 7,500 | 37,500 | 1,500 | 7,500 |
 | 10.6 | Person or organisation employing person to carry out activity related to transport of dangerous goods must ensure employee complies with Dangerous Goods rule | 5,000 | 25,000 | 1,000 | 5,000 |
+| 10.7(a) | Supervisor must hold a current dangerous goods endorsement on supervisor's driver licence | 1,000 | 1,000 | 400 | 400 |
+| 10.7(b) | Supervisor must ensure driver complies with responsibilities | 2,500 | 10,000 | 500 | 1,000 |
 | *Door Retention Systems 2001 (32001/1):* |  |  |  |  |  |
 | 4.1 | Responsibilities of operators | 500 | 500 | 150 | 150 |
 | 4.2 | Responsibilities of repairers | 500 | 500 | 370 | 370 |
@@ -355,8 +367,8 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 4.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
 | 4.4 | Responsibilities of certifiers | 500 | 500 | 370 | 370 |
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
-| 4.7 | Responsibilities in relation to declarations | 2,000 | 2,000 | – | – |
-| *Glazing. Windscreen Wipe and Wash, and Mirrors 1999 (32012/1):* |  |  |  |  |  |
+| 4.7 | Responsibilities in relation to declarations | 2,000 | 2,000 | — | — |
+| *Glazing, Windscreen Wipe and Wash, and Mirrors 1999 (32012/1):* |  |  |  |  |  |
 | 7.1 | Responsibilities of operators | 500 | 500 | 150 | 150 |
 | 7.2 | Responsibilities of repairers | 500 | 500 | 370 | 370 |
 | 7.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
@@ -374,7 +386,7 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 8.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
 | 8.4 | Responsibilities of inspectors and inspecting organisations | 500 | 500 | 370 | 370 |
 | 8.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
-| *Heavy-vehicle Brakes 2006 (32015)*: |  |  |  |  |  |
+| *Heavy-vehicle Brakes 2006 (32015):* |  |  |  |  |  |
 | 10.1 | Responsibilities of operators | 500 | 500 | 150 | 150 |
 | 10.2 | Responsibilities of repairers | 500 | 500 | 370 | 370 |
 | 10.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
@@ -386,296 +398,287 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 4.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
 | 4.4 | Responsibilities of certifiers | 500 | 500 | 370 | 370 |
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
-| *[Land Transport (Driver Licensing) Rule 1999](100-land-transport-driver-licensing-rule-1999.md#DLM280561) (91001):* |  |  |  |  |  |
-| [16(1)(a)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives without being properly accompanied | – | – | 100 | – |
-| [16(1)(b)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Fails to display L plate as required for car | – | – | 100 | – |
-| [16(1)(c)(i)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Fails to display L plate as required for moped | – | – | 100 | – |
-| [16(1)(c)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives between hours of 10 pm and 5 am | – | – | 100 | – |
-| [16(1)(d)(i)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Fails to display L plate as required for motorcycle | – | – | 100 | – |
-| [16(1)(d)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives in breach of various specified conditions | – | – | 100 | – |
-| [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353) | Drives in breach of various specified conditions | – | – | 100 | – |
-| 37(2) | Person must surrender driver identification card as and when required under the Driver Licensing rule | 500 | - | - | - |
-| [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) | Drives in breach of automatic transmission condition |  | – | 100 | – |
-| 105 | Person must not deface, alter, or tamper with the characteristics, or features of, or information displayed on, a driver licence or driver identification card | 500 | - | - | - |
-| *[Land Transport (Road User) Rule 2004](../2004/427-land-transport-road-user-rule-2004.md#DLM302187) (61001):* |  |  |  |  |  |
-| 2.1(1) | Fail to drive as near as practicable to the left of the roadway | 1,000 | - | 150 | - |
-| 2.1(2) | Fail to allow impeded traffic to pass | 1,000 | - | 150 | - |
-| 2.2(2)(a) | Fail to move into slow vehicle bay | 1,000 | - | 150 | - |
-| 2.2(2)(b) | Fail to continue in slow vehicle bay | 1,000 | - | 150 | - |
-| 2.3(1)(a) | Use of unavailable lane | 1,000 | - | 150 |  |
-| 2.3(1)(b) | Use of lane to right of centre line unless passing | 1,000 | - | 150 | - |
-| 2.3(1)(c)(i) | Use of right-hand lane of 3-lane roadway | 1,000 | - | 150 | - |
-| 2.3(1)(c)(ii) | Inappropriate use of centre lane of 3-lane roadway | 1,000 | - | 150 | - |
-| 2.3(1)(d) | Use of lane to right of no passing lane | 1,000 | - | 150 | - |
-| 2.3(1)(e) | Use of area to right of traffic cones or other delineators | 1,000 | - | 150 | - |
-
-| **Provision** | **Brief description** | **Maximum penalty on summary conviction for individual**<br>**($)** | **Maximum penalty on summary conviction for body corporate**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for body corporate**<br>**($)** |
-| --- | --- | --- | --- | --- | --- |
-| 2.3(1)(f) | Unauthorised use of special vehicle lane | 1,000 | - | 150 | - |
-| 2.3(2)(a) | Fail to drive within lane | 1,000 | - | 150 | - |
-| 2.3(2)(b) | Unsafe manoeuvre from lane | 1,000 | - | 150 | - |
-| 2.3(5) | Impede progress of light rail vehicle by turning across track or safety zone | 1,000 | - | 150 | - |
-| 2.4 | Inappropriate use of marked lane at intersection | 1,000 | - | 150 | - |
-| 2.5(1)(a) | Fail to move to left before turning left | 1,000 | - | 150 | - |
-| 2.5(1)(b) | Fail to keep to left when turning left | 1,000 | - | 150 | - |
-| 2.5(2)(a) | Fail to move to right before turning right | 1,000 | - | 150 | - |
-| 2.5(2)(b) | Fail to turn directly when turning right | 1,000 | - | 150 | - |
-| 2.6(1) | Unsafe passing | 1,000 | - | 150 | - |
-| 2.6(3) | Impeding vehicle when passing | 1,000 | - | 150 | - |
-| 2.7(a) | Unauthorised pass on right at intersection | 1,000 | - | 150 | - |
-| 2.7(b) | Unauthorised pass on right at flush median | 1,000 | - | 150 | - |
-| 2.8 | Unauthorised pass on left | 1,000 | - | 150 | - |
-| 2.9 | Pass to right of no-passing line | 1,000 | - | 150 | - |
-| 2.10 | Pass vehicle at school crossing point or pedestrian crossing | 1,000 | - | 150 | - |
-| 2.11(1) | Pass vehicle stopped at level crossing | 1,000 | - | 150 | - |
-| 2.11(2) | Unauthorised pass of vehicle at or within 60 m of level crossing | 1,000 | - | 150 | - |
-| 2.12(1) | Enter motorway at a speed or manner that creates danger | 1,000 | - | 150 | - |
-| 2.12(2) | Stop or park on motorway | 1,000 | - | 150 | - |
-| 2.12(3) | Drive in emergency stopping lane | 1,000 | - | 150 | - |
-| 2.12(4) | Reverse or U-turn on motorway | 1,000 | - | 150 | - |
-| 2.13 | Drive motor vehicle along footpath | 1,000 | - | 150 | - |
-| 2.14 | Drive on lawn etc, adjacent to or part of road | 1,000 | - | 150 | - |
-| 3.2(1)(b)(i) | Driver facing green disc signal fails to proceed with due regard for safety | 1,000 | - | 150 | - |
-| 3.2(1)(b)(ii) | Driver facing green disc signal fails to give way to pedestrians, riders of mobility devices, and riders of wheeled recreational devices lawfully crossing roadway | 1,000 | - | 150 | - |
-| 3.2(1)(b)(iii) | Driver turning at green disc signal fails to give way to motor vehicles and cycles lawfully proceeding straight ahead | 1,000 | - | 150 | - |
-| 3.2(1)(c) | Driver facing green disc signal and turning left fails to give way to traffic approaching from the opposite direction and turning right | 1,000 | - | 150 | - |
-| 3.2(2) | Pedestrian, rider of mobility device, or rider of wheeled recreational device proceeds across roadway when special signal is red | 10 | — | — | — |
-| 3.2(4)(a) | Driver enters controlled area when yellow signal displayed | 1,000 | - | 150 | - |
-| 3.2(4)(b) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when yellow signal displayed unless special signal displayed | 10 | - | - | - |
-| 3.2(5)(a) | Driver of vehicle enters controlled area when red signal displayed | 1,000 | - | 150 | - |
-| 3.2(5)(a) | Cyclist enters controlled area beyond cycle limit line when red signal displayed | 1,000 | - | 150 | - |
-| 3.2(5)(b) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when red signal displayed unless special signal displayed | 10 | - | - | - |
-| 3.3(1)(a) | Driver proceeds in direction indicated by green arrow without due regard for safety | 1,000 | - | 150 | - |
-| 3.3(1)(b) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when green arrow signal displayed unless special signal displayed | 10 | - | - | - |
-| 3.3(2)(a) | Driver enters controlled area when yellow arrow signal displayed | 1,000 | - | 150 | - |
-| 3.3(2)(b) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when yellow arrow signal displayed unless special signal displayed | 10 | - | - | - |
-| 3.3(3)(a) | Driver enters controlled area when red arrow signal displayed | 1,000 | - | 150 | - |
-| 3.3(3)(b) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when red arrow signal displayed unless special signal displayed | 10 | - | - | - |
-| 3.5(1) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when red human figure displayed | 10 | - | - | - |
-| 3.6(2) | Driver of light rail vehicle enters controlled area when yellow T signal displayed | 1,000 | - | 150 | - |
-| 3.6(2) | Driver of bus enters controlled area when yellow B signal displayed | 1,000 | - | 150 | - |
-| 3.6(4) | Driver of light rail vehicle enters controlled area when red T signal displayed | 1,000 | - | 150 | - |
-| 3.6(4) | Driver of bus enters controlled area when red B signal displayed | 1,000 | - | 150 | - |
-| 3.7(2) | Cyclist fails to stop outside controlled area when yellow cycle signal displayed | 1,000 | - | 150 | - |
-| 3.7(3) | Cyclist enters controlled area when red cycle signal displayed | 1,000 | - | 150 | - |
-| 3.8(2) | Fail to comply with hand-held stop sign | 1,000 | - | 150 | - |
-| 3.9 | Fail to comply with school patrol sign | 1,000 | - | 150 | - |
-| 3.10(2) | Driver fails to signal intention to stop or reduce speed | 1,000 | - | 150 | - |
-| 3.10(3) | Driver fails to signal intention to move to right | 1,000 | - | 150 | - |
-| 3.10(4) | Driver fails to signal intention to move to left | 1,000 | - | 150 | - |
-| 3.10(5)(a) | Driver intending to leave roundabout at first exit fails to indicate left before entering | 1,000 | - | 150 | - |
-| 3.10(5)(b) | Driver intending to leave roundabout more than half way round fails to indicate right before entering | 1,000 | - | 150 | - |
-| 3.10(6) | Driver fails to indicate left immediately before intended exit from roundabout | 1,000 | - | 150 | - |
-| 3.11 | Driver fails to make way for emergency vehicle etc | 1,000 | - | 150 | - |
-| 3.12 | Driver fails to make way for medical practitioner, pilot vehicle etc | 1,000 | - | 150 | - |
-| 4.1(1)(a) | Driver fails to stop at stop sign | 1,000 | - | 150 | - |
-| 4.1(1)(b) | Driver fails to give way at stop sign | 1,000 | - | 150 | - |
-| 4.1(2) | Driver fails to give way at give-way sign | 1,000 | - | 150 | - |
-| 4.1(3) | Driver fails to give way at give-way sign controlling a one-way section of road | 1,000 | — | 100 | — |
-| 4.2(2) | Driver of vehicle changing lanes or turning fails to give way to vehicle not changing lanes or turning | 1,000 | - | 150 | - |
-| 4.2(2A) | Driver of left-turning vehicle fails to give way to an approaching right-turning vehicle | 1,000 | - | 150 | - |
-| 4.2(3) | Driver at intersection fails to give way to vehicle approaching or crossing from right | 1,000 | - | 150 | - |
-| 4.4 | Driver fails to give way to road user on footpath when entering/exiting driveway | 1,000 | - | 150 | - |
-| 4.5(1) | Increase speed when approaching intersection | 1,000 | - | 150 | - |
-| 4.5(2) | Enter intersection when passage blocked | 1,000 | - | 150 | - |
-| 4.6(1) | Driver entering roundabout fails to give way | 1,000 | - | 150 | - |
-| 4.6(2) | Driver intending to leave roundabout less than half-way round fails to enter from left-hand or designated lane | 1,000 | - | 150 | - |
-| 4.6(3) | Driver intending to leave roundabout half-way round fails to enter from designated lane/use lane reserved for another movement | 1,000 | - | 150 | - |
-| 4.6(4) | Driver intending to leave roundabout more than halfway round fails to enter from right-hand or designated lane | 1,000 | - | 150 | - |
-| 4.7 | Impede light rail vehicle | 1,000 | - | 150 | - |
-| 5.1(1) | Driver exceeds, applicable permanent, etc, speed limit | 1,000 | - | as per scale set out in [Schedule 1B](#DLM280197) | - |
-| 5.3 | Drive at speed below minimum speed limit in a minimum-speed lane | 1,000 | - | 150 | - |
-| 5.4(1) | Driver exceeds 90 km/h when towing, using a rigid towing connection, vehicle other than a motorcycle or all terrain vehicle | 1,000 | - | as per scale set out in [Schedule 1B](#DLM280197) | - |
-| 5.4(2) | Driver exceeds 50 km/h when towing, using a non-rigid towing connection, vehicle other than a motorcycle or all terrain vehicle | 1,000 | — | as per scale set out in Schedule 1B | — |
-| 5.4(3) | Driver exceeds 30 km/h when towing mechanically disabled motorcycle or all terrain vehicle | 1,000 | - | as per scale set out in [Schedule 1B](#DLM280197) | - |
-| 5.4(4) | Driver of vehicle other than cycle, moped, motorcycle, or all terrain vehicle exceeds 90 km/h when towing trailer | 1,000 | - | as per scale set out in [Schedule 1B](#DLM280197) | - |
-| 5.4(5) | Driver of cycle, moped, motorcycle, or all terrain vehicle exceeds 40 km/h when towing trailer | 1,000 | — | as per scale set out in Schedule 1B | — |
-| 5.5(1) | Driver of heavy motor vehicle exceeds 90 km/h | 1,000 | - | as per scale set out in [Schedule 1B](#DLM280197) | - |
-| 5.5(2) | Driver of heavy motor vehicle without springs exceeds 45 km/h | 1,000 | - | as per scale set out in [Schedule 1B](#DLM280197) | - |
-| 5.6(1)(a) | Driver of motor vehicle meeting, etc, stationary school bus fails to drive with due care | 1,000 | - | 150 | - |
-| 5.6(1)(b) | Driver of motor vehicle overtaking school bus exceeds 20 km/h | 1,000 | - | as per scale set out in [Schedule 1B](#DLM280197) | - |
-| 5.6(2) | Driver of school bus exceeding 2 000 kg exceeds 80 km/h | 1,000 | - | as per scale set out in [Schedule 1B](#DLM280197) | - |
-| 5.7(2) | Exceed 10 km/h driving light rail vehicle in shared zone | 1,000 | - | as per scale set out in Schedule [1B](#DLM280197) | - |
-| 5.7(3) | Driver of light rail vehicle exceeds maximum speed specified in safety system | 1,000 | - | as per scale set out in [Schedule 1B](#DLM280197) | - |
-| 5.8 | Exceed 20 km/h when passing signed accident, etc | 1,000 | - | as per scale set out in [Schedule 1B](#DLM280197) | - |
-| 5.9(1) | Exceed speed for stopping distance in lane | 1,000 | - | 150 | - |
-| 5.9(2) | Exceed speed for stopping distance on road not marked in lanes | 1,000 | - | 150 | - |
-| 5.9(3) | Drive too close to vehicle in front | 1,000 | - | 150 | - |
-| 5.9(4) | Drive at less than minimum stopping distance for speed | 1,000 | - | 150 | - |
-| 6.1 | Park, etc, vehicle without due care | 1,000 | 1,000 | 60 | 60 |
-| 6.2 | Park, etc, vehicle on roadway when practicable to park on road margin | 1,000 | 1,000 | 40 | 40 |
-| 6.3(1) | Park, etc, vehicle on bend, etc | 1,000 | 1,000 | 40 | 40 |
-| 6.3(2) | Unauthorised parking, etc, on or within 6 m of intersection | 1,000 | 1,000 | 60 | 60 |
-| 6.4(1) | Park contrary to traffic sign, etc | - | 1,000 | as per scale set out in [Schedule 1B](#DLM280197) | as per scale set out in [Schedule 1B](#DLM280197) |
-| 6.4(1A) | Park, etc, in parking area reserved for disabled persons | 1,000 | 1,000 | 150 | 150 |
-| 6.4(4) | Park, etc, on broken yellow lines | 1,000 | 1,000 | 60 | 60 |
-| 6.5(1) | Park, etc, vehicle on pedestrian crossing | 1,000 | 1,000 | 60 | 60 |
-| 6.5(2)(a) | Park, etc, vehicle within 6 m of driver's approach to pedestrian crossing | 1,000 | 1,000 | 60 | 60 |
-| 6.5(2)(b) | Park, etc, vehicle in signed/marked area on driver's approach to pedestrian crossing | 1,000 | 1,000 | 60 | 60 |
-| 6.6 | Park, etc, vehicle in special vehicle lane | 1,000 | 1,000 | 60 | 60 |
-| 6.7 | Park, etc, vehicle on traffic island or flush median | 1,000 | 1,000 | 40 | 40 |
-| 6.8(1) | Park, etc, vehicle within 6 m of bus stop sign | 1,000 | 1,000 | 40 | 40 |
-| 6.9(1) | Vehicle obstructs entrance or exit of driveway | 1,000 | 1,000 | 40 | 40 |
-| 6.10 | Park, etc, vehicle near fire hydrant | 1,000 | 1,000 | 40 | 40 |
-| 6.11 | Park, etc, vehicle alongside another stopped motor vehicle | 1,000 | 1,000 | 60 | 60 |
-| 6.12 | Fail to park, etc, vehicle parallel to road | 1,000 | 1,000 | 40 | 40 |
-| 6.13 | Fail to park, etc, vehicle at angle when required | 1,000 | 1,000 | 40 | 40 |
-| 6.14 | Park, etc, vehicle on footpath/cycle path | 1,000 | 1,000 | 40 | 40 |
-| 6.15 | Park, etc, vehicle of unauthorised class on reserved area | 1,000 | 1,000 | 60 | 60 |
-| 6.16 | Park, etc, on loading zone | 1,000 | 1,000 | 40 | 40 |
-| 6.17(a) | Stop, etc, on level crossing | 1,000 | 1,000 | 150 | 150 |
-| 6.17(b) | Stop, etc, near level crossing so as to obscure view | 1,000 | 1,000 | 150 | 150 |
-| 6.18(1) | Park goods vehicle at angle during hours of darkness | 1,000 | 1,000 | 60 | 60 |
-| 6.19 | Park trailer on roadway for more than 7 days | 1,000 | 1,000 | 60 | 60 |
-| 7.1(1) | Riding dangerously | 1,000 | - | 150 | - |
-| 7.1(2) | Driver permits riding dangerously | 1,000 | - | 150 | - |
-| 7.1(3) | Alight from/board a moving motor vehicle or light rail vehicle | 1,000 | - | 150 | - |
-| 7.1(4) | Operate motorcycle carrying more than 2 persons | 1,000 | - | 600 | - |
-| 7.2(1) | Cause hazard with motor vehicle doors | 1,000 | - | 150 | - |
-| 7.2(2) | Driver of school bus, etc, fails to ensure doors shut when vehicle in motion | 1,000 | - | 150 | - |
-| 7.3(1) | Operate unsafe vehicle | 1,000 | - | 600 | - |
-| 7.3(2) | Operate vehicle with unsafe load | 1,000 | - | 600 | - |
-| 7.3(3) | Operate vehicle with insecure load | 1,000 | - | 600 | - |
-| 7.3(4) | Operate vehicle with load dragging on roadway | 1,000 | - | 600 | - |
-| 7.3(5) | Tow caravan with occupant | 1,000 | - | 150 | - |
-| 7.3A | Driver uses mobile phone while driving a vehicle | 1,000 | — | 80 | — |
-| 7.4(1) | Operate vehicle that creates excessive noise | 1,000 | - | 50 | - |
-| 7.4(2) | Create excessive noise within or on vehicle | 1,000 | - | 50 | - |
-| 7.4(5)(a) | Unreasonable use of warning device | 1,000 | - | 150 | - |
-| 7.4(5)(b) | Make unreasonably loud noise from warning device | 1,000 | - | 150 | - |
-| 7.4(6) | Operate siren on emergency vehicle not readily identifiable as such | 1,000 | - | 150 | - |
-| 7.5 | Operate smoky vehicle | 1,000 | - | 150 | - |
-| 7.6 | Driver fails to ensure passenger under 5 uses child restraint | 1,000 | - | 150 | - |
-| 7.7 | Driver fails to ensure passenger aged 5-7 uses child restraint or seat belt | 1,000 | - | 150 | - |
-| 7.8 | Driver fails to ensure passenger aged 8–14 wears seat belt | 1,000 | - | 150 | - |
-| 7.9 | Driver permits unrestrained passenger under 15 in front seat | 1,000 | - | 150 | - |
-| 7.10 | Fail to wear seat belt and keep it fastened | 1,000 | - | 150 | - |
-| 7.12(1) | Drive or ride all terrain vehicle, motorcycle, or moped without securely fastened approved helmet | 1,000 | - | 50 | - |
-| 7.12(7) | Drive or ride all terrain vehicle, motorcycle, or moped with damaged, etc, safety helmet | 1,000 | - | 50 | - |
-| 7.15 | Fail to produce safety helmet for inspection | 1,000 | - | 150 | - |
-| 7.16(2) | Fail to remove dangerous substance from road | 1,000 | - | 280 | - |
-| 7.16(3) | Fail to report dangerous substance on road | 1,000 | - | 280 | - |
-| 7.17(2) | Driver in convoy fails to leave space for passing vehicles | 1,000 | - | 150 | - |
-| 7.18(1) | Driver of light vehicle tows more than 1 trailer | 1,000 | - | 150 | - |
-| 7.18(4) | Tow a vehicle other than trailer during hours of darkness without lights | 1,000 | - | 150 | - |
-| 7.18(5) | Tow trailer without adequate coupling | 1,000 | - | 150 | - |
-| 7.18(6) | Tow motorcycle or all terrain vehicle that is not mechanically disabled | 1,000 | - | 150 | - |
-| 7.19 | Drive vehicle fitted with unretracted and unlocked outrigger | 1,000 | - | 150 | - |
-| 7.20 | Drive dual steering vehicle from left-hand position unless carrying out task for which vehicle constructed or evaluating vehicle | 1,000 | - | 150 | - |
-
-| **Provision** | **Brief description** | **Maximum penalty on summary conviction for individual**<br>**($)** | **Maximum penalty on summary conviction for body corporate**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for body corporate**<br>**($)** |
-| --- | --- | --- | --- | --- | --- |
-| 7.21(1) | Operate motor vehicle carrying loaded firearm | 1,000 | - | 150 | - |
-| 7.22 | Fail to exercise due care towards ridden and driven animals | 1,000 | - | 55 | - |
-| 7.23(2) | Driver drives small passenger service vehicle without displaying approved sign about child safety locks | 2,000 | 10,000 | 400 | 2,000 |
-| 7.23(3) | Driver drives small passenger service vehicle with child safety lock operated without request | 2,000 | 10,000 | 400 | 2,000 |
-| 8.1(1) | Operate motorcycle without adequate footrests | 1,000 | - | 150 | - |
-| 8.1(2) | Driver fails to ensure footrests used | 1,000 | - | 150 | - |
-| 8.2 | Operate motor vehicle on road without ready means of entrance and exit | 1,000 | - | 150 | - |
-| 8.3(1) | Use lighting equipment that dazzles, etc | 1,000 | - | 150 | - |
-| 8.3(2)(a) | Fail to dip headlamps for other driver | 1,000 | - | 150 | - |
-| 8.3(2)(b) | Fail to dip headlamps at controlled intersection, etc | 1,000 | - | 150 | - |
-| 8.3(2)(c) | Fail to dip headlamps when vehicle parked | 1,000 | - | 150 | - |
-| 8.3(3) | Fail to use headlamps during hours of darkness | 1,000 | - | 150 | - |
-| 8.3(4) | Fail to use position lamps during hours of darkness | 1,000 | - | 150 | - |
-| 8.3(5) | Driver of a moped or motorcycle manufactured on or after 1 January 1980 fails to use headlamps or daytime running lamps at times other than hours of darkness | 1,000 | — | 100 | — |
-| 8.4(1) | Inappropriate use of fog lamp | 1,000 | - | 150 | - |
-| 8.4(2)(a) | Use work lamp on vehicle when not stationary or moving slowly | 1,000 | - | 150 | - |
-| 8.4(2)(b) | Use work lamp on vehicle other than to illuminate a scene | 1,000 | - | 150 | - |
-| 8.5(1) | Unauthorised use of beacon | 1,000 | - | 150 | - |
-| 8.5(2) | Unauthorised use of alternate flashing headlamps | 1,000 | - | 150 | - |
-| 8.6 | Unauthorised use of hazard lamps | 1,000 | - | 150 | - |
-| 8.7(1) | Park, etc, unlit vehicle during hours of darkness | 1,000 | - | 150 | - |
-| 8.7(2) | Park, etc, goods vehicle during hours of darkness without rearward facing position lamp | 1,000 | - | 150 | - |
-| 8.7(3) | Fail to use position lamp(s) or dipped-beam headlamp(s) when stopped temporarily | 1,000 | - | 150 | - |
-| 8.8 | Fail to keep forward windscreen clear | 1,000 | - | 150 | - |
-| 8.9(1) | Fail to keep motor vehicle in appropriate condition | 500 | 500 | 150 | 150 |
-| 8.9(3) | Fail to comply with load height/weight limits and conditions on certificate of loading: |  |  |  |  |
-|  | breach of height limit | 1,000 | 1,000 | 150 | 150 |
-|  | breach of weight specifications | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1B](#DLM280197) | as per scale set out in [Schedule 1B](#DLM280197) |
-| 8.10(1)(a) | Fail to operate within load height/gross mass limits specified on certificate of loading: |  |  |  |  |
-|  | breach of height limit | 1,000 | 1,000 | 600 | 600 |
-|  | breach of gross mass limit | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1B](#DLM280197) | as per scale set out in [Schedule 1B](#DLM280197) |
-| 8.10(1)(b) | Fail to operate within static roll threshold compliance certificate limits: |  |  |  |  |
-|  | breach of height limit | 1,000 | 1,000 | 600 | 600 |
-|  | breach of gross mass limit | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1B](#DLM280197) | as per scale set out in [Schedule 1B](#DLM280197) | as per scale set out in [Schedule 1B](#DLM280197) |
-| 8.10(2)(a) | Fail to carry static roll threshold compliance certificate | 1,000 | - | 150 | - |
-| 8.10(2)(b) | Fail to produce static roll threshold compliance certificate | 1,000 | - | 150 | - |
-| 9.1(2) | Driver fails to give way to rail vehicle on level crossing | 20,000 | - | 150 | - |
-| 9.1(3) | Walk across level crossing when risk of collision with rail vehicle | 20,000 | - | 150 | - |
-| 9.1(4) | Drive, etc, vehicle, or animal across level crossing when risk of collision with rail vehicle | 20,000 | - | 150 | - |
-| 9.2(1)(a) | Fail to comply with stop sign at level crossing | 1,000 | - | 150 | - |
-| 9.2(1)(b) | Fail to remain stationary at stop sign until level crossing clear | 1,000 | - | 150 | - |
-| 9.2(2) | Driver fails to give way to rail vehicle at level crossing controlled by give-way sign | 1,000 | - | 150 | - |
-| 9.2(3) | Driver enters controlled area of level crossing when red signal displayed | 1,000 | - | 150 | - |
-| 9.2(4) | Driver enters controlled area of level crossing when barrier arm lowered | 1,000 | - | 150 | - |
-| 9.3 | Driver enters level crossing when passage or exit blocked | 1,000 | - | 2 | - |
-| 9.4 | Driver fails to comply with passenger service vehicle requirements at level crossing | 1,000 | - | 150 | - |
-| 10.1(1) | Driver fails to give way at pedestrian crossing | 1,000 | - | 150 | - |
-| 10.1(2) | Driver enters pedestrian crossing when passage blocked | 1,000 | - | 150 | - |
-| 10.2(1) | Driver of vehicle fails to give way to pedestrian on shared zone | 1,000 | - | 150 | - |
-| 10.2(2) | Pedestrian in shared zone unduly impedes passage of vehicle in shared zone | 35 | - | - | - |
-| 11.1(1) | Pedestrian fails to remain on footpath | 35 | - | - | - |
-| 11.1(2) | Drive mobility device on roadway when practicable to drive on footpath | 35 | - | - | - |
-| 11.1(3) | Pedestrian driver of mobility device using roadway fails to keep to edge of roadway | 35 | - | - | - |
-| 11.1(4) | Operate mobility device or wheeled recreational device without care/inconsiderately/at hazardous speed on footpath | 1,000 | - | 100 | - |
-| 11.1(5) | Driver of wheeled recreational device on footpath fails to give way to pedestrians, drivers of mobility devices | 1,000 | - | 50 | - |
-| 11.1(6) | Pedestrian unduly impedes mobility device or wheeled recreational device on footpath or a moped or motorcycle permitted to use the footpath | 35 | - | - | - |
-| 11.1A(2) | Person uses a shared path without care or consideration or in a hazardous manner | 35 | — | — | — |
-| 11.1A(3) | Rider of cycle, mobility device, or wheeled recreational device operates cycle or device on a shared path at a hazardous speed | 1,000 | — | 100 | — |
-| 11.1A(4) | Failure to give priority on a shared path | 35 | — | — | — |
-| 11.2(a) | Fail to remain in safety zone when waiting to board light rail vehicle | 35 | - | - | - |
-| 11.2(b) | Fail to remain on footpath until light rail vehicle stopped | 35 | - | - | - |
-| 11.3 | Pedestrian/rider of mobility device fails to use pedestrian crossing, etc, within 20 m | 35 | - | - | - |
-| 11.4(1) | Pedestrian/rider of mobility device/wheeled recreational device fails to cross road at right angle to roadway | 35 | - | - | - |
-| 11.5 | Pedestrian/rider of mobility device/wheeled recreational device on pedestrian crossing fails to give vehicle time to give way | 35 | - | - | - |
-| 11.6 | Pedestrian/rider of mobility device/wheeled recreational device loiters on pedestrian crossing, etc | 35 | - | - | - |
-| 11.7 | Carry passenger on cycle or moped if not on pillion or infant seat | 1,000 | - | 55 | - |
-| 11.8(1) | Ride bicycle without securely fastened approved helmet | 1,000 | - | 55 | - |
-| 11.8(4) | Cyclist fails to ensure person carried on trailer being towed wearing securely fastened approved helmet | 1,000 | - | 55 | - |
-| 11.8(6) | Fail to produce helmet or exemption for inspection | 1,000 | - | 55 | - |
-| 11.9(1) | Ride cycle/moped when towing vehicle other than trailer | 1,000 | - | 55 | - |
-| 11.9(2) | Rider permits cycle/mobility device/wheeled recreational device to be towed | 1,000 | - | 55 | - |
-| 11.10 | Ride cycle or moped abreast | 1,000 | - | 55 | - |
-| 11.11(1) | Ride cycle/moped on footpath, lawn, etc | 1,000 | - | 55 | - |
-| 11.12(1) | Ride cycle during hours of darkness without headlamp, reflector and rearward-facing position lamp | 1,000 | - | 55 | - |
-| 11.12(2) | Ride cycle during hours of darkness without pedal reflectors or wearing reflecting material | 1,000 | - | 55 | - |
-| 11.13 | Ride moped during hours of darkness without headlamp, reflector and rearward-facing position lamp | 1,000 | - | 55 | - |
-| 11.14(1) | Fail to keep ridden animal on road margin | 1,000 | - | 55 | - |
-| 11.14(2) | Fail to keep ridden animal on left of roadway | 1,000 | - | 55 | - |
-| 11.14(3) | Ride animal on right of more than 1 other ridden animal or of vehicle | 1,000 | - | 55 | - |
-| 11.14(4) | Ride animal on footpath etc | 1,000 | - | 55 | - |
-| 11.14(5) | Person moving untethered animals fails to exercise due care or minimise disruption to traffic | 1,000 | - | 55 | - |
-| 11.15(a) | Rider on roadway fails to keep led animal on left | 1,000 | - | 55 | - |
-| 11.15(b) | Rider on road margin fails to keep between led animal and roadway | 1,000 | - | 55 | - |
-| 11.15(c) | Rider leading animal fails to exercise due care to other road users | 1,000 | 150 | - | - |
-| 11.16(1)(a) | Operator of animal-drawn vehicle during hours of darkness fails to display white light visible for at least 100m on right-hand side of front of vehicle | 1,000 | - | 55 | - |
-| 11.16(1)(b) | Operator of animal-drawn vehicle during hours of darkness fails to display red light visible for at least 100m to rear of vehicle | 1,000 | - | 55 | - |
-| 11.16(3) | Operate animal-drawn vehicle during hours of darkness with lamp displaying other than red to rear or displaying or reflecting red light to front | 1,000 | - | 55 | - |
-| 11.17 | Driver of light rail vehicle fails to take due care to enable other driver to move safely from light rail vehicle's path | 1,000 | - | 150 | - |
+| *Land Transport (Driver Licensing) Rule 1999 (91001):* |  |  |  |  |  |
+| [16(1)(a)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives without being properly accompanied | — | — | 100 | — |
+| [16(1)(b)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Fails to display L plate as required for car | — | — | 100 | — |
+| [16(1)(c)(i)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Fails to display L plate as required for moped | — | — | 100 | — |
+| [16(1)(c)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives between hours of 10 pm and 5 am | — | — | 100 | — |
+| [16(1)(d)(i)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Fails to display L plate as required for motorcycle | — | — | 100 | — |
+| [16(1)(d)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives in breach of various specified conditions | — | — | 100 | — |
+| [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353) | Drives in breach of various specified conditions | — | — | 100 | — |
+| [37(2)](100-land-transport-driver-licensing-rule-1999.md#DLM281510) | Person must surrender driver identification card as and when required under the Driver Licensing rule | 500 | — | — | — |
+| [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) | Drives in breach of automatic transmission condition | — | — | 100 | — |
+| [105](100-land-transport-driver-licensing-rule-1999.md#DLM282207) | Person must not deface, alter, or tamper with the characteristics, or features of, or information displayed on, a driver licence or driver identification card | 500 | — | — | — |
+| *Land Transport (Road User) Rule 2004 (61001):* |  |  |  |  |  |
+| [2.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303041) | Fail to drive as near as practicable to the left of the roadway | 1,000 | — | 150 | — |
+| [2.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303041) | Fail to allow impeded traffic to pass | 1,000 | — | 150 | — |
+| [2.2(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303042) | Fail to move into slow vehicle bay | 1,000 | — | 150 | — |
+| [2.2(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303042) | Fail to continue in slow vehicle bay | 1,000 | — | 150 | — |
+| [2.3(1)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303043) | Use of unavailable lane | 1,000 | — | 150 | — |
+| [2.3(1)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303043) | Use of lane to right of centre line unless passing | 1,000 | — | 150 | — |
+| [2.3(1)(c)(i)](../2004/427-land-transport-road-user-rule-2004.md#DLM303043) | Use of right-hand lane of 3-lane roadway | 1,000 | — | 150 | — |
+| [2.3(1)(c)(ii)](../2004/427-land-transport-road-user-rule-2004.md#DLM303043) | Inappropriate use of centre lane of 3-lane roadway | 1,000 | — | 150 | — |
+| [2.3(1)(d)](../2004/427-land-transport-road-user-rule-2004.md#DLM303043) | Use of lane to right of no passing lane | 1,000 | — | 150 | — |
+| [2.3(1)(e)](../2004/427-land-transport-road-user-rule-2004.md#DLM303043) | Use of area to right of traffic cones or other delineators | 1,000 | — | 150 | — |
+| [2.3(1)(f)](../2004/427-land-transport-road-user-rule-2004.md#DLM303043) | Unauthorised use of special vehicle lane | 1,000 | — | 150 | — |
+| [2.3(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303043) | Fail to drive within lane | 1,000 | — | 150 | — |
+| [2.3(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303043) | Unsafe manoeuvre from lane | 1,000 | — | 150 | — |
+| [2.3(5)](../2004/427-land-transport-road-user-rule-2004.md#DLM303043) | Impede progress of light rail vehicle by turning across track or safety zone | 1,000 | — | 150 | — |
+| [2.4](../2004/427-land-transport-road-user-rule-2004.md#DLM303044) | Inappropriate use of marked lane at intersection | 1,000 | — | 150 | — |
+| [2.5(1)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303046) | Fail to move to left before turning left | 1,000 | — | 150 | — |
+| [2.5(1)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303046) | Fail to keep to left when turning left | 1,000 | — | 150 | — |
+| [2.5(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303046) | Fail to move to right before turning right | 1,000 | — | 150 | — |
+| [2.5(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303046) | Fail to turn directly when turning right | 1,000 | — | 150 | — |
+| [2.6(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303048) | Unsafe passing | 1,000 | — | 150 | — |
+| [2.6(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303048) | Impeding vehicle when passing | 1,000 | — | 150 | — |
+| [2.7(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303049) | Unauthorised pass on right at intersection | 1,000 | — | 150 | — |
+| [2.7(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303049) | Unauthorised pass on right at flush median | 1,000 | — | 150 | — |
+| [2.8](../2004/427-land-transport-road-user-rule-2004.md#DLM303050) | Unauthorised pass on left | 1,000 | — | 150 | — |
+| [2.9](../2004/427-land-transport-road-user-rule-2004.md#DLM303051) | Pass to right of no-passing line | 1,000 | — | 150 | — |
+| [2.10](../2004/427-land-transport-road-user-rule-2004.md#DLM303052) | Pass vehicle at school crossing point or pedestrian crossing | 1,000 | — | 150 | — |
+| [2.11(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303053) | Pass vehicle stopped at level crossing | 1,000 | — | 150 | — |
+| [2.11(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303053) | Unauthorised pass of vehicle at or within 60 m of level crossing | 1,000 | — | 150 | — |
+| [2.12(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) | Enter motorway at a speed or manner that creates danger | 1,000 | — | 150 | — |
+| [2.12(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) | Stop or park on motorway | 1,000 | — | 150 | — |
+| [2.12(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) | Drive in emergency stopping lane | 1,000 | — | 150 | — |
+| [2.12(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) | Reverse or U-turn on motorway | 1,000 | — | 150 | — |
+| [2.13](../2004/427-land-transport-road-user-rule-2004.md#DLM303057) | Drive motor vehicle along footpath | 1,000 | — | 150 | — |
+| [2.14](../2004/427-land-transport-road-user-rule-2004.md#DLM303058) | Drive on lawn etc, adjacent to or part of road | 1,000 | — | 150 | — |
+| [3.2(1)(b)(i)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver facing green disc signal fails to proceed with due regard for safety | 1,000 | — | 150 | — |
+| [3.2(1)(b)(ii)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver facing green disc signal fails to give way to pedestrians, riders of mobility devices, and riders of wheeled recreational devices lawfully crossing roadway | 1,000 | — | 150 | — |
+| [3.2(1)(b)(iii)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver turning at green disc signal fails to give way to motor vehicles and cycles lawfully proceeding straight ahead | 1,000 | — | 150 | — |
+| [3.2(1)(c)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver facing green disc signal and turning left fails to give way to traffic approaching from the opposite direction and turning right | 1,000 | — | 150 | — |
+| [3.2(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Pedestrian, rider of mobility device, or rider of wheeled recreational device proceeds across roadway when special signal is red | 10 | — | — | — |
+| [3.2(4)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver enters controlled area when yellow signal displayed | 1,000 | — | 150 | — |
+| [3.2(4)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when yellow signal displayed unless special signal displayed | 10 | — | — | — |
+| [3.2(5)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver of vehicle enters controlled area when red signal displayed | 1,000 | — | 150 | — |
+| [3.2(5)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Cyclist enters controlled area beyond cycle limit line when red signal displayed | 1,000 | — | 150 | — |
+| [3.2(5)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when red signal displayed unless special signal displayed | 10 | — | — | — |
+| [3.3(1)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303063) | Driver proceeds in direction indicated by green arrow without due regard for safety | 1,000 | — | 150 | — |
+| [3.3(1)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303063) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when green arrow signal displayed unless special signal displayed | 10 | — | — | — |
+| [3.3(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303063) | Driver enters controlled area when yellow arrow signal displayed | 1,000 | — | 150 | — |
+| [3.3(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303063) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when yellow arrow signal displayed unless special signal displayed | 10 | — | — | — |
+| [3.3(3)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303063) | Driver enters controlled area when red arrow signal displayed | 1,000 | — | 150 | — |
+| [3.3(3)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303063) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when red arrow signal displayed unless special signal displayed | 10 | — | — | — |
+| [3.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303065) | Pedestrian, rider of mobility device, or rider of wheeled recreational device enters roadway when red human figure displayed | 10 | — | — | — |
+| [3.6(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303066) | Driver of light rail vehicle enters controlled area when yellow T signal displayed | 1,000 | — | 150 | — |
+| [3.6(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303066) | Driver of bus enters controlled area when yellow B signal displayed | 1,000 | — | 150 | — |
+| [3.6(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303066) | Driver of light rail vehicle enters controlled area when red T signal displayed | 1,000 | — | 150 | — |
+| [3.6(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303066) | Driver of bus enters controlled area when red B signal displayed | 1,000 | — | 150 | — |
+| [3.7(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303067) | Cyclist fails to stop outside controlled area when yellow cycle signal displayed | 1,000 | — | 150 | — |
+| [3.7(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303067) | Cyclist enters controlled area when red cycle signal displayed | 1,000 | — | 150 | — |
+| [3.8(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303068) | Fail to comply with hand-held stop sign | 1,000 | — | 150 | — |
+| [3.9](../2004/427-land-transport-road-user-rule-2004.md#DLM303069) | Fail to comply with school patrol sign | 1,000 | — | 150 | — |
+| [3.10(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303071) | Driver fails to signal intention to stop or reduce speed | 1,000 | — | 150 | — |
+| [3.10(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303071) | Driver fails to signal intention to move to right | 1,000 | — | 150 | — |
+| [3.10(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303071) | Driver fails to signal intention to move to left | 1,000 | — | 150 | — |
+| [3.10(5)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303071) | Driver intending to leave roundabout at first exit fails to indicate left before entering | 1,000 | — | 150 | — |
+| [3.10(5)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303071) | Driver intending to leave roundabout more than half way round fails to indicate right before entering | 1,000 | — | 150 | — |
+| [3.10(6)](../2004/427-land-transport-road-user-rule-2004.md#DLM303071) | Driver fails to indicate left immediately before intended exit from roundabout | 1,000 | — | 150 | — |
+| [3.11](../2004/427-land-transport-road-user-rule-2004.md#DLM303072) | Driver fails to make way for emergency vehicle etc | 1,000 | — | 150 | — |
+| [3.12](../2004/427-land-transport-road-user-rule-2004.md#DLM303073) | Driver fails to make way for medical practitioner, pilot vehicle etc | 1,000 | — | 150 | — |
+| [4.1(1)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) | Driver fails to stop at stop sign | 1,000 | — | 150 | — |
+| [4.1(1)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) | Driver fails to give way at stop sign | 1,000 | — | 150 | — |
+| [4.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) | Driver fails to give way at give-way sign | 1,000 | — | 150 | — |
+| [4.1(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) | Driver fails to give way at give-way sign controlling a one-way section of road | 1,000 | — | 100 | — |
+| [4.2(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) | Driver of vehicle changing lanes or turning fails to give way to vehicle not changing lanes or turning | 1,000 | — | 150 | — |
+| [4.2(2A)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) | Driver of left-turning vehicle fails to give way to an approaching right-turning vehicle | 1,000 | — | 150 | — |
+| [4.2(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) | Driver at intersection fails to give way to vehicle approaching or crossing from right | 1,000 | — | 150 | — |
+| [4.4](../2004/427-land-transport-road-user-rule-2004.md#DLM303078) | Driver fails to give way to road user on footpath when entering/exiting driveway | 1,000 | — | 150 | — |
+| [4.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303079) | Increase speed when approaching intersection | 1,000 | — | 150 | — |
+| [4.5(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303079) | Enter intersection when passage blocked | 1,000 | — | 150 | — |
+| [4.6(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303080) | Driver entering roundabout fails to give way | 1,000 | — | 150 | — |
+| [4.6(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303080) | Driver intending to leave roundabout less than half-way round fails to enter from left-hand or designated lane | 1,000 | — | 150 | — |
+| [4.6(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303080) | Driver intending to leave roundabout half-way round fails to enter from designated lane/use lane reserved for another movement | 1,000 | — | 150 | — |
+| [4.6(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303080) | Driver intending to leave roundabout more than half-way round fails to enter from right-hand or designated lane | 1,000 | — | 150 | — |
+| [4.7](../2004/427-land-transport-road-user-rule-2004.md#DLM303081) | Impede light rail vehicle | 1,000 | — | 150 | — |
+| [5.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303083) | Driver exceeds, applicable permanent, etc, speed limit | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
+| [5.3](../2004/427-land-transport-road-user-rule-2004.md#DLM303085) | Drive at speed below minimum speed limit in a minimum-speed lane | 1,000 | — | 150 | — |
+| [5.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303086) | Driver exceeds 90 km/h when towing, using a rigid towing connection, vehicle other than a motorcycle or all terrain vehicle | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
+| [5.4(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303086) | Driver exceeds 50 km/h when towing, using a non-rigid towing connection, vehicle other than a motorcycle or all terrain vehicle | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
+| [5.4(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303086) | Driver exceeds 30 km/h when towing mechanically disabled motorcycle or all terrain vehicle | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
+| [5.4(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303086) | Driver of vehicle other than cycle, moped, motorcycle, or all terrain vehicle exceeds 90 km/h when towing trailer | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
+| [5.4(5)](../2004/427-land-transport-road-user-rule-2004.md#DLM303086) | Driver of cycle, moped, motorcycle, or all terrain vehicle exceeds 40 km/h when towing trailer | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
+| [5.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303087) | Driver of heavy motor vehicle exceeds 90 km/h | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
+| [5.5(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303087) | Driver of heavy motor vehicle without springs exceeds 45 km/h | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
+| [5.6(1)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303088) | Driver of motor vehicle meeting, etc, stationary school bus fails to drive with due care | 1,000 | — | 150 | — |
+| [5.6(1)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303088) | Driver of motor vehicle overtaking school bus exceeds 20 km/h | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
+| [5.6(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303088) | Driver of school bus exceeding 2 000 kg exceeds 80 km/h | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
+| [5.7(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303089) | Exceed 10 km/h driving light rail vehicle in shared zone | 1,000 | — | as per scale set out in Schedule [1B](#DLM280197) | — |
+| [5.7(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303089) | Driver of light rail vehicle exceeds maximum speed specified in safety system | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
+| [5.8](../2004/427-land-transport-road-user-rule-2004.md#DLM303091) | Exceed 20 km/h when passing signed accident, etc | 1,000 | — | as per scale set out in [Schedule 1B](#DLM280197) | — |
+| [5.9(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303092) | Exceed speed for stopping distance in lane | 1,000 | — | 150 | — |
+| [5.9(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303092) | Exceed speed for stopping distance on road not marked in lanes | 1,000 | — | 150 | — |
+| [5.9(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303092) | Drive too close to vehicle in front | 1,000 | — | 150 | — |
+| [5.9(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303092) | Drive at less than minimum stopping distance for speed | 1,000 | — | 150 | — |
+| [6.1](../2004/427-land-transport-road-user-rule-2004.md#DLM303097) | Park, etc, vehicle without due care | 1,000 | 1,000 | 60 | 60 |
+| [6.2](../2004/427-land-transport-road-user-rule-2004.md#DLM303098) | Park, etc, vehicle on roadway when practicable to park on road margin | 1,000 | 1,000 | 40 | 40 |
+| [6.3(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303099) | Park, etc, vehicle on bend, etc | 1,000 | 1,000 | 40 | 40 |
+| [6.3(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303099) | Unauthorised parking, etc, on or within 6 m of intersection | 1,000 | 1,000 | 60 | 60 |
+| [6.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park contrary to traffic sign, etc | — | 1,000 | as per scale set out in [Schedule 1B](#DLM280197) | as per scale set out in [Schedule 1B](#DLM280197) |
+| [6.4(1A)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park, etc, in parking area reserved for disabled persons | 1,000 | 1,000 | 150 | 150 |
+| [6.4(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park, etc, on broken yellow lines | 1,000 | 1,000 | 60 | 60 |
+| [6.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303601) | Park, etc, vehicle on pedestrian crossing | 1,000 | 1,000 | 60 | 60 |
+| [6.5(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303601) | Park, etc, vehicle within 6 m of driver’s approach to pedestrian crossing | 1,000 | 1,000 | 60 | 60 |
+| [6.5(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303601) | Park, etc, vehicle in signed/marked area on driver’s approach to pedestrian crossing | 1,000 | 1,000 | 60 | 60 |
+| [6.6](../2004/427-land-transport-road-user-rule-2004.md#DLM303602) | Park, etc, vehicle in special vehicle lane | 1,000 | 1,000 | 60 | 60 |
+| [6.7](../2004/427-land-transport-road-user-rule-2004.md#DLM303603) | Park, etc, vehicle on traffic island or flush median | 1,000 | 1,000 | 40 | 40 |
+| [6.8(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303604) | Park, etc, vehicle within 6 m of bus stop sign | 1,000 | 1,000 | 40 | 40 |
+| [6.9(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303605) | Vehicle obstructs entrance or exit of driveway | 1,000 | 1,000 | 40 | 40 |
+| [6.10](../2004/427-land-transport-road-user-rule-2004.md#DLM303606) | Park, etc, vehicle near fire hydrant | 1,000 | 1,000 | 40 | 40 |
+| [6.11](../2004/427-land-transport-road-user-rule-2004.md#DLM303607) | Park, etc, vehicle alongside another stopped motor vehicle | 1,000 | 1,000 | 60 | 60 |
+| [6.12](../2004/427-land-transport-road-user-rule-2004.md#DLM303608) | Fail to park, etc, vehicle parallel to road | 1,000 | 1,000 | 40 | 40 |
+| [6.13](../2004/427-land-transport-road-user-rule-2004.md#DLM303609) | Fail to park, etc, vehicle at angle when required | 1,000 | 1,000 | 40 | 40 |
+| [6.14](../2004/427-land-transport-road-user-rule-2004.md#DLM303610) | Park, etc, vehicle on footpath/cycle path | 1,000 | 1,000 | 40 | 40 |
+| [6.15](../2004/427-land-transport-road-user-rule-2004.md#DLM303611) | Park, etc, vehicle of unauthorised class on reserved area | 1,000 | 1,000 | 60 | 60 |
+| [6.16](../2004/427-land-transport-road-user-rule-2004.md#DLM303613) | Park, etc, on loading zone | 1,000 | 1,000 | 40 | 40 |
+| [6.17(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303614) | Stop, etc, on level crossing | 1,000 | 1,000 | 150 | 150 |
+| [6.17(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303614) | Stop, etc, near level crossing so as to obscure view | 1,000 | 1,000 | 150 | 150 |
+| [6.18(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303615) | Park goods vehicle at angle during hours of darkness | 1,000 | 1,000 | 60 | 60 |
+| [6.19](../2004/427-land-transport-road-user-rule-2004.md#DLM303616) | Park trailer on roadway for more than 7 days | 1,000 | 1,000 | 60 | 60 |
+| [7.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303619) | Riding dangerously | 1,000 | — | 150 | — |
+| [7.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303619) | Driver permits riding dangerously | 1,000 | — | 150 | — |
+| [7.1(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303619) | Alight from/board a moving motor vehicle or light rail vehicle | 1,000 | — | 150 | — |
+| [7.1(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303619) | Operate motorcycle carrying more than 2 persons | 1,000 | — | 600 | — |
+| [7.2(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303620) | Cause hazard with motor vehicle doors | 1,000 | — | 150 | — |
+| [7.2(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303620) | Driver of school bus, etc, fails to ensure doors shut when vehicle in motion | 1,000 | — | 150 | — |
+| [7.3(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303621) | Operate unsafe vehicle | 1,000 | — | 600 | — |
+| [7.3(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303621) | Operate vehicle with unsafe load | 1,000 | — | 600 | — |
+| [7.3(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303621) | Operate vehicle with insecure load | 1,000 | — | 600 | — |
+| [7.3(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303621) | Operate vehicle with load dragging on roadway | 1,000 | — | 600 | — |
+| [7.3(5)](../2004/427-land-transport-road-user-rule-2004.md#DLM303621) | Tow caravan with occupant | 1,000 | — | 150 | — |
+| [7.3A](../2004/427-land-transport-road-user-rule-2004.md#DLM2510830) | Driver uses mobile phone while driving a vehicle | 1,000 | — | 80 | — |
+| [7.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303622) | Operate vehicle that creates excessive noise | 1,000 | — | 50 | — |
+| [7.4(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303622) | Create excessive noise within or on vehicle | 1,000 | — | 50 | — |
+| [7.4(5)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303622) | Unreasonable use of warning device | 1,000 | — | 150 | — |
+| [7.4(5)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303622) | Make unreasonably loud noise from warning device | 1,000 | — | 150 | — |
+| [7.4(6)](../2004/427-land-transport-road-user-rule-2004.md#DLM303622) | Operate siren on emergency vehicle not readily identifiable as such | 1,000 | — | 150 | — |
+| [7.5](../2004/427-land-transport-road-user-rule-2004.md#DLM303623) | Operate smoky vehicle | 1,000 | — | 150 | — |
+| [7.6](../2004/427-land-transport-road-user-rule-2004.md#DLM303624) | Driver fails to ensure passenger under 5 uses child restraint | 1,000 | — | 150 | — |
+| [7.7](../2004/427-land-transport-road-user-rule-2004.md#DLM303625) | Driver fails to ensure passenger aged 5–7 uses child restraint or seat belt | 1,000 | — | 150 | — |
+| [7.8](../2004/427-land-transport-road-user-rule-2004.md#DLM303626) | Driver fails to ensure passenger aged 8–14 wears seat belt | 1,000 | — | 150 | — |
+| [7.9](../2004/427-land-transport-road-user-rule-2004.md#DLM303627) | Driver permits unrestrained passenger under 15 in front seat | 1,000 | — | 150 | — |
+| [7.10](../2004/427-land-transport-road-user-rule-2004.md#DLM303628) | Fail to wear seat belt and keep it fastened | 1,000 | — | 150 | — |
+| [7.12(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303630) | Drive or ride all terrain vehicle, motorcycle, or moped without securely fastened approved helmet | 1,000 | — | 50 | — |
+| [7.12(7)](../2004/427-land-transport-road-user-rule-2004.md#DLM303630) | Drive or ride all terrain vehicle, motorcycle, or moped with damaged, etc, safety helmet | 1,000 | — | 50 | — |
+| [7.15](../2004/427-land-transport-road-user-rule-2004.md#DLM303633) | Fail to produce safety helmet for inspection | 1,000 | — | 150 | — |
+| [7.16(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303634) | Fail to remove dangerous substance from road | 1,000 | — | 280 | — |
+| [7.16(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303634) | Fail to report dangerous substance on road | 1,000 | — | 280 | — |
+| [7.17(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303635) | Driver in convoy fails to leave space for passing vehicles | 1,000 | — | 150 | — |
+| [7.18(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303638) | Driver of light vehicle tows more than 1 trailer | 1,000 | — | 150 | — |
+| [7.18(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303638) | Tow a vehicle other than trailer during hours of darkness without lights | 1,000 | — | 150 | — |
+| [7.18(5)](../2004/427-land-transport-road-user-rule-2004.md#DLM303638) | Tow trailer without adequate coupling | 1,000 | — | 150 | — |
+| [7.18(6)](../2004/427-land-transport-road-user-rule-2004.md#DLM303638) | Tow motorcycle or all terrain vehicle that is not mechanically disabled | 1,000 | — | 150 | — |
+| [7.19](../2004/427-land-transport-road-user-rule-2004.md#DLM303640) | Drive vehicle fitted with unretracted and unlocked outrigger | 1,000 | — | 150 | — |
+| [7.20](../2004/427-land-transport-road-user-rule-2004.md#DLM303641) | Drive dual steering vehicle from left-hand position unless carrying out task for which vehicle constructed or evaluating vehicle | 1,000 | — | 150 | — |
+| [7.21(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303642) | Operate motor vehicle carrying loaded firearm | 1,000 | — | 150 | — |
+| [7.22](../2004/427-land-transport-road-user-rule-2004.md#DLM303643) | Fail to exercise due care towards ridden and driven animals | 1,000 | — | 55 | — |
+| [7.23(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM2510839) | Driver drives small passenger service vehicle without displaying approved sign about child safety locks | 2,000 | 10,000 | 400 | 2,000 |
+| [7.23(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM2510839) | Driver drives small passenger service vehicle with child safety lock operated without request | 2,000 | 10,000 | 400 | 2,000 |
+| [8.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303645) | Operate motorcycle without adequate footrests | 1,000 | — | 150 | — |
+| [8.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303645) | Driver fails to ensure footrests used | 1,000 | — | 150 | — |
+| [8.2](../2004/427-land-transport-road-user-rule-2004.md#DLM303646) | Operate motor vehicle on road without ready means of entrance and exit | 1,000 | — | 150 | — |
+| [8.3(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Use lighting equipment that dazzles, etc | 1,000 | — | 150 | — |
+| [8.3(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Fail to dip headlamps for other driver | 1,000 | — | 150 | — |
+| [8.3(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Fail to dip headlamps at controlled intersection, etc | 1,000 | — | 150 | — |
+| [8.3(2)(c)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Fail to dip headlamps when vehicle parked | 1,000 | — | 150 | — |
+| [8.3(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Fail to use headlamps during hours of darkness | 1,000 | — | 150 | — |
+| [8.3(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Fail to use position lamps during hours of darkness | 1,000 | — | 150 | — |
+| [8.3(5)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Driver of a moped or motorcycle manufactured on or after 1 January 1980 fails to use headlamps or daytime running lamps at times other than hours of darkness | 1,000 | — | 100 | — |
+| [8.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303648) | Inappropriate use of fog lamp | 1,000 | — | 150 | — |
+| [8.4(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303648) | Use work lamp on vehicle when not stationary or moving slowly | 1,000 | — | 150 | — |
+| [8.4(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303648) | Use work lamp on vehicle other than to illuminate a scene | 1,000 | — | 150 | — |
+| [8.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303649) | Unauthorised use of beacon | 1,000 | — | 150 | — |
+| [8.5(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303649) | Unauthorised use of alternate flashing headlamps | 1,000 | — | 150 | — |
+| [8.6](../2004/427-land-transport-road-user-rule-2004.md#DLM303650) | Unauthorised use of hazard lamps | 1,000 | — | 150 | — |
+| [8.7(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303651) | Park, etc, unlit vehicle during hours of darkness | 1,000 | — | 150 | — |
+| [8.7(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303651) | Park, etc, goods vehicle during hours of darkness without rearward facing position lamp | 1,000 | — | 150 | — |
+| [8.7(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303651) | Fail to use position lamp(s) or dipped-beam headlamp(s) when stopped temporarily | 1,000 | — | 150 | — |
+| [8.8](../2004/427-land-transport-road-user-rule-2004.md#DLM303652) | Fail to keep forward windscreen clear | 1,000 | — | 150 | — |
+| [8.9(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303653) | Fail to keep motor vehicle in appropriate condition | 500 | 500 | 150 | 150 |
+| [8.9(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303653) | Fail to comply with load height/weight limits and conditions on certificate of loading: |  |  |  |  |
+|  | \_\_\_\_ breach of height limit | 1,000 | 1,000 | 150 | 150 |
+|  | \_\_\_\_ breach of weight specifications | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1B](#DLM280197) | as per scale set out in [Schedule 1B](#DLM280197) |
+| [8.10(1)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303654) | Fail to operate within load height/gross mass limits specified on certificate of loading: |  |  |  |  |
+|  | \_\_\_\_ breach of height limit | 1,000 | 1,000 | 600 | 600 |
+|  | \_\_\_\_ breach of gross mass limit | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1B](#DLM280197) | as per scale set out in [Schedule 1B](#DLM280197) |
+| [8.10(1)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303654) | Fail to operate within static roll threshold compliance certificate limits: |  |  |  |  |
+|  | \_\_\_\_ breach of height limit | 1,000 | 1,000 | 600 | 600 |
+|  | \_\_\_\_ breach of gross mass limit | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1B](#DLM280197) | as per scale set out in [Schedule 1B](#DLM280197) |
+| [8.10(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303654) | Fail to carry static roll threshold compliance certificate | 1,000 | — | 150 | — |
+| [8.10(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303654) | Fail to produce static roll threshold compliance certificate | 1,000 | — | 150 | — |
+| [9.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303656) | Driver fails to give way to rail vehicle on level crossing | 20,000 | — | 150 | — |
+| [9.1(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303656) | Walk across level crossing when risk of collision with rail vehicle | 20,000 | — | 150 | — |
+| [9.1(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303656) | Drive, etc, vehicle, or animal across level crossing when risk of collision with rail vehicle | 20,000 | — | 150 | — |
+| [9.2(1)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303658) | Fail to comply with stop sign at level crossing | 1,000 | — | 150 | — |
+| [9.2(1)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303658) | Fail to remain stationary at stop sign until level crossing clear | 1,000 | — | 150 | — |
+| [9.2(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303658) | Driver fails to give way to rail vehicle at level crossing controlled by give-way sign | 1,000 | — | 150 | — |
+| [9.2(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303658) | Driver enters controlled area of level crossing when red signal displayed | 1,000 | — | 150 | — |
+| [9.2(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303658) | Driver enters controlled area of level crossing when barrier arm lowered | 1,000 | — | 150 | — |
+| [9.3](../2004/427-land-transport-road-user-rule-2004.md#DLM303659) | Driver enters level crossing when passage or exit blocked | 1,000 | — | 150 | — |
+| [9.4](../2004/427-land-transport-road-user-rule-2004.md#DLM303660) | Driver fails to comply with passenger service vehicle requirements at level crossing | 1,000 | — | 150 | — |
+| [10.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303663) | Driver fails to give way at pedestrian crossing | 1,000 | — | 150 | — |
+| [10.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303663) | Driver enters pedestrian crossing when passage blocked | 1,000 | — | 150 | — |
+| [10.2(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303664) | Driver of vehicle fails to give way to pedestrian on shared zone | 1,000 | — | 150 | — |
+| [10.2(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303664) | Pedestrian in shared zone unduly impedes passage of vehicle in shared zone | 35 | — | — | — |
+| [11.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Pedestrian fails to remain on footpath | 35 | — | — | — |
+| [11.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Drive mobility device on roadway when practicable to drive on footpath | 35 | — | — | — |
+| [11.1(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Pedestrian driver of mobility device using roadway fails to keep to edge of roadway | 35 | — | — | — |
+| [11.1(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Operate mobility device or wheeled recreational device without care/inconsiderately/at hazardous speed on footpath | 1,000 | — | 100 | — |
+| [11.1(5)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Driver of wheeled recreational device on footpath fails to give way to pedestrians, drivers of mobility devices | 1,000 | — | 50 | — |
+| [11.1(6)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Pedestrian unduly impedes mobility device or wheeled recreational device on footpath or a moped or motorcycle permitted to use the footpath | 35 | — | — | — |
+| [11.1A(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM2510854) | Person uses a shared path without care or consideration or in a hazardous manner | 35 | — | — | — |
+| [11.1A(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM2510854) | Rider of cycle, mobility device, or wheeled recreational device operates cycle or device on a shared path at a hazardous speed | 1,000 | — | 100 | — |
+| [11.1A(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM2510854) | Failure to give priority on a shared path | 35 | — | — | — |
+| [11.2(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303668) | Fail to remain in safety zone when waiting to board light rail vehicle | 35 | — | — | — |
+| [11.2(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303668) | Fail to remain on footpath until light rail vehicle stopped | 35 | — | — | — |
+| [11.3](../2004/427-land-transport-road-user-rule-2004.md#DLM303669) | Pedestrian/rider of mobility device fails to use pedestrian crossing, etc, within 20 m | 35 | — | — | — |
+| [11.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303670) | Pedestrian/rider of mobility device/wheeled recreational device fails to cross road at right angle to roadway | 35 | — | — | — |
+| [11.5](../2004/427-land-transport-road-user-rule-2004.md#DLM303671) | Pedestrian/rider of mobility device/wheeled recreational device on pedestrian crossing fails to give vehicle time to give way | 35 | — | — | — |
+| [11.6](../2004/427-land-transport-road-user-rule-2004.md#DLM303672) | Pedestrian/rider of mobility device/wheeled recreational device loiters on pedestrian crossing, etc | 35 | — | — | — |
+| [11.7](../2004/427-land-transport-road-user-rule-2004.md#DLM303674) | Carry passenger on cycle or moped if not on pillion or infant seat | 1,000 | — | 55 | — |
+| [11.8(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303675) | Ride bicycle without securely fastened approved helmet | 1,000 | — | 55 | — |
+| [11.8(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303675) | Cyclist fails to ensure person carried on trailer being towed wearing securely fastened approved helmet | 1,000 | — | 55 | — |
+| [11.8(6)](../2004/427-land-transport-road-user-rule-2004.md#DLM303675) | Fail to produce helmet or exemption for inspection | 1,000 | — | 55 | — |
+| [11.9(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303676) | Ride cycle/moped when towing vehicle other than trailer | 1,000 | — | 55 | — |
+| [11.9(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303676) | Rider permits cycle/mobility device/wheeled recreational device to be towed | 1,000 | — | 55 | — |
+| [11.10](../2004/427-land-transport-road-user-rule-2004.md#DLM303677) | Ride cycle or moped abreast | 1,000 | — | 55 | — |
+| [11.11(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303678) | Ride cycle/moped on footpath, lawn, etc | 1,000 | — | 55 | — |
+| [11.12(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303679) | Ride cycle during hours of darkness without headlamp, reflector and rearward-facing position lamp | 1,000 | — | 55 | — |
+| [11.12(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303679) | Ride cycle during hours of darkness without pedal reflectors or wearing reflecting material | 1,000 | — | 55 | — |
+| [11.13](../2004/427-land-transport-road-user-rule-2004.md#DLM303680) | Ride moped during hours of darkness without headlamp, reflector and rearward-facing position lamp | 1,000 | — | 55 | — |
+| [11.14(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303682) | Fail to keep ridden animal on road margin | 1,000 | — | 55 | — |
+| [11.14(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303682) | Fail to keep ridden animal on left of roadway | 1,000 | — | 55 | — |
+| [11.14(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303682) | Ride animal on right of more than 1 other ridden animal or of vehicle | 1,000 | — | 55 | — |
+| [11.14(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303682) | Ride animal on footpath etc | 1,000 | — | 55 | — |
+| [11.14(5)](../2004/427-land-transport-road-user-rule-2004.md#DLM303682) | Person moving untethered animals fails to exercise due care or minimise disruption to traffic | 1,000 | — | 55 | — |
+| [11.15(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303683) | Rider on roadway fails to keep led animal on left | 1,000 | — | 55 | — |
+| [11.15(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303683) | Rider on road margin fails to keep between led animal and roadway | 1,000 | — | 55 | — |
+| [11.15(c)](../2004/427-land-transport-road-user-rule-2004.md#DLM303683) | Rider leading animal fails to exercise due care to other road users | 1,000 | — | 150 | — |
+| [11.16(1)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303684) | Operator of animal-drawn vehicle during hours of darkness fails to display white light visible for at least 100 m on right-hand side of front of vehicle | 1,000 | — | 55 | — |
+| [11.16(1)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303684) | Operator of animal-drawn vehicle during hours of darkness fails to display red light visible for at least 100 m to rear of vehicle | 1,000 | — | 55 | — |
+| [11.16(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303684) | Operate animal-drawn vehicle during hours of darkness with lamp displaying other than red to rear or displaying or reflecting red light to front | 1,000 | — | 55 | — |
+| [11.17](../2004/427-land-transport-road-user-rule-2004.md#DLM303686) | Driver of light rail vehicle fails to take due care to enable other driver to move safely from light rail vehicle’s path | 1,000 | — | 150 | — |
 | *Light-vehicle Brakes 2002 (32014):* |  |  |  |  |  |
 | 4.1 | Responsibilities of operators | 500 | 500 | 150 | 150 |
 | 4.2 | Responsibilities of repairers | 500 | 500 | 370 | 370 |
 | 4.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
 | 4.4 | Responsibilities of vehicle inspectors and inspecting organisations | 500 | 500 | 370 | 370 |
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
-| *Operator Licensing 2007 (81001)*: |  |  |  |  |  |
+| *Operator Licensing 2007 (81001):* |  |  |  |  |  |
 | 2.3 | Holder of transport service licence must notify the Agency of specified changes, and within specified time | 1,000 | 5,000 | 200 | 1,000 |
-| 2.4(1) | Owner of vehicle used under transport service licence must obtain from user of vehicle a certificate of responsibility before vehicle is used in the service | 1,000 | 5,000 | 200 | 1,000 |
-| 2.4(3) | Holder of transport service licence must notify the Agency of specified changes, and within specified time | 1,000 | 5,000 | 200 | 1,000 |
-| 2.4(4) | Owner of vehicle obtaining certificate of responsibility must retain it for prescribed period and produce it on demand | 1,000 | 5,000 | 200 | 1,000 |
 | 2.5(3) | Licensee must return recovered original licence or other document for which a duplicate has been issued | 1,000 | 5,000 | 200 | 1,000 |
 | 2.6(1) | Licensee must return amended, revoked, or surrendered licence and any associated transport service licence card within 7 days of a request by the Agency | 2,000 | 10,000 | 400 | 2,000 |
 | 2.6(2) | Failure to surrender a transport service licence card on demand to an enforcement officer | 2,000 | 10,000 | 400 | 2,000 |
 | 2.8 | Use special interest vehicle in a transport service | 2,000 | 10,000 | 400 | 2,000 |
 | 3.2(1) | Person must not drive a small passenger service vehicle, except for an ambulance operated by an ambulance service, unless holding and displaying a current driver identification card | 2,000 | 10,000 | 400 | 2,000 |
-| 3.2(7) | Holder of a passenger service licence operating a small passenger service vehicle, and every driver of the vehicle, must ensure driver's identification card is compliant and is displayed in the vehicle | 1,000 | 5,000 | 200 | 1,000 |
+| 3.2(7) | Holder of a passenger service licence operating a small passenger service vehicle, and every driver of the vehicle, must ensure driver’s identification card is compliant and is displayed in the vehicle | 1,000 | 5,000 | 200 | 1,000 |
 | 3.3(3) | Driver of small passenger service vehicle must state correct scale or basis of fare | 2,000 | 10,000 | 400 | 2,000 |
 | 3.3(4) | Driver of small passenger service vehicle must, at end of hire, demand no more than exact fare and other charges, less any prepayment | 2,000 | 10,000 | 400 | 2,000 |
 | 3.3(5) | Driver of small passenger service vehicle must, on request by a hirer, issue an itemised receipt that indicates specified particulars | 2,000 | 10,000 | 400 | 2,000 |
-| 3.3(6) | Driver of small passenger service must on request carry certain luggage and take care of luggage carried | 1000 | 5,000 | 200 | 1,000 |
+| 3.3(6) | Driver of small passenger service vehicle must on request carry certain luggage and take care of luggage carried | 1,000 | 5,000 | 200 | 1,000 |
 | 3.3(8) | Driver of small passenger service vehicle must check vehicle for left property immediately after each hire | 1,000 | 5,000 | 200 | 1,000 |
-| 3.3(9) | Driver of small passenger service vehicle must notify office immediately of any left property and deliver it to police within 24 hours | 2,000 | 10,000 | 400 | 2,000 |
+| 3.3(9) | Driver of small passenger service vehicle must notify office immediately of any left property and deliver it to Police within 24 hours | 2,000 | 10,000 | 400 | 2,000 |
 | 3.3(10) | Driver of small passenger service vehicle must not place or carry in vehicle any offensive substance | 1,000 | 5,000 | 200 | 1,000 |
 | 3.3(11) | Driver of small passenger service vehicle not immediately for hire must not park so as to impede a vehicle that is available for hire | 1,000 | 5,000 | 200 | 1,000 |
 | 3.3(12) | Driver of small passenger service vehicle must not stop on a road longer than necessary to load or unload passengers or luggage or for other lawful purpose | 1,000 | 5,000 | 200 | 1,000 |
@@ -722,12 +725,12 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 4.11(3) | Taxi driver must carry taxi meter certificate in vehicle and produce it on demand | 2,000 | 10,000 | 400 | 2,000 |
 | 4.11(4) | Taxi driver or operator of taxi service must not operate taxi, or allow taxi to be operated, unless taxi fitted with compliant meter in good working order | 2,000 | 10,000 | 400 | 2,000 |
 | 4.11(5) | Taxi driver must operate meter in prescribed manner | 2,000 | 10,000 | 400 | 2,000 |
-| 4.11(6) | Taxi driver must not use meter with intent to deceive, or operate vehicle if meter has been tampered with | 10,000 | 50,000 | – | – |
+| 4.11(6) | Taxi driver must not use meter with intent to deceive, or operate vehicle if meter has been tampered with | 10,000 | 50,000 | — | — |
 | 4.11(7)(a) | Holder of a passenger service licence operating a taxi service must maintain meter in good working order and have it regularly tested, sealed, and certificated | 4,000 | 20,000 | 750 | 3,750 |
 | 4.11(7)(b) | Holder of a passenger service licence operating a taxi service must ensure driver ceases to ply for hire if meter is out of order or its seal is broken, and ensure meter is repaired, tested, sealed, and certificated | 4,000 | 20,000 | 750 | 3,750 |
 | 4.11(7)(c) | Holder of a passenger service licence operating a taxi service must ensure meter is retested, sealed and certificated in prescribed circumstances before carrying passengers for hire | 4,000 | 20,000 | 750 | 3,750 |
 | 4.11(8) | Holder of a passenger service licence operating a taxi service must ensure vehicle is not available for hire if meter found to be not registering or registering incorrectly, until meter repaired, sealed, and certificated | 4,000 | 20,000 | 750 | 3,750 |
-| 4.12 | Taxi driver must use most advantageous route to hirer's destination, unless hirer requests otherwise | 2,000 | 20,000 | 400 | 2,000 |
+| 4.12 | Taxi driver must use most advantageous route to hirer’s destination, unless hirer requests otherwise | 2,000 | 10,000 | 400 | 2,000 |
 | 4.13(2) | Person must not cause or permit taxi driver to accept a hire in specified area unless driver holds area knowledge certificate for that area | 2,000 | 10,000 | 400 | 2,000 |
 | 4.13(6) | Taxi driver in Auckland or Wellington must hold all applicable area knowledge certificates | 2,000 | 10,000 | 400 | 2,000 |
 | 4.13(9) | Taxi driver must not accept a hire in specified area unless driver holds area knowledge certificate for that area | 2,000 | 10,000 | 400 | 2,000 |
@@ -744,7 +747,7 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 5.3 | Shuttle driver, while available for hire, must accept any hire for shared use and the hirer as a passenger | 2,000 | 10,000 | 400 | 2,000 |
 | 5.4(1) | Shuttle service must be operated to or from a registered starting or end point | 2,000 | 10,000 | 400 | 2,000 |
 | 5.4(3) | Holder of passenger service licence operating a shuttle service must register service and general area of operation with the Agency before commencing service | 2,000 | 10,000 | 400 | 2,000 |
-| 5.4(5) | Shuttle driver must carry copy of Director's registration of acknowledgement, and produce it on demand | 2,000 | 10,000 | 400 | 2,000 |
+| 5.4(5) | Shuttle driver must carry copy of Agency’s registration of acknowledgement, and produce it on demand | 2,000 | 10,000 | 400 | 2,000 |
 | 5.4(6) | Shuttle passenger must be uplifted or set down at registered transit point | 2,000 | 10,000 | 400 | 2,000 |
 | 5.5(1) | Shuttle driver must only charge fare registered with the Agency or agreed with passenger | 2,000 | 10,000 | 400 | 2,000 |
 | 5.5(2) | Holder of passenger service licence operating a shuttle service must ensure detailed fare schedule is carried in shuttle | 2,000 | 10,000 | 400 | 2,000 |
@@ -761,18 +764,18 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 6.1(5) | Driver of private hire vehicle must not use taxi meter to determine fares | 2,000 | 10,000 | 400 | 2,000 |
 | 6.1(6) | Driver of private hire vehicle must charge only a set fare or an hourly rate agreed with passenger when booking | 2,000 | 10,000 | 400 | 2,000 |
 | 6.1(7) | Private hire service operator must register details of nature of service and area of operation with Agency before commencing service | 2,000 | 10,000 | 400 | 2,000 |
-| 6.2 | Driver of private hire vehicle must carry specified information and a copy of the Director's acknowledgement of registration in vehicle and produce them on demand | 2,000 | 10,000 | 400 | 2,000 |
-| 6.3(1) | Driver of private hire vehicle must not take up position at a stand designated for small passenger service vehicles (not being for taxis or shuttles only) unless waiting for prebooked passenger | 1,000 | 5,000 | 200 | 1,000 |
+| 6.2 | Driver of private hire vehicle must carry specified information and a copy of the Agency’s acknowledgement of registration in vehicle and produce them on demand | 2,000 | 10,000 | 400 | 2,000 |
+| 6.3(1) | Driver of private hire vehicle must not take up position at a stand designated for small passenger service vehicles (not being for taxis or shuttles only) unless waiting for pre-booked passenger | 1,000 | 5,000 | 200 | 1,000 |
 | 7.1(2) | Operator of passenger service using small passenger service vehicle not operated in taxi, shuttle or private hire service must register service with, and seek approval of, the Agency | 2,000 | 10,000 | 400 | 2,000 |
-| 7.1(4) | Driver of small passenger service vehicle not operated in taxi, shuttle or private hire service must carry a copy of Director's approval and produce it on demand | 2,000 | 10,000 | 400 | 2,000 |
+| 7.1(4) | Driver of small passenger service vehicle not operated in taxi, shuttle or private hire service must carry a copy of Agency’s approval and produce it on demand | 2,000 | 10,000 | 400 | 2,000 |
 | 7.3 | Driver of small passenger service vehicle not operated in taxi, shuttle, or private hire service must be clean and behave in orderly and civil manner while operating vehicle | 2,000 | 10,000 | 400 | 2,000 |
 | 8.3(2) | At least one person in control of approved taxi organisation must hold certificate of knowledge of law and practice | 10,000 | 20,000 | 2,000 | 3,750 |
 | 8.4(1) | Approved taxi organisation must submit proposed amendment to approved operating rules to Agency for approval | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.4(3) | Approved taxi organisation must ensure members and drivers comply with approved operating rules | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.5(1)(a) | Approved taxi organisation must ensure each member operating a taxi service holds a passenger service licence | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(b) | Approved taxi organisation must ensure members' services are available to public for specified period or in specified manner | 10,000 | 10,000 | 2,000 | 2,000 |
+| 8.5(1)(b) | Approved taxi organisation must ensure members’ services are available to public for specified period or in specified manner | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.5(1)(c) | Approved taxi organisation must ensure that, as soon as signage approved, telephone numbers are advertised in White Pages | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(d) | Approved taxi organisation must assign unique fleet numbers to members' vehicles | 10,000 | 10,000 | 2,000 | 2,000 |
+| 8.5(1)(d) | Approved taxi organisation must assign unique fleet numbers to members’ vehicles | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.5(1)(e) | Approved taxi organisation must maintain a member and driver register containing prescribed information | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.5(1)(f) | Approved taxi organisation must maintain a complaints register and comply with specified requirements | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.5(1)(g) | Approved taxi organisation must ensure members and drivers hold appropriate area knowledge certificates | 10,000 | 10,000 | 2,000 | 2,000 |
@@ -780,7 +783,7 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 8.5(1)(i) | Approved taxi organisation must ensure each driver holds a current driver licence, P endorsement, and driver identification card | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.5(1)(j) | Approved taxi organisation must notify the Agency of change in person in control within 14 days | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.5(1)(k) | Approved taxi organisation must notify the Agency of change in business address or telephone number within 14 days | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(1) | Approved taxi organisation must report promptly to the Agency details of driver whose employment is terminated for improper behaviour | 10,000 | 10,000 | 2,000 | 2,000 |
+| 8.5(1)(l) | Approved taxi organisation must report promptly to the Agency details of driver whose employment is terminated for improper behaviour | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.5(1)(m) | Approved taxi organisation must report promptly to the Agency serious complaints and follow-up action | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.5(1)(n) | Approved taxi organisation must provide to the Agency all information relevant to serious complaints | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.5(1)(o) | Approved taxi organisation must record log-on and log-off times of drivers and retain records for specified period | 10,000 | 10,000 | 2,000 | 2,000 |
@@ -791,7 +794,7 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 8.6(1) | Approved taxi organisation must register fare, charge, and multiple hire discount schedules with the Agency | 10,000 | 10,000 | 2,000 | 2,000 |
 | 8.7(1) | Approved taxi organisation must notify the Agency of changes to its operating areas | 10,000 | 10,000 | 2,000 | 2,000 |
 | 9.1(1) | Holder of rental service licence must keep register of vehicles and hirers containing prescribed information | 2,000 | 10,000 | 400 | 2,000 |
-| 9.1(2) | Holder of rental service licence must produce register for inspection | 2.000 | 10.000 | 400 | 2,000 |
+| 9.1(2) | Holder of rental service licence must produce register for inspection | 2,000 | 10,000 | 400 | 2,000 |
 | 9.2(1) | Holder of rental service licence and hirer of vehicle must enter into written rental agreement | 2,000 | 10,000 | 400 | 2,000 |
 | 9.2(2) | Rental agreement must include prescribed terms | 2,000 | 10,000 | 400 | 2,000 |
 | 9.2(3) | Holder of rental service licence must ensure hirer receives copy of rental agreement | 2,000 | 10,000 | 400 | 2,000 |
@@ -799,21 +802,21 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 9.2(5) | Holder of rental service licence must ensure hirer or driver holds current valid licence appropriate for vehicle | 2,000 | 10,000 | 400 | 2,000 |
 | 9.3(2) | Hirer of vehicle must ensure copy of rental agreement is kept in vehicle and produced on demand for inspection | 1,000 | 5,000 | 200 | 1,000 |
 | 9.4(1) | Holder of rental service licence must offer vehicle insurance before agreeing to hire | 1,000 | 5,000 | 200 | 1,000 |
-| 9.5(3) | Holder of rental service licence must not charge infringement fee to hirer's credit card unless rental agreement contains specified notices | 2,000 | 10,000 | 400 | 2,000 |
-| 9.5(5) & 9.5(6) | Holder of rental service licence must provide specified documents and information to hirer before debiting hirer's credit card for infringement fee | 2,000 | 10,000 | 400 | 2,000 |
+| 9.5(3) | Holder of rental service licence must not charge infringement fee to hirer’s credit card unless rental agreement contains specified notices | 2,000 | 10,000 | 400 | 2,000 |
+| 9.5(5) & 9.5(6) | Holder of rental service licence must provide specified documents and information to hirer before debiting hirer’s credit card for infringement fee | 2,000 | 10,000 | 400 | 2,000 |
 | 9.5(8) | Holder of rental service licence must keep copies of documents for specified period | 2,000 | 10,000 | 400 | 2,000 |
-| 9.5(9) | Holder of rental service must remit infringment fee to enforcement authority as soon as practicable | 2,000 | 10,000 | 400 | 2,000 |
+| 9.5(9) | Holder of rental service licence must remit infringement fee to enforcement authority as soon as practicable | 2,000 | 10,000 | 400 | 2,000 |
 | 10.1(1) | Holder of vehicle recovery service licence must ensure prescribed information is clearly displayed in approved form on and in vehicle | 2,000 | 10,000 | 400 | 2,000 |
 | 10.1(2) | Holder of vehicle recovery service licence must ensure transport service licence card is displayed in prescribed manner on vehicle | 2,000 | 10,000 | 400 | 2,000 |
 | 10.1(4) | Specified information must be positioned in prescribed position on outside of vehicle | 2,000 | 10,000 | 400 | 2,000 |
 | 10.3(1) | Driver of vehicle recovery service vehicle must wear a readily visible driver identification card | 2,000 | 10,000 | 400 | 2,000 |
 | 10.4 | Driver of vehicle recovery service vehicle must behave in orderly and civil manner | 2,000 | 10,000 | 400 | 2,000 |
-| 10.5(1) | Driver of vehicle recovery service vehicle must ensure passengers do not behave threateningly or improperly | 4,000 | 20,000 | 750 | 3.750 |
+| 10.5(1) | Driver of vehicle recovery service vehicle must ensure passengers do not behave threateningly or improperly | 4,000 | 20,000 | 750 | 3,750 |
 | 10.6(1) | Driver of vehicle recovery service vehicle must comply with directions of specified officers | 2,000 | 10,000 | 400 | 2,000 |
 | 10.6(2) | Driver of vehicle recovery service vehicle must ensure removal of passengers if directed by specified officers | 2,000 | 10,000 | 400 | 2,000 |
 | 10.7 | Holder of vehicle recovery service licence must not allow vehicle to be used with prohibited advertising | 1,000 | 5,000 | 200 | 1,000 |
 | 10.8(1) | Holder of vehicle recovery service licence and vehicle driver must not allow animal to be transported | 4,000 | 20,000 | 750 | 3,750 |
-| 10.9(1) | Tow authority must be completed, carried, and produced on demand if vehicle being towed | 2.000 | 10,000 | 400 | 2,000 |
+| 10.9(1) | Tow authority must be completed, carried, and produced on demand if vehicle being towed | 2,000 | 10,000 | 400 | 2,000 |
 | 10.9(2) | Tow authority must be in approved form and contain prescribed information | 2,000 | 10,000 | 400 | 2,000 |
 | 10.10(1) | Person may not move vehicle using a vehicle recovery service vehicle unless tow authority signed by specified person | 2,000 | 10,000 | 400 | 2,000 |
 | 10.11 | Driver of vehicle recovery service vehicle must tow a vehicle to destination without unreasonable delay or deviation | 2,000 | 10,000 | 400 | 2,000 |
@@ -826,7 +829,7 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 11.2(6) | Holder of passenger service licence operating a large passenger service vehicle must ensure complaints register is maintained and specified requirements are complied with | 4,000 | 20,000 | 750 | 3,750 |
 | 11.3(1) | Driver of a dial-a-driver service must carry and produce on demand specified information | 2,000 | 10,000 | 400 | 2,000 |
 | 11.3(2) | Driver of a dial-a-driver service must hold, and wear, a readily visible current driver identification card | 2,000 | 10,000 | 400 | 2,000 |
-| 11.3(7) | Holder of passenger service licence operating a dial-a-driver service must ensure driver's identification card is compliant and is worn by driver | 2,000 | 10,000 | 400 | 2,000 |
+| 11.3(7) | Holder of passenger service licence operating a dial-a-driver service must ensure driver’s identification card is compliant and is worn by driver | 2,000 | 10,000 | 400 | 2,000 |
 | 11.3(8) | Holder of passenger service licence operating a dial-a-driver service must ensure complaints register is maintained and specified requirements are complied with | 4,000 | 20,000 | 750 | 3,750 |
 | *Passenger Service Vehicles 1999 (31001):* |  |  |  |  |  |
 | 10.1 | Responsibilities of operators | 500 | 500 | 370 | 370 |
@@ -852,6 +855,11 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 4.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
 | 4.4 | Responsibilities of certifiers | 500 | 500 | 370 | 370 |
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
+| 4.6 | Responsibilities in relation to declarations | 2,000 | 2,000 | — | — |
+| *Traction Engines 2010 (63001):* |  |  |  |  |  |
+| 3.1 | Engine driver or steerer of traction engine in public place fails to hold class 1 full driver licence | 1,000 | — | 400 | — |
+| 4.1 | User of traction engine in public place fails to carry and produce appropriate driver licence on demand by enforcement officer | 1,000 | — | 55 | — |
+| 4.1 | User of traction engine in public place fails to carry and produce copy of prescribed qualification on demand by enforcement officer | 1,000 | — | 55 | — |
 | *Traffic Control Devices 2004 (54002):* |  |  |  |  |  |
 | 13.3 | Responsibilities of operators of hand-held stop signs | 500 | 500 | 150 | 150 |
 | 13.4 | Responsibilities of members of Boards of Trustees | 500 | 500 | 150 | 150 |
@@ -863,7 +871,7 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 4.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
 | 4.4 | Responsibilities of certifiers | 500 | 500 | 370 | 370 |
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
-| *Vehicle Dimensions and Mass 2002 (41001):\*\** |  |  |  |  |  |
+| *Vehicle Dimensions and Mass 2002 (41001):*† |  |  |  |  |  |
 | 8.1 | Responsibilities of operators | 1,000 | 1,000 | 370 | 370 |
 | 8.2 | Responsibilities of modifiers | 1,000 | 1,000 | 370 | 370 |
 | 8.3 | Responsibilities of inspectors and inspecting organisations | 1,000 | 1,000 | 370 | 370 |
@@ -877,7 +885,7 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 4.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
 | 4.4 | Responsibilities of inspectors and inspecting organisations | 500 | 500 | 370 | 370 |
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
-| *Vehicle Exhaust Emissions 2007(33001/2):* |  |  |  |  |  |
+| *Vehicle Exhaust Emissions 2007 (33001/2):* |  |  |  |  |  |
 | 5.1 | Responsibilities of repairers and modifiers | 500 | 500 | 370 | 370 |
 | 5.2 | Responsibilities of vehicle inspectors and inspecting organisations | 500 | 500 | 370 | 370 |
 | *Vehicle Lighting 2004 (32005):* |  |  |  |  |  |
@@ -889,7 +897,7 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 13.6 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
 | *Vehicle Repair 1998 (34001):* |  |  |  |  |  |
 | 3.1 | Responsibilities of repairers | 500 | 500 | 370 | 370 |
-| *Vehicle Standards Compliance 2002 (35001/1).* |  |  |  |  |  |
+| *Vehicle Standards Compliance 2002 (35001/1):* |  |  |  |  |  |
 | 2.1(2) | Responsibilities of inspectors and inspecting organisations | 500 | 500 | 370 | 370 |
 | 2.2(2) | Responsibilities of inspectors and inspecting organisations | 500 | 500 | 370 | 370 |
 | 6.3(6) | Responsibilities of manufacturers | 500 | 500 | 370 | 370 |
@@ -898,11 +906,11 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 10.5 | Responsibilities of operators | 500 | 500 | 200 | 200 |
 | 10.6 | Responsibilities of operators | 500 | 500 | 200 | 200 |
 | 10.7 | Responsibilities of operators | 500 | 500 | 200 | 200 |
-| 11.8(1) | Removal, erasure, or alteration of VIN, chassis number, or engine number | 1,000 | 1,000 |  |  |
-| 11.8(3) | Affixing of VIN not assigned to vehicle | 1,000 | 1,000 |  |  |
-| 11.8(4) | Selling vehicle required to have VIN without VIN or with VIN removed, erased, or altered | 1,000 | 1,000 |  |  |
-| *Work Time and Logbooks 2007 (62001)* |  |  |  |  |  |
-| 1.3(2) | Driver must carry exemption document and produce without delay on demand by enforcement officer. | 1,000 | 5,000 | 200 | 1,000 |
+| 11.8(1) | Removal, erasure, or alteration of VIN, chassis number, or engine number | 1,000 | 1,000 | — | — |
+| 11.8(3) | Affixing of VIN not assigned to vehicle | 1,000 | 1,000 | — | — |
+| 11.8(4) | Selling vehicle required to have VIN without VIN or with VIN removed, erased, or altered | 1,000 | 1,000 | — | — |
+| *Work Time and Logbooks 2007 (62001):* |  |  |  |  |  |
+| 1.3(2) | Driver must carry exemption document and produce without delay on demand by enforcement officer | 1,000 | 5,000 | 200 | 1,000 |
 | 2.1(4) | Taxi driver must not drive during rest break | 2,000 | 10,000 | 400 | 2,000 |
 | 2.1(4) | Taxi driver must not display sign indicating taxi is available for hire during rest break | 1,000 | 5,000 | 200 | 1,000 |
 | 2.2(16) | Employer of essential service driver to record details of variation | 1,000 | 5,000 | 200 | 1,000 |
@@ -920,86 +928,44 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 6.6(5) | Employed drivers and contractors to comply with operating limits and countermeasures of alternative fatigue management scheme | 2,000 | 10,000 | 400 | 2,000 |
 | 6.6(6) | Drivers and contractors to keep records of alternative fatigue management scheme | 2,000 | 10,000 | 400 | 2,000 |
 | 8.1(2) | Failure to comply with existing exemptions from logbook use or driving hours | 2,000 | 10,000 | 400 | 2,000 |
-| \* Does not apply if breach in respect of section 2.6(8) of the rule, as this is a matter covered by section 5.1(1) of the Land Transport (Road User) Rule 2004 (61001). |  |  |  |  |  |
-| \*\*Does not apply if breach in respect of an overloading offence (see [regulations 3(4)](#DLM280128) and [4(6)](#DLM280135)). |  |  |  |  |  |
+| \*Does not apply if breach in respect of section 2.6(8) of the rule, as this is a matter covered by [section 5.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303083) of the Land Transport (Road User) Rule 2004 (61001). |  |  |  |  |  |
+| †Does not apply if breach in respect of an overloading offence (*see* [regulations 3(4)](#DLM280128) and [4(6)](#DLM280135)). |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 April 2010, by [regulation 5](../2010/40-land-transport-offences-and-penalties-amendment-regulations-2010.md#DLM2756905) of the Land Transport (Offences and Penalties) Amendment Regulations 2010 (SR 2010/40).
 - Schedule 1: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- The Provisions, brief descriptions, penalties and infringement fees relating to Passenger Service Vehicles 1999 (31001): inserted, on 1 September 1999, by clause 2 of the Land Transport (Offences and Penalties) Amendment Regulations 1999 (SR 1999/241).
-- The Provisions, brief descriptions, penalties and infringement fees relating to Glazing 1999 (32012/1): substituted for the references to Glazing 1996 (32012), on 25 October 1999, by clause 2 of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 1999.
-- Schedule 1: substituted, on 25 January 2001, by [regulation 4](../2000/285-land-transport-offences-and-penalties-amendment-regulations-2000.md#DLM18267) of the Land Transport (Offences and Penalties) Amendment Regulations 2000 (SR 2000/283).
-- Schedule 1: substituted, on 1 April 2002, by [regulation 3](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113147) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
-- The Provision relating to Tyres and Wheels 2001 (32013): substituted, on 1 July 2002, by [regulation 4](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127886) of the Land Transport (Offences And Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
-- The Provision relating to Vehicle Dimensions and Mass 2002 (41001): inserted, on 1 July 2002, by [regulation 4](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127886) of the Land Transport (Offences And Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
-- Schedule 1: substituted, on 27 February 2005, by [regulation 9](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306123) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Schedule 1 *Dangerous Goods 2005 (45001/1)*: inserted, on 27 June 2005, by [regulation 4(1)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- Schedule 1 *Land Transport Act 1998*: inserted, on 1 October 2007, by [regulation 7(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Schedule 1 *Land Transport Management Act 2003*: inserted, on 23 January 2009, by [regulation 5](../2008/455-land-transport-offences-and-penalties-amendment-regulations-no-2-2008.md#DLM1776109) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2008 (SR 2008/455).
-- The Provision relating to Dangerous Goods 2005 (45001/1): amended, on 27 June 2005, by [regulation 4(1)(a)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- The Provision relating to Dangerous Goods 2005 (45001/1): amended, on 27 June 2005, by regulation [4(1)(b)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- The Provision relating to Dangerous Goods 2005 (45001/1): amended, on 27 June 2005, by [regulation 4(1)(c)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- The Provision relating to Dangerous Goods 2005 (45001/1): amended, on 27 June 2005, by regulation [4(1)(d)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- The Provision relating to Dangerous Goods 2005 (45001/1): amended, on 27 June 2005, by regulation [4(1)(e)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- The Provision relating to Dangerous Goods 2005 (45001/1): amended, on 27 June 2005, by [regulation 4(1)(f)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- The Provision relating to Dangerous Goods 2005 (45001/1): amended, on 27 June 2005, by [regulation 4(1)(g)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- The Provision relating to Dangerous Goods 2005 (45001/1): amended, on 27 June 2005, by [regulation 4(1)(h)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- The Provision relating to Dangerous Goods 2005 (45001/1): amended, on 27 June 2005, by [regulation 4(1)(i)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- The Provision relating to Dangerous Goods 2005 (45001/1): amended, on 27 June 2005, by [regulation 4(1)(j)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- The Provision relating to Dangerous Goods 2005 (45001/1): amended, on 27 June 2005, by [regulation 4(1)(k)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- The Provision relating to Dangerous Goods 2005 (45001/1): amended, on 27 June 2005, by [regulation 4(1)(l)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- Schedule 1 *Frontal Impact 2001 (32006/1)*: amended, on 26 June 2008, by [regulation 4(1)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 3.2(1)(b)(ii): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 3.2(2): inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 3.2(4)(b): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 3.2(5)(b): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 3.3(1)(b): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 3.3(2)(b): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 3.3(3)(b): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 4.1(3): inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 4.2(2): amended, on 1 October 2007, by [regulation 7(2)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 4.2(2A): inserted, on 1 October 2007, by [regulation 7(3)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 5.4(1): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 5.4(2): inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 5.4(3): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 5.4(4): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 5.4(5): inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 5.5(2): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 6.4(1A): inserted, on 26 June 2008, by [regulation 4(2)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
-- The Provision relating to Land Transport (Road User) Rule 2004 (61001) 6.4(4): amended, on 27 June 2005, by [regulation 4(2)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 7.3A: inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 7.4(1): substituted, on 26 June 2008, by [regulation 4(3)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 7.4(2): substituted, on 26 June 2008, by [regulation 4(3)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 7.10: amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 7.12(1): substituted, on 26 June 2008, by [regulation 4(4)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 7.12(7): substituted, on 26 June 2008, by [regulation 4(4)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 7.23(2): inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 7.23(3): inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 8.3(5): inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 11.1(6): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 11.1A(2): inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 11.1A(3): inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)* 11.1A(4): inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Operator Licensing 2007 (81001)*: inserted, on 1 October 2007, by [regulation 7(4)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Schedule 1 *Operator Licensing 2007 (81001)* 2.6(1): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Operator Licensing 2007 (81001)* 2.6(2): inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Operator Licensing 2007 (81001)* 2.8: inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Operator Licensing 2007 (81001)* 3.2(1): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Operator Licensing 2007 (81001)* 4.1(2): inserted, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Operator Licensing 2007 (81001)* 4.2(2): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Operator Licensing 2007 (81001)* 5.2(2): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Operator Licensing 2007 (81001)* 6.1(4): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Operator Licensing 2007 (81001)* 10.1(2): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Operator Licensing 2007 (81001)* 11.1: amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Operator Licensing 2007 (81001)* 11.2(1): amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 1 *Operator Licensing 2007 (81001)*: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 1 Vehicle Exhaust Emissions 2006 (33001/1): revoked, on 3 January 2008, by [regulation 4](../2007/376-land-transport-offences-and-penalties-amendment-regulations-no-3-2007.md#DLM1061379) of the Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2007 (SR 2007/376).
-- Schedule 1 Vehicle Exhaust Emissions 2007 (33001/2): inserted, on 3 January 2008, by [regulation 4](../2007/376-land-transport-offences-and-penalties-amendment-regulations-no-3-2007.md#DLM1061379) of the Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2007 (SR 2007/376).
-- The provision relating to Heavy-vehicle Brakes 2006 (32015): inserted, on 1 March 2007, by [regulation 4(1)](../2007/6-land-transport-offences-and-penalties-amendment-regulations-2007.md#DLM425807) of the Land Transport (Offences and Penalties) Amendment Regulations 2007 (SR 2007/6).
-- The provision relating to Traffic Control Devices 2004 (54002): amended, on 1 March 2007, by [regulation 4(2)](../2007/6-land-transport-offences-and-penalties-amendment-regulations-2007.md#DLM425807) of the Land Transport (Offences and Penalties) Amendment Regulations 2007 (SR 2007/6).
-- Schedule 1 *Vehicle Standards Compliance 2002 (35001/1)*: amended, on 26 June 2008, by [regulation 4(5)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
-- Schedule 1 *Vehicle Standards Compliance 2002 (35001/1)*: amended, on 1 October 2007, by [regulation 7(5)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Schedule 1 *Work Time and Logbooks 2007 (62001)*: added, on 1 October 2007, by [regulation 7(5)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Schedule 1: amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
+- Schedule 1: amended, on 23 January 2009, by [regulation 5](../2008/455-land-transport-offences-and-penalties-amendment-regulations-no-2-2008.md#DLM1776109) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2008 (SR 2008/455).
+- Schedule 1: amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 1: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 1: amended, on 26 June 2008, by [regulation 4(1)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
+- Schedule 1: amended, on 26 June 2008, by [regulation 4(2)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
+- Schedule 1: amended, on 26 June 2008, by [regulation 4(3)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
+- Schedule 1: amended, on 26 June 2008, by [regulation 4(4)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
+- Schedule 1: amended, on 26 June 2008, by [regulation 4(5)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
+- Schedule 1: amended, on 3 January 2008, by [regulation 4](../2007/376-land-transport-offences-and-penalties-amendment-regulations-no-3-2007.md#DLM1061379) of the Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2007 (SR 2007/376).
+- Schedule 1: amended, on 1 October 2007, by [regulation 7(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Schedule 1: amended, on 1 October 2007, by [regulation 7(2)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Schedule 1: amended, on 1 October 2007, by [regulation 7(3)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Schedule 1: amended, on 1 October 2007, by [regulation 7(4)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Schedule 1: amended, on 1 October 2007, by [regulation 7(5)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Schedule 1: amended, on 1 March 2007, by [regulation 4(1)](../2007/6-land-transport-offences-and-penalties-amendment-regulations-2007.md#DLM425807) of the Land Transport (Offences and Penalties) Amendment Regulations 2007 (SR 2007/6).
+- Schedule 1: amended, on 1 March 2007, by [regulation 4(2)](../2007/6-land-transport-offences-and-penalties-amendment-regulations-2007.md#DLM425807) of the Land Transport (Offences and Penalties) Amendment Regulations 2007 (SR 2007/6).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(1)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(a)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(b)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(c)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(d)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(e)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(f)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(g)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(h)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(i)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(j)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(k)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(l)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1: amended, on 27 June 2005, by [regulation 4(2)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
 
 </details>
 
@@ -1012,47 +978,48 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 <details><summary>Amendment history</summary>
 
 - Schedule 1A: inserted, on 27 February 2005, by [regulation 9](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306123) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Schedule 1B: inserted, on 27 February 2005, by [regulation 9](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306123) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Clause 5: amended, on 27 June 2005, by [regulation 5](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330059) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
 
 </details>
 
-| **Individual axles (table 1)** |  |
-| --- | --- |
-| **Offence** | **Penalty for that axle**<br>**$** |
-| If the axle weight recorded or calculated, reduced by the appropriate amount specified in [clause 5](#DLM280196) of this Schedule, exceeds the maximum permitted weight on the axle by— |  |
-| - not more than 500 kg | 150 |
-| - more than 500 kg but not more than 1 000 kg | 350 |
-| - more than 1 000 kg but not more than 1 500 kg | 600 |
-| - more than 1 500 kg but not more than 2 000 kg | 900 |
-| - more than 2 000 kg but not more than 2 500 kg | 1,250 |
-| - more than 2 500 kg but not more than 3 000 kg | 1,700 |
-| - more than 3 000 kg but not more than 3 500 kg | 2,250 |
-| - more than 3 500 kg but not more than 4 000 kg | 2,900 |
-| - more than 4 000 kg but not more than 4 500 kg | 3,650 |
-| - more than 4 500 kg but not more than 5 000 kg | 4,550 |
-| - more than 5 000 kg but not more than 5 500 kg | 5,600 |
-| - more than 5 500 kg but not more than 6 000 kg | 6,850 |
-| - more than 6 000 kg but not more than 6 500 kg | 8,300 |
-| - more than 6 500 kg | 10,000 |
+**Individual axles (table 1)**
 
-| **Groups of 2 or more consecutive axles and all axles of vehicle or combination of vehicles (table 2)**<br>**Offence** | **Penalty for sum of axle weights**<br>**$** |
+| **Offence** | **Penalty for that axle**<br>**($)** |
 | --- | --- |
-| If the total of the recorded or calculated weights on the axles, reduced by the appropriate amount specified in [clause 5](#DLM280196) of this Schedule, exceeds the maximum permitted weight by— |  |
-| - not more than 1 000 kg | 150 |
-| - more than 1 000 kg but not more than 2 000 kg | 350 |
-| - more than 2 000 kg but not more than 3 000 kg | 600 |
-| - more than 3 000 kg but not more than 4 000 kg | 900 |
-| - more than 4 000 kg but not more than 5 000 kg | 1,250 |
-| - more than 5 000 kg but not more than 6 000 kg | 1,700 |
-| - more than 6 000 kg but not more than 7 000 kg | 2,250 |
-| - more than 7 000 kg but not more than 8 000 kg | 2,900 |
-| - more than 8 000 kg but not more than 9 000 kg | 3,650 |
-| - more than 9 000 kg but not more than 10 000 kg | 4,550 |
-| - more than 10 000 kg but not more than 11 000 kg | 5,600 |
-| - more than 11 000 kg but not more than 12 000 kg | 6,850 |
-| - more than 12 000 kg but not more than 13 000 kg | 8,300 |
-| - more than 13 000 kg | 10,000 |
+| If the axle weight recorded or calculated, reduced by the appropriate amount specified in [clause 5](#DLM280196) of this schedule, exceeds the maximum permitted weight on the axle by— |  |
+| – not more than 500 kg | 150 |
+| – more than 500 kg but not more than 1 000 kg | 350 |
+| – more than 1 000 kg but not more than 1 500 kg | 600 |
+| – more than 1 500 kg but not more than 2 000 kg | 900 |
+| – more than 2 000 kg but not more than 2 500 kg | 1,250 |
+| – more than 2 500 kg but not more than 3 000 kg | 1,700 |
+| – more than 3 000 kg but not more than 3 500 kg | 2,250 |
+| – more than 3 500 kg but not more than 4 000 kg | 2,900 |
+| – more than 4 000 kg but not more than 4 500 kg | 3,650 |
+| – more than 4 500 kg but not more than 5 000 kg | 4,550 |
+| – more than 5 000 kg but not more than 5 500 kg | 5,600 |
+| – more than 5 500 kg but not more than 6 000 kg | 6,850 |
+| – more than 6 000 kg but not more than 6 500 kg | 8,300 |
+| – more than 6 500 kg | 10,000 |
+
+**Groups of 2 or more consecutive axles and all axles of vehicle or combination of vehicles (table 2)**
+
+| **Offence** | **Penalty for sum of axle weights**<br>**($)** |
+| --- | --- |
+| If the total of the recorded or calculated weights on the axles, reduced by the appropriate amount specified in [clause 5](#DLM280196) of this schedule, exceeds the maximum permitted weight by— |  |
+| – not more than 1 000 kg | 150 |
+| – more than 1 000 kg but not more than 2 000 kg | 350 |
+| – more than 2 000 kg but not more than 3 000 kg | 600 |
+| – more than 3 000 kg but not more than 4 000 kg | 900 |
+| – more than 4 000 kg but not more than 5 000 kg | 1,250 |
+| – more than 5 000 kg but not more than 6 000 kg | 1,700 |
+| – more than 6 000 kg but not more than 7 000 kg | 2,250 |
+| – more than 7 000 kg but not more than 8 000 kg | 2,900 |
+| – more than 8 000 kg but not more than 9 000 kg | 3,650 |
+| – more than 9 000 kg but not more than 10 000 kg | 4,550 |
+| – more than 10 000 kg but not more than 11 000 kg | 5,600 |
+| – more than 11 000 kg but not more than 12 000 kg | 6,850 |
+| – more than 12 000 kg but not more than 13 000 kg | 8,300 |
+| – more than 13 000 kg | 10,000 |
 
 <a id="DLM280192"></a>
 
@@ -1062,7 +1029,7 @@ For each axle the weight on which exceeds the maximum permitted weight for such 
 
 <a id="DLM280193"></a>
 
-#### 2 2 or more consecutive axle weights
+#### 2 Two or more consecutive axle weights
 
 For each group of 2 or more consecutive axles of a vehicle or combination of vehicles the total of the weights of which exceeds the total of the weights permitted on a group of 2 or more consecutive axles with the recorded distance between the centres of the first and the last axle of the group, the appropriate overloading infringement fee shown in table 2 is payable.
 
@@ -1090,6 +1057,12 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 - (d) 1.5 tonnes for any weight recorded or calculated where the legal maximum weight exceeds 33 tonnes but does not exceed 60 tonnes:
 - (e) 3.0 tonnes for any weight recorded or calculated where the legal maximum weight exceeds 60 tonnes.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 5: amended, on 27 June 2005, by [regulation 5](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330059) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+
+</details>
+
 <a id="DLM280197"></a>
 
 ## Schedule 1B Scale of infringement fees for certain breaches of parking, speeding, and overloading provisions of Land Transport (Road User) Rule 2004 (61001) and Land Transport Rule: Vehicle Dimensions and Mass 2002 (41001)
@@ -1098,84 +1071,87 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A: inserted, on 27 February 2005, by [regulation 9](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306123) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Schedule 1B: inserted, on 27 February 2005, by [regulation 9](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306123) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Clause 5: amended, on 27 June 2005, by [regulation 6](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330060) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
 
 </details>
 
 <a id="DLM2093800"></a>
 
-## Part Parking contrary to traffic sign, etc
+## Part 1 Parking contrary to traffic sign, etc
 
-| **Offence** | **Infringement fee**<br>**$** |
+| **Offence** | **Infringement fee**<br>**($)** |
 | --- | --- |
 | Any parking offence involving parking on a road in breach of a local authority bylaw, in excess of a period fixed by a meter or otherwise, where the excess time is— |  |
-| - not more than 30 minutes | 12\* |
-| - more than 30 minutes but not more than 1 hour | 15\* |
-| - more than 1 hour but not more than 2 hours | 21\* |
-| - more than 2 hours but not more than 4 hours | 30\* |
-| - more than 4 hours but not more than 6 hours | 42\* |
-| - more than 6 hours | 57\* |
+| – not more than 30 minutes | 12\* |
+| – more than 30 minutes but not more than 1 hour | 15\* |
+| – more than 1 hour but not more than 2 hours | 21\* |
+| – more than 2 hours but not more than 4 hours | 30\* |
+| – more than 4 hours but not more than 6 hours | 42\* |
+| – more than 6 hours | 57\* |
 | Parked on a clearway | 60 |
 | All other parking offences | 40 |
 | \*or such lesser amount as is fixed by the local authority |  |
 
 <a id="DLM2093801"></a>
 
-## Part Speeding
+## Part 2 Speeding
 
-| **Offence** | **Infringement fee**<br>**$** |
+| **Offence** | **Infringement fee**<br>**($)** |
 | --- | --- |
 | Any speeding offence, where the speed exceeds the speed limit by— |  |
-| - not more than 10 km an hour | 30 |
-| - more than 10 km an hour but not more than 15 km an hour | 80 |
-| - more than 15 km an hour but not more than 20 km an hour | 120 |
-| - more than 20 km an hour but not more than 25 km an hour | 170 |
-| - more than 25 km an hour but not more than 30 km an hour | 230 |
-| - more than 30 km an hour but not more than 35 km an hour | 300 |
-| - more than 35 km an hour but not more than 40 km an hour | 400 |
-| - more than 40 km an hour but not more than 45 km an hour | 510 |
-| - more than 45 km an hour but not more than 50 km an hour | 630 |
+| – not more than 10 km an hour | 30 |
+| – more than 10 km an hour but not more than 15 km an hour | 80 |
+| – more than 15 km an hour but not more than 20 km an hour | 120 |
+| – more than 20 km an hour but not more than 25 km an hour | 170 |
+| – more than 25 km an hour but not more than 30 km an hour | 230 |
+| – more than 30 km an hour but not more than 35 km an hour | 300 |
+| – more than 35 km an hour but not more than 40 km an hour | 400 |
+| – more than 40 km an hour but not more than 45 km an hour | 510 |
+| – more than 45 km an hour but not more than 50 km an hour | 630 |
 
 <a id="DLM2093802"></a>
 
-## Part Overloading
+## Part 3 Overloading
 
-| **Individual axles (table 1**)<br>**Offence** | **Infringement fee for that axle**<br>**$** |
+**Individual axles (table 1)**
+
+| **Offence** | **Infringement fee for that axle**<br>**($)** |
 | --- | --- |
 | If the axle weight recorded or calculated, reduced by the appropriate amount specified in [clause 5](#DLM280511) of this Part, exceeds the maximum permitted weight on the axle by— |  |
-| - not more than 500 kg | 150 |
-| - more than 500 kg but not more than 1 000 kg | 350 |
-| - more than 1 000 kg but not more than 1 500 kg | 600 |
-| - more than 1 500 kg but not more than 2 000 kg | 900 |
-| - more than 2 000 kg but not more than 2 500 kg | 1,250 |
-| - more than 2 500 kg but not more than 3 000 kg | 1,700 |
-| - more than 3 000 kg but not more than 3 500 kg | 2,250 |
-| - more than 3 500 kg but not more than 4 000 kg | 2,900 |
-| - more than 4 000 kg but not more than 4 500 kg | 3,650 |
-| - more than 4 500 kg but not more than 5 000 kg | 4,550 |
-| - more than 5 000 kg but not more than 5 500 kg | 5,600 |
-| - more than 5 500 kg but not more than 6 000 kg | 6,850 |
-| - more than 6 000 kg but not more than 6 500 kg | 8,300 |
-| - more than 6 500 kg | 10,000 |
+| – not more than 500 kg | 150 |
+| – more than 500 kg but not more than 1 000 kg | 350 |
+| – more than 1 000 kg but not more than 1 500 kg | 600 |
+| – more than 1 500 kg but not more than 2 000 kg | 900 |
+| – more than 2 000 kg but not more than 2 500 kg | 1,250 |
+| – more than 2 500 kg but not more than 3 000 kg | 1,700 |
+| – more than 3 000 kg but not more than 3 500 kg | 2,250 |
+| – more than 3 500 kg but not more than 4 000 kg | 2,900 |
+| – more than 4 000 kg but not more than 4 500 kg | 3,650 |
+| – more than 4 500 kg but not more than 5 000 kg | 4,550 |
+| – more than 5 000 kg but not more than 5 500 kg | 5,600 |
+| – more than 5 500 kg but not more than 6 000 kg | 6,850 |
+| – more than 6 000 kg but not more than 6 500 kg | 8,300 |
+| – more than 6 500 kg | 10,000 |
 
-| **Groups of 2 or more consecutive axles and all axles of vehicle or combination of vehicles (table 2)**<br>**Offence**<br>If the total of the recorded or calculated weights on the axles, reduced by the appropriate amount specified in [clause 5](#DLM280511) of this Part, exceeds the maximum permitted weight by— | **Infringement fee for sum of axle weights**<br>**$** |
+**Groups of 2 or more consecutive axles and all axles of vehicle or combination of vehicles (table 2)**
+
+| **Offence** | **Infringement fee for sum of axle weights**<br>**($)** |
 | --- | --- |
-| - not more than 1 000 kg | 150 |
-| - more than 1 000 kg but not more than 2 000 kg | 350 |
-| - more than 2 000 kg but not more than 3 000 kg | 600 |
-| - more than 3 000 kg but not more than 4 000 kg | 900 |
-| - more than 4 000 kg but not more than 5 000 kg | 1,250 |
-| - more than 5 000 kg but not more than 6 000 kg | 1,700 |
-| - more than 6 000 kg but not more than 7 000 kg | 2,250 |
-| - more than 7 000 kg but not more than 8 000 kg | 2,900 |
-| - more than 8 000 kg but not more than 9 000 kg | 3,650 |
-| - more than 9 000 kg but not more than 10 000 kg | 4,550 |
-| - more than 10 000 kg but not more than 11 000 kg | 5,600 |
-| - more than 11 000 kg but not more than 12 000 kg | 6,850 |
-| - more than 12 000 kg but not more than 13 000 kg | 8,300 |
-| - more than 13 000 kg | 10,000 |
+| If the total of the recorded or calculated weights on the axles, reduced by the appropriate amount specified in [clause 5](#DLM280511) of this Part, exceeds the maximum permitted weight by— |  |
+| – not more than 1 000 kg | 150 |
+| – more than 1 000 kg but not more than 2 000 kg | 350 |
+| – more than 2 000 kg but not more than 3 000 kg | 600 |
+| – more than 3 000 kg but not more than 4 000 kg | 900 |
+| – more than 4 000 kg but not more than 5 000 kg | 1,250 |
+| – more than 5 000 kg but not more than 6 000 kg | 1,700 |
+| – more than 6 000 kg but not more than 7 000 kg | 2,250 |
+| – more than 7 000 kg but not more than 8 000 kg | 2,900 |
+| – more than 8 000 kg but not more than 9 000 kg | 3,650 |
+| – more than 9 000 kg but not more than 10 000 kg | 4,550 |
+| – more than 10 000 kg but not more than 11 000 kg | 5,600 |
+| – more than 11 000 kg but not more than 12 000 kg | 6,850 |
+| – more than 12 000 kg but not more than 13 000 kg | 8,300 |
+| – more than 13 000 kg | 10,000 |
 
 <a id="DLM280507"></a>
 
@@ -1185,7 +1161,7 @@ For each axle the weight on which exceeds the maximum permitted weight for such 
 
 <a id="DLM280508"></a>
 
-#### 2 2 or more consecutive axle weights
+#### 2 Two or more consecutive axle weights
 
 For each group of 2 or more consecutive axles of a vehicle or combination of vehicles the total of the weights of which exceeds the total of the weights permitted on a group of 2 or more consecutive axles with the recorded distance between the centres of the first and the last axle of the group, the appropriate overloading infringement fee shown in table 2 is payable.
 
@@ -1213,6 +1189,12 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 - (d) 1.5 tonnes for any weight recorded or calculated where the legal maximum weight exceeds 33 tonnes but does not exceed 60 tonnes:
 - (e) 3.0 tonnes for any weight recorded or calculated where the legal maximum weight exceeds 60 tonnes.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 5: amended, on 27 June 2005, by [regulation 6](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330060) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+
+</details>
+
 <a id="DLM280512"></a>
 
 ## Schedule 2 Scale of demerit points
@@ -1223,83 +1205,82 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 ### Part 1 Offences other than speeding offences
 
-| **Enactment** |  | **Section or**<br>**regulation** | **General description of offence** | **Number of demerit points** |
-| --- | --- | --- | --- | --- |
-| 1 | The [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) | 31(1)(b) | Drives a motor vehicle contrary to the conditions of his or her driver licence | 25 |
-|  |  | 37(1) | Careless or inconsiderate use of motor vehicle | 35 |
-|  |  | 52(1)(c) | Failure to stop on request or signal of an enforcement officer, or on being followed by motor vehicle displaying flashing blue, or blue and red, lights or sounding a siren, as required by [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998 | 35 |
-|  |  | 52(1)(c) | Failure to remain stopped for an enforcement officer, as required under [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998 | 35 |
-|  |  | 52(1)(c) | Driving or attempting to drive when forbidden by an enforcement officer under [section 121](../../../act/public/1998/110-land-transport-act-1998.md#DLM435116) of the Land Transport Act 1998 | 35 |
-|  |  | 57(1) or (2) | Person younger than 20 driving or attempting to drive with excessive breath-alcohol or blood-alcohol concentration | 50 |
-|  |  | 59(1) | Failure or refusal— |  |
-|  |  |  | - (a) to wait for the result of a breath screening test or an evidential breath test | 50 |
-|  |  |  | - (b) to accompany an enforcement officer when so required | 50 |
-|  |  |  | - to remain for evidential breath test or blood test | 50 |
-|  |  | 79R | Person produces logbook with 1–5 omissions | 10 |
-|  |  | 79R | Person produces logbook with 6–10 omissions | 20 |
-|  |  | 79R | Person produces logbook with 11 or more omissions | 30 |
-|  |  | 79R | Person fails to produce logbook | 35 |
-| 1A. | [Land Transport (Driver Licensing) Rule 1999](100-land-transport-driver-licensing-rule-1999.md#DLM280561) (91001) | [16(1)(a), (c)(ii) or (iii), or (d)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) | Drives motor vehicle contrary to the conditions of his or her driver licence (other than conditions relating to display of L plate) in a manner that breaches [clause 16(1)(a), (c)(ii) or (iii), or (d)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) | 35 |
-|  |  | [16(1)(b), (c)(i), or (d)(i)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Failure to display L plate as required | 25 |
-| 1B. | [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | Use of unauthorised, deceptive, or obscured plates | 25 |
-| 2 | [Land Transport (Road User) Rule 2004](../2004/427-land-transport-road-user-rule-2004.md#DLM302187) (61001) | 2.1(1) | Fail to drive as near as practicable to the left of the roadway | 20 |
-|  |  | 2.1(2) | Fail to allow impeded traffic to pass | 20 |
-|  |  | 2.6(1) | Unsafe passing | 35 |
-|  |  | 2.6(3) | Impeding vehicle when passing | 35 |
-|  |  | 2.9 | Passing to right of no-passing line | 35 |
-|  |  | 2.1 | Passing at school crossing point or pedestrian crossing | 20 |
-|  |  | 2.12(3) | Drive in emergency stopping lane | 10 |
-|  |  | 3.8(2) | Fail to comply with handheld stop sign | 20 |
-|  |  | 4 | Fail to comply with school patrol sign | 20 |
-|  |  | 4.1(1)(a) | Driver fails to stop at stop sign | 20 |
-|  |  | 4.1(1)(b) | Driver fails to give way at stop sign | 20 |
-|  |  | 4.1(2) | Driver fails to give way at give-way sign | 20 |
-|  |  | 4.1(3) | Driver fails to give way at give-way sign controlling a one-way section of road | 25 |
-|  |  | 4.2(2) | Driver of vehicle changing lanes or turning fails to give way to vehicle not changing lanes or turning | 20 |
-|  |  | 2.2(2A) | Driver of left-turning vehicle fails to give way to an approaching right-turning vehicle | 20 |
-|  |  | 4.2(3) | Driver at intersection fails to give-way to vehicle approaching from right | 20 |
-|  |  | 4 | Driver fails to give way to road user on footpath when entering/exiting driveway | 20 |
-|  |  | 4.6(1) | Driver entering roundabout fails to give way | 20 |
-|  |  | 5.9(1) | Exceed speed for stopping distance | 20 |
-|  |  | 5.9(2) | Exceed speed for stopping distance on road not marked in lanes | 20 |
-|  |  | 5.9(3) | Drive too close to vehicle in front | 20 |
-|  |  | . . . |  |  |
-|  |  | . . . |  |  |
-|  |  | . . . |  |  |
-|  |  | 7.1(2) | Driver permits riding dangerously | 20 |
-|  |  | 7.3A | Driver uses mobile phone while driving a vehicle | 20 |
-|  |  | 7.4(1) | Operate vehicle that creates excessive noise | 25 |
-|  |  | 7.4(2) | Create excessive noise within or on vehicle | 25 |
-|  |  | 7.12(1) | Drive or ride all terrain vehicle, motorcycle, or moped without securely fastened approved helmet | 25 |
-|  |  | 7.12(7) | Drive or ride all terrain vehicle, motorcycle, or moped with damaged, etc, safety helmet | 25 |
-|  |  | 9.1(2) | Driver fails to give way to rail vehicle approaching level crossing | 20 |
-|  |  | 9.1(4) | Drive etc, cycle, vehicle, or animal across level crossing when risk of collision with rail vehicle | 20 |
-|  |  | 9.2(1)(a) | Fail to comply with stop sign at level crossing | 20 |
-|  |  | 9.2(1)(b) | Fail to remain stationary at stop sign until level crossing clear | 20 |
-|  |  | 9.2(3) | Driver enters controlled area of level crossing when red signal displayed | 20 |
-|  |  | 9.2(4) | Driver enters controlled area of level crossing when barrier arm lowered | 20 |
-|  |  | 10.1(1) | Driver fails to give way at pedestrian crossing | 35 |
-|  |  | 10.1(2) | Driver enters pedestrian crossing when passage blocked | 35 |
-|  |  | 10.2(1) | Driver of vehicle fails to give way to pedestrian on shared zone | 35 |
-| 3 | Land Transport Rule: Work Time and Logbooks 2007 (62001) | 3.4(7) | Requirement to produce approved alternative record to an enforcement officer on demand | 35 |
-|  |  | 4.5(2) | Vehicle recovery service vehicles (requirement to complete and retain tow authorities) | 35 |
-|  |  | 6.6(6) | Requirement on driver or contractor working within an alternative fatigue management scheme to keep records | 35 |
-| 4. | Land Transport Rule: Vehicle Equipment 2004 (32017/2) | 2.7(8) or 3.1(3) | Failure to operate a motor vehicle with an exhaust system that complies with relevant noise output standards | 25 |
+| **Enactment** |  | **Section or regulation** |  | **General description of offence** | **Number of demerit points** |
+| --- | --- | --- | --- | --- | --- |
+| 1. The Land Transport Act 1998 |  | [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) |  | Drives a motor vehicle contrary to the conditions of his or her driver licence | 25 |
+|  |  | [37(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434658) |  | Careless or inconsiderate use of motor vehicle | 35 |
+|  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Failure to stop on request or signal of an enforcement officer, or on being followed by motor vehicle displaying flashing blue, or blue and red, lights or sounding a siren, as required by [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998 | 35 |
+|  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Failure to remain stopped for an enforcement officer, as required under [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998 | 35 |
+|  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Driving or attempting to drive when forbidden by an enforcement officer under [section 121](../../../act/public/1998/110-land-transport-act-1998.md#DLM435116) of the Land Transport Act 1998 | 35 |
+|  |  | [57(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) |  | Person younger than 20 driving or attempting to drive with excessive breath-alcohol or blood-alcohol concentration | 50 |
+|  |  | [59(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434801) |  | Failure or refusal— |  |
+|  |  |  |  | - (a) to wait for the result of a breath screening test or an evidential breath test | 50 |
+|  |  |  |  | - (b) to accompany an enforcement officer when so required | 50 |
+|  |  |  |  | - (c) to remain for evidential breath test or blood test | 50 |
+|  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 1–5 omissions | 10 |
+|  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 6–10 omissions | 20 |
+|  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 11 or more omissions | 30 |
+|  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person fails to produce logbook | 35 |
+| 1A. Land Transport (Driver Licensing) Rule 1999 (91001) |  | [16(1)(a), (c)(ii) or (iii), or (d)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) |  | Drives motor vehicle contrary to the conditions of his or her driver licence (other than conditions relating to display of L plate) in a manner that breaches clause 16(1)(a), (c)(ii) or (iii), or (d)(ii), 18, or 57 | 35 |
+|  | [16(1)(b), (c)(i), or (d)(i)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) |  | Failure to display L plate as required | 25 |  |
+| 1B. Transport (Vehicle and Driver Registration and Licensing) Act 1986 |  | [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) |  | Use of unauthorised, deceptive, or obscured plates | 25 |
+| 2. Land Transport (Road User) Rule 2004 (61001) |  | [2.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303041) |  | Fail to drive as near as practicable to the left of the roadway | 20 |
+|  | [2.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303041) |  | Fail to allow impeded traffic to pass | 20 |  |
+|  |  | [2.6(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303048) |  | Unsafe passing | 35 |
+|  |  | [2.6(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303048) |  | Impeding vehicle when passing | 35 |
+|  |  | [2.9](../2004/427-land-transport-road-user-rule-2004.md#DLM303051) |  | Passing to right of no-passing line | 35 |
+|  |  | [2.10](../2004/427-land-transport-road-user-rule-2004.md#DLM303052) |  | Passing at school crossing point or pedestrian crossing | 20 |
+|  |  | [2.12(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) |  | Drive in emergency stopping lane | 10 |
+|  |  | [3.8(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303068) |  | Fail to comply with handheld stop sign | 20 |
+|  |  | [3.9](../2004/427-land-transport-road-user-rule-2004.md#DLM303069) |  | Fail to comply with school patrol sign | 20 |
+|  |  | [4.1(1)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) |  | Driver fails to stop at stop sign | 20 |
+|  |  | [4.1(1)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) |  | Driver fails to give way at stop sign | 20 |
+|  |  | [4.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) |  | Driver fails to give way at give-way sign | 20 |
+|  |  | [4.1(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303075) |  | Driver fails to give way at give-way sign controlling a one-way section of road | 25 |
+|  |  | [4.2(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) |  | Driver of vehicle changing lanes or turning fails to give way to vehicle not changing lanes or turning | 20 |
+|  |  | [2.2(2A)](../2004/427-land-transport-road-user-rule-2004.md#DLM303042) |  | Driver of left-turning vehicle fails to give way to an approaching right-turning vehicle | 20 |
+|  |  | [4.2(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) |  | Driver at intersection fails to give way to vehicle approaching from right | 20 |
+|  |  | [4.4](../2004/427-land-transport-road-user-rule-2004.md#DLM303078) |  | Driver fails to give way to road user on footpath when entering/exiting driveway | 20 |
+|  |  | [4.6(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303080) |  | Driver entering roundabout fails to give way | 20 |
+|  |  | [5.9(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303092) |  | Exceed speed for stopping distance | 20 |
+|  |  | [5.9(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303092) |  | Exceed speed for stopping distance on road not marked in lanes | 20 |
+|  |  | [5.9(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303092) |  | Drive too close to vehicle in front | 20 |
+|  |  | [7.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303619) |  | Driver permits riding dangerously | 20 |
+|  |  | [7.3A](../2004/427-land-transport-road-user-rule-2004.md#DLM2510830) |  | Driver uses mobile phone while driving a vehicle | 20 |
+|  |  | [7.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303622) |  | Operate vehicle that creates excessive noise | 25 |
+|  |  | [7.4(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303622) |  | Create excessive noise within or on vehicle | 25 |
+|  |  | [7.12(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303630) |  | Drive or ride all terrain vehicle, motorcycle, or moped without securely fastened approved helmet | 25 |
+|  |  | [7.12(7)](../2004/427-land-transport-road-user-rule-2004.md#DLM303630) |  | Drive or ride all terrain vehicle, motorcycle, or moped with damaged, etc, safety helmet | 25 |
+|  |  | [9.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303656) |  | Driver fails to give way to rail vehicle approaching level crossing | 20 |
+|  |  | [9.1(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303656) |  | Drive etc, cycle, vehicle, or animal across level crossing when risk of collision with rail vehicle | 20 |
+|  |  | [9.2(1)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303658) |  | Fail to comply with stop sign at level crossing | 20 |
+|  |  | [9.2(1)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303658) |  | Fail to remain stationary at stop sign until level crossing clear | 20 |
+|  |  | [9.2(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303658) |  | Driver enters controlled area of level crossing when red signal displayed | 20 |
+|  |  | [9.2(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303658) |  | Driver enters controlled area of level crossing when barrier arm lowered | 20 |
+|  |  | [10.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303663) |  | Driver fails to give way at pedestrian crossing | 35 |
+|  |  | [10.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303663) |  | Driver enters pedestrian crossing when passage blocked | 35 |
+|  |  | [10.2(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303664) |  | Driver of vehicle fails to give way to pedestrian on shared zone | 35 |
+| 3. Land Transport Rule: Work Time and Logbooks 2007 (62001) |  | 3.4(7) |  | Requirement to produce approved alternative record to an enforcement officer on demand | 35 |
+|  | 4.5(2) |  | Vehicle recovery service vehicles (requirement to complete and retain tow authorities) | 35 |  |
+|  |  | 6.6(6) |  | Requirement on driver or contractor working within an alternative fatigue management scheme to keep records | 35 |
+| 4. Land Transport Rule: Vehicle Equipment 2004 (32017/2) |  | 2.7(8) or 3.1(3) |  | Failure to operate a motor vehicle with an exhaust system that complies with relevant noise output standards | 25 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 1: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Schedule 2 Part 1 *Land Transport Act 1998*: amended, on 1 October 2007, by [regulation 8(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Schedule 2 Part 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 26 June 2008, by [regulation 5(1)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340813) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
-- Schedule 2 Part 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 26 June 2008, by [regulation 5(2)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340813) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
-- Schedule 2 Part 1 *Land Transport (Road User) Rule 2004 (61001)* 4.1(3): inserted, on 1 November 2009, by [regulation 5](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379442) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 2 Part 1 *Land Transport (Road User) Rule 2004 (61001)*4.2(2): amended, on 1 October 2007, by [regulation 8(2)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Schedule 2 Part 1 *Land Transport (Road User) Rule 2004 (61001)* 2.2(2A): inserted, on 1 October 2007, by [regulation 8(3)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Schedule 2 Part 1 *Land Transport (Road User) Rule 2004 (61001)* 7.3A: inserted, on 1 November 2009, by [regulation 5](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379442) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
-- Schedule 2 Part 1 *Work Time and Logbooks 2007 (62001)*: added, on 1 October 2007, by [regulation 8(4)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Schedule 2 Item 2: substituted, on 27 February 2005, by [regulation 10](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306124) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Schedule 2 Item 2: amended, on 11 March 2005, by [regulation 3](../2005/56-land-transport-offences-and-penalties-amendment-regulations-2005.md#DLM319003) of the Land Transport (Offences and Penalties) Amendment Regulations 2005 (SR 2005/56).
-- Items 7.4(1) and 7.4(2): inserted, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule 2 Part 1 item 1: amended, on 1 October 2007, by [regulation 8(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Schedule 2 Part 1 item 1A: inserted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Schedule 2 Part 1 item 1B: inserted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Schedule 2 Part 1 item 2: substituted, on 27 February 2005, by [regulation 10](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306124) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
+- Schedule 2 Part 1 item 2: amended, on 1 November 2009, by [regulation 5](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379442) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
+- Schedule 2 Part 1 item 2: amended, on 26 June 2008, by [regulation 5(1)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340813) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
+- Schedule 2 Part 1 item 2: amended, on 26 June 2008, by [regulation 5(2)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340813) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
+- Schedule 2 Part 1 item 2: amended, on 1 October 2007, by [regulation 8(2)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Schedule 2 Part 1 item 2: amended, on 1 October 2007, by [regulation 8(3)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Schedule 2 Part 1 item 2: amended, on 11 March 2005, by [regulation 3(a)](../2005/56-land-transport-offences-and-penalties-amendment-regulations-2005.md#DLM319003) of the Land Transport (Offences and Penalties) Amendment Regulations 2005 (SR 2005/56).
+- Schedule 2 Part 1 item 2: amended, on 11 March 2005, by [regulation 3(b)](../2005/56-land-transport-offences-and-penalties-amendment-regulations-2005.md#DLM319003) of the Land Transport (Offences and Penalties) Amendment Regulations 2005 (SR 2005/56).
+- Schedule 2 Part 1 item 2: amended, on 11 March 2005, by [regulation 3(c)](../2005/56-land-transport-offences-and-penalties-amendment-regulations-2005.md#DLM319003) of the Land Transport (Offences and Penalties) Amendment Regulations 2005 (SR 2005/56).
+- Schedule 2 Part 1 item 3: added, on 1 October 2007, by [regulation 8(4)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Schedule 2 Part 1 item 4: added, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
 </details>
 
@@ -1323,11 +1304,11 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 Notice No:
 
-(*Issued under [section 95](../../../act/public/1998/110-land-transport-act-1998.md#DLM435024) of the Land Transport Act 1998 (“the Act”*))
+(*Issued under [section 95](../../../act/public/1998/110-land-transport-act-1998.md#DLM435024) of the Land Transport Act 1998 (the Act*))
 
 ###### Part 1
 
-Driver's name: \[*first names*\] \[*family name*\]
+Driver’s name: \[*first names*\] \[*family name*\]
 
 Address:
 
@@ -1335,7 +1316,7 @@ DOB:
 
 Occupation:
 
-Dlic. No:
+Dlic No:
 
 Time:
 
@@ -1347,37 +1328,36 @@ Location:
 
 ###### **Your driver licence is suspended for 28 days effective immediately**
 
-- 1. This action has been taken because I believe on reasonable grounds that:
-- (*Tick appropriate box*)
-  - \*(a) You have undergone an evidential breath test under the Act and your breath alcohol concentration was found to exceed 650 micrograms of alcohol per litre of breath; or
-  - \*(b) You have undergone a blood test under the Act and your blood alcohol concentration was found to exceed 130 milligrams of alcohol per 100 millilitres of blood; or
-  - \*(c) You failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [section 73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act; or
-  - \*(d) You drove a motor vehicle on a road at a speed exceeding the applicable permanent posted speed limit by more than 40 km/h (which speed was detected by a means other than approved vehicle surveillance equipment); or
-  - \*(e) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential breath test under the Act and your breath alcohol concentration was found to exceed 400 micrograms of alcohol per litre of breath; or
-  - \*(f) you have been convicted of a previous offence against any of sections [56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential blood test under the Act and your blood alcohol concentration was found to exceed 80 milligrams of alcohol per 100 millilitres of blood; or
-  - \*(g) you drove a motor vehicle on a road at a speed exceeding the applicable speed limit by more than 50 km/h (which speed was detected by means other than approved vehicle surveillance equipment).
-- 2. You are required to immediately surrender your driver licence to me. It will be forwarded to New Zealand Transport Agency.
+- 1 This action has been taken because I believe on reasonable grounds that:
+- \[*Tick appropriate box*\]
+  - □ (a) you have undergone an evidential breath test under the Act and your breath alcohol concentration was found to exceed 650 micrograms of alcohol per litre of breath; or
+  - □ (b) you have undergone a blood test under the Act and your blood alcohol concentration was found to exceed 130 milligrams of alcohol per 100 millilitres of blood; or
+  - □ (c) you failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [section 73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act; or
+  - □ (d) you drove a motor vehicle on a road at a speed exceeding the applicable permanent posted speed limit by more than 40 km/h (which speed was detected by a means other than approved vehicle surveillance equipment); or
+  - □ (e) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential breath test under the Act and your breath alcohol concentration was found to exceed 400 micrograms of alcohol per litre of breath; or
+  - □ (f) you have been convicted of a previous offence against any of sections [56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential blood test under the Act and your blood alcohol concentration was found to exceed 80 milligrams of alcohol per 100 millilitres of blood; or
+  - □ (g) you drove a motor vehicle on a road at a speed exceeding the applicable speed limit by more than 50 km/h (which speed was detected by means other than approved vehicle surveillance equipment).
+- 2 You are required to immediately surrender your driver licence to me. It will be forwarded to the New Zealand Transport Agency.
 - 2A If a blood sample has been taken, the suspension will cease to have effect when you are notified of the result of the blood test, but only if—
-  - the blood test shows that you had a blood alcohol concentration of, or less than, 130 milligrams of alcohol per 100 millilitres of blood or, if you have been convicted of 1 or more previous offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or 61(1) or (2) of the Act in the last 4 years, 80 milligrams of alcohol per 100 millilitres of blood; and
+  - the blood test shows that you had a blood alcohol concentration of, or less than, 130 milligrams of alcohol per 100 millilitres of blood or, if you have been convicted of 1 or more previous offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act in the last 4 years, 80 milligrams of alcohol per 100 millilitres of blood; and
   - the result of the blood test is notified to you before the close of the 28-day suspension period.
-- 3. If you drive while your driver licence is suspended, you commit an offence which, if it is your first or second offence against [section 32(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434641) of the Act, carries a maximum penalty of imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500 and, in general, a minimum period of disqualification from holding or obtaining a driver licence for 6 months. If the offence is your third or subsequent offence against [section 32(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434641) of the Act (or a corresponding provision under certain earlier enactments), it carries a maximum period of imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000 and, in general, a minimum period of disqualification from holding or obtaining a driver licence for 12 months. In addition, if you are stopped by an enforcement officer, the vehicle you are driving at the time will be impounded for 28 days.
+- 3 If you drive while your driver licence is suspended, you commit an offence which, if it is your first or second offence against [section 32(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434641) of the Act, carries a maximum penalty of imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500 and, in general, a minimum period of disqualification from holding or obtaining a driver licence for 6 months. If the offence is your third or subsequent offence against section 32(1) of the Act (or a corresponding provision under certain earlier enactments), it carries a maximum period of imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000 and, in general, a minimum period of disqualification from holding or obtaining a driver licence for 12 months. In addition, if you are stopped by an enforcement officer, the vehicle you are driving at the time will be impounded for 28 days.
 
-Enforcement officer I.D.:
+Enforcement officer ID:
 
 Station:
 
 An outline of your rights of appeal under [sections 101](../../../act/public/1998/110-land-transport-act-1998.md#DLM435069) and [109](../../../act/public/1998/110-land-transport-act-1998.md#DLM435088) of the Act is printed on the reverse of this page.
 
-|  |
-| --- |
-| Part 2 |
-| **Outline of your rights of appeal against the mandatory suspension of your driver licence** |
+###### Part 2
 
-**What are my appeal rights?**
+###### Outline of your rights of appeal against the mandatory suspension of your driver licence
+
+###### What are my appeal rights?
 
 - (1) In the first instance you may appeal to the New Zealand Transport Agency and, if that appeal is unsuccessful, to the District Court. These appeal rights are set out in full in [sections 101](../../../act/public/1998/110-land-transport-act-1998.md#DLM435069) and [109](../../../act/public/1998/110-land-transport-act-1998.md#DLM435088) of the Act.
 
-**What are the grounds for appeal?**
+###### What are the grounds for appeal?
 
 - (2) The grounds for appeal are that—
   - (a) the person whose driver licence was suspended was not the driver of the vehicle at the time of the act or omission that gave rise to the suspension; or
@@ -1389,36 +1369,36 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
     - (v) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential breath test under the Act and your breath alcohol concentration was found to exceed 400 micrograms of alcohol per litre of breath; or
     - (vi) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential blood test under the Act and your blood alcohol concentration was found to exceed 80 milligrams of alcohol per 100 millilitres of blood; or
     - (vii) you drove a motor vehicle on a road at a speed exceeding the applicable speed limit by more than 50 km/h (which speed was detected by means other than approved vehicle surveillance equipment); or
-  - (c) The enforcement officer who suspended your driver licence did not give you a notice that complied with [section 95(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435024) of the Act.
+  - (c) the enforcement officer who suspended your driver licence did not give you a notice that complied with [section 95(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435024) of the Act.
 
-**How do I lodge an appeal?**
+###### How do I lodge an appeal?
 
-- (3) If you believe you have grounds for appealing against the suspension of your driver licence, you should contact the New Zealand Transport Agency by either calling the New Zealand Transport Agency help desk on free-phone \[*Here specify the applicable telephone number*\] (in which case the appeal documents will be posted to you), or by obtaining the appeal documents from a New Zealand Transport Agency Regional office. The appeal must be in writing and set out in a statutory declaration. It must clearly state the grounds for the appeal. The declaration must be taken in front of someone entitled to take statutory declarations.
+- (3) If you believe you have grounds for appealing against the suspension of your driver licence, you should contact the New Zealand Transport Agency by either calling the New Zealand Transport Agency help desk on free-phone \[*here specify the applicable telephone number*\] (in which case the appeal documents will be posted to you), or by obtaining the appeal documents from a New Zealand Transport Agency Regional Office. The appeal must be in writing and set out in a statutory declaration. It must clearly state the grounds for the appeal. The declaration must be taken in front of someone entitled to take statutory declarations.
 
-**Who will determine my appeal?**
+###### Who will determine my appeal?
 
 - (4) The initial appeal against the 28 day suspension of your driver licence will be determined by an employee of the New Zealand Transport Agency.
 
-**Is there a time limit within which an appeal must be determined?**
+###### Is there a time limit within which an appeal must be determined?
 
 - (5) The employee of the New Zealand Transport Agency who determines your appeal has 5 working days after an appeal has been lodged to either allow the appeal and remove the suspension or dismiss the appeal. You will be advised of the outcome of your appeal.
 
-**Results of appeal to New Zealand Transport Agency**
+###### Results of appeal to New Zealand Transport Agency
 
-- (6) The employee of the New Zealand Transport Agency who determines your appeal will either allow the appeal or dismiss it. He or she may refuse to consider your appeal if satisfied that the appeal is frivolous or vexatious, or that you have provided insufficient information. If your appeal is not dismissed on these grounds, the person considering your appeal will allow it if satisfied that 1 of the grounds listed in paragraph 2 above is established. If he or she is not satisfied that one of the grounds listed in paragraph 2 is established, the appeal will be dismissed.
+- (6) The employee of the New Zealand Transport Agency who determines your appeal will either allow the appeal or dismiss it. He or she may refuse to consider your appeal if satisfied that the appeal is frivolous or vexatious, or that you have provided insufficient information. If your appeal is not dismissed on these grounds, the person considering your appeal will allow it if satisfied that one of the grounds listed in paragraph 2 above is established. If he or she is not satisfied that one of the grounds listed in paragraph 2 is established, the appeal will be dismissed.
 
-**Appeal to district court**
+###### Appeal to District Court
 
-- (7) If your appeal is dismissed, you may appeal to the District Court where a District Court Judge will decide whether or not your appeal should be allowed. An appeal to a District Court must be made not later than 28 days after the date on which you were notified of the decision appealed against, or within such further period as the Court may allow. Requirements about the way in which the appeal is to be made and determined are specified in [section 111](../../../act/public/1998/110-land-transport-act-1998.md#DLM435092) of the Act. The District Court must determine the appeal only on the grounds specified in the Act.
+- (7) If your appeal is dismissed, you may appeal to the District Court where a District Court Judge will decide whether or not your appeal should be allowed. An appeal to a District Court must be made not later than 28 days after the date on which you were notified of the decision appealed against, or within such further period as the court may allow. Requirements about the way in which the appeal is to be made and determined are specified in [section 111](../../../act/public/1998/110-land-transport-act-1998.md#DLM435092) of the Act. The District Court must determine the appeal only on the grounds specified in the Act.
 
-**Return of licence**
+###### Return of licence
 
 - (8) If your appeal is allowed, or if before the suspension of your drivers licence ceases to have effect the Police finally decide not to take proceedings against you, or if proceedings have been taken and you are acquitted, the suspension will immediately cease to have effect. In these circumstances your licence will be returned to you at your last known place of residence or business or postal address, or held at the office of the New Zealand Transport Agency nominated by you in the statutory declaration that must accompany your appeal.
 - (9) If paragraph 8 does not apply you should contact a licensing agent appointed by the Agency after the expiry of the period of suspension of your driver licence.
 
-**Where can I get further information?**
+###### Where can I get further information?
 
-- (10) You can obtain further information by contacting LTNZ either by calling the help desk free-phone \[*Here insert the applicable phone number*\], or at one of their regional offices listed below.
+- (10) You can obtain further information by contacting the New Zealand Transport Agency either by calling the help desk free-phone \[*here insert the applicable phone number*\], or at one of their regional offices listed below.
 
   Land Transport Authority Regional Offices:
 
@@ -1438,43 +1418,11 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 1 clause 1(a): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 1 clause 1(b): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 1 clause 1(d): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 1 clause 1(d): amended, on 16 January 2006, by [9section 5(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 1 clause 1(d): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 1 clause 1(e): inserted, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 1 clause 1(f): inserted, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Clause 1(g) in Part 1: inserted, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 1 clause 2: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 3 Part 1 clause 2: amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Schedule 3 Part 1 clause 2A: inserted, on 29 December 2001, by [section 14(5)](../../../act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128668) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Schedule 3 Part 1 clause 2A: amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 2 clause 1: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 3 Part 2 clause 1: amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Schedule 3 Part 2 clause 1: amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Schedule 3 Part 2 clause 2(b)(i): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 2 clause 2(b)(ii): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 2 clause 2(b)(iii): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 2 clause 2(b)(iv): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 2 clause 2(b)(iv): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 2 clause 2(b)(v): inserted, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 2 clause 2(b)(vi): inserted, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 2 clause 2(b)(vii): inserted, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 Part 2 clause 3: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 3 Part 2 clause 4: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 3 Part 2 clause 5: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 3 Part 2 clause 6 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 3 Part 2 clause 6: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 3 Part 2 clause 8: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 3 Part 2 clause 9: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 3 Part 2 clause 3: amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Schedule 3 Part 2 clause 4: amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Schedule 3 Part 2 clause 5: amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Schedule 3 Part 2 clause 6: amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Schedule 3 Part 2 clause 8: amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Schedule 3 Part 2 clause 10: amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Schedule 3 Part 2 clause 10: amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Schedule 3 form: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 3 form: amended, on 1 August 2008, pursuant to [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 3 form: amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule 3 form: amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Schedule 3 form: amended, on 29 December 2001, by [section 14(5)](../../../act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128668) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 
 </details>
 
@@ -1492,7 +1440,7 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
 
 <a id="DLM2666006"></a>
 
-### Form Form of vehicle seizure and impoundment notice (illegal street racing offence/failure to stop)
+### Form of vehicle seizure and impoundment notice (illegal street racing offence/failure to stop)
 
 [Section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033), Land Transport Act 1998
 
@@ -1500,7 +1448,7 @@ Notice No:
 
 ###### Part 1
 
-Driver's full name:
+Driver’s full name:
 
 Full address:
 
@@ -1512,7 +1460,7 @@ Occupation:
 
 Driver licence number:
 
-###### Registered person's full name:
+Registered person’s full name:
 
 Full address:
 
@@ -1532,18 +1480,18 @@ Date of seizure:
 
 Time of seizure:
 
-###### Advice to driver \[or operator\]
+###### Advice to driver (*or* operator)
 
 I am seizing and impounding, or seizing and authorising the impoundment of, the motor vehicle described below for 28 days because I believe, on reasonable grounds, that you drove the vehicle on a road while—
 
-(*Tick appropriate paragraph*)
+\[*Tick appropriate paragraph*\]
 
 - (\_\_(a) you operated that vehicle in a race, or in an unnecessary exhibition of speed or acceleration, on a road in contravention of [section 22A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Land Transport Act 1998 (the **Act**).
 - (\_\_(b) without reasonable excuse, you operated that vehicle on a road in a manner that caused the vehicle to undergo sustained loss of traction in contravention of [section 22A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act.
 - (\_\_(c) you operated that vehicle in circumstances referred to in [section 96(1AA)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act.
 - (\_\_(d) you failed to stop in the circumstances referred to in [section 96(1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act.
 
-###### The vehicle driven \[or operated\] by you is seized and impounded for 28 days.
+###### The vehicle driven (*or* operated) by you is seized and impounded for 28 days.
 
 Registration number or VIN:
 
@@ -1567,7 +1515,7 @@ Part 2 of this form outlines your rights (including an outline of the rights of 
 
 ###### What about personal property in the vehicle?
 
-- (1) Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner's consent to the release or they will be released to a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957.
+- (1) Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner’s consent to the release or they will be released to a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957.
 
 ###### Will my trailer be impounded?
 
@@ -1581,14 +1529,14 @@ Part 2 of this form outlines your rights (including an outline of the rights of 
 
 - (4) The grounds for appeal are that—
   - (a) the impounded vehicle was a stolen or converted vehicle at the time of the seizure and impoundment; or
-  - (b) the enforcement officer who seized the vehicle did not believe on reasonable grounds that at the time of driving \[or operating\] the vehicle on a road,—
+  - (b) the enforcement officer who seized the vehicle did not believe on reasonable grounds that at the time of driving (*or* operating) the vehicle on a road,—
     - (i) if [section 96(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the operator operated the motor vehicle in a race, or in an unnecessary exhibition of speed or acceleration, in contravention of [section 22A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act; or
     - (ii) if [section 96(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the operator operated the motor vehicle without reasonable excuse in a manner that caused the vehicle to undergo sustained loss of traction in contravention of [section 22A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act; or
     - (iii) if [section 96(1AA)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the driver operated the vehicle in a manner that breached a qualifying bylaw and the vehicle was subject to a warning notice issued under [section 22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710) of the Act; or
     - (iv) if [section 96(1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, a person driving the vehicle had failed to stop as signalled, requested, or required under [section 114(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act; or
   - (c) the enforcement officer who seized the vehicle did not comply with the notice requirements set out in [section 96(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act; or
   - (d) if [section 96(1A), (1AA), or (1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the registered person did not know and could not reasonably have been expected to know that the operator of the vehicle would contravene [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542), [22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710), or [114(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act (whichever applies); or
-  - (e) if [section 96(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033), (1AA), or (1AB) of the Act applies, the registered person took all reasonable steps to prevent the operator of the vehicle from contravening [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542), [22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710), or [114(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) or (2) of the Act (whichever applies).
+  - (e) if [section 96(1A), (1AA), or (1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the registered person took all reasonable steps to prevent the operator of the vehicle from contravening [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542), [22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710), or [114(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act (whichever applies).
 
 ###### How do I lodge an appeal?
 
@@ -1608,7 +1556,7 @@ Part 2 of this form outlines your rights (including an outline of the rights of 
 
 ###### Appeal to District Court
 
-- (9) If your appeal is dismissed, you may appeal to the District Court where a District Court Judge will decide whether your appeal should be allowed. An appeal to a District Court must be made not later than 28 days after the date on which you were notified of the decision appealed against, or within such further period as the Court may allow. Requirements about the way in which the appeal is to be made and determined are specified in [section 111](../../../act/public/1998/110-land-transport-act-1998.md#DLM435092) of the Act. The District Court must determine the appeal only on the grounds specified in the Act.
+- (9) If your appeal is dismissed, you may appeal to the District Court where a District Court Judge will decide whether your appeal should be allowed. An appeal to a District Court must be made not later than 28 days after the date on which you were notified of the decision appealed against, or within such further period as the court may allow. Requirements about the way in which the appeal is to be made and determined are specified in [section 111](../../../act/public/1998/110-land-transport-act-1998.md#DLM435092) of the Act. The District Court must determine the appeal only on the grounds specified in the Act.
 
 ###### Towage and storage fees
 
@@ -1620,13 +1568,13 @@ Part 2 of this form outlines your rights (including an outline of the rights of 
 
 ###### Release of vehicle
 
-- (12) The storage provider must release the impounded vehicle to the registered person or a person authorised by the registered person if your appeal is successful. The storage provider must release the impounded vehicle to the registered person if the Police finally decide not to take proceedings against the person who drove the vehicle \[or operated the vehicle\], or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the 28-day impoundment period. The storage provider must release the impounded vehicle to the registered person of the vehicle, or a person authorised by the registered person, on or after the close of the 28-day impoundment period if the registered person or authorised person—
-  - (a) shows proof of identity and either proof of ownership of the vehicle or the registered person's copy of this notice; and
+- (12) The storage provider must release the impounded vehicle to the registered person or a person authorised by the registered person if your appeal is successful. The storage provider must release the impounded vehicle to the registered person if the Police finally decide not to take proceedings against the person who drove the vehicle (*or* operated the vehicle), or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the 28-day impoundment period. The storage provider must release the impounded vehicle to the registered person of the vehicle, or a person authorised by the registered person, on or after the close of the 28-day impoundment period if the registered person or authorised person—
+  - (a) shows proof of identity and either proof of ownership of the vehicle or the registered person’s copy of this notice; and
   - (b) pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that a registered person may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
 
 ###### Vehicle may be seized under warrant
 
-- (13) The vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957 or by a Registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
+- (13) The vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957 or by a registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
 
 ###### Vehicle and personal property may be sold by storage provider
 
@@ -1649,7 +1597,7 @@ Part 2 of this form outlines your rights (including an outline of the rights of 
 
 <a id="DLM2666039"></a>
 
-### Form Form of vehicle seizure and impoundment notice
+### Form of vehicle seizure and impoundment notice
 
 [Section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033), Land Transport Act 1998
 
@@ -1657,7 +1605,7 @@ Notice No:
 
 ###### Part 1
 
-Driver's full name:
+Driver’s full name:
 
 Full address:
 
@@ -1669,7 +1617,7 @@ Occupation:
 
 Driver licence number:
 
-###### Registered person's full name:
+Registered person’s full name:
 
 Full address:
 
@@ -1693,13 +1641,13 @@ Time of seizure:
 
 I am seizing and impounding, or seizing and authorising the impoundment of, the motor vehicle described below for 28 days because I believe, on reasonable grounds, that you drove the vehicle on a road while—
 
-(*Tick appropriate paragraph*)
+\[*Tick appropriate paragraph*\]
 
 - (\_\_(a) you were disqualified from holding or obtaining a driver licence authorising you to drive that vehicle.
 - (\_\_(b) your driver licence was for the time being suspended or was revoked.
 - (\_\_(c) you did not hold a driver licence and you were previously forbidden to drive on \[*date*\] because you were unlicensed or your driver licence had expired.
 - (\_\_(d) you had a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath or a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), and [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Land Transport Act 1998 (the **Act**) within the last 4 years.
-- (\_\_(e) you failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [section 73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act , and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), and [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years.
+- (\_\_(e) you failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [section 73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), and [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years.
 
 ###### The vehicle driven by you is seized and impounded for 28 days.
 
@@ -1730,7 +1678,7 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
 
 ###### What about personal property in the vehicle?
 
-- (1) Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner's consent to the release or they will be released to a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957.
+- (1) Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner’s consent to the release or they will be released to a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957.
 
 ###### Will my trailer be impounded?
 
@@ -1746,7 +1694,7 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
   - (a) the impounded vehicle was a stolen or converted vehicle at the time of the seizure and impoundment; or
   - (b) the enforcement officer who seized the vehicle did not believe on reasonable grounds that at the time of driving the vehicle on a road—
     - (i) the driver was disqualified from holding or obtaining a driver licence authorising the driver to drive that vehicle; or
-    - (ii) the driver's driver licence was suspended or was revoked; or
+    - (ii) the driver’s driver licence was suspended or was revoked; or
     - (iii) the driver did not hold a driver licence and was previously forbidden to drive because he or she was an unlicensed driver or his or her driver licence had expired; or
     - (iv) the driver—
       - (A) had a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath or a blood alcohol concentration exceeding 80 milligrams per 100 millilitres of blood, or failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act; and
@@ -1774,7 +1722,7 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
 
 ###### Appeal to District Court
 
-- (9) If your appeal is dismissed, you may appeal to the District Court where a District Court Judge will decide whether your appeal should be allowed. An appeal to a District Court must be made not later than 28 days after the date on which you were notified of the decision appealed against, or within such further period as the Court may allow. Requirements about the way in which the appeal is to be made and determined are specified in [section 111](../../../act/public/1998/110-land-transport-act-1998.md#DLM435092) of the Act. The District Court must determine the appeal only on the grounds specified in the Act.
+- (9) If your appeal is dismissed, you may appeal to the District Court where a District Court Judge will decide whether your appeal should be allowed. An appeal to a District Court must be made not later than 28 days after the date on which you were notified of the decision appealed against, or within such further period as the court may allow. Requirements about the way in which the appeal is to be made and determined are specified in [section 111](../../../act/public/1998/110-land-transport-act-1998.md#DLM435092) of the Act. The District Court must determine the appeal only on the grounds specified in the Act.
 
 ###### Towage and storage fees
 
@@ -1787,12 +1735,12 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
 ###### Release of vehicle
 
 - (12) The storage provider must release the impounded vehicle to the registered person or a person authorised by the registered person if your appeal is successful. The storage provider must release the impounded vehicle to the registered person if the Police finally decide not to take proceedings against the person who drove the vehicle, or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the 28-day impoundment period. The storage provider must release the impounded vehicle to the registered person of the vehicle, or a person authorised by the registered person, on or after the close of the 28-day impoundment period if the registered person or authorised person—
-  - (a) shows proof of identity and either proof of ownership of the vehicle or the registered person's copy of this notice; and
+  - (a) shows proof of identity and either proof of ownership of the vehicle or the registered person’s copy of this notice; and
   - (b) pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that a registered person may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
 
 ###### Vehicle may be seized under warrant
 
-- (13) The vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957 or by a Registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
+- (13) The vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957 or by a registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
 
 ###### Vehicle and personal property may be sold by storage provider
 
@@ -1821,11 +1769,9 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
 
 Notice No:
 
-Driver's full name:
+Driver’s full name:
 
 Full address:
-
-\_\_\_\_
 
 Date of birth:
 
@@ -1835,11 +1781,9 @@ Telephone number:
 
 Driver licence No:
 
-Transport Service Operator's full name:
+Transport Service Operator’s full name:
 
 Full address:
-
-\_\_\_\_
 
 Date of birth:
 
@@ -1863,9 +1807,9 @@ I am required to seize and impound, or seize and authorise the impoundment of, t
 
 \[*Tick appropriate box*\]
 
-- \* the transport service operator was disqualified from holding or obtaining a transport service licence; or
-- \* the transport service operator's transport service licence was for the time being suspended or was revoked; or
-- \* the transport service operator did not hold a transport service licence and had previously been forbidden to operate a transport service.
+- □ the transport service operator was disqualified from holding or obtaining a transport service licence; or
+- □ the transport service operator’s transport service licence was for the time being suspended or was revoked; or
+- □ the transport service operator did not hold a transport service licence and had previously been forbidden to operate a transport service.
 
 ###### The vehicle driven or operated by you is seized and impounded for 28 days.
 
@@ -1883,11 +1827,11 @@ Station:
 
 An outline of rights (including an outline of the rights of appeal given to the owner of an impounded vehicle under [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act) is printed on the reverse of this page.
 
-###### **Outline of rights relating to impoundment of vehicle referred to in this notice**
+###### Outline of rights relating to impoundment of vehicle referred to in this notice
 
 ###### What about personal property in the vehicle?
 
-Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner's consent to the release or to a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957.
+Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner’s consent to the release or to a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957.
 
 ###### Will my trailer be impounded?
 
@@ -1895,7 +1839,7 @@ Trailers and any other vehicle without motive power that is being towed by or is
 
 ###### What are my appeal rights?
 
-If you are the owner of the motor vehicle that has been seized and impounded, you may appeal against the seizure and impoundment of the vehicle. In the first instance, you may appeal to the police and, if that appeal is unsuccessful, to the District Court. These appeal rights are set out in full in [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act.
+If you are the owner of the motor vehicle that has been seized and impounded, you may appeal against the seizure and impoundment of the vehicle. In the first instance, you may appeal to the Police and, if that appeal is unsuccessful, to the District Court. These appeal rights are set out in full in [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act.
 
 ###### What are the grounds for appeal?
 
@@ -1904,7 +1848,7 @@ The grounds for appeal are that—
 - (a) the impounded vehicle was a stolen or converted vehicle at the time of the seizure and impoundment; or
 - (b) the enforcement officer who seized the vehicle did not believe on reasonable grounds that at the time of driving or operating the vehicle on a road—
   - (i) the transport service operator was disqualified from holding or obtaining a transport service licence; or
-  - (ii) the transport service operator's transport service licence was suspended or was revoked; or
+  - (ii) the transport service operator’s transport service licence was suspended or was revoked; or
   - (iii) the transport service operator did not hold a transport service licence and had previously been forbidden to operate a transport service; or
 - (c) the enforcement officer who seized the vehicle did not comply with the notice requirements set out in [section 96A(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435045) of the Act; or
 - (d) the transport service operator took all reasonable steps to prevent the driver from driving the vehicle; or
@@ -1922,17 +1866,17 @@ The initial appeal against the impoundment of a vehicle will be determined by an
 
 The officer who determines your appeal must do so as soon as is reasonably practicable and not later than 2 working days after the day of lodgement in the case of an appeal lodged on the ground that the impounded vehicle was a stolen or converted vehicle at the time of seizure and impoundment, and not later than 5 working days after the day of lodgement in any other case.
 
-###### Results of appeal to police
+###### Results of appeal to Police
 
 The officer who determines your appeal will either allow the appeal or dismiss it. He or she may refuse to consider your appeal if satisfied that the appeal is frivolous or vexatious, or that you have provided insufficient information. If your appeal is not dismissed on these grounds, the officer who considers it will allow it if satisfied that one of the grounds listed in paragraph 4 above is established. If he or she is not satisfied that one of the grounds listed in paragraph 4 is established, the appeal will be dismissed.
 
 ###### Appeal to District Court
 
-If your appeal is dismissed, you may appeal to the District Court where a District Court Judge will decide whether or not your appeal should be allowed. An appeal to a District Court must be made not later than 28 days after the date on which you were notified of the decision appealed against, or within such further period as the Court may allow. Requirements about the way in which the appeal is to be made and determined are specified in [section 111](../../../act/public/1998/110-land-transport-act-1998.md#DLM435092) of the Act. The District Court must determine the appeal only on the grounds specified in the Act.
+If your appeal is dismissed, you may appeal to the District Court where a District Court Judge will decide whether or not your appeal should be allowed. An appeal to a District Court must be made not later than 28 days after the date on which you were notified of the decision appealed against, or within such further period as the court may allow. Requirements about the way in which the appeal is to be made and determined are specified in [section 111](../../../act/public/1998/110-land-transport-act-1998.md#DLM435092) of the Act. The District Court must determine the appeal only on the grounds specified in the Act.
 
 ###### Towage and storage fees
 
-The fees for towage and storage are set out in regulations. You can obtain a copy of the fees from your nearest police station.
+The fees for towage and storage are set out in regulations. You can obtain a copy of the fees from your nearest Police station.
 
 ###### How do I go about paying the fees?
 
@@ -1940,12 +1884,12 @@ If you are liable to pay fees for towage or storage, the law, in general, requir
 
 ###### Release of vehicle
 
-The storage provider must release the impounded vehicle to the owner or a person authorised by the owner if your appeal is successful. The storage provider must release the impounded vehicle to the owner if the police finally decide not to take proceedings against the person who drove the vehicle or operated the vehicle, or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the 28-day impoundment period. The storage provider must release the impounded vehicle to the registered owner of the vehicle, or a person authorised by the registered owner, on or after the close of the 28-day impoundment period if the owner or authorised person—
+The storage provider must release the impounded vehicle to the owner or a person authorised by the owner if your appeal is successful. The storage provider must release the impounded vehicle to the owner if the Police finally decide not to take proceedings against the person who drove the vehicle or operated the vehicle, or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the 28-day impoundment period. The storage provider must release the impounded vehicle to the registered owner of the vehicle, or a person authorised by the registered owner, on or after the close of the 28-day impoundment period if the owner or authorised person—
 
-- (a) shows proof of identity and either proof of ownership of the vehicle or the owner's copy of this notice; and
+- (a) shows proof of identity and either proof of ownership of the vehicle or the owner’s copy of this notice; and
 - (b) pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that a registered owner may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
 
-If you decide to appeal to the Police, you must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded. After that time, you may only appeal to the District Court with the agreement of the Police, who must be satisfied that exceptional circumstances exist for not appealing to the Police within the 14-day period. In addition, the vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957 or by a Registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
+If you decide to appeal to the Police, you must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded. After that time, you may only appeal to the District Court with the agreement of the Police, who must be satisfied that exceptional circumstances exist for not appealing to the Police within the 14-day period. In addition, the vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957 or by a registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
 
 ###### Vehicle and personal property may be sold by storage provider
 
@@ -1997,7 +1941,7 @@ You have been charged with:
 
 Contrary to:
 
-It is alleged that this offence \[or these offences\] involved the use of the motor vehicle described in the Appendix (the **vehicle**).
+It is alleged that this offence (*or* these offences) involved the use of the motor vehicle described in the Appendix (the **vehicle**).
 
 |  |
 | --- |
@@ -2028,7 +1972,7 @@ You are the registered person of the vehicle.†
 
 ###### Prohibition on sale or disposal of vehicle
 
-I believe, on reasonable grounds in the circumstances, that, if the person named in Part 1 of this notice is convicted of the offence(s) referred to in that Part, the Court will order the confiscation of the vehicle under the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341).
+I believe, on reasonable grounds in the circumstances, that, if the person named in Part 1 of this notice is convicted of the offence(s) referred to in that Part, the court will order the confiscation of the vehicle under the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341).
 
 Accordingly, under [section 98A(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2611437) of the Land Transport Act 1998 (the **Act**), this notice prohibits the sale or disposal of the vehicle. Under section 98A(3) of the Act, this means that you, the person named in Part 1 and, if applicable, the person named in Part 2, may not sell, or dispose of,—
 
@@ -2046,7 +1990,7 @@ Dated:
 
 Signed:
 
-(Commissioner of Police/\[*Designation*\], a delegate of the Commissioner of Police\*)
+(Commissioner of Police/\[*designation*\], a delegate of the Commissioner of Police\*)
 
 |  |
 | --- |
@@ -2092,9 +2036,9 @@ Alternatively, under [section 98A(4)(b)](../../../act/public/1998/110-land-trans
 
 Any person who is given notice under [section 98A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2611437) may appeal, under [section 98B](../../../act/public/1998/110-land-transport-act-1998.md#DLM2611438) of the Act, to the District Court against the Commissioner’s decision to give the notice.
 
-The Court must determine the appeal on 1 or more of the grounds specified in [section 98A(4)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2611437) of the Act.
+The court must determine the appeal on 1 or more of the grounds specified in [section 98A(4)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2611437) of the Act.
 
-The Court may confirm or cancel the notice.
+The court may confirm or cancel the notice.
 
 Every notice appealed against continues in force pending the determination of the appeal, and no person is excused from complying with the notice on the ground that an appeal is pending.
 
@@ -2108,15 +2052,48 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is an eprint of the Land Transport (Offences and Penalties) Regulations 1999. It incorporates all the amendments to the regulations as at 17 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2010](../2010/40-land-transport-offences-and-penalties-amendment-regulations-2010.md#DLM2756910) (SR 2010/40)
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2009](../2009/398-land-transport-offences-and-penalties-amendment-regulations-no-2-2009.md#DLM2633913) (SR 2009/398)
 
@@ -2126,6 +2103,8 @@ Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36): [section 40
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2008](../2008/455-land-transport-offences-and-penalties-amendment-regulations-no-2-2008.md#DLM1776100) (SR 2008/455)
 
+Policing Act 2008 (2008 No 72): [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
+
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2008](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340800) (SR 2008/132)
@@ -2133,3 +2112,25 @@ Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../..
 [Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2007](../2007/376-land-transport-offences-and-penalties-amendment-regulations-no-3-2007.md#DLM1061370) (SR 2007/376)
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972657) (SR 2007/265)
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2007](../2007/6-land-transport-offences-and-penalties-amendment-regulations-2007.md#DLM425198) (SR 2007/6)
+
+Land Transport Amendment Act 2005 (2005 No 77): [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+[Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330050) (SR 2005/137)
+
+Railways Act 2005 (2005 No 37): [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101)
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2005](../2005/56-land-transport-offences-and-penalties-amendment-regulations-2005.md#DLM317896) (SR 2005/56)
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2004](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306109) (SR 2004/448)
+
+Land Transport Management Amendment Act 2004 (2004 No 97): [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838)
+
+[Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2002](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127878) (SR 2002/140)
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2002](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113140) (SR 2002/44)
+
+Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104): [section 14(5)](../../../act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128668)
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2000](../2000/285-land-transport-offences-and-penalties-amendment-regulations-2000.md#DLM18258) (SR 2000/285)
