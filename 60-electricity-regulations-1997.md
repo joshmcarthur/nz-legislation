@@ -10,9 +10,17 @@ gazetted: "1997-04-10"
 
 # Electricity Regulations 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/60/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/60/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 April 2010
+
+Thomas Eichelbaum, Administrator of the Government
+
+**Order in Council**
+
+At Wellington this 7th day of April 1997
+
+Present:<br>The Right Hon J B Bolger presiding in Council
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -20,7 +28,15 @@ A general outline of these changes is set out in the notes at the end of this ep
 
 These regulations are administered in the Ministry of Commerce.
 
-PURSUANT to section [169](../../../act/public/1992/122-electricity-act-1992.md#DLM283361) of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Electricity Regulations 1997: revoked, on 1 April 2010, by [regulation 120](../2010/36-electricity-safety-regulations-2010.md#DLM2763776) of the Electricity (Safety) Regulations 2010 (SR 2010/36).
+
+</details>
+
+Pursuant to [section 169](../../../act/public/1992/122-electricity-act-1992.md#DLM283361) of the Electricity Act 1992, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM228453"></a>
 
@@ -44,7 +60,7 @@ PURSUANT to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 
 **Act** means the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857)
 
-**all practicable steps** has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+**all practicable steps** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
 
 **arm's reach** means 2.5 m vertically upwards, and 1.25 m sideways or downwards, from any point on a surface where persons usually stand or move about
 
@@ -57,7 +73,7 @@ PURSUANT to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 - (a) that is used, or intended to be used, to site 2 or more vehicles or relocatable buildings containing connectable installations; and
 - (b) on which are installed fittings to supply electricity to those installations
 
-**certificate of compliance** means a certificate issued in accordance with regulation [39](#DLM229412)
+**certificate of compliance** means a certificate issued in accordance with [regulation 39](#DLM229412)
 
 **certificate of verification** means a document certifying that any inspection, checking, and testing necessary to verify compliance with section 5 of NZS 3019 has been successfully completed
 
@@ -78,9 +94,9 @@ PURSUANT to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 - (a) the incoming terminals of another building, enclosure, or other structure; or
 - (b) an electrical appliance, in any case where the electrical appliance is supplied with electricity other than from a terminal in a building, enclosure, or other structure
 
-**electrically safe** has the same meaning as in regulation [69(2)](#DLM229489)
+**electrically safe** has the same meaning as in [regulation 69(2)](#DLM229489)
 
-**employer licence** means an employer licence issued under section [101](../../../act/public/1992/122-electricity-act-1992.md#DLM282898) of the Act
+**employer licence** means an employer licence issued under [section 101](../../../act/public/1992/122-electricity-act-1992.md#DLM282898) of the Act
 
 **extra-low voltage** means any voltage normally not exceeding 50 volts a.c. or 120 volts ripple-free d.c.
 
@@ -135,7 +151,7 @@ PURSUANT to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 
 **personal protective equipment** means items of apparel and equipment worn by a person that are intended either to prevent the occurrence of harm to the person or to minimise any harm that may occur from hazards that are present in the workplace or hazards that may arise in the course of work
 
-**prescribed electrical work** has the same meaning as in regulation [17](#DLM229267)
+**prescribed electrical work** has the same meaning as in [regulation 17](#DLM229267)
 
 **residual current device** or **RCD** means a device for isolating supply to protected circuits, socket-outlets, or electrical appliances in the event of a current flow to earth that exceeds a predetermined level
 
@@ -164,13 +180,13 @@ PURSUANT to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 **suitably qualified auditor** suitably qualified auditor means—
 
 - (a) a person who holds a relevant audit qualification recognised under the Joint Accreditation System- Australia New Zealand; or
-- (b) a person who satisfies the Secretary that the person is competent to assess a system or operation referred to in section [101](../../../act/public/1992/122-electricity-act-1992.md#DLM282898) of the Act and regulation [16](#DLM229264)
+- (b) a person who satisfies the Secretary that the person is competent to assess a system or operation referred to in [section 101](../../../act/public/1992/122-electricity-act-1992.md#DLM282898) of the Act and [regulation 16](#DLM229264)
 
-**telecommunications line** means a line within the meaning of section [5](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124974) of the [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124960)
+**telecommunications line** means a line within the meaning of [section 5](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001
 
 **telecommunications network voltage**, in relation to telecommunications lines or equipment, means a voltage that is not greater than the limits specified in AS/NZS 60950.
 
-(2) Unless the context otherwise requires, terms used in these regulations that are not defined in subclause [(1)](#DLM228455) or in the Act have the meaning given to them (if any),—
+(2) Unless the context otherwise requires, terms used in these regulations that are not defined in subclause (1) or in the Act have the meaning given to them (if any),—
 
 - (a) in the case of electrical installations, in AS/NZS 3000; and
 - (b) in all other cases, in IEC 60050.
@@ -201,19 +217,7 @@ PURSUANT to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 
 **AS/NZS 2500** means the Joint Australian/New Zealand Standard known as AS/NZS 2500:1995 (Guide to the safe use of electricity in patient care); and includes the amendment to that standard known as Amendment A: 2003
 
-<details><summary>Amendment history</summary>
-
-- AS/NZS 2500: this definition was substituted, as from 8 January 2004, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355).
-
-</details>
-
 **AS/NZS 3000** means the Joint Australian/New Zealand Standard known as AS/NZS 3000:2000 (Australia/New Zealand Wiring Rules); and includes the amendment to that standard known as Amendment 3: 2003
-
-<details><summary>Amendment history</summary>
-
-- AS/NZS 3000: this definition was substituted, as from 8 January 2004, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355).
-
-</details>
 
 **AS/NZS 3001** means the Joint Australian/New Zealand Standard known as AS/NZS 3001:2001 (Electrical installations – Movable premises (including caravans and their site installations))
 
@@ -221,49 +225,19 @@ PURSUANT to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 
 **AS/NZS 3003** means the Joint Australian/New Zealand Standard known as AS/NZS 3003:2003 (Electrical installations – Patient treatment areas of hospitals and medical and dental practices)
 
-<details><summary>Amendment history</summary>
-
-- AS/NZS 3003: this definition was substituted, as from 8 January 2004, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355).
-
-</details>
-
 **AS/NZS 3004** means the Joint Australian/New Zealand Standard known as AS/NZS 3004:2002 (Electrical installations – Marinas and pleasure craft at low voltage)
 
 **AS/NZS 3012** means the Joint Australian/New Zealand Standard known as AS/NZS 3012:2003 (Electrical installations – Construction and demolition sites)
 
-<details><summary>Amendment history</summary>
-
-- AS/NZS 3012: this definition was substituted, as from 8 January 2004, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355).
-
-</details>
-
 **AS/NZS 3014** means the Joint Australian/New Zealand Standard known as AS/NZS 3014:2003 (Electrical installations — Electric fences).
 
-<details><summary>Amendment history</summary>
-
-- AS/NZS 3551: this definition was inserted, as from 8 January 2004, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355).
-
-</details>
-
 **AS/NZS 3016** means the Joint Australian/New Zealand Standard known as AS/NZS 3016:2002 (Electrical installations – Electric security fences)
-
-<details><summary>Amendment history</summary>
-
-- AS/NZS 3016: this definition was substituted, as from 8 January 2004, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355).
-
-</details>
 
 **AS/NZS 3112** means the Joint Australian/New Zealand Standard known as AS/NZS 3112:2000 (Approval and test specification – Plugs and socket-outlets)
 
 **AS/NZS 3350.2.98** means the Joint Australian/New Zealand Standard known as Humidifiers AS/NZS 3350.2.98:1998 (Safety of household and similar electrical appliances - Particular requirements)
 
 **AS/NZS 3551** means the Joint Australian/New Zealand Standard known as AS/NZS 3551:1996 (Technical management programmes for medical devices); and includes the amendment to that standard known as Amendment A: 2003.
-
-<details><summary>Amendment history</summary>
-
-- AS/NZS 3551: this definition was substituted, as from 8 January 2004, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355).
-
-</details>
 
 **AS/NZS 3760** means the Joint Australian/New Zealand Standard known as AS/NZS 3760:2001 (Inservice safety inspection and testing of electrical equipment)
 
@@ -291,21 +265,21 @@ PURSUANT to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 
 **NZS 3003.1** means the New Zealand Standard known as NZS 3003.1:2003 (Electrical installations – Patient treatment areas of hospitals and dental practices)
 
-<details><summary>Amendment history</summary>
-
-- NZS 3003.1: this definition was inserted, as from 8 January 2004, by regulation [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355).
-
-</details>
-
 **NZS 3019** means the Interim New Zealand Standard known as NZS 3019 (Int):2002 (Electrical installations - In-service testing).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2: substituted, on 1 January 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 - Regulation 2(1) **Conformity Cooperation Agreement**: inserted, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
 - Regulation 2(1) **Conformity Cooperation Agreement marks**: inserted, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
-- “ECP 3”: this definition was substituted, as from 18 November 1999, by regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
-- “ECP 52” and “ECP 60”: these definitions were inserted, as from 18 November 1999, by regulation [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
-- Regulation 2 was substituted, as from 1 January 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 2(4) **AS/NZS 2500**: substituted, on 8 January 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
+- Regulation 2(4) **AS/NZS 3000**: substituted, on 8 January 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
+- Regulation 2(4) **AS/NZS 3003**: substituted, on 8 January 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
+- Regulation 2(4) **AS/NZS 3012**: substituted, on 8 January 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
+- Regulation 2(4) **AS/NZS 3551**: inserted, on 8 January 2004, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
+- Regulation 2(4) **AS/NZS 3016**: substituted, on 8 January 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
+- Regulation 2(4) **AS/NZS 3551**: substituted, on 8 January 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
+- Regulation 2(4) **NZS 3003.1**: inserted, on 8 January 2004, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
 
 </details>
 
@@ -315,15 +289,15 @@ PURSUANT to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 
 These regulations do not apply to—
 
-- (a) Fittings of any road vehicle (excluding any vehicles or relocatable buildings containing connectable installations) used for propulsion, lighting, or heating of the vehicle, or used for self-contained lifting or hoisting equipment, provided that those fittings do not receive a supply of electricity from an external power supply and do not supply electricity to any premises; or
-- (b) Fittings or electrical appliances manufactured solely for export or imported solely for re-export; or
-- (c) Fittings of any conveyance, being a ship (excluding pleasure vessels containing connectable installations), aircraft, vessel, train, locomotive, tram, or trolley bus,—
+- (a) fittings of any road vehicle (excluding any vehicles or relocatable buildings containing connectable installations) used for propulsion, lighting, or heating of the vehicle, or used for self-contained lifting or hoisting equipment, provided that those fittings do not receive a supply of electricity from an external power supply and do not supply electricity to any premises; or
+- (b) fittings or electrical appliances manufactured solely for export or imported solely for re-export; or
+- (c) fittings of any conveyance, being a ship (excluding pleasure vessels containing connectable installations), aircraft, vessel, train, locomotive, tram, or trolley bus,—
 
 except in so far as any requirement in these regulations specifically applies to any matter or thing covered by this regulation.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) was amended, as from 18 November 1999, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369) by substituting the word “of” for the word “on”.
+- Regulation 3(c): amended, on 18 November 1999, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
 
 </details>
 
@@ -337,13 +311,13 @@ except in so far as any requirement in these regulations specifically applies to
 
 #### 4 Requirements for registration and provisional licences
 
-(1) The qualifications for registration as an electrician are those set out in Schedule [1](#DLM230018).
+(1) The qualifications for registration as an electrician are those set out in [Schedule 1](#DLM230018).
 
-(2) The qualifications for registration as an electrical service technician are those set out in Schedule [2](#DLM230022).
+(2) The qualifications for registration as an electrical service technician are those set out in [Schedule 2](#DLM230022).
 
-(3) The qualifications for registration as a line mechanic are those set out in Schedule [3](#DLM230026).
+(3) The qualifications for registration as a line mechanic are those set out in [Schedule 3](#DLM230026).
 
-(4) The qualifications for registration as an electrical inspector are those set out in Schedule [4](#DLM230030).
+(4) The qualifications for registration as an electrical inspector are those set out in [Schedule 4](#DLM230030).
 
 (5) An application for a provisional licence must be made on the form approved by the Board for the purpose, and must be accompanied by the prescribed fee.
 
@@ -357,11 +331,11 @@ except in so far as any requirement in these regulations specifically applies to
 
 (2) The Board must, by such means as the Board thinks fit, give notice of—
 
-- (a) The dates and places at which examinations are to be held; and
-- (b) The date by which applications for entry to the examinations must be made; and
-- (c) The minimum standard required in order to pass the examinations; and
-- (d) The materials that candidates will require for the examinations; and
-- (e) Any restrictions on the use, in the examinations, of written and other materials.
+- (a) the dates and places at which examinations are to be held; and
+- (b) the date by which applications for entry to the examinations must be made; and
+- (c) the minimum standard required in order to pass the examinations; and
+- (d) the materials that candidates will require for the examinations; and
+- (e) any restrictions on the use, in the examinations, of written and other materials.
 
 (3) The Board may decline to hold or arrange for the holding of any examination where the Board considers that the total number of candidates is insufficient.
 
@@ -369,16 +343,16 @@ except in so far as any requirement in these regulations specifically applies to
 
 (5) After the examination, the Registrar must notify each candidate by post of—
 
-- (a) The candidate's marks; and
-- (b) Whether or not the candidate has met the minimum standard required to pass the examination; and
-- (c) The date on which the notification takes effect; and
-- (d) The time by which the candidate may apply for a re-examination of answers to the written examination.
+- (a) the candidate's marks; and
+- (b) whether or not the candidate has met the minimum standard required to pass the examination; and
+- (c) the date on which the notification takes effect; and
+- (d) the time by which the candidate may apply for a re-examination of answers to the written examination.
 
 <a id="DLM229247"></a>
 
 #### 6 Eligibility to sit examinations
 
-(1) Subject to subclause [(2)](#DLM229247), a person who has completed the relevant courses in respect of which examinations are to be held is entitled to sit the examinations.
+(1) Subject to subclause (2), a person who has completed the relevant courses in respect of which examinations are to be held is entitled to sit the examinations.
 
 (2) The Board may allow a person to sit an examination if it is satisfied that the person has completed a relevant part of a course in respect of which an examination is to be held, or has received alternative tuition in the subject-matter of the examination that is equivalent to that in the relevant course.
 
@@ -392,22 +366,22 @@ except in so far as any requirement in these regulations specifically applies to
 
 #### 7 Applications for examination and re-marking
 
-(1) Subject to subclause [(2)](#DLM229248), applications for entry to examinations must be—
+(1) Subject to subclause (2), applications for entry to examinations must be—
 
-- (a) Made on the form approved by the Board for the purpose; and
-- (b) Accompanied by the prescribed fees for the written examination and either the practical assessment or the practical examination; and
-- (c) Sent so as to reach the Registrar not later than the date specified by the Board in the notice given pursuant to regulation [5(2)](#DLM229246).
+- (a) made on the form approved by the Board for the purpose; and
+- (b) accompanied by the prescribed fees for the written examination and either the practical assessment or the practical examination; and
+- (c) sent so as to reach the Registrar not later than the date specified by the Board in the notice given pursuant to [regulation 5(2)](#DLM229246).
 
 (2) The Board may, if it thinks fit, on application made on the form approved by the Board for the purpose, accompanied by the prescribed fee,—
 
-- (a) Permit entry to an examination if the application is made not later than 14 days from the date specified by the Board pursuant to regulation [5(2)(b)](#DLM229246); or
-- (b) Permit the applicant to have a special examination at a particular place or under particular conditions agreed to by the Board.
+- (a) permit entry to an examination if the application is made not later than 14 days from the date specified by the Board pursuant to [regulation 5(2)(b)](#DLM229246); or
+- (b) permit the applicant to have a special examination at a particular place or under particular conditions agreed to by the Board.
 
 (3) An application for the re-marking of a person's answers to a written examination must be—
 
-- (a) Made on the form approved by the Board for the purpose; and
-- (b) Accompanied by the prescribed fee; and
-- (c) Sent so as to reach the Board not later than 21 days after the date on which the notification of the examination results takes effect, as notified by the Registrar pursuant to regulation [5(5)](#DLM229246).
+- (a) made on the form approved by the Board for the purpose; and
+- (b) accompanied by the prescribed fee; and
+- (c) sent so as to reach the Board not later than 21 days after the date on which the notification of the examination results takes effect, as notified by the Registrar pursuant to [regulation 5(5)](#DLM229246).
 
 (4) Any person who has sat any examination to which this Part applies is entitled to the return of that person's examination scripts upon payment of the prescribed fee.
 
@@ -419,9 +393,9 @@ except in so far as any requirement in these regulations specifically applies to
 
 (1) Every person making application for registration under the Act, and every person so registered, must notify the Board forthwith of any change of address to which notices may be sent to that person.
 
-(2) Notices given by the Registrar under this Part are sufficient if signed by the Registrar, addressed to the applicant at the address stated in the applicant's application (or any change of address notified in accordance with subclause [(1)](#DLM229250)), and sent to that address.
+(2) Notices given by the Registrar under this Part are sufficient if signed by the Registrar, addressed to the applicant at the address stated in the applicant's application (or any change of address notified in accordance with subclause (1)), and sent to that address.
 
-(3) Notices to which subclause [(2)](#DLM229250) applies are deemed to be received 3 days after the date on which they are sent.
+(3) Notices to which subclause (2) applies are deemed to be received 3 days after the date on which they are sent.
 
 ### Registers
 
@@ -429,17 +403,17 @@ except in so far as any requirement in these regulations specifically applies to
 
 #### 9 Registers
 
-The registers maintained by the Board in accordance with section [87](../../../act/public/1992/122-electricity-act-1992.md#DLM282880) of the Act must contain the following information for each registered person:
+The registers maintained by the Board in accordance with [section 87](../../../act/public/1992/122-electricity-act-1992.md#DLM282880) of the Act must contain the following information for each registered person:
 
 - (a) name and address:
 - (b) class of registration:
 - (c) date of registration:
 - (d) whether the person holds a current practising licence:
-- (e) any limits imposed by the Board under section [86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act on the work that the person may undertake.
+- (e) any limits imposed by the Board under [section 86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act on the work that the person may undertake.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9 was substituted, as from 1 January 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 9: substituted, on 1 January 2003, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -469,11 +443,11 @@ The registers maintained by the Board in accordance with section [87](../../../a
 
 (2) Every application for a practising licence must specify—
 
-- (a) Whether the applicant is, at the date of the application, actively engaged in the class or classes of work in respect of which the applicant is registered; and
-- (b) Whether the applicant has fulfilled those conditions specified in Schedule [5](#DLM230034) that are relevant to the applicant; and
-- (c) Where, at the date of the application, the applicant is not actively engaged in the class or classes of work in respect of which the applicant is registered,—
-  - (i) The date when the applicant last carried out prescribed electrical work; and
-  - (ii) The type of prescribed electrical work that the applicant last carried out.
+- (a) whether the applicant is, at the date of the application, actively engaged in the class or classes of work in respect of which the applicant is registered; and
+- (b) whether the applicant has fulfilled those conditions specified in [Schedule 5](#DLM230034) that are relevant to the applicant; and
+- (c) where, at the date of the application, the applicant is not actively engaged in the class or classes of work in respect of which the applicant is registered,—
+  - (i) the date when the applicant last carried out prescribed electrical work; and
+  - (ii) the type of prescribed electrical work that the applicant last carried out.
 
 (3) An application for a practising licence must be accompanied by the prescribed fee.
 
@@ -483,7 +457,7 @@ The registers maintained by the Board in accordance with section [87](../../../a
 
 #### 13 Conditions for issue of practising licences
 
-Before a practising licence may be issued to applicants for a practising licence, the applicants must fulfil those conditions specified in Schedule [5](#DLM230034) that are relevant to them.
+Before a practising licence may be issued to applicants for a practising licence, the applicants must fulfil those conditions specified in [Schedule 5](#DLM230034) that are relevant to them.
 
 ### Replacement certificates and licences
 
@@ -493,8 +467,8 @@ Before a practising licence may be issued to applicants for a practising licence
 
 The Registrar may, on application made on the form approved by the Board for the purpose and on payment of the prescribed fee, issue a replacement certificate or licence where the applicant—
 
-- (a) Returns to the Registrar the certificate or licence to be replaced; or
-- (b) Satisfies the Registrar that the certificate or licence to be replaced has been lost or destroyed.
+- (a) returns to the Registrar the certificate or licence to be replaced; or
+- (b) satisfies the Registrar that the certificate or licence to be replaced has been lost or destroyed.
 
 ### Recognition of overseas workers
 
@@ -502,17 +476,17 @@ The Registrar may, on application made on the form approved by the Board for the
 
 #### 15 Persons qualified overseas
 
-(1) For the purposes of section [81(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM282874) of the Act,—
+(1) For the purposes of [section 81(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM282874) of the Act,—
 
-- (a) The qualifications specified in the first column of Part [A](#DLM230042) of schedule 6 are recognised certificates for the purposes of registration as an electrician; and
-- (b) The conditions (if any) specified in the second column of Part [A](#DLM230042) of Schedule 6 in relation to any such qualification must be fulfilled by the holder of such a qualification before that person may be registered as an electrician.
+- (a) the qualifications specified in the first column of [Part A](#DLM230042) of schedule 6 are recognised certificates for the purposes of registration as an electrician; and
+- (b) the conditions (if any) specified in the second column of [Part A](#DLM230042) of Schedule 6 in relation to any such qualification must be fulfilled by the holder of such a qualification before that person may be registered as an electrician.
 
-(2) For the purposes of section [81(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM282874) of the Act,—
+(2) For the purposes of [section 81(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM282874) of the Act,—
 
-- (a) The qualifications specified in the first column of Part [B](#DLM230044) of Schedule 6 are recognised certificates for the purposes of registration as a line mechanic; and
-- (b) The conditions (if any) specified in the second column of Part [B](#DLM230044) of Schedule 6 in relation to any such qualification must be fulfilled by the holder of such a qualification before that person may be registered as a line mechanic.
+- (a) the qualifications specified in the first column of [Part B](#DLM230044) of Schedule 6 are recognised certificates for the purposes of registration as a line mechanic; and
+- (b) the conditions (if any) specified in the second column of [Part B](#DLM230044) of Schedule 6 in relation to any such qualification must be fulfilled by the holder of such a qualification before that person may be registered as a line mechanic.
 
-(3) For the purposes of section [81(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM282874) of the Act, the qualification specified in Part C of Schedule 6 is a recognised certificate for the purposes of registration as an electrical service technician.
+(3) For the purposes of [section 81(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM282874) of the Act, the qualification specified in Part C of Schedule 6 is a recognised certificate for the purposes of registration as an electrical service technician.
 
 ### Employer licences
 
@@ -520,28 +494,28 @@ The Registrar may, on application made on the form approved by the Board for the
 
 #### 16 Requirements prescribed for employer licences
 
-(1) For the purposes of section [101(1)(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM282898) of the Act, the requirements for the system of operation which must be maintained by the holder of an employer licence are as follows:
+(1) For the purposes of [section 101(1)(a)](../../../act/public/1992/122-electricity-act-1992.md#DLM282898) of the Act, the requirements for the system of operation which must be maintained by the holder of an employer licence are as follows:
 
-- (a) That the holder of the licence maintains a manual that identifies—
-  - (i) The prescribed electrical work that the holder undertakes pursuant to the licence:
-  - (ii) The employees or categories of employees of the holder of the licence who are to carry out that work:
-  - (iii) The aspects of that work that may safely be undertaken by a particular employee or category of employees:
-  - (iv) Procedures for the carrying out of tasks within the work so identified:
-  - (v) Skill requirements for the work:
-  - (vi) The training and instructions necessary for each employee or category of employees before carrying out any work, and any on-going training:
-  - (vii) Procedures for supervision of the performance of the work:
-  - (viii) Procedures for recording the completion of any work and the persons responsible for that work:
-  - (ix) Procedures for monitoring the work:
-  - (x) Procedures for recording and investigating injuries to employees or any other persons, or damage to any property, occurring as a result of the carrying out of the work:
-  - (xi) Remedial and preventative action in relation to subparagraph [(x)](#DLM229264):
-  - (xii) The location and address of each place of work from which the holder of the licence operates and that is intended to be covered by the licence:
-  - (xiii) The person on the staff of the holder of the licence who is the contact person for the purposes of the licence; and
-- (b) That the holder of the licence has in place in that person's organisation the procedures outlined in subparagraphs [(iv)](#DLM229264), [(vii)](#DLM229264), [(viii)](#DLM229264), [(ix)](#DLM229264), and [(x)](#DLM229264).
+- (a) that the holder of the licence maintains a manual that identifies—
+  - (i) the prescribed electrical work that the holder undertakes pursuant to the licence:
+  - (ii) the employees or categories of employees of the holder of the licence who are to carry out that work:
+  - (iii) the aspects of that work that may safely be undertaken by a particular employee or category of employees:
+  - (iv) procedures for the carrying out of tasks within the work so identified:
+  - (v) skill requirements for the work:
+  - (vi) the training and instructions necessary for each employee or category of employees before carrying out any work, and any on-going training:
+  - (vii) procedures for supervision of the performance of the work:
+  - (viii) procedures for recording the completion of any work and the persons responsible for that work:
+  - (ix) procedures for monitoring the work:
+  - (x) procedures for recording and investigating injuries to employees or any other persons, or damage to any property, occurring as a result of the carrying out of the work:
+  - (xi) remedial and preventative action in relation to subparagraph (x):
+  - (xii) the location and address of each place of work from which the holder of the licence operates and that is intended to be covered by the licence:
+  - (xiii) the person on the staff of the holder of the licence who is the contact person for the purposes of the licence; and
+- (b) that the holder of the licence has in place in that person's organisation the procedures outlined in subparagraphs (iv), (vii), (viii), (ix), and (x).
 
 (2) Every application for an employer licence must be on the form approved by the Secretary for the purpose, and must be accompanied by—
 
-- (a) A manual, or a copy of the manual, that sets out, in relation to the system of operation that the applicant proposes to maintain, the matters referred to in subclause [(1)(a)](#DLM229264); and
-- (b) A report prepared by an independent and suitably qualified auditor certifying that the manual covers the requirements listed in subclause [(1)(a)](#DLM229264) and that the applicant has in place the procedures referred to in subclause [(1)(b)](#DLM229264).
+- (a) a manual, or a copy of the manual, that sets out, in relation to the system of operation that the applicant proposes to maintain, the matters referred to in subclause (1)(a); and
+- (b) a report prepared by an independent and suitably qualified auditor certifying that the manual covers the requirements listed in subclause (1)(a) and that the applicant has in place the procedures referred to in subclause (1)(b).
 
 (3) Before the grant of an employer licence, the applicant must pay the prescribed fee.
 
@@ -557,59 +531,59 @@ The Registrar may, on application made on the form approved by the Board for the
 
 #### 17 Prescribed electrical work
 
-(1) Subject to subclause [(2)](#DLM229267), the following work is prescribed electrical work:
+(1) Subject to subclause (2), the following work is prescribed electrical work:
 
-- (a) In relation to works and electrical installations,—
-  - (i) The installation of conductors:
-  - (ii) The installation of fittings that are connected, or are intended to be connected, to conductors:
-  - (iii) The maintenance of conductors:
-  - (iv) The maintenance of fittings that are connected, or are intended to be connected, to conductors:
-- (b) The maintenance of electrical appliances:
-- (c) In relation to works, electrical installations, and electrical appliances, the connection or disconnection of conductors to or from a power supply, other than by means of—
-  - (i) A plug; or
-  - (ii) An appliance inlet; or
-  - (iii) A pin—
+- (a) in relation to works and electrical installations,—
+  - (i) the installation of conductors:
+  - (ii) the installation of fittings that are connected, or are intended to be connected, to conductors:
+  - (iii) the maintenance of conductors:
+  - (iv) the maintenance of fittings that are connected, or are intended to be connected, to conductors:
+- (b) the maintenance of electrical appliances:
+- (c) in relation to works, electrical installations, and electrical appliances, the connection or disconnection of conductors to or from a power supply, other than by means of—
+  - (i) a plug; or
+  - (ii) an appliance inlet; or
+  - (iii) a pin—
 
   that is inserted into a socket outlet.
 
 (2) The following work is deemed not to be prescribed electrical work:
 
-- (a) Work on—
-  - (i) Electrical installations; or
-  - (ii) Fittings or electrical appliances—
+- (a) work on—
+  - (i) electrical installations; or
+  - (ii) fittings or electrical appliances—
 
   that are intended solely for connection to, or are associated with, electricity supplies not exceeding extra-low voltage:
 
-- (b) Repairs or adjustments to works, electrical installations, fittings, or electrical appliances or the replacement of extra-low voltage or mechanical fittings in electrical installations or electrical appliances, provided (in each case) that the work can be undertaken without removing any screens, covers, or the like designed to prevent inadvertent contact with fittings intended to be supplied at voltages above extra-low voltage:
-- (c) The operation of works, electrical installations, or electrical appliances:
-- (d) The operation or switching of works, electrical installations, or electrical appliances, including the manual connection or disconnection of temporary earthing or bonding fittings, for the purpose of isolating and earthing those works, installations, or appliances:
-- (e) The construction of overhead electric lines as part of any works, where the electric lines are not connected or attached to any pole or support carrying any fittings that are connected to a power supply:
-- (f) The construction of underground electric lines as part of any works, where the electric lines are not connected to any fittings that are connected to a power supply:
-- (g) The permanent removal, dismantling, or demolition of—
-  - (i) Any works; or
-  - (ii) Any electrical installation—
+- (b) repairs or adjustments to works, electrical installations, fittings, or electrical appliances or the replacement of extra-low voltage or mechanical fittings in electrical installations or electrical appliances, provided (in each case) that the work can be undertaken without removing any screens, covers, or the like designed to prevent inadvertent contact with fittings intended to be supplied at voltages above extra-low voltage:
+- (c) the operation of works, electrical installations, or electrical appliances:
+- (d) the operation or switching of works, electrical installations, or electrical appliances, including the manual connection or disconnection of temporary earthing or bonding fittings, for the purpose of isolating and earthing those works, installations, or appliances:
+- (e) the construction of overhead electric lines as part of any works, where the electric lines are not connected or attached to any pole or support carrying any fittings that are connected to a power supply:
+- (f) the construction of underground electric lines as part of any works, where the electric lines are not connected to any fittings that are connected to a power supply:
+- (g) the permanent removal, dismantling, or demolition of—
+  - (i) any works; or
+  - (ii) any electrical installation—
 
   that has been permanently disconnected from a power supply:
 
-- (h) The installation, adjustment, alteration, repair, or removal of the conductors, supports, or insulators of any electric fence, and their connection to, or disconnection from, an electric fence controller:
-- (i) The connection or disconnection of a temporary bonding conductor to or from any metal pipe or tube that forms, whether by design or not, part of an earthing system, where the temporary bonding conductor is for the purpose of maintaining a continuous path to earth during work on the pipe or tube:
-- (j) The rewinding of coils and armatures, but not including the reassembly, testing, and connection of any electrical appliance:
-- (k) Experimental work on radio transmitters, receivers, and electronic apparatus, provided the work is not carried out for payment or reward:
-- (l) Work done on or in connection with any electrical installation, fittings, or electrical appliance, used for telecommunications purposes, where—
-  - (i) The electrical installation, fittings, or electrical appliance operates at telecommunications network voltage; or
-  - (ii) Shock currents and their duration cannot exceed the IEC shock currents standard,—
+- (h) the installation, adjustment, alteration, repair, or removal of the conductors, supports, or insulators of any electric fence, and their connection to, or disconnection from, an electric fence controller:
+- (i) the connection or disconnection of a temporary bonding conductor to or from any metal pipe or tube that forms, whether by design or not, part of an earthing system, where the temporary bonding conductor is for the purpose of maintaining a continuous path to earth during work on the pipe or tube:
+- (j) the rewinding of coils and armatures, but not including the reassembly, testing, and connection of any electrical appliance:
+- (k) experimental work on radio transmitters, receivers, and electronic apparatus, provided the work is not carried out for payment or reward:
+- (l) work done on or in connection with any electrical installation, fittings, or electrical appliance, used for telecommunications purposes, where—
+  - (i) the electrical installation, fittings, or electrical appliance operates at telecommunications network voltage; or
+  - (ii) shock currents and their duration cannot exceed the IEC shock currents standard,—
 
   provided that the work may be undertaken without removing any screens, covers, or the like designed to prevent inadvertent contact with fittings operating at supply voltages in excess of extra-low voltage or telecommunications network voltage, as the case may be:
 
-- (m) Work done on or in connection with any telecommunications line or any telecommunications network equipment (other than that to which paragraph [(l)](#DLM229267) applies) which is associated with telecommunications lines, provided that the work may be undertaken without removing any screens, covers, or the like designed to prevent inadvertent contact with fittings operating at supply voltages in excess of extra-low voltage or telecommunications network voltage, as the case may be:
-- (n) Work done on low voltage fittings, where—
-  - (i) The work consists of—
-    - (A) The replacement of a fuse link with a fuse link or plug-in miniature circuit breaker of an appropriate rating; or
-    - (B) Affixing a fitting (being a plug, an adaptor, a cord extension socket, or an appliance connector) of an appropriate rating to a flexible cord that is designed to have such a fitting affixed to it; and
-  - (ii) There is in force in respect of the work a standard set by the Secretary for the purpose; and
-  - (iii) The work is done in a competent manner, without payment or reward, and in accordance with that standard:
-- (o) The assembly and repair of radio apparatus, fire control equipment, or searchlights, where the apparatus, equipment, or searchlights are used solely for defence purposes under the control of the New Zealand Defence Force, and an officer or a non-commissioned officer having control of the apparatus, equipment, or searchlight has directed the conditions of security that must be observed in the assembly or repair:
-- (p) The installation of any temporary conductors between fittings, or between electrical appliances, or between fittings and electrical appliances, where the fittings or electrical appliances are used for experimental testing, demonstration, teaching, or research purposes in any electrical engineering workshop, electrical test room, laboratory, hospital, research project, or teaching institution.
+- (m) work done on or in connection with any telecommunications line or any telecommunications network equipment (other than that to which paragraph (l) applies) which is associated with telecommunications lines, provided that the work may be undertaken without removing any screens, covers, or the like designed to prevent inadvertent contact with fittings operating at supply voltages in excess of extra-low voltage or telecommunications network voltage, as the case may be:
+- (n) work done on low voltage fittings, where—
+  - (i) the work consists of—
+    - (A) the replacement of a fuse link with a fuse link or plug-in miniature circuit breaker of an appropriate rating; or
+    - (B) affixing a fitting (being a plug, an adaptor, a cord extension socket, or an appliance connector) of an appropriate rating to a flexible cord that is designed to have such a fitting affixed to it; and
+  - (ii) there is in force in respect of the work a standard set by the Secretary for the purpose; and
+  - (iii) the work is done in a competent manner, without payment or reward, and in accordance with that standard:
+- (o) the assembly and repair of radio apparatus, fire control equipment, or searchlights, where the apparatus, equipment, or searchlights are used solely for defence purposes under the control of the New Zealand Defence Force, and an officer or a non-commissioned officer having control of the apparatus, equipment, or searchlight has directed the conditions of security that must be observed in the assembly or repair:
+- (p) the installation of any temporary conductors between fittings, or between electrical appliances, or between fittings and electrical appliances, where the fittings or electrical appliances are used for experimental testing, demonstration, teaching, or research purposes in any electrical engineering workshop, electrical test room, laboratory, hospital, research project, or teaching institution.
 
 ### Restrictions on prescribed electrical work
 
@@ -617,13 +591,13 @@ The Registrar may, on application made on the form approved by the Board for the
 
 #### 18 Prescribed electrical work registered electrical service technicians may do
 
-(1) Subject to any limits imposed by the Board pursuant to section [86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, a registered electrical service technician may do the following kinds of prescribed electrical work unsupervised:
+(1) Subject to any limits imposed by the Board pursuant to [section 86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, a registered electrical service technician may do the following kinds of prescribed electrical work unsupervised:
 
-- (a) The maintenance of electrical appliances:
-- (b) The maintenance or replacement of fittings of works or electrical installations, other than the installation of conductors:
-- (c) The connection or disconnection of an electrical appliance to or from a conductor that is to supply electricity to that electrical appliance:
-- (d) The replacement of fuse links:
-- (e) The construction, repair, or replacement of flexible cord sets.
+- (a) the maintenance of electrical appliances:
+- (b) the maintenance or replacement of fittings of works or electrical installations, other than the installation of conductors:
+- (c) the connection or disconnection of an electrical appliance to or from a conductor that is to supply electricity to that electrical appliance:
+- (d) the replacement of fuse links:
+- (e) the construction, repair, or replacement of flexible cord sets.
 
 (2) A registered electrical service technician may assist in doing any other prescribed electrical work if that technician is supervised by a supervisor of electrical work whose registration allows that supervisor to do that work.
 
@@ -631,13 +605,13 @@ The Registrar may, on application made on the form approved by the Board for the
 
 #### 19 Prescribed electrical work registered line mechanics may do
 
-(1) Subject to any limits imposed by the Board pursuant to section [86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, a registered line mechanic may do prescribed electrical work that involves the construction or maintenance of electric lines.
+(1) Subject to any limits imposed by the Board pursuant to [section 86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, a registered line mechanic may do prescribed electrical work that involves the construction or maintenance of electric lines.
 
 (2) A registered line mechanic may assist in doing any other prescribed electrical work if that mechanic is supervised by a supervisor of electrical work whose registration allows that supervisor to do that work.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 April 2003, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by omitting the words “to regulation 24 and”.
+- Regulation 19(1): amended, on 1 April 2003, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -645,11 +619,11 @@ The Registrar may, on application made on the form approved by the Board for the
 
 #### 20 Prescribed electrical work registered electricians and registered electrical inspectors may do
 
-Subject to any limits imposed by the Board pursuant to section [86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, registered electricians and registered electrical inspectors may do any prescribed electrical work.
+Subject to any limits imposed by the Board pursuant to [section 86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, registered electricians and registered electrical inspectors may do any prescribed electrical work.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20 was amended, as from 1 April 2003, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by omitting the words “to regulation 24 and”.
+- Regulation 20: amended, on 1 April 2003, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -661,7 +635,7 @@ Qualified engineers may do any prescribed electrical work.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 21 was substituted, as from 1 April 2003, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 21: substituted, on 1 April 2003, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -677,8 +651,8 @@ The holder of a provisional licence may do the prescribed electrical work that i
 
 A trainee who is being trained for the purposes of obtaining registration may assist in doing any prescribed electrical work that is relevant to the particular class of work for which registration is sought, if the trainee is supervised by—
 
-- (a) A supervisor of electrical work whose registration allows that supervisor to do the work; or
-- (b) A registered person whose registration allows that person to do the work, where the registered person is under the supervision of a supervisor of electrical work whose registration allows that supervisor to do the work.
+- (a) a supervisor of electrical work whose registration allows that supervisor to do the work; or
+- (b) a registered person whose registration allows that person to do the work, where the registered person is under the supervision of a supervisor of electrical work whose registration allows that supervisor to do the work.
 
 <a id="DLM229278"></a>
 
@@ -686,7 +660,7 @@ A trainee who is being trained for the purposes of obtaining registration may as
 
 <details><summary>Amendment history</summary>
 
-- Regulation 24 was revoked, as from 1 April 2003, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 24: revoked, on 1 April 2003, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -700,12 +674,12 @@ A trainee who is being trained for the purposes of obtaining registration may as
 
 (1) This regulation applies to the following work:
 
-- (a) Prescribed electrical work, other than—
-  - (i) Prescribed electrical work carried out in accordance with section [110](../../../act/public/1992/122-electricity-act-1992.md#DLM283109) or section [111](../../../act/public/1992/122-electricity-act-1992.md#DLM283111) of the Act:
-  - (ii) Prescribed electrical work carried out in accordance with section [112](../../../act/public/1992/122-electricity-act-1992.md#DLM283114) of the Act:
-- (b) Work of a kind referred to in any of paragraphs [(b)](#DLM229267), [(e)](#DLM229267), [(f)](#DLM229267), [(m)](#DLM229267), [(o)](#DLM229267), and [(p)](#DLM229267) of regulation 17(2):
-- (c) Inspections carried out pursuant to regulation [41](#DLM229417) or regulation [46](#DLM229436):
-- (d) The issue of warrants of electrical fitness pursuant to regulation [97](#DLM229772).
+- (a) prescribed electrical work, other than—
+  - (i) prescribed electrical work carried out in accordance with [section 110](../../../act/public/1992/122-electricity-act-1992.md#DLM283109) or [section 111](../../../act/public/1992/122-electricity-act-1992.md#DLM283111) of the Act:
+  - (ii) prescribed electrical work carried out in accordance with [section 112](../../../act/public/1992/122-electricity-act-1992.md#DLM283114) of the Act:
+- (b) work of a kind referred to in any of paragraphs (b), (e), (f), (m), (o), and (p) of [regulation 17(2)](#DLM229267):
+- (c) inspections carried out pursuant to [regulation 41](#DLM229417) or [regulation 46](#DLM229436):
+- (d) the issue of warrants of electrical fitness pursuant to [regulation 97](#DLM229772).
 
 (2) No person may carry out or assist in carrying out any work to which this regulation applies unless that person is competent to do that work or is under the supervision of a person who is competent to do that work.
 
@@ -715,21 +689,21 @@ A trainee who is being trained for the purposes of obtaining registration may as
 
 #### 26 Safety tuition for electrical workers
 
-(1) This regulation applies to work to which regulation [25(1)](#DLM229281) applies.
+(1) This regulation applies to work to which [regulation 25(1)](#DLM229281) applies.
 
 (2) No person may carry out or assist in carrying out, for the first time, work to which this regulation applies unless that person has satisfactorily completed tuition in the following subject-matter:
 
-- (a) Safe working practices that are appropriate to the type of work being undertaken:
-- (b) Testing to ensure safety before commencing the work, and to ensure safety during and after the completion of the work:
-- (c) Basic first-aid:
-- (d) Cardio-pulmonary resuscitation.
+- (a) safe working practices that are appropriate to the type of work being undertaken:
+- (b) testing to ensure safety before commencing the work, and to ensure safety during and after the completion of the work:
+- (c) basic first-aid:
+- (d) cardio-pulmonary resuscitation.
 
-(3) Except where subclause [(4)](#DLM229282) applies, every person continuing to carry out or to assist in carrying out work to which this regulation applies must, at intervals not exceeding 24 months, complete refresher courses in the subject-matter specified in subclause [(2)](#DLM229282).
+(3) Except where subclause (4) applies, every person continuing to carry out or to assist in carrying out work to which this regulation applies must, at intervals not exceeding 24 months, complete refresher courses in the subject-matter specified in subclause (2).
 
 (4) Every person continuing to carry out work to which this regulation applies must, where that work involves the construction or maintenance of works,—
 
-- (a) Complete refresher courses in the subject-matter specified in paragraphs [(a) to (c)](#DLM229282) of subclause (2) at intervals not exceeding 14 months; and
-- (b) Complete refresher courses in cardio-pulmonary resuscitation at intervals not exceeding 7 months.
+- (a) complete refresher courses in the subject-matter specified in paragraphs (a) to (c) of subclause (2) at intervals not exceeding 14 months; and
+- (b) complete refresher courses in cardio-pulmonary resuscitation at intervals not exceeding 7 months.
 
 <a id="DLM229283"></a>
 
@@ -737,7 +711,7 @@ A trainee who is being trained for the purposes of obtaining registration may as
 
 <details><summary>Amendment history</summary>
 
-- Regulation 27 was revoked, as from 1 April 2003, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 27: revoked, on 1 April 2003, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -756,7 +730,7 @@ Work on live high voltage overhead electric lines must be—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28 was substituted, as from 1 April 2003, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 28: substituted, on 1 April 2003, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -773,7 +747,7 @@ Work on live high voltage overhead electric lines must be—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 29 was substituted, as from 1 April 2003, by regulation [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 29: substituted, on 1 April 2003, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -794,7 +768,7 @@ Work on live high voltage overhead electric lines must be—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 30 was substituted, as from 1 January 2003, by regulation [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 30: substituted, on 1 January 2003, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -804,8 +778,8 @@ Work on live high voltage overhead electric lines must be—
 
 (1) Where any additional conductors are to be strung between poles or other supports and those poles or other supports already hold conductors, the person carrying out the work of stringing those additional conductors must ensure that—
 
-- (a) The existing conductors so held by the poles or other supports are isolated and earthed before the work is commenced, and remain isolated and earthed until the work is completed; or
-- (b) The additional conductors are earthed before the work is commenced, and remain earthed until the work is completed, and any applicable associated equipment referred to in regulation [35(2)](#DLM229401) is available and used during the carrying out of that work.
+- (a) the existing conductors so held by the poles or other supports are isolated and earthed before the work is commenced, and remain isolated and earthed until the work is completed; or
+- (b) the additional conductors are earthed before the work is commenced, and remain earthed until the work is completed, and any applicable associated equipment referred to in [regulation 35(2)](#DLM229401) is available and used during the carrying out of that work.
 
 (2) Except when working on towers, no person may be on any cross-arm of poles or supports used to carry additional conductors while the conductors are being pulled up and tensioned.
 
@@ -826,7 +800,7 @@ Work on live high voltage overhead electric lines must be—
 
 (4) A person may remove an earthing connection to test a conductor or fitting, but must take all practicable steps to ensure his or her own safety, and the safety of others in the vicinity.
 
-(5) A person who works on a high voltage conductor or fitting that is disconnected from a supply of electricity need not comply with subclause [(1)](#DLM229294) if—
+(5) A person who works on a high voltage conductor or fitting that is disconnected from a supply of electricity need not comply with subclause (1) if—
 
 - (a) the high voltage conductor or fitting is isolated but not earthed; and
 - (b) the person carries out the work using the procedures approved by the employer (if any); and
@@ -834,7 +808,7 @@ Work on live high voltage overhead electric lines must be—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 32 was substituted, as from 1 January 2003, by regulation [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 32: substituted, on 1 January 2003, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -844,7 +818,7 @@ Work on live high voltage overhead electric lines must be—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 33 was revoked, as from 1 January 2003, by regulation [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 33: revoked, on 1 January 2003, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -856,7 +830,7 @@ Work on live high voltage overhead electric lines must be—
 
 #### 34 Warning notices, safety locks, and safety instructions
 
-(1) Subject to subclause [(2)](#DLM229299), where any person is carrying out work on works or an electrical installation, that person must cause to be affixed, at the means of disconnection of the supply of electricity to the works or electrical installation, suitable warning notices to safeguard against unintentional connection of the supply of electricity to the works or electrical installation.
+(1) Subject to subclause (2), where any person is carrying out work on works or an electrical installation, that person must cause to be affixed, at the means of disconnection of the supply of electricity to the works or electrical installation, suitable warning notices to safeguard against unintentional connection of the supply of electricity to the works or electrical installation.
 
 (2) Where the works or electrical installation has a locking facility for the disconnection of the works or electrical installation from the power supply, then that facility must be used to lock the disconnection.
 
@@ -868,7 +842,7 @@ Work on live high voltage overhead electric lines must be—
 
 #### 35 Responsibility of employers for safety of employees
 
-(1) An employer who employs a person to carry out work referred to in regulation [17(1)](#DLM229267) or [(2)(d) to (f)](#DLM229267) must take all practicable steps to ensure the safety of the employee while carrying out the work, and must take the steps described in subclauses [(2)](#DLM229401) and [(3)](#DLM229401) in particular.
+(1) An employer who employs a person to carry out work referred to in [regulation 17(1)](#DLM229267) or (2)(d) to (f) must take all practicable steps to ensure the safety of the employee while carrying out the work, and must take the steps described in subclauses (2) and (3) in particular.
 
 (2) The employer must take all practicable steps to—
 
@@ -882,13 +856,13 @@ Work on live high voltage overhead electric lines must be—
 - (c) immediately before the start of the work, checks that the associated equipment and personal protective equipment is in good order and condition; and
 - (d) uses the equipment and the procedures that the employer has approved for the work.
 
-(4) Subclause [(3)(a)](#DLM229401) does not apply if the employee is in training and the employer ensures that the employee is adequately supervised to ensure the safety of the employee.
+(4) Subclause (3)(a) does not apply if the employee is in training and the employer ensures that the employee is adequately supervised to ensure the safety of the employee.
 
 (5) The responsibilities of the employer set out in this regulation are in addition to, and do not limit, the responsibilities of the employer under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
 
 <details><summary>Amendment history</summary>
 
-- Regulations 35 and 36 were substituted, as from 1 January 2003, by regulation [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 35: substituted, on 1 January 2003, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -896,7 +870,7 @@ Work on live high voltage overhead electric lines must be—
 
 #### 36 Safety responsibilities of person who carries out work
 
-(1) A person who carries out work referred to in regulation [17(1)](#DLM229267) or [(2)(d) to (f)](#DLM229267) must take all practicable steps to ensure his or her safety while carrying out the work, and must take the steps described in subclause [(2)](#DLM229403) in particular.
+(1) A person who carries out work referred to in [regulation 17(1)](#DLM229267) or (2)(d) to (f) must take all practicable steps to ensure his or her safety while carrying out the work, and must take the steps described in subclause (2) in particular.
 
 (2) That person must take all practicable steps,—
 
@@ -908,7 +882,7 @@ Work on live high voltage overhead electric lines must be—
 
 <details><summary>Amendment history</summary>
 
-- Regulations 35 and 36 were substituted, as from 1 January 2003, by regulation [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 36: substituted, on 1 January 2003, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -924,17 +898,15 @@ Work on live high voltage overhead electric lines must be—
 - (b) in the case of maintenance, alterations, or additions, the work does not reduce the safety of existing works or electrical installations; and
 - (c) during testing, all practicable steps are taken to ensure the safety of persons, property, and the works and electrical installations.
 
-(2) Except as provided in regulation [45](#DLM229434), the requirements in subclause [(1)](#DLM229406) must be completed before the conductors or fittings on which the work has been done are connected to a supply of electricity.
+(2) Except as provided in [regulation 45](#DLM229434), the requirements in subclause (1) must be completed before the conductors or fittings on which the work has been done are connected to a supply of electricity.
 
-(3) Except as provided in subclause [(4)](#DLM229406), a person who carries out prescribed electrical work on a low voltage electrical installation must ensure that work is tested and verified in accordance with section 6 of AS/NZS 3000 after the work is complete and before the installation is connected to a supply of electricity (unless the installation is connected solely for the purpose of testing, certification, or inspection under these regulations).
+(3) Except as provided in subclause (4), a person who carries out prescribed electrical work on a low voltage electrical installation must ensure that work is tested and verified in accordance with section 6 of AS/NZS 3000 after the work is complete and before the installation is connected to a supply of electricity (unless the installation is connected solely for the purpose of testing, certification, or inspection under these regulations).
 
 (4) A person who carries out work on low voltage a.c. railway signalling equipment must ensure that the work is tested in accordance with ECP 60.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 18 November 1999, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369) by substituting the expression “NZS 3000, ECP 11, or ECP 60 (which applies to Low Voltage AC Railway Signalling equipment)” for the expression “ECP 11”.
-- Subclause (2) was substituted, as from 18 November 1999, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
-- Regulations 37 to 39 were substituted, as from 1 January 2003, by regulation [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 37: substituted, on 1 January 2003, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -944,16 +916,16 @@ Work on live high voltage overhead electric lines must be—
 
 (1) A person who carries out prescribed electrical work on, or work that may affect the electrical safety of, an electrical appliance must verify that the appliance is electrically safe before releasing it from his or her control or returning it to service.
 
-(2) However, subclause [(1)](#DLM229410) does not apply if the repairs are—
+(2) However, subclause (1) does not apply if the repairs are—
 
-- (a) made in accordance with section [111](../../../act/public/1992/122-electricity-act-1992.md#DLM283111) of the Act or regulation [48](#DLM229446); or
+- (a) made in accordance with [section 111](../../../act/public/1992/122-electricity-act-1992.md#DLM283111) of the Act or [regulation 48](#DLM229446); or
 - (b) repairs to a medical electrical appliance.
 
 (3) A person may comply with this regulation by testing the electrical appliance in accordance with AS/NZS 3760.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 37 to 39 were substituted, as from 1 January 2003, by regulation [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 38: substituted, on 1 January 2003, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -973,9 +945,9 @@ Work on live high voltage overhead electric lines must be—
 - (c) the replacement of any fitting with a fitting of an appropriate size, type, and rating for the electrical circuit.
 - (d) the installation of revenue meters and associated load control fittings of mains.
 
-(3) A person who carries out prescribed electrical work must ensure that the work is certified in accordance with subclauses [(4) to (7)](#DLM229412).
+(3) A person who carries out prescribed electrical work must ensure that the work is certified in accordance with subclauses (4) to (7).
 
-(4) The work must be certified by one of the following persons, subject to any limits that may be prescribed by the Board under section [86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act or any limits specified in a provisional licence:
+(4) The work must be certified by one of the following persons, subject to any limits that may be prescribed by the Board under [section 86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act or any limits specified in a provisional licence:
 
 - (a) a registered electrical inspector:
 - (b) a registered electrician:
@@ -988,7 +960,7 @@ Work on live high voltage overhead electric lines must be—
 
 (6) A person who certifies prescribed electrical work that has been completed must, before completing the certificate of compliance,—
 
-- (a) test any fittings in respect of the work in accordance with regulation [37](#DLM229406); and
+- (a) test any fittings in respect of the work in accordance with [regulation 37](#DLM229406); and
 - (b) be satisfied that those fittings are safe to operate.
 
 (7) The certificate of compliance for prescribed electrical work that has been completed must certify that—
@@ -1008,8 +980,8 @@ Work on live high voltage overhead electric lines must be—
 
 <details><summary>Amendment history</summary>
 
-- Regulations 37 to 39 were substituted, as from 1 January 2003, by regulation [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subsection 2(d) was inserted, as from 8 January 2004, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355).
+- Regulation 39: substituted, on 1 January 2003, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 39(2)(d): added, on 8 January 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
 
 </details>
 
@@ -1017,33 +989,33 @@ Work on live high voltage overhead electric lines must be—
 
 #### 40 Further provisions relating to certification of prescribed electrical work
 
-(1) Every certificate of compliance issued pursuant to regulation [39](#DLM229412) must be on the form approved for the purpose by—
+(1) Every certificate of compliance issued pursuant to [regulation 39](#DLM229412) must be on the form approved for the purpose by—
 
-- (a) The Board, in the case of work not carried out under an employer licence; and
-- (b) The Secretary, in the case of work carried out under an employer licence.
+- (a) the Board, in the case of work not carried out under an employer licence; and
+- (b) the Secretary, in the case of work carried out under an employer licence.
 
-(2) Where a certificate is issued pursuant to regulation [39](#DLM229412), then, subject to subclause [(3)](#DLM229415), that certificate must be given within 20 working days of its completion to—
+(2) Where a certificate is issued pursuant to [regulation 39](#DLM229412), then, subject to subclause (3), that certificate must be given within 20 working days of its completion to—
 
-- (a) The owner of the fittings in respect of which that work was carried out; or
-- (b) The occupier of the premises where that work was carried out.
+- (a) the owner of the fittings in respect of which that work was carried out; or
+- (b) the occupier of the premises where that work was carried out.
 
-(3) Subclause [(2)](#DLM229415) does not apply if the certificate is to be given pursuant to regulation [42](#DLM229426).
+(3) Subclause (2) does not apply if the certificate is to be given pursuant to [regulation 42](#DLM229426).
 
 (4) A copy of the certificate must be retained for a period of 3 years—
 
-- (a) By the person certifying the work; or
-- (b) Where the person certifying the work is acting under an employer licence, by that person's employer.
+- (a) by the person certifying the work; or
+- (b) where the person certifying the work is acting under an employer licence, by that person's employer.
 
-(5) Instead of being retained in accordance with subclause [(4)](#DLM229415), copies of certificates may be returned—
+(5) Instead of being retained in accordance with subclause (4), copies of certificates may be returned—
 
-- (a) To the Board, in the case of work not carried out under an employer licence; or
-- (b) To the Secretary, in the case of work carried out under an employer licence.
+- (a) to the Board, in the case of work not carried out under an employer licence; or
+- (b) to the Secretary, in the case of work carried out under an employer licence.
 
-(6) Where, in accordance with subclause [(4)](#DLM229415), a person certifying work retains a copy of the certificate, that person must, within 20 working days of any written request for such a copy by the Board, supply a copy of that certificate to the Board.
+(6) Where, in accordance with subclause (4), a person certifying work retains a copy of the certificate, that person must, within 20 working days of any written request for such a copy by the Board, supply a copy of that certificate to the Board.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was amended, as from 1 January 2003, by regulation [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by inserting the words “within 20 working days of its completion” after the word “given”.
+- Regulation 40(2): amended, on 1 January 2003, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1051,52 +1023,54 @@ Work on live high voltage overhead electric lines must be—
 
 #### 41 Inspection of prescribed electrical work
 
-(1) The following kinds of prescribed electrical work to which regulation [39](#DLM229412) applies must be inspected by a registered electrical inspector, or by a person authorised to inspect the particular kind of prescribed electrical work under an employer licence, before connection to a power supply:
+(1) The following kinds of prescribed electrical work to which [regulation 39](#DLM229412) applies must be inspected by a registered electrical inspector, or by a person authorised to inspect the particular kind of prescribed electrical work under an employer licence, before connection to a power supply:
 
-- (a) Work on electrical installations that operate at high voltages (other than high voltage discharge lighting, where that lighting was installed in accordance with AS/NZS 3832):
-- (b) Work in hazardous areas:
-- (c) Work (other than work on fittings of a kind referred to in paragraph (b) of the definition of **electrical installation** in section 2(1) of the Act) that involves—
-  - (i) The mains, main switchboards, or main earthing systems of an electrical installation that is to be connected to a power supply for the first time; or
-  - (ii) The replacement of existing mains with mains comprising larger conductors; or
-  - (iii) The extension, shortening, or replacement of mains due to the relocation of a main switchboard or point of supply; or
-  - (iv) The alteration of mains or a main switchboard for the purpose of relocating metering and associated load control fittings; or
-  - (v) The replacement of a main switchboard with a main switchboard of a different size or type; or
-  - (vi) The alteration of a main switchboard to increase the current rating of that switchboard; or
-  - (vii) The relocation of a main switchboard; or
+- (a) work on electrical installations that operate at high voltages (other than high voltage discharge lighting, where that lighting was installed in accordance with AS/NZS 3832):
+- (b) work in hazardous areas:
+- (c) work (other than work on fittings of a kind referred to in paragraph (b) of the definition of **electrical installation** in section 2(1) of the Act) that involves—
+  - (i) the mains, main switchboards, or main earthing systems of an electrical installation that is to be connected to a power supply for the first time; or
+  - (ii) the replacement of existing mains with mains comprising larger conductors; or
+  - (iii) the extension, shortening, or replacement of mains due to the relocation of a main switchboard or point of supply; or
+  - (iv) the alteration of mains or a main switchboard for the purpose of relocating metering and associated load control fittings; or
+  - (v) the replacement of a main switchboard with a main switchboard of a different size or type; or
+  - (vi) the alteration of a main switchboard to increase the current rating of that switchboard; or
+  - (vii) the relocation of a main switchboard; or
   - (viii) *\[Revoked\]*
   - (ix) *\[Revoked\]*
   - (x) *\[Revoked\]*
-- (d) Work on the installation of mains parallel generation systems:
-- (e) Work on the installation of medical fittings and medical electrical appliances in patient care areas of hospitals and patient care premises:
-- (f) Work on fittings of animal stunning electrical appliances or meat conditioning electrical appliances.
+- (d) work on the installation of mains parallel generation systems:
+- (e) work on the installation of medical fittings and medical electrical appliances in patient care areas of hospitals and patient care premises:
+- (f) work on fittings of animal stunning electrical appliances or meat conditioning electrical appliances.
 
-(2) Where an inspection of work to which subclause [(1)](#DLM229417) applies is proposed to be carried out in accordance with AS/NZS 3003 or AS/NZS 2381.1 or NZS 3003.1, the inspection must be in accordance with all requirements for inspection provided for in the relevant standard.
+(2) Where an inspection of work to which subclause (1) applies is proposed to be carried out in accordance with AS/NZS 3003 or AS/NZS 2381.1 or NZS 3003.1, the inspection must be in accordance with all requirements for inspection provided for in the relevant standard.
 
-(3) The inspection of work to which subclause [(1)(c)](#DLM229417) applies, where it relates to low voltage electrical installations, must be carried out in accordance with section 3 of NZS 3019.
+(3) The inspection of work to which subclause (1)(c) applies, where it relates to low voltage electrical installations, must be carried out in accordance with section 3 of NZS 3019.
 
 (4) The person carrying out the inspection must, if satisfied that the work complies with the requirements of the Act and these regulations, complete the appropriate section of the certificate of compliance and sign it.
 
 (5) No person may inspect work under this regulation if that person has—
 
-- (a) Personally carried out the work; or
-- (b) Supervised the carrying out of the work by another person; or
-- (c) Certified the work under regulation [39](#DLM229412).
+- (a) personally carried out the work; or
+- (b) supervised the carrying out of the work by another person; or
+- (c) certified the work under [regulation 39](#DLM229412).
 
-(6) A certificate of compliance issued pursuant to this regulation, in respect of an inspection of prescribed electrical work to which regulation [39](#DLM229412) applies, certifies that—
+(6) A certificate of compliance issued pursuant to this regulation, in respect of an inspection of prescribed electrical work to which [regulation 39](#DLM229412) applies, certifies that—
 
-- (a) The fittings on which the work has been carried out are electrically safe; and
-- (b) The inspection has been carried out in accordance with these regulations.
+- (a) the fittings on which the work has been carried out are electrically safe; and
+- (b) the inspection has been carried out in accordance with these regulations.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 January 2003, by regulation [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the expression “regulation 39” for the expression “regulation 39(1)”.
-- Subclause (1)(a) was amended, as from 1 January 2003, by regulation [16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the expression “AS/NZS 3832” for the expression “ECP 5”.
-- Subclause (1)(c)(viii) to (x) was revoked, as from 1 January 2003, by regulation [16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subclause (2) was amended, as from 1 January 2003, by regulation [16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the words “AS/NZS 3003 or AS/NZS 2381.1” for the words “ECP 12 or ECP 24”.
-- Subclause (2) was amended, as from 1 January 2003, by regulation [16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the word “standard” for the word “code”.
-- Subsection (2) was amended, as from 8 January 2004, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355) by inserting the words “or NZS 3003.1” after the expression “2381.1”.
-- Subclause (3) was amended, as from 1 January 2003, by regulation [16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the expression “section 3 of NZS 3019” for the expression “ECP 11”.
-- Subclause (6) was amended, as from 1 January 2003, by regulation [16(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the expression “regulation 39” for the expression “regulation 39(1)”.
+- Regulation 41(1): amended, on 1 January 2003, by [regulation 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 41(1)(a): amended, on 1 January 2003, by [regulation 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 41(1)(c)(viii): revoked, on 1 January 2003, by [regulation 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 41(1)(c)(ix): revoked, on 1 January 2003, by [regulation 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 41(1)(c)(x): revoked, on 1 January 2003, by [regulation 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 41(2): amended, on 8 January 2004, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
+- Regulation 41(2): amended, on 1 January 2003, by [regulation 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 41(2): amended, on 1 January 2003, by [regulation 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 41(3): amended, on 1 January 2003, by [regulation 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 41(6): amended, on 1 January 2003, by [regulation 16(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1104,26 +1078,26 @@ Work on live high voltage overhead electric lines must be—
 
 #### 42 Further provisions relating to inspection of prescribed electrical work
 
-(1) Where a certificate of compliance is issued pursuant to regulation [41](#DLM229417), that certificate must be given within 20 working days of its completion to—
+(1) Where a certificate of compliance is issued pursuant to [regulation 41](#DLM229417), that certificate must be given within 20 working days of its completion to—
 
-- (a) The owner of the fittings in respect of which that work was carried out; or
-- (b) The occupier of the premises where that work was carried out.
+- (a) the owner of the fittings in respect of which that work was carried out; or
+- (b) the occupier of the premises where that work was carried out.
 
 (2) A copy of the certificate must be retained for a period of 3 years—
 
-- (a) By the person inspecting the work; or
-- (b) Where the person inspecting the work is acting under an employer licence, by that person's employer.
+- (a) by the person inspecting the work; or
+- (b) where the person inspecting the work is acting under an employer licence, by that person's employer.
 
-(3) Instead of being retained in accordance with subclause [(2)](#DLM229426), copies of certificates may be returned—
+(3) Instead of being retained in accordance with subclause (2), copies of certificates may be returned—
 
-- (a) To the Board, in the case of work not carried out under an employer licence; or
-- (b) To the Secretary, in the case of work carried out under an employer licence.
+- (a) to the Board, in the case of work not carried out under an employer licence; or
+- (b) to the Secretary, in the case of work carried out under an employer licence.
 
-(4) Where, in accordance with subclause [(2)](#DLM229426), a person inspecting work retains a copy of the certificate, that person must, within 20 working days of any written request for such a copy by the Board, supply a copy of that certificate to the Board.
+(4) Where, in accordance with subclause (2), a person inspecting work retains a copy of the certificate, that person must, within 20 working days of any written request for such a copy by the Board, supply a copy of that certificate to the Board.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 January 2003, by regulation [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by inserting the words “within 20 working days of its completion” after the word “given”.
+- Regulation 42(1): amended, on 1 January 2003, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1131,9 +1105,9 @@ Work on live high voltage overhead electric lines must be—
 
 #### 43 Forms for certificates of compliance other than under employer licences
 
-(1) For the purposes of regulations [39 to 42](#DLM229412), the Board may prescribe a form or forms for the certification of prescribed electrical work.
+(1) For the purposes of [regulations 39 to 42](#DLM229412), the Board may prescribe a form or forms for the certification of prescribed electrical work.
 
-(2) Any person who certifies work in accordance with regulations [39 to 42](#DLM229412) (other than a person who carries out work under an employer licence) must use the forms prescribed under subclause [(1)](#DLM229428).
+(2) Any person who certifies work in accordance with [regulations 39 to 42](#DLM229412) (other than a person who carries out work under an employer licence) must use the forms prescribed under subclause (1).
 
 (3) A person (other than the Board) who supplies a form prescribed for the certification of commercial or electrical work that is part of a continuing building project or ongoing industrial work for which more than 1 certificate would otherwise be necessary must stamp the form with the date of the supply of the form. The form is valid for use for a period of 6 months from that date.
 
@@ -1143,8 +1117,8 @@ Work on live high voltage overhead electric lines must be—
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was substituted, as from 18 November 1999, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
-- Subclause (3) was substituted, as from 1 January 2003, by regulation [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 43(1): substituted, on 18 November 1999, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
+- Regulation 43(3): substituted, on 1 January 2003, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1152,7 +1126,7 @@ Work on live high voltage overhead electric lines must be—
 
 #### 43A Connection of electrical installations to electricity
 
-Except as provided in regulation [45](#DLM229434), a person who connects or reconnnects an electrical installation to a supply of electricity either on which prescribed electrical work has been carried out or that has been disconnected from the supply of electricity for 6 months or longer must, at the time of making the connection,—
+Except as provided in [regulation 45](#DLM229434), a person who connects or reconnnects an electrical installation to a supply of electricity either on which prescribed electrical work has been carried out or that has been disconnected from the supply of electricity for 6 months or longer must, at the time of making the connection,—
 
 - (a) in the case of a low voltage electrical installation that has been disconnected for 6 months or longer, and whether or not work has been carried out on it, sight a certificate of verification for that installation issued by—
   - (i) a registered electrical inspector; or
@@ -1165,7 +1139,7 @@ Except as provided in regulation [45](#DLM229434), a person who connects or reco
 
 <details><summary>Amendment history</summary>
 
-- Regulation 43A was inserted, as from 1 January 2003, by regulation [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 43A: inserted, on 1 January 2003, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1173,12 +1147,12 @@ Except as provided in regulation [45](#DLM229434), a person who connects or reco
 
 #### 44 Suppliers of electricity to new or recommissioned electrical installations and switchboards
 
-Subject to regulation [45](#DLM229434), every person supplying or proposing to supply electricity to—
+Subject to [regulation 45](#DLM229434), every person supplying or proposing to supply electricity to—
 
-- (a) New electrical installations, or existing electrical installations that have been disconnected from the supply of electricity for more than 6 months; or
-- (b) New main switchboards, or main switchboards upon which prescribed electrical work has been carried out,—
+- (a) new electrical installations, or existing electrical installations that have been disconnected from the supply of electricity for more than 6 months; or
+- (b) new main switchboards, or main switchboards upon which prescribed electrical work has been carried out,—
 
-must ensure that all applicable testing requirements of regulations [37](#DLM229406) and [38](#DLM229410), all applicable certification requirements of regulation [39](#DLM229412), and all applicable inspection requirements of regulation [41](#DLM229417), have been carried out before supplying electricity to those installations or switchboards.
+must ensure that all applicable testing requirements of [regulations 37](#DLM229406) and [38](#DLM229410), all applicable certification requirements of [regulation 39](#DLM229412), and all applicable inspection requirements of [regulation 41](#DLM229417), have been carried out before supplying electricity to those installations or switchboards.
 
 <a id="DLM229434"></a>
 
@@ -1194,19 +1168,19 @@ Nothing in these regulations prevents the connection, to any power supply, of an
 
 (1) This regulation applies to—
 
-- (a) High voltage electrical installations and high voltage electrical appliances (other than high voltage discharge lighting, where that lighting was installed in accordance with the requirements of AS/NZS 3832); and
-- (b) Electrical installations and electrical appliances in any of the following areas:
-  - (i) Hazardous areas:
-  - (ii) Medical-electrical locations:
-  - (iii) Caravan parks:
-  - (iv) Boat marinas:
-  - (v) Construction and demolition sites:
-  - (vi) Carnivals and fair grounds:
-  - (vii) Areas where electrical animal stunning or electrical meat conditioning occurs.
+- (a) high voltage electrical installations and high voltage electrical appliances (other than high voltage discharge lighting, where that lighting was installed in accordance with the requirements of AS/NZS 3832); and
+- (b) electrical installations and electrical appliances in any of the following areas:
+  - (i) hazardous areas:
+  - (ii) medical-electrical locations:
+  - (iii) caravan parks:
+  - (iv) boat marinas:
+  - (v) construction and demolition sites:
+  - (vi) carnivals and fair grounds:
+  - (vii) areas where electrical animal stunning or electrical meat conditioning occurs.
 
 (2) Owners and operators of electrical installations and electrical appliances to which this regulation applies must ensure that those installations and appliances are periodically inspected in accordance with the following requirements to determine whether they are electrically safe and whether they otherwise comply with these regulations:
 
-- (a) For high voltage electrical installations (other than animal stunning electrical appliances and meat conditioning electrical appliances), at intervals not exceeding 5 years, by a registered electrical inspector or by a person authorised to carry out such inspections under an employer licence:
+- (a) for high voltage electrical installations (other than animal stunning electrical appliances and meat conditioning electrical appliances), at intervals not exceeding 5 years, by a registered electrical inspector or by a person authorised to carry out such inspections under an employer licence:
 - (b) for hazardous areas in electrical installations, in accordance with AS/NZS 2381.1:
 - (c) for medical-electrical installations, in accordance with AS/NZS 3003 or NZS 3003.1, at intervals not exceeding 4 years:
 - (d) for medical-electrical appliances, in accordance with AS/NZS 3551:
@@ -1214,21 +1188,25 @@ Nothing in these regulations prevents the connection, to any power supply, of an
 - (f) for electrical installations on construction or demolition sites, in accordance with AS/NZS 3012, by a registered electrical inspector or by a person authorised to carry out the inspection under an employer licence:
 - (g) at carnivals or fair grounds, or for animal stunning electrical appliances and meat conditioning electrical appliances, at intervals not exceding 1 year, by a registered electrical inspector or by a person authorised to carry out the inspection under an employer licence.
 
-(3) The results of each periodic inspection carried out under subclause [(2)](#DLM229436) must be recorded on a form approved by the Secretary for the purpose, or, if the relevant standard contains a form, on that form.
+(3) The results of each periodic inspection carried out under subclause (2) must be recorded on a form approved by the Secretary for the purpose, or, if the relevant standard contains a form, on that form.
 
-(4) A person who completes a form under subclause [(3)](#DLM229436) must—
+(4) A person who completes a form under subclause (3) must—
 
 - (a) give a copy to the person requesting the inspection; and
 - (b) keep a copy for at least 3 years or send a copy to the Secretary.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(a) was amended, as from 1 January 2003, by regulation [20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the expression “AS/NZS 3832” for the expression “ECP 5”.
-- Subclause (2)(b) to (f) was substituted, as from 1 January 2003, by regulation [20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subsection (2)(c) was amended, as from 8 January 2004, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355) by inserting the expression “or NZS 3003.1” after the expression “3003”.
-- Subclause (2)(g) was inserted, as from 1 January 2003, by regulation [20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subclause (3) was substituted, as from 1 January 2003, by regulation [20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subclause (4) was inserted, as from 1 January 2003, by regulation [20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 46(1)(a): amended, on 1 January 2003, by [regulation 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 46(2)(b): substituted, on 1 January 2003, by [regulation 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 46(2)(c): substituted, on 1 January 2003, by [regulation 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 46(2)(c): amended, on 8 January 2004, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
+- Regulation 46(2)(d): substituted, on 1 January 2003, by [regulation 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 46(2)(e): substituted, on 1 January 2003, by [regulation 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 46(2)(f): substituted, on 1 January 2003, by [regulation 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 46(2)(g): added, on 1 January 2003, by [regulation 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 46(3): substituted, on 1 January 2003, by [regulation 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 46(4): added, on 1 January 2003, by [regulation 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1238,32 +1216,32 @@ Nothing in these regulations prevents the connection, to any power supply, of an
 
 #### 47 Home-owners' electrical wiring work
 
-(1) For the purposes of section [110](../../../act/public/1992/122-electricity-act-1992.md#DLM283109) of the Act, any person to whom that section applies may do or assist in doing the following work on low voltage electrical installations:
+(1) For the purposes of [section 110](../../../act/public/1992/122-electricity-act-1992.md#DLM283109) of the Act, any person to whom that section applies may do or assist in doing the following work on low voltage electrical installations:
 
-- (a) Remove and replace any of the following kinds of fittings, where the work does not involve work on any switchboard:
-  - (i) Switches:
-  - (ii) Socket outlets:
-  - (iii) Permanent connection units:
-  - (iv) Light fittings:
-  - (v) Batten holders:
-  - (vi) Cord grip lampholders:
-  - (vii) Ceiling roses:
-  - (viii) Flexible cords connected to any permanent connection unit, ceiling rose, or cord grip lampholder:
-  - (ix) Water heater switches:
-  - (x) Thermostats:
-  - (xi) Elements:
-- (b) Remove and replace fuse links:
-- (c) Connect and disconnect fixed wired appliances:
-- (d) Relocate existing switches, socket outlets, and lighting outlets that are supplied with electricity by tough-plastic-sheathed cables:
-- (e) Install, extend, and alter subcircuits (including submains), provided that—
-  - (i) The person must not enter (whether personally, by holding any material or equipment, or otherwise) any enclosure where live active conductors are likely to be present; and
-  - (ii) The work is tested by a registered electrical inspector, in accordance with NZS 3019, and the work is certified by that inspector in accordance with regulation [39](#DLM229412), before being connected to a supply of electricity by such an inspector.
+- (a) remove and replace any of the following kinds of fittings, where the work does not involve work on any switchboard:
+  - (i) switches:
+  - (ii) socket outlets:
+  - (iii) permanent connection units:
+  - (iv) light fittings:
+  - (v) batten holders:
+  - (vi) cord grip lampholders:
+  - (vii) ceiling roses:
+  - (viii) flexible cords connected to any permanent connection unit, ceiling rose, or cord grip lampholder:
+  - (ix) water heater switches:
+  - (x) thermostats:
+  - (xi) elements:
+- (b) remove and replace fuse links:
+- (c) connect and disconnect fixed wired appliances:
+- (d) relocate existing switches, socket outlets, and lighting outlets that are supplied with electricity by tough-plastic-sheathed cables:
+- (e) install, extend, and alter subcircuits (including submains), provided that—
+  - (i) the person must not enter (whether personally, by holding any material or equipment, or otherwise) any enclosure where live active conductors are likely to be present; and
+  - (ii) the work is tested by a registered electrical inspector, in accordance with NZS 3019, and the work is certified by that inspector in accordance with [regulation 39](#DLM229412), before being connected to a supply of electricity by such an inspector.
 
-(2) A person who carries out work pursuant to section [110](../../../act/public/1992/122-electricity-act-1992.md#DLM283109) of the Act must carry out the work in accordance with the requirements of ECP 51.
+(2) A person who carries out work pursuant to [section 110](../../../act/public/1992/122-electricity-act-1992.md#DLM283109) of the Act must carry out the work in accordance with the requirements of ECP 51.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(e)(ii) was amended, as from 1 January 2003, by regulation [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the expression “NZS 3019” for the expression “clause 5.2.2 of ECP 11”.
+- Regulation 47(1)(e)(ii): amended, on 1 January 2003, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1271,61 +1249,61 @@ Nothing in these regulations prevents the connection, to any power supply, of an
 
 #### 48 Maintenance of domestic appliances
 
-For the purposes of section [111](../../../act/public/1992/122-electricity-act-1992.md#DLM283111) of the Act, the owner of any electrical appliance may do any prescribed electrical work, or assist in doing any prescribed electrical work, in relation to that appliance, provided that the work is carried out in accordance with the requirements of ECP 50.
+For the purposes of [section 111](../../../act/public/1992/122-electricity-act-1992.md#DLM283111) of the Act, the owner of any electrical appliance may do any prescribed electrical work, or assist in doing any prescribed electrical work, in relation to that appliance, provided that the work is carried out in accordance with the requirements of ECP 50.
 
 <a id="DLM229447"></a>
 
 #### 49 Limits and requirements of exemption for tradespersons
 
-(1) The classes of trades to which section [112](../../../act/public/1992/122-electricity-act-1992.md#DLM283114) of the Act applies are—
+(1) The classes of trades to which [section 112](../../../act/public/1992/122-electricity-act-1992.md#DLM283114) of the Act applies are—
 
-- (a) Registered plumbers:
-- (b) Registered gasfitters.
+- (a) registered plumbers:
+- (b) registered gasfitters.
 
 (2) Any person who is engaged in any of the classes of trade to which this regulation applies may apply to the Board, on the form approved by the Board for the purpose, for a tradesperson's electrical work certificate, and must pay the prescribed fee before receiving the certificate.
 
 (3) The Board may grant a tradesperson's electrical work certificate to any person who is engaged in any of the classes of trade to which this regulation applies, where the Board is satisfied that the person has—
 
-- (a) Completed a course of tuition approved by the Board; and
-- (b) Passed any examinations required by the Board—
+- (a) completed a course of tuition approved by the Board; and
+- (b) passed any examinations required by the Board—
 
-incorporating relevant subjects from those specified in Schedule [7](#DLM230048).
+incorporating relevant subjects from those specified in [Schedule 7](#DLM230048).
 
-(4) The holder of a tradesperson's electrical work certificate must not carry out, or assist in carrying out, any work of the kind specified in subclause [(6)](#DLM229447) or subclause [(7)](#DLM229447), as the case may be, unless that holder has—
+(4) The holder of a tradesperson's electrical work certificate must not carry out, or assist in carrying out, any work of the kind specified in subclause (6) or subclause (7), as the case may be, unless that holder has—
 
-- (a) satisfactorily completed tuition in the subject matter specified in regulation [26(2)(b) to (d)](#DLM229282) within 24 months before becoming the holder of the certificate; and
+- (a) satisfactorily completed tuition in the subject matter specified in [regulation 26(2)(b)](#DLM229282) within 24 months before becoming the holder of the certificate; and
 - (b) completed refresher courses in that subject-matter at intervals not exceeding 24 months.
 
-(5) Where a holder of a tradesperson's electrical work certificate fails to satisfactorily complete tuition or refresher courses as specified in subclause [(4)](#DLM229447), the Board may withdraw that certificate.
+(5) Where a holder of a tradesperson's electrical work certificate fails to satisfactorily complete tuition or refresher courses as specified in subclause (4), the Board may withdraw that certificate.
 
 (6) The holder of a tradesperson's electrical work certificate (being a registered plumber) may—
 
-- (a) Replace storage water cylinder heater elements and thermostats with elements or thermostats, as the case may be, that have an electrical rating of not more than 230 volts and 15 amperes; and
-- (b) Disconnect from and reconnect to fixed wiring the following fittings that have an electrical rating of not more than 230 volts and 15 amperes:
-  - (i) Waste disposal units:
-  - (ii) Dishwashing units:
-  - (iii) Electronic water control units:
-  - (iv) Water pressure devices:
-  - (v) Storage water heater cylinders (including the disconnection of elements and thermostats); and
-- (c) Remove and replace fusible links in relation to plumbing work.
+- (a) replace storage water cylinder heater elements and thermostats with elements or thermostats, as the case may be, that have an electrical rating of not more than 230 volts and 15 amperes; and
+- (b) disconnect from and reconnect to fixed wiring the following fittings that have an electrical rating of not more than 230 volts and 15 amperes:
+  - (i) waste disposal units:
+  - (ii) dishwashing units:
+  - (iii) electronic water control units:
+  - (iv) water pressure devices:
+  - (v) storage water heater cylinders (including the disconnection of elements and thermostats); and
+- (c) remove and replace fusible links in relation to plumbing work.
 
 (7) The holder of a tradesperson's electrical work certificate (being a registered gasfitter) may—
 
-- (a) Replace fittings incorporated in gas-fired equipment that have an electrical rating of not more than 230 volts and 15 amperes; and
-- (b) Disconnect from and reconnect to fixed wiring, fittings incorporated in gas-fired equipment that have an electrical rating of not more than 230 volts and 15 amperes; and
-- (c) Remove and replace fusible links in relation to gasfitting work.
+- (a) replace fittings incorporated in gas-fired equipment that have an electrical rating of not more than 230 volts and 15 amperes; and
+- (b) disconnect from and reconnect to fixed wiring, fittings incorporated in gas-fired equipment that have an electrical rating of not more than 230 volts and 15 amperes; and
+- (c) remove and replace fusible links in relation to gasfitting work.
 
-(8) Where any work is carried out in accordance with section [112](../../../act/public/1992/122-electricity-act-1992.md#DLM283114) of the Act,—
+(8) Where any work is carried out in accordance with [section 112](../../../act/public/1992/122-electricity-act-1992.md#DLM283114) of the Act,—
 
-- (a) That work must be tested in accordance with AS/NZS 3760; and
-- (b) The fittings in respect of which that work is carried out must be confirmed as electrically safe—
+- (a) that work must be tested in accordance with AS/NZS 3760; and
+- (b) the fittings in respect of which that work is carried out must be confirmed as electrically safe—
 
-before connection to a power supply (other than for the purposes specified in section [114(4)](../../../act/public/1992/122-electricity-act-1992.md#DLM283116) of the Act).
+before connection to a power supply (other than for the purposes specified in [section 114(4)](../../../act/public/1992/122-electricity-act-1992.md#DLM283116) of the Act).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4)(a) was substituted, as from 1 January 2003, by regulation [22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subclause (8)(a) was amended, as from 1 January 2003, by regulation [22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the expression “AS/NZS 3760” for the expression “AS/NZS 3760:1996”.
+- Regulation 49(4)(a): substituted, on 1 January 2003, by [regulation 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 49(8)(a): amended, on 1 January 2003, by [regulation 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1345,20 +1323,20 @@ Any registered person, or any person working within the terms of an employer lic
 
 Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who,—
 
-- (a) Fails to comply with any of the requirements of regulations [25 to 38](#DLM229281) or regulation [44](#DLM229433) or regulation [46](#DLM229436) or regulation [48](#DLM229446); or
-- (b) In respect of prescribed electrical work to which regulation [39](#DLM229412) applies,—
-  - (i) Having carried out that work, fails to ensure that the work is certified in accordance with that regulation; or
-  - (ii) Certifies that work contrary to that regulation; or
-  - (iii) Having certified that work, fails to comply with any of the requirements of regulation [40](#DLM229415); or
-- (c) In respect of prescribed electrical work to which regulation [41](#DLM229417) applies,—
-  - (i) Having carried out that work, fails to ensure that the work is inspected in accordance with that regulation; or
-  - (ii) Inspects that work contrary to that regulation; or
-  - (iii) Having inspected that work, fails to comply with any of the requirements of regulation [42](#DLM229426); or
-- (d) Being a registered person or a person working within the terms of an employer licence, and who—
-  - (i) Carries out or inspects prescribed electrical work; and
-  - (ii) Believes on reasonable grounds that an electrical installation, a fitting, or an electrical appliance presents immediate danger to life or property,—
+- (a) fails to comply with any of the requirements of [regulations 25 to 38](#DLM229281) or [regulation 44](#DLM229433) or [regulation 46](#DLM229436) or [regulation 48](#DLM229446); or
+- (b) in respect of prescribed electrical work to which [regulation 39](#DLM229412) applies,—
+  - (i) having carried out that work, fails to ensure that the work is certified in accordance with that regulation; or
+  - (ii) certifies that work contrary to that regulation; or
+  - (iii) having certified that work, fails to comply with any of the requirements of [regulation 40](#DLM229415); or
+- (c) in respect of prescribed electrical work to which [regulation 41](#DLM229417) applies,—
+  - (i) having carried out that work, fails to ensure that the work is inspected in accordance with that regulation; or
+  - (ii) inspects that work contrary to that regulation; or
+  - (iii) having inspected that work, fails to comply with any of the requirements of [regulation 42](#DLM229426); or
+- (d) being a registered person or a person working within the terms of an employer licence, and who—
+  - (i) carries out or inspects prescribed electrical work; and
+  - (ii) believes on reasonable grounds that an electrical installation, a fitting, or an electrical appliance presents immediate danger to life or property,—
 
-  fails to comply with any of the requirements of regulation [50](#DLM229451).
+  fails to comply with any of the requirements of [regulation 50](#DLM229451).
 
 <a id="DLM229454"></a>
 
@@ -1372,23 +1350,23 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 (1) Subject to this regulation, persons supplying electricity or line function services may choose the configuration and voltage of supply systems for electricity.
 
-(2) Electrical installations (other than fittings of a kind referred to in paragraph (b) of the definition of **electrical installation** in section [2(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM281866) of the Act) that operate at standard low voltage must be supplied with electricity by the MEN system of supply.
+(2) Electrical installations (other than fittings of a kind referred to in paragraph (b) of the definition of **electrical installation** in [section 2(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM281866) of the Act) that operate at standard low voltage must be supplied with electricity by the MEN system of supply.
 
-(3) Subject to subclause [(5)](#DLM229456), in any MEN system of supply the total system neutral impedance to earth, including the impedance of all connected electrical installations, must not exceed 10 ohms.
+(3) Subject to subclause (5), in any MEN system of supply the total system neutral impedance to earth, including the impedance of all connected electrical installations, must not exceed 10 ohms.
 
 (4) An electrical installation supplied with electricity from a MEN system of supply must have at least 1 MEN switchboard, which must be located electrically closest to the point of supply.
 
 (5) In any MEN system the total system neutral impedance to earth may exceed 10 ohms in any case where—
 
-- (a) It is impracticable to achieve a maximum of 10 ohms; and
-- (b) The electricity supplier keeps a record of—
-  - (i) The actual earthing value obtained; and
-  - (ii) The reason for exceeding 10 ohms.
+- (a) it is impracticable to achieve a maximum of 10 ohms; and
+- (b) the electricity supplier keeps a record of—
+  - (i) the actual earthing value obtained; and
+  - (ii) the reason for exceeding 10 ohms.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was substituted, as from 1 January 2003, by regulation [23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subclause (5) was amended, as from 1 January 2003, by regulation [23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the words “may exceed” for the words “may, before 1 April 1999, exceed”.
+- Regulation 52(4): substituted, on 1 January 2003, by [regulation 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 52(5): amended, on 1 January 2003, by [regulation 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1398,13 +1376,13 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 (1) The supply of electricity to electrical installations operating at a voltage of 200 volts ac or more but not exceeding 250 volts ac (calculated at the point of supply)—
 
-- (a) Must be at standard low voltage; and
-- (b) Except for momentary fluctuations, must be kept within 6% of that voltage.
+- (a) must be at standard low voltage; and
+- (b) except for momentary fluctuations, must be kept within 6% of that voltage.
 
 (2) The supply of electricity to electrical installations operating at other than standard low voltage (calculated at the point of supply)—
 
-- (a) Must be at a voltage agreed between the electricity retailer and the customer; and
-- (b) Unless otherwise agreed between the electricity retailer and the customer, and except for momentary fluctuations, must be maintained within 5% of the agreed supply voltage.
+- (a) must be at a voltage agreed between the electricity retailer and the customer; and
+- (b) unless otherwise agreed between the electricity retailer and the customer, and except for momentary fluctuations, must be maintained within 5% of the agreed supply voltage.
 
 (3) Electrical installations must be designed, constructed, and operated so that the voltage drop is not more than 5% under maximum load conditions between the point of supply and—
 
@@ -1413,7 +1391,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3) was inserted, as from 1 January 2003, by regulation [24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 53(3): added, on 1 January 2003, by [regulation 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1429,11 +1407,11 @@ Where any person supplies electricity at standard low voltage through a revenue 
 
 (1) The frequency of electricity supplied by any person must be maintained within 1.5% of 50 hertz, except for momentary fluctuations.
 
-(2) The requirement in subclause [(1)](#DLM229462) may be varied for electrical installations operating at other than standard low voltage, if the electricity supplier and the person receiving the supply agree.
+(2) The requirement in subclause (1) may be varied for electrical installations operating at other than standard low voltage, if the electricity supplier and the person receiving the supply agree.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 55 was substituted, as from 1 January 2003, by regulation [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 55: substituted, on 1 January 2003, by [regulation 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1443,7 +1421,7 @@ Where any person supplies electricity at standard low voltage through a revenue 
 
 (1) No person may use or continue to use any fittings or electrical appliance that unduly interferes with the satisfactory supply of electricity to any other person, or that impairs the safety of, or unduly interferes with the operation of, any fittings or electrical appliance.
 
-(2) Compliance with ECP 36 is deemed to be compliance with subclause [(1)](#DLM229464), in respect of interference from harmonics.
+(2) Compliance with ECP 36 is deemed to be compliance with subclause (1), in respect of interference from harmonics.
 
 <a id="DLM229465"></a>
 
@@ -1463,18 +1441,18 @@ Where any person supplies electricity at standard low voltage through a revenue 
 
 (3) Shock currents and induced voltages are deemed not to be likely to cause a hazard to persons where,—
 
-- (a) Shock currents and their duration cannot exceed the IEC shock currents standard; or
-- (b) In respect of a fault in an ac system of supply of electricity, induced voltages and their duration do not exceed—
+- (a) shock currents and their duration cannot exceed the IEC shock currents standard; or
+- (b) in respect of a fault in an ac system of supply of electricity, induced voltages and their duration do not exceed—
   - (i) 430 volts ac, for a duration of 5 seconds; and
   - (ii) 650 volts ac, for a duration of 0.5 seconds; or
-- (c) In respect of a fault on a dc system of supply of electricity, or in respect of a fault on an electrified railway operating on a dc system of supply of electricity, induced voltages and their duration do not exceed 1000 volts peak.
+- (c) in respect of a fault on a dc system of supply of electricity, or in respect of a fault on an electrified railway operating on a dc system of supply of electricity, induced voltages and their duration do not exceed 1000 volts peak.
 
 (4) Induced voltages are deemed not to be likely to cause damage to any telecommunications lines, or to any other structure, device, or thing, designed or intended for use for telecommunications purposes where induced voltages and their duration do not exceed,—
 
-- (a) In respect of a fault in an ac system of supply of electricity,—
+- (a) in respect of a fault in an ac system of supply of electricity,—
   - (i) 430 volts ac, for a duration of 5 seconds; and
   - (ii) 650 volts ac, for a duration of 0.5 seconds; or
-- (b) In respect of a fault on a dc system of supply of electricity, or in respect of a fault on an electrified railway operating on a dc system of supply of electricity, 1000 volts peak.
+- (b) in respect of a fault on a dc system of supply of electricity, or in respect of a fault on an electrified railway operating on a dc system of supply of electricity, 1000 volts peak.
 
 (5) Any single-wire earth return system complying with ECP 41 is deemed to comply with this regulation in respect of induced voltages.
 
@@ -1492,17 +1470,17 @@ Every owner of works must keep such records and plans of those works as will ena
 
 (1) Every owner of works must ensure as far as practicable that those works incorporate an earthing system that is designed, installed, operated, and maintained to ensure—
 
-- (a) The effective operation of protection fittings in the event of earth fault currents:
-- (b) That the voltage of each conductor is restricted to a value consistent with the level of insulation applied:
-- (c) That step voltages, touch voltages, and transferred voltages are controlled to prevent danger to any person.
+- (a) the effective operation of protection fittings in the event of earth fault currents:
+- (b) that the voltage of each conductor is restricted to a value consistent with the level of insulation applied:
+- (c) that step voltages, touch voltages, and transferred voltages are controlled to prevent danger to any person.
 
 (2) Earthing systems meeting the requirements of ECP 35 are deemed to comply with this regulation.
 
-(3) For the purposes of subclause [(1)](#DLM229469), every owner of works must establish and operate administrative systems (including records of checks undertaken) that provide periodic safety checks at reasonable intervals, and monitoring of works.
+(3) For the purposes of subclause (1), every owner of works must establish and operate administrative systems (including records of checks undertaken) that provide periodic safety checks at reasonable intervals, and monitoring of works.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 January 2003, by regulation [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the words “Every owner of works must ensure as far as practicable that those works” for the words “Works must”.
+- Regulation 60(1): amended, on 1 January 2003, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1530,7 +1508,7 @@ Where fittings forming part of any works or electrical installation are used to 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 62 was substituted, as from 1 January 2003, by regulation [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 62: substituted, on 1 January 2003, by [regulation 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1540,7 +1518,7 @@ Where fittings forming part of any works or electrical installation are used to 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 63 was revoked, as from 1 January 2003, by regulation [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 63: revoked, on 1 January 2003, by [regulation 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1558,7 +1536,7 @@ Where fittings forming part of any works or electrical installation are used to 
 
 <details><summary>Amendment history</summary>
 
-- Regulations 64 and 65 were substituted, as from 1 January 2003, by regulation [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 64: substituted, on 1 January 2003, by [regulation 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1570,7 +1548,7 @@ Suitable isolation fittings must be provided to disconnect works, or parts of th
 
 <details><summary>Amendment history</summary>
 
-- Regulations 64 and 65 were substituted, as from 1 January 2003, by regulation [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 65: substituted, on 1 January 2003, by [regulation 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1582,14 +1560,14 @@ Suitable isolation fittings must be provided to disconnect works, or parts of th
 
 (2) An owner of works must ensure that overhead electric lines are constructed of suitable conductors and other fittings so that, as far as is reasonably practicable, the lines—
 
-- (a) Are capable of withstanding, without damage, the likely static and dynamic loading; and
-- (b) Do not become unsafe or hazardous to the public or to persons likely to work on them.
+- (a) are capable of withstanding, without damage, the likely static and dynamic loading; and
+- (b) do not become unsafe or hazardous to the public or to persons likely to work on them.
 
 (3) Overhead line structures that are found to be incapable of supporting design loads must be marked, and must be repaired or replaced within 12 months of the finding of the incapability.
 
 (4) Overhead line structures that are found to be at risk of failure under normal loads with the risk of injury to any person or damage to any property other than that of the owner of the line, must be marked, and must be repaired or replaced not later than 3 months after the finding of the possibility of failure.
 
-(5) For the purposes of subclauses [(3)](#DLM229480) and [(4)](#DLM229480), every owner of works must establish and operate administrative systems (including records of checks undertaken) that provide periodic safety checks at reasonable intervals, and monitoring of works.
+(5) For the purposes of subclauses (3) and (4), every owner of works must establish and operate administrative systems (including records of checks undertaken) that provide periodic safety checks at reasonable intervals, and monitoring of works.
 
 (6) Conspicuous durable notices reading **DANGER LIVE WIRES**, or reading an equivalent warning, must be affixed to and maintained in a legible condition on all poles or other supports that carry uninsulated conductors and that may be climbed without the use of any equipment.
 
@@ -1601,20 +1579,21 @@ Suitable isolation fittings must be provided to disconnect works, or parts of th
 
 Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who,—
 
-- (a) Supplies electricity in a manner that does not comply with regulation [52](#DLM229456) or regulation [53](#DLM229459) or regulation [55](#DLM229462); or
-- (b) Supplies electricity at standard low voltage through a revenue meter, where that revenue meter fails to comply with regulation [54](#DLM229461); or
-- (c) Fails to comply with regulation [56](#DLM229464); or
-- (d) When constructing any telecommunications lines, or any other structure, device, or thing, designed or intended for use for telecommunications purposes, in the vicinity of any works or electrical installation, fails to comply with regulation [58(1)](#DLM229466); or
-- (e) When constructing any works or electrical installation in the vicinity of any telecommunications lines, or any other structure, device, or thing, designed or intended for use for telecommunications purposes, fails to comply with regulation [58(2)](#DLM229466); or
-- (f) Fails to keep records and plans in accordance with regulation 59, or fails to comply with regulation [60(3)](#DLM229469); or
-- (g) Owns or operates works that do not comply with regulation [60(1)](#DLM229469); or
-- (h) being a person supplying electricity or line function services, fails to comply with regulation [57](#DLM229465) or regulation [62(3)](#DLM229472); or
-- (i) owns or operates works or electrical installations that do not comply with any of regulations [61](#DLM229471), [62(1)](#DLM229472) or [(2)](#DLM229472), or [65](#DLM229478); or
-- (j) Being an owner of works, fails to comply with regulation [66](#DLM229480).
+- (a) supplies electricity in a manner that does not comply with [regulation 52](#DLM229456) or [regulation 53](#DLM229459) or [regulation 55](#DLM229462); or
+- (b) supplies electricity at standard low voltage through a revenue meter, where that revenue meter fails to comply with [regulation 54](#DLM229461); or
+- (c) fails to comply with [regulation 56](#DLM229464); or
+- (d) when constructing any telecommunications lines, or any other structure, device, or thing, designed or intended for use for telecommunications purposes, in the vicinity of any works or electrical installation, fails to comply with [regulation 58(1)](#DLM229466); or
+- (e) when constructing any works or electrical installation in the vicinity of any telecommunications lines, or any other structure, device, or thing, designed or intended for use for telecommunications purposes, fails to comply with [regulation 58(2)](#DLM229466); or
+- (f) fails to keep records and plans in accordance with [regulation 59](#DLM229467), or fails to comply with [regulation 60(3)](#DLM229469); or
+- (g) owns or operates works that do not comply with [regulation 60(1)](#DLM229469); or
+- (h) being a person supplying electricity or line function services, fails to comply with [regulation 57](#DLM229465) or [regulation 62(3)](#DLM229472); or
+- (i) owns or operates works or electrical installations that do not comply with any of [regulations 61](#DLM229471), [62(1)](#DLM229472) or (2), or [65](#DLM229478); or
+- (j) being an owner of works, fails to comply with [regulation 66](#DLM229480).
 
 <details><summary>Amendment history</summary>
 
-- Paragraphs (h) and (i) were substituted, as from 1 January 2003, by regulation [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 67(h): substituted, on 1 January 2003, by [regulation 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 67(i): substituted, on 1 January 2003, by [regulation 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1630,19 +1609,19 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 (1) This regulation applies to works, electrical installations, fittings, and electrical appliances that were—
 
-- (a) Installed, for sale, or in use in New Zealand; or
-- (b) In transit to New Zealand; or
-- (c) The subject of an irrevocable purchasing order by a person in New Zealand—
+- (a) installed, for sale, or in use in New Zealand; or
+- (b) in transit to New Zealand; or
+- (c) the subject of an irrevocable purchasing order by a person in New Zealand—
 
 on 1 April 1993.
 
 (2) Notwithstanding anything in this Part, works, electrical installations, fittings, and electrical appliances to which this regulation applies may continue to be installed, sold, or used, provided they—
 
-- (a) Are electrically safe; and
-- (b) Complied with the requirements of—
-  - (i) The Electrical Wiring Regulations 1976 (footnote: SR 1976/38) immediately before 1 April 1993; and
-  - (ii) The Electrical Supply Regulations 1984 (footnote: SR 1984/167) immediately before 1 April 1993; and
-- (c) Continue to comply, as a minimum, with the requirements outlined in paragraph [(b)](#DLM229486).
+- (a) are electrically safe; and
+- (b) complied with the requirements of—
+  - (i) the Electrical Wiring Regulations 1976 (SR 1976/38) immediately before 1 April 1993; and
+  - (ii) the Electrical Supply Regulations 1984 (SR 1984/167) immediately before 1 April 1993; and
+- (c) continue to comply, as a minimum, with the requirements outlined in paragraph (b).
 
 <a id="DLM229489"></a>
 
@@ -1650,7 +1629,7 @@ on 1 April 1993.
 
 (1) Works, electrical installations, fittings, electrical appliances, and associated equipment must be designed, constructed, maintained, installed, and used so that they are electrically safe.
 
-(2) Subject to subclauses [(3)](#DLM229489) and [(4)](#DLM229489), for the purposes of these regulations, **electrically safe** means that there is no significant risk of injury or death to any person, or of damage to any property, as a result of the use of the works, electrical installations fittings, electrical appliances, or associated equipment, or the passage of electricity through those works, electrical installations, fittings, electrical appliances, or associated equipment, as the case may be.
+(2) Subject to subclauses (3) and (4), for the purposes of these regulations, **electrically safe** means that there is no significant risk of injury or death to any person, or of damage to any property, as a result of the use of the works, electrical installations fittings, electrical appliances, or associated equipment, or the passage of electricity through those works, electrical installations, fittings, electrical appliances, or associated equipment, as the case may be.
 
 (3) For the purposes of this regulation, fittings and electrical appliances that are designed and used for medical treatment are not electrically unsafe merely because that medical treatment may cause injury to the patient.
 
@@ -1658,8 +1637,7 @@ on 1 April 1993.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was substituted, as from 18 November 1999, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
-- Subclause (1) was substituted, as from 1 January 2003, by regulation [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 69(1): substituted, on 1 January 2003, by [regulation 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1667,17 +1645,17 @@ on 1 April 1993.
 
 #### 69A Electrical installations
 
-(1) Except as provided in regulation [72(3)](#DLM229707), electrical installations must comply with clauses 1.6 to 1.10, 2.2, and 3.5.2 of AS/NZS 3000.
+(1) Except as provided in [regulation 72(3)](#DLM229707), electrical installations must comply with clauses 1.6 to 1.10, 2.2, and 3.5.2 of AS/NZS 3000.
 
-(2) An electrical installation complies with subclause [(1)](#DLM229493) and regulation [53(3)](#DLM229459) if it complies with sections 2 to 5 and 7 of AS/NZS 3000.
+(2) An electrical installation complies with subclause (1) and [regulation 53(3)](#DLM229459) if it complies with sections 2 to 5 and 7 of AS/NZS 3000.
 
 (3) Low voltage domestic and residential type areas of electrical installations must comply with clauses 2.5.3.1 and 2.5.3.2 of AS/NZS 3000, except in the circumstances described in clause 2.5.3.4 of that standard.
 
-(4) However, subclause [(3)](#DLM229493) does not apply to socket-outlets in electrical installations covered by AS/NZS 3003 that are installed in accordance with the requirements of that standard.
+(4) However, subclause (3) does not apply to socket-outlets in electrical installations covered by AS/NZS 3003 that are installed in accordance with the requirements of that standard.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 69A to 69C were inserted, as from 1 January 2003, by regulation [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 69A: inserted, on 1 January 2003, by [regulation 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1685,7 +1663,7 @@ on 1 April 1993.
 
 #### 69B Compliance with regulation 69(1)
 
-(1) Works, electrical installations, fittings, electrical appliances, and associated equipment comply with regulation [69(1)](#DLM229489) if they comply with—
+(1) Works, electrical installations, fittings, electrical appliances, and associated equipment comply with [regulation 69(1)](#DLM229489) if they comply with—
 
 - (a) AS/NZS 2500, AS/NZS 3003, AS/NZS 3551, and NZS 3003.1, in the case of electrical installations, fittings, and electrical appliances located in patient treatment areas of hospitals or medical or dental practices:
 - (b) AS/NZS 2381.1, in the case of works, electrical installations, fittings, electrical appliances, and associated equipment located in hazardous areas:
@@ -1700,8 +1678,8 @@ on 1 April 1993.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 69A to 69C were inserted, as from 1 January 2003, by regulation [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Paragraph (a) was amended, as from 8 January 2004, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355) by substituting the words “AS/NZS 3551, and NZS 3003.1” for the words “and AS/NZS 3551”.
+- Regulation 69B: inserted, on 1 January 2003, by [regulation 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 69(1)(a): amended, on 8 January 2004, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
 - Regulation 69B(2): added, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
 
 </details>
@@ -1710,7 +1688,7 @@ on 1 April 1993.
 
 #### 69C Compliance with design, construction, and installation requirements of regulation 69(1)
 
-Works, electrical installations, fittings, electrical appliances, and associated equipment comply with the design, construction, and installation requirements of regulation [69(1)](#DLM229489) if they comply with—
+Works, electrical installations, fittings, electrical appliances, and associated equipment comply with the design, construction, and installation requirements of [regulation 69(1)](#DLM229489) if they comply with—
 
 - (a) AS/NZS 3001, in the case of electrical installations of caravan parks at low voltage:
 - (b) AS/NZS 3004, in the case of electrical installations of marinas at low voltage:
@@ -1722,8 +1700,8 @@ Works, electrical installations, fittings, electrical appliances, and associated
 
 <details><summary>Amendment history</summary>
 
-- Regulations 69A to 69C were inserted, as from 1 January 2003, by regulation [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Paragraph (ba) was inserted, as from 8 January 2004, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355).
+- Regulation 69C: inserted, on 1 January 2003, by [regulation 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 69C(ba): inserted, on 8 January 2004, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
 
 </details>
 
@@ -1735,8 +1713,8 @@ Works, electrical installations, fittings, electrical appliances, and associated
 
 (1) Cables must be—
 
-- (a) Located, or provided with mechanical protection of suitable strength; and
-- (b) Protected against excess currents—
+- (a) located, or provided with mechanical protection of suitable strength; and
+- (b) protected against excess currents—
 
 so that they may operate safely in the particular situation in which they are being, or are to be, used.
 
@@ -1756,8 +1734,13 @@ so that they may operate safely in the particular situation in which they are be
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was substituted, as from 1 January 2003, by regulation [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subclauses (3) to (8) were revoked, as from 1 January 2003, by regulation [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 70(2): substituted, on 1 January 2003, by [regulation 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 70(3): revoked, on 1 January 2003, by [regulation 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 70(4): revoked, on 1 January 2003, by [regulation 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 70(5): revoked, on 1 January 2003, by [regulation 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 70(6): revoked, on 1 January 2003, by [regulation 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 70(7): revoked, on 1 January 2003, by [regulation 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 70(8): revoked, on 1 January 2003, by [regulation 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1767,7 +1750,7 @@ so that they may operate safely in the particular situation in which they are be
 
 <details><summary>Amendment history</summary>
 
-- Regulation 71 was revoked, as from 1 January 2003, by regulation [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 71: revoked, on 1 January 2003, by [regulation 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1781,14 +1764,14 @@ so that they may operate safely in the particular situation in which they are be
 
 (2) Switches, fuse links, or circuit breakers must not be inserted into an earthed conductor or into any earthing connection.
 
-(3) However, subclause [(2)](#DLM229707) does not apply to the extent that,—
+(3) However, subclause (2) does not apply to the extent that,—
 
 - (a) in the case of a traction system or the middle conductor of a 3-wire direct current system, a circuit breaker may be inserted into the earthed conductor; and
 - (b) in the case of an impedance earthed system, the neutral/earth connection may be switched, but only if the associated transformer starpoint is connected to earth at all times, either directly or though the neutral earthing impedance.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 72 was substituted, as from 1 January 2003, by regulation [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 72: substituted, on 1 January 2003, by [regulation 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1798,7 +1781,7 @@ so that they may operate safely in the particular situation in which they are be
 
 <details><summary>Amendment history</summary>
 
-- Regulation 73 was revoked, as from 1 January 2003, by regulation [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 73: revoked, on 1 January 2003, by [regulation 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1830,7 +1813,7 @@ so that they may operate safely in the particular situation in which they are be
 
 <details><summary>Amendment history</summary>
 
-- Regulation 74 was substituted, as from 1 January 2003, by regulation [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 74: substituted, on 1 January 2003, by [regulation 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1840,7 +1823,7 @@ so that they may operate safely in the particular situation in which they are be
 
 <details><summary>Amendment history</summary>
 
-- Regulation 75 was revoked, as from 1 January 2003, by regulation [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 75: revoked, on 1 January 2003, by [regulation 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1854,18 +1837,18 @@ so that they may operate safely in the particular situation in which they are be
 
 (1) Low voltage fittings and electrical appliances must comply with AS/NZS 3820.
 
-(2) A low voltage fitting or electrical appliance complies with subclause [(1)](#DLM229716) if it has been tested and verified to a standard listed in AS/NZS 4417 by a testing laboratory listed in AS/NZS 4417.
+(2) A low voltage fitting or electrical appliance complies with subclause (1) if it has been tested and verified to a standard listed in AS/NZS 4417 by a testing laboratory listed in AS/NZS 4417.
 
-(3) A fitting or electrical appliance (other than a medical/electrical fitting or appliance) that is in-service complies with regulation [69(1)](#DLM229489) if it has been tested, inspected, and tagged in accordance with AS/NZS 3760.
+(3) A fitting or electrical appliance (other than a medical/electrical fitting or appliance) that is in-service complies with [regulation 69(1)](#DLM229489) if it has been tested, inspected, and tagged in accordance with AS/NZS 3760.
 
-(4) An electrical appliance (other than a medical/electrical appliance) being hired out or leased out complies with regulation [69(1)](#DLM229489) if it has been tested in accordance with AS/NZS 3760 before the hire or lease and has passed the tests required by that standard.
+(4) An electrical appliance (other than a medical/electrical appliance) being hired out or leased out complies with [regulation 69(1)](#DLM229489) if it has been tested in accordance with AS/NZS 3760 before the hire or lease and has passed the tests required by that standard.
 
-(5) A used electrical appliance (other than a medical/electrical appliance) that is sold complies with regulation [69(1)](#DLM229489) if, before sale,—
+(5) A used electrical appliance (other than a medical/electrical appliance) that is sold complies with [regulation 69(1)](#DLM229489) if, before sale,—
 
 - (a) it has been tested in accordance with, and meets the requirements of, AS/NZS 3760, and has been tagged accordingly; or
 - (b) it has been disabled and marked in accordance with AS/NZS 4701.
 
-(6) However, subclause [(5)](#DLM229716) does not apply to a spa-pool heater that does not comply with ECP 52.
+(6) However, subclause (5) does not apply to a spa-pool heater that does not comply with ECP 52.
 
 (7) A humidifier electrical appliance for heating liquids that operates on the electrode boiler principle—
 
@@ -1878,8 +1861,7 @@ so that they may operate safely in the particular situation in which they are be
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was substituted, as from 18 November 1999, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
-- Regulation 76 was substituted, as from 1 January 2003, by regulation [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 76: substituted, on 1 January 2003, by [regulation 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 - Regulation 76(8): added, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
 
 </details>
@@ -1888,13 +1870,13 @@ so that they may operate safely in the particular situation in which they are be
 
 #### 76A Non-complying fittings and electrical appliances
 
-(1) A fitting or electrical appliance does not comply with regulation [69(1)](#DLM229489) if,—
+(1) A fitting or electrical appliance does not comply with [regulation 69(1)](#DLM229489) if,—
 
 - (a) in normal use, or in the event of abnormal operation, it functions unsafely so as to cause danger to persons, property, or animals; or
 - (b) it has inadequate protection against direct contact or indirect contact; or
 - (c) its unearthed conductive parts are separated from live parts only by basic insulation.
 
-(2) An electrical appliance does not comply with regulation [69(1)](#DLM229489) if—
+(2) An electrical appliance does not comply with [regulation 69(1)](#DLM229489) if—
 
 - (a) the voltage at which the appliance operates is not adequately marked on the appliance; or
 - (b) it is used for a use other than its normal use, and is not provided, or used in conjunction, with suitable safeguards; or
@@ -1902,7 +1884,7 @@ so that they may operate safely in the particular situation in which they are be
 
 <details><summary>Amendment history</summary>
 
-- Regulation 76A was inserted, as from 1 January 2003, by regulation [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 76A: inserted, on 1 January 2003, by [regulation 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1923,9 +1905,9 @@ so that they may operate safely in the particular situation in which they are be
 - (b) the appliance is supplied with electricity from a safety extra-low voltage source:
 - (c) the appliance is double-insulated and is supplied with electricity through a residual current device.
 
-(4) Unless subclause [(3)](#DLM229721) applies, a handheld appliance that is used indoors in a situation that is normally damp, or is used outdoors, or is used in a building or structure under construction, must be used in conjunction with one of the following safeguards:
+(4) Unless subclause (3) applies, a handheld appliance that is used indoors in a situation that is normally damp, or is used outdoors, or is used in a building or structure under construction, must be used in conjunction with one of the following safeguards:
 
-- (a) any of the safeguards referred to in subclause [(3)](#DLM229721):
+- (a) any of the safeguards referred to in subclause (3):
 - (b) the appliance is supplied with electricity from a monitored earth circuit where the supply to the appliance is automatically disconnected if the earth to the appliance is broken or disconnected:
 - (c) the appliance is supplied with electricity from a source connected to earth so that the voltage to earth will not be greater than 55 volts a.c.:
 - (d) the appliance is supplied with electricity through a residual current device:
@@ -1934,7 +1916,7 @@ so that they may operate safely in the particular situation in which they are be
 
 <details><summary>Amendment history</summary>
 
-- Regulation 77 was substituted, as from 1 January 2003, by regulation [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 77: substituted, on 1 January 2003, by [regulation 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1959,8 +1941,7 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3) was substituted, as from 18 November 1999, by regulation [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
-- Regulations 78 to 83 were revoked, as from 1 January 2003, by regulation [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Second regulation 78: revoked, on 1 January 2003, by [regulation 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1970,7 +1951,7 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 <details><summary>Amendment history</summary>
 
-- The heading “Electric motors” was revoked, as from 1 January 2003, by regulation [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Heading: revoked, on 1 January 2003, by [regulation 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1980,7 +1961,7 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 <details><summary>Amendment history</summary>
 
-- Regulations 78 to 83 were revoked, as from 1 January 2003, by regulation [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 79: revoked, on 1 January 2003, by [regulation 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -1990,7 +1971,7 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 <details><summary>Amendment history</summary>
 
-- The heading “Switchboards” was revoked, as from 1 January 2003, by regulation [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Heading: revoked, on 1 January 2003, by [regulation 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2000,7 +1981,7 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 <details><summary>Amendment history</summary>
 
-- Regulations 78 to 83 were revoked, as from 1 January 2003, by regulation [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 80: revoked, on 1 January 2003, by [regulation 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2012,7 +1993,7 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 <details><summary>Amendment history</summary>
 
-- Regulations 78 to 83 were revoked, as from 1 January 2003, by regulation [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 81: revoked, on 1 January 2003, by [regulation 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2024,7 +2005,7 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 <details><summary>Amendment history</summary>
 
-- Regulations 78 to 83 were revoked, as from 1 January 2003, by regulation [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 82: revoked, on 1 January 2003, by [regulation 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2036,7 +2017,7 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 <details><summary>Amendment history</summary>
 
-- Regulations 78 to 83 were revoked, as from 1 January 2003, by regulation [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 83: revoked, on 1 January 2003, by [regulation 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2059,7 +2040,7 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 <details><summary>Amendment history</summary>
 
-- Regulation 84 was substituted, as from 1 January 2003, by regulation [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 84: substituted, on 1 January 2003, by [regulation 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2069,7 +2050,7 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 <details><summary>Amendment history</summary>
 
-- Regulation 85 was revoked, as from 1 January 2003, by regulation [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 85: revoked, on 1 January 2003, by [regulation 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2081,24 +2062,24 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 (1) The main earthing system of a MEN electrical installation must consist of,—
 
-- (a) An earth electrode; and
-- (b) An earthing lead; and
-- (c) An earth continuity busbar for the connection of earth continuity conductors within the installation; and
-- (d) Where the installation is operating at standard low voltage, bonding of any available metallic water supply pipes to the earth continuity busbar; and
-- (e) A removable link between the earth continuity busbar and the supply neutral.
+- (a) an earth electrode; and
+- (b) an earthing lead; and
+- (c) an earth continuity busbar for the connection of earth continuity conductors within the installation; and
+- (d) where the installation is operating at standard low voltage, bonding of any available metallic water supply pipes to the earth continuity busbar; and
+- (e) a removable link between the earth continuity busbar and the supply neutral.
 
-(2) Subject to subclause [(3)](#DLM229746), any earth electrode of an earthing system of a MEN electrical installation must consist of—
+(2) Subject to subclause (3), any earth electrode of an earthing system of a MEN electrical installation must consist of—
 
-- (a) A rod, being—
-  - (i) A non-ferrous rod of not less than 12mm diameter, or
-  - (ii) A non-ferrous coated steel rod of not less than 12mm diameter; or
-  - (iii) A stainless steel coated steel rod of not less than 12mm diameter; or
-  - (iv) A galvanised steel rod of not less than 16mm diameter; or
-  - (v) A galvanised iron pipe of not less than 20mm diameter,—
+- (a) a rod, being—
+  - (i) a non-ferrous rod of not less than 12mm diameter, or
+  - (ii) a non-ferrous coated steel rod of not less than 12mm diameter; or
+  - (iii) a stainless steel coated steel rod of not less than 12mm diameter; or
+  - (iv) a galvanised steel rod of not less than 16mm diameter; or
+  - (v) a galvanised iron pipe of not less than 20mm diameter,—
 
   and in each case being driven to a vertical depth of at least 1.8m; or
 
-- (b) A buried electrode consisting of a length of not less than—
+- (b) a buried electrode consisting of a length of not less than—
   - (i) 7.5m of 7mm diameter copper rod, or
   - (ii) 7.5m of 25mm by 1.6mm section copper strip; or
   - (iii) 7.5m of 15mm internal diameter galvanised iron pipe; or
@@ -2108,7 +2089,7 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
   and in each case buried at a depth of not less than 500mm below ground level; or
 
-- (c) A connection made by a suitable means to the metallic reinforcing of concrete foundations.
+- (c) a connection made by a suitable means to the metallic reinforcing of concrete foundations.
 
 (3) Pipes conveying water, gas, or flammable liquids or materials must not be used as earth electrodes.
 
@@ -2116,8 +2097,8 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 (5) The connection of the earthing lead to the earth electrode must—
 
-- (a) Be by means of a suitable corrosion-resistant clamp that is readily accessible; and
-- (b) Have a permanent label securely fitted at the connection point with legible wording reading **EARTHING CONDUCTOR—DO NOT DISCONNECT**.
+- (a) be by means of a suitable corrosion-resistant clamp that is readily accessible; and
+- (b) have a permanent label securely fitted at the connection point with legible wording reading **EARTHING CONDUCTOR—DO NOT DISCONNECT**.
 
 (6) Fittings of earthing systems must have suitable protection against mechanical damage and corrosion.
 
@@ -2127,30 +2108,30 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 #### 87 Construction of works and electrical installations
 
-(1) Subject to subclause [(2)](#DLM229748), works and electrical installations are deemed not to be electrically safe for the purpose of regulation [69](#DLM229489) where—
+(1) Subject to subclause (2), works and electrical installations are deemed not to be electrically safe for the purpose of [regulation 69](#DLM229489) where—
 
-- (a) The characteristics of any fittings are impaired in construction; or
+- (a) the characteristics of any fittings are impaired in construction; or
 - (b) conductors are not adequately identified; or
-- (c) Connections between conductors, and between conductors and other fittings, are not safe and reliable; or
-- (d) Fittings are installed in such a way that any designed cooling conditions are impaired; or
-- (e) Fittings which cause or are subject to high temperatures or electric arcs are placed in such a position or are unguarded so as to create a risk of ignition of flammable materials or of injury to persons or damage to property; or
-- (f) Cables, including underground cables, are not adequately protected against the risk of damage by nature of their covering or their method of installation; or
-- (g) Cables are bent beyond their design criteria; or
-- (h) There is insufficient space, access, or lighting to operate, maintain, repair, test, or inspect all fittings of the works or electrical installation, other than cables, in a safe manner.
+- (c) connections between conductors, and between conductors and other fittings, are not safe and reliable; or
+- (d) fittings are installed in such a way that any designed cooling conditions are impaired; or
+- (e) fittings which cause or are subject to high temperatures or electric arcs are placed in such a position or are unguarded so as to create a risk of ignition of flammable materials or of injury to persons or damage to property; or
+- (f) cables, including underground cables, are not adequately protected against the risk of damage by nature of their covering or their method of installation; or
+- (g) cables are bent beyond their design criteria; or
+- (h) there is insufficient space, access, or lighting to operate, maintain, repair, test, or inspect all fittings of the works or electrical installation, other than cables, in a safe manner.
 
 (2) Works must be constructed so as to minimise the risk of—
 
 - (a) electric shock; and
 - (b) fire and burns.
 
-(3) Subclause [(2)(a)](#DLM229748) is satisfied,—
+(3) Subclause (2)(a) is satisfied,—
 
 - (a) for power system earthing, if ECP 35 is complied with:
 - (b) for works, if the supply of electricity within the works is limited so that shock currents and their duration cannot exceed the IEC shock currents standard.
 
 (4) Works and electrical installations must be constructed and installed to take into account any special dangers that they create to persons and property.
 
-(5) Subclause [(4)](#DLM229748) is satisfied—
+(5) Subclause (4) is satisfied—
 
 - (a) for single-wire earth return systems, if ECP 41 is complied with:
 - (b) for retrofitting heaters into spa-pool installations, if ECP 52 is complied with:
@@ -2160,10 +2141,12 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b) was substituted, as from 1 January 2003, by regulation [43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subclause (2) was substituted, as from 18 November 1999, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
-- Subclauses (2) to (5) were substituted, as from 1 January 2003, by regulation [43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subclause (6) was revoked, as from 1 January 2003, by regulation [43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 87(1)(b): substituted, on 1 January 2003, by [regulation 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 87(2): substituted, on 1 January 2003, by [regulation 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 87(3): substituted, on 1 January 2003, by [regulation 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 87(4): substituted, on 1 January 2003, by [regulation 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 87(5): substituted, on 1 January 2003, by [regulation 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 87(6): revoked, on 1 January 2003, by [regulation 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2173,7 +2156,7 @@ Fittings or electrical appliances that are imported into New Zealand in purporte
 
 <details><summary>Amendment history</summary>
 
-- Regulation 88 was revoked, as from 1 January 2003, by regulation [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 88: revoked, on 1 January 2003, by [regulation 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2189,7 +2172,7 @@ All electricity generating facilities of works or electrical installations, and 
 
 #### 90 Damp situations
 
-Works, electrical installations, and electrical appliances, when located in damp situations, are deemed not to be electrically safe for the purpose of regulation [69](#DLM229489) where—
+Works, electrical installations, and electrical appliances, when located in damp situations, are deemed not to be electrically safe for the purpose of [regulation 69](#DLM229489) where—
 
 - (a) they do not offer protection from the ingress of moisture which could result in a hazard of electric shock; or
 - (b) in the case of electrical appliances, they are proposed to be supplied with electricity from socket outlets in areas that are to be immersed in or splashed with water, and those outlets do not have personal electrical protection, such as an RCD, or such as being supplied by an individual isolating transformer, or being supplied at extra-low voltage from an individual transformer; or
@@ -2197,8 +2180,7 @@ Works, electrical installations, and electrical appliances, when located in damp
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was revoked, as from 1 January 2003, by regulation [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Regulation 90 was substituted, as from 8 January 2004, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355).
+- Regulation 90: substituted, on 8 January 2004, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) of the Electricity Amendment Regulations 2003 (SR 2003/355).
 
 </details>
 
@@ -2206,15 +2188,15 @@ Works, electrical installations, and electrical appliances, when located in damp
 
 #### 91 Extra-low voltage installations
 
-Extra-low voltage electrical installations are deemed not to be electrically safe for the purpose of regulation [69](#DLM229489) where—
+Extra-low voltage electrical installations are deemed not to be electrically safe for the purpose of [regulation 69](#DLM229489) where—
 
 - (a) *\[Revoked\]*
-- (b) The fault current density of conductors (other than circuits operating at telecommunications network voltage) 0.5 mm2 or smaller is greater than 1 amp/mm2; or
-- (c) The supply to the installation is derived from the tapping of a stator of an electric motor, or from an auto-transformer.
+- (b) the fault current density of conductors (other than circuits operating at telecommunications network voltage) 0.5 mm2 or smaller is greater than 1 amp/mm2; or
+- (c) the supply to the installation is derived from the tapping of a stator of an electric motor, or from an auto-transformer.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was revoked, as from 1 January 2003, by regulation [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 91(a): revoked, on 1 January 2003, by [regulation 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2240,7 +2222,7 @@ Any low voltage overhead conductor (other than a neutral) that is attached to a 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 93 was substituted, as from 1 January 2003, by regulation [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 93: substituted, on 1 January 2003, by [regulation 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2256,7 +2238,7 @@ A person must not interfere with, or move or attempt to move, any works, whether
 
 <details><summary>Amendment history</summary>
 
-- Regulation 93A was inserted, as from 1 January 2003, by regulation [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 93A: inserted, on 1 January 2003, by [regulation 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2266,11 +2248,11 @@ A person must not interfere with, or move or attempt to move, any works, whether
 
 (1) A person having control of any works, electrical installation, electrical appliance, or associated equipment must take all practicable steps to minimise the risk of direct or indirect contact with the works, electrical installation, electrical appliance, or associated equipment.
 
-(2) Compliance with any of the following criteria is deemed to be compliance with subclause [(1)](#DLM229766):
+(2) Compliance with any of the following criteria is deemed to be compliance with subclause (1):
 
-- (a) Prevention of the passing of an electrical current through the body of a person or limiting that current so that shock currents and their duration cannot exceed the IEC shock currents standard:
-- (b) Automatic disconnection of the power supply to the works, electrical installation, electrical appliance, or associated equipment, as the case may be, on the occurrence of a fault:
-- (c) Use of screens, barriers, or fittings which prevent direct or indirect accidental contact with the live fittings or exposed conductive parts.
+- (a) prevention of the passing of an electrical current through the body of a person or limiting that current so that shock currents and their duration cannot exceed the IEC shock currents standard:
+- (b) automatic disconnection of the power supply to the works, electrical installation, electrical appliance, or associated equipment, as the case may be, on the occurrence of a fault:
+- (c) use of screens, barriers, or fittings which prevent direct or indirect accidental contact with the live fittings or exposed conductive parts.
 
 (3) *\[Revoked\]*
 
@@ -2278,7 +2260,8 @@ A person must not interfere with, or move or attempt to move, any works, whether
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (3) and (4) were revoked, as from 1 January 2003, by regulation [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 94(3): revoked, on 1 January 2003, by [regulation 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 94(4): revoked, on 1 January 2003, by [regulation 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2288,7 +2271,7 @@ A person must not interfere with, or move or attempt to move, any works, whether
 
 <details><summary>Amendment history</summary>
 
-- Regulation 95 was revoked, as from 18 November 1999, by regulation [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
+- Regulation 95: revoked, on 18 November 1999, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
 
 </details>
 
@@ -2300,7 +2283,7 @@ A person must not interfere with, or move or attempt to move, any works, whether
 
 <details><summary>Amendment history</summary>
 
-- Regulation 96 was revoked, as from 18 November 1999, by regulation [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
+- Regulation 96: revoked, on 18 November 1999, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
 
 </details>
 
@@ -2312,27 +2295,27 @@ A person must not interfere with, or move or attempt to move, any works, whether
 
 (1) Connectable installations must be manufactured and installed so that they operate safely if used for their intended purpose.
 
-(2) Connectable installations are deemed to comply with subclause [(1)](#DLM229772) where,—
+(2) Connectable installations are deemed to comply with subclause (1) where,—
 
-- (a) In respect of those in vehicles or relocatable buildings, they comply with the requirements of AS/NZS 3001; or
-- (b) In respect of those in pleasure vessels, they comply with the requirements of AS/NZS 3004.
+- (a) in respect of those in vehicles or relocatable buildings, they comply with the requirements of AS/NZS 3001; or
+- (b) in respect of those in pleasure vessels, they comply with the requirements of AS/NZS 3004.
 
-(3) Subject to subclause [(5)](#DLM229772), any person may obtain, in respect of any connectable installation,—
+(3) Subject to subclause (5), any person may obtain, in respect of any connectable installation,—
 
 - (a) a warrant of electrical fitness in accordance with section 7 of NZS 3019; or
-- (b) A certificate of compliance.
+- (b) a certificate of compliance.
 
 (4) Every person who hires out or leases out any vehicle, relocatable building, or pleasure vessel that contains a connectable installation must ensure that, before that person hires out or leases out that vehicle, relocatable building, or pleasure vessel to any other person, that connectable installation has—
 
 - (a) a warrant of electrical fitness in accordance with section 7 of NZS 3019; or
-- (b) A certificate of compliance that was issued not more than 4 years before the date of the hiring out or leasing out, as the case may be.
+- (b) a certificate of compliance that was issued not more than 4 years before the date of the hiring out or leasing out, as the case may be.
 
-(4A) For the purposes of subclauses [(3)](#DLM229772) and [(4)](#DLM229772), warrants of electrical fitness are valid for a period of 4 years from the date of issue.
+(4A) For the purposes of subclauses (3) and (4), warrants of electrical fitness are valid for a period of 4 years from the date of issue.
 
 (5) Warrants of electrical fitness may be issued by the following persons:
 
-- (a) A registered electrical inspector:
-- (b) A person authorised for the purpose by the Secretary, being a person who has satisfied the Secretary that he or she is competent to carry out the testing required for the purpose of issuing a warrant of electrical fitness.
+- (a) a registered electrical inspector:
+- (b) a person authorised for the purpose by the Secretary, being a person who has satisfied the Secretary that he or she is competent to carry out the testing required for the purpose of issuing a warrant of electrical fitness.
 
 (6) Warrants of electrical fitness must be on the form approved by the Secretary for the purpose.
 
@@ -2344,16 +2327,16 @@ A person must not interfere with, or move or attempt to move, any works, whether
 
 (7) Forms of warrants of electrical fitness are available from the Secretary upon payment of the prescribed fee.
 
-(8) Standard low voltage is the prescribed voltage for the purposes of the definition of **connectable installation** in section [2(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM281866) of the Act.
+(8) Standard low voltage is the prescribed voltage for the purposes of the definition of **connectable installation** in [section 2(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM281866) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(a) was amended, as from 1 January 2003, by regulation [49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the expression “AS/NZS 3001” for the expression “section 3 of ECP 1”.
-- Subclause (2)(b) was amended, as from 1 January 2003, by regulation [49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the expression “AS/NZS 3004” for the expression “sections 4 and 5 of ECP 29”.
-- Subclause (3)(a) was substituted, as from 1 January 2003, by regulation [49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subclause (4)(a) was substituted, as from 1 January 2003, by regulation [49(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subclause (4A) was inserted, as from 1 January 2003, by regulation [49(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subclause (6A) was inserted, as from 1 January 2003, by regulation [49(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 97(2)(a): amended, on 1 January 2003, by [regulation 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 97(2)(b): amended, on 1 January 2003, by [regulation 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 97(3)(a): substituted, on 1 January 2003, by [regulation 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 97(4)(a): substituted, on 1 January 2003, by [regulation 49(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 97(4A): inserted, on 1 January 2003, by [regulation 49(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 97(6A): inserted, on 1 January 2003, by [regulation 49(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2363,10 +2346,10 @@ A person must not interfere with, or move or attempt to move, any works, whether
 
 (1) Fittings supplying electricity to connectable installations must be installed and maintained so that they operate safely if used for their intended purpose.
 
-(2) Fittings to which subclause [(1)](#DLM229779) applies are deemed to comply with that subclause where,—
+(2) Fittings to which subclause (1) applies are deemed to comply with that subclause where,—
 
-- (a) In respect of those in caravan park areas, they comply with the requirements of AS/NZS 3001; or
-- (b) In respect of those in boat marinas, they comply with the requirements of AS/NZS 3004.
+- (a) in respect of those in caravan park areas, they comply with the requirements of AS/NZS 3001; or
+- (b) in respect of those in boat marinas, they comply with the requirements of AS/NZS 3004.
 
 (3) Socket-outlets for the supply of electricity at standard low voltage to a connectable installation must,—
 
@@ -2382,10 +2365,10 @@ A person must not interfere with, or move or attempt to move, any works, whether
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(a) was amended, as from 1 January 2003, by regulation [50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the expression “AS/NZS 3001” for the expression “section 2 of ECP 1”.
-- Subclause (2)(b) was amended, as from 1 January 2003, by regulation [50(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the expression “AS/NZS 3004” for the expression “sections 2 and 3 of ECP 29”.
-- Subclause (3) was substituted, as from 1 January 2003, by regulation [50(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Subclause (5) was substituted, as from 1 January 2003, by regulation [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 98(2)(a): amended, on 1 January 2003, by [regulation 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 98(2)(b): amended, on 1 January 2003, by [regulation 50(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 98(3): substituted, on 1 January 2003, by [regulation 50(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 98(5): substituted, on 1 January 2003, by [regulation 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -2393,11 +2376,11 @@ A person must not interfere with, or move or attempt to move, any works, whether
 
 #### 99 Arbitrators
 
-(1) The Secretary may from time to time, on request, appoint arbitrators for the purposes of providing opinions on disputes over whether or not the technical requirements of Part [4](#DLM229454) or Part [5](#DLM229484) have been complied with.
+(1) The Secretary may from time to time, on request, appoint arbitrators for the purposes of providing opinions on disputes over whether or not the technical requirements of [Part 4](#DLM229454) or [Part 5](#DLM229484) have been complied with.
 
 (2) The term of appointment of any arbitrator is 2 years, unless otherwise agreed between the appointee and the Secretary.
 
-(3) The procedure to be used by the arbitrator in carrying out the functions referred to in subclause [(1)](#DLM229784) may be determined by the arbitrator.
+(3) The procedure to be used by the arbitrator in carrying out the functions referred to in subclause (1) may be determined by the arbitrator.
 
 (4) Arbitrators may be paid remuneration by way of fees or allowances, and travelling allowances and expenses, in accordance with the [Fees and Travelling Allowances Act 1951](../../../act/public/1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act apply accordingly as if an arbitrator were a member of a statutory Board.
 
@@ -2411,39 +2394,41 @@ A person must not interfere with, or move or attempt to move, any works, whether
 
 Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who,—
 
-- (a) Manufactures, designs, constructs, installs, sells, hires out, or leases out any works, electrical installation, fittings, electrical appliance, or associated equipment that is not electrically safe; or
+- (a) manufactures, designs, constructs, installs, sells, hires out, or leases out any works, electrical installation, fittings, electrical appliance, or associated equipment that is not electrically safe; or
 - (ab) installs, sells, hires out, or leases out any fitting or electrical appliance that is imported into New Zealand in purported compliance with the Conformity Cooperation Agreement that does not comply with [regulation 69(1)](#DLM229489) as provided in [regulation 69B(2)](#DLM229495); or
-- (b) Uses any works, electrical installation, fittings, electrical appliance, or associated equipment that is not electrically safe, knowing that the works, electrical installation, fittings, electrical appliance, or associated equipment, as the case may be, is not electrically safe; or
+- (b) uses any works, electrical installation, fittings, electrical appliance, or associated equipment that is not electrically safe, knowing that the works, electrical installation, fittings, electrical appliance, or associated equipment, as the case may be, is not electrically safe; or
 - (c) installs or uses any—
-  - (i) cable contrary to the requirements of regulation [70(1)](#DLM229702); or
-  - (ii) conductor contrary to the requirements of regulation [70(2)](#DLM229702); or
-  - (iii) switch or protective fitting contrary to the requirements of regulation [72](#DLM229707); or
-  - (iv) socket-outlet contrary to the requirements of regulation [74](#DLM229711); or
-  - (v) handheld appliance contrary to the requirements of regulation [77](#DLM229721); or
-  - (vi) low voltage overhead conductor that operates at standard low voltage contrary to the requirements of regulation [92](#DLM229761); or
+  - (i) cable contrary to the requirements of [regulation 70(1)](#DLM229702); or
+  - (ii) conductor contrary to the requirements of [regulation 70(2)](#DLM229702); or
+  - (iii) switch or protective fitting contrary to the requirements of [regulation 72](#DLM229707); or
+  - (iv) socket-outlet contrary to the requirements of [regulation 74](#DLM229711); or
+  - (v) handheld appliance contrary to the requirements of [regulation 77](#DLM229721); or
+  - (vi) low voltage overhead conductor that operates at standard low voltage contrary to the requirements of [regulation 92](#DLM229761); or
 - (d) fails to—
-  - (i) comply with regulation [69A(1)](#DLM229493) or [(3)](#DLM229493): or
-  - (ii) comply with the earthing requirements of regulation [84](#DLM229741); or
-  - (iii) comply with the requirements of regulation [87(2)](#DLM229748) or [(4)](#DLM229748); or
-  - (iv) secure any electricity generating facility, works, electrical installation, or substation against access by unauthorised persons in accordance with regulation [89](#DLM229755); or
-  - (v) comply with the requirements of regulation [93](#DLM229762); or
-  - (vi) comply with the requirements of regulation [93A](#DLM229764); or
-  - (vii) comply with the requirements of regulation [98](#DLM229779).
-- (e) Being a person having control of any works, electrical installation, electrical appliance, or associated equipment, fails to take all practicable steps to minimise the risk of direct or indirect contact with the works, electrical installation, electrical appliance, or associated equipment; or
-- (f) Manufactures or installs any connectable installation contrary to the requirements of regulation [97(1)](#DLM229772); or
-- (g) Being a person who hires out or leases out any vehicle, relocatable building, or pleasure vessel that contains a connectable installation, fails to comply with the requirements of regulation [97(4)](#DLM229772); or
-- (h) Not being a person authorised by or pursuant to regulation [97(5)](#DLM229772) to issue warrants of electrical fitness, issues a warrant of electrical fitness under regulation [97](#DLM229772); or
-- (i) Sells, or offers to sell, any fitting or electrical appliance that has a regulatory compliance mark but does not comply with AS/NZS 4417, or
+  - (i) comply with [regulation 69A(1)](#DLM229493) or (3): or
+  - (ii) comply with the earthing requirements of [regulation 84](#DLM229741); or
+  - (iii) comply with the requirements of [regulation 87(2)](#DLM229748) or (4); or
+  - (iv) secure any electricity generating facility, works, electrical installation, or substation against access by unauthorised persons in accordance with [regulation 89](#DLM229755); or
+  - (v) comply with the requirements of [regulation 93](#DLM229762); or
+  - (vi) comply with the requirements of [regulation 93A](#DLM229764); or
+  - (vii) comply with the requirements of [regulation 98](#DLM229779).
+- (e) being a person having control of any works, electrical installation, electrical appliance, or associated equipment, fails to take all practicable steps to minimise the risk of direct or indirect contact with the works, electrical installation, electrical appliance, or associated equipment; or
+- (f) manufactures or installs any connectable installation contrary to the requirements of [regulation 97(1)](#DLM229772); or
+- (g) being a person who hires out or leases out any vehicle, relocatable building, or pleasure vessel that contains a connectable installation, fails to comply with the requirements of [regulation 97(4)](#DLM229772); or
+- (h) not being a person authorised by or pursuant to [regulation 97(5)](#DLM229772) to issue warrants of electrical fitness, issues a warrant of electrical fitness under regulation 97; or
+- (i) sells, or offers to sell, any fitting or electrical appliance that has a regulatory compliance mark but does not comply with AS/NZS 4417, or
 - (j) sells, or offers to sell, any fitting or electrical appliance that is imported into New Zealand in purported compliance with the Conformity Cooperation Agreement that does not comply with [regulation 78](#DLM229723).
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended, as from 18 November 1999, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369) by inserting, after the word “installs,”, the word “sells,”.
+- Regulation 100(a): amended, on 18 November 1999, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
 - Regulation 100(ab): inserted, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
-- Paragraphs (c) and (d) were substituted, as from 1 January 2003, by regulation [51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
-- Paragraph (h) was amended, as from 18 November 1999, by regulation [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369) by adding the expression “; or”. Paragraph (i) was inserted by regulation [12(2)](#DLM229257) of those Regulations.
+- Regulation 100(c): substituted, on 1 January 2003, by [regulation 51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 100(d): substituted, on 1 January 2003, by [regulation 51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 100(h): amended, on 18 November 1999, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
+- Regulation 100(i): added, on 18 November 1999, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
 - Regulation 100(i): amended, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
-- Paragraph (i) was amended, as from 1 January 2003, by regulation [51(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the expression “AS/NZS 4417” for the expression “AS/NZS 4417:1998”.
+- Regulation 100(i): amended, on 1 January 2003, by [regulation 51(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 - Regulation 100(j): added, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
 
 </details>
@@ -2458,39 +2443,40 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 101 Declared articles
 
-(1) Subject to subclause [(9)](#DLM229793), the Secretary may from time to time give public notice that stated types or categories of fittings or electrical appliances (in these regulations referred to as **declared articles**) require the Secretary's approval before being offered for sale in New Zealand, and any such notice may be in the same manner amended or revoked at any time.
+(1) Subject to subclause (9), the Secretary may from time to time give public notice that stated types or categories of fittings or electrical appliances (in these regulations referred to as **declared articles**) require the Secretary's approval before being offered for sale in New Zealand, and any such notice may be in the same manner amended or revoked at any time.
 
 (2) *\[Revoked\]*
 
 (3) An application for the approval by the Secretary of any declared article must be made on the form approved by the Secretary for the purpose, and must be accompanied by the prescribed fee.
 
-(4) An application made under subclause [(3)](#DLM229793) may be referred by the Secretary to an experienced person for advice on compliance of the declared article with electrical safety requirements.
+(4) An application made under subclause (3) may be referred by the Secretary to an experienced person for advice on compliance of the declared article with electrical safety requirements.
 
 (5) The Secretary must notify the applicant in writing of the Secretary's decision.
 
 (6) The Secretary may,—
 
-- (a) On giving an approval under subclause [(5)](#DLM229793), impose any condition or conditions to which the approval is subject:
-- (b) At any time, by notice in the *Gazette*, impose any condition or conditions to which any deemed approval under subclause [(9)](#DLM229793) is subject.
+- (a) on giving an approval under subclause (5), impose any condition or conditions to which the approval is subject:
+- (b) at any time, by notice in the *Gazette*, impose any condition or conditions to which any deemed approval under subclause (9) is subject.
 
 (7) The Secretary may, on giving 7 days' notice in writing to the applicant,—
 
-- (a) Vary or revoke any condition imposed under subclause [(6)](#DLM229793); or
-- (b) Specify any additional condition to which the approval is subject.
+- (a) vary or revoke any condition imposed under subclause (6); or
+- (b) specify any additional condition to which the approval is subject.
 
-(8) Any approval (including any deemed approval under subclause [(9)](#DLM229793)) given by the Secretary under this regulation may be varied or withdrawn at any time on the giving of 7 days notice in writing to the applicant.
+(8) Any approval (including any deemed approval under subclause (9)) given by the Secretary under this regulation may be varied or withdrawn at any time on the giving of 7 days notice in writing to the applicant.
 
-(9) A declared article is deemed to have the Secretary's approval under subclause [(1)](#DLM229793) if the declared article—
+(9) A declared article is deemed to have the Secretary's approval under subclause (1) if the declared article—
 
-- (a) Is approved or certified by an organisation, agency, programme, or regime recognised by the Secretary under subclause [(10)](#DLM229793); and
-- (b) Complies, as required, with any terms or conditions of approval or certification.
+- (a) is approved or certified by an organisation, agency, programme, or regime recognised by the Secretary under subclause (10); and
+- (b) complies, as required, with any terms or conditions of approval or certification.
 
-(10) The Secretary may, from time to time, give public notice recognising an organisation or agency, or a programme or regime of compliance, for the purposes of subclause [(9)](#DLM229793).
+(10) The Secretary may, from time to time, give public notice recognising an organisation or agency, or a programme or regime of compliance, for the purposes of subclause (9).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was revoked, as from 18 November 1999, by regulation [13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
-- Subclauses (9) and (10) were substituted, as from 18 November 1999, by regulation [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
+- Regulation 101(2): revoked, on 18 November 1999, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
+- Regulation 101(9): substituted, on 18 November 1999, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
+- Regulation 101(10): substituted, on 18 November 1999, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
 
 </details>
 
@@ -2500,22 +2486,22 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 (1) The Secretary may, from time to time,—
 
-- (a) Specify fittings or electrical appliances that must not be sold, or offered for sale, before a declaration of compliance by the supplier is given; and
-- (b) Prescribe the form of declaration of compliance that must be used by a supplier.
+- (a) specify fittings or electrical appliances that must not be sold, or offered for sale, before a declaration of compliance by the supplier is given; and
+- (b) prescribe the form of declaration of compliance that must be used by a supplier.
 
-(2) Decisions by the Secretary under subclause [(1)](#DLM229796)—
+(2) Decisions by the Secretary under subclause (1)—
 
-- (a) Must be made by notice in the *Gazette*; and
-- (b) May be amended or revoked, at any time, by notice in the *Gazette*.
+- (a) must be made by notice in the *Gazette*; and
+- (b) may be amended or revoked, at any time, by notice in the *Gazette*.
 
-(3) A declaration of compliance prescribed by the Secretary under subclause [(1)](#DLM229796) must—
+(3) A declaration of compliance prescribed by the Secretary under subclause (1) must—
 
-- (a) Include a statement, by the supplier of specified fittings or electrical appliances, that the fittings or electrical appliances comply with regulation [69](#DLM229489); and
-- (b) Refer to or specify any documents used as the basis for the statement under paragraph [(a)](#DLM229796).
+- (a) include a statement, by the supplier of specified fittings or electrical appliances, that the fittings or electrical appliances comply with [regulation 69](#DLM229489); and
+- (b) refer to or specify any documents used as the basis for the statement under paragraph (a).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 101A was inserted, as from 18 November 1999, by regulation [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
+- Regulation 101A: inserted, on 18 November 1999, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
 
 </details>
 
@@ -2525,15 +2511,15 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 102 Prohibition of fittings and electrical appliances
 
-(1) The Secretary may, in the manner provided for in subclause [(2)](#DLM229799), prohibit the manufacture, importation, sale, installation, and use of any fittings or electrical appliance that constitutes or may constitute an electrical hazard.
+(1) The Secretary may, in the manner provided for in subclause (2), prohibit the manufacture, importation, sale, installation, and use of any fittings or electrical appliance that constitutes or may constitute an electrical hazard.
 
 (1A) The Secretary may, in the manner provided for in subclause (2), prohibit the importation, sale, installation, and use of any fitting or electrical appliance imported into New Zealand in purported compliance with the Conformity Cooperation Agreement that does not comply with [regulation 78](#DLM1657111).
 
 (2) A prohibition under this regulation—
 
-- (a) Must be made by notice in the *Gazette*; and
-- (b) Takes effect on and from the date specified for the purpose in the notice, which date must be later than the date of publication of the notice in the *Gazette*; and
-- (c) Must adequately describe the fittings or electrical appliance being prohibited; and
+- (a) must be made by notice in the *Gazette*; and
+- (b) takes effect on and from the date specified for the purpose in the notice, which date must be later than the date of publication of the notice in the *Gazette*; and
+- (c) must adequately describe the fittings or electrical appliance being prohibited; and
 - (d) must give brief reasons for the belief that the fitting or electrical appliance,—
   - (i) if subclause (1) applies, constitutes or may constitute an electrical hazard; or
   - (ii) if subclause (2) applies, does not comply with [regulation 78](#DLM1657111).
@@ -2553,22 +2539,22 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 103 Secretary's exemptions from requirements
 
-(1) On application, the Secretary may in writing, and for such period as the Secretary specifies, exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from any requirement imposed by any of regulations [28 to 36](#DLM229286) or regulation [46](#DLM229436), or by any of the regulations in Part [4](#DLM229454) or Part [5](#DLM229484).
+(1) On application, the Secretary may in writing, and for such period as the Secretary specifies, exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from any requirement imposed by any of [regulations 28 to 36](#DLM229286) or [regulation 46](#DLM229436), or by any of the regulations in [Part 4](#DLM229454) or [Part 5](#DLM229484).
 
 (2) An application for an exemption under this regulation must be made on the form approved by the Secretary for the purpose and be accompanied by the prescribed fee.
 
 (3) The Secretary may amend or withdraw any exemption granted pursuant to this regulation—
 
-- (a) In order to prevent any danger or potential danger to the safety of any person or property, on giving 20 working days' notice to the holder of the exemption; or
-- (b) Where the holder asks the Secretary to withdraw that exemption.
+- (a) in order to prevent any danger or potential danger to the safety of any person or property, on giving 20 working days' notice to the holder of the exemption; or
+- (b) where the holder asks the Secretary to withdraw that exemption.
 
 (4) The Secretary may impose any condition or conditions to which the exemption is subject.
 
 <a id="DLM230001"></a>
 
-#### 104 Chief executive responsible for [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) may grant exemptions
+#### 104 Chief executive responsible for Building Act 2004 may grant exemptions
 
-(1) The chief executive of the department of State responsible for the administration of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) may, in writing, and for any period that the chief executive specifies, exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from any requirement imposed by any regulations in Part [4](#DLM229454) or Part [5](#DLM229484) in any case where—
+(1) The chief executive of the department of State responsible for the administration of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) may, in writing, and for any period that the chief executive specifies, exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from any requirement imposed by any regulations in [Part 4](#DLM229454) or [Part 5](#DLM229484) in any case where—
 
 - (a) compliance with an electrical code of practice is taken to be compliance with that regulation; and
 - (b) that electrical code of practice is approved by the chief executive for use in establishing compliance with the provisions of the building code made under the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035).
@@ -2582,7 +2568,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 <details><summary>Amendment history</summary>
 
-- Regulation 104 was substituted, as from 31 March 2005, by section [414](../../../act/public/2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72). *See* subpart [4](../../../act/public/2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- Regulation 104: substituted, on 31 March 2005, by [section 414](../../../act/public/2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
 </details>
 
@@ -2594,8 +2580,8 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 (2) Any instruction, order, or requirement issued by the Secretary must be,—
 
-- (a) Where the instruction, order, or requirement is specific to a particular person or persons, by notice in writing to that person or persons; or
-- (b) Where the instruction, order, or requirement is of more general application, by notice in the *Gazette*.
+- (a) where the instruction, order, or requirement is specific to a particular person or persons, by notice in writing to that person or persons; or
+- (b) where the instruction, order, or requirement is of more general application, by notice in the *Gazette*.
 
 (3) No instruction, order, or requirement issued under this regulation (and whether or not amended) may remain in force for a period exceeding 6 months from the date of its issue.
 
@@ -2607,18 +2593,18 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 106 Details to be provided in reporting accidents
 
-(1) Persons reporting accidents in accordance with section [16](../../../act/public/1992/122-electricity-act-1992.md#DLM282438) of the Act must notify the Secretary in writing of the following particulars of the accident:
+(1) Persons reporting accidents in accordance with [section 16](../../../act/public/1992/122-electricity-act-1992.md#DLM282438) of the Act must notify the Secretary in writing of the following particulars of the accident:
 
-- (a) The name of the person so notifying and the place at which that person may be contacted (including where possible a telephone number and facsimile number):
-- (b) The place, date, and time of the accident:
-- (c) A complete description of the accident:
-- (d) A description of any injuries, damage, or losses resulting from the accident:
-- (e) Where known, the names and contact information of any witness, investigator at the scene, or other person who could provide cogent information on the accident:
-- (f) Possible causative factors (if any are known):
-- (g) Any resuscitation applied, including the method, the length of time applied, the reason for discontinuing, and the person that applied the resuscitation:
-- (h) Any associated equipment involved, including the type, whether or not it operated correctly, and any reasons why it did not operate correctly:
-- (i) The condition of the associated equipment involved, including its age:
-- (j) Where known, the name, age, sex, occupation, and residential address of the victim.
+- (a) the name of the person so notifying and the place at which that person may be contacted (including where possible a telephone number and facsimile number):
+- (b) the place, date, and time of the accident:
+- (c) a complete description of the accident:
+- (d) a description of any injuries, damage, or losses resulting from the accident:
+- (e) where known, the names and contact information of any witness, investigator at the scene, or other person who could provide cogent information on the accident:
+- (f) possible causative factors (if any are known):
+- (g) any resuscitation applied, including the method, the length of time applied, the reason for discontinuing, and the person that applied the resuscitation:
+- (h) any associated equipment involved, including the type, whether or not it operated correctly, and any reasons why it did not operate correctly:
+- (i) the condition of the associated equipment involved, including its age:
+- (j) where known, the name, age, sex, occupation, and residential address of the victim.
 
 (2) The reporting of accidents may initially be by telephone or facsimile, as long as the written report is sent to the Secretary within 2 weeks of the telephone or facsimile notification.
 
@@ -2630,14 +2616,14 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who,—
 
-- (a) Sells, or offers for sale, any declared article that has not been approved in accordance with regulation [101](#DLM229793); or
-- (aa) Sells, or offers to sell, any fittings or electrical appliances specified by the Secretary under regulation [101A(1)(a)](#DLM229796) for which there is no declaration of compliance; or
-- (b) Contrary to any prohibition imposed pursuant to regulation [102](#DLM229799), manufactures, imports, offers for sale or sells, installs, or uses, any prohibited fittings or electrical appliance; or
-- (c) Fails to comply with any instruction, order, or requirement issued in accordance with regulation [105](#DLM230003).
+- (a) sells, or offers for sale, any declared article that has not been approved in accordance with [regulation 101](#DLM229793); or
+- (aa) sells, or offers to sell, any fittings or electrical appliances specified by the Secretary under [regulation 101A(1)(a)](#DLM229796) for which there is no declaration of compliance; or
+- (b) contrary to any prohibition imposed pursuant to [regulation 102](#DLM229799), manufactures, imports, offers for sale or sells, installs, or uses, any prohibited fittings or electrical appliance; or
+- (c) fails to comply with any instruction, order, or requirement issued in accordance with [regulation 105](#DLM230003).
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (aa) was inserted, as from 18 November 1999, by regulation [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
+- Regulation 107(aa): inserted, on 18 November 1999, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
 
 </details>
 
@@ -2649,24 +2635,24 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 (1) The following approvals, modifications, permissions, prohibitions, exemptions, instructions, orders, and requirements continue in force until their expiry (where an expiry is provided for in the approval, modification, permission, prohibition, exemption, instruction, order, or requirement):
 
-- (a) Modifications under regulation 6 of the Electrical Wiring Regulations 1976 (footnote: SR 1976/38):
-- (b) Permissions under regulation 7 of the Electrical Wiring Regulations 1976 (as substituted by regulation 2 of the Electrical Wiring Regulations 1976, Amendment No 4):
-- (c) Declared article approvals under regulation 18 of the Electrical Wiring Regulations 1976 (as substituted by regulation 4 of the Electrical Wiring Regulations 1976, Amendment No 6, and as amended by regulation 3 of the Electrical Wiring Regulations 1976, Amendment No. 8):
-- (d) Modifications under regulation 4 of the Electrical Supply Regulations 1984 (footnote: SR 1984/167) (as amended by regulation 3 of the Electrical Supply Regulations 1984, Amendment No 4):
-- (e) Permissions under regulation 5 of the Electrical Supply Regulations 1984.
-- (f) Approvals under regulation 23(c) of the Electricity Regulations 1993 (footnote: SR 1993/75):
-- (g) Declared article approvals under regulation 90 of the Electricity Regulations 1993:
-- (h) Prohibitions under regulation 91 of the Electricity Regulations 1993:
-- (i) Exemptions under regulations 92 and 93 of the Electricity Regulations 1993:
-- (j) Instructions, orders, and requirements under regulation 94 of the Electricity Regulations 1993.
+- (a) modifications under regulation 6 of the Electrical Wiring Regulations 1976 (SR 1976/38):
+- (b) permissions under regulation 7 of the Electrical Wiring Regulations 1976 (as substituted by regulation 2 of the Electrical Wiring Regulations 1976, Amendment No 4):
+- (c) declared article approvals under regulation 18 of the Electrical Wiring Regulations 1976 (as substituted by regulation 4 of the Electrical Wiring Regulations 1976, Amendment No 6, and as amended by regulation 3 of the Electrical Wiring Regulations 1976, Amendment No. 8):
+- (d) modifications under regulation 4 of the Electrical Supply Regulations 1984 (SR 1984/167) (as amended by regulation 3 of the Electrical Supply Regulations 1984, Amendment No 4):
+- (e) permissions under regulation 5 of the Electrical Supply Regulations 1984.
+- (f) approvals under regulation 23(c) of the Electricity Regulations 1993 (SR 1993/75):
+- (g) declared article approvals under regulation 90 of the Electricity Regulations 1993:
+- (h) prohibitions under regulation 91 of the Electricity Regulations 1993:
+- (i) exemptions under regulations 92 and 93 of the Electricity Regulations 1993:
+- (j) instructions, orders, and requirements under regulation 94 of the Electricity Regulations 1993.
 
-(2) From the date of the commencement of these regulations, regulations [103(3)](#DLM230000) and [103(4)](#DLM230000) apply to the permissions, modifications, and exemptions referred to in subclause [(1)](#DLM230010) as if they were exemptions granted under regulation [103](#DLM230000).
+(2) From the date of the commencement of these regulations, [regulations 103(3)](#DLM230000) and 103(4) apply to the permissions, modifications, and exemptions referred to in subclause (1) as if they were exemptions granted under regulation 103.
 
-(3) From the date of the commencement of these regulations, regulations [101(7)](#DLM229793) and [101(8)](#DLM229793) apply to the declared article approvals referred to in subclause [(1)](#DLM230010) as if they were approvals granted under regulation [101](#DLM229793).
+(3) From the date of the commencement of these regulations, [regulations 101(7)](#DLM229793) and 101(8) apply to the declared article approvals referred to in subclause (1) as if they were approvals granted under regulation 101.
 
-(4) From the date of the commencement of these regulations, regulation [102(4)](#DLM229799) applies to the prohibitions referred to in subclause [(1)(h)](#DLM230010) as if they were prohibitions made under regulation [102](#DLM229799).
+(4) From the date of the commencement of these regulations, [regulation 102(4)](#DLM229799) applies to the prohibitions referred to in subclause (1)(h) as if they were prohibitions made under regulation 102.
 
-(5) From the date of the commencement of these regulations, regulations [105(3)](#DLM230003) and [105(4)](#DLM230003) apply to the instructions, orders, and requirements referred to in subclause [(1)(j)](#DLM230010) as if they were instructions, orders, and requirements issued under regulation [105](#DLM230003).
+(5) From the date of the commencement of these regulations, [regulations 105(3)](#DLM230003) and 105(4) apply to the instructions, orders, and requirements referred to in subclause (1)(j) as if they were instructions, orders, and requirements issued under regulation 105.
 
 ### Fees
 
@@ -2674,23 +2660,23 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 109 Fees
 
-(1) The fees specified in Schedule [9](#DLM230051) are payable in respect of the matters specified in that schedule.
+(1) The fees specified in [Schedule 9](#DLM230051) are payable in respect of the matters specified in that schedule.
 
 (2) The fees prescribed by these regulations are inclusive of goods and services tax.
 
 (3) The Board may, if it thinks fit, in any of the following circumstances, waive, refund, or remit the whole or part of any fee prescribed by these regulations that would otherwise be payable to the Board by any person:
 
-- (a) Where, in any period beginning on 1 April in any year and ending with the close of 31 March in the following year, any person makes—
-  - (i) An application for registration; or
-  - (ii) An application for a practising licence; or
-  - (iii) An application for a written examination, or
-  - (iv) An application for a practical examination,—
+- (a) where, in any period beginning on 1 April in any year and ending with the close of 31 March in the following year, any person makes—
+  - (i) an application for registration; or
+  - (ii) an application for a practising licence; or
+  - (iii) an application for a written examination, or
+  - (iv) an application for a practical examination,—
 
   and that person has, in that period, already made an application of that same kind:
 
-- (b) Where, in the case of an applicant for a practising licence, the cost to the Board of carrying out the Board's obligations under section [149(d)](../../../act/public/1992/122-electricity-act-1992.md#DLM283199) of the Act in respect of the class of work (or a particular category of the class of work) in respect of which the applicant is registered does not justify the charging of the full fee in respect of that application:
-- (c) Where a practising licence is issued for any period less than 1 year:
-- (d) Where any fee is overpaid or is paid in error.
+- (b) where, in the case of an applicant for a practising licence, the cost to the Board of carrying out the Board's obligations under [section 149(d)](../../../act/public/1992/122-electricity-act-1992.md#DLM283199) of the Act in respect of the class of work (or a particular category of the class of work) in respect of which the applicant is registered does not justify the charging of the full fee in respect of that application:
+- (c) where a practising licence is issued for any period less than 1 year:
+- (d) where any fee is overpaid or is paid in error.
 
 ### Revocations
 
@@ -2700,16 +2686,16 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 The following regulations are revoked:
 
-- (a) The Electricity Regulations 1993 (SR 1993/75):
-- (b) The Electricity Regulations 1993, Amendment No 1 (SR 1993/413):
-- (c) The Electricity Regulations 1993, Amendment No 2 (SR 1994/18):
-- (d) The Electricity Regulations 1993, Amendment No 3 (SR 1995/59).
+- (a) the Electricity Regulations 1993 (SR 1993/75):
+- (b) the Electricity Regulations 1993, Amendment No 1 (SR 1993/413):
+- (c) the Electricity Regulations 1993, Amendment No 2 (SR 1994/18):
+- (d) the Electricity Regulations 1993, Amendment No 3 (SR 1995/59).
 
 <a id="DLM230018"></a>
 
 ## Schedule 1 Qualifications for registration as electrician
 
-Reg [4(1)](#DLM229244)
+[Reg 4(1)](#DLM229244)
 
 <a id="DLM230019"></a>
 
@@ -2717,142 +2703,142 @@ Reg [4(1)](#DLM229244)
 
 (1) Applicants for registration must have—
 
-- (a) Completed a formal course of training or apprenticeship either in New Zealand or overseas that the Board accepts as incorporating, or as a satisfactory alternative to, the skills outlined in subclause [(2)](#DLM230019); or
-- (b) Had informal off the job and on the job training that the Board accepts as equivalent, or as a satisfactory alternative, to paragraph [(a)](#DLM230019); or
-- (c) Completed, and had, a combination of the training referred to in paragraphs [(a)](#DLM230019) and [(b)](#DLM230019) that the Board accepts as meeting the requirements of those paragraphs,—
+- (a) completed a formal course of training or apprenticeship either in New Zealand or overseas that the Board accepts as incorporating, or as a satisfactory alternative to, the skills outlined in subclause (2); or
+- (b) had informal off the job and on the job training that the Board accepts as equivalent, or as a satisfactory alternative, to paragraph (a); or
+- (c) completed, and had, a combination of the training referred to in paragraphs (a) and (b) that the Board accepts as meeting the requirements of those paragraphs,—
 
 and have had either—
 
-- (d) Practical on the job experience under a competency based system, or a similar formal training system, that incorporates the skills outlined in subclause [(2)](#DLM230019), including not less than 2000 hours on the installation of conductors within buildings or structures (including fittings connected to those conductors), as confirmed by employers in logbooks, or detailed in references or certificates; or
-- (e) Not less than 4 years' experience in a range of work which the Board accepts as equivalent to that specified in paragraph [(d)](#DLM230019) and includes not less than 2000 hours on the installation of conductors within buildings or structures (including fittings connected to those conductors).
+- (d) practical on the job experience under a competency based system, or a similar formal training system, that incorporates the skills outlined in subclause (2), including not less than 2000 hours on the installation of conductors within buildings or structures (including fittings connected to those conductors), as confirmed by employers in logbooks, or detailed in references or certificates; or
+- (e) not less than 4 years' experience in a range of work which the Board accepts as equivalent to that specified in paragraph (d) and includes not less than 2000 hours on the installation of conductors within buildings or structures (including fittings connected to those conductors).
 
-(2) The skills referred to in subclauses [(1)(a)](#DLM230019) and [(1)(d)](#DLM230019) are as follows:
+(2) The skills referred to in subclauses (1)(a) and (1)(d) are as follows:
 
-- - Electrical isolation procedures
-- - Use of residual current devices and isolating transformers
-- - Selection and correct use of tools
-- - Selection, installation, and connection of—
-  - - Cable support systems
-  - - Conduits
-  - - Cable protection
-  - - Tough-plastic-sheathed and neutral screened cables and PVC conduit wires
-  - - Switchboards and fittings connected to those switchboards
-  - - Lighting and lighting circuitry
-  - - Single-phase and three-phase circuitry and fittings connected to those circuits
-  - - Single-phase and three-phase motors and starters
-  - - Earthing and bonding
-- - Use and care of test instruments
-- - Fault diagnosis and repair of circuits, meters, transformers, and electrical appliances
-- - Maintenance of circuit breakers and residual current devices.
+- — Electrical isolation procedures
+- — Use of residual current devices and isolating transformers
+- — Selection and correct use of tools
+- — Selection, installation, and connection of—
+  - — Cable support systems
+  - — Conduits
+  - — Cable protection
+  - — Tough-plastic-sheathed and neutral screened cables and PVC conduit wires
+  - — Switchboards and fittings connected to those switchboards
+  - — Lighting and lighting circuitry
+  - — Single-phase and three-phase circuitry and fittings connected to those circuits
+  - — Single-phase and three-phase motors and starters
+  - — Earthing and bonding
+- — Use and care of test instruments
+- — Fault diagnosis and repair of circuits, meters, transformers, and electrical appliances
+- — Maintenance of circuit breakers and residual current devices.
 
 <a id="DLM230020"></a>
 
 #### 2 Examinations
 
-Applicants for registration must have passed theory examinations, regulations examinations, and practical assessments or practical examinations, containing the following subject-matter (or, where registration is to be limited under section [86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, such parts of the following subject-matter as are relevant), and conducted by the Board or organisations approved by the Board:
+Applicants for registration must have passed theory examinations, regulations examinations, and practical assessments or practical examinations, containing the following subject-matter (or, where registration is to be limited under [section 86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, such parts of the following subject-matter as are relevant), and conducted by the Board or organisations approved by the Board:
 
-- (a) Theory examination:
-  - - Systems of supply
-  - - Electrical protection of real and personal property
-  - - Electrical safety of personnel
-  - - Transformers and their applications
-  - - Selection of cables
-  - - Switchboards and isolation fittings
-  - - Semi-conductor fittings
-  - - The purpose and use of test instruments
-  - - Testing of—
-    - - Conductors (including fittings connected to those conductors) of new works or conductors of electrical installations
-    - - Additions and alterations to conductors (including fittings connected to those conductors)
-    - - Works, electrical installations, fittings, and electrical appliances
-  - - Record-keeping for test results and self-certification
-  - - Three-phase motors and starters including—
-    - - Selection and construction
-    - - Comparisons for suitability
-    - - Calculation of start and run currents
-  - - Single-phase motors including—
-    - - Selection and construction
-    - - Comparisons for suitability
-    - - Calculation of start and run currents
-    - - Starting methods
-    - - Reversal of rotation
-  - - Selection and suitability of motor protection
-  - - Alternators
-  - - Prescribed electrical work requiring inspection under regulation [41](#DLM229417)
-  - - Lighting:
-- (b) Regulations examination:
+- (a) theory examination:
+  - — Systems of supply
+  - — Electrical protection of real and personal property
+  - — Electrical safety of personnel
+  - — Transformers and their applications
+  - — Selection of cables
+  - — Switchboards and isolation fittings
+  - — Semi-conductor fittings
+  - — The purpose and use of test instruments
+  - — Testing of—
+    - — Conductors (including fittings connected to those conductors) of new works or conductors of electrical installations
+    - — Additions and alterations to conductors (including fittings connected to those conductors)
+    - — Works, electrical installations, fittings, and electrical appliances
+  - — Record-keeping for test results and self-certification
+  - — Three-phase motors and starters including—
+    - — Selection and construction
+    - — Comparisons for suitability
+    - — Calculation of start and run currents
+  - — Single-phase motors including—
+    - — Selection and construction
+    - — Comparisons for suitability
+    - — Calculation of start and run currents
+    - — Starting methods
+    - — Reversal of rotation
+  - — Selection and suitability of motor protection
+  - — Alternators
+  - — Prescribed electrical work requiring inspection under [regulation 41](#DLM229417)
+  - — Lighting:
+- (b) regulations examination:
 
   Knowledge, understanding, and application of—
 
-  - - Provisions of the Act and these regulations that relate to electrical safety, the registration and licensing of workers, and the testing, certification, and connection of prescribed electrical work
-  - - Electrical codes of practice relevant to the work of electricians
-- (c) Practical examination or practical assessment:
+  - — Provisions of the Act and these regulations that relate to electrical safety, the registration and licensing of workers, and the testing, certification, and connection of prescribed electrical work
+  - — Electrical codes of practice relevant to the work of electricians
+- (c) practical examination or practical assessment:
 
   *Stage 1*:
 
-  - - Electrical safety
-  - - Single-phase plugs, cord connectors, and socket outlets
-  - - Selection and loading of fuse links
-  - - Flexible cord selection, identification, and termination
-  - - Soldering techniques for cables and flexible cords, and for fittings and electrical appliances connected to such cable and cords
-  - - Connection of flexible cords to metal framed electrical appliances
-  - - Connections using the crimp lug methods
-  - - Edison screw and bayonet can lampholders
-  - - Switching and control methods for lighting circuits and the connection of light fittings
-  - - Three-heat switching and energy regulator control circuits
-  - - Testing of electrical appliances
-  - - Use of test instruments
-  - - Identification and connection of cables and fittings connected to those cables
-  - - Electric motor connections and reversal of rotation methods
-  - - Flexible cords and fittings connected to those flexible cords
-  - - Connection and reconnection of fixed wired appliances
-  - - Direct on-line electric motor starters, control circuits, and protection fittings
+  - — Electrical safety
+  - — Single-phase plugs, cord connectors, and socket outlets
+  - — Selection and loading of fuse links
+  - — Flexible cord selection, identification, and termination
+  - — Soldering techniques for cables and flexible cords, and for fittings and electrical appliances connected to such cable and cords
+  - — Connection of flexible cords to metal framed electrical appliances
+  - — Connections using the crimp lug methods
+  - — Edison screw and bayonet can lampholders
+  - — Switching and control methods for lighting circuits and the connection of light fittings
+  - — Three-heat switching and energy regulator control circuits
+  - — Testing of electrical appliances
+  - — Use of test instruments
+  - — Identification and connection of cables and fittings connected to those cables
+  - — Electric motor connections and reversal of rotation methods
+  - — Flexible cords and fittings connected to those flexible cords
+  - — Connection and reconnection of fixed wired appliances
+  - — Direct on-line electric motor starters, control circuits, and protection fittings
 
   *Stage 2*:
 
-  - - Safe working practices and safety rules
-  - - Testing:
-    - - Of the insulation resistance of conductors and other fittings, and of electrical appliances
-    - - For the polarity of single-phase and three-phase socket outlets
-    - - For circuit continuity
-    - - Of earthing and bonding conductors
-  - - Live testing of circuits using electrical test instruments
-  - - Installing subcircuits and socket outlets
-  - - Make up single-phase extension leads and three-phase extension leads for industrial applications and use
-  - - Construct a switchboard for a domestic or light commercial electrical installation
-  - - Connection and termination of conductors
-  - - Electrical appliance control circuits
-  - - Lighting control circuits
+  - — Safe working practices and safety rules
+  - — Testing:
+    - — Of the insulation resistance of conductors and other fittings, and of electrical appliances
+    - — For the polarity of single-phase and three-phase socket outlets
+    - — For circuit continuity
+    - — Of earthing and bonding conductors
+  - — Live testing of circuits using electrical test instruments
+  - — Installing subcircuits and socket outlets
+  - — Make up single-phase extension leads and three-phase extension leads for industrial applications and use
+  - — Construct a switchboard for a domestic or light commercial electrical installation
+  - — Connection and termination of conductors
+  - — Electrical appliance control circuits
+  - — Lighting control circuits
 
   *Stage 3*:
 
   Section 1
 
-  - - Consolidation exercises of the practical skills detailed in stages 1 and 2
+  - — Consolidation exercises of the practical skills detailed in stages 1 and 2
 
   Section 2
 
-  - - Single-phase and three-phase induction motors:
-    - • Carry out winding, fittings, and connection tests after installing the necessary wiring
-    - • Demonstrate the ability to change the direction of rotation for each type of motor
-  - - Three-phase cage induction motors (direct on-line):
-    - • Carry out the connection of the various starter components for motors of two-wire control, and of three-wire control, that includes remote stop/start stations
-    - • Starting, protection, and adjustment of over-current and single-phasing
-  - - Testing of single-phase and three-phase induction motor installations
-  - - Connecting and testing, reversal and speed control, of any 2 of the following types of motors
-    - • Universal single-phase
-    - • Three-phase cage induction
-    - • Three-phase slip-ring induction
-  - - Testing of existing subcircuits
-  - - Recording of test results and the completion of records
-  - - Certification of prescribed electrical work
-  - - Testing of fittings and electrical appliances
-  - - Safety of personnel
-  - - Residual current devices and isolating transformers
-  - - Testing of compliance requirements for and protection afforded subcircuits and fittings
-  - - Motor starters
-  - - Selection and loading of fuse links
-  - - Lighting circuits and the connection of light fittings
-  - - Basic first-aid.
+  - — Single-phase and three-phase induction motors:
+    - Carry out winding, fittings, and connection tests after installing the necessary wiring
+    - Demonstrate the ability to change the direction of rotation for each type of motor
+  - — Three-phase cage induction motors (direct on-line):
+    - Carry out the connection of the various starter components for motors of two-wire control, and of three-wire control, that includes remote stop/start stations
+    - Starting, protection, and adjustment of over-current and single-phasing
+  - — Testing of single-phase and three-phase induction motor installations
+  - — Connecting and testing, reversal and speed control, of any 2 of the following types of motors
+    - Universal single-phase
+    - Three-phase cage induction
+    - Three-phase slip-ring induction
+  - — Testing of existing subcircuits
+  - — Recording of test results and the completion of records
+  - — Certification of prescribed electrical work
+  - — Testing of fittings and electrical appliances
+  - — Safety of personnel
+  - — Residual current devices and isolating transformers
+  - — Testing of compliance requirements for and protection afforded subcircuits and fittings
+  - — Motor starters
+  - — Selection and loading of fuse links
+  - — Lighting circuits and the connection of light fittings
+  - — Basic first-aid.
 
 <a id="DLM230021"></a>
 
@@ -2860,28 +2846,28 @@ Applicants for registration must have passed theory examinations, regulations ex
 
 Applicants for registration must have received instruction in the following safe working practices, resuscitation, and testing:
 
-- (a) Safe working practices:
+- (a) safe working practices:
 
   Complete instruction in safe working practices relevant to the work proposed to be undertaken by the applicant, as outlined in electrical codes of practice, and in any standards set by the Secretary:
 
-- (b) Cardio-pulmonary resuscitation:
+- (b) cardio-pulmonary resuscitation:
 
   Complete training in accordance with the “Electrical Code of Safety Practice for CPR Training in the Electrical Industry” issued by the Secretary on 6 May 1991:
 
-- (c) Testing:
+- (c) testing:
 
   Complete instruction in testing for—
 
-  - (i) Personal safety before commencing work; and
-  - (ii) Completed work before connection; and
-  - (iii) Completed work for continuing safety; and
-  - (iv) Compliance with regulatory requirements, including polarity and phase rotation (if applicable).
+  - (i) personal safety before commencing work; and
+  - (ii) completed work before connection; and
+  - (iii) completed work for continuing safety; and
+  - (iv) compliance with regulatory requirements, including polarity and phase rotation (if applicable).
 
 <a id="DLM230022"></a>
 
 ## Schedule 2 Qualifications for registration as electrical service technician
 
-Reg [4(2)](#DLM229244)
+[Reg 4(2)](#DLM229244)
 
 <a id="DLM230023"></a>
 
@@ -2889,80 +2875,80 @@ Reg [4(2)](#DLM229244)
 
 (1) Applicants for registration must have—
 
-- (a) Completed a formal course of training or apprenticeship either in New Zealand or overseas that the Board accepts as incorporating, or as a satisfactory alternative to, the skills listed in subclause [(2)](#DLM230023); or
-- (b) Had informal off the job and on the job training that the Board accepts as equivalent, or as a satisfactory alternative, to paragraph [(a)](#DLM230023); or
-- (c) Completed, and had, a combination of the training referred to in paragraphs [(a)](#DLM230023) and [(b)](#DLM230023) that the Board accepts as meeting the requirements of those paragraphs,—
+- (a) completed a formal course of training or apprenticeship either in New Zealand or overseas that the Board accepts as incorporating, or as a satisfactory alternative to, the skills listed in subclause (2); or
+- (b) had informal off the job and on the job training that the Board accepts as equivalent, or as a satisfactory alternative, to paragraph (a); or
+- (c) completed, and had, a combination of the training referred to in paragraphs (a) and (b) that the Board accepts as meeting the requirements of those paragraphs,—
 
-and must have completed, to the satisfaction of the Board, a range of practical on the job experience in those skills listed in subclause [(2)](#DLM230023) that are relevant to the range of work for which applicants will be registered.
+and must have completed, to the satisfaction of the Board, a range of practical on the job experience in those skills listed in subclause (2) that are relevant to the range of work for which applicants will be registered.
 
-(2) The skills referred to in subclause [(1)](#DLM230023) are as follows:
+(2) The skills referred to in subclause (1) are as follows:
 
-- - Electrical isolation procedures
-- - Selection and correct use of tools
-- - Use and care of test instruments
-- - Installing and replacing fuse links
-- - Selecting, replacing, repairing, and fitting flexible cables, flexible cords, and fittings connected to those flexible cords
-- - Fault diagnosis on circuits, conductors, and electrical appliances
-- - Selecting, replacing, and repairing protection and control fittings
-- - Selecting and replacing like for like fittings (but not including any work on any switchboard or conductor)
-- - Fittings and electrical appliance test procedures
-- - Use of isolating transformers
-- - Use and testing of residual current devices designed for the protection of personnel using electrical appliances
-- - Use of associated equipment and safety procedures
-- - Electric motors, and fixed wired appliances, including the following isolation procedures:
-  - - Connection and disconnection
-  - - Repair and maintenance
-  - - Reversing
-- - Assembly of flexible leads, and fittings connected to those flexible leads.
+- — Electrical isolation procedures
+- — Selection and correct use of tools
+- — Use and care of test instruments
+- — Installing and replacing fuse links
+- — Selecting, replacing, repairing, and fitting flexible cables, flexible cords, and fittings connected to those flexible cords
+- — Fault diagnosis on circuits, conductors, and electrical appliances
+- — Selecting, replacing, and repairing protection and control fittings
+- — Selecting and replacing like for like fittings (but not including any work on any switchboard or conductor)
+- — Fittings and electrical appliance test procedures
+- — Use of isolating transformers
+- — Use and testing of residual current devices designed for the protection of personnel using electrical appliances
+- — Use of associated equipment and safety procedures
+- — Electric motors, and fixed wired appliances, including the following isolation procedures:
+  - — Connection and disconnection
+  - — Repair and maintenance
+  - — Reversing
+- — Assembly of flexible leads, and fittings connected to those flexible leads.
 
 <a id="DLM230024"></a>
 
 #### 2 Examinations
 
-Applicants for registration must have passed theory examinations, and practical examinations or practical assessments, containing the following subject-matter (or, where registration is to be limited under section [86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, such parts of the following subject-matter as are relevant), and conducted by the Board or organisations approved by the Board:
+Applicants for registration must have passed theory examinations, and practical examinations or practical assessments, containing the following subject-matter (or, where registration is to be limited under [section 86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, such parts of the following subject-matter as are relevant), and conducted by the Board or organisations approved by the Board:
 
-- (a) Theory examination:
-  - - Basic knowledge and understanding of electrical circuits and systems of supply
-  - - Understanding of electrical terms, symbols, and values
-  - - Electrical safety of personnel
-  - - Limits of work and other responsibilities
-  - - Circuit protection and safety fittings
-  - - Testing and inspection of fittings and electrical appliances
-  - - The prescribed tests and the requirements for compliance with these regulations and electrical codes of practice
-  - - Flexible cords and flexible cables, and fittings connected to those flexible cords and flexible cables
-  - - Protection of live parts for all insulated fittings, double-insulated fittings, earth situations, and damp situations
-  - - Knowledge of these regulations and electrical codes of practice
-  - - Safety isolation procedures and systems
-  - - Replacing and repairing fittings and electrical appliances (but not including any work on any switchboard or conductor)
-  - - The use and care of test instruments
-  - - Work in hazardous locations and environments and in damp situations
-  - - Knowledge and understanding of electric motors
-  - - Principles of electrical operation, and typical uses of the following types of switches:
-    - - Infinitely variable controls
-    - - Thermostat
-    - - Pressure
-    - - Limit
-    - - Time
-  - - The effects of electric shock:
-- (b) Practical examination or practical assessment of skills relating to the following:
-  - - Electrical safety
-  - - Plugs and socket outlets
-  - - Fuses
-  - - Flexible cords
-  - - Soldering
-  - - Crimp connections to conductors of flexible cords
-  - - Edison screw and bayonet cap lampholders
-  - - Switching of lamps
-  - - Three-heat switching and energy regulators
-  - - Supply voltage and current testing of electrical appliances
-  - - Testing of fittings and electrical appliances
-  - - Identification of conductors, and fittings connected to those conductors
-  - - Electric motors
-  - - Plugs and cord connector sockets
-  - - Fluorescent lighting connection methods
-  - - Disconnection and reconnection of fixed wired appliances
-  - - Electric motor starters
-  - - Basic first-aid.
+- (a) theory examination:
+  - — Basic knowledge and understanding of electrical circuits and systems of supply
+  - — Understanding of electrical terms, symbols, and values
+  - — Electrical safety of personnel
+  - — Limits of work and other responsibilities
+  - — Circuit protection and safety fittings
+  - — Testing and inspection of fittings and electrical appliances
+  - — The prescribed tests and the requirements for compliance with these regulations and electrical codes of practice
+  - — Flexible cords and flexible cables, and fittings connected to those flexible cords and flexible cables
+  - — Protection of live parts for all insulated fittings, double-insulated fittings, earth situations, and damp situations
+  - — Knowledge of these regulations and electrical codes of practice
+  - — Safety isolation procedures and systems
+  - — Replacing and repairing fittings and electrical appliances (but not including any work on any switchboard or conductor)
+  - — The use and care of test instruments
+  - — Work in hazardous locations and environments and in damp situations
+  - — Knowledge and understanding of electric motors
+  - — Principles of electrical operation, and typical uses of the following types of switches:
+    - — Infinitely variable controls
+    - — Thermostat
+    - — Pressure
+    - — Limit
+    - — Time
+  - — The effects of electric shock:
+- (b) practical examination or practical assessment of skills relating to the following:
+  - — Electrical safety
+  - — Plugs and socket outlets
+  - — Fuses
+  - — Flexible cords
+  - — Soldering
+  - — Crimp connections to conductors of flexible cords
+  - — Edison screw and bayonet cap lampholders
+  - — Switching of lamps
+  - — Three-heat switching and energy regulators
+  - — Supply voltage and current testing of electrical appliances
+  - — Testing of fittings and electrical appliances
+  - — Identification of conductors, and fittings connected to those conductors
+  - — Electric motors
+  - — Plugs and cord connector sockets
+  - — Fluorescent lighting connection methods
+  - — Disconnection and reconnection of fixed wired appliances
+  - — Electric motor starters
+  - — Basic first-aid.
 
 <a id="DLM230025"></a>
 
@@ -2970,28 +2956,28 @@ Applicants for registration must have passed theory examinations, and practical 
 
 Applicants for registration must have received instruction in the following safe working practices, resuscitation, and testing:
 
-- (a) Safe working practices:
+- (a) safe working practices:
 
   Complete instruction in safe working practices relevant to the work proposed to be undertaken by the applicant, as outlined in electrical codes of practice, and in any standards set by the Secretary:
 
-- (b) Cardio-pulmonary resuscitation:
+- (b) cardio-pulmonary resuscitation:
 
   Complete training in accordance with the “Electrical Code of Safety Practice for CPR Training in the Electrical Industry” issued by the Secretary on 6 May 1991:
 
-- (c) Testing:
+- (c) testing:
 
   Complete instruction in testing for—
 
-  - (i) Personal safety before commencing work; and
-  - (ii) Completed work before connection; and
-  - (iii) Completed work for continuing safety; and
-  - (iv) Compliance with regulatory requirements, including polarity and phase rotation (if applicable).
+  - (i) personal safety before commencing work; and
+  - (ii) completed work before connection; and
+  - (iii) completed work for continuing safety; and
+  - (iv) compliance with regulatory requirements, including polarity and phase rotation (if applicable).
 
 <a id="DLM230026"></a>
 
 ## Schedule 3 Qualifications for registration as line mechanic
 
-Reg [4(3)](#DLM229244)
+[Reg 4(3)](#DLM229244)
 
 <a id="DLM230027"></a>
 
@@ -2999,78 +2985,78 @@ Reg [4(3)](#DLM229244)
 
 (1) Applicants for registration must have—
 
-- (a) Completed a formal course of training or apprenticeship either in New Zealand or overseas that the Board accepts as incorporating, or as a satisfactory alternative to, the skills listed in subclause [(2)](#DLM230027); or
-- (b) Had informal off the job and on the job training that the Board accepts as equivalent, or as a satisfactory alternative, to paragraph [(a)](#DLM230027); or
-- (c) Completed, and had, a combination of the training referred to in paragraphs [(a)](#DLM230027) and [(b)](#DLM230027) that the Board accepts as meeting the requirements of those paragraphs,—
+- (a) completed a formal course of training or apprenticeship either in New Zealand or overseas that the Board accepts as incorporating, or as a satisfactory alternative to, the skills listed in subclause (2); or
+- (b) had informal off the job and on the job training that the Board accepts as equivalent, or as a satisfactory alternative, to paragraph (a); or
+- (c) completed, and had, a combination of the training referred to in paragraphs (a) and (b) that the Board accepts as meeting the requirements of those paragraphs,—
 
-and must have completed, to the satisfaction of the Board, a range of practical on the job experience in those skills listed in subclause [(2)](#DLM230027) that are relevant to the range of work for which applicants will be registered.
+and must have completed, to the satisfaction of the Board, a range of practical on the job experience in those skills listed in subclause (2) that are relevant to the range of work for which applicants will be registered.
 
-(2) The skills referred to in subclause [(1)](#DLM230027) are as follows:
+(2) The skills referred to in subclause (1) are as follows:
 
-- - Isolation, testing, and earthing of lines and their fittings
-- - Testing of supports, lines, and their fittings
-- - Livening of lines and their fittings, and of electrical installations and works
-- - Use and maintenance of personnel safety equipment
-- - Use and care of test instruments
-- - Rescue from contact with live fittings or equipment
-- - Resuscitation on the ground, on a structure, and in a cable pit
-- - Install or replace conductors on supports carrying live conductors or de-energised conductors, or isolated and earthed conductors
-- - Replace live low voltage conductors on poles carrying live high and/or low voltage conductors
-- - Erect supports
-- - Providing support for unsafe supports
-- - Dismantle disused supports and fittings
-- - Select and install stays and guys
-- - Select and fit fittings to supports
-- - Maintain and inspect isolated and earthed overhead electric lines
-- - Maintain and operate live low voltage overhead electric lines
-- - Maintain and operate live high voltage overhead electric lines
-- - Ascertain whether a support is safe to use as a working platform
-- - Work on underground systems of electricity supply
-- - Fell or trim trees and vegetation in the proximity of live overhead electric lines
-- - Install and maintain street lights (whether reticulated by overhead or underground lines)
-- - Install pad mounted, ground mounted, and support mounted fittings and earthing systems
-- - Install, connect, maintain, and test earthing systems
-- - Install, maintain, and test fittings for transformers
-- - Take readings, and record results, from instruments, meters, and relays
-- - Work from an elevating platform vehicle
-- - Use, maintenance, and storage of tools and associated equipment.
+- — Isolation, testing, and earthing of lines and their fittings
+- — Testing of supports, lines, and their fittings
+- — Livening of lines and their fittings, and of electrical installations and works
+- — Use and maintenance of personnel safety equipment
+- — Use and care of test instruments
+- — Rescue from contact with live fittings or equipment
+- — Resuscitation on the ground, on a structure, and in a cable pit
+- — Install or replace conductors on supports carrying live conductors or de-energised conductors, or isolated and earthed conductors
+- — Replace live low voltage conductors on poles carrying live high and/or low voltage conductors
+- — Erect supports
+- — Providing support for unsafe supports
+- — Dismantle disused supports and fittings
+- — Select and install stays and guys
+- — Select and fit fittings to supports
+- — Maintain and inspect isolated and earthed overhead electric lines
+- — Maintain and operate live low voltage overhead electric lines
+- — Maintain and operate live high voltage overhead electric lines
+- — Ascertain whether a support is safe to use as a working platform
+- — Work on underground systems of electricity supply
+- — Fell or trim trees and vegetation in the proximity of live overhead electric lines
+- — Install and maintain street lights (whether reticulated by overhead or underground lines)
+- — Install pad mounted, ground mounted, and support mounted fittings and earthing systems
+- — Install, connect, maintain, and test earthing systems
+- — Install, maintain, and test fittings for transformers
+- — Take readings, and record results, from instruments, meters, and relays
+- — Work from an elevating platform vehicle
+- — Use, maintenance, and storage of tools and associated equipment.
 
 <a id="DLM230028"></a>
 
 #### 2 Examinations
 
-Applicants for registration must have passed theory examinations, regulations examinations, and practical examinations or practical assessments, containing the following subject-matter (or, where registration is to be limited under section [86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, such parts of the following subject-matter as are relevant), and conducted by the Board or organisations approved by the Board:
+Applicants for registration must have passed theory examinations, regulations examinations, and practical examinations or practical assessments, containing the following subject-matter (or, where registration is to be limited under [section 86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, such parts of the following subject-matter as are relevant), and conducted by the Board or organisations approved by the Board:
 
-- (a) Theory examination:
-  - - Basic electrical principles
-  - - Basic mechanical principles
-  - - Systems of electricity supply
-  - - Types and design considerations of electric lines
-  - - Types and operation of transformers
-  - - Types and operation of switchgear and fuses
-  - - Types and operation of substations
-  - - Installing and jointing cables, including fittings connected to those cables
-  - - Faults and fault location
-  - - Street lights and pilot systems
-  - - Care, use, and maintenance of instruments:
-- (b) Regulations examination:
+- (a) theory examination:
+  - — Basic electrical principles
+  - — Basic mechanical principles
+  - — Systems of electricity supply
+  - — Types and design considerations of electric lines
+  - — Types and operation of transformers
+  - — Types and operation of switchgear and fuses
+  - — Types and operation of substations
+  - — Installing and jointing cables, including fittings connected to those cables
+  - — Faults and fault location
+  - — Street lights and pilot systems
+  - — Care, use, and maintenance of instruments:
+- (b) regulations examination:
 
   Knowledge, understanding, and application of—
 
-  - - Provisions of the Act and these regulations that relate to electrical safety, the registration and licensing of workers, and the testing, certification, and connection of prescribed electrical work
-  - - Electrical codes of practice relevant to the work of line mechanics:
-- (c) Practical examination or practical assessment:
-  - - Install and recover conductors under high voltage electric lines assumed to be alive
-  - - Jointing, termination, and attachment of copper and aluminium conductors with commonly used fittings
-  - - Operating, locking off, tagging, testing, and application of airbreak switches
-  - - Isolation of transformers from both primary and secondary circuits
-  - - Phasing out checks and tap changing
-  - - Pulling, rewiring, and replacing of fuse links
-  - - Knots and splices
-  - - Earth resistance testing
-  - - Connection of mains and their testing
-  - - Basic first-aid
-  - - Pole top rescue.
+  - — Provisions of the Act and these regulations that relate to electrical safety, the registration and licensing of workers, and the testing, certification, and connection of prescribed electrical work
+  - — Electrical codes of practice relevant to the work of line mechanics:
+- (c) practical examination or practical assessment:
+  - — Install and recover conductors under high voltage electric lines assumed to be alive
+  - — Jointing, termination, and attachment of copper and aluminium conductors with commonly used fittings
+  - — Operating, locking off, tagging, testing, and application of airbreak switches
+  - — Isolation of transformers from both primary and secondary circuits
+  - — Phasing out checks and tap changing
+  - — Pulling, rewiring, and replacing of fuse links
+  - — Knots and splices
+  - — Earth resistance testing
+  - — Connection of mains and their testing
+  - — Basic first-aid
+  - — Pole top rescue.
 
 <a id="DLM230029"></a>
 
@@ -3078,28 +3064,28 @@ Applicants for registration must have passed theory examinations, regulations ex
 
 Applicants must have received instruction in the following safe working practices, resuscitation, and testing:
 
-- (a) Safe working practices:
+- (a) safe working practices:
 
   Complete instruction in safe working practices relevant to the work proposed to be undertaken by the applicant, as outlined in electrical codes of practice, and in any standards set by the Secretary:
 
-- (b) Cardio-pulmonary resuscitation:
+- (b) cardio-pulmonary resuscitation:
 
   Complete training in accordance with the “Electrical Code of Safety Practice for CPR Training in the Electrical Industry” issued by the Secretary on 6 May 1991:
 
-- (c) Testing
+- (c) testing
 
   Complete instruction in testing for—
 
-  - (i) Personal safety before commencing work; and
-  - (ii) Completed work before connection; and
-  - (iii) Completed work for continuing safety; and
-  - (iv) Compliance with regulatory requirements, including polarity and phase rotation (if applicable).
+  - (i) personal safety before commencing work; and
+  - (ii) completed work before connection; and
+  - (iii) completed work for continuing safety; and
+  - (iv) compliance with regulatory requirements, including polarity and phase rotation (if applicable).
 
 <a id="DLM230030"></a>
 
 ## Schedule 4 Qualifications for registration as electrical inspector
 
-Reg [4(4)](#DLM229244)
+[Reg 4(4)](#DLM229244)
 
 <a id="DLM230031"></a>
 
@@ -3107,62 +3093,62 @@ Reg [4(4)](#DLM229244)
 
 (1) Applicants must have—
 
-- (a) Completed a formal course of training either in New Zealand or overseas chat the Board accepts as incorporating, or as a satisfactory alternative to, the skills outlined in subclause [(2)](#DLM230031); or
-- (b) Had training that the Board accepts as equivalent, or as a satisfactory alternative, to paragraph [(a)](#DLM230031); or
-- (c) Completed, and had, a combination of the training referred to in paragraphs [(a)](#DLM230031) and [(b)](#DLM230031) that the Board accepts as meeting the requirements of those paragraphs,—
+- (a) completed a formal course of training either in New Zealand or overseas chat the Board accepts as incorporating, or as a satisfactory alternative to, the skills outlined in subclause (2); or
+- (b) had training that the Board accepts as equivalent, or as a satisfactory alternative, to paragraph (a); or
+- (c) completed, and had, a combination of the training referred to in paragraphs (a) and (b) that the Board accepts as meeting the requirements of those paragraphs,—
 
 and must have had experience, satisfactory to the Board, in the exercise of electrical skills and responsibilities, including carrying out prescribed electrical work, and the testing and certification of prescribed electrical work.
 
-(2) The skills referred to in subclause [(1)(a)](#DLM230031) are as follows:—
+(2) The skills referred to in subclause (1)(a) are as follows:—
 
-- - Responsibilities of an inspector
-- - Recording procedures
-- - Legislation likely to affect the work of an inspector
-- - Inspection processes
-- - Certification and testing of electrical installations
-- - Selection and suitability of protection fittings
-- - Knowledge of standards and certification requirements for electrical installations, fittings, and electrical appliances
-- - Electrical Workers Registration Board audit system
-- - Disciplinary actions following audits/disputes
-- - Supervision of apprentices/trainees and any other persons permitted to assist to do prescribed electrical work
-- - Use of test instruments
-- - Ethics—code of conduct
-- - Accident reporting and investigation
-- - Hazardous environments
-- - Maximum demand
-- - Cable selection
-- - Power-factor correction
-- - Metering and meter connections
-- - High voltage electrical installations
-- - Special situations.
+- — Responsibilities of an inspector
+- — Recording procedures
+- — Legislation likely to affect the work of an inspector
+- — Inspection processes
+- — Certification and testing of electrical installations
+- — Selection and suitability of protection fittings
+- — Knowledge of standards and certification requirements for electrical installations, fittings, and electrical appliances
+- — Electrical Workers Registration Board audit system
+- — Disciplinary actions following audits/disputes
+- — Supervision of apprentices/trainees and any other persons permitted to assist to do prescribed electrical work
+- — Use of test instruments
+- — Ethics—code of conduct
+- — Accident reporting and investigation
+- — Hazardous environments
+- — Maximum demand
+- — Cable selection
+- — Power-factor correction
+- — Metering and meter connections
+- — High voltage electrical installations
+- — Special situations.
 
 <a id="DLM230032"></a>
 
 #### 2 Examinations
 
-Applicants for registration must have passed theory examinations, and practical examinations or practical assessments, containing the following subject-matter (or, where registration is to be limited under section [86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, such parts of the following subject-matter as are relevant), and conducted by the Board or organisations approved by the Board:
+Applicants for registration must have passed theory examinations, and practical examinations or practical assessments, containing the following subject-matter (or, where registration is to be limited under [section 86](../../../act/public/1992/122-electricity-act-1992.md#DLM282879) of the Act, such parts of the following subject-matter as are relevant), and conducted by the Board or organisations approved by the Board:
 
-- (a) Theory examination:
-  - - Legislation relating to safety, worker registration, audits, disputes, disciplinary procedures, and accident reporting
-  - - Limits of work and other responsibilities
-  - - Electrical safety of personnel
-  - - The purpose and use of test instruments
-  - - Testing of electrical installations
-  - - Electrical protection of real and personal property
-  - - Issuing of certificates of compliance and warrants of electrical fitness
-  - - Special conditions, hazardous environments:
-- (b) Practical examination or practical assessment:
-  - - Use and care of test instruments
-  - - Testing techniques
-  - - Polarity verification
-  - - Continuity of conductors
-  - - Insulation tests
-  - - Earthing and bonding
-  - - Testing of earthing systems
-  - - Recording test results and completing records
-  - - Selection of residual current devices and isolating transformers
-  - - A range of prescribed electrical work requiring inspection under regulation [41](#DLM229417)
-  - - Basic first-aid.
+- (a) theory examination:
+  - — Legislation relating to safety, worker registration, audits, disputes, disciplinary procedures, and accident reporting
+  - — Limits of work and other responsibilities
+  - — Electrical safety of personnel
+  - — The purpose and use of test instruments
+  - — Testing of electrical installations
+  - — Electrical protection of real and personal property
+  - — Issuing of certificates of compliance and warrants of electrical fitness
+  - — Special conditions, hazardous environments:
+- (b) practical examination or practical assessment:
+  - — Use and care of test instruments
+  - — Testing techniques
+  - — Polarity verification
+  - — Continuity of conductors
+  - — Insulation tests
+  - — Earthing and bonding
+  - — Testing of earthing systems
+  - — Recording test results and completing records
+  - — Selection of residual current devices and isolating transformers
+  - — A range of prescribed electrical work requiring inspection under [regulation 41](#DLM229417)
+  - — Basic first-aid.
 
 <a id="DLM230033"></a>
 
@@ -3170,28 +3156,28 @@ Applicants for registration must have passed theory examinations, and practical 
 
 Applicants for registration must have received instruction in the following safe working practices, resuscitation, and testing:
 
-- (a) Safe working practices:
+- (a) safe working practices:
 
   Complete instruction in safe working practices relevant to the work proposed to be undertaken by the applicant, as outlined in electrical codes of practice, and in any standards set by the Secretary:
 
-- (b) Cardio-pulmonary resuscitation
+- (b) cardio-pulmonary resuscitation
 
   Complete training in accordance with the “Electrical Code of Safety Practice for CPR Training in the Electrical Industry” issued by the Secretary on 6 May 1991:
 
-- (c) Testing:
+- (c) testing:
 
   Complete instruction in testing for—
 
-  - (i) Personal safety before commencing work; and
-  - (ii) Completed work before connection; and
-  - (iii) Completed work for continuing safety; and
-  - (iv) Compliance with regulatory requirements, including polarity and phase rotation (if applicable).
+  - (i) personal safety before commencing work; and
+  - (ii) completed work before connection; and
+  - (iii) completed work for continuing safety; and
+  - (iv) compliance with regulatory requirements, including polarity and phase rotation (if applicable).
 
 <a id="DLM230034"></a>
 
 ## Schedule 5 Conditions to be fulfilled by applicants for practising licences
 
-Reg [13](#DLM229258)
+[Reg 13](#DLM229258)
 
 <a id="DLM230035"></a>
 
@@ -3199,15 +3185,15 @@ Reg [13](#DLM229258)
 
 An applicant for a practising licence who has not previously held such a licence must have attended courses of instruction in the following matters:
 
-- (a) Safe working practices that are appropriate to work of the class or classes in respect of which the applicant is registered:
-- (b) Testing to ensure safety before commencing work of the class or classes in respect of which the applicant is registered, and to ensure safety during and after the completion of such work:
-- (c) Basic first-aid:
-- (d) Cardio-pulmonary resuscitation.
+- (a) safe working practices that are appropriate to work of the class or classes in respect of which the applicant is registered:
+- (b) testing to ensure safety before commencing work of the class or classes in respect of which the applicant is registered, and to ensure safety during and after the completion of such work:
+- (c) basic first-aid:
+- (d) cardio-pulmonary resuscitation.
 - (e) the technical content of problem areas currently identified by the Board.
 
 <details><summary>Amendment history</summary>
 
-- Clause 1(e) was inserted, as from 1 January 2003, by regulation [52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Schedule 5 clause 1(e): added, on 1 January 2003, by [regulation 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -3217,15 +3203,15 @@ An applicant for a practising licence who has not previously held such a licence
 
 An applicant for a practising licence (being a registered electrical service technician, a registered electrician, or a registered electrical inspector) who has previously held a practising licence must have attended courses of instruction in the following matters within the period of 2 years immediately before the date of the application:
 
-- (a) Safe working practices that are appropriate to work of the class or classes in respect of which the applicant is registered:
-- (b) Testing to ensure safety before commencing work of the class or classes in respect of which the applicant is registered, and to ensure safety during and after the completion of such work:
-- (c) Basic first-aid:
-- (d) Cardio-pulmonary resuscitation.
+- (a) safe working practices that are appropriate to work of the class or classes in respect of which the applicant is registered:
+- (b) testing to ensure safety before commencing work of the class or classes in respect of which the applicant is registered, and to ensure safety during and after the completion of such work:
+- (c) basic first-aid:
+- (d) cardio-pulmonary resuscitation.
 - (e) the technical content of problem areas currently identified by the Board.
 
 <details><summary>Amendment history</summary>
 
-- Clause 2(e) was inserted, as from 1 January 2003, by regulation [52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Schedule 5 clause 2(e): added, on 1 January 2003, by [regulation 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -3244,7 +3230,9 @@ An applicant for a practising licence (being a registered line mechanic) who has
 
 <details><summary>Amendment history</summary>
 
-- Clause 3(a) to (c) was substituted, as from 1 January 2003, by regulation [52(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Schedule 5 clause 3(a): substituted, on 1 January 2003, by [regulation 52(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Schedule 5 clause 3(b): substituted, on 1 January 2003, by [regulation 52(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Schedule 5 clause 3(c): substituted, on 1 January 2003, by [regulation 52(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
@@ -3252,7 +3240,7 @@ An applicant for a practising licence (being a registered line mechanic) who has
 
 ## Schedule 6 Overseas qualifications
 
-Reg [15](#DLM229262)
+[Reg 15](#DLM229262)
 
 <a id="DLM230042"></a>
 
@@ -3289,10 +3277,10 @@ Reg [15](#DLM229262)
 | Electrician's Licence Grade A endorsed “AT”. |  |
 | **UNITED KINGDOM** |  |
 | Ordinary or Higher National Certificate in Electrical Engineering. | The following conditions apply to every United Kingdom qualification specified in the first column: |
-| City and Guilds Intermediate Grade Electrical Engineering Practice AC and DC. | Provide evidence of having acquired the skills listed in clause [1(2)](#DLM230019) of Schedule 1: |
-| City and Guilds Final Grade Electrical Engineering Practice Parts [1](#DLM228453) and [2](#DLM229242). | Pass a regulations examination in the subject-matter listed in clause [2(b)](#DLM230020) of Schedule 1: |
-| City and Guilds Electrical Installation Work Courses **B** or **C** Certificate. | Pass a practical assessment in the subject-matter listed in stage 3 of clause [2(c)](#DLM230020) of Schedule 1: |
-| City and Guilds Intermediate Electrical Technicians Certificate | Provide evidence of having completed safety instruction in the subject-matter listed in clause [3](#DLM230021) of Schedule 1: |
+| City and Guilds Intermediate Grade Electrical Engineering Practice AC and DC. | Provide evidence of having acquired the skills listed in [clause 1(2)](#DLM230019) of Schedule 1: |
+| City and Guilds Final Grade Electrical Engineering Practice Parts 1 and 2. | Pass a regulations examination in the subject-matter listed in [clause 2(b)](#DLM230020) of Schedule 1: |
+| City and Guilds Electrical Installation Work Courses **B** or **C** Certificate. | Pass a practical assessment in the subject-matter listed in stage 3 of [clause 2(c)](#DLM230020) of Schedule 1: |
+| City and Guilds Intermediate Electrical Technicians Certificate | Provide evidence of having completed safety instruction in the subject-matter listed in [clause 3](#DLM230021) of Schedule 1: |
 | City and Guilds Colliery Electricians Craft Certificate. |  |
 | City and Guilds Full Technological Certificate. |  |
 | City and Guilds Electrician's Certificate. |  |
@@ -3318,18 +3306,18 @@ Reg [15](#DLM229262)
 | BTEC National Certificate in Mining Engineering (Mining and Electrical). |  |
 | Scotvec (Scottish Vocational Education Council) Higher Certificate in Electrical and Electronic Engineering. |  |
 | **NETHERLANDS** |  |
-| Netherlands Electrical Technician TS1 or Advanced Craftsmen EML Certificate. | Provide evidence of having acquired the skills listed in clause [1(2)](#DLM230019) of Schedule 1. |
-|  | Pass a regulations examination in the subject-matter listed in clause [2(b)](#DLM230020) of Schedule 1. |
-|  | Pass a practical assessment in the subject-matter listed in stage 3 of clause [2(c)](#DLM230020) of Schedule 1. |
-|  | Provide evidence of having completed safety instruction in the subject-matter listed in clause 3 of Schedule 1. |
+| Netherlands Electrical Technician TS1 or Advanced Craftsmen EML Certificate. | Provide evidence of having acquired the skills listed in [clause 1(2)](#DLM230019) of Schedule 1. |
+|  | Pass a regulations examination in the subject-matter listed in [clause 2(b)](#DLM230020) of Schedule 1. |
+|  | Pass a practical assessment in the subject-matter listed in stage 3 of [clause 2(c)](#DLM230020) of Schedule 1. |
+|  | Provide evidence of having completed safety instruction in the subject-matter listed in [clause 3](#DLM230021) of Schedule 1. |
 | **FIJI** |  |
-| Wireman's Licence | Provide evidence of having acquired the skills listed in clause [1(2)](#DLM230020) of Schedule 1. |
-|  | Pass a theory examination in the subject-matter listed in clause [2(a)](#DLM230020) of Schedule 1. |
-|  | Pass a regulations examination in the subject-matter listed in clause [2(b)](#DLM230020) of Schedule 1. |
-|  | Pass a practical assessment in the subject-matter listed in stage 3 of clause [2(c)](#DLM230020) of Schedule 1. |
-|  | Provide evidence of having completed safety instruction in the subject-matter listed in clause [3](#DLM230021) of Schedule 1. |
+| Wireman's Licence | Provide evidence of having acquired the skills listed in [clause 1(2)](#DLM230020) of Schedule 1. |
+|  | Pass a theory examination in the subject-matter listed in [clause 2(a)](#DLM230020) of Schedule 1. |
+|  | Pass a regulations examination in the subject-matter listed in [clause 2(b)](#DLM230020) of Schedule 1. |
+|  | Pass a practical assessment in the subject-matter listed in stage 3 of [clause 2(c)](#DLM230020) of Schedule 1. |
+|  | Provide evidence of having completed safety instruction in the subject-matter listed in [clause 3](#DLM230021) of Schedule 1. |
 | **SOUTH AFRICA** |  |
-| Installation Electrician Licence | Pass a regulations examination in the subject-matter listed in clause [2(b)](#DLM230020) of Schedule 1. |
+| Installation Electrician Licence | Pass a regulations examination in the subject-matter listed in [clause 2(b)](#DLM230020) of Schedule 1. |
 
 <a id="DLM230044"></a>
 
@@ -3361,51 +3349,51 @@ Reg [15](#DLM229262)
 
 ## Schedule 7 Subject-matter for course of tuition for tradespersons
 
-Reg [49(3)](#DLM229447)
+[Reg 49(3)](#DLM229447)
 
 The schedule of subject-matter for the course of tuition for tradespersons is—
 
-- (a) Theory list:
-  - - Basic knowledge of electrical circuits and systems
-  - - Understanding of electrical terms, symbols, and values
-  - - Electrical safety of personnel
-  - - Responsibilities in carrying out prescribed electrical work
-  - - Circuit protection and safety fittings
-  - - Testing and inspection of fittings and electrical appliances
-  - - Selection, use, and care of electrical test instruments
-  - - Prescribed tests and checks
-  - - Flexible cords, flexible cables, and fittings intended for connection to those flexible cords or flexible cables
-  - - Protection of live parts
-  - - Isolation procedures
-  - - All insulated fittings
-  - - Double insulation
-  - - Earth situations
-  - - Resuscitation and basic first-aid
-  - - Special precautions in damp situations and with work to which regulation [41(1)](#DLM229417) applies:
-- (b) Practical instruction and assessment skills list:
-  - - Electrical safety
-  - - Resuscitation and basic first-aid
-  - - Plugs and sockets
-  - - Fuses
-  - - Flexible cords
-  - - Soldering
-  - - Crimp connections to conductors of flexible cords
-  - - Switching of lamps
-  - - The disconnection and reconnection of fixed wired appliances
-  - - Supply voltage and current testing of electrical appliances
-  - - Testing of electrical appliances
-  - - Identification of conductors within buildings and structures, and fittings connected to those conductors
-  - - Replacement of fittings on a like for like basis.
+- (a) theory list:
+  - — Basic knowledge of electrical circuits and systems
+  - — Understanding of electrical terms, symbols, and values
+  - — Electrical safety of personnel
+  - — Responsibilities in carrying out prescribed electrical work
+  - — Circuit protection and safety fittings
+  - — Testing and inspection of fittings and electrical appliances
+  - — Selection, use, and care of electrical test instruments
+  - — Prescribed tests and checks
+  - — Flexible cords, flexible cables, and fittings intended for connection to those flexible cords or flexible cables
+  - — Protection of live parts
+  - — Isolation procedures
+  - — All insulated fittings
+  - — Double insulation
+  - — Earth situations
+  - — Resuscitation and basic first-aid
+  - — Special precautions in damp situations and with work to which [regulation 41(1)](#DLM229417) applies:
+- (b) practical instruction and assessment skills list:
+  - — Electrical safety
+  - — Resuscitation and basic first-aid
+  - — Plugs and sockets
+  - — Fuses
+  - — Flexible cords
+  - — Soldering
+  - — Crimp connections to conductors of flexible cords
+  - — Switching of lamps
+  - — The disconnection and reconnection of fixed wired appliances
+  - — Supply voltage and current testing of electrical appliances
+  - — Testing of electrical appliances
+  - — Identification of conductors within buildings and structures, and fittings connected to those conductors
+  - — Replacement of fittings on a like for like basis.
 
 <a id="DLM230049"></a>
 
 ## Schedule 8 Declared articles
 
-Reg. [101(2)](#DLM229793)
+[Reg. 101(2)](#DLM229793)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8 was revoked, as from 18 November 1999, by regulation [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
+- Schedule 8: revoked, on 18 November 1999, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
 
 </details>
 
@@ -3413,114 +3401,69 @@ Reg. [101(2)](#DLM229793)
 
 ## Schedule 9 Prescribed fees
 
-Reg [109(1)](#DLM230015)
+[Reg 109(1)](#DLM230015)
 
 <a id="DLM230052"></a>
 
-###### Fees Payable under Parts [2](#DLM229242) and [3](#DLM229265)
+###### Fees Payable under Parts 2 and 3
 
 | *Matter in Respect Of Which Fees Payable* | *Fee ($) (GST incl)* | *Provision of the Act or these Regulations Under Which Fee Payable* |
 | --- | --- | --- |
-| Application for registration | 69 | section [82(2)(b)](../../../act/public/1992/122-electricity-act-1992.md#DLM282875) |
-| Application for registration certificate | 34 | section [88](../../../act/public/1992/122-electricity-act-1992.md#DLM282881) |
-| Application for provisional licence | 34 | regulation [4(5)](#DLM229244) |
-| Application for written examination (electrical service technician and tradesperson) | 60 | regulation [7(1)](#DLM229248) |
-| Application for written examination (electrician, line mechanic, electrical inspector) | 85 | regulation [7(1)](#DLM229248) |
-| Application for practical assessment | 25 | regulation [7(1)](#DLM229248) |
-| Application for practical examination | 220 | regulation [7(1)](#DLM229248) |
-| Application for late examination | 68 | regulation [7(2)](#DLM229248) |
-| Application for special written examination | 149 | regulation [7(2)](#DLM229248) |
-| Application for re-marking of examination paper | 25 | regulation [7(3)](#DLM229248) |
-| Application for return of examination scripts | 25 | regulation [7(4)](#DLM229248) |
-| Application for certified copy of entry in register | 25 | regulation [11(2)](#DLM229255) |
-| Application for practising licence | 117 | section [96(2)(b)](../../../act/public/1992/122-electricity-act-1992.md#DLM282891) and regulation [12(3)](#DLM229257) |
-| Application for replacement certificate or licence | 30 | regulation [14](#DLM229260) |
-| Application for employer licence | 400 | section [101(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM282898) and regulation [16(3)](#DLM229264) |
-| Application for restoration of name to register | 34 | section [94(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM282888) |
+| Application for registration | 69 | [section 82(2)(b)](../../../act/public/1992/122-electricity-act-1992.md#DLM282875) |
+| Application for registration certificate | 34 | [section 88](../../../act/public/1992/122-electricity-act-1992.md#DLM282881) |
+| Application for provisional licence | 34 | [regulation 4(5)](#DLM229244) |
+| Application for written examination (electrical service technician and tradesperson) | 60 | [regulation 7(1)](#DLM229248) |
+| Application for written examination (electrician, line mechanic, electrical inspector) | 85 | [regulation 7(1)](#DLM229248) |
+| Application for practical assessment | 25 | [regulation 7(1)](#DLM229248) |
+| Application for practical examination | 220 | [regulation 7(1)](#DLM229248) |
+| Application for late examination | 68 | [regulation 7(2)](#DLM229248) |
+| Application for special written examination | 149 | [regulation 7(2)](#DLM229248) |
+| Application for re-marking of examination paper | 25 | [regulation 7(3)](#DLM229248) |
+| Application for return of examination scripts | 25 | [regulation 7(4)](#DLM229248) |
+| Application for certified copy of entry in register | 25 | [regulation 11(2)](#DLM229255) |
+| Application for practising licence | 117 | [section 96(2)(b)](../../../act/public/1992/122-electricity-act-1992.md#DLM282891) and [regulation 12(3)](#DLM229257) |
+| Application for replacement certificate or licence | 30 | [regulation 14](#DLM229260) |
+| Application for employer licence | 400 | [section 101(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM282898) and [regulation 16(3)](#DLM229264) |
+| Application for restoration of name to register | 34 | [section 94(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM282888) |
 | Application for forms for certificates of compliance for— |  |  |
-| (a) Domestic and commercial or industrial work | 6 | regulation [43(1)](#DLM229428) |
-| (b) Ongoing commercial or industrial work | 50 | regulation [43(1)](#DLM229428) |
-| Application for tradeperson's certificate | 34 | Regulation [49(2)](#DLM229447) |
+| (a) Domestic and commercial or industrial work | 6 | [regulation 43(1)](#DLM229428) |
+| (b) Ongoing commercial or industrial work | 50 | [regulation 43(1)](#DLM229428) |
+| Application for tradeperson's certificate | 34 | [regulation 49(2)](#DLM229447) |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 was amended, as from 18 November 1999, by regulation [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369) by substituting the table headed “Fees Payable under Parts 2 and 3”.
-- Schedule 9 was amended, as from 1 January 2003, by regulation [53(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by omitting from the table headed “Fees Payable under Parts 2 and 3” from the third column of the item relating to an application for a practising licence the expression “regulation 96(2)(b)” and substituting the expression “section 96(2)(b)”.
-- Schedule 9 was amended, as from 1 January 2003, by regulation [53(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by omitting from the table headed “Fees Payable under Parts 2 and 3” from the third column of the item relating to an application for an employer licence the expression “regulation 101(1)” and substituting the expression “section 101(1)”.
-- Schedule 9 was amended, as from 1 January 2003, by regulation [53(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by inserting the item relating to an application for a tradesperson's certificate into the table headed “Fees Payable under Parts 2 and 3”.
+- Schedule 9 **Fees Payable under Parts 2 and 3**: substituted, on 18 November 1999, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) of the Electricity Amendment Regulations 1999 (SR 1999/369).
+- Schedule 9 **Fees Payable under Parts 2 and 3** Application for a practising licence: amended, on 1 January 2003, by [regulation 53(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Schedule 9 **Fees Payable under Parts 2 and 3** Application for an employer licence: amended, on 1 January 2003, by [regulation 53(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
+- Schedule 9 **Fees Payable under Parts 2 and 3** Application for a tradesperson's certificate: inserted, on 1 January 2003, by [regulation 53(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
 <a id="DLM230058"></a>
 
-###### Fees Payable under Part [5](#DLM229484)
+###### Fees Payable under Part 5
 
 | Matter in respect of which fee payable | Fee ($) (GST incl) | Provision of the Act or these regulations under which fee payable |
 | --- | --- | --- |
-| Forms for warrants of electrical fitness for connectable installations | 1 | regulation [97(7)](#DLM229772) |
-| Arbitrators | 80 per hour, plus all expenses of the arbitrator that are paid by the Secretary | regulation [99(5)](#DLM229784) |
+| Forms for warrants of electrical fitness for connectable installations | 1 | [regulation 97(7)](#DLM229772) |
+| Arbitrators | 80 per hour, plus all expenses of the arbitrator that are paid by the Secretary | [regulation 99(5)](#DLM229784) |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 was amended, as from 1 January 2003, by regulation [53(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the table headed “Fees Payable under Part 5”.
+- Schedule 9 **Fees Payable under Part 5**: substituted, on 1 January 2003, by [regulation 53(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) of the Electricity Amendment Regulations 2002 (SR 2002/413).
 
 </details>
 
 <a id="DLM230061"></a>
 
-###### Fees Payable under Part [6](#DLM229791)
+###### Fees Payable under Part 6
 
 | Matter in respect of which fee payable | Fee ($) (GST incl) | Provision of the Act or these regulations under which fee payable |
 | --- | --- | --- |
-| Application for declared article approval | 400 | regulation [101(3)](#DLM229793) |
-| Application for exemption from requirements of any of regulations [28 to 36](#DLM229286) or regulation [46](#DLM229436), or any of the regulations in Part [4](#DLM229454) or Part [5](#DLM229484) | 400 | regulation [103(2)](#DLM230000) |
+| Application for declared article approval | 400 | [regulation 101(3)](#DLM229793) |
+| Application for exemption from requirements of any of [regulations 28 to 36](#DLM229286) or [regulation 46](#DLM229436), or any of the regulations in [Part 4](#DLM229454) or [Part 5](#DLM229484) | 400 | [regulation 103(2)](#DLM230000) |
 
-MARIE SHROFF,
-
-Clerk of the Executive Council.
-
-<a id="DLM230064"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect*.
-
-These regulations, which come into force on 9 May 1997, replace the Electricity Regulations 1993. The structure and content of these regulations are broadly similar to the 1993 regulations, however, a number of substantive changes have been made. This note summarises the major changes when comparing these regulations with the 1993 regulations. This note also briefly explains the organisation of these regulations.
-
-The major changes are:
-
-- • the definition of prescribed electrical work has been amended. It now comprises 3 major categories of electrical work rather than 6 *(regulation [17](#DLM229267))*
-- • the types of prescribed electrical work that must be certified and inspected have been changed *(regulations [39](#DLM229412) and [41](#DLM229417))*
-- • there is a new definition of the term **electrically safe**. It now takes into account fittings and electrical appliances that are designed and used for medical treatment, animal stunning, meat conditioning, and fishing *(regulation [69](#DLM229489))*
-- • people who hire out or lease out any vehicle, relocatable building, or pleasure vessel that contains a connectable installation must ensure that the connectable installation has a warrant of electrical fitness or a certificate of compliance. Warrants of electrical fitness are issued by a registered electrical inspector or a person authorised by the Secretary *(regulation [97](#DLM229772))*
-- • the types of electrical work that home-owners may do has been clarified *(regulation [47](#DLM229444))*
-- • the limitation on registered craftsman plumbers and registered craftsman gasfitters doing certain electrical work has been changed. Now, any registered plumber or registered gasfitter may do certain electrical work if the plumber or gasfitter meets particular requirements and the work is within a prescribed maximum electrical rating *(regulation [49](#DLM229447))*
-- • persons inspecting prescribed electrical work and issuing warrants of electrical fitness must be competent to do so and must meet certain safety requirements *(regulations [25](#DLM229281) and [26](#DLM229282))*
-- • some clearance distances for persons working within the vicinity of live overhead electric lines have been amended *(regulation [30](#DLM229290))*
-- • there is a new provision relating to meter accuracy that imposes an obligation on people who supply electricity at standard low voltage through a revenue meter *(regulation [54](#DLM229461))*
-- • the provision relating to electrical interference with telecommunications lines, or any other structure, device, or thing, designed or intended for use for telecommunications purposes has been changed *(regulation [58](#DLM229466))*
-- • in a main earthing system of a MEN electrical installation operating at standard low voltage, there must be bonding of any available metallic water supply pipes to the earth continuity busbar *(regulation [86(1)](#DLM229746))*
-- • there is a new provision relating to people who move or attempt to move works. A person must obtain the permission of the owner or operator of those works before moving those works *(regulation [94(4)](#DLM229766))*
-- • the terms **bonding**, **direct contact**, **indirect contact**, **main earthing system**, **mains parallel generation system**, **shock currents**, **standard low voltage**, and **telecommunications network voltage** are now defined *(regulation [2(1)](#DLM228455))*
-- • ECP14, ECP19, and ECP25 are now referred to in the regulations and the reference to ECP3 has been updated *(regulation [2(3)](#DLM228455))*
-- • a number of new offences have been inserted *(regulations [51](#DLM229453), [67](#DLM229482), and [100](#DLM229786))*
-- • the Schedules have been updated *(Schedules [1 to 9](#DLM230018))*.
-
-The regulations are organised into 6 parts.
-
-*Part [1](#DLM228453)* sets out the preliminary provisions of the regulations.
-
-*Part [2](#DLM229242)* sets out the requirements for the registration and licensing of electrical workers. This applies to electricians, electrical service technicians, line mechanics, and electrical inspectors. This Part also deals with overseas workers and the requirements for a system of operation that must be maintained by any person who holds an employer licence. *Regulations [4 to 16](#DLM229244)* are largely unaltered from their 1993 counterparts.
-
-*Part [3](#DLM229265)* deals with prescribed electrical work and worker safety. *Regulations [18 to 36](#DLM229269)* set out who may do prescribed electrical work and the safety requirements that must be met when a person carries out that work. *Regulations [37 to 45](#DLM229406)* set out the requirements for the testing of prescribed electric work and, in certain cases, electrical installations. These regulations also cover the certification and inspection of certain prescribed electrical work. The certification and inspection provisions require the issuing of a certificate of compliance in various cases. Other provisions in *Part [3](#DLM229265)* relate to the requirement for periodic inspections of particular electrical installations to determine whether they are electrically safe, and the limits on home-owners and tradespersons carrying out electrical work for the purposes of sections [110 to 112](../../../act/public/1992/122-electricity-act-1992.md#DLM283109) of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) *(regulations [46 to 49](#DLM229436))*.
-
-*Part [4](#DLM229454)* sets out a number of technical provisions that deal with supply systems for electricity and related concerns. This Part covers systems in general, voltage, meter accuracy, frequency, quality of supply, and provisions relating to a change in supply characteristics *(regulations [52 to 59](#DLM229456))*). *Part 4* also contains a number of provisions specifying the earthing, protection measures, warning notices, and other requirements for works and electrical installations *(regulations [60 to 66](#DLM229469))*
-
-*Part [5](#DLM229484)* relates to the safety of works, electrical installations, fittings and electrical appliances. This Part is set out in a similar manner to Part 4 of the 1993 regulations. As provided for in the 1993 regulations, there is a general requirement that works, electrical installations, fittings, and associated equipment must be designed, constructed, maintained, installed, and used so as to be electrically safe *(regulation [69](#DLM229489))*.
-
-*Part [6](#DLM229791)* contains a number of miscellaneous provisions relating to such things as declared article approvals, prohibitions, exemptions, urgent instructions, accident reports, transitional arrangements, and fees.
-
-Offence provisions are contained in *regulations [51](#DLM229453), [67](#DLM229482), [100](#DLM229786), and [107](#DLM230007)*. These offences correspond with a failure to comply with the obligations created in *Parts [3](#DLM229265), [4](#DLM229454), [5](#DLM229484), and [6](#DLM229791)* respectively.
+Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -3530,12 +3473,24 @@ Date of notification in *Gazette*: 10 April 1997.
 
 ### 1 General
 
-This is an eprint of the Electricity Regulations 1997. It incorporates all the amendments to the Electricity Regulations 1997 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Electricity Regulations 1997. The eprint incorporates all the amendments to the regulations as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Electricity (Safety) Regulations 2010 (SR 2010/36): [regulation 120](../2010/36-electricity-safety-regulations-2010.md#DLM2763776)
+
 Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223): [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418)
+
+Building Act 2004 (2004 No 72): [section 414](../../../act/public/2004/72-building-act-2004.md#DLM309090)
+
+[Electricity Amendment Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) (SR 2003/355)
+
+[Electricity Amendment Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) (SR 2002/413)
+
+[Electricity Amendment Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) (SR 1999/369)
