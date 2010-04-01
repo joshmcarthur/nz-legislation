@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 1 April 2010
 
 **Assent:** 24 October 1957
 
@@ -152,36 +152,15 @@ Provided that an offence shall not be deemed to be an indictable offence solely 
 - (c) Section [32A](../1987/15-weights-and-measures-act-1987.md#DLM102942) of the [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241); or
 - (ca) *\[Not-in-force\]*
 - (d) Section [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
-- (da) *\[Not-in-force\]*
+- (da) [section 129](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397732) of the Plumbers, Gasfitters, and Drainlayers Act 2006; or
 - (e) Section [159](../1993/95-biosecurity-act-1993.md#DLM316728) or section [159A](../1993/95-biosecurity-act-1993.md#DLM316729) of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
 - (f) section [66](../1996/13-dog-control-act-1996.md#DLM375433) of the [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409); or
-- (fa) *\[Not-in-force\]*
+- (fa) [section 165B](../1992/122-electricity-act-1992.md#DLM2864910) of the Electricity Act 1992; or
 - (g) section [139](../1998/110-land-transport-act-1998.md#DLM435155) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); or
 - (h) section [260A](../1996/88-fisheries-act-1996.md#DLM399320) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191); or
 - (i) section [162](../1999/142-animal-welfare-act-1999.md#DLM51911) of the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663); or
 - (j) section [357](../2003/51-gambling-act-2003.md#DLM210713) of the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496); or
 - (k) any provision of any other Act providing for the use of the infringement notice procedure under section [21](#DLM311346)
-
-<details><summary>Amendment history</summary>
-
-- Infringement notice: this definition was inserted, as from 1 November 1987, by section [2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Infringement notice: this definition was amended, as from 1 July 1991, by section 21 Weights and Measures Amendment Act 1991 (1991 No 9) by inserting “or section 32A of the Weights and Measures Act 1987”.
-- Infringement notice: this definition was amended, as from 1 September 1993, by section [2](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302282) Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting “or section 58 of the Civil Aviation Act 1990 or any provision of any other Act providing for the use of the infringement notice procedure under s 21 of this Act”.
-- Infringement notice: this definition was amended, as from 1 October 1993, by section [168(1)](../1993/95-biosecurity-act-1993.md#DLM316769) Biosecurity Act 1993 (1993 No 95) by inserting “or section 159 of the Biosecurity Act 1993”.
-- Infringement notice: this definition was substituted, as from 1 July 1996, by section [79](../1996/13-dog-control-act-1996.md#DLM375484) Dog Control Act 1996 (1996 No 13).
-- Infringement notice: paragraph (ba) of this definition was inserted, as from 18 June 2007, by section [22(2)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392468) Financial Reporting Amendment Act 2006 (2006 No 64). *See* section [23(3)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392470) and [(4)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392470) of that Act regarding the accounting periods to which amendments apply. *See* clause [2(1)](../../../secondary-legislation/pco-drafted/2007/110-financial-reporting-amendment-act-2006-commencement-order-2007.md#DLM435719) [Financial Reporting Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/110-financial-reporting-amendment-act-2006-commencement-order-2007.md#DLM435712) (SR 2007/110).
-- Infringement notice: paragraph (e) of this definition was substituted, as from 7 May 1999, by section [6](../1999/29-biosecurity-amendment-act-1999.md#DLM23933) Biosecurity Amendment Act 1999 (1999 No 29).
-- Infringement notice: paragraph (f) of this definition was substituted, as from 9 October 2006, by section [4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Infringement notice: paragraph (fa) of this definition was inserted, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
-- Infringement notice: a second paragraph (fa) of this definition was inserted, as from 9 September 1999, by section [87(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41012) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Infringement notice: a third paragraph (fa) of this definition was inserted, as from 1 January 2000, by section [194](../1999/142-animal-welfare-act-1999.md#DLM51965) Animal Welfare Act (1999 No 142).
-- Infringement notice: the three paragraphs (fa) of this definition were repealed, as from 9 October 2006, by section [4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Infringement notice: paragraph (fb) of this definition was inserted, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
-- Infringement notice: paragraph (fb) of this definition was repealed, as from 9 October 2006, by section [4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Infringement notice: paragraph (g) of this definition was substituted, as from 9 October 2006, by section [4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Infringement notice: paragraphs (h) to (k) of this definition were inserted, as from 9 October 2006, by section [4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
-
-</details>
 
 **Infringement offence** means any offence under any Act in respect of which a person may be issued with an infringement notice
 
@@ -240,6 +219,24 @@ Provided that an offence shall not be deemed to be an indictable offence solely 
 - Section 2(1) **committal for trial**: inserted, on 1 May 1981, by section 3 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 2(1) **committal for trial**: amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 2(1) **constable**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Infringement notice: this definition was inserted, as from 1 November 1987, by section [2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Infringement notice: this definition was amended, as from 1 July 1991, by section 21 Weights and Measures Amendment Act 1991 (1991 No 9) by inserting “or section 32A of the Weights and Measures Act 1987”.
+- Infringement notice: this definition was amended, as from 1 September 1993, by section [2](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302282) Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting “or section 58 of the Civil Aviation Act 1990 or any provision of any other Act providing for the use of the infringement notice procedure under s 21 of this Act”.
+- Infringement notice: this definition was amended, as from 1 October 1993, by section [168(1)](../1993/95-biosecurity-act-1993.md#DLM316769) Biosecurity Act 1993 (1993 No 95) by inserting “or section 159 of the Biosecurity Act 1993”.
+- Infringement notice: this definition was substituted, as from 1 July 1996, by section [79](../1996/13-dog-control-act-1996.md#DLM375484) Dog Control Act 1996 (1996 No 13).
+- Infringement notice: paragraph (ba) of this definition was inserted, as from 18 June 2007, by section [22(2)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392468) Financial Reporting Amendment Act 2006 (2006 No 64). *See* section [23(3)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392470) and [(4)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392470) of that Act regarding the accounting periods to which amendments apply. *See* clause [2(1)](../../../secondary-legislation/pco-drafted/2007/110-financial-reporting-amendment-act-2006-commencement-order-2007.md#DLM435719) [Financial Reporting Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/110-financial-reporting-amendment-act-2006-commencement-order-2007.md#DLM435712) (SR 2007/110).
+- Section 2(1) **infringement notice** paragraph (da): inserted, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+- Infringement notice: paragraph (e) of this definition was substituted, as from 7 May 1999, by section [6](../1999/29-biosecurity-amendment-act-1999.md#DLM23933) Biosecurity Amendment Act 1999 (1999 No 29).
+- Infringement notice: paragraph (f) of this definition was substituted, as from 9 October 2006, by section [4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice** paragraph (fa): inserted, on 1 April 2010, by [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293) of the Electricity Amendment Act 2006 (2006 No 70).
+- Infringement notice: paragraph (fa) of this definition was inserted, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
+- Infringement notice: a second paragraph (fa) of this definition was inserted, as from 9 September 1999, by section [87(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41012) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Infringement notice: a third paragraph (fa) of this definition was inserted, as from 1 January 2000, by section [194](../1999/142-animal-welfare-act-1999.md#DLM51965) Animal Welfare Act (1999 No 142).
+- Infringement notice: the three paragraphs (fa) of this definition were repealed, as from 9 October 2006, by section [4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Infringement notice: paragraph (fb) of this definition was inserted, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
+- Infringement notice: paragraph (fb) of this definition was repealed, as from 9 October 2006, by section [4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Infringement notice: paragraph (g) of this definition was substituted, as from 9 October 2006, by section [4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Infringement notice: paragraphs (h) to (k) of this definition were inserted, as from 9 October 2006, by section [4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) Summary Proceedings Amendment Act 2006 (2006 No 13).
 
 </details>
 
@@ -9580,7 +9577,7 @@ In the period commencing on the commencement of this Act and ending immediately 
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9625,6 +9622,10 @@ Health (Drinking Water) Amendment Act 2007 (2007 No 92): [section 19](../2007/92
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
 Immigration Advisers Licensing Act 2007 (2007 No 15): [section 97](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407617)
+
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
+
+Electricity Amendment Act 2006 (2006 No 70): [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
