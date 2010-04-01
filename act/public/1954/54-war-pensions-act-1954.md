@@ -9,9 +9,9 @@ assent: "1954-09-30"
 
 # War Pensions Act 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/54-war-pensions-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/54-war-pensions-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/54/en/2010-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/54-war-pensions-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/54-war-pensions-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/54/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 January 2010
+**Version as at:** 1 April 2010
 
 **Assent:** 30 September 1954
 
@@ -3836,16 +3836,16 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 | --- | --- | --- |
 |  | *Part 1—Members of forces* |  |
 | 1 | Under [section 20](#DLM285036)— |  |
-|  | in every case | $188.17 a week. |
+|  | in every case | $191.86 a week. |
 | 2 | Under [section 23](#DLM285041)— |  |
-|  | in certain cases of severe disablement (additional pension) | $112.89 a week. |
+|  | in certain cases of severe disablement (additional pension) | $115.12 a week. |
 | 3 | Under [section 28](#DLM285057)— |  |
 |  | clothing allowance (additional pension) as follows— |  |
-|  | - (a) loss of 2 limbs or parts | $20.99 a week. |
-|  | - (b) loss of leg or part | $20.25 a week. |
-|  | - (c) loss of arm or part | $14.67 a week. |
-|  | - (d) use of mechanical appliance, etc | $14.67 a week. |
-|  | - (e) soiling of clothing | $14.67 a week. |
+|  | - (a) loss of 2 limbs or parts | $21.40 a week. |
+|  | - (b) loss of leg or part | $20.65 a week. |
+|  | - (c) loss of arm or part | $14.96 a week. |
+|  | - (d) use of mechanical appliance, etc | $14.96 a week. |
+|  | - (e) soiling of clothing | $14.96 a week. |
 |  | *Part 2—Members of mercantile marine* |  |
 | 4 | Under [section 62](#DLM285210)— |  |
 |  | the same rates as those specified in Part 1. |  |
@@ -3855,13 +3855,13 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 item 1: amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
-- Schedule 1 item 2: amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
-- Schedule 1 item 3(a): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
-- Schedule 1 item 3(b): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
-- Schedule 1 item 3(c): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
-- Schedule 1 item 3(d): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
-- Schedule 1 item 3(e): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
+- Schedule 1 item 1: amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
+- Schedule 1 item 2: amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
+- Schedule 1 item 3(a): amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
+- Schedule 1 item 3(b): amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
+- Schedule 1 item 3(c): amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
+- Schedule 1 item 3(d): amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
+- Schedule 1 item 3(e): amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
 
 </details>
 
@@ -3881,7 +3881,7 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 | --- | --- | --- |
 |  | *Part 1—Members of forces* |  |
 | 1 | Under [section 29](#DLM285059)— |  |
-|  | in every case | $348.50 a week. |
+|  | in every case | $355.33 a week. |
 |  | *Part 2—Members of mercantile marine* |  |
 | 2 | Under [section 62](#DLM285210)— |  |
 |  | the same rate as that specified in Part 1. |  |
@@ -3891,7 +3891,7 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 item 1: amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
+- Schedule 2 item 1: amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
 
 </details>
 
@@ -3925,11 +3925,11 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 | --- | --- | --- |
 |  | *Part 1—Members of forces* |  |
 | 1 | Under [section 32(1)](#DLM285080)— |  |
-|  | to the surviving spouse or surviving partner in every case | $138.80 a week. |
+|  | to the surviving spouse or surviving partner in every case | $141.52 a week. |
 | 2 | Under [section 32(2)](#DLM285080)— |  |
 |  | additional parent’s allowance to a surviving spouse or surviving partner— |  |
-|  | - (a) on account of first or only dependent child | $147.38 a week. |
-|  | - (b) on account of each additional dependent child after the first | $23.47 a week. |
+|  | - (a) on account of first or only dependent child | $150.27 a week. |
+|  | - (b) on account of each additional dependent child after the first | $23.93 a week. |
 |  | *Part 2—Members of mercantile marine* |  |
 | 3 | Under [section 32(1)](#DLM285080) as applied by [section 62](#DLM285210)— |  |
 |  | the same rate as that specified in clause 1 of Part 1. |  |
@@ -3943,14 +3943,14 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 item 1: amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
+- Schedule 4 item 1: amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
 - Schedule 4 item 1: amended, on 15 December 2001, by [section 34(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/97-war-pensions-amendment-act-2001.md) of the War Pensions Amendment Act 2001 (2001 No 97).
 - Schedule 4 item 1: amended, on 1 April 1989, by section 14(1)(a) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Schedule 4 item 2: amended, on 15 December 2001, by [section 34(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/97-war-pensions-amendment-act-2001.md) of the War Pensions Amendment Act 2001 (2001 No 97).
 - Schedule 4 item 2: amended, on 1 April 1989, by section 14(1)(a) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Schedule 4 item 2: amended, on 1 April 1989, by section 14(1)(b) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Schedule 4 item 2(a): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
-- Schedule 4 item 2(b): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
+- Schedule 4 item 2(a): amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
+- Schedule 4 item 2(b): amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
 - Schedule 4 item 4: amended, on 15 December 2001, by [section 34(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/97-war-pensions-amendment-act-2001.md) of the War Pensions Amendment Act 2001 (2001 No 97).
 - Schedule 4 item 4: amended, on 1 April 1989, by section 14(1)(a) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Schedule 4 item 4: amended, on 1 April 1989, by section 14(1)(b) of the War Pensions Amendment Act 1988 (1988 No 148).
@@ -3976,9 +3976,9 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 | --- | --- | --- |
 |  | *Part 1—Members of forces* |  |
 | 1 | Under [section 36](#DLM285105)— |  |
-|  | in ordinary cases | $8.69 a week. |
+|  | in ordinary cases | $8.86 a week. |
 | 2 | Under [section 40](#DLM285118)— |  |
-|  | in certain cases where parents dead, or child not under control of its mother | $116.25 a week. |
+|  | in certain cases where parents dead, or child not under control of its mother | $118.53 a week. |
 |  | *Part 2—Members of mercantile marine* |  |
 | 3 | Under [section 62](#DLM285210)— |  |
 |  | the same rates as those specified in Part 1. |  |
@@ -3988,8 +3988,8 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 item 1: amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
-- Schedule 5 item 2: amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
+- Schedule 5 item 1: amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
+- Schedule 5 item 2: amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
 
 </details>
 
@@ -4166,28 +4166,33 @@ The following rates are before deduction of tax:
 
 |  |  | **Entitlements under [section 70(1)(b)(i)](#DLM285514) or section 70(2)** | **Entitlements under [section 70(1)(b)(ii)](#DLM285514) or [section 71](#DLM285523)** |
 | --- | --- | --- | --- |
-| 1 | - (a) to a single person who has been granted a living alone payment under [section 74U](#DLM285813) | $364.50 per week | $364.50 per week, subject to [section 74D](#DLM285563) |
-|  | - (b) to a single person who has not been granted a living alone payment under [section 74U](#DLM285813) | $334.28 per week | $334.28 per week, subject to [section 74D](#DLM285563) |
-|  | - (c) to a person who is married or in a civil union or in a de facto relationship | $273.63 per week | $273.63 per week, subject to [section 74D](#DLM285563) |
+| 1 | - (a) to a single person who has been granted a living alone payment under [section 74U](#DLM285813) | $373.56 per week | $373.56 per week, subject to [section 74D](#DLM285563) |
+|  | - (b) to a single person who has not been granted a living alone payment under [section 74U](#DLM285813) | $342.58 per week | $342.58 per week, subject to [section 74D](#DLM285563) |
+|  | - (c) to a person who is married or in a civil union or in a de facto relationship | $280.62 per week | $280.62 per week, subject to [section 74D](#DLM285563) |
 | 2 | Alternative rate for a person who is married or in a civil union or in a de facto relationship, and whose spouse or civil union partner or de facto partner is not entitled to receive New Zealand superannuation or a veteran’s pension— |  |  |
-|  | - (a) to a person who is married or in a civil union or in a de facto relationship and who was receiving or had applied for, and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 | $547.26 per week, subject to Income Test 3, or the rate specified in paragraph (b), whichever is the greater | $547.26 per week, subject to [section 74D](#DLM285563), or the rate specified in paragraph (b), whichever is the greater |
-|  | - (b) to any other person who is married or in a civil union or in a de facto relationship | $519.72 per week, subject to Income Test 3 | $519.72 per week, subject to [section 74D](#DLM285563) |
+|  | - (a) to a person who is married or in a civil union or in a de facto relationship and who was receiving or had applied for, and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 | $561.24 per week, subject to Income Test 3, or the rate specified in paragraph (b), whichever is the greater | $561.24 per week, subject to [section 74D](#DLM285563), or the rate specified in paragraph (b), whichever is the greater |
+|  | - (b) to any other person who is married or in a civil union or in a de facto relationship | $531.72 per week, subject to Income Test 3 | $531.72 per week, subject to [section 74D](#DLM285563) |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 11 item 1(a): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
+- Schedule 11 item 1(a): amended, on 1 April 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
+- Schedule 11 item 1(a): amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
 - Schedule 11 item 1(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
-- Schedule 11 item 1(b): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
+- Schedule 11 item 1(b): amended, on 1 April 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
+- Schedule 11 item 1(b): amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
 - Schedule 11 item 1(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
-- Schedule 11 item 1(c): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
+- Schedule 11 item 1(c): amended, on 1 April 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
+- Schedule 11 item 1(c): amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
 - Schedule 11 item 1(c): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Schedule 11 item 1(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Schedule 11 item 2: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Schedule 11 item 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
-- Schedule 11 item 2(a): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
+- Schedule 11 item 2(a): amended, on 1 April 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
+- Schedule 11 item 2(a): amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
 - Schedule 11 item 2(a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Schedule 11 item 2(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
-- Schedule 11 item 2(b): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
+- Schedule 11 item 2(b): amended, on 1 April 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
+- Schedule 11 item 2(b): amended, on 1 April 2010, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
 - Schedule 11 item 2(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Schedule 11 item 2(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 
@@ -4209,20 +4214,20 @@ The following rates are before deduction of tax:
 |  |  |  |
 | --- | --- | --- |
 |  |  |  |
-| 1 | - (a) on the death of a person who,—<br>- (i) on the date of his or her death, was in receipt of a veteran’s pension on account of his or her own service; and<br>- (ii) before 1 April 1990, was in receipt of a war veteran’s allowance under the War Pensions Act 1954 | $13,298.51 to the surviving spouse or surviving civil union partner or surviving de facto partner of that person or, if there is no surviving spouse or surviving civil union partner or surviving de facto partner, to be apportioned equally between any dependent children of that person |
-|  | - (b) on the death of any person who, on the date of his or her death, was in receipt of a veteran’s pension on account of his or her own service | $5,274.22 to the surviving spouse or surviving civil union partner or surviving de facto partner of that person or, if there is no surviving spouse or surviving civil union partner or surviving de facto partner, to be apportioned equally between any dependent children of that person |
-|  | - (c) on the death of the spouse or civil union partner or de facto partner of any person if that person is receiving a veteran’s pension on account of his or her own service and if the spouse or civil union partner or de facto partner was in receipt of a veteran’s pension | $4,021.74 to that person |
+| 1 | - (a) on the death of a person who,—<br>- (i) on the date of his or her death, was in receipt of a veteran’s pension on account of his or her own service; and<br>- (ii) before 1 April 1990, was in receipt of a war veteran’s allowance under the War Pensions Act 1954 | $13,559.16 to the surviving spouse or surviving civil union partner or surviving de facto partner of that person or, if there is no surviving spouse or surviving civil union partner or surviving de facto partner, to be apportioned equally between any dependent children of that person |
+|  | - (b) on the death of any person who, on the date of his or her death, was in receipt of a veteran’s pension on account of his or her own service | $5,377.59 to the surviving spouse or surviving civil union partner or surviving de facto partner of that person or, if there is no surviving spouse or surviving civil union partner or surviving de facto partner, to be apportioned equally between any dependent children of that person |
+|  | - (c) on the death of the spouse or civil union partner or de facto partner of any person if that person is receiving a veteran’s pension on account of his or her own service and if the spouse or civil union partner or de facto partner was in receipt of a veteran’s pension | $4,100.57 to that person |
 | 2 | There is deductable from any amount payable under clause 1 the amount of any veteran’s pension paid or payable in respect of the person who has died following their death. |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 item 1(a): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
+- Schedule 12 item 1(a): amended, on 1 April 2010 (applying in respect of persons who die on or after 1 April 2010), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
 - Schedule 12 item 1(a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Schedule 12 item 1(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
-- Schedule 12 item 1(b): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
+- Schedule 12 item 1(b): amended, on 1 April 2010 (applying in respect of persons who die on or after 1 April 2010), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
 - Schedule 12 item 1(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Schedule 12 item 1(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
-- Schedule 12 item 1(c): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009 (SR 2009/21).
+- Schedule 12 item 1(c): amended, on 1 April 2010 (applying in respect of persons who die on or after 1 April 2010), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010 (SR 2010/38).
 - Schedule 12 item 1(c): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Schedule 12 item 1(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 
@@ -4331,44 +4336,6 @@ This Act is the [War Pensions Amendment Act 2006](https://github.com/joshmcarthu
 - (a) the person’s spouse or partner continues to be in long-term residential care in a hospital or rest home; and
 - (b) the person is not himself or herself in long-term residential care.
 
-**War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009**
-
-Anand Satyanand, Governor-General
-
-**Order in Council**
-
-At Wellington this 23rd day of February 2009
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to [sections 74C](#DLM285552) and [75C](#DLM285840) of the War Pensions Act 1954, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
-
-**Order**
-
-<a id="DLM1946823"></a>
-
-#### 1 Title
-
-This order is the [War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md).
-
-<a id="DLM1946824"></a>
-
-#### 2 Commencement
-
-This order comes into force on 1 April 2009.
-
-<a id="DLM1946825"></a>
-
-#### 3 Increasing rates of pensions, lump sum payments, and allowances to reflect changes in CPI
-
-(1) *Amendment(s) incorporated in the Act(s)*.
-
-(2) The amendments made by subclause (1) to [Schedule 12](#DLM286365) of the War Pensions Act 1954 apply in respect of persons who die on or after 1 April 2009.
-
-Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 26 February 2009.
-
 **War Pensions Amendment Act 2009**
 
 2009-10-27
@@ -4411,7 +4378,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is a reprint of the War Pensions Act 1954. The reprint incorporates all the amendments to the Act as at 5 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the War Pensions Act 1954. The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -4452,9 +4419,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[War Pensions Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md) (2009 No 41)
+[War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/38-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2010.md) (SR 2010/38)
 
-[War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/21-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2009.md) (SR 2009/21)
+[War Pensions Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md) (2009 No 41)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
