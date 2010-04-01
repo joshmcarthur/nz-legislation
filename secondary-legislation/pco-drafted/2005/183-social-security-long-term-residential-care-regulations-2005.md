@@ -10,9 +10,9 @@ gazetted: "2005-06-30"
 
 # Social Security (Long-term Residential Care) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2010
+**Version as at:** 1 April 2010
 
 Silvia Cartwright, Governor-General
 
@@ -54,15 +54,35 @@ These regulations come into force on 1 July 2005.
 
 **Act** means the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+**capital value**, in relation to land, means the capital value of that land appearing in the district valuation roll
+
 **compulsory care order** has the meaning given to it by [section 5](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
+
+**district valuation roll** has the same meaning as in [section 2(1)](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427402) of the Rating Valuations Act 1998
 
 **restricted patient** has the meaning given to it by [section 2](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
 **special patient** has the meaning given to it by [section 2](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
+**rating unit** has the same meaning as in [section 2(1)](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427402) of the Rating Valuations Act 1998
+
+**registered valuer** has the same meaning as in [section 2](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427402) of the Valuers Act 1948
+
+**tribunal** means a tribunal exercising a power of decision conferred by or under any Act
+
 **veteran's pension** has the meaning given to it by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
 
 (2) Terms used in these regulations that are defined in [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act have the meanings given to them by that section.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **capital value**: inserted, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) of the Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010 (SR 2010/23).
+- Regulation 3(1) **district valuation roll**: inserted, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) of the Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010 (SR 2010/23).
+- Regulation 3(1) **rating unit**: inserted, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) of the Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010 (SR 2010/23).
+- Regulation 3(1) **registered valuer**: inserted, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) of the Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010 (SR 2010/23).
+- Regulation 3(1) **tribunal**: inserted, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) of the Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010 (SR 2010/23).
+
+</details>
 
 <a id="DLM336053"></a>
 
@@ -142,11 +162,11 @@ For the purposes of [Part 4](https://github.com/joshmcarthur/nz-legislation/blob
 
 (1) A clothing allowance is payable on, or as soon as is practicable after, 1 April each year to both classes of persons specified in [section 154(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
 
-(2) The clothing allowance is $246.91.
+(2) The clothing allowance is $251.75.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7(2): amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/24-social-security-long-term-residential-care-amendment-regulations-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2009 (SR 2009/24).
+- Regulation 7(2): amended, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/22-social-security-long-term-residential-care-amendment-regulations-2010.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2010 (SR 2010/22).
 
 </details>
 
@@ -284,6 +304,74 @@ For the purposes of [section 147A](https://github.com/joshmcarthur/nz-legislatio
 
 - Regulation 9B: inserted, on 19 September 2005, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/265-social-security-long-term-residential-care-amendment-regulations-2005.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2005 (SR 2005/265).
 - Regulation 9B: amended, on 22 November 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+
+</details>
+
+<a id="DLM2875519"></a>
+
+#### 9C Value of land for purposes of means assessment to be assessed in accordance with regulations 9D and 9E
+
+For the purposes of a means assessment as to assets conducted under [section 146](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and Part 2 of [Schedule 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, or a review of a means assessment as to assets conducted under [section 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, the chief executive must assess the value of a person's land in accordance with [regulations 9D](#DLM2875520) and [9E](#DLM2875521) if the land is—
+
+- (a) a house, a piece of land, or any other asset that comes within the definition of land in [section 2(1)](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427402) of the Rating Valuations Act 1998; and
+- (b) a non-exempt asset of the person being means assessed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9C: inserted, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) of the Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010 (SR 2010/23).
+
+</details>
+
+<a id="DLM2875520"></a>
+
+#### 9D Value of land is capital value or fair proportion of capital value
+
+(1) For the purposes of a means assessment as to assets or a review of a means assessment as to assets, the value of a person's land is,—
+
+- (a) if the person's land is equivalent to a rating unit, the capital value of the rating unit on the date of the means assessment; or
+- (b) if the person's land is in the form of an estate or interest in a rating unit, the value that is the same proportion of the capital value of the rating unit on the date of the means assessment as the proportion that fairly represents the nature and extent of the person's estate or interest in the rating unit, with the proportion being determined by the chief executive.
+
+(2) When determining the proportion for the purposes of subclause (1)(b), the chief executive must have regard to—
+
+- (a) the nature and extent of any other person's estate or interest in the rating unit; and
+- (b) the nature and extent of any other estate or interest in the rating unit for which a value can be determined under [regulation 9E](#DLM2875521); and
+- (c) any other factors the chief executive considers relevant.
+
+(3) Subclause (1) is subject to [regulation 9E](#DLM2875521).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9D: inserted, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) of the Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010 (SR 2010/23).
+
+</details>
+
+<a id="DLM2875521"></a>
+
+#### 9E Value of land if capital value unavailable or contested
+
+(1) For the purpose of a means assessment as to assets or a review of a means assessment as to assets, the chief executive may consider any evidence of the value of a person's land other than a capital value if—
+
+- (a) a capital value required for determining the value of the land under [regulation 9D](#DLM2875520) does not appear on the district valuation roll; or
+- (b) either the chief executive or the person being means assessed considers that the value of the land determined under [regulation 9D](#DLM2875520) is not the true value of the land.
+
+(2) If the chief executive receives evidence under subclause (1), the value of a person's land is—
+
+- (a) the value according to evidence that the chief executive considers to be the best evidence of the value of the land on the date of the means assessment; or
+- (b) if the person's land is in the form of an estate or interest in other land, the value that is the same proportion of the value of the other land as the proportion that fairly represents the nature and extent of the person's estate or interest in the other land, with—
+  - (i) the value of the other land being determined according to paragraph (a); and
+  - (ii) the proportion being determined by the chief executive.
+
+(3) When determining the proportion for the purposes of subclause (2)(b)(ii), the chief executive must have regard to the matters specified in [regulation 9D(2)](#DLM2875520).
+
+(4) For the purposes of this regulation, **evidence**, in relation to the value of land, includes evidence in any of the following forms:
+
+- (a) a valuation report that is prepared and signed by a registered valuer:
+- (b) a decision of a court or tribunal:
+- (c) the district valuation roll.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9E: inserted, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) of the Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010 (SR 2010/23).
 
 </details>
 
@@ -427,12 +515,12 @@ For the purpose of paragraph (k) of the definition of income in [clause 5](https
 
 #### 12 Personal allowance
 
-The personal allowance defined in [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 is $34.87 per week.
+The personal allowance defined in [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 is $35.55 per week.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12: substituted, on 1 April 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/56-social-security-long-term-residential-care-amendment-regulations-2007.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2007 (SR 2007/56).
-- Regulation 12: amended, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/24-social-security-long-term-residential-care-amendment-regulations-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2009 (SR 2009/24).
+- Regulation 12: amended, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/22-social-security-long-term-residential-care-amendment-regulations-2010.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2010 (SR 2010/22).
 
 </details>
 
@@ -490,7 +578,7 @@ Date of notification in *Gazette*: 30 June 2005.
 
 ### 1 General
 
-This is a reprint of the Social Security (Long-term Residential Care) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Long-term Residential Care) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -530,6 +618,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) (SR 2010/23)
+
+[Social Security (Long-term Residential Care) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/22-social-security-long-term-residential-care-amendment-regulations-2010.md) (SR 2010/22)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) (SR 2009/403)
 
