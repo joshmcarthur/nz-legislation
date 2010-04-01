@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 1 April 2010
 
 **Assent:** 17 May 1993
 
@@ -414,7 +414,7 @@ An agency that holds personal information shall not disclose the information to 
 
 (1) An agency shall not assign a unique identifier to an individual unless the assignment of that identifier is necessary to enable the agency to carry out any one or more of its functions efficiently.
 
-(2) An agency shall not assign to an individual a unique identifier that, to that agency's knowledge, has been assigned to that individual by another agency, unless those 2 agencies are associated persons within the meaning of [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions).
+(2) An agency shall not assign to an individual a unique identifier that, to that agency's knowledge, has been assigned to that individual by another agency, unless those 2 agencies are associated persons within the meaning of [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007.
 
 (3) An agency that assigns unique identifiers to individuals shall take all reasonable steps to ensure that unique identifiers are assigned only to individuals whose identity is clearly established.
 
@@ -426,6 +426,7 @@ An agency that holds personal information shall not disclose the information to 
 - Section 6 principle 3(4)(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 10(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 11(e)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 12(2): amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 6 principle 12(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -2996,6 +2997,7 @@ The income of the Commissioner shall be exempt from income tax.
 | Dog Control and Hydatids Act 1982 \_\_\_\_ |  |
 | Electoral Act 1956 \_\_\_\_ |  |
 | [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) \_\_\_\_ | [Sections 100](87-electoral-act-1993.md#DLM309131), [101](87-electoral-act-1993.md#DLM309133), [103](87-electoral-act-1993.md#DLM309138), [104](87-electoral-act-1993.md#DLM309140), [105](87-electoral-act-1993.md#DLM309141), [106](87-electoral-act-1993.md#DLM309142), [107](87-electoral-act-1993.md#DLM309143), [108](87-electoral-act-1993.md#DLM309144), [109](87-electoral-act-1993.md#DLM309145), [211](87-electoral-act-1993.md#DLM310313), and [212](87-electoral-act-1993.md#DLM310315) |
+| [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) | [section 124](../1992/122-electricity-act-1992.md#DLM283131) |
 | Financial Service Providers (Registration and Dispute Resolution) Act 2008 | [Section 24](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109527) |
 | [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) \_\_\_\_ | [Sections 98](../1996/88-fisheries-act-1996.md#DLM396955), [124](../1996/88-fisheries-act-1996.md#DLM397621) |
 | [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) \_\_\_\_ | [Sections 5](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59817), [40](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59863), and [130](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60858) |
@@ -3026,7 +3028,7 @@ The income of the Commissioner shall be exempt from income tax.
 | [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) \_\_\_\_ | [Sections 139](../1999/126-personal-property-securities-act-1999.md#DLM47156) and [171 to 174](../1999/126-personal-property-securities-act-1999.md#DLM47608) |
 | Pharmacy Act 1970 \_\_\_\_ |  |
 | Physiotherapy Act 1949 \_\_\_\_ |  |
-| [Plumbers, Gasfitters, and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) \_\_\_\_ | [Section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) |
+| [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) | [section 70](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397162) |
 | Psychologists Act 1981 \_\_\_\_ |  |
 | [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) \_\_\_\_ | [Section 5](../1989/148-radiocommunications-act-1989.md#DLM196500), [6](../1989/148-radiocommunications-act-1989.md#DLM196502), and [28](../1989/148-radiocommunications-act-1989.md#DLM196559) |
 | Rating Powers Act 1988 \_\_\_\_ |  |
@@ -3046,6 +3048,8 @@ The income of the Commissioner shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+- Schedule 2 Part 1: amended, on 1 April 2010, by [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293) of the Electricity Amendment Act 2006 (2006 No 70).
 - Schedule 2 Part 1 Animal Products Act 1999: inserted, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Schedule 2 Part 1 Births and Deaths Registration Act 1951: repealed, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths and Marriages Registration Act 1995 (1995 No 16).
 - Schedule 2 Part 1 Births, Deaths, and Marriages Registration Act 1995: repealed, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -3740,7 +3744,7 @@ Section 1
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Act as at 1 December 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Act as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3753,6 +3757,8 @@ This eprint has not been officialised. For more information about officialisatio
 Insolvency Amendment Act 2009 (2009 No 52): [section 21(2)](../2009/52-insolvency-amendment-act-2009.md#DLM2098106)
 
 [Privacy Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/39-privacy-amendment-act-2009.md) (2009 No 39)
+
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
 
 Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97): [section 81](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109606)
 
@@ -3779,6 +3785,10 @@ Building Societies Amendment Act 2007 (2007 No 43): [section 8(2)](../2007/43-bu
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
 Immigration Advisers Licensing Act 2007 (2007 No 15): [section 96](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407615)
+
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
+
+Electricity Amendment Act 2006 (2006 No 70): [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
