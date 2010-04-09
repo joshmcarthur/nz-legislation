@@ -9,11 +9,19 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2010-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 9 April 2010
 
 **Assent:** 16 November 2009
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Labour.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,13 +35,22 @@ This Act is the Immigration Act 2009.
 
 #### 2 Commencement
 
-(1) This Act comes into force on a date to be appointed by the Governor-General by Order in Council, except as provided in subsections (2) to (4).
+(1) This Act comes into force on a date to be appointed by the Governor-General by Order in Council, except as provided in subsections (2) to (5).
 
 (2) [Sections 30](#DLM1440628), [31](#DLM1440629), [60](#DLM1440671), [100](#DLM1440732), [104](#DLM1440739), [111](#DLM1440750), [120](#DLM1440768), [149(1)(e)](#DLM1440833), [278](#DLM1441019), [283 to 291](#DLM1441026), [312](#DLM1441103), and [400(l)](#DLM1441233) come into force on a date to be appointed by the Governor-General by Order in Council (being a date not earlier than the date appointed under subsection (1)); and 1 or more orders may be made appointing different dates for different provisions.
 
 (3) [Section 477](#DLM2393705) comes into force on a date to be appointed by the Governor-General by Order in Council (being a date not earlier than the second day after the date on which this Act receives the Royal assent).
 
 (4) [Sections 475](#DLM2393703), [476](#DLM2393704), and [478](#DLM2465800) come into force on the day after the date on which this Act receives the Royal assent.
+
+(5) [Section 474](#DLM1441432) comes into force on the day after the date on which the [Immigration Act 2009 Amendment Act 2010](../2010/10-immigration-act-2009-amendment-act-2010.md#DLM2847300) receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): amended, on 9 April 2010, by [section 4(1)](../2010/10-immigration-act-2009-amendment-act-2010.md#DLM2847308) of the Immigration Act 2009 Amendment Act 2010 (2010 No 10).
+- Section 2(5): added, on 9 April 2010, by [section 4(2)](../2010/10-immigration-act-2009-amendment-act-2010.md#DLM2847308) of the Immigration Act 2009 Amendment Act 2010 (2010 No 10).
+
+</details>
 
 <a id="DLM1440308"></a>
 
@@ -8537,9 +8554,11 @@ Without limiting the generality of [section 400](#DLM1441233), regulations made 
 
 The [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) (1987 No 74) is repealed.
 
-OIC
+OIC SR 2010/185 2010-11-29
 
 [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+If not in force immediately before 2am on 29 November 2010, this section comes into force at 2am on 29 November 2010.
 
 <a id="DLM1441346"></a>
 
@@ -8552,9 +8571,11 @@ The following regulations are revoked:
 - (c) [Immigration (Special Regularisation) Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/187-immigration-special-regularisation-regulations-2000.md) (SR 2000/187):
 - (d) [Immigration (Transit Visas) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/94-immigration-transit-visas-amendment-regulations-2008.md) (SR 2008/38).
 
-OIC
+OIC SR 2010/185 2010-11-29
 
 [Immigration (Refugee Processing) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/285-immigration-refugee-processing-regulations-1999.md) [Immigration Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) [Immigration (Special Regularisation) Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/187-immigration-special-regularisation-regulations-2000.md) [Immigration (Transit Visas) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/38-immigration-transit-visas-regulations-2008.md)
+
+If not in force immediately before 2am on 29 November 2010, this section comes into force at 2am on 29 November 2010.
 
 <a id="DLM1441347"></a>
 
@@ -8562,24 +8583,30 @@ OIC
 
 (1) The enactments listed in [Schedule 3](#DLM1441536) are amended in the manner indicated in that schedule.
 
-OIC
+OIC SR 2010/185 2010-11-29
 
 [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) [Citizenship Amendment Act 2005](../2005/43-citizenship-amendment-act-2005.md#DLM346733) [Citizenship (Western Samoa) Act 1982](../1982/11-citizenship-western-samoa-act-1982.md#DLM59015) [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) [Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980](../1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md#DLM36281) [Crimes of Torture Act 1989](../1989/106-crimes-of-torture-act-1989.md#DLM192817) [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) [Government Communications Security Bureau Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) [Habeas Corpus Act 2001](../2001/31-habeas-corpus-act-2001.md#DLM91754) [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) [Immigration Advisers Licensing Act 2007](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406944) [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) [International Crimes and International Criminal Court Act 2000](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63090) [International War Crimes Tribunals Act 1995](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) [Lincoln University Act 1961](../1961/52-lincoln-college-act-1961.md#DLM336193) [Maritime Crimes Act 1999](../1999/56-maritime-crimes-act-1999.md#DLM28200) [Maritime Security Act 2004](../2004/16-maritime-security-act-2004.md#DLM241098) [Massey University Act 1963](../1963/7-massey-university-of-manawatu-act-1963.md#DLM345360) [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) [Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432) [Pitcairn Trials Act 2002](../2002/83-pitcairn-trials-act-2002.md#DLM169864) [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814) [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026) [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965) [University of Auckland Act 1961](../1961/50-university-of-auckland-act-1961.md#DLM334955) [University of Canterbury Act 1961](../1961/49-university-of-canterbury-act-1961.md#DLM334447) [University of Otago Amendment Act 1961](../1961/48-university-of-otago-amendment-act-1961.md#DLM332449) [University of Waikato Act 1963](../1963/8-university-of-waikato-act-1963.md#DLM347774) [Victims’ Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812) [Victoria University of Wellington Act 1961](../1961/51-victoria-university-of-wellington-act-1961.md#DLM335469)
 
+If not in force immediately before 2am on 29 November 2010, this section comes into force at 2am on 29 November 2010.
+
 (2) The regulations, rules, and orders listed in [Schedule 4](#DLM1441673) are amended in the manner indicated in that schedule.
 
-OIC
+OIC SR 2010/185 2010-11-29
 
 [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md#DLM315416) [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030) [Diplomatic Privileges (EC) Order 2004](../../../secondary-legislation/pco-drafted/2004/56-diplomatic-privileges-ec-order-2004.md#DLM248657) [Diplomatic Privileges (International Criminal Court) Order 2004](../../../secondary-legislation/pco-drafted/2004/79-diplomatic-privileges-international-criminal-court-order-2004.md#DLM251516) [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176252) [Health (Quarantine) Regulations 1983](../../../secondary-legislation/pco-drafted/1983/52-health-quarantine-regulations-1983.md#DLM85072) [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) [Sale of Liquor Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) [Social Security (SuperGold Card) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md) [Social Security (Temporary Additional Support) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350) [United Nations Sanctions (Al-Qaida and Taliban) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/356-united-nations-sanctions-al-qaida-and-taliban-regulations-2007.md#DLM1035127) [United Nations Sanctions (Côte d’Ivoire) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) [United Nations Sanctions (Democratic People’s Republic of Korea) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) [United Nations Sanctions (Democratic Republic of the Congo) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md#DLM308918) [United Nations Sanctions (Iran) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md) [United Nations Sanctions (Lebanon) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/262-united-nations-sanctions-lebanon-regulations-2008.md#DLM1471563) [United Nations Sanctions (Liberia) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/134-united-nations-sanctions-liberia-regulations-2001.md) [United Nations Sanctions (Sierra Leone) Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/281-united-nations-sanctions-sierra-leone-regulations-1997.md) [United Nations Sanctions (Somalia) Regulations 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/42-united-nations-sanctions-somalia-regulations-1992.md) [United Nations Sanctions (Sudan) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/466-united-nations-sanctions-sudan-regulations-2004.md#DLM308964)
+
+If not in force immediately before 2am on 29 November 2010, this section comes into force at 2am on 29 November 2010.
 
 (3) The following Acts are repealed:
 
 - (a) [Air Facilitation Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/6-air-facilitation-act-1993.md) (1993 No 6):
 - (b) [Air Facilitation (Domestic Passengers and Cargo) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md) (1994 No 100).
 
-OIC
+OIC SR 2010/185 2010-11-29
 
 [Air Facilitation Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/6-air-facilitation-act-1993.md) [Air Facilitation (Domestic Passengers and Cargo) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md)
+
+If not in force immediately before 2am on 29 November 2010, this section comes into force at 2am on 29 November 2010.
 
 <a id="DLM1441348"></a>
 
@@ -9505,7 +9532,7 @@ Immigration instructions certified under [section 22](#DLM1440613) of this Act m
 
 This Part amends the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
 
-OIC
+OIC SR 2010/185 2010-08-02
 
 [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
@@ -11626,22 +11653,49 @@ Clause 3(a) of Schedule 1: revoke and substitute:
 | Limited purpose permit and limited purpose visa | Limited visa—<br>- (a) allowing stay in New Zealand only for the period or until the date specified in the limited purpose permit granted under the former Act; and<br>- (b) only for the purpose for which the limited purpose permit granted under the former Act was granted; and<br>- (c) subject to conditions equivalent to the conditions of the limited purpose permit granted under the former Act; and<br>- (d) allowing travel to New Zealand—<br>- (i) within the period or until the date specified in the limited purpose visa issued under the former Act; or<br>- (ii) for the number of journeys specified in the limited purpose visa issued under the former Act and within the period or until the date specified in that visa |
 | Temporary permit granted for the purposes of the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) | Limited visa—<br>- (a) deemed to be granted under [section 72](#DLM1440687) of this Act; and<br>- (b) allowing stay in New Zealand only for the period or until the date specified in the temporary permit granted under the former Act; and<br>- (c) for the purpose for which the temporary permit granted under the former Act was granted; and<br>- (d) subject to conditions equivalent to the conditions of the temporary permit granted under the former Act |
 
-**Legislative history**
+**Notes**
 
-2007-08-08 Introduced (Bill 132–1)
+### 1 General
 
-2007-08-16 First reading and referral to Transport and Industrial Relations Committee
+This is a reprint of the Immigration Act 2009. The reprint incorporates all the amendments to the Act as at 9 April 2010, as specified in the list of amendments at the end of these notes.
 
-2008-07-21 Reported from Transport and Industrial Relations Committee (Bill 132–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2009-03-05 Second reading
+### 2 Status of reprints
 
-2009-09-15 15, 22 September 2009 Committee of the whole House
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2009-10-14 Reported from committee of the whole House (Bill 132–3)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2009-10-29 Third reading
+### 3 How reprints are prepared
 
-2009-11-16 Royal assent
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-This Act is administered by the Department of Labour.
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration Act 2009 Amendment Act 2010](../2010/10-immigration-act-2009-amendment-act-2010.md#DLM2847300) (2010 No 10)
