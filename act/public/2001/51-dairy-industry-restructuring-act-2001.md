@@ -9,9 +9,9 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2010-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2009
+**Version as at:** 9 April 2010
 
 **Assent:** 26 September 2001
 
@@ -2285,15 +2285,34 @@ The transitional provisions in [sections 110 to 114](#DLM109505) apply subject t
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that—
 
 - (a) require new co-op to supply in New Zealand 1 or more of the following goods or services:
-  - (i) raw milk:
-  - (ii) components of milk:
-  - (iii) products derived from milk:
-  - (iv) transportation, processing, and packaging of milk, components of milk, and products derived from milk; and
-- (b) prescribe the terms of supply for goods or services regulated under paragraph (a), and specify a price, or a methodology for determining a price, for those goods or services; and
-- (c) subject to subsection (2), limit the amount of goods or services that new co-op is required to supply, including different limitations for—
+  - (i) components of milk:
+  - (ii) products derived from milk:
+  - (iii) transporting, processing, and packaging milk, components of milk, and products derived from milk; and
+- (b) do 1 or more of the following for 1 or more of the goods or services specified in paragraph (a):
+  - (i) specify a price or prices for it or them:
+  - (ii) specify a method or methods for determining a price or prices for it or them:
+  - (iii) specify the terms of supply for it or them; and
+- (ba) require new co-op to supply raw milk in New Zealand; and
+- (bb) do 1 or more of the following for some or all of the raw milk:
+  - (i) specify a price or prices for it:
+  - (ii) specify a method or methods, which may include an auction or auctions or any other method at all, for determining a price or prices for it:
+  - (iii) specify a method or methods, which may include an auction or auctions or any other method at all, for allocating it:
+  - (iv) specify the terms of supply for it; and
+- (bc) do some or all of the following for auctions of raw milk:
+  - (i) specify what is auctioned:
+  - (ii) specify how the auctions are held:
+  - (iii) specify a date and time or a range of dates and times on which the auctions must be held:
+  - (iv) specify who are eligible bidders at the auctions:
+  - (v) allow the Minister to set a reserve or reserves for the auctions by referring to material not set out in the regulations or by any other means:
+  - (vi) require the chief executive to hold the auctions or allow the chief executive to arrange for another person to hold the auctions on the chief executive's behalf:
+  - (vii) require the chief executive to maintain a system or systems for holding the auctions or allow the chief executive to arrange for another person to maintain a system or systems for holding the auctions on the chief executive's behalf:
+  - (viii) provide for the maintenance of the system or systems for holding the auctions:
+  - (ix) allow the chief executive to require new co-op to reimburse the chief executive for the annual operating costs of the auctions:
+  - (x) allow some or all of the details about matters referred to in subparagraphs (i) to (ix) to be prescribed by the Minister in 1 or more notices in the *Gazette*; and
+- (c) limit, subject to subsection (2), the amount of goods or services described in paragraph (a) or (ba) that new co-op is required to supply, including different limitations for—
   - (i) different independent processors; and
   - (ii) different geographical areas; and
-- (d) allow new co-op to require independent processors to give new co-op advance notice of their requirements for the goods or services to which regulations under paragraph (a) apply, prescribe the maximum period of advance notice that it may require, and authorise new co-op to require buyers to buy the amount of goods or services specified in an advance notice; and
+- (d) allow new co-op to require independent processors to give new co-op advance notice of their requirements for the goods or services to which regulations under paragraph (a) or (ba) apply, prescribe the maximum period of advance notice that it may require, and authorise new co-op to require buyers to buy the amount of goods or services specified in an advance notice; and
 - (e) empower the Commerce Commission to fix a discount rate in calculating the price of goods or services regulated under this section; and
 - (f) require new co-op and independent processors to provide periodic returns of milksolids collected from dairy farmers; and
 - (g) authorise new co-op to perform obligations imposed by the regulations through an associated person.
@@ -2301,6 +2320,18 @@ The transitional provisions in [sections 110 to 114](#DLM109505) apply subject t
 (2) Regulations made under subsection (1) must not require new co-op to supply a total amount of goods or services that exceeds, in the Minister’s opinion, 5% of the amount of those goods or services produced by, or supplied to, new co-op, as the case may be.
 
 (3) A regulation under this section is not invalid because it leaves a matter or thing to be decided by a person.
+
+<details><summary>Amendment history</summary>
+
+- Section 115(1)(a): substituted, on 9 April 2010, by [section 4(1)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)(b): substituted, on 9 April 2010, by [section 4(1)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)(ba): inserted, on 9 April 2010, by [section 4(1)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)(bb): inserted, on 9 April 2010, by [section 4(1)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)(bc): inserted, on 9 April 2010, by [section 4(1)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)(c): amended, on 9 April 2010, by [section 4(2)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)(d): amended, on 9 April 2010, by [section 4(3)](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477309) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+
+</details>
 
 <a id="DLM109520"></a>
 
@@ -2355,6 +2386,18 @@ The transitional provisions in [sections 110 to 114](#DLM109505) apply subject t
 #### 119 Regulations prescribing fees
 
 The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing fees for applications to the Commission under [section 120](#DLM109525).
+
+<a id="DLM2887908"></a>
+
+#### 119A Incorporation by reference
+
+Regulations made under this Act may incorporate material by reference under [Schedule 5E](#DLM2887911).
+
+<details><summary>Amendment history</summary>
+
+- Section 119A: inserted, on 9 April 2010, by [section 5](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477310) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+
+</details>
 
 ### Determination by Commission
 
@@ -3902,6 +3945,165 @@ Issued at \[*place*\] on \[*date*\]
 
 </details>
 
+<a id="DLM2887911"></a>
+
+## Schedule 5E Incorporation of material by reference in regulations
+
+[s 119A](#DLM2887908)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5E: inserted, on 9 April 2010, by [section 6](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477312) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+
+</details>
+
+<a id="DLM2887912"></a>
+
+#### 1 Interpretation
+
+In this schedule,—
+
+**incorporated** means incorporated by reference
+
+**inspection site** means—
+
+- (a) the head office of the Ministry:
+- (b) any other place determined by the chief executive
+
+**material** means, except in clause 4,—
+
+- (a) the original material:
+- (b) the original material with amendments incorporated:
+- (c) material that amends the original material:
+- (d) material that replaces the original material
+
+**regulations** means regulations under this Act.
+
+<a id="DLM2887922"></a>
+
+#### 2 Incorporation in regulations
+
+(1) The following written or electronic material may be incorporated in regulations:
+
+- (a) standards, requirements, or recommended practices of international or national organisations:
+- (b) standards, requirements, or recommended practices prescribed in any country or jurisdiction:
+- (c) material that is from any other source, deals with technical matters, and is too large to include in, or print as part of, the regulations:
+- (d) material that is from any other source and deals with technical matters and that it would be impractical to include in, or print as part of, the regulations.
+
+(2) Material may be incorporated—
+
+- (a) wholly or partly; and
+- (b) with modifications, additions, or variations specified in the regulations.
+
+(3) Material incorporated in regulations has legal effect as part of the regulations.
+
+<a id="DLM2887923"></a>
+
+#### 3 Requirement to consult on proposal to incorporate material
+
+(1) This clause applies if it is proposed to incorporate material in regulations.
+
+(2) The chief executive must make the material available in 1 or more of the following ways:
+
+- (a) making it available for reading free of charge during working hours at the inspection sites:
+- (b) making it available for reading free of charge in any other way determined by the chief executive:
+- (c) if it is possible to do so without breaching copyright, making it available free of charge—
+  - (i) on an Internet site maintained by or on behalf of the Ministry:
+  - (ii) by providing a hypertext link from an Internet site maintained by or on behalf of the Ministry to an Internet site maintained by or on behalf of someone else where the material is available free of charge:
+- (d) if it is possible to do so without breaching copyright, making copies of the material available for purchase.
+
+(3) The chief executive must—
+
+- (a) give public notice stating that—
+  - (i) the material is proposed for incorporation in the regulations; and
+  - (ii) the material is available in the way or ways in which the chief executive has made it available; and
+  - (iii) public comment on the proposal to incorporate the material may be made to the chief executive; and
+- (b) allow a reasonable opportunity for the public to comment on the proposal; and
+- (c) consider any comments made.
+
+(4) If the material is not in an official New Zealand language, an accurate translation of the material into an official New Zealand language must also be available in each of the circumstances described in subclause (2).
+
+(5) Failure to comply with this clause does not invalidate regulations that incorporate material.
+
+<a id="DLM2887924"></a>
+
+#### 4 Effect of amendments to, or replacement of, material incorporated
+
+(1) Material that amends or replaces material incorporated in regulations has legal effect as part of the regulations only if the Minister publishes a notice under subclause (2).
+
+(2) The Minister may publish a notice in the *Gazette* that—
+
+- (a) states that material that amends or replaces material incorporated in regulations has legal effect as part of the regulations; and
+- (b) specifies the date on which the material that amends or replaces material incorporated in regulations has legal effect as part of the regulations.
+
+(3) Subclause (1) does not apply if the regulations expressly say that it does not apply.
+
+<a id="DLM2887925"></a>
+
+#### 5 Proof of material incorporated
+
+(1) A copy of material incorporated in regulations must be—
+
+- (a) certified as a correct copy of the material by the chief executive; and
+- (b) retained by the Ministry.
+
+(2) The production in proceedings of a certified copy of the material is, in the absence of evidence to the contrary, sufficient evidence of the incorporation in the regulations of the material.
+
+<a id="DLM2887926"></a>
+
+#### 6 Effect of expiry of material incorporated
+
+(1) Material incorporated in regulations that expires or that is revoked or that ceases to have effect ceases to have legal effect as part of the regulations only if the Minister publishes a notice under subclause (2).
+
+(2) The Minister may publish a notice in the *Gazette* that—
+
+- (a) states that material incorporated in regulations that has expired or has been revoked or has ceased to have effect ceases to have legal effect as part of the regulations; and
+- (b) specifies the date on which the material ceases to have legal effect as part of the regulations.
+
+(3) Subclause (1)  does not apply if the regulations expressly say that it does not apply.
+
+<a id="DLM2887927"></a>
+
+#### 7 Access to material incorporated
+
+(1) The Minister must make material incorporated in regulations available in 1 or more of the following ways:
+
+- (a) making it available for reading free of charge during working hours at the inspection sites:
+- (b) making it available for reading free of charge in any other way determined by the Minister:
+- (c) if it is possible to do so without breaching copyright, making it available free of charge—
+  - (i) on an Internet site maintained by or on behalf of the Ministry:
+  - (ii) by providing a hypertext link from an Internet site maintained by or on behalf of the Ministry to an Internet site maintained by or on behalf of someone else where the material is available free of charge:
+- (d) if it is possible to do so without breaching copyright, making copies of the material available for purchase.
+
+(2) The Minister must give public notice stating that—
+
+- (a) the material is incorporated in the regulations; and
+- (b) the material is available in the way or ways in which the Minister has made it available.
+
+(3) If the material is not in an official New Zealand language, an accurate translation of the material into an official New Zealand language must also be available in each of the circumstances described in subclause (1).
+
+(4) Failure to comply with this clause does not invalidate regulations that incorporate material.
+
+<a id="DLM2887928"></a>
+
+#### 8 Acts and Regulations Publication Act 1989
+
+The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to material incorporated in regulations.
+
+<a id="DLM2887929"></a>
+
+#### 9 Regulations (Disallowance) Act 1989
+
+(1) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) applies to regulations that incorporate material.
+
+(2) However, nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act requires material incorporated in regulations to be presented to the House of Representatives.
+
+<a id="DLM2887930"></a>
+
+#### 10 Standards Act 1988
+
+Nothing in this schedule affects the application of [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
+
 <a id="DLM110576"></a>
 
 ## Schedule 6 Orders revoked
@@ -4124,9 +4326,9 @@ Issued at \[*place*\] on \[*date*\]
 
 ### 1 General
 
-This is a reprint of the Dairy Industry Restructuring Act 2001. The reprint incorporates all the amendments to the Act as at 24 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Dairy Industry Restructuring Act 2001. The reprint incorporates all the amendments to the Act as at 9 April 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -4136,7 +4338,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4164,6 +4366,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010](../2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md#DLM2477300) (2010 No 11)
 
 Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
 
