@@ -9,9 +9,15 @@ assent: "1953-11-26"
 
 # Designs Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/65-designs-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/65-designs-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/65-designs-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/65/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/65-designs-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/65-designs-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/65-designs-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/65/en/2010-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 April 2010
 
 **Assent:** 26 November 1953
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -932,6 +938,9 @@ Registered Designs Act 1949, s 39 (UK); 1921-22 No 18 s 133
 - (a) For regulating the business of the Patent Office in relation to designs:
 - (b) For regulating all matters by this Act placed under the direction or control of the Commissioner:
 - (c) For prescribing the form of applications for registration of designs and of any representations or specimens of designs or other documents which may be filed at the Patent Office, and for requiring copies to be furnished of any such representations, specimens, or documents:
+- (ca) for prescribing the manner in which applications may be made under [section 12(2)](#DLM281726):
+- (cb) for regulating the procedure to be followed in connection with a request to the Commissioner under sections 41A to 41F (including providing for when and how requests must be made, the period for giving notice of opposition, penalties payable under section 41F, and the matters referred to in section 41F(2)(b)):
+- (cc) for regulating the procedure to be followed in connection with a request to the Commissioner under sections 41G to 41J (including providing for when and how requests must be made, the period for giving notice of opposition, and the matters referred to in section 41J(2)):
 - (d) For regulating the procedure to be followed in connection with any application or request to the Commissioner or in connection with any proceeding before the Commissioner and for authorising the rectification of irregularities of procedure:
 - (e) For regulating the keeping of the register of designs:
 - (f) For authorising the publication and sale of copies of representations of designs and other documents in the Patent Office:
@@ -945,6 +954,9 @@ Registered Designs Act 1949, s 36 (UK); 1921-22 No 18 s 138
 
 <details><summary>Amendment history</summary>
 
+- Section 46(2)(ca): inserted, on 20 April 2010, by [section 7](../2010/15-designs-amendment-act-2010.md#DLM2852860) of the Designs Amendment Act 2010 (2010 No 15).
+- Section 46(2)(cb): inserted, on 20 April 2010, by [section 7](../2010/15-designs-amendment-act-2010.md#DLM2852860) of the Designs Amendment Act 2010 (2010 No 15).
+- Section 46(2)(cc): inserted, on 20 April 2010, by [section 7](../2010/15-designs-amendment-act-2010.md#DLM2852860) of the Designs Amendment Act 2010 (2010 No 15).
 - Subsection (3) was repealed, as from 19 December 1989, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) Regulations (Disallowance) Act 1989 (1989 No 143).
 
 </details>
@@ -1031,3 +1043,19 @@ Section [52(1)](#DLM282002)
 - 1943, No 6—The Patents, Designs, and Trade Marks Amendment Act 1943: Sections 5 and 7 in their application to designs.
 - 1946, No 32—The Patents, Designs, and Trade Marks Amendment Act 1946: Sections 4 and 7 in their application to designs.
 - 1947, No 37—The Patents, Designs, and Trade Marks Amendment Act 1947: Section 5 in its application to designs.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Designs Act 1953. The eprint incorporates all the amendments to the Act as at 20 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Designs Amendment Act 2010](../2010/15-designs-amendment-act-2010.md#DLM2852840) (2010 No 15)
