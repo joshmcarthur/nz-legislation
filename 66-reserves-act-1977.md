@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2010-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2008
+**Version as at:** 20 April 2010
 
 **Assent:** 23 December 1977
 
@@ -2477,7 +2477,7 @@ Provided that a licence to occupy any historic, scenic, or scientific reserve, o
 
 (3B) The Minister may, in respect of any reserve administered or controlled by him or her, grant a concession in accordance with the provisions of Part [3B](../1987/65-conservation-act-1987.md#DLM104633) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) as if the reserve were a conservation area; and that Act shall apply accordingly.
 
-(4) The duration of a licence under this section to occupy a reserve or any part thereof shall not exceed 5 years.
+(4) The duration of a licence under this section to occupy a reserve or any part thereof shall not exceed 10 years.
 
 1953 No 69 s 29; 1955 No 83 s 3; 1971 No 25 s 245
 
@@ -2491,6 +2491,7 @@ Provided that a licence to occupy any historic, scenic, or scientific reserve, o
 - Subsection (3) was amended, as from 1 July 1996, by section [13(3)](../1996/3-reserves-amendment-act-1996.md#DLM373389) Reserves Amendment Act 1996 (1996 No 3) by substituting the words “(not being the Minister of Conservation)” for the words “or the Commissioner”.
 - Subsection (3A) was substituted, as from 1 July 1996, by section [13(4)](../1996/3-reserves-amendment-act-1996.md#DLM373389) Reserves Amendment Act 1996 (1996 No 3).
 - Subsection (3B) was inserted, as from 1 July 1996, by section [13(5)](../1996/3-reserves-amendment-act-1996.md#DLM373389) Reserves Amendment Act 1996 (1996 No 3).
+- Section 74(4): amended, on 20 April 2010, by [section 4](../2010/20-reserves-amendment-act-2010.md#DLM2853507) of the Reserves Amendment Act 2010 (2010 No 20).
 
 </details>
 
@@ -3931,13 +3932,17 @@ Section [125(1)](#DLM445092)
 
 ### 1 General
 
-This is an eprint of the Reserves Act 1977. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Reserves Act 1977. The eprint incorporates all the amendments to the Act as at 20 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Reserves Amendment Act 2010](../2010/20-reserves-amendment-act-2010.md#DLM2853500) (2010 No 20)
 
 Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
