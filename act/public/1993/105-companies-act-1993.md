@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2010-01-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2010-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 January 2010
+**Version as at:** 20 April 2010
 
 **Assent:** 28 September 1993
 
@@ -4148,14 +4148,10 @@ direct that the records need not be made available for inspection or limit the i
 
 (2) A company need not appoint an auditor in accordance with subsection (1) if, at or before the meeting, a unanimous resolution is passed by all the shareholders who would be entitled to vote on that resolution at a meeting of shareholders. Such a resolution ceases to have effect at the commencement of the next annual meeting.
 
-(3) Nothing in subsection (2) of this section applies to a company—
+(3) Nothing in subsection (2) applies to a company—
 
-- (a) that is a subsidiary of a company or body corporate incorporated outside New Zealand; or
-- (b) in which shares that in aggregate carry the right to exercise or control the exercise of 25% or more of the voting power at a meeting of the company are held by—
-  - (i) a subsidiary of a company or body corporate incorporated outside New Zealand:
-  - (ii) a company or body corporate incorporated outside New Zealand:
-  - (iii) a person not ordinarily resident in New Zealand; or
-- (c) that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+- (a) to which [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 applies; or
+- (b) that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act.
 
 (3A) An auditor may resign at any time by giving written notice to the board of the company, and the company must, as soon as practicable, notify its shareholders of the auditor's resignation.
 
@@ -4177,10 +4173,7 @@ the Registrar may appoint an auditor.
 - (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231) of this Act; and
 - (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235) of this Act.
 
-(8) For the purposes of subsection (3)(b)(iii) of this section, a person is ordinarily resident in New Zealand if that person—
-
-- (a) is domiciled in New Zealand; or
-- (b) is living in New Zealand and the place where that person usually lives is, and has been for the immediately preceding 12 months, in New Zealand, whether or not that person has on occasions been away from New Zealand during that period.
+(8) *\[Repealed\]*
 
 1955 No 63 ss 163(1), (5)–(7), 354(3)–(3C); 1969 No 128 s 2(2); 1976 No 80 s 2(1); 1982 No 152 s 19(2)
 
@@ -4188,8 +4181,9 @@ the Registrar may appoint an auditor.
 
 - Subsection (1A) was inserted, as from 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
 - Subsection (2) was substituted, as from 30 June 1997, by [section 15](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409553) Companies Act 1993 Amendment Act 1997 (1997 No 27).
-- Subsection (3)(b)(i) was amended, as from 1 July 1994, by section 23 Companies Act 1993 Amendment Act 1994 (1994 No 6) by omitting the words “or a subsidiary of that subsidiary”.
+- Section 196(3): substituted, on 20 April 2010, by [section 4(1)](../2010/13-companies-amendment-act-2010.md#DLM2853003) of the Companies Amendment Act 2010 (2010 No 13).
 - Subsections (3A) and (3B) were inserted, as from 15 April 2004, by [section 10](../2004/24-companies-amendment-act-no-2-2004.md#DLM244134) Building Societies Amendment Act 2004 (2004 No 24).
+- Section 196(8): repealed, on 20 April 2010, by [section 4(2)](../2010/13-companies-amendment-act-2010.md#DLM2853003) of the Companies Amendment Act 2010 (2010 No 13).
 
 </details>
 
@@ -13714,15 +13708,17 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Act as at 7 January 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Companies Act 1993. The eprint incorporates all the amendments to the Act as at 20 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Companies Amendment Act 2010](../2010/13-companies-amendment-act-2010.md#DLM1594700) (2010 No 13)
 
 Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
 
