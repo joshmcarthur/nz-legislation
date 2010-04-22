@@ -10,9 +10,9 @@ gazetted: "2001-06-28"
 
 # Local Electoral Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2010-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 22 April 2010
 
 Silvia Cartwright, Governor-General
 
@@ -57,7 +57,19 @@ These regulations are the Local Electoral Regulations 2001.
 
 #### 3 Expiry
 
-[Regulations 95](#DLM56294) and [96](#DLM56297) expire at the close of 30 June 2002.
+[Regulations 141](#DLM2916617) and [142](#DLM2916618) continue in force until the close of 1 November 2010 and then expire and are deemed to be revoked.
+
+2010-11-02
+
+[Local Electoral Regulations 2001](#DLM49293)
+
+expire regs 141 and 142 of these regulations as indicated above.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: substituted, on 22 April 2010, by [regulation 4](../2010/69-local-electoral-amendment-regulations-2010.md#DLM2811207) of the Local Electoral Amendment Regulations 2010 (SR 2010/69).
+
+</details>
 
 <a id="DLM55100"></a>
 
@@ -94,6 +106,26 @@ These regulations are the Local Electoral Regulations 2001.
 - Regulation 4(1) **Single Transferable Voting electoral system**: substituted, on 1 January 2004, by [regulation 3(3)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237904) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 - Regulation 4(1) **Single Transferable Voting electoral system**: amended, on 7 July 2004, by [section 19(2)(b)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) of the Local Electoral Amendment Act 2004 (2004 No 62).
 - Regulation 4(1) **valid voting document**: revoked, on 1 January 2004, by [regulation 3(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237904) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+
+</details>
+
+<a id="DLM2916603"></a>
+
+#### 4A Interpretation for the purposes of Auckland local electoral matters
+
+(1) [Section 11](../../../act/public/2009/32-local-government-auckland-council-act-2009.md#DLM2044940) of the Local Government (Auckland Council) Act 2009 (the **2009 Act**) requires members of local boards to be elected in accordance with the [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93300) and applies that Act with any necessary modifications and as if any reference in the Act to a community or a community board were, respectively, a reference to a local board area or a local board within the meaning of the 2009 Act.
+
+(2) Accordingly, for the purposes of these regulations, unless the context requires another meaning,—
+
+**community**, in relation to Auckland, means a local board area
+
+**community board**, in relation to Auckland, means a local board.
+
+(3) In subclause (2), **Auckland**, **local board**, and **local board area** have the meanings given in [section 4(1)](../../../act/public/2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 22 April 2010, by [regulation 5](../2010/69-local-electoral-amendment-regulations-2010.md#DLM2811209) of the Local Electoral Amendment Regulations 2010 (SR 2010/69).
 
 </details>
 
@@ -2526,6 +2558,70 @@ The amount of the deposit that must accompany a petition under [section 93](../.
 
 </details>
 
+### Transitional arrangements for ratepayer electors for Auckland Council
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 22 April 2010, by [regulation 6](../2010/69-local-electoral-amendment-regulations-2010.md#DLM2811218) of the Local Electoral Amendment Regulations 2010 (SR 2010/69).
+
+</details>
+
+<a id="DLM2916617"></a>
+
+#### 141 Background
+
+(1) The [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md#DLM2044900) establishes an Auckland Council. The Council is effectively the amalgamation and reorganisation of 8 local authorities and their jurisdictions. [Regulation 16](#DLM55158) of these regulations requires an electoral officer for a local government area to send an enrolment confirmation form to the person or persons listed on the valuation roll as the ratepayer or ratepayers of certain rating units within the local government area to confirm the enrolment of any person as a ratepayer elector of those rating units. This confirmation process is inappropriate for dealing with the first triennial general elections for Auckland (October 2010) as the boundary changes effected by the reorganisation mean that the elections will be conducted in new local government areas.
+
+(2) Accordingly, for the purpose of entering any ratepayer electors on the first electoral roll for Auckland, and only for that purpose, [regulation 142](#DLM2916618) applies.
+
+(3) The normal process of confirming the enrolment of ratepayer electors (contained in [regulations 16](#DLM55158) and [17](#DLM55162)) will apply in relation to subsequent elections for Auckland.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 141: added, on 22 April 2010, by [regulation 6](../2010/69-local-electoral-amendment-regulations-2010.md#DLM2811218) of the Local Electoral Amendment Regulations 2010 (SR 2010/69).
+
+</details>
+
+<a id="DLM2916618"></a>
+
+#### 142 Enrolment as ratepayer elector for Auckland
+
+(1) The electoral officer for Auckland must, before 30 April 2010, send an enrolment form to the person or persons listed as the ratepayer or ratepayers of each rating unit—
+
+- (a) for which the name of any person is, on 1 March 2010, entered on the electoral roll of an existing local authority as a ratepayer elector:
+- (b) for which a person has, before the close of 1 March 2010, applied for enrolment on the electoral roll of an existing local authority as a ratepayer elector:
+- (c) for which a person has, before the close of 1 March 2010, been nominated under [regulation 18](#DLM55164) to have his or her name entered on the electoral roll of an existing local authority as a ratepayer elector.
+
+(2) Each enrolment form must be in the enrolment form set out in [Schedule 1](#DLM57545).
+
+(3) The electoral officer must send with each enrolment form—
+
+- (a) explanatory material about the changed local government areas for Auckland; and
+- (b) a statement that a ratepayer elector is entitled to be included on the electoral roll if, before the close of 6 July 2010, he or she is qualified as a ratepayer elector under [section 24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act.
+
+(4) If 2 or more persons are listed on the relevant valuation roll as the ratepayer of a rating unit of an existing local authority, it is sufficient for the purposes of subclause (1) if the electoral officer sends an enrolment form (and the additional information) to 1 of those persons.
+
+(5) In this regulation,—
+
+**Auckland** has the same meaning as in [section 4(1)](../../../act/public/2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009
+
+**existing local authority** means the local government areas of the following local authorities as those areas are contained within Auckland:
+
+- (a) Auckland Regional Council:
+- (b) Auckland City Council:
+- (c) Franklin District Council:
+- (d) Manukau City Council:
+- (e) North Shore City Council:
+- (f) Papakura District Council:
+- (g) Rodney District Council:
+- (h) Waitakere City Council.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 142: added, on 22 April 2010, by [regulation 6](../2010/69-local-electoral-amendment-regulations-2010.md#DLM2811218) of the Local Electoral Amendment Regulations 2010 (SR 2010/69).
+
+</details>
+
 <a id="DLM57125"></a>
 
 ## Schedule 1A New Zealand method of counting single transferable votes
@@ -3278,9 +3374,9 @@ Date of notification in *Gazette*: 28 June 2001.
 
 ### 1 General
 
-This is a reprint of the Local Electoral Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Electoral Regulations 2001. The reprint incorporates all the amendments to the regulations as at 22 April 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3290,7 +3386,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3318,6 +3414,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Electoral Amendment Regulations 2010](../2010/69-local-electoral-amendment-regulations-2010.md#DLM2811200) (SR 2010/69)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
